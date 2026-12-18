@@ -1,0 +1,105 @@
+{
+ "delta": {
+  "cfg": 0,
+  "setting": {
+   "eta": 0.005
+  },
+  "score": 7.402759467857288,
+  "tried": 10
+ },
+ "step sizes": {
+  "cfg": 1,
+  "setting": {
+   "eta0": 0.01,
+   "theta": 0.001
+  },
+  "score": 6.165550785802932,
+  "tried": 20
+ },
+ "forgetting": {
+  "cfg": 7,
+  "setting": {
+   "lam": 1.0
+  },
+  "score": 7.3773686881178415,
+  "tried": 8
+ },
+ "surprise reset": {
+  "cfg": 3,
+  "setting": {
+   "thresh": 16
+  },
+  "score": 5.033690725486604,
+  "tried": 8
+ },
+ "learned prior": {
+  "cfg": 7,
+  "setting": {
+   "thresh": 9,
+   "learn_prior": true,
+   "rho": 0.1
+  },
+  "score": 3.0493003526705054,
+  "tried": 15
+ },
+ "mlp": {
+  "cfg": 8,
+  "setting": {
+   "lr": 1.0,
+   "gain": 0.125
+  },
+  "score": 6.015149014210027,
+  "tried": 20
+ },
+ "gru": {
+  "cfg": 0,
+  "setting": {
+   "lr": 0.001
+  },
+  "score": 7.3219868692526635,
+  "tried": 3
+ },
+ "cross prior": {
+  "cfg": 4,
+  "setting": {
+   "thresh": 9,
+   "rho": 0.1,
+   "cross": true
+  },
+  "score": 2.646932558752299,
+  "tried": 12
+ },
+ "expansion": {
+  "cfg": 3,
+  "setting": {
+   "thresh": 9,
+   "gain": 0.5,
+   "expand": 128
+  },
+  "score": 6.402873401856233,
+  "tried": 12
+ },
+ "expansion + cross prior": {
+  "cfg": 9,
+  "setting": {
+   "thresh": 16,
+   "rho": 0.02,
+   "gain": 0.5,
+   "cross": true,
+   "expand": 128
+  },
+  "score": 5.2935970038135665,
+  "tried": 18
+ },
+ "cross prior + noise": {
+  "cfg": 3,
+  "setting": {
+   "thresh": 9,
+   "rho": 0.02,
+   "cross": true,
+   "adapt": true
+  },
+  "score": 2.6613926374538655,
+  "tried": 12
+ }
+}

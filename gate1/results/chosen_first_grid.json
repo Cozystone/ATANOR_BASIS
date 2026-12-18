@@ -1,0 +1,54 @@
+{
+ "delta": {
+  "cfg": 0,
+  "setting": {
+   "eta": 0.05
+  },
+  "score": 7.737873008809481,
+  "tried": 8
+ },
+ "step sizes": {
+  "cfg": 0,
+  "setting": {
+   "eta0": 0.1,
+   "theta": 0.003
+  },
+  "score": 6.919833464428054,
+  "tried": 16
+ },
+ "forgetting": {
+  "cfg": 7,
+  "setting": {
+   "lam": 0.999
+  },
+  "score": 7.605769981579389,
+  "tried": 8
+ },
+ "surprise reset": {
+  "cfg": 1,
+  "setting": {
+   "thresh": 16
+  },
+  "score": 5.033690725486604,
+  "tried": 6
+ },
+ "learned prior": {
+  "cfg": 1,
+  "setting": {
+   "thresh": 16,
+   "learn_prior": true,
+   "rho": 0.1
+  },
+  "score": 3.0967828357505183,
+  "tried": 12
+ },
+ "mlp": {
+  "cfg": 12,
+  "setting": {
+   "lr": 1.0,
+   "gain": 0.5
+  },
+  "score": 6.0881454691364505,
+  "tried": 15
+ }
+}
