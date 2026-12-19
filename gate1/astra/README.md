@@ -67,3 +67,41 @@ from peak workspace. No resource parity claim. Test frozen directions and
 no contamination as ablations. Screen 5/6 below 13.6552 on short lives or
 one revision only. Report long public paired scores, shock endpoints and
 other families. No tuning on long results, no hidden seeds or sealed files.
+
+## Nonlinear extension results
+
+Run plastic_measure.py screen, plastic_measure.py paired, plastic_shock.py and
+audit.py in gate1/astra in sequence. The audit also requires SciPy.
+All streams use one configuration. These are public exploratory scores.
+
+| Family | Prior reader | Adaptive fields | Fresh clone |
+|---|---:|---:|---:|
+| features | 13.6552 | 6.3996 | 25.7367 |
+| subspace | 4.1772 | 4.1160 | 20.7578 |
+| sparse | 5.2970 | 5.3181 | 20.6215 |
+| stats per tick | 0.4077 | 0.4790 | 0.5652 |
+| none | 17.7897 | 18.5335 | 19.7684 |
+
+Features first and last tenths 18.682 and 6.441. At position 16, MSE 0.02254.
+Freezing W and gain gives 16.3931. Removing contamination gives 6.4205.
+The large difference comes from learning the activation directions and gains.
+The filtered residual uses posterior readout coefficients and pre-update errors.
+This is a local approximation, not an exact gradient through inference.
+
+2378/2400 transitions detected within three ticks. 804/233530 other ticks
+flagged. In the 96 matched pairs, persistent alarms at ticks one to three
+were 79,83,89 and impulse alarms 79,17,5. This synthetic contrast does not
+guarantee robustness to arbitrary outliers.
+
+Post hoc one-to-one matching of final columns against normalized world axes
+uses absolute cosine and maximizes the total over permutations. Mean across
+48 axes 0.99809 (minimum 0.99650), compared with 0.57588 for Q alone.
+Reproduced all per-law losses and checked that changing the middle label
+and truncating the future leaves predictions through that tick unchanged.
+The learner uses tanh like the known generator. Generalization beyond this
+family is open. No claim of independent confirmation or novelty.
+
+For n=32 and final rank 8, resident learning arrays Q,C,trace,W,gain,m,P,
+age,weights occupy 1926 numeric entries versus 9518 for the previous reader
+(with D instead of W,gain). Excludes scalars, scratch, logs and evaluator.
+Initial full rank still costs 10542 entries. Dense C and eigensolve remain.
