@@ -47,6 +47,13 @@ if __name__=='__main__':
         R0=R.paired
         with patch.object(R,'paired',lambda g,seed:R0(g,seed,4,16)) as fn:
             result=R.audit_one(root,t,idx,12)
+            probe=result['evidence']
+            assert probe['gain'][:2]==probe['gain'][2:]
+            # Zero readout cannot use evidence, even when states change.
+            blank=dna[:4].copy()
+            blank[:,24:28]=0
+            check=R.evidence(blank,112,8)
+            assert max(abs(x) for x in check['gain'])<1e-6
             L.save(root/f"audit-12-{t}-{idx}.json",result)
         win=V.tk.Tk()
         win.withdraw()

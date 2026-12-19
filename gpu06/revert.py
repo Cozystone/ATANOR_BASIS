@@ -73,6 +73,37 @@ def reverse(parent,child,op):
     return undo,redo,detail
 
 
+def evidence(genomes,seed,reps):
+    """Change only the first outcome, then score the second prediction.
+    For target y2 = +/-1, (loss(-1)-loss(+1))/4 recovers the prediction.
+    The kernel returns two-step mean MSE, so divide the difference by 2.
+    """
+    from bench import cp,run,rng
+    r=rng(705,seed)
+    x=r.choice([-1.,1.],(reps,2))
+    theta=r.uniform(-1,1,reps)
+    target=x[:,1]*theta
+    g=cp.asarray(np.tile(genomes,(reps,1)))
+    def second(sign):
+        values=[]
+        for label in (-1,1):
+            w=np.empty((reps,2,2),np.float32)
+            w[:,:,0]=x
+            w[:,0,1]=sign*x[:,0]*theta
+            w[:,1,1]=label
+            values.append(run('warp',g,cp.asarray(w))[1].get().reshape(reps,-1))
+        return (values[0]-values[1])*.5
+    plus,minus=second(1),second(-1)
+    target=target[:,None]
+    effect=((minus-target)**2-(plus-target)**2)*.5
+    slope=((plus-minus)*target).mean(0)/(2*(target**2).mean())
+    if not np.array_equal(effect[:,:2],effect[:,2:]):
+        raise ValueError('counterfactual mismatch')
+    return dict(slope=slope.tolist(),gain=effect.mean(0).tolist(),
+                se=(effect.std(0,ddof=1)/np.sqrt(reps)).tolist(),
+                samples=effect.tolist())
+
+
 def paired(genomes,seed,reps=128,T=512):
     from bench import cp,run
     g=cp.asarray(np.tile(genomes,(reps,1)))
@@ -95,8 +126,15 @@ def paired(genomes,seed,reps=128,T=512):
     mean=scores.mean(0)
     se=scores.std(0,ddof=1)/np.sqrt(reps)
     # Descriptive screen only. Many tests and correlated lineages preclude a discovery claim.
-    support=bool(mean[0]<=0 and mean[1]>2*se[1] and mean[2]>2*se[2])
-    return dict(reps=reps,length=T,worlds=reports,mean=mean.tolist(),se=se.tolist(),
+    probe=evidence(genomes,seed,reps)
+    # Require both an advantage from correct first evidence and a positive
+    # paired improvement over the parent, not just a favorable average loss.
+    v=np.array(probe['samples'])
+    delta=v[:,1]-v[:,0]
+    support=bool(mean[0]<=0 and mean[1]>2*se[1] and mean[2]>2*se[2]
+                 and probe['gain'][1]>2*probe['se'][1]
+                 and delta.mean()>2*delta.std(ddof=1)/np.sqrt(reps))
+    return dict(reps=reps,length=T,evidence=probe,worlds=reports,mean=mean.tolist(),se=se.tolist(),
                 supported=support)
 
 
@@ -120,6 +158,7 @@ def main():
     a.add_argument('--seed',type=int,required=True)
     a.add_argument('--at',nargs=2,type=int,metavar=('GEN','ID'))
     a.add_argument('--limit',type=int,default=16)
+    a.add_argument('--until-hit',action='store_true',help='Scan consecutive crossings through the first supported generation, including ties')
     args=a.parse_args()
     folder=args.folder
     cfg=json.loads((folder/'config.json').read_text())
@@ -133,14 +172,19 @@ def main():
             for i in indices:
                 yield t,int(i)
     import itertools
-    pairs=[args.at] if args.at else itertools.islice(ids(),args.limit)
+    pairs=[args.at] if args.at else (ids() if args.until_hit else itertools.islice(ids(),args.limit))
+    hit=None
     for t,i in pairs:
+        if hit is not None and t>hit:
+            break
         path=folder/f'audit-{args.seed}-{t}-{i}.json'
         if path.exists():
             r=json.loads(path.read_text())
         else:
             r=audit_one(folder,t,i,args.seed)
             save(path,r)
+        if args.until_hit and r['supported']:
+            hit=t
         print(t,i,r['mutation'],r['mean'],r['supported'],flush=True)
 
 
