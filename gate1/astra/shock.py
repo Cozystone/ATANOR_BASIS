@@ -1,4 +1,6 @@
 """Post hoc paired shock diagnostic. Only the evaluator sees world internals."""
+import sys, pathlib
+sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
 from measure import HERE, ProcessPoolExecutor, World, np, json, predict, first_contacts, FAMILIES
 
 
