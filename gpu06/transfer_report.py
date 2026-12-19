@@ -28,3 +28,8 @@ for k in 'zero x y_memory res_memory fixed online r_zero r_x r_y r_res r_fixed r
 print('online vs fixed',interval(d,d.fixed-d.online))
 for k in ['new_p','new_c']:
     print(k,d[k].min(),sum(d[k]<d.zero),sum(d[k]<d.x))
+
+d=np.genfromtxt(Path(__file__).parent/'handoff/first.csv',delimiter=',',names=True).view(np.recarray)
+for j in (5,6):
+    print(j,end=' ')
+    report(d[d.event==j])
