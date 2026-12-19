@@ -169,5 +169,14 @@
   },
   "score": 3.3999094062934123,
   "tried": 8
+ },
+ "cross prior + run-length heads": {
+  "cfg": 2,
+  "setting": {
+   "hazard": 0.01,
+   "rho": 0.02
+  },
+  "score": 1.8946596612183975,
+  "tried": 6
  }
 }

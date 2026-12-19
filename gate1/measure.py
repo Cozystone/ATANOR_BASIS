@@ -19,6 +19,7 @@ from ideal import regress, run_length, GUESS
 from controls import METHODS, STATE
 from controls2 import SEEDED
 import controls3  # registers the subspace expansion controls
+import controls4  # registers the run-length reader control
 
 OUT = Path(__file__).with_name("out")
 JUDGED = ("subspace", "sparse", "features", "none")
