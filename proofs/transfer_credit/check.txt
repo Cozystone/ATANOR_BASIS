@@ -1,0 +1,12 @@
+'Transfer.oneCutMixture' depends on axioms: [propext, Quot.sound]
+'Transfer.gain' depends on axioms: [propext, Quot.sound]
+'Transfer.nonnegativeSignal' depends on axioms: [propext, Quot.sound]
+'Transfer.lower' depends on axioms: [propext, Quot.sound]
+'Transfer.falseNegative' does not depend on any axioms
+'Transfer.skipSum' depends on axioms: [propext, Quot.sound]
+'Transfer.restore' depends on axioms: [propext, Quot.sound]
+'Transfer.doubleDefect' depends on axioms: [propext]
+'Transfer.restoreDouble' depends on axioms: [propext, Quot.sound]
+'Transfer.intercept' depends on axioms: [propext, Quot.sound]
+'Transfer.whiteVariance' does not depend on any axioms
+'Transfer.biasCounterexample' does not depend on any axioms
