@@ -139,3 +139,19 @@ persistent vs 5/96 transient. Axis matching mean 0.99810. Prefix checks
 and all per-law loss comparisons against the archived compressed run passed.
 No extra trained parameters. Full rank disables nonlinear field learning
 until dimension reduction occurs. This world-dependent limitation remains.
+
+## Local screen 1
+
+Replace the full input moment and eigensolve with 12 competing units.
+Accumulate products of presynaptic input and a postsynaptic delayed trace.
+Periodically apply lateral inhibition and per-neuron normalization. Infer
+compression from the units' running predictive correlations. Within the
+bottleneck store one symmetric synapse per pair for posterior updates.
+Outside it use diagonal uncertainties. Allow broadcast errors, shared
+normalization and hypothesis competition, no n by n weights, decompositions,
+inverse or replay. Width is fixed, not an oracle rank.
+Screen public 1-6 on 500 laws, at least 5/6 feature losses within +10% of
+the matched compressed scores or better. At most one revision. On success
+compare 11-16 over all 5 public families. Report maintenance separately on
+each family (mean no worse than +5%), persistent arrays, dominant MAC counts
+and paired wall times. No official or held-out evaluation.
