@@ -1,0 +1,16 @@
+'Growth.splitValue' depends on axioms: [propext, Quot.sound]
+'Growth.splitKernel' depends on axioms: [propext, Quot.sound]
+'Growth.silent' does not depend on any axioms
+'Growth.oldResponse' depends on axioms: [propext, Quot.sound]
+'Growth.opens' does not depend on any axioms
+'Growth.mergeValue' depends on axioms: [propext, Quot.sound]
+'Growth.mergeKernel' depends on axioms: [propext, Quot.sound]
+'Growth.mergeStep' depends on axioms: [propext, Quot.sound]
+'Growth.better' depends on axioms: [propext, Quot.sound]
+'Growth.aligned' depends on axioms: [propext, Quot.sound]
+'indistinguishable' does not depend on any axioms
+'local_rank_obstruction' depends on axioms: [propext]
+'rowWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'spend' depends on axioms: [propext, Quot.sound]
+'addPSD' depends on axioms: [propext, Quot.sound]
+'creditThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
