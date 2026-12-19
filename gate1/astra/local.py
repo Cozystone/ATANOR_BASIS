@@ -22,7 +22,7 @@ def stream(X,Y,heads,contam,reset,initial):
     score=np.zeros(k)
     post=np.zeros(k)
     trace=np.zeros(n)
-    W=np.eye(k)
+    W=np.zeros_like(Q)
     gain=np.ones(k)
     z=np.zeros(n)
     drive=np.zeros(n)
@@ -55,15 +55,15 @@ def stream(X,Y,heads,contam,reset,initial):
             delta.fill(0.)
             score.fill(0.)
             trace.fill(0.)
-            W=np.eye(k)
+            W=np.zeros_like(Q)
             gain.fill(1.)
             m=np.zeros((heads+1,n))
             P=np.zeros((heads+1,n))
         if steps and steps%512==0:
-            old=Q.copy()
+
             rate=min(.32,1600./steps)
             for i in range(k):
-                score[i]+=np.dot(Q[i],delta[i])
+                score[i]=.94*score[i]+np.dot(Q[i],delta[i])
                 Q[i]+=rate*delta[i]
             delta.fill(0.)
             inhibit(Q)
@@ -74,31 +74,28 @@ def stream(X,Y,heads,contam,reset,initial):
             if r==k or r==0 or steps<4096:
                 r=n
             if r!=rank:
-                W=np.eye(k)
-                gain.fill(1.)
+                if r<n:
+                    for i in range(r):
+                        if np.dot(W[i],W[i])==0.:
+                            W[i]=Q[i]
                 active=0
                 m=np.zeros((heads+1,r))
                 P=np.zeros((heads+1,r if r==n else r*(r+1)//2))
-            elif r<n:
-                # Transport each field using only pairwise overlaps.
-                for i in range(r):
-                    field=np.zeros(n)
-                    for j in range(r):
-                        field+=W[i,j]*old[j]
-                    for j in range(r):
-                        W[i,j]=np.dot(Q[j],field)
-                    W[i]/=max(1e-10,math.sqrt(np.dot(W[i],W[i])))
             rank=r
         c=1.-(rank/n)**4
         for j in range(k):
             post[j]=np.dot(X[t],Q[j])
-            z[j]=post[j]*math.sqrt(n)
+        if rank<n:
+            # Feedback from the same cells to each input compartment.
+            for j in range(n):
+                z[j]=.15*X[t,j]
+                for i in range(rank):
+                    z[j]+=.85*post[i]*Q[i,j]
+                z[j]*=math.sqrt(n)
         if rank==n:
             x[:]=X[t]
         for i in range(0 if rank==n else rank):
-            u=0.
-            for j in range(rank):
-                u+=W[i,j]*z[j]
+            u=np.dot(W[i],X[t])*math.sqrt(n)
             g=c*gain[i]
             if g==0.:
                 x[i]=u/math.sqrt(rank)
@@ -183,15 +180,15 @@ def stream(X,Y,heads,contam,reset,initial):
             if logw[h]<logw[worst]:
                 worst=h
         if c>0.:
-            eta=c*.045/(1.+steps/50000.)
+            eta=c*.075/(1.+steps/24000.)
             for i in range(rank):
                 d=eta*min(1.,max(-1.,drive[i]/total))
                 gain[i]=min(5.,max(.03,gain[i]*math.exp(2.*d*dg[i])))
                 norm2=0.
-                for j in range(rank):
+                for j in range(n):
                     W[i,j]+=d*dx[i]*z[j]
                     norm2+=W[i,j]**2
-                for j in range(rank):
+                for j in range(n):
                     W[i,j]/=max(1e-10,math.sqrt(norm2))
         out[t,1]=short/total
         out[t,4]=weights[active]/total
