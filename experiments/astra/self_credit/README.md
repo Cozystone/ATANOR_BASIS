@@ -21,3 +21,31 @@ Identical probe and auditor. Each delayed epoch is trimmed to complete groups of
 Compare triplet, adjacent-only and an 8-sample all-pairs cut-balanced cross term with mean
 adjacent penalty. Primary: sign agreement for the paired revision vs delayed adjacent.
 Secondary: mean absolute tag errors and balanced sign accuracy. No selection/tuning.
+
+## Interpretation and reproduction
+
+Use Python, NumPy and Numba. Run python -B audit.py then python -B matched.py and
+python -B balanced.py in this directory. The archived public generator is imported from
+../local_cross_1219. The scripts regenerate the JSON outputs. No sealed data.
+The learner trace moves every tick. We sample revisions independently of observations,
+then audit immutable before/after copies. Scoring is off the learning path. It does not
+update a growth policy. Logs and vectorized evaluator state are not a memory benchmark.
+The score is extra one-shot gain relative to predicting from the dot product.
+The independent reference integrates theta and observation noise but estimates the input
+expectation with 8192 pairs. Near-zero signs are uncertain. The six lives are independent,
+not the many edits within each life. Scores are weighted by birth epoch length per life.
+The done-epoch sample is length-censored. The exact argument below applies at fixed
+deterministic times independent of law content, not to all possible adaptive selections.
+
+First run: version mean reference -0.005449, immediate +0.027828, delayed -0.005621.
+Per-life absolute deviations averaged 0.033277, 0.000957 for immediate and delayed.
+Post hoc equal-count first delayed triple: 0.022919. Revision sign accuracy was
+49.80%, 55.78%, and 51.11% respectively. Delayed adjacent-only: 59.13%.
+Always-negative version accuracy 94.50%, so raw version accuracy is misleading.
+Second run: balanced 57.6849% vs adjacent 57.6930% revision sign agreement,
+4 of 6 wins. Revision MAE 0.003658 vs 0.004025. Primary endpoint not met.
+No first-gate loss or counterfactual performance of a closed learning loop is claimed.
+
+balanced.json rows: epoch, oracle before/after, triple before/after, adjacent before/after,
+balanced before/after. Metrics: revision then version, triple/adjacent/balanced,
+sign accuracy, balanced accuracy, MAE, signed deviation. See summary.txt and matched.txt.

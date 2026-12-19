@@ -1,0 +1,12 @@
+'SelfCredit.noCut' depends on axioms: [propext, Quot.sound]
+'SelfCredit.firstCut' depends on axioms: [propext, Quot.sound]
+'SelfCredit.lastCut' depends on axioms: [propext, Quot.sound]
+'SelfCredit.coupled' depends on axioms: [propext, Quot.sound]
+'SelfCredit.pairedGain' depends on axioms: [propext, Quot.sound]
+'SelfCredit.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelfCredit.traceStep' depends on axioms: [propext, Quot.sound]
+'SelfCredit.mass' does not depend on any axioms
+'SelfCredit.zeroCuts' does not depend on any axioms
+'SelfCredit.energy' does not depend on any axioms
+'SelfCredit.twoCutsFail' does not depend on any axioms
+'SelfCredit.selectionBias' does not depend on any axioms
