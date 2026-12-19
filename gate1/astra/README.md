@@ -117,3 +117,25 @@ Require paired improvements in stats on at least five seeds and features
 mean within 3% of the plastic reader. If successful run unchanged on public
 11-16, 2000 laws, all five families, shock and alignment audit. No held-out
 access. Report all regressions. Results are exploratory.
+
+### Compression results
+
+Append --compress to each of the four commands above. Results live under
+results/compressed. Without the flag the prior algorithm stays selected.
+Screen mean stats 0.99693 to 0.90638 (6/6 improved), features 8.08142 to
+8.08268. No settings changed after the screen.
+
+| Public family | Previous | Compressed | Lower loss |
+|---|---:|---:|---:|
+| features | 6.39955 | 6.39858 | 6/6 |
+| stats per tick | 0.47905 | 0.40135 | 6/6 |
+| subspace | 4.11604 | 4.11605 | 3/6 |
+| sparse | 5.31808 | 5.31805 | 4/6 |
+| none | 18.53347 | 17.65064 | 6/6 |
+
+The material changes are stats and none. On features, 2379/2400 transitions
+detected and 802/233530 false alarm ticks. Third observation alarms 89/96
+persistent vs 5/96 transient. Axis matching mean 0.99810. Prefix checks
+and all per-law loss comparisons against the archived compressed run passed.
+No extra trained parameters. Full rank disables nonlinear field learning
+until dimension reduction occurs. This world-dependent limitation remains.
