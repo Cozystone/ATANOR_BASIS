@@ -105,3 +105,15 @@ For n=32 and final rank 8, resident learning arrays Q,C,trace,W,gain,m,P,
 age,weights occupy 1926 numeric entries versus 9518 for the previous reader
 (with D instead of W,gain). Excludes scalars, scratch, logs and evaluator.
 Initial full rank still costs 10542 entries. Dense C and eigensolve remain.
+
+## Adaptive nonlinearity, first screen
+
+All six public stats lives ended at full rank 32 with higher loss than the
+earlier reader. Test shrinking the initial nonlinearity and direction learning
+by spectral compression c = 1 - (rank / n)^4. At c = 0 use the continuous
+linear limit of the same units. This inductive bias may harm nonlinear
+full-rank worlds. No family input. Public screen seeds 1-6, 500 laws each.
+Require paired improvements in stats on at least five seeds and features
+mean within 3% of the plastic reader. If successful run unchanged on public
+11-16, 2000 laws, all five families, shock and alignment audit. No held-out
+access. Report all regressions. Results are exploratory.
