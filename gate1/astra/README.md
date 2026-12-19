@@ -56,3 +56,14 @@ This endpoint differs from detection at least once over three ticks.
 This is a hybrid statistical readout. It stores dense covariance matrices
 and uses spectral decomposition. There is no matched resource claim, independent
 held-out confirmation, or claim of a novel synaptic rule.
+
+## Feature learning extension, prospective screen
+
+Frozen comparison to 13.6552. Use the same seeds and stream lengths. Learn
+individual nonlinear directions from posterior-weighted errors inside the
+estimated subspace. Mix an isolated contamination likelihood into continuing
+heads. Use dynamic covariance allocation. Report resident state separately
+from peak workspace. No resource parity claim. Test frozen directions and
+no contamination as ablations. Screen 5/6 below 13.6552 on short lives or
+one revision only. Report long public paired scores, shock endpoints and
+other families. No tuning on long results, no hidden seeds or sealed files.
