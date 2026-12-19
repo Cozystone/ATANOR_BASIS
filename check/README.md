@@ -39,3 +39,24 @@ optimal terminal reactions on supported observations for selected actions,
 and average regret <=.02. Screen 5/6. A superiority claim additionally
 requires lower regret than plug-in on >=5/6 and mean margin >=.01.
 No production or invention claim. No tuning on these outcomes.
+
+## Result and last live-policy check
+
+Frozen policies attain the ceiling 6/6 for cross and plug-in. Returns
+misses the small-meal long deadline, zero with all conditions optimal.
+Always-direct, always-wait and always-inspect with oracle final motors
+average .5175, .6095 and .5205. No superiority. During live learning
+cross inspects .6085 vs .3174 on the normal short vs long deadline.
+
+One independent prospective live check. Identical worlds, new public
+development seeds 411-416, same duration. Replace constant motor
+temperature with Gaussian randomized value estimates at each decision.
+Variance 1/(1+local visits), unit prior scale. No training/evaluation
+switch, no extra reward or observation bonus. This is a count-based
+exploration assumption, not a learned curiosity drive. Compare cross,
+plug-in and returns with same sampler. Last quarter actual behavior per
+seed: >=80% inspect normal short, >=80% wait normal long, <=15% inspect
+in every negative control and normal long, >=85% correct terminal motor
+after inspecting normal short, overall mean net energy within .02 of
+oracle. Require 5/6. Retain .01 paired improvement and 5/6 wins against
+plug-in for superiority. No further changes if missed.
