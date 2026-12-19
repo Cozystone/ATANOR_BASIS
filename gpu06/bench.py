@@ -15,8 +15,8 @@ def rng(*keys):
     return np.random.Generator(np.random.Philox([606, *keys]))
 
 
-def genomes(n, length=12):
-    r = rng(0,n,length)
+def genomes(n, length=12, seed=None):
+    r = rng(0,n,length) if seed is None else rng(700,seed,n,length)
     a = r.integers(8,size=(n,length),dtype=np.uint32)
     b = (a+r.integers(1,8,size=a.shape,dtype=np.uint32))%8
     g = np.zeros((n,32),np.uint32)
