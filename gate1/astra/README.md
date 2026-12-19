@@ -155,3 +155,8 @@ the matched compressed scores or better. At most one revision. On success
 compare 11-16 over all 5 public families. Report maintenance separately on
 each family (mean no worse than +5%), persistent arrays, dominant MAC counts
 and paired wall times. No official or held-out evaluation.
+
+Screen 1 failed 0/6 on features. Two runs retained rank 9 at maturity.
+Last revision keeps existing receptive fields across rank changes and learns
+them in input coordinates. Attenuate gradients outside the current subspace
+rather than deleting them. Discount stale competition scores. Same criteria.
