@@ -28,3 +28,14 @@ This is an independent engineering check, not Claude's evaluation.
 Two indistinguishable processes can put identical mass before the last
 observation and split the remainder arbitrarily between late and never.
 An eventual probability therefore depends on assumptions about the tail.
+
+## First read and last revision
+
+The pulse trails calendar counts in five of six Brier means. On changing
+laws the 64-tick late false-positive fraction is 0.985. Compare one
+revision only on the same disclosed development worlds. Keep the initial
+criterion. No independent confirmation. Estimate short and long time
+histograms. When recent short-latency receipt frequencies disagree with
+the long estimate beyond sampling uncertainty, put more weight on the
+fast clock. Include a two-timescale calendar comparator. Report regressions
+and discrimination at a fixed false positive budget as a diagnostic.
