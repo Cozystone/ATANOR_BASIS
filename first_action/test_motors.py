@@ -44,7 +44,7 @@ def update(v,f,n,a,net,k,bill):
 
 @njit
 def twin(pay,k,bill,bias,change):
-    v=np.full(5,float(k==1))
+    v=np.full(5,1. if k==1 else 0.)
     f=np.zeros(5)
     n=np.zeros(5)
     latency=-1
@@ -66,8 +66,8 @@ def twin(pay,k,bill,bias,change):
 
 @njit
 def stream(actions,motors,cost,size,hs,ys,signals,k,bill,bias):
-    va=np.full((2,3),float(k==1))
-    vb=np.full((2,3,2,2),float(k==1))
+    va=np.full((2,3),1. if k==1 else 0.)
+    vb=np.full((2,3,2,2),1. if k==1 else 0.)
     na,fa=np.zeros_like(va),np.zeros_like(va)
     nb,fb=np.zeros_like(vb),np.zeros_like(vb)
     totals=np.zeros((2,3))
