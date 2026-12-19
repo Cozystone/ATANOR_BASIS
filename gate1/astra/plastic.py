@@ -5,7 +5,7 @@ from numba import njit
 
 
 @njit(cache=True)
-def _stream(X,Y,heads,learn,contam,reset):
+def _stream(X,Y,heads,learn,contam,reset,compress=False):
     T,n=X.shape
     Q=np.eye(n)
     C=np.zeros((n,n))
@@ -68,6 +68,7 @@ def _stream(X,Y,heads,learn,contam,reset):
                         W[:,i]/=max(1e-9,math.sqrt((W[:,i]**2).sum()))
                 Q=B
                 rank=r
+        c=1.-(rank/n)**4 if compress else 1.
         for j in range(rank):
             z[j]=0.
             for k in range(n):
@@ -76,7 +77,10 @@ def _stream(X,Y,heads,learn,contam,reset):
             u=0.
             for j in range(rank):
                 u+=W[j,i]*z[j]
-            g=gain[i]
+            g=c*gain[i]
+            if g==0.:
+                x[i]=u/math.sqrt(rank)
+                continue
             a=math.tanh(g*u)
             norm=math.sqrt((1.+1.6*g*g)/rank)/g
             x[i]=norm*a
@@ -149,8 +153,8 @@ def _stream(X,Y,heads,learn,contam,reset):
             weights[h]=p
             if logw[h]<logw[worst]:
                 worst=h
-        if learn:
-            eta=.045/(1.+steps/50000.)
+        if learn and c>0.:
+            eta=c*.045/(1.+steps/50000.)
             for i in range(rank):
                 d=eta*min(1.,max(-1.,drive[i]/total))
                 gain[i]=min(5.,max(.03,gain[i]*math.exp(2.*d*dg[i])))
@@ -181,7 +185,7 @@ def _stream(X,Y,heads,learn,contam,reset):
     return out, Q, W, gain
 
 
-def predict(X,Y,mode='net',reset=None):
+def predict(X,Y,mode='net',reset=None,compress=False):
     if reset is None:
         reset=np.zeros(len(Y),dtype=np.bool_)
-    return _stream(X,Y,6,mode!='frozen',0. if mode=='plain' else .003,reset)[0]
+    return _stream(X,Y,6,mode!='frozen',0. if mode=='plain' else .003,reset,compress)[0]

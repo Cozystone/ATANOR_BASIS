@@ -6,6 +6,7 @@ import json, sys, time
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 from plastic import predict
+VARIANT="compressed" if "--compress" in sys.argv else "plastic"
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
 from worlds import World, FAMILIES, first_contacts
@@ -20,7 +21,8 @@ def evaluate(task):
     res={}
     for mode in modes:
         t=time.perf_counter()
-        out=predict(X,Y,'net' if mode=='reset' else mode,pos==0 if mode=='reset' else None)
+        out=predict(X,Y,'net' if mode=='reset' else mode,pos==0 if mode=='reset' else None,
+                    compress=VARIANT=='compressed' and mode!='previous')
         assert np.isfinite(out).all()
         err=(Y-out[:,0])**2
         alarm=out[:,1]>=0.5
@@ -39,13 +41,13 @@ def evaluate(task):
 
 if __name__=='__main__':
     screen=sys.argv[1]=='screen'
-    jobs=[(f,s,500 if screen else 2000,('net',) if screen else
+    jobs=[(f,s,500 if screen else 2000,('net','previous') if screen and VARIANT=='compressed' else ('net',) if screen else
            (('net','frozen','plain','reset') if f=='features' else ('net','reset')))
-          for f in (('features',) if screen else ('features','subspace','sparse','stats','none'))
+          for f in (('features','stats') if screen and VARIANT=='compressed' else ('features',) if screen else ('features','subspace','sparse','stats','none'))
           for s in (range(1,7) if screen else range(11,17))]
-    predict(np.eye(3),np.ones(3))
+    predict(np.eye(3),np.ones(3),compress=VARIANT=="compressed")
     with ProcessPoolExecutor(max_workers=5) as pool:
         for r in pool.map(evaluate,jobs):
-            folder=HERE/'results'/'plastic'/sys.argv[1]
+            folder=HERE/'results'/VARIANT/sys.argv[1]
             folder.mkdir(parents=True,exist_ok=True)
             (folder/f"{r['family']}_{r['seed']}.json").write_text(json.dumps(r,allow_nan=False))
