@@ -37,6 +37,10 @@ def task(a):
         m, curve, tenths = late(e_life, L)
         row["methods"][name] = dict(life=m, reset=late(e_reset, L)[0], curve=[float(curve[p]) for p in SHOWN],
                                     tenths=tenths, all_ticks=float(e_life.mean()))
+        if keep.get("Q") is not None and family == "features":
+            keep["diag"]["found"] = overlap(keep["Q"] @ keep["Q"].T, w.V.T)
+        if "diag" in keep:
+            row["methods"][name]["diag"] = keep["diag"]
         if name == "cross prior":
             spreads["cross prior"] = keep["S"]
     basis = dict(subspace=getattr(w, "U", None), sparse=np.eye(N)[:, w.S] if family == "sparse" else None,

@@ -18,6 +18,7 @@ from worlds import World, FAMILIES, K, first_contacts
 from ideal import regress, run_length, GUESS
 from controls import METHODS, STATE
 from controls2 import SEEDED
+import controls3  # registers the subspace expansion controls
 
 OUT = Path(__file__).with_name("out")
 JUDGED = ("subspace", "sparse", "features", "none")
