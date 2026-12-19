@@ -178,10 +178,10 @@ def _stream(X,Y,heads,learn,contam,reset):
         for i in range(n):
             trace[i]=decay*trace[i]+(1-decay)*y*X[t,i]
         steps+=1
-    return out
+    return out, Q, W, gain
 
 
 def predict(X,Y,mode='net',reset=None):
     if reset is None:
         reset=np.zeros(len(Y),dtype=np.bool_)
-    return _stream(X,Y,6,mode!='frozen',0. if mode=='plain' else .003,reset)
+    return _stream(X,Y,6,mode!='frozen',0. if mode=='plain' else .003,reset)[0]
