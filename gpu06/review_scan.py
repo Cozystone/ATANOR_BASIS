@@ -1,4 +1,5 @@
 """Reconcile the accelerated search log and, if empty, document a negative example."""
+import json, sys
 from scan import *
 
 
