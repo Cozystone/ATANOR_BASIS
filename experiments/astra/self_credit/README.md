@@ -14,3 +14,10 @@ Primary summaries weight tags by birth epoch length. Report all and separately t
 for which the intervening epoch covers the world generator's maximum law duration (evaluator only).
 Fresh-law reference integrates Gaussian coefficients and noise, with 8192 independent input pairs per
 life shared across revisions. Screen diagnostic, not a second set of training lives or a growth trial.
+
+## Second and last diagnostic, separate seeds 86001..86006
+
+Identical probe and auditor. Each delayed epoch is trimmed to complete groups of 24 samples.
+Compare triplet, adjacent-only and an 8-sample all-pairs cut-balanced cross term with mean
+adjacent penalty. Primary: sign agreement for the paired revision vs delayed adjacent.
+Secondary: mean absolute tag errors and balanced sign accuracy. No selection/tuning.
