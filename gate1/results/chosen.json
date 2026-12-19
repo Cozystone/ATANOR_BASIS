@@ -101,5 +101,73 @@
   },
   "score": 2.6613926374538655,
   "tried": 12
+ },
+ "cross prior + noise, 8 lags": {
+  "cfg": 3,
+  "setting": {
+   "thresh": 9,
+   "rho": 0.02,
+   "cross": true,
+   "adapt": true,
+   "lags": 8
+  },
+  "score": 2.378046596167006,
+  "tried": 12
+ },
+ "cross prior, 8 lags": {
+  "cfg": 4,
+  "setting": {
+   "thresh": 9,
+   "rho": 0.1,
+   "cross": true,
+   "lags": 8
+  },
+  "score": 2.325302153557103,
+  "tried": 12
+ },
+ "cross prior + noise, 32 lags": {
+  "cfg": 3,
+  "setting": {
+   "thresh": 9,
+   "rho": 0.02,
+   "cross": true,
+   "adapt": true,
+   "lags": 32
+  },
+  "score": 2.2782232749781772,
+  "tried": 12
+ },
+ "cross prior, 32 lags": {
+  "cfg": 4,
+  "setting": {
+   "thresh": 9,
+   "rho": 0.1,
+   "cross": true,
+   "lags": 32
+  },
+  "score": 2.2779168925631224,
+  "tried": 12
+ },
+ "asymmetric expansion (told 8)": {
+  "cfg": 3,
+  "setting": {
+   "thresh": 9,
+   "rho": 0.1,
+   "lam": 0.1,
+   "k": 8
+  },
+  "score": 3.319216785157093,
+  "tried": 8
+ },
+ "asymmetric expansion (auto)": {
+  "cfg": 3,
+  "setting": {
+   "thresh": 9,
+   "rho": 0.1,
+   "lam": 0.1,
+   "k": 0
+  },
+  "score": 3.3999094062934123,
+  "tried": 8
  }
 }
