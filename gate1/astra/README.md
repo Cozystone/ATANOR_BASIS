@@ -160,3 +160,28 @@ Screen 1 failed 0/6 on features. Two runs retained rank 9 at maturity.
 Last revision keeps existing receptive fields across rank changes and learns
 them in input coordinates. Attenuate gradients outside the current subspace
 rather than deleting them. Discount stale competition scores. Same criteria.
+
+### Local trials closed after two screens
+
+Reproduce local1 at 0366702 and local2 at 5f0ab42 via
+python -B gate1/astra/local_measure.py screen local1 (or local2).
+Use resources.py on the latest branch to read both archives.
+The 500-law comparison uses the same public streams for both readers.
+Features 8.083 reference, 10.342 first (0/6), 10.060 second (3/6).
+No long run or holdout opened. Do not compare to the 2000-law score.
+Second screen stats per tick 0.9064 reference vs 0.8688 local.
+Last-fifth mean active dimensions in failed lives 3,4,6 were 7.00,
+8.37,7.30 vs 8.00 for all three successful lives. Rank changes
+discard readout state. This association does not isolate causality.
+
+Second screen summed prediction/update wall seconds in four workers
+were 1.005 vs 1.240 for features and 1.241 vs 0.482 for stats.
+Timings include allocation and wrapper costs, exclude world generation.
+Persistent array bytes at rank 8 were 15408 vs 15312, at 32 were
+84336 vs 16432. Local maximum 17160 at rank 11. These are array
+counts, not process peaks. Dominant per-tick MAC estimates at rank 8
+were 3392 vs 3260 and at 32 were 18432 vs 1984. See resources.py
+for exclusions. Pair inhibition implements sequential Gram-Schmidt.
+A shared maximum, rank controller and posterior normalization remain.
+This is bounded-width synaptic learning with shared signals, not an
+autonomous rule per synapse. The default compressed reader is unchanged.
