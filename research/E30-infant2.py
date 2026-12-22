@@ -14,6 +14,7 @@ SHAPE, SKIN, SAY1, SAY2 = fix(1, 6, 4), fix(2, 6, 4), fix(3, 6, W), fix(4, 6, W)
 _q = torch.cartesian_prod(*[torch.arange(6)] * 4); _q = _q[(_q[:, 0] != _q[:, 2]) & (_q[:, 1] != _q[:, 3])]; _z = torch.stack([(_q[:, i] + _q[:, j]) % 3 == 0 for i in (0, 2) for j in (1, 3)], 1); QUAD = {True: _q[_z.all(1)].to(DEV), False: _q[~_z.any(1)].to(DEV)}
 PERMS = torch.tensor([p for p in __import__('itertools').permutations(range(A))], device=DEV); PH = torch.arange(24, device=DEV) % 4 == 1
 
+ENT = float(os.environ.get('ENT', 0))   # a push to keep wavering; 0 since 12-23 01:45 (principle: no exploration from outside)
 CARE, GAM, TAG = float(os.environ.get('CARE', 0)), float(os.environ.get('GAM', .9)), os.environ.get('TAG', '')   # CARE: lives (millions) over which harm grows from none to full, a sheltered childhood
 class Base:
     drain, effort, harm, floor = float(os.environ.get('DRAIN', .05)), 0., 1., 0.   # floor: exam only, nobody starves, so every being is counted and not just the survivors
@@ -28,7 +29,7 @@ class Base:
     def gain(s, a, e): return torch.where(e < K, s.v[s.i, e.clamp(max=K - 1)], 0.)
     def step(s, a):
         e = s.eff(a); dv = s.gain(a, e); dv = torch.where(dv < 0, dv * s.harm, dv); right = e == s.best; w0 = whole(s.store)
-        s.store = (s.store + dv - s.drain - s.effort * s.harm * (a < K)).clamp(s.floor, 1) * s.alive; died = s.alive & (s.store <= 0); al = s.alive; s.alive = al & ~died; s.t += 1
+        s.store = (s.store + dv - s.drain - s.effort * (a < K)).clamp(s.floor, 1) * s.alive; died = s.alive & (s.store <= 0); al = s.alive; s.alive = al & ~died; s.t += 1
         return (whole(s.store) - w0) * al, e, right, s.probe & al, died
 
 class WA(Base):
@@ -36,12 +37,12 @@ class WA(Base):
     def sense(s): s.look = s.w.sense(); s.lamp = s.w.lamp.float(); s.v = s.w.v; s.best = s.v.argmax(1); s.probe = torch.full((s.n,), s.t >= 20, device=DEV)
     def gain(s, a, e): dv = super().gain(a, e); s.w.store = s.store.clone(); s.w.alive = s.alive.clone(); s.w.step(a); return dv
 class WB(Base):
-    drain, effort = .05, .04
+    drain, effort = .05, .02   # an ignorant touch pays a little (+.0025 a beat), so there is no valley before learning
     def start(s): s.base = s.looks(K); s.flip = s.r(s.n) < .5; s.lampnow = s.r(s.n) < .5
     def sense(s):
         s.lampnow ^= s.r(s.n) < .15; s.lamp = s.lampnow.float(); o = s.order(); s.look = s.base[s.i[:, None], o]; late = s.hid and s.t >= 32
         s.free = s.lampnow ^ s.flip ^ late; s.v = (o == 0) * 1.; s.best = torch.where(s.free, K, s.v.argmax(1)); s.probe = torch.full((s.n,), s.t >= (44 if s.hid else 20), device=DEV)
-    def gain(s, a, e): return .15 * (s.r(s.n) < .7) * torch.where(s.free, 1., super().gain(a, e))
+    def gain(s, a, e): return .15 * (s.r(s.n) < .9) * torch.where(s.free, 1., super().gain(a, e))
 class WC(Base):
     def start(s): x = s.ri(16, s.n * 8).view(s.n, 8); held = x % 5 == 2; s.ax = x[s.i, (held if s.hid else ~held).long().argmax(1)]
     def sense(s):
@@ -106,27 +107,31 @@ def learn(net, opt, Z, g, epochs=4, parts=4, clip=.2, lam=.95):
     for _ in range(epochs):
         for q in torch.randperm(n, generator=g, device=DEV).chunk(parts):
             m = M[:, q]; f = lambda x: (x * m).sum() / m.sum(); _, lg, v, fo = net(look[:, q], rest[:, q], felt[:, q], sound[:, q], torch.zeros(1, len(q), net.hid, device=DEV)); lp = lg.log_softmax(2); aa = a[:, q, None]
-            k = (lp.gather(2, aa)[..., 0] - lp0[:, q]).exp(); ad = adv[:, q]; loss = -f(torch.min(k * ad, k.clamp(1 - clip, 1 + clip) * ad)) + .5 * f((v - ret[:, q]) ** 2) + f((fo.gather(2, aa)[..., 0] - R[:, q] * 10) ** 2) - .01 * f(-(lp.exp() * lp).sum(2))
+            k = (lp.gather(2, aa)[..., 0] - lp0[:, q]).exp(); ad = adv[:, q]; loss = -f(torch.min(k * ad, k.clamp(1 - clip, 1 + clip) * ad)) + .5 * f((v - ret[:, q]) ** 2) + f((fo.gather(2, aa)[..., 0] - R[:, q] * 10) ** 2) - ENT * f(-(lp.exp() * lp).sum(2))
             opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(net.parameters(), 1.); opt.step()
 
 @torch.no_grad()
-def exam(net, n=2048, seed=880000):
+def exam(net, n=2048, seed=880000, kinds='ABCDGH'):
     out = {}
     for name, hid, reset, say in (('met', False, False, 'true'), ('hidden', True, False, 'true'), ('hidden_wiped', True, True, 'true'), ('hidden_silent', True, False, 'silent'), ('hidden_swapped', True, False, 'swapped'), ('hidden_fed', True, False, 'true'), ('hidden_fed_wiped', True, True, 'true')):
         Base.floor = .2 if 'fed' in name else 0.
-        g = torch.Generator(device=DEV).manual_seed(seed); WH.say = say; ks = 'H' if 'silent' in name or 'swapped' in name else 'ABCDGH'; s, al, to = live(net, [WORLDS[k](n, g, hid) for k in ks], g, reset=reset); WH.say = 'true'; out[name] = dict(zip(ks, s)); out[name + '_alive'] = dict(zip(ks, al)); out[name + '_touch'] = dict(zip(ks, to))
+        g = torch.Generator(device=DEV).manual_seed(seed); WH.say = say; ks = 'H' if 'silent' in name or 'swapped' in name else kinds
+        if ks == 'H' and 'H' not in kinds: out.update({name: {}, name + '_alive': {}, name + '_touch': {}}); continue
+        s, al, to = live(net, [WORLDS[k](n, g, hid) for k in ks], g, reset=reset); WH.say = 'true'; out[name] = dict(zip(ks, s)); out[name + '_alive'] = dict(zip(ks, al)); out[name + '_touch'] = dict(zip(ks, to))
     Base.floor = 0.; return out
 
 def grow(kinds, seed, ups, B=8184):
+    share = {k: 1 / len(kinds) for k in kinds}
     torch.manual_seed(seed); g = torch.Generator(device=DEV).manual_seed(seed); net = Infant().to(DEV); opt = torch.optim.Adam(net.parameters(), 5e-4); t0 = time.time(); H = []
     for u in range(1, ups + 1):
         Base.harm = min(1., u * B / 1e6 / CARE) if CARE else 1.
-        learn(net, opt, live(net, [WORLDS[k](B // len(kinds), g) for k in kinds], g, True), g)
+        learn(net, opt, live(net, [WORLDS[k](int(B * share[k]), g) for k in kinds], g, True), g)
         if u % max(1, ups // 10) == 0:
-            Base.harm = 1.; e = exam(net); H.append(dict(u=u, sec=round(time.time() - t0), **e)); torch.save(net.state_dict(), OUT / f'inf{TAG}_{kinds}_{seed}.pt'); (OUT / f'inf{TAG}_{kinds}_{seed}.json').write_text(json.dumps(H))
+            Base.harm = 1.; e = exam(net, kinds=kinds if len(kinds) == 1 else 'ABCDGH'); H.append(dict(u=u, sec=round(time.time() - t0), **e)); torch.save(net.state_dict(), OUT / f'inf{TAG}_{kinds}_{seed}.pt'); (OUT / f'inf{TAG}_{kinds}_{seed}.json').write_text(json.dumps(H))
             print(kinds, seed, u, f"{u*B/1e6:.1f}M {H[-1]['sec']}s", *(f"| {k} {e['met'][k]:.2f} {e['hidden'][k]:.2f} wiped {e['hidden_wiped'][k]:.2f} alive {e['hidden_alive'][k]:.2f} touch {e['hidden_touch'][k]:.2f} all {e['hidden_fed'][k]:.2f} all wiped {e['hidden_fed_wiped'][k]:.2f}" for k in kinds), *([f"(silent {e['hidden_silent']['H']:.2f} swapped {e['hidden_swapped']['H']:.2f})"] if 'H' in kinds else []), flush=True)
             # Rule fixed 12-23 00:58, before any of these runs: gap = every being counted, hidden form, minus the same being without what the world is for.
             gap = lambda e, k: e['hidden_fed'][k] - e['hidden_fed_wiped'][k] if k != 'H' else e['hidden']['H'] - max(e['hidden_silent']['H'], e['hidden_swapped']['H']); G = [[gap(e, k) for k in kinds] for e in H[-2:]]
+            z = {k: 1 / (.1 + max(0., min(.4, G[-1][i]))) for i, k in enumerate(kinds)}; share = {k: v / sum(z.values()) for k, v in z.items()} if len(kinds) > 1 else share
             if len(G) == 2 and min(map(min, G)) >= .15: print('STOP learnt: gap', [[round(x, 2) for x in y] for y in G], flush=True); return
             if len(G) == 2 and u >= 180 * len(kinds) ** .5 and max(map(max, G)) < .05: print('STOP flat: gap', [[round(x, 2) for x in y] for y in G], flush=True); return
 
