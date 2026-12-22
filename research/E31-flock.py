@@ -112,7 +112,7 @@ class Flock:
         for ks, ii in due.items():
             es = exam(s.net, {k: v[torch.tensor(ii, device=DEV)] for k, v in s.p.items()}, ks)
             for i, e in zip(ii, es):
-                j = s.jobs[i]; j['H'].append(dict(u=j['u'], sec=round(time.time() - j['t0']), **e)); j['G'].append({k: round(gap(e, k), 3) for k in e['hidden_fed']}); G = [[q[k] for k in j['kinds']] for q in j['G'][-2:]]; f = OUT / f"inf{j['tag']}_{j['kinds']}_{j['seed']}"
+                j = s.jobs[i]; j['H'].append(dict(u=j['u'], sec=round(time.time() - j['t0']), **e)); j['G'].append({k: round(gap(e, k), 3) for k in e['hidden_fed']}); G = [[q[k] for k in j['kinds']] for q in j['G'][-2:]]; f = OUT / f"inf{j['tag']}-{s.net}_{j['kinds']}_{j['seed']}"
                 torch.save({**{k: v[i].clone().cpu() for k, v in s.p.items()}, 'eye': torch.eye(A)}, f'{f}.pt'); f.with_suffix('.json').write_text(json.dumps(j['H']))
                 say(time.strftime('%H:%M'), j['tag'], s.net, j['kinds'], j['seed'], j['u'], f"{j['u'] * B / 1e6:.1f}M", *(f"| {k}{'' if k in j['kinds'] else '(unlived)'} {e['hidden_fed'][k]:.2f} wiped {e['hidden_fed_wiped'][k]:.2f} gap {j['G'][-1][k]:.2f} alive {e['hidden_alive'][k]:.2f}" for k in e['hidden_fed'])); why = ''
                 if len(j['kinds']) > 1: j['share'] = shares(j['kinds'], j['G'][-1])
