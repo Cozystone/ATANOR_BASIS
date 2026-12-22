@@ -8,6 +8,7 @@ from torch import nn
 from torch.nn import functional as F
 import infant2 as I
 import rooms2
+PLAIN = I.Infant
 D, K, A, W = I.D, I.K, I.A, I.W; NET, P = os.environ.get('NET', 'plast'), 32
 class Plast(nn.Module):
     def __init__(s, core=176):
