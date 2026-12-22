@@ -134,7 +134,7 @@ def grow(kinds, seed, ups, B=8184):
             gap = lambda e, k: e['hidden_fed'][k] - max(e['hidden_fed_wiped'][k], FLOOR.get(k, 0)) if k != 'H' else e['hidden']['H'] - max(e['hidden_silent']['H'], e['hidden_swapped']['H']); G = [[gap(e, k) for k in kinds] for e in H[-2:]]
             z = {k: 1 / (.1 + max(0., min(.4, G[-1][i]))) for i, k in enumerate(kinds)}; share = {k: v / sum(z.values()) for k, v in z.items()} if len(kinds) > 1 else share
             if len(G) == 2 and min(map(min, G)) >= .15: print('STOP learnt: gap', [[round(x, 2) for x in y] for y in G], flush=True); return
-            if len(G) == 2 and u >= 180 * len(kinds) ** .5 and max(map(max, G)) < .05: print('STOP flat: gap', [[round(x, 2) for x in y] for y in G], flush=True); return
+            if len(G) == 2 and u >= int(os.environ.get('PATIENCE', 180)) * len(kinds) ** .5 and max(map(max, G)) < .05: print('STOP flat: gap', [[round(x, 2) for x in y] for y in G], flush=True); return
 
 @torch.no_grad()
 def refs(n=2048):
