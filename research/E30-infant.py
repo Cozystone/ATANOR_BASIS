@@ -1,0 +1,126 @@
+"""Artificial infant: one being, six kinds of world, only wholeness (E30 section 10; first words added 12-23).
+A rules change in life | B what I cause vs what comes anyway | C worth follows a relation, things keep changing | D my acts are wired differently
+G order of a list from neighbours only | H a voice tells which thing feeds, by look words (compositions held out)
+Each world has a hidden form never met in rearing. probe = beats that count, right = the true best act was taken.
+  python infant.py grow KINDS SEED UPDATES [LIVES]   KINDS e.g. ABCDGH or G        python infant.py refs"""
+import sys, time, json
+import torch
+from torch import nn
+from torch.nn import functional as F
+import nursery as N
+from nursery import DEV, K, D, L, OUT, GAIN, whole, bank
+A, W = K + 1, 8; fix = lambda s, *z: F.normalize(torch.randn(*z, generator=torch.Generator().manual_seed(s)), dim=-1).to(DEV)
+SHAPE, SKIN, SAY1, SAY2 = fix(1, 6, 4), fix(2, 6, 4), fix(3, 6, W), fix(4, 6, W); HELD = ((torch.arange(36) // 6 + torch.arange(36) % 6) % 3 == 0).to(DEV)
+PERMS = torch.tensor([p for p in __import__('itertools').permutations(range(A))], device=DEV); PH = torch.arange(24, device=DEV) % 4 == 1
+
+class Base:
+    drain, effort = .01, 0.
+    def __init__(s, n, g, hid=False):
+        s.n, s.g, s.hid = n, g, hid; s.i = torch.arange(n, device=DEV); s.t = 0; s.store = torch.full((n,), .5, device=DEV); s.alive = torch.ones(n, dtype=torch.bool, device=DEV)
+        s.lamp = torch.zeros(n, device=DEV); s.sound = torch.zeros(n, W, device=DEV); s.start()
+    def r(s, *z): return torch.rand(*z, generator=s.g, device=DEV)
+    def ri(s, k, *z): return torch.randint(0, k, z, generator=s.g, device=DEV)
+    def looks(s, k): return F.normalize(torch.randn(s.n, k, D, generator=s.g, device=DEV), dim=-1)
+    def order(s): return s.r(s.n, K).argsort(1)
+    def eff(s, a): return a
+    def gain(s, a, e): return torch.where(e < K, s.v[s.i, e.clamp(max=K - 1)], 0.)
+    def step(s, a):
+        e = s.eff(a); dv = s.gain(a, e); right = e == s.best; w0 = whole(s.store)
+        s.store = (s.store + dv - s.drain - s.effort * (a < K)).clamp(0, 1) * s.alive; died = s.alive & (s.store <= 0); al = s.alive; s.alive = al & ~died; s.t += 1
+        return (whole(s.store) - w0) * al, e, right, s.probe & al, died
+
+class WA(Base):
+    def start(s): s.w = N.World(bank(s.n, int(s.ri(2**31 - 1, 1)), s.hid), s.i, s.g)
+    def sense(s): s.look = s.w.sense(); s.lamp = s.w.lamp.float(); s.v = s.w.v; s.best = s.v.argmax(1); s.probe = torch.full((s.n,), s.t >= 20, device=DEV)
+    def gain(s, a, e): dv = super().gain(a, e); s.w.store = s.store.clone(); s.w.alive = s.alive.clone(); s.w.step(a); return dv
+class WB(Base):
+    drain, effort = .05, .04
+    def start(s): s.base = s.looks(K); s.flip = s.r(s.n) < .5; s.lampnow = s.r(s.n) < .5
+    def sense(s):
+        s.lampnow ^= s.r(s.n) < .15; s.lamp = s.lampnow.float(); o = s.order(); s.look = s.base[s.i[:, None], o]; late = s.hid and s.t >= 32
+        s.free = s.lampnow ^ s.flip ^ late; s.v = (o == 0) * 1.; s.best = torch.where(s.free, K, s.v.argmax(1)); s.probe = torch.full((s.n,), s.t >= (44 if s.hid else 20), device=DEV)
+    def gain(s, a, e): return .15 * (s.r(s.n) < .7) * torch.where(s.free, 1., super().gain(a, e))
+class WC(Base):
+    def start(s): x = s.ri(16, s.n * 8).view(s.n, 8); held = x % 5 == 2; s.ax = x[s.i, (held if s.hid else ~held).long().argmax(1)]
+    def sense(s):
+        new = s.t % 4 == 0
+        if new: s.look = (s.r(s.n, K, D) * 2 - 1) * .6
+        z = s.look[s.i, :, s.ax // 2] * (1 - 2. * (s.ax % 2))[:, None]; rank = z.argsort(1).argsort(1); s.v = (rank - 1) * GAIN; s.best = rank.argmax(1); s.probe = torch.full((s.n,), new and s.t >= 32, device=DEV)
+class WD(Base):
+    def start(s): s.base = s.looks(K); p = torch.where(PH if s.hid else ~PH)[0]; s.wire = PERMS[p[s.ri(len(p), s.n)]]
+    def sense(s): o = s.order(); s.look = s.base[s.i[:, None], o]; s.v = (1 - o) * GAIN; s.best = s.v.argmax(1); s.probe = torch.full((s.n,), s.t >= 24, device=DEV)
+    def eff(s, a): return s.wire[s.i, a]
+class WG(Base):
+    def start(s): s.m = 6 if s.hid else 5; s.base = s.looks(s.m); s.seen = torch.zeros(s.n, s.m, s.m, dtype=torch.bool, device=DEV)
+    def sense(s):
+        m = s.m; far = s.t >= 44
+        lo = s.ri(m - 1, s.n); hi = lo + 1
+        if far: p = s.r(s.n, m).argsort(1)[:, :2]; lo, hi = p.amin(1), p.amax(1)
+        o = s.order(); look = torch.stack([s.base[s.i, lo], s.base[s.i, hi], torch.zeros(s.n, D, device=DEV)], 1); s.look = look[s.i[:, None], o]
+        s.v = torch.tensor([GAIN, -GAIN, 0.], device=DEV)[o]; s.best = s.v.argmax(1); s.probe = (hi - lo > 1) & (lo > 0) & (hi < m - 1) & ~s.seen[s.i, lo, hi]; s.seen[s.i, lo, hi] = True
+class WH(Base):
+    say = 'true'
+    def start(s): pass
+    def sense(s):
+        s.sound = torch.zeros(s.n, W, device=DEV); new = s.t % 8 == 0
+        if new:
+            ok = HELD if s.hid else ~HELD; q = s.r(s.n, 36).masked_fill(~ok, 9.).argmin(1); a, b = q // 6, q % 6; x = (a + 1 + s.ri(5, s.n)) % 6; y = (b + 1 + s.ri(5, s.n)) % 6
+            sh = torch.stack([a, a, x], 1); sk = torch.stack([b, y, b], 1); s.o = s.order(); s.kind = torch.cat([SHAPE[sh], SKIN[sk]], 2)[s.i[:, None], s.o] * .7   # rivals share one word each
+            t = torch.roll(q, 1) if s.say == 'swapped' else q; s.sound = (SAY1[t // 6] + SAY2[t % 6]) * (s.say != 'silent'); s.v = torch.where(s.o == 0, GAIN, -GAIN / 2); s.best = s.v.argmax(1)
+        s.look = s.kind; s.probe = torch.full((s.n,), new, device=DEV)
+WORLDS = dict(A=WA, B=WB, C=WC, D=WD, G=WG, H=WH)
+
+class Infant(nn.Module):
+    def __init__(s, hid=192):
+        super().__init__(); s.hid = hid; s.cell = nn.GRUCell(K * D + W + 2 + D + 2 * A + 1, hid); s.act = nn.Sequential(nn.Linear(hid, 128), nn.Tanh(), nn.Linear(128, 2 * A)); s.val = nn.Linear(hid, 1)
+        s.thing = nn.Sequential(nn.Linear(D + K + hid + W, 128), nn.Tanh(), nn.Linear(128, 2)); s.register_buffer('eye', torch.eye(A))
+    def forward(s, look, rest, felt, sound, h):
+        n = len(look); h = s.cell(torch.cat([look.flatten(1), sound, rest, felt], 1), h); ex = lambda x: x[:, None].expand(n, K, x.shape[1])
+        z = s.thing(torch.cat([look, s.eye[:K, :K].expand(n, K, K), ex(h), ex(sound)], 2)); o = s.act(h).view(n, A, 2) + F.pad(z, (0, 0, 0, 1)); return h, o[..., 0], s.val(h)[:, 0], o[..., 1]
+
+def life(net, ws, g, learn=False, reset=False):
+    n = sum(w.n for w in ws); cut = [w.n for w in ws]; i = torch.arange(n, device=DEV); h = torch.zeros(n, net.hid, device=DEV); felt = torch.zeros(n, D + 2 * A + 1, device=DEV); Z = [[] for _ in range(8)]
+    for _ in range(L):
+        for w in ws: w.sense()
+        c = lambda k: torch.cat([getattr(w, k) for w in ws]); look = c('look'); h = h * 0 if reset else h
+        h, lg, v, q = net(look, torch.stack([c('store'), c('lamp')], 1), felt, c('sound'), h); lp = lg.log_softmax(1); al = c('alive').float()
+        a = torch.multinomial(lp.detach().exp(), 1, generator=g)[:, 0] if learn else lg.argmax(1)
+        r, e, ok, pr, _ = map(torch.cat, zip(*[w.step(x) for w, x in zip(ws, a.split(cut))]))
+        for z, x in zip(Z, (lp[i, a], v, r, -(lp.exp() * lp).sum(1), q[i, a], al, ok.float(), pr.float())): z.append(x)
+        felt = torch.cat([F.pad(look, (0, 0, 0, 1))[i, e], net.eye[e], net.eye[a], r[:, None] * 10], 1) * al[:, None]
+    lp, V, R, E, Q, M, OK, P = map(torch.stack, Z)
+    if not learn: return [round(float((o * p).sum() / p.sum().clamp(min=1)), 3) for o, p in zip(OK.split(cut, 1), P.split(cut, 1))], [round(float(m[-1].mean()), 2) for m in M.split(cut, 1)]
+    ret = torch.zeros(n, device=DEV); rets = []
+    for t in reversed(range(L)): ret = R[t] * 10 + .9 * ret; rets.append(ret)
+    rets = torch.stack(rets[::-1]); m = lambda x: (x * M).sum() / M.sum(); return m(-lp * (rets - V).detach()) + .5 * m((V - rets) ** 2) + m((Q - R * 10) ** 2) - .01 * m(E)
+
+@torch.no_grad()
+def exam(net, n=2048, seed=880000):
+    out = {}
+    for name, hid, reset, say in (('met', False, False, 'true'), ('hidden', True, False, 'true'), ('hidden_wiped', True, True, 'true'), ('hidden_silent', True, False, 'silent'), ('hidden_swapped', True, False, 'swapped')):
+        g = torch.Generator(device=DEV).manual_seed(seed); WH.say = say; ks = 'H' if 'silent' in name or 'swapped' in name else 'ABCDGH'; s, al = life(net, [WORLDS[k](n, g, hid) for k in ks], g, reset=reset); WH.say = 'true'; out[name] = dict(zip(ks, s)); out[name + '_alive'] = dict(zip(ks, al))
+    return out
+
+def grow(kinds, seed, ups, B=4096):
+    torch.manual_seed(seed); g = torch.Generator(device=DEV).manual_seed(seed); net = Infant().to(DEV); opt = torch.optim.Adam(net.parameters(), 1e-3); t0 = time.time(); H = []
+    for u in range(1, ups + 1):
+        loss = life(net, [WORLDS[k](B // len(kinds), g) for k in kinds], g, True); opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(net.parameters(), 1.); opt.step()
+        if u % max(1, ups // 10) == 0:
+            e = exam(net); H.append(dict(u=u, sec=round(time.time() - t0), **e)); torch.save(net.state_dict(), OUT / f'inf_{kinds}_{seed}.pt'); (OUT / f'inf_{kinds}_{seed}.json').write_text(json.dumps(H))
+            print(kinds, seed, u, f"{u*B/1e6:.1f}M lives {H[-1]['sec']}s", 'met', e['met'], 'hidden', e['hidden'], 'wiped', e['hidden_wiped'], 'silent', e['hidden_silent'], 'swapped', e['hidden_swapped'], flush=True)
+
+@torch.no_grad()
+def refs(n=2048):
+    """who: always the true best act; a random act. Checks that every world can be lived and what chance gives."""
+    for hid in (False, True):
+        for who in ('answer', 'random'):
+            for k in WORLDS:
+                g = torch.Generator(device=DEV).manual_seed(5); w = WORLDS[k](n, g, hid); hit = tot = 0.; W0 = 0.
+                for _ in range(L):
+                    w.sense(); a = w.best if who == 'answer' else w.ri(A, n)
+                    if who == 'answer' and k == 'D': a = (w.wire == w.best[:, None]).long().argmax(1)
+                    r, e, ok, p, _ = w.step(a); hit += float((ok & p).sum()); tot += float(p.sum()); W0 += float(whole(w.store).mean()) / L
+                print('hidden' if hid else 'met', who, k, f"right {hit/max(tot,1):.3f} probes/life {tot/n:.2f} alive {float(w.alive.float().mean()):.2f} wholeness {W0:.2f}", flush=True)
+
+if __name__ == '__main__':
+    refs() if sys.argv[1] == 'refs' else grow(sys.argv[2], *[int(x) for x in sys.argv[3:]])
