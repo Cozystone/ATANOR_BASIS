@@ -9,7 +9,7 @@ B, LR, ENT = int(os.environ.get('LIVES', 8184)), float(os.environ.get('LR', 5e-4
 __import__('warnings').filterwarnings('ignore')
 def make(net, seed):
     torch.manual_seed(seed)
-    return (X.PLAIN if net == 'gru' else X.Hebb)()
+    return X.PLAIN() if net == 'gru' else X.Hebb() if net == 'hebb' else X.Hebb(256, 40, 24)
 @torch.jit.script
 def gru(x, w, b, h, d):
     out = []
@@ -24,7 +24,7 @@ def fwd(net, p, look, rest, felt, sound, h, d):
     xw = (torch.bmm(x.flatten(1, 2), p['cell.weight_ih_l0'].transpose(1, 2)) + p['cell.bias_ih_l0'][:, None]).view(M, T, n, 3 * H).transpose(0, 1); y = gru(xw, p['cell.weight_hh_l0'].transpose(1, 2), p['cell.bias_hh_l0'][:, None], h[..., :H], d.transpose(0, 1)[..., None]).transpose(0, 1)
     c = y[:, -1]
     z = lin(p, 'see', look) + p['where'][:, None, None] + lin(p, 'ctx', torch.cat([y, sound], 3))[:, :, :, None]
-    if net == 'hebb':
+    if net != 'gru':
         P, Q = p['look.weight'].shape[1], p['post.weight'].shape[1]; pre = torch.tanh(lin(p, 'pre', torch.cat([y, x], 3))) / P ** .5; g, keep = lin(p, 'gate', y).sigmoid().unbind(3); post = torch.tanh(lin(p, 'post', y)) * g[..., None] * 2 * d[..., None]; keep = keep.clamp(min=1e-6) ** d; key = lin(p, 'look', look)
         if T == 1: S = h[..., H:].view(M * n, Q, P) * keep[:, 0].reshape(M * n, 1, 1) + post[:, 0].reshape(M * n, Q, 1) * pre[:, 0].reshape(M * n, 1, P); q = (key[:, 0].reshape(M * n, K, P) @ S.transpose(1, 2)).view(M, 1, n, K, Q); c = torch.cat([c, S.view(M, n, Q * P)], 2)
         else:
@@ -34,7 +34,7 @@ def fwd(net, p, look, rest, felt, sound, h, d):
     z = lin(p, 'thing.1', torch.tanh(z)); o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', y))).view(M, T, n, A, 2) + F.pad(z, (0, 0, 0, 1)); return c, o[..., 0], lin(p, 'val', y)[..., 0], o[..., 1]
 PACES = dict(uneven=(None, 80), one=(1., 64), two=(.5, 128), four=(.25, 256))
 QUEUE = os.environ.get('QUEUE', 'flock.txt')
-HID = dict(gru=192, hebb=176 + 24 * 12); EYE = torch.eye(A, device=DEV)
+HID = dict(gru=192, hebb=176 + 24 * 12, big=256 + 40 * 24); EYE = torch.eye(A, device=DEV)
 @torch.no_grad()
 def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False, rate=None, L=80):
     """plan: for every infant a dict kind -> lives (every infant the same total). Returns the lives' record, M x T x n."""
@@ -96,17 +96,17 @@ def shares(kinds, G):
 class Flock:
     def __init__(s, net): s.net, s.jobs, s.p, s.opt = net, [], None, None
     def add(s, js):
-        sd = [make(s.net, j['seed']).state_dict() for j in js]; new = {k: torch.stack([q[k] for q in sd]).to(DEV) for k in sd[0] if k != 'eye'}; o = Adam(new)
+        sd = [torch.load(f"out/{j['frm'].split(':')[0]}.pt", weights_only=True) if j['frm'] else make(s.net, j['seed']).state_dict() for j in js]; new = {k: torch.stack([q[k] for q in sd]).to(DEV) for k in sd[0] if k != 'eye'}; o = Adam(new)
         if s.p is None or not s.jobs: s.p, s.opt = new, o
         else:
             s.p = {k: torch.cat([s.p[k], new[k]]) for k in new}; s.opt.t = torch.cat([s.opt.t, o.t])
             for q in 'mv': setattr(s.opt, q, {k: torch.cat([getattr(s.opt, q)[k], getattr(o, q)[k]]) for k in new})
-        for j in js: j.update(u=0, H=[], share=shares(j['kinds'], {}), t0=time.time(), G=[]); s.jobs.append(j)
+        for j in js: j.update(u=int(j['frm'].split(':')[1]) if j['frm'] else 0, H=[], share=shares(j['kinds'], {}), t0=time.time(), G=[]); s.jobs.append(j)
     def keep(s, idx):
         t = torch.tensor(idx, device=DEV, dtype=torch.long); s.jobs = [s.jobs[i] for i in idx]; s.p = {k: v[t] for k, v in s.p.items()}; s.opt.t = s.opt.t[t]; s.opt.m = {k: v[t] for k, v in s.opt.m.items()}; s.opt.v = {k: v[t] for k, v in s.opt.v.items()}
     def turn(s, g):
         for j in s.jobs: j['u'] += 1
-        harm = torch.tensor([min(1., j['u'] * B / 1e6 / CARE) if CARE else 1. for j in s.jobs], device=DEV); learn(s.net, s.p, s.opt, live(s.net, s.p, [j['share'] for j in s.jobs], g, harm=harm, act=True), g)
+        harm = torch.tensor([min(1., j['u'] * B / 1e6 / j['care']) if j['care'] else 1. for j in s.jobs], device=DEV); learn(s.net, s.p, s.opt, live(s.net, s.p, [j['share'] for j in s.jobs], g, harm=harm, act=True), g)
         done = set(); due = {}
         for i, j in enumerate(s.jobs):
             if j['u'] % j['every'] == 0 or j['u'] == j['ups']: due.setdefault(j['kinds'] if len(j['kinds']) == 1 else os.environ.get('EXAM', 'ADFGHMPRS'), []).append(i)
@@ -131,7 +131,7 @@ def take(room):
     a, b = q[:room], q[room:]
     if a: open(QUEUE, 'w', newline='\n').write('\n'.join(b) + ('\n' if b else ''))
     out = []
-    for x in a: t = x.split(); out.append(dict(tag=t[0], net=t[1], seed=int(t[2]), ups=int(t[3]), kinds=t[4], pat=int(t[5]) if len(t) > 5 else 180, every=60 if len(t[4]) == 1 else 150))
+    for x in a: t = x.split(); out.append(dict(tag=t[0], net=t[1], seed=int(t[2]), ups=int(t[3]), kinds=t[4], pat=int(t[5]) if len(t) > 5 else 180, every=60 if len(t[4]) == 1 else 150, care=float(t[6]) if len(t) > 6 else CARE, frm=t[7] if len(t) > 7 else ''))
     return out
 if __name__ == '__main__':
     slots = int(sys.argv[1]); g = torch.Generator(device=DEV).manual_seed(int(time.time())); fl = {}; idle = 0
