@@ -11,11 +11,12 @@ import nursery as N
 from nursery import DEV, K, D, L, OUT, GAIN, whole, bank
 A, W = K + 1, 8; fix = lambda s, *z: F.normalize(torch.randn(*z, generator=torch.Generator().manual_seed(s)), dim=-1).to(DEV)
 SHAPE, SKIN, SAY1, SAY2 = fix(1, 6, 4), fix(2, 6, 4), fix(3, 6, W), fix(4, 6, W); HELD = ((torch.arange(36) // 6 + torch.arange(36) % 6) % 3 == 0).to(DEV)
+_q = torch.cartesian_prod(*[torch.arange(6)] * 4); _q = _q[(_q[:, 0] != _q[:, 2]) & (_q[:, 1] != _q[:, 3])]; _z = torch.stack([(_q[:, i] + _q[:, j]) % 3 == 0 for i in (0, 2) for j in (1, 3)], 1); QUAD = {True: _q[_z.all(1)].to(DEV), False: _q[~_z.any(1)].to(DEV)}
 PERMS = torch.tensor([p for p in __import__('itertools').permutations(range(A))], device=DEV); PH = torch.arange(24, device=DEV) % 4 == 1
 
 CARE, GAM, TAG = float(os.environ.get('CARE', 0)), float(os.environ.get('GAM', .9)), os.environ.get('TAG', '')   # CARE: lives (millions) over which harm grows from none to full, a sheltered childhood
 class Base:
-    drain, effort, harm = float(os.environ.get('DRAIN', .05)), 0., 1.
+    drain, effort, harm, floor = float(os.environ.get('DRAIN', .05)), 0., 1., 0.   # floor: exam only, nobody starves, so every being is counted and not just the survivors
     def __init__(s, n, g, hid=False):
         s.n, s.g, s.hid = n, g, hid; s.i = torch.arange(n, device=DEV); s.t = 0; s.store = torch.full((n,), .5, device=DEV); s.alive = torch.ones(n, dtype=torch.bool, device=DEV)
         s.lamp = torch.zeros(n, device=DEV); s.sound = torch.zeros(n, W, device=DEV); s.start()
@@ -27,7 +28,7 @@ class Base:
     def gain(s, a, e): return torch.where(e < K, s.v[s.i, e.clamp(max=K - 1)], 0.)
     def step(s, a):
         e = s.eff(a); dv = s.gain(a, e); dv = torch.where(dv < 0, dv * s.harm, dv); right = e == s.best; w0 = whole(s.store)
-        s.store = (s.store + dv - s.drain - s.effort * s.harm * (a < K)).clamp(0, 1) * s.alive; died = s.alive & (s.store <= 0); al = s.alive; s.alive = al & ~died; s.t += 1
+        s.store = (s.store + dv - s.drain - s.effort * s.harm * (a < K)).clamp(s.floor, 1) * s.alive; died = s.alive & (s.store <= 0); al = s.alive; s.alive = al & ~died; s.t += 1
         return (whole(s.store) - w0) * al, e, right, s.probe & al, died
 
 class WA(Base):
@@ -52,21 +53,22 @@ class WD(Base):
     def sense(s): o = s.order(); s.look = s.base[s.i[:, None], o]; s.v = (1 - o) * GAIN; s.best = s.v.argmax(1); s.probe = torch.full((s.n,), s.t >= 24, device=DEV)
     def eff(s, a): return s.wire[s.i, a]
 class WG(Base):
-    def start(s): s.m = 6 if s.hid else 5; s.base = s.looks(s.m); s.seen = torch.zeros(s.n, s.m, s.m, dtype=torch.bool, device=DEV)
+    def start(s): s.m = 6 if s.hid else 5; s.base = s.looks(s.m); s.told = torch.zeros(s.n, s.m, dtype=torch.bool, device=DEV)
     def sense(s):
         m = s.m; far = s.t >= 44
         lo = s.ri(m - 1, s.n); hi = lo + 1
         if far: p = s.r(s.n, m).argsort(1)[:, :2]; lo, hi = p.amin(1), p.amax(1)
         o = s.order(); look = torch.stack([s.base[s.i, lo], s.base[s.i, hi], torch.zeros(s.n, D, device=DEV)], 1); s.look = look[s.i[:, None], o]
-        s.v = torch.tensor([GAIN, -GAIN, 0.], device=DEV)[o]; s.best = s.v.argmax(1); s.probe = (hi - lo > 1) & (lo > 0) & (hi < m - 1) & ~s.seen[s.i, lo, hi]; s.seen[s.i, lo, hi] = True
+        s.v = torch.tensor([GAIN, -GAIN, 0.], device=DEV)[o]; s.best = s.v.argmax(1); s.probe = (hi - lo > 1) & (lo > 0) & (hi < m - 1) & ~s.told[s.i, lo] & ~s.told[s.i, hi]   # only before either was met in a far pair: nothing but the neighbours to go by
+        if far: s.told[s.i, lo] = s.told[s.i, hi] = True
 class WH(Base):
     say = 'true'
     def start(s): pass
     def sense(s):
         s.sound = torch.zeros(s.n, W, device=DEV); new = s.t % 8 == 0
         if new:
-            ok = HELD if s.hid else ~HELD; q = s.r(s.n, 36).masked_fill(~ok, 9.).argmin(1); a, b = q // 6, q % 6; x = (a + 1 + s.ri(5, s.n)) % 6; y = (b + 1 + s.ri(5, s.n)) % 6
-            sh = torch.stack([a, a, x], 1); sk = torch.stack([b, y, b], 1); s.o = s.order(); s.kind = torch.cat([SHAPE[sh], SKIN[sk]], 2)[s.i[:, None], s.o] * .7   # rivals share one word each
+            f = QUAD[s.hid]; a, b, x, y = f[s.ri(len(f), s.n)].T; q = a * 6 + b; out = s.ri(3, s.n) + 1   # a 2 x 2 family of looks, all four told in rearing (or all four held out); the food and two of its three kin are shown: looks alone say nothing
+            sh = torch.stack([a, a, x, x], 1); sk = torch.stack([b, y, b, y], 1); keep = torch.tensor([[0, 2, 3], [0, 1, 3], [0, 1, 2]], device=DEV)[out - 1]; s.o = s.order(); at = keep.gather(1, s.o); s.kind = torch.cat([SHAPE[sh.gather(1, at)], SKIN[sk.gather(1, at)]], 2) * .7; s.names = torch.stack([sh.gather(1, at), sk.gather(1, at)], 2)
             t = torch.roll(q, 1) if s.say == 'swapped' else q; s.sound = (SAY1[t // 6] + SAY2[t % 6]) * (s.say != 'silent'); s.v = torch.where(s.o == 0, GAIN, -GAIN / 2); s.best = s.v.argmax(1)
         s.look = s.kind; s.probe = torch.full((s.n,), new, device=DEV)
 WORLDS = dict(A=WA, B=WB, C=WC, D=WD, G=WG, H=WH)
@@ -110,9 +112,10 @@ def learn(net, opt, Z, g, epochs=4, parts=4, clip=.2, lam=.95):
 @torch.no_grad()
 def exam(net, n=2048, seed=880000):
     out = {}
-    for name, hid, reset, say in (('met', False, False, 'true'), ('hidden', True, False, 'true'), ('hidden_wiped', True, True, 'true'), ('hidden_silent', True, False, 'silent'), ('hidden_swapped', True, False, 'swapped')):
+    for name, hid, reset, say in (('met', False, False, 'true'), ('hidden', True, False, 'true'), ('hidden_wiped', True, True, 'true'), ('hidden_silent', True, False, 'silent'), ('hidden_swapped', True, False, 'swapped'), ('hidden_fed', True, False, 'true'), ('hidden_fed_wiped', True, True, 'true')):
+        Base.floor = .2 if 'fed' in name else 0.
         g = torch.Generator(device=DEV).manual_seed(seed); WH.say = say; ks = 'H' if 'silent' in name or 'swapped' in name else 'ABCDGH'; s, al, to = live(net, [WORLDS[k](n, g, hid) for k in ks], g, reset=reset); WH.say = 'true'; out[name] = dict(zip(ks, s)); out[name + '_alive'] = dict(zip(ks, al)); out[name + '_touch'] = dict(zip(ks, to))
-    return out
+    Base.floor = 0.; return out
 
 def grow(kinds, seed, ups, B=8184):
     torch.manual_seed(seed); g = torch.Generator(device=DEV).manual_seed(seed); net = Infant().to(DEV); opt = torch.optim.Adam(net.parameters(), 5e-4); t0 = time.time(); H = []
@@ -121,7 +124,7 @@ def grow(kinds, seed, ups, B=8184):
         learn(net, opt, live(net, [WORLDS[k](B // len(kinds), g) for k in kinds], g, True), g)
         if u % max(1, ups // 10) == 0:
             Base.harm = 1.; e = exam(net); H.append(dict(u=u, sec=round(time.time() - t0), **e)); torch.save(net.state_dict(), OUT / f'inf{TAG}_{kinds}_{seed}.pt'); (OUT / f'inf{TAG}_{kinds}_{seed}.json').write_text(json.dumps(H))
-            print(kinds, seed, u, f"{u*B/1e6:.1f}M {H[-1]['sec']}s", *(f"| {k} {e['met'][k]:.2f} {e['hidden'][k]:.2f} wiped {e['hidden_wiped'][k]:.2f} alive {e['hidden_alive'][k]:.2f} touch {e['hidden_touch'][k]:.2f}" for k in kinds), *([f"(silent {e['hidden_silent']['H']:.2f} swapped {e['hidden_swapped']['H']:.2f})"] if 'H' in kinds else []), flush=True)
+            print(kinds, seed, u, f"{u*B/1e6:.1f}M {H[-1]['sec']}s", *(f"| {k} {e['met'][k]:.2f} {e['hidden'][k]:.2f} wiped {e['hidden_wiped'][k]:.2f} alive {e['hidden_alive'][k]:.2f} touch {e['hidden_touch'][k]:.2f} all {e['hidden_fed'][k]:.2f} all wiped {e['hidden_fed_wiped'][k]:.2f}" for k in kinds), *([f"(silent {e['hidden_silent']['H']:.2f} swapped {e['hidden_swapped']['H']:.2f})"] if 'H' in kinds else []), flush=True)
 
 @torch.no_grad()
 def refs(n=2048):

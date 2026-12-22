@@ -156,3 +156,9 @@ H: 남의 목소리가 어느 물건이 먹이인지 생김새 낱말 둘로 말
 **세계에 더할 시험 후보 [기억에서 온 것, 원문 확인 필요]**: 신호와 결과 사이에 빈 틈이 있는 배움, 배운 것을 발판으로 한 둘째 배움, 섞인 자극을 부분과 다르게 배움, 필요가 바뀌면 값도 바뀜. 넷 다 바깥에서 잴 수 있다. 넘어도 의식이라고 적지 않는다.
 
 **유아 세계의 결함과 고침**: 처음의 여섯 세계는 몸이 덜 배고파(한 끼가 15박자) 풀지 않고 쉬어도 살았다. C와 H는 생존 1.00인데 첫 선택은 우연 이하였다. 배고픔을 다섯 배로, 돌봄을 400만 삶까지로 고쳤다. 배우는 법도 삶 하나를 여러 번 되새기는 방식(PPO)으로 바꿨다(`E30-infant2.py`). 합격선은 그대로다.
+
+## 14. A shortcut in my own first-words world, closed (12-23, 00:55)
+- Seen: in H the score with the voice off rose with rearing (.40 -> .56, chance .33). Cause: the food always shared one look word with each rival, so "the one in the middle" could be found by looking. My first repair still leaked (which of the two words was shared), and held-out looks appeared as rivals only. Both closed: a 2 x 2 family, the food at any corner.
+- Check with the world's own code (E30-shortcut.py): best guess from looks alone .335 met and hidden; G from wins minus losses alone .50. G's probes now count only before either thing was met in a far pair.
+- Same infant (reared 2.5M lives in the leaky world), measured in the clean world, 1,024 lives, one seed: H hidden .62, silent .33, swapped .33. D hidden .52, wiped .32; with nobody starving, so that every being counts, .47 against .25.
+- Not yet: H's dictionary is learned over rearing; learning a NEW word within a life is not tested. The mixed infant shows little so far (1.2M lives). H and the mixed rearing start again in the clean worlds; C, G, A, B, D go on. The bars are unchanged; the "everyone counted" exam is an added, stricter reading.
