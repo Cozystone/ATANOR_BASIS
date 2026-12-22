@@ -162,3 +162,9 @@ H: 남의 목소리가 어느 물건이 먹이인지 생김새 낱말 둘로 말
 - Check with the world's own code (E30-shortcut.py): best guess from looks alone .335 met and hidden; G from wins minus losses alone .50. G's probes now count only before either thing was met in a far pair.
 - Same infant (reared 2.5M lives in the leaky world), measured in the clean world, 1,024 lives, one seed: H hidden .62, silent .33, swapped .33. D hidden .52, wiped .32; with nobody starving, so that every being counts, .47 against .25.
 - Not yet: H's dictionary is learned over rearing; learning a NEW word within a life is not tested. The mixed infant shows little so far (1.2M lives). H and the mixed rearing start again in the clean worlds; C, G, A, B, D go on. The bars are unchanged; the "everyone counted" exam is an added, stricter reading.
+
+## 15. Short looks first (12-23, 01:00; fixed before the runs)
+- The three-hour mixed rearing was stopped after a few minutes: it was started before knowing that each room can be learnt at all. Order now: each room alone, briefly; the mixed rearing only after that.
+- Gap = share right in the hidden form with nobody starving, minus the same being with memory wiped (H: with the voice, minus the better of silent and swapped). Learnt = gap >= .15 in two exams running. Flat = gap < .05 in two exams running after 1.5M lives (mixed: 3.6M). Both stop the run. Flat is a place to diagnose, not proof that it is impossible: harm is still growing to full strength until 4M lives.
+- Rearing stopped this way is a look, not a pass; passes still need three seeds and the bars of section 13.
+- D (wired hands), seed 1: gap .22 at 2.5M and .24 at 2.9M lives -> learnt by this rule.

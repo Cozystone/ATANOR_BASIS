@@ -125,6 +125,10 @@ def grow(kinds, seed, ups, B=8184):
         if u % max(1, ups // 10) == 0:
             Base.harm = 1.; e = exam(net); H.append(dict(u=u, sec=round(time.time() - t0), **e)); torch.save(net.state_dict(), OUT / f'inf{TAG}_{kinds}_{seed}.pt'); (OUT / f'inf{TAG}_{kinds}_{seed}.json').write_text(json.dumps(H))
             print(kinds, seed, u, f"{u*B/1e6:.1f}M {H[-1]['sec']}s", *(f"| {k} {e['met'][k]:.2f} {e['hidden'][k]:.2f} wiped {e['hidden_wiped'][k]:.2f} alive {e['hidden_alive'][k]:.2f} touch {e['hidden_touch'][k]:.2f} all {e['hidden_fed'][k]:.2f} all wiped {e['hidden_fed_wiped'][k]:.2f}" for k in kinds), *([f"(silent {e['hidden_silent']['H']:.2f} swapped {e['hidden_swapped']['H']:.2f})"] if 'H' in kinds else []), flush=True)
+            # Rule fixed 12-23 00:58, before any of these runs: gap = every being counted, hidden form, minus the same being without what the world is for.
+            gap = lambda e, k: e['hidden_fed'][k] - e['hidden_fed_wiped'][k] if k != 'H' else e['hidden']['H'] - max(e['hidden_silent']['H'], e['hidden_swapped']['H']); G = [[gap(e, k) for k in kinds] for e in H[-2:]]
+            if len(G) == 2 and min(map(min, G)) >= .15: print('STOP learnt: gap', [[round(x, 2) for x in y] for y in G], flush=True); return
+            if len(G) == 2 and u >= 180 * len(kinds) ** .5 and max(map(max, G)) < .05: print('STOP flat: gap', [[round(x, 2) for x in y] for y in G], flush=True); return
 
 @torch.no_grad()
 def refs(n=2048):
