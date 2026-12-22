@@ -9,7 +9,7 @@ B, LR, ENT = int(os.environ.get('LIVES', 8184)), float(os.environ.get('LR', 5e-4
 __import__('warnings').filterwarnings('ignore')
 def make(net, seed):
     torch.manual_seed(seed)
-    return (X.PLAIN if net == 'gru' else X.Hebb)()
+    return X.PLAIN() if net == 'gru' else X.Hebb() if net == 'hebb' else X.Hebb(256, 40, 24)
 @torch.jit.script
 def gru(x, w, b, h):
     out = []
@@ -25,7 +25,7 @@ def fwd(net, p, look, rest, felt, sound, h):
     else: y = torch.stack([torch.gru(x[m], h[m:m + 1, :, :H].contiguous(), [p[f'cell.{q}_l0'][m] for q in ('weight_ih', 'weight_hh', 'bias_ih', 'bias_hh')], True, 1, 0., torch.is_grad_enabled(), False, False)[0] for m in range(M)])
     c = y[:, -1]
     z = lin(p, 'see', look) + p['where'][:, None, None] + lin(p, 'ctx', torch.cat([y, sound], 3))[:, :, :, None]
-    if net == 'hebb':
+    if net != 'gru':
         P, Q = p['look.weight'].shape[1], p['post.weight'].shape[1]; pre = torch.tanh(lin(p, 'pre', torch.cat([y, x], 3))) / P ** .5; g, keep = lin(p, 'gate', y).sigmoid().unbind(3); post = torch.tanh(lin(p, 'post', y)) * g[..., None] * 2; key = lin(p, 'look', look)
         if T == 1: S = h[..., H:].view(M * n, Q, P) * keep[:, 0].reshape(M * n, 1, 1) + post[:, 0].reshape(M * n, Q, 1) * pre[:, 0].reshape(M * n, 1, P); q = (key[:, 0].reshape(M * n, K, P) @ S.transpose(1, 2)).view(M, 1, n, K, Q); c = torch.cat([c, S.view(M, n, Q * P)], 2)
         else:
@@ -34,7 +34,7 @@ def fwd(net, p, look, rest, felt, sound, h):
         z = z + lin(p, 'read', q)
     z = lin(p, 'thing.1', torch.tanh(z)); o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', y))).view(M, T, n, A, 2) + F.pad(z, (0, 0, 0, 1)); return c, o[..., 0], lin(p, 'val', y)[..., 0], o[..., 1]
 QUEUE = os.environ.get('QUEUE', 'flock.txt')
-HID = dict(gru=192, hebb=176 + 24 * 12); EYE = torch.eye(A, device=DEV)
+HID = dict(gru=192, hebb=176 + 24 * 12, big=256 + 40 * 24); EYE = torch.eye(A, device=DEV)
 @torch.no_grad()
 def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False):
     """plan: for every infant a dict kind -> lives (every infant the same total). Returns the lives' record, M x T x n."""
