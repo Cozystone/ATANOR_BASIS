@@ -108,7 +108,7 @@ class Flock:
         harm = torch.tensor([min(1., j['u'] * B / 1e6 / CARE) if CARE else 1. for j in s.jobs], device=DEV); learn(s.net, s.p, s.opt, live(s.net, s.p, [j['share'] for j in s.jobs], g, harm=harm, act=True), g)
         done = set(); due = {}
         for i, j in enumerate(s.jobs):
-            if j['u'] % j['every'] == 0 or j['u'] == j['ups']: due.setdefault(j['kinds'] if len(j['kinds']) == 1 else 'ADFGHMPRS', []).append(i)
+            if j['u'] % j['every'] == 0 or j['u'] == j['ups']: due.setdefault(j['kinds'] if len(j['kinds']) == 1 else os.environ.get('EXAM', 'ADFGHMPRS'), []).append(i)
         for ks, ii in due.items():
             es = exam(s.net, {k: v[torch.tensor(ii, device=DEV)] for k, v in s.p.items()}, ks)
             for i, e in zip(ii, es):
