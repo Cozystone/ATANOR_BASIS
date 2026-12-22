@@ -3,7 +3,7 @@ jobs come from flock.txt, one a line:  TAG NET SEED UPDATES KINDS [PATIENCE]    
 import os, sys, time, json
 import torch
 from torch.nn import functional as F
-import infant2 as I, infant3 as X, rooms3
+import infant2 as I, infant3 as X, rooms3, roomsE
 from infant2 import DEV, K, D, A, W, L, OUT, GAM, CARE, FLOOR
 B, LR, ENT = int(os.environ.get('LIVES', 8184)), float(os.environ.get('LR', 5e-4)), I.ENT
 __import__('warnings').filterwarnings('ignore')
@@ -108,7 +108,7 @@ class Flock:
         harm = torch.tensor([min(1., j['u'] * B / 1e6 / CARE) if CARE else 1. for j in s.jobs], device=DEV); learn(s.net, s.p, s.opt, live(s.net, s.p, [j['share'] for j in s.jobs], g, harm=harm, act=True), g)
         done = set(); due = {}
         for i, j in enumerate(s.jobs):
-            if j['u'] % j['every'] == 0 or j['u'] == j['ups']: due.setdefault(j['kinds'] if len(j['kinds']) == 1 else 'ABCDFGHS', []).append(i)
+            if j['u'] % j['every'] == 0 or j['u'] == j['ups']: due.setdefault(j['kinds'] if len(j['kinds']) == 1 else 'ACDEFGHST', []).append(i)
         for ks, ii in due.items():
             es = exam(s.net, {k: v[torch.tensor(ii, device=DEV)] for k, v in s.p.items()}, ks)
             for i, e in zip(ii, es):
