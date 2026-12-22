@@ -43,7 +43,7 @@ class Kid:
         s.t += 1
         if s.t > I.L or (s.hist and not s.hist[-1]['al']): return
         w = s.w; w.sense(); ob = (w.look, torch.stack([w.store, w.lamp], 1), s.felt, w.sound); al = w.alive.float(); s.h, lg, _, _ = s.net(*[x[None] for x in ob], s.h); a = lg[0].argmax(1); s0 = float(w.store[0])
-        d = dict(c=((w.look[0, :, :3] * 1.2 + .5).clamp(.05, .95) * 255).int().tolist(), x=(w.look[0].abs().sum(1) == 0).tolist(), b=int(w.best[0]), v=bool(w.sound.abs().sum() > 0), l=bool(w.lamp[0]), free=bool(getattr(w, 'free', torch.zeros(1))[0]))
+        d = dict(c=((torch.stack([w.look[0, :, 0], w.look[0, :, 4], (w.look[0, :, 1] + w.look[0, :, 5]) * .7], 1) * 1.1 + .5).clamp(.05, .95) * 255).int().tolist(), x=(w.look[0].abs().sum(1) == 0).tolist(), b=int(w.best[0]), v=bool(w.sound.abs().sum() > 0), l=bool(w.lamp[0]), free=bool(getattr(w, 'free', torch.zeros(1))[0]))
         rw, e, ok, pr, _ = w.step(a); d.update(a=int(a[0]), e=int(e[0]), ok=bool(ok[0]), p=bool(pr[0]), d=float(w.store[0]) - s0, s=float(w.store[0]), al=bool(w.alive[0])); s.hist.append(d); s.dead = s.t
         s.felt = torch.cat([I.F.pad(ob[0], (0, 0, 0, 1))[[0], e], s.net.eye[e], s.net.eye[a], rw[:, None] * 10], 1) * al[:, None]
 def infant():
