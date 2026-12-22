@@ -120,6 +120,7 @@ class Flock:
                 elif len(G) == 2 and j['u'] >= j['pat'] and max(map(max, G)) < .05: why = 'flat'
                 elif j['u'] >= j['ups']: why = 'time up'
                 if why: say(time.strftime('%H:%M'), 'STOP', why, j['tag'], s.net, j['kinds'], j['seed'], 'gaps', G); done.add(i)
+        if due: torch.cuda.empty_cache()
         if done: s.keep([i for i in range(len(s.jobs)) if i not in done])
 def take(room):
     """the next lines of flock.txt, as many as fit"""
