@@ -95,17 +95,17 @@ def shares(kinds, G):
 class Flock:
     def __init__(s, net): s.net, s.jobs, s.p, s.opt = net, [], None, None
     def add(s, js):
-        sd = [make(s.net, j['seed']).state_dict() for j in js]; new = {k: torch.stack([q[k] for q in sd]).to(DEV) for k in sd[0] if k != 'eye'}; o = Adam(new)
+        sd = [torch.load(f"out/{j['frm'].split(':')[0]}.pt", weights_only=True) if j['frm'] else make(s.net, j['seed']).state_dict() for j in js]; new = {k: torch.stack([q[k] for q in sd]).to(DEV) for k in sd[0] if k != 'eye'}; o = Adam(new)
         if s.p is None or not s.jobs: s.p, s.opt = new, o
         else:
             s.p = {k: torch.cat([s.p[k], new[k]]) for k in new}; s.opt.t = torch.cat([s.opt.t, o.t])
             for q in 'mv': setattr(s.opt, q, {k: torch.cat([getattr(s.opt, q)[k], getattr(o, q)[k]]) for k in new})
-        for j in js: j.update(u=0, H=[], share=shares(j['kinds'], {}), t0=time.time(), G=[]); s.jobs.append(j)
+        for j in js: j.update(u=int(j['frm'].split(':')[1]) if j['frm'] else 0, H=[], share=shares(j['kinds'], {}), t0=time.time(), G=[]); s.jobs.append(j)
     def keep(s, idx):
         t = torch.tensor(idx, device=DEV, dtype=torch.long); s.jobs = [s.jobs[i] for i in idx]; s.p = {k: v[t] for k, v in s.p.items()}; s.opt.t = s.opt.t[t]; s.opt.m = {k: v[t] for k, v in s.opt.m.items()}; s.opt.v = {k: v[t] for k, v in s.opt.v.items()}
     def turn(s, g):
         for j in s.jobs: j['u'] += 1
-        harm = torch.tensor([min(1., j['u'] * B / 1e6 / CARE) if CARE else 1. for j in s.jobs], device=DEV); learn(s.net, s.p, s.opt, live(s.net, s.p, [j['share'] for j in s.jobs], g, harm=harm, act=True), g)
+        harm = torch.tensor([min(1., j['u'] * B / 1e6 / j['care']) if j['care'] else 1. for j in s.jobs], device=DEV); learn(s.net, s.p, s.opt, live(s.net, s.p, [j['share'] for j in s.jobs], g, harm=harm, act=True), g)
         done = set(); due = {}
         for i, j in enumerate(s.jobs):
             if j['u'] % j['every'] == 0 or j['u'] == j['ups']: due.setdefault(j['kinds'] if len(j['kinds']) == 1 else os.environ.get('EXAM', 'ADFGHMPRS'), []).append(i)
@@ -129,7 +129,7 @@ def take(room):
     a, b = q[:room], q[room:]
     if a: open(QUEUE, 'w', newline='\n').write('\n'.join(b) + ('\n' if b else ''))
     out = []
-    for x in a: t = x.split(); out.append(dict(tag=t[0], net=t[1], seed=int(t[2]), ups=int(t[3]), kinds=t[4], pat=int(t[5]) if len(t) > 5 else 180, every=60 if len(t[4]) == 1 else 150))
+    for x in a: t = x.split(); out.append(dict(tag=t[0], net=t[1], seed=int(t[2]), ups=int(t[3]), kinds=t[4], pat=int(t[5]) if len(t) > 5 else 180, every=60 if len(t[4]) == 1 else 150, care=float(t[6]) if len(t) > 6 else CARE, frm=t[7] if len(t) > 7 else ''))
     return out
 if __name__ == '__main__':
     slots = int(sys.argv[1]); g = torch.Generator(device=DEV).manual_seed(int(time.time())); fl = {}; idle = 0
