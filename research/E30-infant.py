@@ -3,7 +3,7 @@ A rules change in life | B what I cause vs what comes anyway | C worth follows a
 G order of a list from neighbours only | H a voice tells which thing feeds, by look words (compositions held out)
 Each world has a hidden form never met in rearing. probe = beats that count, right = the true best act was taken.
   python infant.py grow KINDS SEED UPDATES [LIVES]   KINDS e.g. ABCDGH or G        python infant.py refs"""
-import sys, time, json
+import sys, time, json, os
 import torch
 from torch import nn
 from torch.nn import functional as F
@@ -13,8 +13,9 @@ A, W = K + 1, 8; fix = lambda s, *z: F.normalize(torch.randn(*z, generator=torch
 SHAPE, SKIN, SAY1, SAY2 = fix(1, 6, 4), fix(2, 6, 4), fix(3, 6, W), fix(4, 6, W); HELD = ((torch.arange(36) // 6 + torch.arange(36) % 6) % 3 == 0).to(DEV)
 PERMS = torch.tensor([p for p in __import__('itertools').permutations(range(A))], device=DEV); PH = torch.arange(24, device=DEV) % 4 == 1
 
+CARE, GAM, TAG = float(os.environ.get('CARE', 0)), float(os.environ.get('GAM', .9)), os.environ.get('TAG', '')   # CARE: lives (millions) over which harm grows from none to full, a sheltered childhood
 class Base:
-    drain, effort = .01, 0.
+    drain, effort, harm = .01, 0., 1.
     def __init__(s, n, g, hid=False):
         s.n, s.g, s.hid = n, g, hid; s.i = torch.arange(n, device=DEV); s.t = 0; s.store = torch.full((n,), .5, device=DEV); s.alive = torch.ones(n, dtype=torch.bool, device=DEV)
         s.lamp = torch.zeros(n, device=DEV); s.sound = torch.zeros(n, W, device=DEV); s.start()
@@ -25,8 +26,8 @@ class Base:
     def eff(s, a): return a
     def gain(s, a, e): return torch.where(e < K, s.v[s.i, e.clamp(max=K - 1)], 0.)
     def step(s, a):
-        e = s.eff(a); dv = s.gain(a, e); right = e == s.best; w0 = whole(s.store)
-        s.store = (s.store + dv - s.drain - s.effort * (a < K)).clamp(0, 1) * s.alive; died = s.alive & (s.store <= 0); al = s.alive; s.alive = al & ~died; s.t += 1
+        e = s.eff(a); dv = s.gain(a, e); dv = torch.where(dv < 0, dv * s.harm, dv); right = e == s.best; w0 = whole(s.store)
+        s.store = (s.store + dv - s.drain - s.effort * s.harm * (a < K)).clamp(0, 1) * s.alive; died = s.alive & (s.store <= 0); al = s.alive; s.alive = al & ~died; s.t += 1
         return (whole(s.store) - w0) * al, e, right, s.probe & al, died
 
 class WA(Base):
@@ -91,7 +92,7 @@ def life(net, ws, g, learn=False, reset=False):
     lp, V, R, E, Q, M, OK, P = map(torch.stack, Z)
     if not learn: return [round(float((o * p).sum() / p.sum().clamp(min=1)), 3) for o, p in zip(OK.split(cut, 1), P.split(cut, 1))], [round(float(m[-1].mean()), 2) for m in M.split(cut, 1)]
     ret = torch.zeros(n, device=DEV); rets = []
-    for t in reversed(range(L)): ret = R[t] * 10 + .9 * ret; rets.append(ret)
+    for t in reversed(range(L)): ret = R[t] * 10 + GAM * ret; rets.append(ret)
     rets = torch.stack(rets[::-1]); m = lambda x: (x * M).sum() / M.sum(); return m(-lp * (rets - V).detach()) + .5 * m((V - rets) ** 2) + m((Q - R * 10) ** 2) - .01 * m(E)
 
 @torch.no_grad()
@@ -104,10 +105,11 @@ def exam(net, n=2048, seed=880000):
 def grow(kinds, seed, ups, B=4096):
     torch.manual_seed(seed); g = torch.Generator(device=DEV).manual_seed(seed); net = Infant().to(DEV); opt = torch.optim.Adam(net.parameters(), 1e-3); t0 = time.time(); H = []
     for u in range(1, ups + 1):
+        Base.harm = min(1., u * B / 1e6 / CARE) if CARE else 1.
         loss = life(net, [WORLDS[k](B // len(kinds), g) for k in kinds], g, True); opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(net.parameters(), 1.); opt.step()
         if u % max(1, ups // 10) == 0:
-            e = exam(net); H.append(dict(u=u, sec=round(time.time() - t0), **e)); torch.save(net.state_dict(), OUT / f'inf_{kinds}_{seed}.pt'); (OUT / f'inf_{kinds}_{seed}.json').write_text(json.dumps(H))
-            print(kinds, seed, u, f"{u*B/1e6:.1f}M lives {H[-1]['sec']}s", 'met', e['met'], 'hidden', e['hidden'], 'wiped', e['hidden_wiped'], 'silent', e['hidden_silent'], 'swapped', e['hidden_swapped'], flush=True)
+            Base.harm = 1.; e = exam(net); H.append(dict(u=u, sec=round(time.time() - t0), **e)); torch.save(net.state_dict(), OUT / f'inf{TAG}_{kinds}_{seed}.pt'); (OUT / f'inf{TAG}_{kinds}_{seed}.json').write_text(json.dumps(H))
+            print(kinds, seed, u, f"{u*B/1e6:.1f}M lives {H[-1]['sec']}s", 'alive', list(e['met_alive'].values()), 'met', e['met'], 'hidden', e['hidden'], 'wiped', e['hidden_wiped'], 'silent', e['hidden_silent'], 'swapped', e['hidden_swapped'], flush=True)
 
 @torch.no_grad()
 def refs(n=2048):
