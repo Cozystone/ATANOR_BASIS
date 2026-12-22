@@ -1,7 +1,7 @@
 s = open('flock.py', encoding='utf8').read()
 def rep(a, b, c=1):
     global s; assert s.count(a) == c, (s.count(a), a[:90]); s = s.replace(a, b)
-rep('import infant2 as I,', 'import infant2 as I, roomsZ,')
+rep('import infant2 as I,', 'import infant2 as I, roomsZ, roomsY,')
 # the cell lives by the time gone by since its last look
 rep('def gru(x, w, b, h):\n    out = []', 'def gru(x, w, b, h, d):\n    out = []')
 rep('z = torch.sigmoid(z + q); h = torch.lerp(torch.tanh(c + r * s), h, z)', 'z = torch.sigmoid(z + q).clamp(min=1e-6) ** d[t]; h = torch.lerp(torch.tanh(c + r * s), h, z)')
