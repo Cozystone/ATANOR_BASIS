@@ -52,3 +52,16 @@ if __name__ == '__main__':
                 truth = torch.where(a == K, got, ~got); bel = torch.where(truth == l, 1., -1.); up += float((I.whole(w.store) * w.alive).mean()) / I.L; hit += int((ok & p).sum()); tot += int(p.sum())
             return f'{hit / max(tot, 1):.2f} whole {up:.2f}'
         for hid in (False, True): print('R', 'exam ' if hid else 'lived', *(f'| {w}: {go(w, hid)}' for w in ('answer', 'touch', 'rest', 'last outcome tells the lamp')), flush=True)
+class WN(rooms3.WT):
+    """N: as M with sixteen ripening times (3..18), five of them never met in rearing. With only six times to live by, infants came to know those six by heart and got worse at new ones."""
+    drain = .02
+    def start(s): super().start(); c = torch.tensor([5, 8, 11, 14, 17] if s.hid else [3, 4, 6, 7, 9, 10, 12, 13, 15, 16, 18], device=DEV); s.tau = c[s.ri(len(c), s.n)]; s.since = s.tau.clone()
+    def gain(s, a, e):   # a ripe meal withers: a fifth less for every beat it is left
+        late = (s.since - s.tau).clamp(min=0); s.v = torch.where(s.v > .1, (.4 * (1 - .2 * late)).clamp(min=0.)[:, None], s.v); return super().gain(a, e)
+I.WORLDS['N'] = WN; I.FLOOR['N'] = .69
+if __name__ == '__main__' and sys.argv[1] == 'N':
+    def go(way, hid, n=3000):
+        g = torch.Generator().manual_seed(1); w = WN(n, g, hid); my = torch.full((n,), 99); k = torch.full((n,), K); up = 0.; hit = tot = 0; I.Base.floor = .2
+        for t in range(I.L): w.sense(); f = w.food; a = w.best if way == 'answer' else torch.where(my >= way, f, k); ripe = w.since >= w.tau; my = torch.where((a == f) & ripe, 0, my + 1); _, _, ok, p, _ = w.step(a); up += float(I.whole(w.store).mean()) / I.L; hit += int((ok & p).sum()); tot += int(p.sum())
+        I.Base.floor = 0.; return f'{hit / max(tot, 1):.2f} whole {up:.2f}'
+    for hid in (False, True): print('N', 'exam ' if hid else 'lived', *(f'| {w}: {go(w, hid)}' for w in ('answer', 3, 5, 8, 11, 14, 17, 18)), flush=True)
