@@ -3,7 +3,7 @@ jobs come from flock.txt, one a line:  TAG NET SEED UPDATES KINDS [PATIENCE]    
 import os, sys, time, json
 import torch
 from torch.nn import functional as F
-import infant2 as I, infant3 as X
+import infant2 as I, infant3 as X, rooms3
 from infant2 import DEV, K, D, A, W, L, OUT, GAM, CARE, FLOOR
 B, LR, ENT = int(os.environ.get('LIVES', 8184)), float(os.environ.get('LR', 5e-4)), I.ENT
 __import__('warnings').filterwarnings('ignore')
@@ -33,6 +33,7 @@ def fwd(net, p, look, rest, felt, sound, h):
             a = (f(key).flatten(1, 2) @ f(pre).transpose(1, 2)).view(M * n, T, K, T) * dec[:, :, None]; q = (a.flatten(1, 2) @ f(post)).view(M, n, T, K, Q).transpose(1, 2)
         z = z + lin(p, 'read', q)
     z = lin(p, 'thing.1', torch.tanh(z)); o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', y))).view(M, T, n, A, 2) + F.pad(z, (0, 0, 0, 1)); return c, o[..., 0], lin(p, 'val', y)[..., 0], o[..., 1]
+QUEUE = os.environ.get('QUEUE', 'flock.txt')
 HID = dict(gru=192, hebb=176 + 24 * 12); EYE = torch.eye(A, device=DEV)
 @torch.no_grad()
 def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False):
@@ -88,7 +89,7 @@ def exam(net, p, kinds, n=2048, seed=880000):
     return outs
 def gap(e, k): return e['hidden_fed'][k] - max(e['hidden_fed_wiped'][k], FLOOR.get(k, 0)) if k != 'H' else e['hidden']['H'] - max(e['hidden_silent']['H'], e['hidden_swapped']['H'])
 def say(*x):
-    s = ' '.join(map(str, x)); print(s, flush=True); open('trial/flock.log', 'a').write(s + '\n')
+    s = ' '.join(map(str, x)); print(s, flush=True); open('trial/' + QUEUE[:-4] + '.log', 'a').write(s + '\n')
 def shares(kinds, G):
     z = {k: 1 / (.1 + max(0., min(.4, G.get(k, 0)))) for k in kinds}; t = sum(z.values()); q = {k: int(B * v / t) for k, v in z.items()}; q[kinds[0]] += B - sum(q.values()); return q
 class Flock:
@@ -122,10 +123,10 @@ class Flock:
         if done: s.keep([i for i in range(len(s.jobs)) if i not in done])
 def take(room):
     """the next lines of flock.txt, as many as fit"""
-    try: q = [x for x in open('flock.txt').read().splitlines() if x.strip()]
+    try: q = [x for x in open(QUEUE).read().splitlines() if x.strip()]
     except OSError: return []
     a, b = q[:room], q[room:]
-    if a: open('flock.txt', 'w', newline='\n').write('\n'.join(b) + ('\n' if b else ''))
+    if a: open(QUEUE, 'w', newline='\n').write('\n'.join(b) + ('\n' if b else ''))
     out = []
     for x in a: t = x.split(); out.append(dict(tag=t[0], net=t[1], seed=int(t[2]), ups=int(t[3]), kinds=t[4], pat=int(t[5]) if len(t) > 5 else 180, every=60 if len(t[4]) == 1 else 150))
     return out
