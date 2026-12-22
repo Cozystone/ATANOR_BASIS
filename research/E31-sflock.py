@@ -1,0 +1,148 @@
+"""Many infants reared side by side in one pass: every one with its own weights, own lives, own age, own rooms. Same rooms, same learning as infant2/infant3.
+jobs come from flock.txt, one a line:  TAG NET SEED UPDATES KINDS [PATIENCE]     python flock.py SLOTS        results: out/inf{TAG}_{KINDS}_{SEED}.pt/.json, trial/flock.log"""
+import os, sys, time, json
+import torch
+from torch.nn import functional as F
+import infant2 as I, roomsZ, infant3 as X, rooms3, roomsE, rooms4, roomsQ, roomsK
+from infant2 import DEV, K, D, A, W, L, OUT, GAM, CARE, FLOOR
+B, LR, ENT = int(os.environ.get('LIVES', 8184)), float(os.environ.get('LR', 5e-4)), I.ENT
+__import__('warnings').filterwarnings('ignore')
+def make(net, seed):
+    torch.manual_seed(seed)
+    return (X.PLAIN if net == 'gru' else X.Hebb)()
+@torch.jit.script
+def gru(x, w, b, h, d):
+    out = []
+    for t in range(x.shape[0]):
+        r, z, c = x[t].chunk(3, 2); p, q, s = torch.baddbmm(b, h, w).chunk(3, 2); r = torch.sigmoid(r + p); z = torch.sigmoid(z + q).clamp(min=1e-6) ** d[t]; h = torch.lerp(torch.tanh(c + r * s), h, z); out.append(h)
+    return torch.stack(out)
+def lin(p, k, x):
+    s = x.shape; y = torch.bmm(x.reshape(s[0], -1, s[-1]), p[k + '.weight'].transpose(1, 2)); b = p.get(k + '.bias'); return (y if b is None else y + b[:, None]).view(*s[:-1], -1)
+def fwd(net, p, look, rest, felt, sound, h, d):
+    """M x T x n x ..;  h M x n x hid"""
+    M, T, n = look.shape[:3]; H = p['cell.weight_hh_l0'].shape[2]; x = torch.cat([look.flatten(3), sound, rest, felt], 3)
+    xw = (torch.bmm(x.flatten(1, 2), p['cell.weight_ih_l0'].transpose(1, 2)) + p['cell.bias_ih_l0'][:, None]).view(M, T, n, 3 * H).transpose(0, 1); y = gru(xw, p['cell.weight_hh_l0'].transpose(1, 2), p['cell.bias_hh_l0'][:, None], h[..., :H], d.transpose(0, 1)[..., None]).transpose(0, 1)
+    c = y[:, -1]
+    z = lin(p, 'see', look) + p['where'][:, None, None] + lin(p, 'ctx', torch.cat([y, sound], 3))[:, :, :, None]
+    if net == 'hebb':
+        P, Q = p['look.weight'].shape[1], p['post.weight'].shape[1]; pre = torch.tanh(lin(p, 'pre', torch.cat([y, x], 3))) / P ** .5; g, keep = lin(p, 'gate', y).sigmoid().unbind(3); post = torch.tanh(lin(p, 'post', y)) * g[..., None] * 2 * d[..., None]; keep = keep.clamp(min=1e-6) ** d; key = lin(p, 'look', look)
+        if T == 1: S = h[..., H:].view(M * n, Q, P) * keep[:, 0].reshape(M * n, 1, 1) + post[:, 0].reshape(M * n, Q, 1) * pre[:, 0].reshape(M * n, 1, P); q = (key[:, 0].reshape(M * n, K, P) @ S.transpose(1, 2)).view(M, 1, n, K, Q); c = torch.cat([c, S.view(M, n, Q * P)], 2)
+        else:
+            c0 = keep.clamp(min=1e-30).log().cumsum(1).transpose(1, 2).reshape(M * n, T); dec = (c0[:, :, None] - c0[:, None]).clamp(max=0).exp().tril(); f = lambda v: v.transpose(1, 2).reshape(M * n, *v.shape[1:2], *v.shape[3:])
+            a = (f(key).flatten(1, 2) @ f(pre).transpose(1, 2)).view(M * n, T, K, T) * dec[:, :, None]; q = (a.flatten(1, 2) @ f(post)).view(M, n, T, K, Q).transpose(1, 2)
+        z = z + lin(p, 'read', q)
+    z = lin(p, 'thing.1', torch.tanh(z)); o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', y))).view(M, T, n, A, 2) + F.pad(z, (0, 0, 0, 1)); return c, o[..., 0], lin(p, 'val', y)[..., 0], o[..., 1]
+PACES = dict(uneven=(None, 80), one=(1., 64), two=(.5, 128), four=(.25, 256))
+QUEUE = os.environ.get('QUEUE', 'flock.txt')
+HID = dict(gru=192, hebb=176 + 24 * 12); EYE = torch.eye(A, device=DEV)
+@torch.no_grad()
+def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False, rate=None, L=80):
+    """plan: for every infant a dict kind -> lives (every infant the same total). Returns the lives' record, M x T x n."""
+    M, n = len(plan), sum(plan[0].values()); kinds = sorted({k for q in plan for k in q}); ws, rows = [], []; at = [0] * M
+    for k in kinds:
+        r = []
+        for m, q in enumerate(plan): c = q.get(k, 0); r.append(torch.arange(c) + m * n + at[m]); at[m] += c
+        r = torch.cat(r); w = I.WORLDS[k](len(r), g, hid); rows.append(r)
+        if harm is not None: w.harm = harm.repeat_interleave(torch.tensor([q.get(k, 0) for q in plan], device=DEV))
+        ws.append(w)
+    cut = [len(r) for r in rows]; order = torch.cat(rows).to(DEV); back = order.argsort(); N = M * n; i = torch.arange(N, device=DEV); h = torch.zeros(M, n, HID[net], device=DEV); felt = torch.zeros(N, D + 2 * A + 1, device=DEV); Z = [[] for _ in range(12)]; gapt = lambda: torch.exp(torch.rand(N, generator=g, device=DEV) * 2.0794 - 1.3863) if rate is None else torch.full((N,), rate, device=DEV); d = torch.ones(N, device=DEV); V = lambda x: x.view(M, 1, n, *x.shape[1:])
+    for _ in range(L):
+        for w in ws: w.sense()
+        c = lambda k: torch.cat([getattr(w, k) for w in ws])[back]; ob = (c('look'), torch.stack([c('store'), c('lamp')], 1), felt, c('sound')); al = c('alive').float()
+        h, lg, v, _ = fwd(net, p, *map(V, ob), h * 0 if reset else h, V(d)); nd = gapt()
+        for w, x in zip(ws, nd[order].split(cut)): w.dt = x
+        lp = lg.reshape(N, A).log_softmax(1); a = torch.multinomial(lp.exp(), 1, generator=g)[:, 0] if act else lp.argmax(1)
+        rw, e, ok, pr, _ = [torch.cat(x)[back] for x in zip(*[w.step(x) for w, x in zip(ws, a[order].split(cut))])]
+        for z, x in zip(Z, (*ob, a, lp[i, a], v.reshape(N), rw, al, ok.float(), pr.float(), d)): z.append(x)
+        felt = torch.cat([F.pad(ob[0], (0, 0, 0, 1))[i, e], EYE[e], EYE[a], rw[:, None] / nd[:, None] * 10], 1) * al[:, None]; d = nd
+    return [torch.stack([y.view(M, n, *y.shape[1:]) for y in z], 1) for z in Z]
+def learn(net, p, opt, Z, g, epochs=4, parts=4, clip=.2, lam=.95):
+    look, rest, felt, sound, a, lp0, V, R, M, _, _, dd = Z; m_, L, n = a.shape; adv = torch.zeros_like(R); last = nextv = torch.zeros(m_, n, device=DEV); s2 = lambda x: x.sum((1, 2), keepdim=True)
+    for t in reversed(range(L)):
+        GAMt = GAM ** dd[:, t + 1] if t + 1 < L else 1.; lamt = lam ** dd[:, t + 1] if t + 1 < L else 1.
+        on = M[:, t + 1] if t + 1 < L else torch.zeros(m_, n, device=DEV); d = R[:, t] * 10 + GAMt * nextv * on - V[:, t]; last = d + GAMt * lamt * last * on; adv[:, t] = last; nextv = V[:, t]
+    ret = adv + V; mu = s2(adv * M) / s2(M); sd = (s2((adv - mu) ** 2 * M) / s2(M)).sqrt(); adv = (adv - mu) / (sd + 1e-6); ks = list(p)
+    for _ in range(epochs):
+        for q in torch.randperm(n, generator=g, device=DEV).chunk(parts):
+            m = M[:, :, q]; cnt = m.sum((1, 2)); f = lambda x: (x * m).sum((1, 2)) / cnt; pr = {k: v.detach().requires_grad_() for k, v in p.items()}
+            _, lg, v, fo = fwd(net, pr, look[:, :, q], rest[:, :, q], felt[:, :, q], sound[:, :, q], torch.zeros(m_, len(q), HID[net], device=DEV), dd[:, :, q]); lp = lg.log_softmax(3); aa = a[:, :, q, None]; k = (lp.gather(3, aa)[..., 0] - lp0[:, :, q]).exp(); ad = adv[:, :, q]
+            loss = -f(torch.min(k * ad, k.clamp(1 - clip, 1 + clip) * ad)) + .5 * f((v - ret[:, :, q]) ** 2) + f((fo.gather(3, aa)[..., 0] - R[:, :, q] * 10) ** 2) - ENT * f(-(lp.exp() * lp).sum(3))
+            opt.step(p, dict(zip(ks, torch.autograd.grad(loss.sum(), [pr[k] for k in ks], allow_unused=True))))
+class Adam:
+    """each infant its own: own step count, own clipping"""
+    def __init__(s, p): s.m = {k: torch.zeros_like(v) for k, v in p.items()}; s.v = {k: torch.zeros_like(v) for k, v in p.items()}; s.t = torch.zeros(len(next(iter(p.values()))), device=DEV)
+    @torch.no_grad()
+    def step(s, p, g, b1=.9, b2=.999):
+        s.t += 1; nrm = sum(x.flatten(1).square().sum(1) for x in g.values() if x is not None).sqrt(); sc = (1. / (nrm + 1e-6)).clamp(max=1.); E = lambda q, x: q.view(-1, *[1] * (x.dim() - 1))
+        for k, x in g.items():
+            if x is None: continue
+            x = x * E(sc, x); s.m[k].lerp_(x, 1 - b1); s.v[k].mul_(b2).addcmul_(x, x, value=1 - b2); p[k] = p[k] - LR * (s.m[k] / E(1 - b1 ** s.t, x)) / ((s.v[k] / E(1 - b2 ** s.t, x)).sqrt() + 1e-8)
+@torch.no_grad()
+def exam(net, p, kinds, n=1024, seed=880000):
+    M = len(next(iter(p.values()))); outs = [{q: {} for q in ('hidden_fed', 'hidden_fed_wiped', 'hidden_fed_alive', 'paces', 'wiped_paces', 'met', 'hidden', 'hidden_alive')} for _ in range(M)]; k = kinds
+    for name, hid, reset, fed, paces in (('paces', True, False, True, PACES), ('wiped_paces', True, True, True, PACES), ('met', False, False, False, ['uneven']), ('hidden', True, False, False, ['uneven'])):
+        for q in paces:
+            I.Base.floor = .2 if fed else 0.; g = torch.Generator(device=DEV).manual_seed(seed); Z = live(net, p, [{k: n}] * M, g, hid, reset=reset, rate=PACES[q][0], L=PACES[q][1]); I.Base.floor = 0.; ok, pr = Z[9], Z[10]; r = (ok * pr).sum((1, 2)) / pr.sum((1, 2)).clamp(min=1); v = Z[8][:, -1].mean(1); del Z
+            for m in range(M):
+                if fed: outs[m][name][q] = round(float(r[m]), 3)
+                else: outs[m][name][k] = round(float(r[m]), 3); outs[m]['hidden_alive'][k] = outs[m]['hidden_fed_alive'][k] = round(float(v[m]), 2)
+    for o in outs: o['hidden_fed'][k] = min(o['paces'].values()); o['hidden_fed_wiped'][k] = max(o['wiped_paces'].values())
+    return outs
+def gap(e, k): return e['hidden_fed'][k] - max(e['hidden_fed_wiped'][k], FLOOR.get(k, 0)) if k != 'H' else e['hidden']['H'] - max(e['hidden_silent']['H'], e['hidden_swapped']['H'])
+def say(*x):
+    s = ' '.join(map(str, x)); print(s, flush=True); open('trial/' + QUEUE[:-4] + '.log', 'a').write(s + '\n')
+def shares(kinds, G):
+    z = {k: 1 / (.1 + max(0., min(.4, G.get(k, 0)))) for k in kinds}; t = sum(z.values()); q = {k: int(B * v / t) for k, v in z.items()}; q[kinds[0]] += B - sum(q.values()); return q
+class Flock:
+    def __init__(s, net): s.net, s.jobs, s.p, s.opt = net, [], None, None
+    def add(s, js):
+        sd = [make(s.net, j['seed']).state_dict() for j in js]; new = {k: torch.stack([q[k] for q in sd]).to(DEV) for k in sd[0] if k != 'eye'}; o = Adam(new)
+        if s.p is None or not s.jobs: s.p, s.opt = new, o
+        else:
+            s.p = {k: torch.cat([s.p[k], new[k]]) for k in new}; s.opt.t = torch.cat([s.opt.t, o.t])
+            for q in 'mv': setattr(s.opt, q, {k: torch.cat([getattr(s.opt, q)[k], getattr(o, q)[k]]) for k in new})
+        for j in js: j.update(u=0, H=[], share=shares(j['kinds'], {}), t0=time.time(), G=[]); s.jobs.append(j)
+    def keep(s, idx):
+        t = torch.tensor(idx, device=DEV, dtype=torch.long); s.jobs = [s.jobs[i] for i in idx]; s.p = {k: v[t] for k, v in s.p.items()}; s.opt.t = s.opt.t[t]; s.opt.m = {k: v[t] for k, v in s.opt.m.items()}; s.opt.v = {k: v[t] for k, v in s.opt.v.items()}
+    def turn(s, g):
+        for j in s.jobs: j['u'] += 1
+        harm = torch.tensor([min(1., j['u'] * B / 1e6 / CARE) if CARE else 1. for j in s.jobs], device=DEV); learn(s.net, s.p, s.opt, live(s.net, s.p, [j['share'] for j in s.jobs], g, harm=harm, act=True), g)
+        done = set(); due = {}
+        for i, j in enumerate(s.jobs):
+            if j['u'] % j['every'] == 0 or j['u'] == j['ups']: due.setdefault(j['kinds'] if len(j['kinds']) == 1 else os.environ.get('EXAM', 'ADFGHMPRS'), []).append(i)
+        for ks, ii in due.items():
+            es = exam(s.net, {k: v[torch.tensor(ii, device=DEV)] for k, v in s.p.items()}, ks)
+            for i, e in zip(ii, es):
+                j = s.jobs[i]; j['H'].append(dict(u=j['u'], sec=round(time.time() - j['t0']), **e)); j['G'].append({k: round(gap(e, k), 3) for k in e['hidden_fed']}); G = [[q[k] for k in j['kinds']] for q in j['G'][-2:]]; f = OUT / f"inf{j['tag']}-{s.net}_{j['kinds']}_{j['seed']}"
+                torch.save({**{k: v[i].clone().cpu() for k, v in s.p.items()}, 'eye': torch.eye(A)}, f'{f}.pt'); f.with_suffix('.json').write_text(json.dumps(j['H']))
+                say(time.strftime('%H:%M'), j['tag'], s.net, j['kinds'], j['seed'], j['u'], f"{j['u'] * B / 1e6:.1f}M", *(f"| {k}{'' if k in j['kinds'] else '(unlived)'} {e['hidden_fed'][k]:.2f} wiped {e['hidden_fed_wiped'][k]:.2f} gap {j['G'][-1][k]:.2f} alive {e['hidden_alive'][k]:.2f}" for k in e['hidden_fed'])); why = ''
+                say('      right by pace', e['paces'], 'lived form', e['met'])
+                if len(j['kinds']) > 1: j['share'] = shares(j['kinds'], j['G'][-1])
+                if len(G) == 2 and min(map(min, G)) >= .15 and not j['tag'].startswith('full'): why = 'learnt'
+                elif len(G) == 2 and j['u'] >= j['pat'] and max(map(max, G)) < .05: why = 'flat'
+                elif j['u'] >= j['ups']: why = 'time up'
+                if why: say(time.strftime('%H:%M'), 'STOP', why, j['tag'], s.net, j['kinds'], j['seed'], 'gaps', G); done.add(i)
+        if due: torch.cuda.empty_cache()
+        if done: s.keep([i for i in range(len(s.jobs)) if i not in done])
+def take(room):
+    """the next lines of flock.txt, as many as fit"""
+    try: q = [x for x in open(QUEUE).read().splitlines() if x.strip()]
+    except OSError: return []
+    a, b = q[:room], q[room:]
+    if a: open(QUEUE, 'w', newline='\n').write('\n'.join(b) + ('\n' if b else ''))
+    out = []
+    for x in a: t = x.split(); out.append(dict(tag=t[0], net=t[1], seed=int(t[2]), ups=int(t[3]), kinds=t[4], pat=int(t[5]) if len(t) > 5 else 180, every=60 if len(t[4]) == 1 else 150))
+    return out
+if __name__ == '__main__':
+    slots = int(sys.argv[1]); g = torch.Generator(device=DEV).manual_seed(int(time.time())); fl = {}; idle = 0
+    while idle < 120:
+        js = take(slots - sum(len(f.jobs) for f in fl.values()))
+        for net in {j['net'] for j in js}: fl.setdefault(net, Flock(net)).add([j for j in js if j['net'] == net]); say(time.strftime('%H:%M'), 'START', net, [(j['tag'], j['kinds'], j['seed']) for j in js if j['net'] == net])
+        try: out = set(open('sdrop.txt').read().splitlines())      # lines "TAG NET KINDS SEED": let go of these
+        except OSError: out = set()
+        for f in fl.values():
+            k = [i for i, j in enumerate(f.jobs) if f"{j['tag']} {f.net} {j['kinds']} {j['seed']}" not in out]
+            if len(k) < len(f.jobs): f.keep(k)
+        busy = [f for f in fl.values() if f.jobs]; idle = 0 if busy else idle + 1
+        for f in busy: f.turn(g)
+        if not busy: time.sleep(5)
