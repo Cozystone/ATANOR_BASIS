@@ -58,3 +58,7 @@ class Wu(WX):
         if s.hid: return super().start()
         kind = torch.where(LOAD > 1, 0., torch.where(MIX[:, 3] > 0, .4, torch.where(MIX[:, 2] > 0, .3, torch.where(MIX[:, 1] > 0, .2, .1)))) * ~HELD; many = torch.stack([(kind == q).sum() for q in kind]); w = kind / many; c = w.cumsum(0) / w.sum(); s.set(MIX[torch.searchsorted(c, s.r(s.n)).clamp(max=len(MIX) - 1)])
 I.WORLDS['u'] = Wu; I.FLOOR['u'] = .72
+class Wh(Wl):
+    """h: the lamp always means, as in l, and in every life the acts are wired to other places, so all four acts are needed from birth while the sign is learnt. The exam is the same."""
+    def start(s): s.set(torch.tensor([[0, 0, 1, 1]], device=DEV).expand(s.n, 4))
+I.WORLDS['h'] = Wh; I.FLOOR['h'] = .5
