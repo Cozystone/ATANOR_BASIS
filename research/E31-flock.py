@@ -72,6 +72,7 @@ def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False):
         for z, x in zip(Z, (*ob, a, lp[i, a], v.reshape(N), rw, al, ok.float(), pr.float())): z.append(x)
         felt = torch.cat([F.pad(ob[0], (0, 0, 0, 1))[i, e], EYE[e], EYE[a], rw[:, None] * 10], 1) * al[:, None]
     return [torch.stack([y.view(M, n, *y.shape[1:]) for y in z], 1) for z in Z]
+SNAP = os.environ.get('SNAP', '') == '1'      # keep the brain of every exam, so that a room can be read later by any ruler
 HUNGRY, HUNGER = os.environ.get('HUNGRY', ''), float(os.environ.get('HUNGER', 1))
 FLOOR.update({x[0]: float(x[1:]) for x in os.environ.get('BARS', '').split()})      # BARS='A.61': pass line = this + .15 (E31, 12-23 12:30: A's line .76)
 SPLIT = bool(int(os.environ.get('SPLIT', 0))); MICRO, FOCUS = int(os.environ.get('MICRO', 1)), os.environ.get('FOCUS', '')
@@ -155,7 +156,7 @@ class Flock:
             es = exam(s.net, {k: v[torch.tensor(ii, device=DEV)] for k, v in s.p.items()}, ks)
             for i, e in zip(ii, es):
                 j = s.jobs[i]; j['H'].append(dict(u=j['u'], sec=round(time.time() - j['t0']), **e)); j['G'].append({k: round(gap(e, k), 3) for k in e['hidden_fed']}); G = [[q[k] for k in j['kinds']] for q in j['G'][-2:]]; f = OUT / f"inf{j['tag']}-{s.net}_{j['kinds']}_{j['seed']}"
-                torch.save({**{k: v[i].clone().cpu() for k, v in s.p.items()}, 'eye': torch.eye(A)}, f'{f}.pt'); f.with_suffix('.json').write_text(json.dumps(j['H']))
+                torch.save({**{k: v[i].clone().cpu() for k, v in s.p.items()}, 'eye': torch.eye(A)}, f'{f}.pt'); SNAP and torch.save({k: v[i].clone().cpu() for k, v in s.p.items()}, OUT / f"snap/{j['tag']}_{j['kinds']}_{j['seed']}_u{j['u']}.pt"); f.with_suffix('.json').write_text(json.dumps(j['H']))
                 say(time.strftime('%H:%M'), j['tag'], s.net, j['kinds'], j['seed'], j['u'], f"{j['u'] * B / 1e6:.1f}M", *(f"| {k}{'' if k in j['kinds'] else '(unlived)'} {e['hidden_fed'][k]:.2f} wiped {e['hidden_fed_wiped'][k]:.2f} gap {j['G'][-1][k]:.2f} alive {e['hidden_alive'][k]:.2f}" for k in e['hidden_fed'])); why = ''
                 if len(j['kinds']) > 1: j['share'] = shares(j['kinds'], j['G'][-1], season(j) if SEASON else None)
                 if len(G) == 2 and min(map(min, G)) >= .15 and not j['tag'].startswith('full'): why = 'learnt'
