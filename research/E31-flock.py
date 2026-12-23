@@ -44,6 +44,7 @@ def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False):
         for m, q in enumerate(plan): c = q.get(k, 0); r.append(torch.arange(c) + m * n + at[m]); at[m] += c
         r = torch.cat(r); w = I.WORLDS[k](len(r), g, hid); rows.append(r)
         if harm is not None: w.harm = harm.repeat_interleave(torch.tensor([q.get(k, 0) for q in plan], device=DEV))
+        if harm is not None and k in HUNGRY: w.drain = w.drain * HUNGER      # rearing only: how hungry these rooms are; exams keep the old hunger
         ws.append(w)
     cut = [len(r) for r in rows]; order = torch.cat(rows).to(DEV); back = order.argsort(); N = M * n; i = torch.arange(N, device=DEV); h = torch.zeros(M, n, HID[net], device=DEV); felt = torch.zeros(N, D + 2 * A + 1, device=DEV); Z = [[] for _ in range(11)]; V = lambda x: x.view(M, 1, n, *x.shape[1:])
     for _ in range(L):
@@ -54,6 +55,7 @@ def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False):
         for z, x in zip(Z, (*ob, a, lp[i, a], v.reshape(N), rw, al, ok.float(), pr.float())): z.append(x)
         felt = torch.cat([F.pad(ob[0], (0, 0, 0, 1))[i, e], EYE[e], EYE[a], rw[:, None] * 10], 1) * al[:, None]
     return [torch.stack([y.view(M, n, *y.shape[1:]) for y in z], 1) for z in Z]
+HUNGRY, HUNGER = os.environ.get('HUNGRY', ''), float(os.environ.get('HUNGER', 1))
 MICRO = int(os.environ.get('MICRO', 1))
 def learn(net, p, opt, Z, g, epochs=4, parts=4, clip=.2, lam=.95):
     look, rest, felt, sound, a, lp0, V, R, M, _, _ = Z; m_, _, n = a.shape; adv = torch.zeros_like(R); last = nextv = torch.zeros(m_, n, device=DEV); s2 = lambda x: x.sum((1, 2), keepdim=True)
