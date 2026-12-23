@@ -22,10 +22,11 @@ def corr(S, keep, g, post, pre, key):
     out = []
     for t in range(pre.shape[1]):
         r = pre[:, t].unsqueeze(1); e = (post[:, t].unsqueeze(2) - torch.bmm(S, r.transpose(1, 2))) * (2 * g[:, t])[:, None, None]
-        S = torch.baddbmm(S * keep[:, t][:, None, None], e, r); out.append(torch.bmm(key[:, t], S.transpose(1, 2)))
+        S = torch.baddbmm(S * (keep[:, t][:, None, None] if keep.dim() == 2 else keep[:, t][:, :, None]), e, r); out.append(torch.bmm(key[:, t], S.transpose(1, 2)))
     return S, torch.stack(out, 1)
 def lin(p, k, x):
     s = x.shape; y = torch.bmm(x.reshape(s[0], -1, s[-1]), p[k + '.weight'].transpose(1, 2)); b = p.get(k + '.bias'); return (y if b is None else y + b[:, None]).view(*s[:-1], -1)
+SPREAD = float(os.environ.get('SPREAD', 0))      # SPREAD=b (12-24 06:15, net corr only): the rows of the memory sheet are born to fade at different speeds: row 0 as before, the last row's keep is b higher before the squash (b=6: half gone after 16 beats .. after some thousands). No new weight, no new signal. 0 = as before
 FIRM = float(os.environ.get('FIRM', 0))   # FIRM=R (12-23): the four wishes to act share one bounded strength (divisive normalisation, as in living nerve sheets): turned as freely as before, never longer than R. When wholly sure of one act, each other keeps about exp(-1.15 R). 0 = off, as before
 FALL = float(os.environ.get('FALL', 0))   # FALL=c (12-23 22:40): no wish falls further than c behind the strongest one; wishes close together are left as they are (FIRM pressed them together fivefold). Wholly sure of one act, each other keeps about exp(-c). 0 = off
 def firm(l):
@@ -40,7 +41,7 @@ def fwd(net, p, look, rest, felt, sound, h):
     c = y[:, -1]
     z = lin(p, 'see', look) + p['where'][:, None, None] + lin(p, 'ctx', torch.cat([y, sound], 3))[:, :, :, None]
     if net != 'gru':
-        P, Q = p['look.weight'].shape[1], p['post.weight'].shape[1]; pre = torch.tanh(lin(p, 'pre', torch.cat([y, x], 3))) / P ** .5; g, keep = lin(p, 'gate', y).sigmoid().unbind(3); post = torch.tanh(lin(p, 'post', y)) * (1 if net in ('corr', 'unit') else g[..., None] * 2); key = lin(p, 'look', look)
+        P, Q = p['look.weight'].shape[1], p['post.weight'].shape[1]; pre = torch.tanh(lin(p, 'pre', torch.cat([y, x], 3))) / P ** .5; g, keep = lin(p, 'gate', y).unbind(3); g = g.sigmoid(); keep = keep.sigmoid() if not SPREAD else (keep[..., None] + torch.linspace(0, SPREAD, Q, device=y.device)).sigmoid(); post = torch.tanh(lin(p, 'post', y)) * (1 if net in ('corr', 'unit') else g[..., None] * 2); key = lin(p, 'look', look)
         if net == 'unit': pre = F.normalize(pre, dim=3); g = g * .5      # NET=unit (E31, 12-23 16:00): corr, with what is written on at length one, so the gate alone sets the share of the error put right at once, 0 to 1
         if net in ('corr', 'unit'):
             f = lambda v: v.transpose(1, 2).reshape(M * n, T, *v.shape[3:]); S, q = corr(h[..., H:].reshape(M * n, Q, P), f(keep), f(g), f(post), f(pre), f(key)); q = q.view(M, n, T, K, Q).transpose(1, 2); c = torch.cat([c, S.reshape(M, n, Q * P)], 2)
