@@ -8,6 +8,8 @@ from eyed import DEV, D, L, K, GL, BOX, F, RetinaGPU
 from world import World
 from sight import Sight
 MOVE = bool(int(os.environ.get('MOVE', 0)))      # MOVE=1: the second world, a touched thing changes places with another
+WORTH = [float(x) for x in os.environ.get('WORTH', '.03/.15/.1').split('/')]      # hunger a beat / food / hurt. .02/.25/.06 from 12-24 03:50: at the old values even a hand that knew everything starved in the second world
+FROM = [x for x in os.environ.get('FROM', '').split(',') if x]      # one a seed: '-' blank at birth, or a brain that learnt to see among pictures; the wires to the pushes are blank in both
 P5 = 5; ONE = torch.eye(P5, device=DEV); LINES = open('body/world.py', encoding='utf8').read(); _born, _full = Y.born, None
 def born(net, seed):
     sd = _born(net, seed).state_dict(); torch.manual_seed(seed + 9000); w = sd['act.2.weight'].shape[1]; a, b = torch.nn.Linear(w, 2 * P5), torch.nn.Linear(2 * K, 2 * P5, bias=False)
@@ -23,7 +25,7 @@ def fwd(net, p, look, rest, felt, sound, h):
 Y._fwd = fwd; SIGHT = None
 @torch.no_grad()
 def live(net, p, n, g, seed, care=1., act=False, reset=False, shut=False, others=False, strong=(.8, 1.2), flip=False, film=None):
-    global SIGHT; SIGHT = SIGHT or Sight(DEV); M = len(next(iter(p.values()))); Q = M * n; w = World(Q, seed, strong, flip, threads=min(14, Q), drain=.03 * care, gain=.15, hurt=.1 * care, move=MOVE); i = torch.arange(Q, device=DEV); H = p['cell.weight_hh_l0'].shape[2]; h = torch.zeros(M, n, N.HID[net], device=DEV); felt = torch.zeros(Q, 17, device=DEV); Z = [[] for _ in range(18)]
+    global SIGHT; SIGHT = SIGHT or Sight(DEV); M = len(next(iter(p.values()))); Q = M * n; w = World(Q, seed, strong, flip, threads=min(14, Q), drain=WORTH[0] * care, gain=WORTH[1], hurt=WORTH[2] * care, move=MOVE); i = torch.arange(Q, device=DEV); H = p['cell.weight_hh_l0'].shape[2]; h = torch.zeros(M, n, N.HID[net], device=DEV); felt = torch.zeros(Q, 17, device=DEV); Z = [[] for _ in range(18)]
     gl = torch.Generator(device=DEV).manual_seed(seed + 1); true = F.normalize(torch.randn(Q, 3, D, generator=gl, device=DEV), dim=2); W_ = lambda x: x.view(M, n, *x.shape[1:]); V = lambda x: x.view(M, 1, n, *x.shape[1:]); T_ = lambda a: torch.tensor(a, dtype=torch.float32, device=DEV)
     e = RetinaGPU(Q, 40, 120, device=DEV, newborn=True, fov_deg=(62., 22.)); every = torch.ones(Q, dtype=torch.bool, device=DEV); clock = 0.; near = []; keep = torch.empty(M, L, n, GL, BOX, dtype=torch.uint8, device=DEV) if act else None; count = torch.zeros(Q, 2, device=DEV); sound = torch.zeros(Q, 8, device=DEV); xyz = T_(w.things()); u = (xyz - SIGHT.cam) @ SIGHT.ax; spot = torch.stack([.5 - SIGHT.f * u[..., 0] / u[..., 2] / 120, .5 + SIGHT.f * u[..., 1] / u[..., 2] / 40], 2)
     for beat in range(L):
@@ -54,7 +56,10 @@ def exam(net, p, n=256, seed=880000):
     return out
 if __name__ == '__main__':
     torch.cuda.set_per_process_memory_fraction(float(os.environ.get('ROOM', .32))); net = 'corr'; test = sys.argv[1] == 'try'; tag, ups, seeds = ('t', 1, [91]) if test else (sys.argv[1], int(sys.argv[2]), [int(x) for x in sys.argv[3:]]); every, care0 = int(os.environ.get('EVERY', 30)), float(os.environ.get('CARE', .3)); n = N.B
-    sd = [born(net, q).state_dict() for q in seeds]; p = {k: torch.stack([q[k] for q in sd]).to(DEV) for k in sd[0] if k != 'eye'}; opt = N.Adam(p); g = torch.Generator(device=DEV).manual_seed(int(time.time())); H = []; print('weights', sum(v[0].numel() for v in p.values()), 'eye', sum(v[0].numel() for k, v in p.items() if k.startswith('eye_')), flush=True)
+    sd = [born(net, q).state_dict() for q in seeds]
+    for q, f in zip(sd, FROM):
+        if f != '-': old = torch.load(f'out/keep/{f}.pt', weights_only=True, map_location='cpu'); q.update({k: old[k].to(v) if 'eyeA' not in k else v * 0 for k, v in q.items() if k in old and not k.startswith('act.2')}); print('from', f, 'blank:', [k for k in q if k not in old or k.startswith('act.2') or 'eyeA' in k], flush=True)
+    p = {k: torch.stack([q[k] for q in sd]).to(DEV) for k in sd[0] if k != 'eye'}; opt = N.Adam(p); g = torch.Generator(device=DEV).manual_seed(int(time.time())); H = []; print('weights', sum(v[0].numel() for v in p.values()), 'eye', sum(v[0].numel() for k, v in p.items() if k.startswith('eye_')), flush=True)
     for u in range(1, ups + 1):
         care = min(1., care0 + (1 - care0) * u / 120); t = time.time(); Z = live(net, p, n, g, int(torch.randint(1 << 30, (1,), generator=g, device=DEV)), care, act=True); b = time.time(); c = live.count.mean(1); q0 = {k: v.clone() for k, v in p.items()} if test else 0; Y.learn(net, p, opt, Z, g); torch.cuda.synchronize(); del Z
         if u % 10 == 0 or test: print(time.strftime('%H:%M'), tag, 'u', u, 'while learning: food, other', [[round(float(x), 1) for x in y] for y in c], 'alive', [round(float(x), 2) for x in live.alive.mean(1)], 'looked at things', N.NEAR, f'live {b - t:.0f} s learn {time.time() - b:.0f} s', flush=True)
