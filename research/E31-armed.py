@@ -22,12 +22,12 @@ def fwd(net, p, look, rest, felt, sound, h):
     z = lin(p, 'thing.1', torch.tanh(z + lin(p, 'read', q))); o = (lin(p, 'act.2', torch.tanh(lin(p, 'act.0', y))) + lin(p, 'arm_mix', z.flatten(3))).view(M, T, n, P5, 2); return c, N.firm(o[..., 0]), lin(p, 'val', y)[..., 0], o[..., 1]
 Y._fwd = fwd; SIGHT = None
 @torch.no_grad()
-def live(net, p, n, g, seed, care=1., act=False, reset=False, shut=False, strong=(.8, 1.2), flip=False, film=None):
-    global SIGHT; SIGHT = SIGHT or Sight(DEV); M = len(next(iter(p.values()))); Q = M * n; w = World(Q, seed, strong, flip, threads=min(8, Q), drain=.03 * care, gain=.15, hurt=.1 * care, move=MOVE); i = torch.arange(Q, device=DEV); H = p['cell.weight_hh_l0'].shape[2]; h = torch.zeros(M, n, N.HID[net], device=DEV); felt = torch.zeros(Q, 17, device=DEV); Z = [[] for _ in range(18)]
+def live(net, p, n, g, seed, care=1., act=False, reset=False, shut=False, others=False, strong=(.8, 1.2), flip=False, film=None):
+    global SIGHT; SIGHT = SIGHT or Sight(DEV); M = len(next(iter(p.values()))); Q = M * n; w = World(Q, seed, strong, flip, threads=min(14, Q), drain=.03 * care, gain=.15, hurt=.1 * care, move=MOVE); i = torch.arange(Q, device=DEV); H = p['cell.weight_hh_l0'].shape[2]; h = torch.zeros(M, n, N.HID[net], device=DEV); felt = torch.zeros(Q, 17, device=DEV); Z = [[] for _ in range(18)]
     gl = torch.Generator(device=DEV).manual_seed(seed + 1); true = F.normalize(torch.randn(Q, 3, D, generator=gl, device=DEV), dim=2); W_ = lambda x: x.view(M, n, *x.shape[1:]); V = lambda x: x.view(M, 1, n, *x.shape[1:]); T_ = lambda a: torch.tensor(a, dtype=torch.float32, device=DEV)
     e = RetinaGPU(Q, 40, 120, device=DEV, newborn=True, fov_deg=(62., 22.)); every = torch.ones(Q, dtype=torch.bool, device=DEV); clock = 0.; near = []; keep = torch.empty(M, L, n, GL, BOX, dtype=torch.uint8, device=DEV) if act else None; count = torch.zeros(Q, 2, device=DEV); sound = torch.zeros(Q, 8, device=DEV); xyz = T_(w.things()); u = (xyz - SIGHT.cam) @ SIGHT.ax; spot = torch.stack([.5 - SIGHT.f * u[..., 0] / u[..., 2] / 120, .5 + SIGHT.f * u[..., 1] / u[..., 2] / 40], 2)
     for beat in range(L):
-        ang = T_(w.arm()); al = T_(w.alive); rest = torch.stack([T_(w.store), torch.zeros(Q, device=DEV)], 1); rgb = SIGHT(true, T_(w.things()), ang[:, 0], ang[:, 1], gl); rgb = rgb * 0 + 128 if shut else rgb
+        ang = T_(w.arm()); al = T_(w.alive); rest = torch.stack([T_(w.store), torch.zeros(Q, device=DEV)], 1); rgb = SIGHT(true, T_(w.things()), ang[:, 0], ang[:, 1], gl); rgb = rgb * 0 + 128 if shut else rgb.roll(1, 0) if others else rgb
         felt[:, :5] = torch.cat([ang.sin(), ang.cos(), T_(w.on >= 0)[:, None]], 1); felt = felt * al[:, None]; top = e.topheavy(rgb) * e.nb['top_w']; ctx = torch.cat([W_(rest), W_(felt), W_(sound), h[..., :H]], 2); s = Y.start(p, ctx); X, P_, O_, lpg = [], [], [], torch.zeros(Q, device=DEV)
         for j in range(GL):
             clock += .7
@@ -48,7 +48,7 @@ def live(net, p, n, g, seed, care=1., act=False, reset=False, shut=False, strong
     N.NEAR = round(float(torch.stack(near).mean()), 2); live.count = count.view(M, n, 2); live.alive = W_(T_(w.alive)); return [torch.stack([y.view(M, n, *y.shape[1:]) for y in z], 1) for z in Z if z] + ([keep] if act else [])
 def exam(net, p, n=256, seed=880000):
     M = len(next(iter(p.values()))); out = [{} for _ in range(M)]
-    for name, kw in dict(sees={}, shut=dict(shut=True), forgets=dict(reset=True), weak=dict(strong=(.55, .65)), strong=dict(strong=(1.4, 1.5))).items():
+    for name, kw in dict(sees={}, shut=dict(shut=True), others=dict(others=True), forgets=dict(reset=True), weak=dict(strong=(.55, .65)), strong=dict(strong=(1.4, 1.5))).items():
         live(net, p, n, None, seed, **kw); c = live.count; near = N.NEAR
         for m in range(M): out[m][name] = dict(food=round(float(c[m, :, 0].mean()), 2), other=round(float(c[m, :, 1].mean()), 2), right=round(float(c[m, :, 0].sum() / c[m].sum().clamp(min=1)), 3), alive=round(float(live.alive[m].mean()), 2), near=near)
     return out

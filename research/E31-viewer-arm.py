@@ -59,7 +59,7 @@ def kid(who):
             if (p['eyeA_mid'] == 0).all():      # a newborn's nerves grow used to what is there in its first moment, measured over many lives as in rearing
                 with GO: A.L, keep_ = 1, A.L; A.live('corr', p, 32, torch.Generator().manual_seed(1), 6999, act=True); A.L = keep_
             j = f.rsplit('_', 1)[0] + '.json' if f else ''; lived = (json.load(open(j))[-1]['u'] * 1024 if j and os.path.exists(j) else 0)
-        with GO: film = []; A.live('corr', p, 1, torch.Generator().manual_seed(seed), seed, act=True, film=film)      # acts as it does while being reared: by its own leanings, not always the strongest
+        with GO: film = []; A.MOVE = 'armmove' in (brain('grown')[0] or ''); A.live('corr', p, 1, torch.Generator().manual_seed(seed), seed, act=True, film=film)      # acts as it does while being reared: by its own leanings, not always the strongest
         seed += 1; ate = bad = 0; t0 = time.time(); col = torch.sigmoid(film[0]['look'] * 2.6)[:, :3].numpy() * .88 + .12; m.geom_rgba[G, :3] = col
         for b, q in enumerate(film):
             if C['mode'] != 'kids': break
