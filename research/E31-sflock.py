@@ -58,6 +58,7 @@ def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False, rate=Non
         felt = torch.cat([F.pad(ob[0], (0, 0, 0, 1))[i, e], EYE[e], EYE[a], rw[:, None] / nd[:, None] * 10], 1) * al[:, None]; d = nd
     return [torch.stack([y.view(M, n, *y.shape[1:]) for y in z], 1) for z in Z]
 HUNGRY, HUNGER = os.environ.get('HUNGRY', ''), float(os.environ.get('HUNGER', 1))
+FLOOR.update({x[0]: float(x[1:]) for x in os.environ.get('BARS', '').split()})      # BARS='A.61': pass line = this + .15 (E31, 12-23 12:30: A's line .76)
 MICRO = int(os.environ.get('MICRO', 1))
 def learn(net, p, opt, Z, g, epochs=4, parts=4, clip=.2, lam=.95):
     look, rest, felt, sound, a, lp0, V, R, M, _, _, dd = Z; m_, L, n = a.shape; adv = torch.zeros_like(R); last = nextv = torch.zeros(m_, n, device=DEV); s2 = lambda x: x.sum((1, 2), keepdim=True)

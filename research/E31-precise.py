@@ -1,7 +1,7 @@
 """Z: how fine a sense of time does each pace ask for? `clock`: one that knows this life's ripening time but whose inner clock errs by w (sd as a share of the time, fresh each meal) and waits b longer (best b taken): its score. `CHECKPOINT`: the infant's two halves (did not touch in the last second before / touched in the first second after), and when it first touches, as a share of the ripening time.   python precise.py clock | CHECKPOINT [SHEET] [wipe]"""
 import os,sys; os.environ['CUDA_VISIBLE_DEVICES']='-1'
 import torch, sflock as F, infant2 as I
-torch.set_num_threads(4); K=I.K; P=dict(uneven=(None,80),one=(1.,64),two=(.5,128),four=(.25,256)); f=sys.argv[1]; n=700 if f!='clock' else 1500
+torch.set_num_threads(3); K=I.K; NET='gru' if '-gru' in sys.argv[1] else 'hebb'; P=dict(uneven=(None,80),one=(1.,64),two=(.5,128),four=(.25,256)); f=sys.argv[1]; n=700 if f!='clock' else 1500
 SEED=int(sys.argv[2]) if len(sys.argv)>2 else 3; WIPE=len(sys.argv)>3
 def run(pace,L,act,seed=None):
     seed=SEED if seed is None else seed
@@ -28,9 +28,9 @@ if f=='clock':
 else:
     p={k:v.float()[None] for k,v in torch.load(f'out/{f}.pt',weights_only=True).items() if k!='eye'}; eye=torch.eye(I.A); i=torch.arange(n); print(f,'sheet',SEED,'memory wiped each look' if WIPE else '')
     for q,(pace,L) in P.items():
-        st=dict(h=torch.zeros(1,n,F.HID['hebb']),felt=torch.zeros(n,I.D+2*I.A+1),d=torch.ones(n),look=None)
+        st=dict(h=torch.zeros(1,n,F.HID[NET]),felt=torch.zeros(n,I.D+2*I.A+1),d=torch.ones(n),look=None)
         def act(W,t):
-            V=lambda x:x.view(1,1,n,*x.shape[1:]); st['look']=W.look; st['h'],lg,_,_=F.fwd('hebb',p,V(W.look),V(torch.stack([W.store,W.lamp],1)),V(st['felt']),V(W.sound),st['h']*(0. if WIPE else 1.),st['d'].view(1,1,n)); a=lg.view(n,I.A).argmax(1); d=W.dt.clone(); st['d']=d; s0=W.step
+            V=lambda x:x.view(1,1,n,*x.shape[1:]); st['look']=W.look; st['h'],lg,_,_=F.fwd(NET,p,V(W.look),V(torch.stack([W.store,W.lamp],1)),V(st['felt']),V(W.sound),st['h']*(0. if WIPE else 1.),st['d'].view(1,1,n)); a=lg.view(n,I.A).argmax(1); d=W.dt.clone(); st['d']=d; s0=W.step
             def step(a_): r=s0(a_); W.step=s0; st['felt']=torch.cat([torch.nn.functional.pad(st['look'],(0,0,0,1))[i,r[1]],eye[r[1]],eye[a_],(r[0]/(d if FELT else 1.))[:,None]*10],1); return r
             W.step=step; return a
         FELT=True
