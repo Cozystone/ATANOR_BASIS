@@ -29,6 +29,13 @@ def lin(p, k, x):
 SPREAD = float(os.environ.get('SPREAD', 0))      # SPREAD=b (12-24 06:15, net corr only): the rows of the memory sheet are born to fade at different speeds: row 0 as before, the last row's keep is b higher before the squash (b=6: half gone after 16 beats .. after some thousands). No new weight, no new signal. 0 = as before
 FIRM = float(os.environ.get('FIRM', 0))   # FIRM=R (12-23): the four wishes to act share one bounded strength (divisive normalisation, as in living nerve sheets): turned as freely as before, never longer than R. When wholly sure of one act, each other keeps about exp(-1.15 R). 0 = off, as before
 FALL = float(os.environ.get('FALL', 0))   # FALL=c (12-23 22:40): no wish falls further than c behind the strongest one; wishes close together are left as they are (FIRM pressed them together fivefold). Wholly sure of one act, each other keeps about exp(-c). 0 = off
+CELLS, ON, ROWS = int(os.environ.get('CELLS', 0)), int(os.environ.get('ON', 8)), 4      # CELLS=256 (12-24 07:25, net corr only): a second memory sheet, 4 rows wide, whose key is the look of a thing spread over many cells by wiring fixed at birth, only the ON strongest speaking (as the fly's mushroom body and the dentate gyrus keep like things apart). Written under the look of what was just touched, by the same error-mending rule; what to write, when, how fast it fades and how to use it are learnt. Told: that looks are filed apart. Not told: what is good. 0 = as before
+if CELLS: WIRE = torch.randn(CELLS, D, generator=torch.Generator().manual_seed(77)).to(DEV)
+@torch.no_grad()
+def cells(x): z = x @ WIRE.T; t = z.topk(ON, -1).values; z = (z >= t[..., -1:]) * z.clamp(min=0); return F.normalize(z, dim=-1) * (x.square().sum(-1, keepdim=True) > 1e-6)
+def grown(sd, seed=0):      # the second sheet's wires, added to a brain that has none
+    g = torch.Generator().manual_seed(5000 + seed); H = sd['cell.weight_hh_l0'].shape[1]; R = lambda a, b, k: torch.randn(a, b, generator=g) * k
+    return {**sd, 'post2.weight': R(ROWS, H, H ** -.5), 'post2.bias': torch.zeros(ROWS), 'gate2.weight': R(2, H, .1 * H ** -.5), 'gate2.bias': torch.tensor([0., 6.]), 'read2.weight': R(128, ROWS, .1 * ROWS ** -.5)}
 def firm(l):
     if FALL: d = l.amax(-1, keepdim=True) - l; return -d / (1 + (d / FALL) ** 2).sqrt()
     if not FIRM: return l
@@ -44,7 +51,9 @@ def fwd(net, p, look, rest, felt, sound, h):
         P, Q = p['look.weight'].shape[1], p['post.weight'].shape[1]; pre = torch.tanh(lin(p, 'pre', torch.cat([y, x], 3))) / P ** .5; g, keep = lin(p, 'gate', y).unbind(3); g = g.sigmoid(); keep = keep.sigmoid() if not SPREAD else (keep[..., None] + torch.linspace(0, SPREAD, Q, device=y.device)).sigmoid(); post = torch.tanh(lin(p, 'post', y)) * (1 if net in ('corr', 'unit') else g[..., None] * 2); key = lin(p, 'look', look)
         if net == 'unit': pre = F.normalize(pre, dim=3); g = g * .5      # NET=unit (E31, 12-23 16:00): corr, with what is written on at length one, so the gate alone sets the share of the error put right at once, 0 to 1
         if net in ('corr', 'unit'):
-            f = lambda v: v.transpose(1, 2).reshape(M * n, T, *v.shape[3:]); S, q = corr(h[..., H:].reshape(M * n, Q, P), f(keep), f(g), f(post), f(pre), f(key)); q = q.view(M, n, T, K, Q).transpose(1, 2); c = torch.cat([c, S.reshape(M, n, Q * P)], 2)
+            f = lambda v: v.transpose(1, 2).reshape(M * n, T, *v.shape[3:]); S, q = corr(h[..., H:H + Q * P].reshape(M * n, Q, P), f(keep), f(g), f(post), f(pre), f(key)); q = q.view(M, n, T, K, Q).transpose(1, 2); c = torch.cat([c, S.reshape(M, n, Q * P)], 2)
+            if CELLS and net == 'corr':
+                g2, k2 = lin(p, 'gate2', y).sigmoid().unbind(3); S2, q2 = corr(h[..., H + Q * P:].reshape(M * n, ROWS, CELLS), f(k2), f(g2) * .5, f(torch.tanh(lin(p, 'post2', y))), f(cells(felt[..., :D])), f(cells(look))); c = torch.cat([c, S2.reshape(M, n, ROWS * CELLS)], 2); z = z + lin(p, 'read2', q2.view(M, n, T, K, ROWS).transpose(1, 2))
         elif T == 1: S = h[..., H:].view(M * n, Q, P) * keep[:, 0].reshape(M * n, 1, 1) + post[:, 0].reshape(M * n, Q, 1) * pre[:, 0].reshape(M * n, 1, P); q = (key[:, 0].reshape(M * n, K, P) @ S.transpose(1, 2)).view(M, 1, n, K, Q); c = torch.cat([c, S.view(M, n, Q * P)], 2)
         else:
             c0 = keep.clamp(min=1e-6).log().cumsum(1).transpose(1, 2).reshape(M * n, T); dec = (c0[:, :, None] - c0[:, None]).clamp(max=0).exp().tril(); f = lambda v: v.transpose(1, 2).reshape(M * n, *v.shape[1:2], *v.shape[3:])
@@ -52,7 +61,7 @@ def fwd(net, p, look, rest, felt, sound, h):
         z = z + lin(p, 'read', q)
     z = lin(p, 'thing.1', torch.tanh(z)); o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', y))).view(M, T, n, A, 2) + F.pad(z, (0, 0, 0, 1)); return c, firm(o[..., 0]), lin(p, 'val', y)[..., 0], o[..., 1]
 QUEUE = os.environ.get('QUEUE', 'flock.txt')
-HID = dict(gru=192, hebb=176 + 24 * 12, corr=176 + 24 * 12, unit=176 + 24 * 12, big=256 + 40 * 24); EYE = torch.eye(A, device=DEV)
+HID = dict(gru=192, hebb=176 + 24 * 12, corr=176 + 24 * 12, unit=176 + 24 * 12, big=256 + 40 * 24); HID['corr'] += ROWS * CELLS; EYE = torch.eye(A, device=DEV)
 @torch.no_grad()
 def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False):
     """plan: for every infant a dict kind -> lives (every infant the same total). Returns the lives' record, M x T x n."""

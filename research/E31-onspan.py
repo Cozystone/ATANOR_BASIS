@@ -50,7 +50,7 @@ def comeback(p, gap, n=2048):      # right acts in the first 12 beats of a room 
         a = f(stretch(p, h, felt, g, True, False, False, again=R)[0]); b = f(stretch(p, h, felt, g, True, False, False)[0]); d.append(torch.stack([a, b]))
     I.Base.floor = 0.; return torch.stack(d).mean(0).cpu()
 if __name__ == '__main__':      # python onhome.py UPDATES home|roam BRAIN...
-    U, arm, tags = int(sys.argv[1]), sys.argv[2], sys.argv[3:]; sd = [torch.load(f'out/keep/{t}.pt', weights_only=True, map_location=DEV) for t in tags]; names = [f'{arm} {t[-3:]}' for t in tags]
+    U, arm, tags = int(sys.argv[1]), sys.argv[2], sys.argv[3:]; sd = [torch.load(f'out/keep/{t}.pt', weights_only=True, map_location=DEV) for t in tags]; sd = [{k: v.to(DEV) for k, v in F.grown({k: v.cpu() for k, v in q.items()}, int(x[-3:])).items()} if F.CELLS and 'post2.weight' not in q else q for q, x in zip(sd, tags)]; names = [f'{arm} {t[-3:]}' for t in tags]
     p = {k: torch.stack([s[k] for s in sd]).float() for k in sd[0] if k != 'eye'}; opt = F.Adam(p); M, n = len(sd), F.B; g = torch.Generator(device=DEV).manual_seed(4200); BACK = float(F.os.environ.get('BACK', .5)); lot = __import__('random').Random(7); h = torch.zeros(M, n, H, device=DEV); felt = torch.zeros(M * n, D + 2 * A + 1, device=DEV); log = []
     for u in range(U + 1):
         if u % EVERY == 0:
