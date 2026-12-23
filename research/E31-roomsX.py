@@ -1,0 +1,27 @@
+"""X: the maker of mixed rooms, second make (E31, 12-23). Every life draws its rules from pieces; nothing says which are on.
+look  off: four things, each with its own worth.  on: every beat new things, worth lies on one side of a hidden direction of looks.
+flip  on: now and then all worths turn over at once.        hand  on: the acts are wired to other places.
+sign  0 none | 1 the lamp | 2 the first word | 3 the second word: that sign, when it shows its other face, turns all worths round. All three signs flicker in every life; at most one means anything.
+(First make had the lamp alone: "keep lamp-on and lamp-off apart, trust the new" scored .92 on unlived mixes against .96 for one who works the rules out. No use.)
+Each beat: one good thing, one bad thing, one blank place. Beats count for the score only in lives with flip on: elsewhere a plain habit does as well."""
+import itertools, os, torch
+import infant2 as I
+from infant2 import D, K, W, DEV, GAIN, PERMS
+from torch.nn import functional as F
+MIX = torch.tensor(list(itertools.product((0, 1), (0, 1), (0, 1), (0, 1, 2, 3))), device=DEV)      # look flip hand sign
+HELD = (MIX[:, 0] + 2 * MIX[:, 1] + MIX[:, 2] * 3 + MIX[:, 3]) % 4 == 3                              # 8 of 32, every piece still lived
+FLIP = float(os.environ.get('FLIP', .08)); SIGN = I.fix(11, 2, 2, W) * .7; WIRES = PERMS[1:]
+class WX(I.Base):
+    only = None
+    def start(s):
+        c = torch.where(HELD if s.hid else ~HELD)[0]; s.set(MIX[c[s.ri(len(c), s.n)]])
+    def set(s, mix):
+        s.mix = mix; s.base = s.looks(4); s.axis = s.looks(1)[:, 0]; s.turn = torch.ones(s.n, device=DEV); s.wire = torch.where(mix[:, 2, None] > 0, WIRES[s.ri(23, s.n)], torch.arange(K + 1, device=DEV))
+    def sense(s):
+        s.turn = torch.where((s.r(s.n) < FLIP) & (s.mix[:, 1] > 0), -s.turn, s.turn); s.face = s.ri(2, s.n, 3); s.lamp = s.face[:, 0].float(); s.sound = SIGN[0][s.face[:, 1]] + SIGN[1][s.face[:, 2]]
+        sg = s.turn * torch.where((s.mix[:, 3] > 0) & (s.face[s.i, (s.mix[:, 3] - 1).clamp(min=0)] > 0), -1., 1.)
+        u = s.looks(2); u = u - (u @ s.axis[:, :, None]) * s.axis[:, None]; side = torch.stack([sg, -sg], 1); fresh = F.normalize(F.normalize(u, dim=2) + .7 * side[:, :, None] * s.axis[:, None], dim=2)
+        k = s.ri(2, s.n, 2); old = torch.stack([torch.where(sg > 0, k[:, 0], k[:, 0] + 2), torch.where(sg > 0, k[:, 1] + 2, k[:, 1])], 1); pair = torch.where(s.mix[:, 0, None, None] > 0, fresh, s.base[s.i[:, None], old])
+        o = s.order(); s.look = torch.cat([pair, torch.zeros(s.n, 1, D, device=DEV)], 1)[s.i[:, None], o]; s.v = torch.tensor([GAIN, -GAIN / 2, 0.], device=DEV)[o]; s.best = s.v.argmax(1); s.probe = (s.t >= 24) & (s.mix[:, 1] > 0)
+    def eff(s, a): return s.wire[s.i, a]
+I.WORLDS['X'] = WX; I.FLOOR['X'] = .72      # best plain habit where worths turn over; one who works the rules out .91
