@@ -56,6 +56,7 @@ def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False, rate=Non
         for z, x in zip(Z, (*ob, a, lp[i, a], v.reshape(N), rw, al, ok.float(), pr.float(), d)): z.append(x)
         felt = torch.cat([F.pad(ob[0], (0, 0, 0, 1))[i, e], EYE[e], EYE[a], rw[:, None] / nd[:, None] * 10], 1) * al[:, None]; d = nd
     return [torch.stack([y.view(M, n, *y.shape[1:]) for y in z], 1) for z in Z]
+MICRO = int(os.environ.get('MICRO', 1))
 def learn(net, p, opt, Z, g, epochs=4, parts=4, clip=.2, lam=.95):
     look, rest, felt, sound, a, lp0, V, R, M, _, _, dd = Z; m_, L, n = a.shape; adv = torch.zeros_like(R); last = nextv = torch.zeros(m_, n, device=DEV); s2 = lambda x: x.sum((1, 2), keepdim=True)
     for t in reversed(range(L)):
@@ -63,11 +64,14 @@ def learn(net, p, opt, Z, g, epochs=4, parts=4, clip=.2, lam=.95):
         on = M[:, t + 1] if t + 1 < L else torch.zeros(m_, n, device=DEV); d = R[:, t] * 10 + GAMt * nextv * on - V[:, t]; last = d + GAMt * lamt * last * on; adv[:, t] = last; nextv = V[:, t]
     ret = adv + V; mu = s2(adv * M) / s2(M); sd = (s2((adv - mu) ** 2 * M) / s2(M)).sqrt(); adv = (adv - mu) / (sd + 1e-6); ks = list(p)
     for _ in range(epochs):
-        for q in torch.randperm(n, generator=g, device=DEV).chunk(parts):
-            m = M[:, :, q]; cnt = m.sum((1, 2)); f = lambda x: (x * m).sum((1, 2)) / cnt; pr = {k: v.detach().requires_grad_() for k, v in p.items()}
-            _, lg, v, fo = fwd(net, pr, look[:, :, q], rest[:, :, q], felt[:, :, q], sound[:, :, q], torch.zeros(m_, len(q), HID[net], device=DEV), dd[:, :, q]); lp = lg.log_softmax(3); aa = a[:, :, q, None]; k = (lp.gather(3, aa)[..., 0] - lp0[:, :, q]).exp(); ad = adv[:, :, q]
-            loss = -f(torch.min(k * ad, k.clamp(1 - clip, 1 + clip) * ad)) + .5 * f((v - ret[:, :, q]) ** 2) + f((fo.gather(3, aa)[..., 0] - R[:, :, q] * 10) ** 2) - ENT * f(-(lp.exp() * lp).sum(3))
-            opt.step(p, dict(zip(ks, torch.autograd.grad(loss.sum(), [pr[k] for k in ks], allow_unused=True))))
+        for qq in torch.randperm(n, generator=g, device=DEV).chunk(parts):
+            cnt = M[:, :, qq].sum((1, 2)); G_ = None
+            for q in qq.chunk(MICRO):      # one step from the whole part, its push added up in MICRO pieces (memory only)
+                m = M[:, :, q]; f = lambda x: (x * m).sum((1, 2)) / cnt; pr = {k: v.detach().requires_grad_() for k, v in p.items()}
+                _, lg, v, fo = fwd(net, pr, look[:, :, q], rest[:, :, q], felt[:, :, q], sound[:, :, q], torch.zeros(m_, len(q), HID[net], device=DEV), dd[:, :, q]); lp = lg.log_softmax(3); aa = a[:, :, q, None]; k = (lp.gather(3, aa)[..., 0] - lp0[:, :, q]).exp(); ad = adv[:, :, q]
+                loss = -f(torch.min(k * ad, k.clamp(1 - clip, 1 + clip) * ad)) + .5 * f((v - ret[:, :, q]) ** 2) + f((fo.gather(3, aa)[..., 0] - R[:, :, q] * 10) ** 2) - ENT * f(-(lp.exp() * lp).sum(3))
+                g_ = torch.autograd.grad(loss.sum(), [pr[k] for k in ks], allow_unused=True); G_ = g_ if G_ is None else [None if x is None else x + y for x, y in zip(G_, g_)]
+            opt.step(p, dict(zip(ks, G_)))
 class Adam:
     """each infant its own: own step count, own clipping"""
     def __init__(s, p): s.m = {k: torch.zeros_like(v) for k, v in p.items()}; s.v = {k: torch.zeros_like(v) for k, v in p.items()}; s.t = torch.zeros(len(next(iter(p.values()))), device=DEV)
@@ -131,7 +135,7 @@ def take(room):
     a, b = q[:room], q[room:]
     if a: open(QUEUE, 'w', newline='\n').write('\n'.join(b) + ('\n' if b else ''))
     out = []
-    for x in a: t = x.split(); out.append(dict(tag=t[0], net=t[1], seed=int(t[2]), ups=int(t[3]), kinds=t[4], pat=int(t[5]) if len(t) > 5 else 180, every=60 if len(t[4]) == 1 else 150, care=float(t[6]) if len(t) > 6 else CARE, frm=t[7] if len(t) > 7 else ''))
+    for x in a: t = x.split(); out.append(dict(tag=t[0], net=t[1], seed=int(t[2]), ups=int(t[3]), kinds=t[4], pat=int(t[5]) if len(t) > 5 else 180, every=int(os.environ.get('EVERY', 60 if len(t[4]) == 1 else 150)), care=float(t[6]) if len(t) > 6 else CARE, frm=t[7] if len(t) > 7 else ''))
     return out
 if __name__ == '__main__':
     slots = int(sys.argv[1]); g = torch.Generator(device=DEV).manual_seed(int(time.time())); fl = {}; idle = 0
