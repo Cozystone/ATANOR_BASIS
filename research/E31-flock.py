@@ -123,6 +123,11 @@ def season(j):
     todo = [k for k in j['kinds'] if G.get(k, 0) < .15 and k != f] or [k for k in j['kinds'] if G.get(k, 0) < .15]
     if not todo: j['focus'] = None; return ''
     f = min(todo, key=lambda k: (had.get(k, -1), G.get(k, 0))); had[f] = j['u']; j['focus'], j['since'] = f, j['u']; say(time.strftime('%H:%M'), 'SEASON', j['tag'], j['seed'], j['u'], f); return f + '.5'
+SHELTER = float(os.environ.get('SHELTER', 0))
+def harm_of(j):
+    """SHELTER=.54 (with SEASON): each season opens with a new shelter, harm rising from none to whole over that many million lives"""
+    if SHELTER and j.get('focus'): return min(1., (j['u'] - j['since']) * B / 1e6 / SHELTER)
+    return min(1., j['u'] * B / 1e6 / j['care']) if j['care'] else 1.
 class Flock:
     def __init__(s, net): s.net, s.jobs, s.p, s.opt = net, [], None, None
     def add(s, js):
@@ -136,7 +141,7 @@ class Flock:
         t = torch.tensor(idx, device=DEV, dtype=torch.long); s.jobs = [s.jobs[i] for i in idx]; s.p = {k: v[t] for k, v in s.p.items()}; s.opt.t = s.opt.t[t]; s.opt.m = {k: v[t] for k, v in s.opt.m.items()}; s.opt.v = {k: v[t] for k, v in s.opt.v.items()}
     def turn(s, g):
         for j in s.jobs: j['u'] += 1
-        harm = torch.tensor([min(1., j['u'] * B / 1e6 / j['care']) if j['care'] else 1. for j in s.jobs], device=DEV); learn(s.net, s.p, s.opt, live(s.net, s.p, [j['share'] for j in s.jobs], g, harm=harm, act=True), g)
+        harm = torch.tensor([harm_of(j) for j in s.jobs], device=DEV); learn(s.net, s.p, s.opt, live(s.net, s.p, [j['share'] for j in s.jobs], g, harm=harm, act=True), g)
         done = set(); due = {}
         for i, j in enumerate(s.jobs):
             if j['u'] % j['every'] == 0 or j['u'] == j['ups']: due.setdefault(j['kinds'] if len(j['kinds']) == 1 else os.environ.get('EXAM', 'ADFGHMPRS'), []).append(i)
