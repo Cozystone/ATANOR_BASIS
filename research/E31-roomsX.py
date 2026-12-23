@@ -25,3 +25,10 @@ class WX(I.Base):
         o = s.order(); s.look = torch.cat([pair, torch.zeros(s.n, 1, D, device=DEV)], 1)[s.i[:, None], o]; s.v = torch.tensor([GAIN, -GAIN / 2, 0.], device=DEV)[o]; s.best = s.v.argmax(1); s.probe = (s.t >= 24) & (s.mix[:, 1] > 0)
     def eff(s, a): return s.wire[s.i, a]
 I.WORLDS['X'] = WX; I.FLOOR['X'] = .72      # best plain habit where worths turn over; one who works the rules out .91
+LOAD = (MIX[:, 1] + MIX[:, 2] + (MIX[:, 3] > 0)).float()      # how many of flip, hand, sign are on
+class Wx(WX):
+    """x: the same rooms and the same held mixes, but in rearing plain lives are commoner: a mix with one more piece on is three times rarer. The same from first life to last, no timetable."""
+    def start(s):
+        if s.hid: return super().start()
+        w = 3. ** -LOAD * ~HELD * torch.where(MIX[:, 3] > 0, 1 / 3, 1.); c = w.cumsum(0) / w.sum(); s.set(MIX[torch.searchsorted(c, s.r(s.n)).clamp(max=len(MIX) - 1)])
+I.WORLDS['x'] = Wx; I.FLOOR['x'] = .72
