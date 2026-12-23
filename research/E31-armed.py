@@ -23,6 +23,20 @@ def fwd(net, p, look, rest, felt, sound, h):
     f = lambda v: v.transpose(1, 2).reshape(M * n, T, *v.shape[3:]); S, q = N.corr(h[..., H:].reshape(M * n, Q, P), f(keep), f(g), f(post), f(pre), f(key)); q = q.view(M, n, T, K, Q).transpose(1, 2); c = torch.cat([y[:, -1], S.reshape(M, n, Q * P)], 2)
     z = lin(p, 'thing.1', torch.tanh(z + lin(p, 'read', q))); o = (lin(p, 'act.2', torch.tanh(lin(p, 'act.0', y))) + lin(p, 'arm_mix', z.flatten(3))).view(M, T, n, P5, 2); return c, N.firm(o[..., 0]), lin(p, 'val', y)[..., 0], o[..., 1]
 Y._fwd = fwd; SIGHT = None
+DRAWN = int(os.environ.get('DRAWN', 0))      # DRAWN=1 (12-24 05:55): the eye's twelve landing places are no longer fixed dots of the picture: each slides to the middle of whatever stands out near it (as living eyes land on the middle of a thing). Which place to go to is still its own choice; nothing says what is good. 0 = as before
+class Drawn(RetinaGPU):
+    @torch.no_grad()
+    def drawn(s, rgb):
+        x = rgb.float() / 255; out = (x - x.flatten(1, 2).median(1).values[:, None, None]).square().sum(3).sqrt(); out = (out - .12).clamp(min=0); U, V = torch.arange(s.W, device=s.dev) + .5, torch.arange(s.H, device=s.dev) + .5; c = s.cand * torch.tensor([s.W, s.H], device=s.dev, dtype=torch.float32); c = c[None].expand(s.n, -1, -1).clone()
+        for wx, wy in ((13., 8.), (9., 7.), (6., 6.), (6., 6.)):      # row and column weights apart: the same sums, a thousandth of the room
+            gx, gy = (-(U - c[..., :1]).square() / (2 * wx * wx)).exp(), (-(V - c[..., 1:]).square() / (2 * wy * wy)).exp(); rows = torch.bmm(gy, out); w = rows * gx; t = w.sum(2, keepdim=True); m = torch.stack([(w * U).sum(2), (torch.bmm(gx, out.transpose(1, 2)) * gy * V).sum(2)], 2) / t.clamp(min=1e-6); c = torch.where(t > .5, m, c)
+        s.place = c / torch.tensor([s.W, s.H], device=s.dev, dtype=torch.float32)
+    @torch.no_grad()
+    def topheavy(s, rgb): s.drawn(rgb); return super().topheavy(rgb)
+    @torch.no_grad()
+    def choose(s, scores, rgb=None, t=None, span=1., which=None):
+        x0, y0, owed = s.cx.clone(), s.cy.clone(), s.pending >= 0; k = super().choose(scores, rgb, t, span, which); go = k >= 0; q = s.place[torch.arange(s.n, device=s.dev), k.clamp(min=0)]; f = torch.where(owed, 1., s.nb['hypo']); s.cx = torch.where(go, x0 + f * (q[:, 0] - x0), s.cx); s.cy = torch.where(go, y0 + f * (q[:, 1] - y0), s.cy); s._clamp(); return k
+if DRAWN: RetinaGPU = Drawn
 @torch.no_grad()
 def live(net, p, n, g, seed, care=1., act=False, reset=False, shut=False, others=False, strong=(.8, 1.2), flip=False, film=None):
     global SIGHT; SIGHT = SIGHT or Sight(DEV); M = len(next(iter(p.values()))); Q = M * n; w = World(Q, seed, strong, flip, threads=min(14, Q), drain=WORTH[0] * care, gain=WORTH[1], hurt=WORTH[2] * care, move=MOVE); i = torch.arange(Q, device=DEV); H = p['cell.weight_hh_l0'].shape[2]; h = torch.zeros(M, n, N.HID[net], device=DEV); felt = torch.zeros(Q, 17, device=DEV); Z = [[] for _ in range(18)]
