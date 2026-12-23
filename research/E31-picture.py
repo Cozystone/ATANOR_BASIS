@@ -2,10 +2,10 @@
 eight measures -> colour (3), size, tallness, lean, stripes' darkness, stripes' closeness. (First try had corner-ness as the eighth: the picture told .03 of it.) Blank place: bare table. Place and light wander a little from beat to beat, so the same thing never gives the same dots twice."""
 import torch
 H, W3 = 20, 60       # dots, three places side by side
-def draw(look, g=None, wander=True):
-    """look: n x 3 x 8 -> n x 3 x H x W3, 0..1"""
+def draw(look, g=None, wander=True, k=1):
+    """look: n x 3 x 8 -> n x 3 x H*k x W3*k, 0..1 (k: finer dots)"""
     n, dev = len(look), look.device; q = torch.sigmoid(look * 2.6); blank = look.abs().sum(2) == 0; r = lambda *z: torch.rand(*z, generator=g, device=dev) * 2 - 1 if wander else torch.zeros(*z, device=dev)
-    y, x = torch.meshgrid(torch.arange(H, device=dev) + .5, torch.arange(20, device=dev) + .5, indexing='ij'); at = r(n, 3, 2) * 1.6; light = 1 + .08 * r(n, 1, 1, 1)
+    y, x = torch.meshgrid((torch.arange(H * k, device=dev) + .5) / k, (torch.arange(20 * k, device=dev) + .5) / k, indexing='ij'); at = r(n, 3, 2) * 1.6; light = 1 + .08 * r(n, 1, 1, 1)
     X, Y = x - 10 - at[..., 0, None, None], y - 10 - at[..., 1, None, None]; f = lambda k: q[..., k, None, None]
     lean = (f(5) - .5) * 2.4; X, Y = X * lean.cos() + Y * lean.sin(), -X * lean.sin() + Y * lean.cos(); size = 3.6 + 3.6 * f(3); tall = torch.exp((f(4) - .5) * 1.1); u, v = (X * tall).abs() / size, (Y / tall).abs() / size
     p = 2.8; d = (u.clamp(min=1e-4) ** p + v.clamp(min=1e-4) ** p) ** (1 / p); m = torch.sigmoid((1 - d) * size * 1.6) * ~blank[..., None, None]; stripe = 1 - (.25 + .6 * f(6)) * (.5 + .5 * torch.sin(Y * (.8 + 1.5 * f(7))))
