@@ -12,13 +12,13 @@ MIX = torch.tensor(list(itertools.product((0, 1), (0, 1), (0, 1), (0, 1, 2, 3)))
 HELD = (MIX[:, 0] + 2 * MIX[:, 1] + MIX[:, 2] * 3 + MIX[:, 3]) % 4 == 3                              # 8 of 32, every piece still lived
 FLIP = float(os.environ.get('FLIP', .08)); SIGN = I.fix(11, 2, 2, W) * .7; WIRES = PERMS[1:]
 class WX(I.Base):
-    only = None
+    only, pace = None, None
     def start(s):
         c = torch.where(HELD if s.hid else ~HELD)[0]; s.set(MIX[c[s.ri(len(c), s.n)]])
     def set(s, mix):
         s.mix = mix; s.base = s.looks(4); s.axis = s.looks(1)[:, 0]; s.turn = torch.ones(s.n, device=DEV); s.wire = torch.where(mix[:, 2, None] > 0, WIRES[s.ri(23, s.n)], torch.arange(K + 1, device=DEV))
     def sense(s):
-        s.turn = torch.where((s.r(s.n) < FLIP) & (s.mix[:, 1] > 0), -s.turn, s.turn); s.face = s.ri(2, s.n, 3); s.lamp = s.face[:, 0].float(); s.sound = SIGN[0][s.face[:, 1]] + SIGN[1][s.face[:, 2]]
+        s.turn = torch.where((s.r(s.n) < FLIP) & (s.mix[:, 1] > 0), -s.turn, s.turn); s.face = s.ri(2, s.n, 3) if s.pace is None or s.t == 0 else s.face ^ (s.r(s.n, 3) < s.pace[:, None]).long(); s.lamp = s.face[:, 0].float(); s.sound = SIGN[0][s.face[:, 1]] + SIGN[1][s.face[:, 2]]
         sg = s.turn * torch.where((s.mix[:, 3] > 0) & (s.face[s.i, (s.mix[:, 3] - 1).clamp(min=0)] > 0), -1., 1.)
         u = s.looks(2); u = u - (u @ s.axis[:, :, None]) * s.axis[:, None]; side = torch.stack([sg, -sg], 1); fresh = F.normalize(F.normalize(u, dim=2) + .7 * side[:, :, None] * s.axis[:, None], dim=2)
         k = s.ri(2, s.n, 2); old = torch.stack([torch.where(sg > 0, k[:, 0], k[:, 0] + 2), torch.where(sg > 0, k[:, 1] + 2, k[:, 1])], 1); pair = torch.where(s.mix[:, 0, None, None] > 0, fresh, s.base[s.i[:, None], old])
@@ -32,3 +32,9 @@ class Wx(WX):
         if s.hid: return super().start()
         w = 3. ** -LOAD * ~HELD * torch.where(MIX[:, 3] > 0, 1 / 3, 1.); c = w.cumsum(0) / w.sum(); s.set(MIX[torch.searchsorted(c, s.r(s.n)).clamp(max=len(MIX) - 1)])
 I.WORLDS['x'] = Wx; I.FLOOR['x'] = .72
+class Wy(Wx):
+    """y: as x, but signs have their own pace in every life: some change face hardly ever, some nearly every beat (.04 to .5 a beat, even on a log scale). A slow sign that means something looks like a world that turns over now and then, which infants already cope with; there it first pays to watch the sign. The exam keeps the fast signs."""
+    def start(s):
+        super().start()
+        if not s.hid: s.pace = .04 * 12.5 ** s.r(s.n)
+I.WORLDS['y'] = Wy; I.FLOOR['y'] = .72
