@@ -1,11 +1,11 @@
 """What the eye across the table is shown, for thousands of infants at once: the arm out of its baked postures, the things laid in where the physics has them, nearer hides farther. A thing's eight measures become colour, size, tallness, lean, stripes, as in picture.py.   python sight.py: check and speed"""
-import torch, pathlib
+import torch, pathlib, os
 class Sight:
     def __init__(s, dev='cuda'):
-        b = torch.load(pathlib.Path(__file__).parent / 'baked.pt', weights_only=True); s.dev = dev; s.rgb, s.far = b['rgb'].to(dev), b['far'].to(dev); s.y0, s.y1, s.p0, s.p1 = (float(b[k][i]) for k in ('yaw', 'pitch') for i in (0, -1)); s.NY, s.NP, s.H, s.W = s.far.shape
+        b = torch.load(pathlib.Path(__file__).parent / os.environ.get('BAKED', 'baked.pt'), weights_only=True); s.dev = dev; s.rgb, s.far = b['rgb'].to(dev), b['far'].to(dev); s.y0, s.y1, s.p0, s.p1 = (float(b[k][i]) for k in ('yaw', 'pitch') for i in (0, -1)); s.NY, s.NP, s.H, s.W = s.far.shape
         s.cam, s.ax = b['cam'].float().to(dev), b['axes'].float().to(dev); s.f = s.H / 2 / torch.tan(torch.deg2rad(torch.tensor(b['fovy'] / 2))).item(); v, u = torch.meshgrid(torch.arange(s.H, device=dev) + .5, torch.arange(s.W, device=dev) + .5, indexing='ij'); s.u, s.v = u, v
     @torch.no_grad()
-    def __call__(s, look, pos, yaw, pitch, g=None, wander=True, real=.022):
+    def __call__(s, look, pos, yaw, pitch, g=None, wander=True, real=float(os.environ.get('HALF', .022))):
         """look n x 3 x 8 (all zero: no thing), pos n x 3 x 3 metres, yaw/pitch n -> n x H x W x 3, 0..255"""
         i = ((yaw - s.y0) / (s.y1 - s.y0) * (s.NY - 1)).round().long().clamp(0, s.NY - 1); j = ((pitch - s.p0) / (s.p1 - s.p0) * (s.NP - 1)).round().long().clamp(0, s.NP - 1); img, far = s.rgb[i, j].float(), s.far[i, j].clone()
         q = torch.sigmoid(look * 2.6); blank = look.abs().sum(2) == 0; e = (pos - s.cam) @ s.ax; z = -e[..., 2]; cu, cv = s.W / 2 + s.f * e[..., 0] / z, s.H / 2 - s.f * e[..., 1] / z

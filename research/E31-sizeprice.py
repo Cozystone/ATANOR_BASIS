@@ -1,0 +1,10 @@
+"""If the eye looked straight at a thing on the arm's table, how much of its looks could be told, by how large it stands? Straight-line reader on the middle of what the founder's eye gives; 8 measures (colour 3, size, tallness, lean, stripes 2). Beside it the picture world's things.   python sizeprice.py"""
+import torch, armed as R, eyed as Y; from sight import Sight
+DEV = R.DEV; F = torch.nn.functional; g = torch.Generator(device=DEV).manual_seed(2); S = Sight(DEV); n = 2048; i = torch.arange(n, device=DEV)
+def eye(rgb, xy, off=0.):
+    e = R.RetinaGPU(n, 40, 120, device=DEV, newborn=True, fov_deg=(62., 22.)); e.cx, e.cy = (xy[:, 0] + off).clone(), xy[:, 1].clone(); e.look(rgb, t=.1); return e.look(rgb, t=.8)
+def told(X, y): h = n * 3 // 4; X = X.flatten(1).float(); mu, sd = X[:h].mean(0), X[:h].std(0) + 1e-3; X = (X - mu) / sd; K = X[:h] @ X[:h].T; m = y[:h].mean(0); a = torch.linalg.solve(K + 300 * torch.eye(h, device=DEV), y[:h] - m); P = X[h:] @ X[:h].T @ a + m; return (1 - (P - y[h:]).square().sum(0) / (y[h:] - m).square().sum(0)).tolist()
+def show(name, rgb, xy, y, r=''):
+    for off, w in ((0., 'straight at it'), (10 / 120, '10 dots beside')): q = eye(rgb, xy, off); q = q if q.dim() == 4 else q.view(n, 27, 16, 16); t = told(q[:, :, 4:12, 4:12], y); print(f'{name:26s} {r:14s} {w:15s} all {sum(t) / 8:.2f} | ' + ' '.join(f'{x:.2f}' for x in t), flush=True)
+w = R.World(n, 11, threads=4, move=False); pos = torch.tensor(w.things(), dtype=torch.float32, device=DEV); true = F.normalize(torch.randn(n, 3, 8, generator=g, device=DEV), dim=2); one = torch.zeros(n, device=DEV); u = (pos - S.cam) @ S.ax; xy = torch.stack([.5 - S.f * u[..., 0] / u[..., 2] / 120, .5 + S.f * u[..., 1] / u[..., 2] / 40], 2); print('where things stand across the picture', [round(float(x), 2) for x in xy[..., 0].flatten().quantile(torch.tensor([0., .05, .5, .95, 1.], device=DEV))], 'down', [round(float(x), 2) for x in xy[..., 1].flatten().quantile(torch.tensor([0., 1.], device=DEV))])
+for real in (.022, .033, .044): show('arm table', S(true, pos, one, one - 1.8, g, real=real), xy[:, 1], true[:, 1], f'half-width {float((S.f * real / -u[..., 2]).mean()):.1f} dots')

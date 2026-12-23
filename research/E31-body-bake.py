@@ -9,7 +9,7 @@ if __name__ == '__main__':
         for b, p in enumerate(PIT):
             d.joint('Rotation').qpos[0], d.joint('Pitch').qpos[0] = y, p; mujoco.mj_kinematics(m, d); mujoco.mj_comPos(m, d); mujoco.mj_camlight(m, d); R.update_scene(d, 'head'); D.update_scene(d, 'head')
             rgb[a, b] = R.render().reshape(H, k, W, k, 3).mean((1, 3)).round(); far[a, b] = D.render().reshape(H, k, W, k).min((1, 3))
-    c = d.camera('head'); torch.save(dict(rgb=torch.from_numpy(rgb), far=torch.from_numpy(far), yaw=torch.tensor(YAW), pitch=torch.tensor(PIT), cam=torch.tensor(c.xpos), axes=torch.tensor(c.xmat.reshape(3, 3)), fovy=30.), 'baked.pt'); print('baked', NY * NP, 'postures in', round(time.time() - t, 1), 's;', round((rgb.nbytes + far.nbytes) / 1e6), 'MB')
+    c = d.camera('head'); torch.save(dict(rgb=torch.from_numpy(rgb), far=torch.from_numpy(far), yaw=torch.tensor(YAW), pitch=torch.tensor(PIT), cam=torch.tensor(c.xpos), axes=torch.tensor(c.xmat.reshape(3, 3)), fovy=T.FOVY), T.os.environ.get('BAKED', 'baked.pt')); print('baked', NY * NP, 'postures in', round(time.time() - t, 1), 's;', round((rgb.nbytes + far.nbytes) / 1e6), 'MB')
     rng = np.random.default_rng(1); e, b0 = [], []; mean = rgb.reshape(-1, H, W, 3).mean(0)
     for _ in range(200):      # postures between the baked ones
         y, p = rng.uniform(-1.2, 1.2), rng.uniform(-2.2, -1.1); d.joint('Rotation').qpos[0], d.joint('Pitch').qpos[0] = y, p; mujoco.mj_kinematics(m, d); mujoco.mj_comPos(m, d); mujoco.mj_camlight(m, d); R.update_scene(d, 'head'); q = R.render().reshape(H, k, W, k, 3).mean((1, 3)); g = rgb[np.abs(YAW - y).argmin(), np.abs(PIT - p).argmin()]; e.append(((q - g) ** 2).mean()); b0.append(((q - mean) ** 2).mean())
