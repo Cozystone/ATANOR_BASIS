@@ -3,7 +3,7 @@ jobs come from flock.txt, one a line:  TAG NET SEED UPDATES KINDS [PATIENCE]    
 import os, sys, time, json
 import torch
 from torch.nn import functional as F
-import infant2 as I, infant3 as X, rooms3, roomsE, rooms4, roomsQ, roomsK, roomsV
+import infant2 as I, infant3 as X, rooms3, roomsE, rooms4, roomsQ, roomsK, roomsV, roomsW
 from infant2 import DEV, K, D, A, W, L, OUT, GAM, CARE, FLOOR
 B, LR, ENT = int(os.environ.get('LIVES', 8184)), float(os.environ.get('LR', 5e-4)), I.ENT
 __import__('warnings').filterwarnings('ignore')
