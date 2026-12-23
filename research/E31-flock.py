@@ -26,6 +26,10 @@ def corr(S, keep, g, post, pre, key):
     return S, torch.stack(out, 1)
 def lin(p, k, x):
     s = x.shape; y = torch.bmm(x.reshape(s[0], -1, s[-1]), p[k + '.weight'].transpose(1, 2)); b = p.get(k + '.bias'); return (y if b is None else y + b[:, None]).view(*s[:-1], -1)
+FIRM = float(os.environ.get('FIRM', 0))   # FIRM=R (12-23): the four wishes to act share one bounded strength (divisive normalisation, as in living nerve sheets): turned as freely as before, never longer than R. When wholly sure of one act, each other keeps about exp(-1.15 R). 0 = off, as before
+def firm(l):
+    if not FIRM: return l
+    l = l - l.mean(-1, keepdim=True); return l / (1 + (l * l).sum(-1, keepdim=True) / FIRM ** 2).sqrt()
 def fwd(net, p, look, rest, felt, sound, h):
     """M x T x n x ..;  h M x n x hid"""
     M, T, n = look.shape[:3]; H = p['cell.weight_hh_l0'].shape[2]; x = torch.cat([look.flatten(3), sound, rest, felt], 3)
@@ -43,7 +47,7 @@ def fwd(net, p, look, rest, felt, sound, h):
             c0 = keep.clamp(min=1e-6).log().cumsum(1).transpose(1, 2).reshape(M * n, T); dec = (c0[:, :, None] - c0[:, None]).clamp(max=0).exp().tril(); f = lambda v: v.transpose(1, 2).reshape(M * n, *v.shape[1:2], *v.shape[3:])
             a = (f(key).flatten(1, 2) @ f(pre).transpose(1, 2)).view(M * n, T, K, T) * dec[:, :, None]; q = (a.flatten(1, 2) @ f(post)).view(M, n, T, K, Q).transpose(1, 2)
         z = z + lin(p, 'read', q)
-    z = lin(p, 'thing.1', torch.tanh(z)); o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', y))).view(M, T, n, A, 2) + F.pad(z, (0, 0, 0, 1)); return c, o[..., 0], lin(p, 'val', y)[..., 0], o[..., 1]
+    z = lin(p, 'thing.1', torch.tanh(z)); o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', y))).view(M, T, n, A, 2) + F.pad(z, (0, 0, 0, 1)); return c, firm(o[..., 0]), lin(p, 'val', y)[..., 0], o[..., 1]
 QUEUE = os.environ.get('QUEUE', 'flock.txt')
 HID = dict(gru=192, hebb=176 + 24 * 12, corr=176 + 24 * 12, unit=176 + 24 * 12, big=256 + 40 * 24); EYE = torch.eye(A, device=DEV)
 @torch.no_grad()
