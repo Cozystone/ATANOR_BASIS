@@ -38,3 +38,13 @@ class Wy(Wx):
         super().start()
         if not s.hid: s.pace = .04 * 12.5 ** s.r(s.n)
 I.WORLDS['y'] = Wy; I.FLOOR['y'] = .72
+class Wl(WX):
+    """l: one rule only, in every life: four things with their own worth, and the lamp turns all worths round when lit. The other two signs flicker and mean nothing. Can this body learn to tie a sign to a worth at all?"""
+    def start(s): s.set(torch.tensor([[0, 0, 0, 1]], device=DEV).expand(s.n, 4))
+    def sense(s): super().sense(); s.probe = torch.full((s.n,), s.t >= 24, device=DEV)
+class Wo(Wl):
+    """o: l with signs of their own pace in rearing (.04 to .5 a beat); the exam keeps them fast."""
+    def start(s):
+        super().start()
+        if not s.hid: s.pace = .04 * 12.5 ** s.r(s.n)
+for k, w in (('l', Wl), ('o', Wo)): I.WORLDS[k] = w; I.FLOOR[k] = .5      # without the lamp, chance between the good and the bad thing
