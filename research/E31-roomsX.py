@@ -48,3 +48,7 @@ class Wo(Wl):
         super().start()
         if not s.hid: s.pace = .04 * 12.5 ** s.r(s.n)
 for k, w in (('l', Wl), ('o', Wo)): I.WORLDS[k] = w; I.FLOOR[k] = .5      # without the lamp, chance between the good and the bad thing
+class Wi(Wl):
+    """i: four things with their own worth; in every life at most one of three flickering signs turns all worths round: none, the lamp, the first word or the second, a quarter of lives each. Nothing says which. Is it this sign, here?"""
+    def start(s): m = torch.zeros(s.n, 4, dtype=torch.long, device=DEV); m[:, 3] = s.ri(4, s.n); s.set(m)
+I.WORLDS['i'] = Wi; I.FLOOR['i'] = .63      # one sign or none taken for granted; every thing kept apart for every face of the signs .97; working out which sign 1.00
