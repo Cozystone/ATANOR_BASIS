@@ -27,7 +27,9 @@ def corr(S, keep, g, post, pre, key):
 def lin(p, k, x):
     s = x.shape; y = torch.bmm(x.reshape(s[0], -1, s[-1]), p[k + '.weight'].transpose(1, 2)); b = p.get(k + '.bias'); return (y if b is None else y + b[:, None]).view(*s[:-1], -1)
 FIRM = float(os.environ.get('FIRM', 0))   # FIRM=R (12-23): the four wishes to act share one bounded strength (divisive normalisation, as in living nerve sheets): turned as freely as before, never longer than R. When wholly sure of one act, each other keeps about exp(-1.15 R). 0 = off, as before
+FALL = float(os.environ.get('FALL', 0))   # FALL=c (12-23 22:40): no wish falls further than c behind the strongest one; wishes close together are left as they are (FIRM pressed them together fivefold). Wholly sure of one act, each other keeps about exp(-c). 0 = off
 def firm(l):
+    if FALL: d = l.amax(-1, keepdim=True) - l; return -d / (1 + (d / FALL) ** 2).sqrt()
     if not FIRM: return l
     l = l - l.mean(-1, keepdim=True); return l / (1 + (l * l).sum(-1, keepdim=True) / FIRM ** 2).sqrt()
 def fwd(net, p, look, rest, felt, sound, h):
