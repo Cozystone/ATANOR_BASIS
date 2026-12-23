@@ -22,7 +22,7 @@ def fwd(net, p, look, rest, felt, sound, h):
 Y._fwd = fwd; SIGHT = None
 @torch.no_grad()
 def live(net, p, n, g, seed, care=1., act=False, reset=False, shut=False, strong=(.8, 1.2), flip=False, film=None):
-    global SIGHT; SIGHT = SIGHT or Sight(DEV); M = len(next(iter(p.values()))); Q = M * n; w = World(Q, seed, strong, flip, drain=.03 * care, gain=.15, hurt=.1 * care); i = torch.arange(Q, device=DEV); H = p['cell.weight_hh_l0'].shape[2]; h = torch.zeros(M, n, N.HID[net], device=DEV); felt = torch.zeros(Q, 17, device=DEV); Z = [[] for _ in range(18)]
+    global SIGHT; SIGHT = SIGHT or Sight(DEV); M = len(next(iter(p.values()))); Q = M * n; w = World(Q, seed, strong, flip, threads=min(8, Q), drain=.03 * care, gain=.15, hurt=.1 * care); i = torch.arange(Q, device=DEV); H = p['cell.weight_hh_l0'].shape[2]; h = torch.zeros(M, n, N.HID[net], device=DEV); felt = torch.zeros(Q, 17, device=DEV); Z = [[] for _ in range(18)]
     gl = torch.Generator(device=DEV).manual_seed(seed + 1); true = F.normalize(torch.randn(Q, 3, D, generator=gl, device=DEV), dim=2); W_ = lambda x: x.view(M, n, *x.shape[1:]); V = lambda x: x.view(M, 1, n, *x.shape[1:]); T_ = lambda a: torch.tensor(a, dtype=torch.float32, device=DEV)
     e = RetinaGPU(Q, 40, 120, device=DEV, newborn=True, fov_deg=(62., 22.)); every = torch.ones(Q, dtype=torch.bool, device=DEV); clock = 0.; near = []; keep = torch.empty(M, L, n, GL, BOX, dtype=torch.uint8, device=DEV) if act else None; count = torch.zeros(Q, 2, device=DEV); sound = torch.zeros(Q, 8, device=DEV); xyz = T_(w.things()); u = (xyz - SIGHT.cam) @ SIGHT.ax; spot = torch.stack([.5 - SIGHT.f * u[..., 0] / u[..., 2] / 120, .5 + SIGHT.f * u[..., 1] / u[..., 2] / 40], 2)
     for beat in range(L):
@@ -36,11 +36,11 @@ def live(net, p, n, g, seed, care=1., act=False, reset=False, shut=False, strong
             xy = torch.stack([e.cx, e.cy], 1).clone(); r = (e.look(rgb, t=clock) * 255).round().clamp(0, 255).to(torch.uint8).flatten(1); s = Y.tick(p, Y.seen(p, W_(r), W_(xy)), s); X.append(xy)
             if act: keep[:, beat, :, j] = W_(r)
         raw = N.lin(p, 'eye_out', s)
-        if Y.LOUD and act and beat == 0:
+        if Y.LOUD and act and beat == 0 and n > 1:      # one life alone has no spread to measure
             mid = raw.mean(1); var = raw.var(1) + 1e-6; new = (p['eyeA_mid'] == 0).all(1, keepdim=True).float(); p['eyeA_mid'], p['eyeA_var'] = torch.lerp(p['eyeA_mid'], mid, new), torch.lerp(p['eyeA_var'], var, new)
         look = Y.heard(p, raw).view(Q, K, D); near.append(((torch.stack(X, 1)[:, :, None] - spot[:, None]).abs() * T_([120, 40]) < 8).all(3).any(2).float().mean()); ob = (look, rest, felt, sound); h, lg, v, _ = fwd(net, p, *map(V, ob), h * 0 if reset else h); lp = lg.reshape(Q, P5).log_softmax(1); a = torch.multinomial(lp.exp(), 1, generator=g)[:, 0] if act else lp.argmax(1)
-        if film is not None: film.append(dict(z=w.z[0].copy(), rgb=rgb[0].cpu(), xy=torch.stack(X, 1)[0].cpu(), store=float(w.store[0]), a=int(a[0]), food=int(w.food[0])))
-        rw, hit = w.step(a.cpu().numpy()); rw, hit = T_(rw), torch.tensor(hit, device=DEV); ok = hit == torch.tensor(w.food, device=DEV); count[:, 0] += ok; count[:, 1] += (hit >= 0) & ~ok
+        if film is not None: film.append(dict(z=w.z[0].copy(), rgb=rgb[0].cpu(), xy=torch.stack(X, 1)[0].cpu(), store=float(w.store[0]), alive=bool(w.alive[0]), a=int(a[0]), food=int(w.food[0]), look=true[0].cpu(), g0=w.goal[0].copy()))
+        rw, hit = w.step(a.cpu().numpy()); film is None or film[-1].update(g1=w.goal[0].copy(), hit=int(hit[0])); rw, hit = T_(rw), torch.tensor(hit, device=DEV); ok = hit == torch.tensor(w.food, device=DEV); count[:, 0] += ok; count[:, 1] += (hit >= 0) & ~ok
         full = (torch.stack(X, 1), torch.stack(P_, 1), torch.stack(O_, 1), ctx.reshape(Q, -1), lpg) if act else ()
         for z, x in zip(Z, (look, rest, felt, sound, a, lp[i, a], v.reshape(Q), rw, al, ok.float(), (hit >= 0).float(), *full)): z.append(x)
         felt = torch.zeros(Q, 17, device=DEV); felt[:, 5:10] = ONE[a]; felt[:, 16] = rw * 10
