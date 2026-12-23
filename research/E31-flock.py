@@ -68,7 +68,7 @@ def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False):
     return [torch.stack([y.view(M, n, *y.shape[1:]) for y in z], 1) for z in Z]
 HUNGRY, HUNGER = os.environ.get('HUNGRY', ''), float(os.environ.get('HUNGER', 1))
 FLOOR.update({x[0]: float(x[1:]) for x in os.environ.get('BARS', '').split()})      # BARS='A.61': pass line = this + .15 (E31, 12-23 12:30: A's line .76)
-MICRO, FOCUS = int(os.environ.get('MICRO', 1)), os.environ.get('FOCUS', '')
+SPLIT = bool(int(os.environ.get('SPLIT', 0))); MICRO, FOCUS = int(os.environ.get('MICRO', 1)), os.environ.get('FOCUS', '')
 def learn(net, p, opt, Z, g, epochs=4, parts=4, clip=.2, lam=.95):
     look, rest, felt, sound, a, lp0, V, R, M, _, _ = Z; m_, _, n = a.shape; adv = torch.zeros_like(R); last = nextv = torch.zeros(m_, n, device=DEV); s2 = lambda x: x.sum((1, 2), keepdim=True)
     for t in reversed(range(L)):
@@ -76,22 +76,24 @@ def learn(net, p, opt, Z, g, epochs=4, parts=4, clip=.2, lam=.95):
     ret = adv + V; mu = s2(adv * M) / s2(M); sd = (s2((adv - mu) ** 2 * M) / s2(M)).sqrt(); adv = (adv - mu) / (sd + 1e-6); ks = list(p)
     for _ in range(epochs):
         for qq in torch.randperm(n, generator=g, device=DEV).chunk(parts):
-            cnt = M[:, :, qq].sum((1, 2)); G_ = None
+            cnt = M[:, :, qq].sum((1, 2)); G_ = H_ = None
             for q in qq.chunk(MICRO):      # one step from the whole part, its push added up in MICRO pieces (memory only)
                 m = M[:, :, q]; f = lambda x: (x * m).sum((1, 2)) / cnt; pr = {k: v.detach().requires_grad_() for k, v in p.items()}
                 _, lg, v, fo = fwd(net, pr, look[:, :, q], rest[:, :, q], felt[:, :, q], sound[:, :, q], torch.zeros(m_, len(q), HID[net], device=DEV)); lp = lg.log_softmax(3); aa = a[:, :, q, None]; k = (lp.gather(3, aa)[..., 0] - lp0[:, :, q]).exp(); ad = adv[:, :, q]
-                loss = -f(torch.min(k * ad, k.clamp(1 - clip, 1 + clip) * ad)) + .5 * f((v - ret[:, :, q]) ** 2) + f((fo.gather(3, aa)[..., 0] - R[:, :, q] * 10) ** 2) - ENT * f(-(lp.exp() * lp).sum(3))
-                g_ = torch.autograd.grad(loss.sum(), [pr[k] for k in ks], allow_unused=True); G_ = g_ if G_ is None else [None if x is None else x + y for x, y in zip(G_, g_)]
+                act = -f(torch.min(k * ad, k.clamp(1 - clip, 1 + clip) * ad)) - ENT * f(-(lp.exp() * lp).sum(3)); know = .5 * f((v - ret[:, :, q]) ** 2) + f((fo.gather(3, aa)[..., 0] - R[:, :, q] * 10) ** 2); loss = act if SPLIT else act + know; plus = lambda o, n_: n_ if o is None else [y if x is None else x if y is None else x + y for x, y in zip(o, n_)]
+                G_ = plus(G_, torch.autograd.grad(loss.sum(), [pr[k] for k in ks], allow_unused=True, retain_graph=SPLIT))
+                if SPLIT: H_ = plus(H_, torch.autograd.grad(know.sum(), [pr[k] for k in ks], allow_unused=True))
             opt.step(p, dict(zip(ks, G_)))
+            if SPLIT: opt.step(p, dict(zip(ks, H_)), part='#')
 class Adam:
     """each infant its own: own step count, own clipping"""
-    def __init__(s, p): s.m = {k: torch.zeros_like(v) for k, v in p.items()}; s.v = {k: torch.zeros_like(v) for k, v in p.items()}; s.t = torch.zeros(len(next(iter(p.values()))), device=DEV)
+    def __init__(s, p): z = lambda: {q + k: torch.zeros_like(v) for q in (('', '#') if SPLIT else ('',)) for k, v in p.items()}; s.m, s.v = z(), z(); s.t = torch.zeros(len(next(iter(p.values()))), device=DEV)
     @torch.no_grad()
-    def step(s, p, g, b1=.9, b2=.999):
-        s.t += 1; nrm = sum(x.flatten(1).square().sum(1) for x in g.values() if x is not None).sqrt(); sc = (1. / (nrm + 1e-6)).clamp(max=1.); E = lambda q, x: q.view(-1, *[1] * (x.dim() - 1))
+    def step(s, p, g, b1=.9, b2=.999, part=''):      # SPLIT=1: learning to choose and learning to foresee keep their own running size of push, each step 1/sqrt 2 long, so one cannot drown the other
+        s.t += part == ''; lr = LR * (.5 ** .5 if SPLIT else 1.); nrm = sum(x.flatten(1).square().sum(1) for x in g.values() if x is not None).sqrt(); sc = (1. / (nrm + 1e-6)).clamp(max=1.); E = lambda q, x: q.view(-1, *[1] * (x.dim() - 1))
         for k, x in g.items():
             if x is None: continue
-            x = x * E(sc, x); s.m[k].lerp_(x, 1 - b1); s.v[k].mul_(b2).addcmul_(x, x, value=1 - b2); p[k] = p[k] - LR * (s.m[k] / E(1 - b1 ** s.t, x)) / ((s.v[k] / E(1 - b2 ** s.t, x)).sqrt() + 1e-8)
+            x = x * E(sc, x); q = part + k; s.m[q].lerp_(x, 1 - b1); s.v[q].mul_(b2).addcmul_(x, x, value=1 - b2); p[k] = p[k] - lr * (s.m[q] / E(1 - b1 ** s.t, x)) / ((s.v[q] / E(1 - b2 ** s.t, x)).sqrt() + 1e-8)
 @torch.no_grad()
 def exam(net, p, kinds, n=2048, seed=880000):
     """every infant in every room of kinds"""
@@ -128,7 +130,7 @@ class Flock:
         if s.p is None or not s.jobs: s.p, s.opt = new, o
         else:
             s.p = {k: torch.cat([s.p[k], new[k]]) for k in new}; s.opt.t = torch.cat([s.opt.t, o.t])
-            for q in 'mv': setattr(s.opt, q, {k: torch.cat([getattr(s.opt, q)[k], getattr(o, q)[k]]) for k in new})
+            for q in 'mv': setattr(s.opt, q, {k: torch.cat([getattr(s.opt, q)[k], getattr(o, q)[k]]) for k in getattr(o, q)})
         for j in js: j.update(u=int(j['frm'].split(':')[1]) if j['frm'] else 0, H=[], share=shares(j['kinds'], {}), t0=time.time(), G=[]); s.jobs.append(j)
     def keep(s, idx):
         t = torch.tensor(idx, device=DEV, dtype=torch.long); s.jobs = [s.jobs[i] for i in idx]; s.p = {k: v[t] for k, v in s.p.items()}; s.opt.t = s.opt.t[t]; s.opt.m = {k: v[t] for k, v in s.opt.m.items()}; s.opt.v = {k: v[t] for k, v in s.opt.v.items()}
