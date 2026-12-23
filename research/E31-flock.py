@@ -9,13 +9,21 @@ B, LR, ENT = int(os.environ.get('LIVES', 8184)), float(os.environ.get('LR', 5e-4
 __import__('warnings').filterwarnings('ignore')
 def make(net, seed):
     torch.manual_seed(seed)
-    return X.PLAIN() if net == 'gru' else X.Hebb() if net == 'hebb' else X.Hebb(256, 40, 24)
+    return X.PLAIN() if net == 'gru' else X.Hebb() if net in ('hebb', 'corr') else X.Hebb(256, 40, 24)
 @torch.jit.script
 def gru(x, w, b, h):
     out = []
     for t in range(x.shape[0]):
         r, z, c = x[t].chunk(3, 2); p, q, s = torch.baddbmm(b, h, w).chunk(3, 2); r = torch.sigmoid(r + p); z = torch.sigmoid(z + q); h = torch.lerp(torch.tanh(c + r * s), h, z); out.append(h)
     return torch.stack(out)
+@torch.jit.script
+def corr(S, keep, g, post, pre, key):
+    """NET=corr (E31, 12-23 15:30): the hebb sheet, but a synapse writes only what it does not already say: S <- keep S + 2 g (post - S pre) pre. No new weights, no new signal to the being.   S n x Q x P; keep, g n x T; post n x T x Q; pre n x T x P; key n x T x K x P"""
+    out = []
+    for t in range(pre.shape[1]):
+        r = pre[:, t].unsqueeze(1); e = (post[:, t].unsqueeze(2) - torch.bmm(S, r.transpose(1, 2))) * (2 * g[:, t])[:, None, None]
+        S = torch.baddbmm(S * keep[:, t][:, None, None], e, r); out.append(torch.bmm(key[:, t], S.transpose(1, 2)))
+    return S, torch.stack(out, 1)
 def lin(p, k, x):
     s = x.shape; y = torch.bmm(x.reshape(s[0], -1, s[-1]), p[k + '.weight'].transpose(1, 2)); b = p.get(k + '.bias'); return (y if b is None else y + b[:, None]).view(*s[:-1], -1)
 def fwd(net, p, look, rest, felt, sound, h):
@@ -26,15 +34,17 @@ def fwd(net, p, look, rest, felt, sound, h):
     c = y[:, -1]
     z = lin(p, 'see', look) + p['where'][:, None, None] + lin(p, 'ctx', torch.cat([y, sound], 3))[:, :, :, None]
     if net != 'gru':
-        P, Q = p['look.weight'].shape[1], p['post.weight'].shape[1]; pre = torch.tanh(lin(p, 'pre', torch.cat([y, x], 3))) / P ** .5; g, keep = lin(p, 'gate', y).sigmoid().unbind(3); post = torch.tanh(lin(p, 'post', y)) * g[..., None] * 2; key = lin(p, 'look', look)
-        if T == 1: S = h[..., H:].view(M * n, Q, P) * keep[:, 0].reshape(M * n, 1, 1) + post[:, 0].reshape(M * n, Q, 1) * pre[:, 0].reshape(M * n, 1, P); q = (key[:, 0].reshape(M * n, K, P) @ S.transpose(1, 2)).view(M, 1, n, K, Q); c = torch.cat([c, S.view(M, n, Q * P)], 2)
+        P, Q = p['look.weight'].shape[1], p['post.weight'].shape[1]; pre = torch.tanh(lin(p, 'pre', torch.cat([y, x], 3))) / P ** .5; g, keep = lin(p, 'gate', y).sigmoid().unbind(3); post = torch.tanh(lin(p, 'post', y)) * (1 if net == 'corr' else g[..., None] * 2); key = lin(p, 'look', look)
+        if net == 'corr':
+            f = lambda v: v.transpose(1, 2).reshape(M * n, T, *v.shape[3:]); S, q = corr(h[..., H:].reshape(M * n, Q, P), f(keep), f(g), f(post), f(pre), f(key)); q = q.view(M, n, T, K, Q).transpose(1, 2); c = torch.cat([c, S.reshape(M, n, Q * P)], 2)
+        elif T == 1: S = h[..., H:].view(M * n, Q, P) * keep[:, 0].reshape(M * n, 1, 1) + post[:, 0].reshape(M * n, Q, 1) * pre[:, 0].reshape(M * n, 1, P); q = (key[:, 0].reshape(M * n, K, P) @ S.transpose(1, 2)).view(M, 1, n, K, Q); c = torch.cat([c, S.view(M, n, Q * P)], 2)
         else:
             c0 = keep.clamp(min=1e-6).log().cumsum(1).transpose(1, 2).reshape(M * n, T); dec = (c0[:, :, None] - c0[:, None]).clamp(max=0).exp().tril(); f = lambda v: v.transpose(1, 2).reshape(M * n, *v.shape[1:2], *v.shape[3:])
             a = (f(key).flatten(1, 2) @ f(pre).transpose(1, 2)).view(M * n, T, K, T) * dec[:, :, None]; q = (a.flatten(1, 2) @ f(post)).view(M, n, T, K, Q).transpose(1, 2)
         z = z + lin(p, 'read', q)
     z = lin(p, 'thing.1', torch.tanh(z)); o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', y))).view(M, T, n, A, 2) + F.pad(z, (0, 0, 0, 1)); return c, o[..., 0], lin(p, 'val', y)[..., 0], o[..., 1]
 QUEUE = os.environ.get('QUEUE', 'flock.txt')
-HID = dict(gru=192, hebb=176 + 24 * 12, big=256 + 40 * 24); EYE = torch.eye(A, device=DEV)
+HID = dict(gru=192, hebb=176 + 24 * 12, corr=176 + 24 * 12, big=256 + 40 * 24); EYE = torch.eye(A, device=DEV)
 @torch.no_grad()
 def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False):
     """plan: for every infant a dict kind -> lives (every infant the same total). Returns the lives' record, M x T x n."""
