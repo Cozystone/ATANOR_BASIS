@@ -7,6 +7,7 @@ import eyed as Y, flock as N
 from eyed import DEV, D, L, K, GL, BOX, F, RetinaGPU
 from world import World
 from sight import Sight
+MOVE = bool(int(os.environ.get('MOVE', 0)))      # MOVE=1: the second world, a touched thing changes places with another
 P5 = 5; ONE = torch.eye(P5, device=DEV); LINES = open('body/world.py', encoding='utf8').read(); _born, _full = Y.born, None
 def born(net, seed):
     sd = _born(net, seed).state_dict(); torch.manual_seed(seed + 9000); w = sd['act.2.weight'].shape[1]; a, b = torch.nn.Linear(w, 2 * P5), torch.nn.Linear(2 * K, 2 * P5, bias=False)
@@ -22,7 +23,7 @@ def fwd(net, p, look, rest, felt, sound, h):
 Y._fwd = fwd; SIGHT = None
 @torch.no_grad()
 def live(net, p, n, g, seed, care=1., act=False, reset=False, shut=False, strong=(.8, 1.2), flip=False, film=None):
-    global SIGHT; SIGHT = SIGHT or Sight(DEV); M = len(next(iter(p.values()))); Q = M * n; w = World(Q, seed, strong, flip, threads=min(8, Q), drain=.03 * care, gain=.15, hurt=.1 * care); i = torch.arange(Q, device=DEV); H = p['cell.weight_hh_l0'].shape[2]; h = torch.zeros(M, n, N.HID[net], device=DEV); felt = torch.zeros(Q, 17, device=DEV); Z = [[] for _ in range(18)]
+    global SIGHT; SIGHT = SIGHT or Sight(DEV); M = len(next(iter(p.values()))); Q = M * n; w = World(Q, seed, strong, flip, threads=min(8, Q), drain=.03 * care, gain=.15, hurt=.1 * care, move=MOVE); i = torch.arange(Q, device=DEV); H = p['cell.weight_hh_l0'].shape[2]; h = torch.zeros(M, n, N.HID[net], device=DEV); felt = torch.zeros(Q, 17, device=DEV); Z = [[] for _ in range(18)]
     gl = torch.Generator(device=DEV).manual_seed(seed + 1); true = F.normalize(torch.randn(Q, 3, D, generator=gl, device=DEV), dim=2); W_ = lambda x: x.view(M, n, *x.shape[1:]); V = lambda x: x.view(M, 1, n, *x.shape[1:]); T_ = lambda a: torch.tensor(a, dtype=torch.float32, device=DEV)
     e = RetinaGPU(Q, 40, 120, device=DEV, newborn=True, fov_deg=(62., 22.)); every = torch.ones(Q, dtype=torch.bool, device=DEV); clock = 0.; near = []; keep = torch.empty(M, L, n, GL, BOX, dtype=torch.uint8, device=DEV) if act else None; count = torch.zeros(Q, 2, device=DEV); sound = torch.zeros(Q, 8, device=DEV); xyz = T_(w.things()); u = (xyz - SIGHT.cam) @ SIGHT.ax; spot = torch.stack([.5 - SIGHT.f * u[..., 0] / u[..., 2] / 120, .5 + SIGHT.f * u[..., 1] / u[..., 2] / 40], 2)
     for beat in range(L):

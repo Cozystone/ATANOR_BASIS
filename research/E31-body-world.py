@@ -14,7 +14,8 @@ def model():
     try: return T.table(eye=None)
     finally: mujoco.MjSpec.compile = made
 class World:
-    def __init__(s, n, seed=0, strong=(.8, 1.2), flip=False, threads=8, drain=.03, gain=.25, hurt=.1):
+    def __init__(s, n, seed=0, strong=(.8, 1.2), flip=False, threads=8, drain=.03, gain=.25, hurt=.1, move=False):      # move: once the hand has left a touched thing, that thing and one of the other two (by lot) change places, so where it was no longer tells where it is
+        s.move = move
         s.n, s.r = n, np.random.default_rng(seed); s.m, d = model(); s.d = [mujoco.MjData(s.m) for _ in range(threads)]; s.pool = rollout.Rollout(nthread=threads); z = np.zeros(mujoco.mj_stateSize(s.m, STATE)); mujoco.mj_getState(s.m, d, z, STATE); s.z = np.repeat(z[None], n, 0)
         at = np.linspace(-.8, .8, 3) + s.r.uniform(-.12, .12, (n, 3)); s.q = np.array([1 + s.m.jnt_qposadr[s.m.body(f'thing{i}').jntadr[0]] for i in range(3)]); s.v = np.array([1 + s.m.nq + s.m.jnt_dofadr[s.m.body(f'thing{i}').jntadr[0]] for i in range(3)]); s.a = [1 + s.m.joint(j).qposadr[0] for j in T.FREE]; s.at = at
         for i in range(3): s.z[:, s.q[i]] = .27 * np.sin(at[:, i]); s.z[:, s.q[i] + 1] = -.0452 - .27 * np.cos(at[:, i])
@@ -25,6 +26,13 @@ class World:
         w = np.minimum(1, np.arange(1, SUB + 1) / RAMP)[None, :, None]; z, on = s.pool.rollout(s.m, s.d, s.z, c0[:, None] + (s.goal - c0)[:, None] * w); s.z = z[:, -1].copy(); t = (on > 0).any(1); hit = np.where(t.any(1), t.argmax(1), -1); k = np.where((s.on >= 0) & (hit != s.on))[0]; o = s.on[k]
         for j in range(7): s.z[k, s.q[o] + j] = s.home[k, s.q[o] + j]
         for j in range(6): s.z[k, s.v[o] + j] = 0
+        if s.move and len(k):
+            u = (o + s.r.integers(1, 3, len(k))) % 3
+            for j in (0, 1): x = s.home[k, s.q[o] + j].copy(); s.home[k, s.q[o] + j] = s.home[k, s.q[u] + j]; s.home[k, s.q[u] + j] = x
+            x = s.at[k, o].copy(); s.at[k, o] = s.at[k, u]; s.at[k, u] = x
+            for t_ in (o, u):
+                for j in range(7): s.z[k, s.q[t_] + j] = s.home[k, s.q[t_] + j]
+                for j in range(6): s.z[k, s.v[t_] + j] = 0
         new = (hit >= 0) & (hit != s.on) & s.alive; was = s.store.copy(); s.store = np.clip(s.store - s.drain + new * np.where(hit == s.food, s.gain, -s.hurt), 0, 1) * s.alive; s.on = hit; s.alive &= s.store > 0; return s.store - was, np.where(new, hit, -1)
     def arm(s): return s.z[:, s.a]
     def things(s): return np.stack([s.z[:, s.q[i]:s.q[i] + 3] for i in range(3)], 1)
