@@ -1071,3 +1071,10 @@ brief와 같은 출생 81 82 83, 같은 보호 30만, 한 번에 2048. **정해 
 - 하나 이하면: 불씨만으로는 안 된다. 이 부품을 뺀다.
 small은 판정이 났으므로 멈추고 뇌를 간직했다(out/keep). 추론 .62 .61 .65가 이어지는지는 거기서 다시 볼 수 있다.
 both 74만: .37 .44. 91은 여전히 넷째 동작에 쏠려 있다(.78).
+
+## 21:37 both 판정: 네 동작이 다 필요한 세상만으로는 신호와 손을 함께 못 배운다
+98만 삶, 안 산 삶 맞힘 0.371 0.44 (정한 선 .65). E31-bothX.py:
+- keep/infboth-corr_h_91 touches good 0.37 bad 0.37 blank or rest 0.26 | good among good and bad 0.5 lamp off 0.5 on 0.5 | needs fourth 1.0 others 0.15 fourth used 0.78
+- keep/infboth-corr_h_92 touches good 0.44 bad 0.44 blank or rest 0.12 | good among good and bad 0.5 lamp off 0.5 on 0.5 | needs fourth 0.32 others 0.48 fourth used 0.17
+등불의 뜻은 둘 다 찍기(.50)다. 등불만 배운 lone은 37만에 .82 .90, 49만에 1.00이었다. 손을 함께 익히는 짐이 크다. 91은 넷째 동작에 쏠린 채다.
+**free**: 같은 출생 91 92, 같은 방 h, FIRM=4.3만 더한다. **정해 둔 읽기**, 98만 삶, both와 같은 선(둘 다 .65 이상, 넷째 동작 .50 이상). 넘으면 쏠림이 벽이었다. 91의 쏠림(.78)만 풀리고 등불이 .50이면 쏠림은 병의 하나일 뿐이고, 신호와 손을 이어 붙이는 것이 따로 벽이다.
