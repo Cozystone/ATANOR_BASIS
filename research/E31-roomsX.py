@@ -52,3 +52,9 @@ class Wi(Wl):
     """i: four things with their own worth; in every life at most one of three flickering signs turns all worths round: none, the lamp, the first word or the second, a quarter of lives each. Nothing says which. Is it this sign, here?"""
     def start(s): m = torch.zeros(s.n, 4, dtype=torch.long, device=DEV); m[:, 3] = s.ri(4, s.n); s.set(m)
 I.WORLDS['i'] = Wi; I.FLOOR['i'] = .63      # one sign or none taken for granted; every thing kept apart for every face of the signs .97; working out which sign 1.00
+class Wu(WX):
+    """u: in rearing one piece at a time, each of them common: nothing on .1 of lives, worths turning over .2, swapped hands .3, one of the three signs .4. The exam is that of X: pieces mixed in ways never lived."""
+    def start(s):
+        if s.hid: return super().start()
+        kind = torch.where(LOAD > 1, 0., torch.where(MIX[:, 3] > 0, .4, torch.where(MIX[:, 2] > 0, .3, torch.where(MIX[:, 1] > 0, .2, .1)))) * ~HELD; many = torch.stack([(kind == q).sum() for q in kind]); w = kind / many; c = w.cumsum(0) / w.sum(); s.set(MIX[torch.searchsorted(c, s.r(s.n)).clamp(max=len(MIX) - 1)])
+I.WORLDS['u'] = Wu; I.FLOOR['u'] = .72
