@@ -62,3 +62,9 @@ class Wh(Wl):
     """h: the lamp always means, as in l, and in every life the acts are wired to other places, so all four acts are needed from birth while the sign is learnt. The exam is the same."""
     def start(s): s.set(torch.tensor([[0, 0, 1, 1]], device=DEV).expand(s.n, 4))
 I.WORLDS['h'] = Wh; I.FLOOR['h'] = .5
+class Wg(Wh):
+    """g: the lamp always means, as in l; in rearing the hands are plain in half of the lives and swapped in the other half, nothing says which. The exam is that of h: hands always swapped."""
+    def start(s):
+        if s.hid: return super().start()
+        m = torch.zeros(s.n, 4, dtype=torch.long, device=DEV); m[:, 3] = 1; m[:, 2] = s.ri(2, s.n); s.set(m)
+I.WORLDS['g'] = Wg; I.FLOOR['g'] = .5
