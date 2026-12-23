@@ -3,7 +3,7 @@ jobs come from flock.txt, one a line:  TAG NET SEED UPDATES KINDS [PATIENCE]    
 import os, sys, time, json
 import torch
 from torch.nn import functional as F
-import infant2 as I, roomsZ, roomsY, infant3 as X, rooms3, roomsE, rooms4, roomsQ, roomsK, roomsV, roomsW, roomsW2
+import infant2 as I, roomsZ, roomsY, infant3 as X, rooms3, roomsE, rooms4, roomsQ, roomsK, roomsV, roomsW, roomsW2, roomsX
 from infant2 import DEV, K, D, A, W, L, OUT, GAM, CARE, FLOOR
 B, LR, ENT = int(os.environ.get('LIVES', 8184)), float(os.environ.get('LR', 5e-4)), I.ENT
 __import__('warnings').filterwarnings('ignore')
@@ -33,9 +33,10 @@ def fwd(net, p, look, rest, felt, sound, h, d):
     c = y[:, -1]
     z = lin(p, 'see', look) + p['where'][:, None, None] + lin(p, 'ctx', torch.cat([y, sound], 3))[:, :, :, None]
     if net != 'gru':
-        P, Q = p['look.weight'].shape[1], p['post.weight'].shape[1]; pre = torch.tanh(lin(p, 'pre', torch.cat([y, x], 3))) / P ** .5; g, keep = lin(p, 'gate', y).sigmoid().unbind(3); assert net not in ('corr', 'unit'), 'corr does not live in seconds yet'; post = torch.tanh(lin(p, 'post', y)) * g[..., None] * 2 * d[..., None]; keep = keep.clamp(min=1e-6) ** d; key = lin(p, 'look', look)
+        P, Q = p['look.weight'].shape[1], p['post.weight'].shape[1]; pre = torch.tanh(lin(p, 'pre', torch.cat([y, x], 3))) / P ** .5; g, keep = lin(p, 'gate', y).sigmoid().unbind(3); post = torch.tanh(lin(p, 'post', y)); post = post if net in ('corr', 'unit') else post * g[..., None] * 2 * d[..., None]; keep = keep.clamp(min=1e-6) ** d; key = lin(p, 'look', look)
         if net == 'unit': pre = F.normalize(pre, dim=3); g = g * .5      # NET=unit (E31, 12-23 16:00): corr, with what is written on at length one, so the gate alone sets the share of the error put right at once, 0 to 1
         if net in ('corr', 'unit'):
+            r2 = (pre * pre).sum(3); sh = 2 * g * r2; g = torch.where(sh < .999, (1 - (1 - sh.clamp(max=.999)) ** d) / (2 * r2 + 1e-12), g)      # the share of the error put right in one second is sh; over d seconds 1 - (1 - sh) ** d: never past the whole, two half seconds make one
             f = lambda v: v.transpose(1, 2).reshape(M * n, T, *v.shape[3:]); S, q = corr(h[..., H:].reshape(M * n, Q, P), f(keep), f(g), f(post), f(pre), f(key)); q = q.view(M, n, T, K, Q).transpose(1, 2); c = torch.cat([c, S.reshape(M, n, Q * P)], 2)
         elif T == 1: S = h[..., H:].view(M * n, Q, P) * keep[:, 0].reshape(M * n, 1, 1) + post[:, 0].reshape(M * n, Q, 1) * pre[:, 0].reshape(M * n, 1, P); q = (key[:, 0].reshape(M * n, K, P) @ S.transpose(1, 2)).view(M, 1, n, K, Q); c = torch.cat([c, S.view(M, n, Q * P)], 2)
         else:

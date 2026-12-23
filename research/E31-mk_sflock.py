@@ -7,7 +7,9 @@ rep('def gru(x, w, b, h):\n    out = []', 'def gru(x, w, b, h, d):\n    out = []
 rep('z = torch.sigmoid(z + q); h = torch.lerp(torch.tanh(c + r * s), h, z)', 'z = torch.sigmoid(z + q).clamp(min=1e-6) ** d[t]; h = torch.lerp(torch.tanh(c + r * s), h, z)')
 rep('def fwd(net, p, look, rest, felt, sound, h):', 'def fwd(net, p, look, rest, felt, sound, h, d):')
 i = s.index("    if T == 1: xw = "); j = s.index("    c = y[:, -1]\n"); s = s[:i] + "    xw = (torch.bmm(x.flatten(1, 2), p['cell.weight_ih_l0'].transpose(1, 2)) + p['cell.bias_ih_l0'][:, None]).view(M, T, n, 3 * H).transpose(0, 1); y = gru(xw, p['cell.weight_hh_l0'].transpose(1, 2), p['cell.bias_hh_l0'][:, None], h[..., :H], d.transpose(0, 1)[..., None]).transpose(0, 1)\n" + s[j:]
-rep("post = torch.tanh(lin(p, 'post', y)) * (1 if net in ('corr', 'unit') else g[..., None] * 2);", "assert net not in ('corr', 'unit'), 'corr does not live in seconds yet'; post = torch.tanh(lin(p, 'post', y)) * g[..., None] * 2 * d[..., None]; keep = keep.clamp(min=1e-6) ** d;")
+rep("post = torch.tanh(lin(p, 'post', y)) * (1 if net in ('corr', 'unit') else g[..., None] * 2);", "post = torch.tanh(lin(p, 'post', y)); post = post if net in ('corr', 'unit') else post * g[..., None] * 2 * d[..., None]; keep = keep.clamp(min=1e-6) ** d;")
+# corr and unit in seconds: the share of the error put right runs with time as forgetting does
+rep("        if net in ('corr', 'unit'):\n", "        if net in ('corr', 'unit'):\n            r2 = (pre * pre).sum(3); sh = 2 * g * r2; g = torch.where(sh < .999, (1 - (1 - sh.clamp(max=.999)) ** d) / (2 * r2 + 1e-12), g)      # the share of the error put right in one second is sh; over d seconds 1 - (1 - sh) ** d: never past the whole, two half seconds make one\n")
 rep("keep.clamp(min=1e-6).log().cumsum(1)", "keep.clamp(min=1e-30).log().cumsum(1)")
 # lives in seconds
 rep("def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False):", "def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False, rate=None, L=80):")
