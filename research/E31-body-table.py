@@ -3,12 +3,16 @@ What may differ from life to life: which way and how strongly each push turns, w
 import mujoco, numpy as np
 HOME = 'D:/ATANOR-experiments/robot_models/menagerie_so100/trs_so_arm100/so_arm100.xml'
 FREE, HELD = ('Rotation', 'Pitch'), dict(Elbow=1.5, Wrist_Pitch=1., Wrist_Roll=1.57, Jaw=0.)
-def table(things=3, radius=.27, seed=0, colours=((.85, .2, .2, 1), (.2, .45, .9, 1), (.95, .8, .2, 1))):
+def table(things=3, radius=.27, seed=0, colours=((.85, .2, .2, 1), (.2, .45, .9, 1), (.95, .8, .2, 1)), eye=(0, -.78, .42)):
     s = mujoco.MjSpec.from_file(HOME); s.option.timestep = .004
     for k in list(s.keys): s.delete(k)
-    w = s.worldbody; w.add_light(pos=[0, -.3, 1.2], dir=[0, 0, -1], diffuse=[.8, .8, .8]); s.visual.global_.offwidth, s.visual.global_.offheight = 960, 720
+    w = s.worldbody; w.add_light(pos=[.3, -.6, 1.5], dir=[-.2, .3, -1], type=mujoco.mjtLightType.mjLIGHT_DIRECTIONAL, diffuse=[.5, .5, .5], specular=[.1, .1, .1]); s.visual.headlight.ambient[:] = .3; s.visual.headlight.diffuse[:] = .25; s.visual.headlight.specular[:] = 0; s.visual.global_.offwidth, s.visual.global_.offheight = 960, 720
     s.add_texture(name='sky', type=mujoco.mjtTexture.mjTEXTURE_SKYBOX, builtin=mujoco.mjtBuiltin.mjBUILTIN_GRADIENT, rgb1=[.9, .93, .96], rgb2=[.65, .72, .8], width=64, height=384)
     w.add_geom(name='table', type=mujoco.mjtGeom.mjGEOM_PLANE, size=[.8, .8, .05], rgba=[.78, .74, .68, 1])
+    if eye:      # head: stands across the table and looks down at the things and the hand (from behind the shoulder the arm hid a thing in up to 78 of 100 postures, from here in none); wrist: rides on the hand
+        look = lambda p, q: (lambda f: (lambda x: [*x, *np.cross(-f, x)])(np.cross(f, [0, 0, 1]) / np.linalg.norm(np.cross(f, [0, 0, 1]))))((np.array(q) - p) / np.linalg.norm(np.array(q) - p))
+        for b, nm, pos, ax, fov in ((w, 'head', list(eye), look(np.array(eye), [0, -.25, .05]), 30), (s.body('Fixed_Jaw'), 'wrist', [0, -.02, .055], [1, 0, 0, 0, -.35, -.94], 70)):
+            c = b.add_camera(name=nm, pos=pos, fovy=fov); c.alt.type = mujoco.mjtOrientation.mjORIENTATION_XYAXES; c.alt.xyaxes = ax
     r = np.random.default_rng(seed); at = np.linspace(-.8, .8, things) + r.uniform(-.12, .12, things)
     for i, q in enumerate(at):
         b = w.add_body(name=f'thing{i}', pos=[radius * np.sin(q), -.0452 - radius * np.cos(q), .025]); b.add_freejoint(); g = [mujoco.mjtGeom.mjGEOM_BOX, mujoco.mjtGeom.mjGEOM_CYLINDER, mujoco.mjtGeom.mjGEOM_SPHERE][i % 3]; b.add_geom(name=f'thing{i}', type=g, size=[.022, .022, .022], rgba=colours[i % 3], mass=.03, friction=[1, .02, .002])
