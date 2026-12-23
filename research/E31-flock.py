@@ -108,10 +108,19 @@ def exam(net, p, kinds, n=2048, seed=880000):
 def gap(e, k): return e['hidden_fed'][k] - max(e['hidden_fed_wiped'][k], FLOOR.get(k, 0)) if k != 'H' else e['hidden']['H'] - max(e['hidden_silent']['H'], e['hidden_swapped']['H'])
 def say(*x):
     s = ' '.join(map(str, x)); print(s, flush=True); open('trial/' + QUEUE[:-4] + '.log', 'a').write(s + '\n')
-def shares(kinds, G):
+def shares(kinds, G, FOCUS=None):
+    FOCUS = globals()['FOCUS'] if FOCUS is None else FOCUS
     z = {k: 1 / (.1 + max(0., min(.4, G.get(k, 0)))) for k in kinds}
     if FOCUS and FOCUS[0] in kinds and len(kinds) > 1: z[FOCUS[0]] = 0.; z[FOCUS[0]] = sum(z.values()) * float(FOCUS[1:]) / (1 - float(FOCUS[1:]))      # FOCUS='G.5': half of all lives in room G, the rest shared as before
     t = sum(z.values()); q = {k: int(B * v / t) for k, v in z.items()}; q[kinds[0]] += B - sum(q.values()); return q
+SEASON = int(os.environ.get('SEASON', 0))
+def season(j):
+    """SEASON=74: half of an infant's lives go to one room for 74 updates, the rest to all others as before; then the next room it has not passed, the one longest without a season (the weakest first when equal). Set by the nursery from exam scores, nothing of it is told to the infant."""
+    G, f = j['G'][-1], j.get('focus'); had = j.setdefault('had', {})
+    if f and j['u'] - j['since'] < SEASON: return f + '.5'
+    todo = [k for k in j['kinds'] if G.get(k, 0) < .15 and k != f] or [k for k in j['kinds'] if G.get(k, 0) < .15]
+    if not todo: j['focus'] = None; return ''
+    f = min(todo, key=lambda k: (had.get(k, -1), G.get(k, 0))); had[f] = j['u']; j['focus'], j['since'] = f, j['u']; say(time.strftime('%H:%M'), 'SEASON', j['tag'], j['seed'], j['u'], f); return f + '.5'
 class Flock:
     def __init__(s, net): s.net, s.jobs, s.p, s.opt = net, [], None, None
     def add(s, js):
@@ -135,7 +144,7 @@ class Flock:
                 j = s.jobs[i]; j['H'].append(dict(u=j['u'], sec=round(time.time() - j['t0']), **e)); j['G'].append({k: round(gap(e, k), 3) for k in e['hidden_fed']}); G = [[q[k] for k in j['kinds']] for q in j['G'][-2:]]; f = OUT / f"inf{j['tag']}-{s.net}_{j['kinds']}_{j['seed']}"
                 torch.save({**{k: v[i].clone().cpu() for k, v in s.p.items()}, 'eye': torch.eye(A)}, f'{f}.pt'); f.with_suffix('.json').write_text(json.dumps(j['H']))
                 say(time.strftime('%H:%M'), j['tag'], s.net, j['kinds'], j['seed'], j['u'], f"{j['u'] * B / 1e6:.1f}M", *(f"| {k}{'' if k in j['kinds'] else '(unlived)'} {e['hidden_fed'][k]:.2f} wiped {e['hidden_fed_wiped'][k]:.2f} gap {j['G'][-1][k]:.2f} alive {e['hidden_alive'][k]:.2f}" for k in e['hidden_fed'])); why = ''
-                if len(j['kinds']) > 1: j['share'] = shares(j['kinds'], j['G'][-1])
+                if len(j['kinds']) > 1: j['share'] = shares(j['kinds'], j['G'][-1], season(j) if SEASON else None)
                 if len(G) == 2 and min(map(min, G)) >= .15 and not j['tag'].startswith('full'): why = 'learnt'
                 elif len(G) == 2 and j['u'] >= j['pat'] and max(map(max, G)) < .05: why = 'flat'
                 elif j['u'] >= j['ups']: why = 'time up'
