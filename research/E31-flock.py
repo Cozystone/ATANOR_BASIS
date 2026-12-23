@@ -68,7 +68,7 @@ def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False):
     return [torch.stack([y.view(M, n, *y.shape[1:]) for y in z], 1) for z in Z]
 HUNGRY, HUNGER = os.environ.get('HUNGRY', ''), float(os.environ.get('HUNGER', 1))
 FLOOR.update({x[0]: float(x[1:]) for x in os.environ.get('BARS', '').split()})      # BARS='A.61': pass line = this + .15 (E31, 12-23 12:30: A's line .76)
-MICRO = int(os.environ.get('MICRO', 1))
+MICRO, FOCUS = int(os.environ.get('MICRO', 1)), os.environ.get('FOCUS', '')
 def learn(net, p, opt, Z, g, epochs=4, parts=4, clip=.2, lam=.95):
     look, rest, felt, sound, a, lp0, V, R, M, _, _ = Z; m_, _, n = a.shape; adv = torch.zeros_like(R); last = nextv = torch.zeros(m_, n, device=DEV); s2 = lambda x: x.sum((1, 2), keepdim=True)
     for t in reversed(range(L)):
@@ -109,7 +109,9 @@ def gap(e, k): return e['hidden_fed'][k] - max(e['hidden_fed_wiped'][k], FLOOR.g
 def say(*x):
     s = ' '.join(map(str, x)); print(s, flush=True); open('trial/' + QUEUE[:-4] + '.log', 'a').write(s + '\n')
 def shares(kinds, G):
-    z = {k: 1 / (.1 + max(0., min(.4, G.get(k, 0)))) for k in kinds}; t = sum(z.values()); q = {k: int(B * v / t) for k, v in z.items()}; q[kinds[0]] += B - sum(q.values()); return q
+    z = {k: 1 / (.1 + max(0., min(.4, G.get(k, 0)))) for k in kinds}
+    if FOCUS and FOCUS[0] in kinds and len(kinds) > 1: z[FOCUS[0]] = 0.; z[FOCUS[0]] = sum(z.values()) * float(FOCUS[1:]) / (1 - float(FOCUS[1:]))      # FOCUS='G.5': half of all lives in room G, the rest shared as before
+    t = sum(z.values()); q = {k: int(B * v / t) for k, v in z.items()}; q[kinds[0]] += B - sum(q.values()); return q
 class Flock:
     def __init__(s, net): s.net, s.jobs, s.p, s.opt = net, [], None, None
     def add(s, js):
