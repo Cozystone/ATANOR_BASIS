@@ -23,6 +23,10 @@ class WZ(Base):
 FOUR = [2, 9, 16, 19]      # the same pieces as the sixteen (every what, never/once/often, straight/crossed), but only four pairings of them
 class WY(WZ):
     def start(s): WZ.only, keep = (None if s.hid else FOUR) if WZ.only is None else WZ.only, WZ.only; super().start(); WZ.only = keep
+MEET = [1, 8, 15, 22]      # (12-24 12:25) again four pairings with every piece, but here crossed hands meet the looks and the lamp in one life, as they never did in FOUR
+class WM(WZ):
+    def start(s): WZ.only, keep = (None if s.hid else MEET) if WZ.only is None else WZ.only, WZ.only; super().start(); WZ.only = keep
+assert 'm' not in I.WORLDS; I.WORLDS['m'] = WM
 I.WORLDS['Z'], I.WORLDS['Y'] = WZ, WY      # Z: sixteen pairings, Y: four; both are examined (hid) in the same eight held out
 def knower(c, n=768, only=None, greedy=True, seed=1):      # keeps a belief over every rule of the grammar and every wiring
     g = torch.Generator(device=DEV).manual_seed(seed); WZ.only = [c]; Base.floor = .2; w = WZ(n, g); one = lambda x: torch.full((n,), x, device=DEV)
