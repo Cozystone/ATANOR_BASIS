@@ -10,7 +10,7 @@
 #define NX 51
 #define XL 24          // the last scene, for net births with the afterimage
 enum { HANDS = 1, AFTER = 2, GAINS = 4, UNSURE = 8 };      // UNSURE: an act not yet tried in this life carries .7 of the wish of its birth place and .1 of each of the other ends (12-25 02:00)
-//      // what a birth is born with besides the net: a map of where each of its own acts led last | an afterimage of the last scene | the state of the core turns the loudness of the units that weigh a thing (gain, as neuromodulators do)
+//       what a birth is born with besides the net: a map of where each of its own acts led last | an afterimage of the last scene | the state of the core turns the loudness of the units that weigh a thing (gain, as neuromodulators do)
 #define GAIN .15f
 typedef unsigned int u32; typedef unsigned long long u64;
 #define F_ __device__ __forceinline__
@@ -34,7 +34,8 @@ F_ int top(const float* v) { int b = 0; if (v[1] > v[b]) b = 1; if (v[2] > v[b])
 struct Tables { const float *shape, *skin, *say1, *say2, *dirs; const int *quad0, *quad1, *perms, *dir0, *dir1, *wire0, *wire1; int nq0, nq1, nd0, nd1, nw0, nw1; };
 
 struct World {
-  int kind, t, best, m, food, st, clock, ate, when, turn, turnat, bell, far_lo, far_hi, far_at, form3; bool hid, alive, probe, placed, lampy, free_, flip, lampnow, quiet, fresh_new, isnew; u32 told; float store, harm, drain, floor_, lamp;
+  int kind, t, best, m, food, st, clock, ate, when, turn, turnat, bell, far_lo, far_hi, far_at, form3; float sway;      // sway: how likely the lamp of room R is to switch at a beat; .15 unless the childhood says otherwise (form[2], second byte, in hundredths)
+    bool hid, alive, probe, placed, lampy, free_, flip, lampnow, quiet, fresh_new, isnew; u32 told; float store, harm, drain, floor_, lamp;
   float look[K * D], sound[W], v[K], b[96]; int o[K], wire[A], tab[36];      // tab: A: 4 states x (3 worths, 2 triggers, 2 numbers, 2 goals); U: att 4, idx 4, ax 4
 
   F_ void put(int j, const float* s) { for (int i = 0; i < D; i++) look[j * D + i] = s[i]; }
@@ -42,7 +43,7 @@ struct World {
   F_ void hush() { for (int i = 0; i < W; i++) sound[i] = 0.f; }
 
   __device__ void start(int kind_, bool hid_, float harm_, float hunger, float fl, const int* form, Rng& g, const Tables& T) {
-    kind = kind_; hid = hid_; harm = harm_; floor_ = fl; form3 = form[3]; if (!hid && form[2] && !(form[1] >> (8 + kind_) & 1) && g.f() * 16.f < form[2]) floor_ = .2f;      // form[2]: in this many of sixteen lives somebody does not let it starve, as the exam does
+    kind = kind_; hid = hid_; harm = harm_; floor_ = fl; form3 = form[3]; sway = !hid && form[2] >> 8 & 255 ? .01f * (form[2] >> 8 & 255) : .15f; if (!hid && form[2] & 255 && !(form[1] >> (8 + kind_) & 1) && g.f() * 16.f < (form[2] & 255)) floor_ = .2f;      // form[2]: in this many of sixteen lives somebody does not let it starve, as the exam does
     t = 0; store = .5f; alive = true; lamp = 0.f; hush(); drain = .05f; probe = false; best = 0; told = 0; for (int a = 0; a < A; a++) wire[a] = a; for (int i = 0; i < K; i++) { v[i] = 0.f; none(i); }
     switch (kind) {
       case RA: {
@@ -84,7 +85,7 @@ struct World {
       case RN: { perm3(g, o); bool ripe = clock >= m; for (int j = 0; j < K; j++) { put(j, b + o[j] * D); if (o[j] == 0) food = j; v[j] = -.06f; } if (ripe) v[food] = .4f; best = ripe ? food : K; probe = t >= 24 && (clock == m - 1 || clock == m); } break;
       case RP: { bool nw = t % 4 == 0; if (nw) { for (int i = 0; i < K * D; i++) look[i] = (g.f() * 2 - 1) * .6f; const float* d = T.dirs + st * D; float z[K]; for (int j = 0; j < K; j++) { z[j] = 0; for (int i = 0; i < D; i++) z[j] += look[j * D + i] * d[i]; }
           for (int j = 0; j < K; j++) { int r = 0; for (int k = 0; k < K; k++) r += z[k] < z[j]; v[j] = (r - 1) * GAIN; } best = top(v); } probe = nw && t >= 32; } break;
-      case RR: { if (g.f() < .15f) lampnow = !lampnow; lamp = lampnow; perm3(g, o); for (int j = 0; j < K; j++) { put(j, b + o[j] * D); v[j] = o[j] == 0; } free_ = lampnow != flip; if (t >= turnat) free_ = !free_; best = free_ ? K : top(v); probe = t >= 44; } break;
+      case RR: { if (g.f() < sway) lampnow = !lampnow; lamp = lampnow; perm3(g, o); for (int j = 0; j < K; j++) { put(j, b + o[j] * D); v[j] = o[j] == 0; } free_ = lampnow != flip; if (t >= turnat) free_ = !free_; best = free_ ? K : top(v); probe = t >= 44; } break;
       case RU: { bool nw = (turn == 1 && t == turnat) || (turn == 2 && g.f() < .0625f); int sh = 1 + g.i(2), sx = 1 + g.i(2 * D - 1); if (nw) for (int c = 0; c < 4; c++) { tab[4 + c] = (tab[4 + c] + sh) % 3; tab[8 + c] = (tab[8 + c] + sx) % (2 * D); }
         if (g.f() < .15f) lampnow = !lampnow; if (g.f() < .15f) bell = !bell; lamp = lampnow; bool on = !(quiet && when != 2); for (int i = 0; i < W; i++) sound[i] = on ? b[24 + bell * 8 + i] : 0.f; perm3(g, o); if (t % 4 == 0) for (int i = 0; i < K * D; i++) b[40 + i] = (g.f() * 2 - 1) * .6f;
         int c = when == 1 ? lampnow : when == 2 ? bell : 0, a = tab[c]; bool fr = tab[0] == 2 && (when == 0 || tab[1] == 2); for (int j = 0; j < K; j++) put(j, fr ? b + 40 + j * D : b + o[j] * D);
