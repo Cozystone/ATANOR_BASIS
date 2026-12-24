@@ -1,0 +1,17 @@
+ups=150 every=50 lives=2048 n=1024 dice=71001
+p0 2103 ADGHKNPR gifts=3 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPR_2103_u1200.pt
+p0 2104 ADGHKNPR gifts=7 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPR_2104_u1200.pt
+p0 2105 ADGHKNPR gifts=3 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPRU_2105_u1200.pt
+p0 2106 ADGHKNPR gifts=7 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPRU_2106_u1200.pt
+p0 2109 ADGHKNPR gifts=3 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPR_2109_u1200.pt
+p0 2110 ADGHKNPR gifts=7 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPR_2110_u1200.pt
+p0 2115 ADGHKNPR gifts=3 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPRU_2115_u1200.pt
+p0 2116 ADGHKNPR gifts=7 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPRU_2116_u1200.pt
+p1 2103 ADGHKNPR gifts=3 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPR_2103_u1200.pt reachK=.01
+p1 2104 ADGHKNPR gifts=7 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPR_2104_u1200.pt reachK=.01
+p1 2105 ADGHKNPR gifts=3 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPRU_2105_u1200.pt reachK=.01
+p1 2106 ADGHKNPR gifts=7 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPRU_2106_u1200.pt reachK=.01
+p1 2109 ADGHKNPR gifts=3 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPR_2109_u1200.pt reachK=.01
+p1 2110 ADGHKNPR gifts=7 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPR_2110_u1200.pt reachK=.01
+p1 2115 ADGHKNPR gifts=3 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPRU_2115_u1200.pt reachK=.01
+p1 2116 ADGHKNPR gifts=7 lr=.001 care=0 fed=.5 frm=out/snap/f2_ADGHKNPRU_2116_u1200.pt reachK=.01

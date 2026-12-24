@@ -1,0 +1,17 @@
+ups=2000 every=100 lives=2048 n=1024 dice=30101
+g3b 3101 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=1
+g3b 3102 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=1
+g3b 3103 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=1
+g3b 3104 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=1
+g3b 3105 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=1
+g3b 3106 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=1
+g3b 3107 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=1
+g3b 3108 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=1
+g3b 3109 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=2
+g3b 3110 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=2
+g3b 3111 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=2
+g3b 3112 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=2
+g3b 3113 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=2
+g3b 3114 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=2
+g3b 3115 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=2
+g3b 3116 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 reachK=.01 sharp=2
