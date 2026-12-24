@@ -1,4 +1,4 @@
-"""Many senses, few of which matter (12-24 21:55). organ35, unchanged, in a body with EXTRA more senses that have nothing to do with what is good:
+"""Many senses, few of which matter (12-24 21:50). organ35, unchanged, in a body with EXTRA more senses that have nothing to do with what is good:
   a third stand still as long as one stays in a room (a wall's colour), a third drift (another of 4 values every 32 beats), a third flicker (every beat).
   A sheet hears a handful, a fixed number of senses however many there are (HAND, 3 of 6 till now), as a granule cell has a fixed number of claws. MUT: .9 senses changed per child, as till now.
   DICE=1: the same night, but which guess gets the credit is drawn by lot.   env EXTRA HAND DICE, all else as organ35
