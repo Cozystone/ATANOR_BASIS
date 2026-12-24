@@ -1,0 +1,9 @@
+ups=1200 every=100 lives=320 n=512 dice=30701      # a small look, room G only: is the wide question used?  3 as judged | 67 wide question | 195 wide question and same stamp | 193 the same without the afterimage
+wl 3601 G gifts=3 care=.04 lr=.001 cool=.75 fed=.5
+wl 3602 G gifts=3 care=.04 lr=.001 cool=.75 fed=.5
+wl 3603 G gifts=67 care=.04 lr=.001 cool=.75 fed=.5
+wl 3604 G gifts=67 care=.04 lr=.001 cool=.75 fed=.5
+wl 3605 G gifts=195 care=.04 lr=.001 cool=.75 fed=.5
+wl 3606 G gifts=195 care=.04 lr=.001 cool=.75 fed=.5
+wl 3607 G gifts=193 care=.04 lr=.001 cool=.75 fed=.5
+wl 3608 G gifts=193 care=.04 lr=.001 cool=.75 fed=.5

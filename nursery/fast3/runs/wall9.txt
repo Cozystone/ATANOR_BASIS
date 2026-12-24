@@ -1,0 +1,13 @@
+ups=600 every=100 lives=1024 n=512 dice=30901 floorA=.724      # all eight rooms: as judged (11) | with a second sheet for what happened (267) | both sheets stamped under the question asked (395) | the same without the afterimage (393)
+wb 3721 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3722 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3723 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3724 ADGHKNPR gifts=267 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3725 ADGHKNPR gifts=267 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3726 ADGHKNPR gifts=267 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3727 ADGHKNPR gifts=395 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3728 ADGHKNPR gifts=395 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3729 ADGHKNPR gifts=395 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3730 ADGHKNPR gifts=393 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3731 ADGHKNPR gifts=393 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wb 3732 ADGHKNPR gifts=393 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5

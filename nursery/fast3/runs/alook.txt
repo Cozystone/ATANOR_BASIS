@@ -1,0 +1,9 @@
+ups=800 every=100 lives=512 n=512 dice=31001 floorA=.724      # room A only: does an episode that also holds what had just happened open the hidden order?  11 as judged | 267 second sheet | 779 the same with what had just happened | 777 without the afterimage
+al 3801 A gifts=11 care=.05 lr=.001 cool=.75 fed=.5
+al 3802 A gifts=11 care=.05 lr=.001 cool=.75 fed=.5
+al 3803 A gifts=267 care=.05 lr=.001 cool=.75 fed=.5
+al 3804 A gifts=267 care=.05 lr=.001 cool=.75 fed=.5
+al 3805 A gifts=779 care=.05 lr=.001 cool=.75 fed=.5
+al 3806 A gifts=779 care=.05 lr=.001 cool=.75 fed=.5
+al 3807 A gifts=777 care=.05 lr=.001 cool=.75 fed=.5
+al 3808 A gifts=777 care=.05 lr=.001 cool=.75 fed=.5

@@ -1,0 +1,13 @@
+ups=600 every=100 lives=1024 n=512 dice=30801 floorA=.724      # a short look, all eight rooms: old wiring (11) against the wide question and the same stamp (203), without the afterimage (201), with a sure hand map (193)
+wa 3701 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3702 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3703 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3704 ADGHKNPR gifts=203 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3705 ADGHKNPR gifts=203 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3706 ADGHKNPR gifts=203 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3707 ADGHKNPR gifts=201 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3708 ADGHKNPR gifts=201 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3709 ADGHKNPR gifts=201 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3710 ADGHKNPR gifts=193 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3711 ADGHKNPR gifts=193 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wa 3712 ADGHKNPR gifts=193 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
