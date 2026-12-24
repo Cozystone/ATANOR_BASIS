@@ -9,6 +9,7 @@ def life(p, force, n=600):
         r, e, ok, pr, _ = W.step(a); tch = e < I.K; new = hu & tch & (bite < 0); right[new] = (e == best)[new]; bite[new] = (t - W.on)[new]; knew |= W.know & ~hu
         felt = torch.cat([torch.nn.functional.pad(lk, (0, 0, 0, 1))[i, e], eye[e], eye[a], r[:, None] * 10], 1) * W.alive.float()[:, None]
     b = (bite >= 0) & (bite < 4); return pt / m, float((right & b).float().mean()), float((right & b & knew).sum() / knew.sum().clamp(min=1)), float(knew.float().mean())
-with torch.no_grad():
-    for f in sys.argv[1:]:
-        p = {k: v.float()[None] for k, v in torch.load(f, weights_only=True, map_location='cpu').items() if k != 'eye'}; a, b = life(p, False), life(p, True); print(f'{os.path.basename(f)[4:-3]:22s} chance of a touch while full .. {a[0]:.4f} | first bite alone {a[1]:.2f} | after one forced look {b[2]:.2f} (of those who came to know, {b[3]:.2f})', flush=True)
+if __name__ == "__main__":
+  with torch.no_grad():
+      for f in sys.argv[1:]:
+          p = {k: v.float()[None] for k, v in torch.load(f, weights_only=True, map_location='cpu').items() if k != 'eye'}; a, b = life(p, False), life(p, True); print(f'{os.path.basename(f)[4:-3]:22s} chance of a touch while full .. {a[0]:.4f} | first bite alone {a[1]:.2f} | after one forced look {b[2]:.2f} (of those who came to know, {b[3]:.2f})', flush=True)
