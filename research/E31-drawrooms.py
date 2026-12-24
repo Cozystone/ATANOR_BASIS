@@ -28,6 +28,14 @@ class WM(WZ):
     def start(s): WZ.only, keep = (None if s.hid else MEET) if WZ.only is None else WZ.only, WZ.only; super().start(); WZ.only = keep
 assert 'm' not in I.WORLDS; I.WORLDS['m'] = WM
 I.WORLDS['Z'], I.WORLDS['Y'] = WZ, WY      # Z: sixteen pairings, Y: four; both are examined (hid) in the same eight held out
+ROOMS = dict(zip('0123456789cdefjknpqrstvw', range(24)))      # (12-24 15:36) each of the 24 pairings as a room of its own: a kind of its own to meet one after another
+for _k, _c in ROOMS.items():
+    assert _k not in I.WORLDS, _k
+    def _mk(c):
+        class W1(WZ):
+            def start(s): keep, WZ.only = WZ.only, [c]; super().start(); WZ.only = keep
+        return W1
+    I.WORLDS[_k] = _mk(_c)
 def knower(c, n=768, only=None, greedy=True, seed=1):      # keeps a belief over every rule of the grammar and every wiring
     g = torch.Generator(device=DEV).manual_seed(seed); WZ.only = [c]; Base.floor = .2; w = WZ(n, g); one = lambda x: torch.full((n,), x, device=DEV)
     hyp = [(0, a, 1, 0) for a in range(3)] + [(1, a, 1, 0) for a in range(3)] + [(2, a, b, 0) for a in range(3) for b in (1, 2)] + [(3, 0, 1, a) for a in range(2 * D)]; typ = torch.tensor([h[0] for h in hyp], device=DEV); same = (typ[:, None] == typ[None]).float(); prior = 1 / same.sum(1); prior = prior * (1. if only is None else (typ == only)); prior = prior / prior.sum(); P = prior.expand(n, -1).clone()
