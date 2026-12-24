@@ -7,6 +7,7 @@ if net == 'ears': import ears as Bd
 else: import broad as Bd
 from infant2 import DEV
 load = lambda s: torch.load(f'out/inffull{net}-{net}_{home}_{s}.pt' if at == 'end' else f'out/snap/full{net}_{home}_{s}_u{at}.pt', weights_only=True, map_location=DEV); sd = [load(s) for s in seeds]; p = {k: torch.stack([q[k].float() for q in sd]) for k in sd[0] if k != 'eye'}; M, n = len(seeds), 256
+if os.environ.get('KEEP1') == '1': p['gate.weight'][:, 1] = 0; p['gate.bias'][:, 1] = 20.; print('NOT ALLOWED TO FADE (a look inside, not a being of its own)')
 PAIR = torch.tensor([1, 0, 2, 3], device=DEV); SAME = torch.arange(4, device=DEV)
 def world(f, hush, odd=False):
     class R(Lw.WL):
@@ -21,6 +22,7 @@ f2 = lambda x: ' '.join(f'{v:.2f}' for v in x.tolist()); mean = lambda q: torch.
 S = Lw.GROUPS['SOUND'].values(); long_ = [run(f, 256) for f in S]; hush = mean([run(f, 64, True)[:, 24:].mean(1) for f in S])
 print(f'{net} {",".join(seeds)} at {at} | SOUND five rooms: beats 24-64 {f2(mean([x[:, 24:64].mean(1) for x in long_]))} | hushed {f2(hush)} | LAST QUARTER OF 256 {f2(mean([x[:, 192:].mean(1) for x in long_]))}', flush=True)
 for g_ in ('OLD', 'LAMP', 'NEW'): r = [run(f, 256) for f in Lw.GROUPS[g_].values()]; print(f'   {g_:5s} beats 24-64 {f2(mean([x[:, 24:64].mean(1) for x in r]))} | last quarter of 256 {f2(mean([x[:, 192:].mean(1) for x in r]))}', flush=True)
+for k in ('place_once_X', 'lamp_look_often'): x = run(Lw.GROUPS['OLD'][k], 256); print(f'   {k:16s} beats 24-64 {f2(x[:, 24:64].mean(1))} | last quarter {f2(x[:, 192:].mean(1))}', flush=True)
 for k, x in zip(Lw.GROUPS['SOUND'], long_): print(f'   {k:16s} last quarter {f2(x[:, 192:].mean(1))}', flush=True)
 X = [k for g_ in ('OLD', 'LAMP', 'SOUND') for k in Lw.GROUPS[g_] if k.endswith('_X')]; r = [run({**Lw.GROUPS['OLD'], **Lw.GROUPS['LAMP'], **Lw.GROUPS['SOUND']}[k], 256) for k in X]; print(f'   CROSSED HANDS ({len(X)} rooms) beats 24-64 {f2(mean([x[:, 24:64].mean(1) for x in r]))} | last quarter of 256 {f2(mean([x[:, 192:].mean(1) for x in r]))}', flush=True)
 r = [run(f, 256, False, True) for k, f in {**Lw.GROUPS['OLD'], **Lw.GROUPS['LAMP'], **Lw.GROUPS['SOUND']}.items() if f['cross'] == 0 and f['turn'] == 0]; print(f'   A BODY NEVER HAD, hands crossed only while the lamp is on ({len(r)} rooms) beats 24-64 {f2(mean([x[:, 24:64].mean(1) for x in r]))} | last quarter of 256 {f2(mean([x[:, 192:].mean(1) for x in r]))}', flush=True)
