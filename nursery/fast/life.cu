@@ -41,7 +41,7 @@ struct World {
   F_ void hush() { for (int i = 0; i < W; i++) sound[i] = 0.f; }
 
   __device__ void start(int kind_, bool hid_, float harm_, float hunger, float fl, const int* form, Rng& g, const Tables& T) {
-    kind = kind_; hid = hid_; harm = harm_; floor_ = fl; form3 = form[3]; if (!hid && form[2] && g.f() * 16.f < form[2]) floor_ = .2f;      // form[2]: in this many of sixteen lives somebody does not let it starve, as the exam does
+    kind = kind_; hid = hid_; harm = harm_; floor_ = fl; form3 = form[3]; if (!hid && form[2] && !(form[1] >> (8 + kind_) & 1) && g.f() * 16.f < form[2]) floor_ = .2f;      // form[2]: in this many of sixteen lives somebody does not let it starve, as the exam does
     t = 0; store = .5f; alive = true; lamp = 0.f; hush(); drain = .05f; probe = false; best = 0; told = 0; for (int a = 0; a < A; a++) wire[a] = a; for (int i = 0; i < K; i++) { v[i] = 0.f; none(i); }
     switch (kind) {
       case RA: {
@@ -60,8 +60,8 @@ struct World {
         when = g.f() < .4f ? 0 : 1; for (int c = 0; c < 4; c++) { float r = g.f(); tab[c] = r < .34f ? 0 : r < .67f ? 1 : 2; tab[4 + c] = g.i(3); tab[8 + c] = g.i(2 * D); }
         float r = g.f(); turn = r < .4f ? 0 : r < .7f ? 1 : 2; if (g.f() < .5f) { int q = g.i(24); for (int a = 0; a < A; a++) wire[a] = T.perms[q * A + a]; }
         for (int j = 0; j < K; j++) unit(g, b + j * D); lampnow = g.f() < .5f; bell = g.f() < .5f; unit(g, b + 24); unit(g, b + 32); turnat = 20 + g.i(24); quiet = g.f() < .3f;
-        if (!hid && form[1] == 1) quiet = true;                                              // form[1] = 1: no idle sounds in the open house
-        if (!hid && form[1] == 2) { float q = g.f(); when = q < .34f ? 0 : q < .67f ? 1 : 2; }   // 2: a sound may be the moment that counts, as a lamp may
+        if (!hid && (form[1] & 255) == 1) quiet = true;                                              // form[1] = 1: no idle sounds in the open house
+        if (!hid && (form[1] & 255) == 2) { float q = g.f(); when = q < .34f ? 0 : q < .67f ? 1 : 2; }   // 2: a sound may be the moment that counts, as a lamp may
         if (hid) { when = 2; turn = 0; tab[1] = tab[2] = tab[3] = tab[0]; tab[5] = (tab[4] + 1 + g.i(2)) % 3; quiet = false; } } break;
     }
     drain *= hunger;
@@ -97,7 +97,7 @@ struct World {
     if (kind == RR) { float got = free_ ? (float)(e == K) : dv; dv = .08f * (g.f() < .9f ? 1.f : 0.f) * got; }
     if (kind == RA) { bool on = a < K; int what = on ? (placed ? a : o[a]) : -1; clock++; ate += dv > 0; const int* q = tab + st * 9; int go = -1;
       for (int c = 1; c >= 0; c--) { int ty = q[3 + c], pa = q[5 + c]; if ((ty == 1 && clock >= pa) || (ty == 2 && ate >= pa) || (ty == 3 && dv < 0) || (ty == 4 && !on) || (ty == 5 && on && what == pa)) go = c; } if (go >= 0) { st = q[7 + go]; clock = ate = 0; } }
-    if (dv < 0) dv *= harm; right = e == best; if (!hid && e < K) dv -= .001f * (kind == RK ? form3 & 255 : form3 >> 8);      // form[3]: what reaching costs in the lived rooms, in thousandths of the belly (low byte: room K, high byte: all others); the exam keeps the old way
+    if (dv < 0) dv *= harm; right = e == best; if (!hid && e < K) dv -= .001f * (kind == RK ? form3 & 255 : form3 >> 8 & 255);      // form[3]: what reaching costs in the lived rooms, in thousandths of the belly (low byte: room K, high byte: all others); the exam keeps the old way
     float w0 = whole(store); al = alive; store = alive ? fminf(fmaxf(store + dv - drain, floor_), 1.f) : 0.f; if (alive && store <= 0) alive = false; pr = probe && al; t++; return al ? whole(store) - w0 : 0.f;
   }
 };
