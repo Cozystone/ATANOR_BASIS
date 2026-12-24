@@ -1,17 +1,17 @@
 ups=2400 every=100 lives=2048 n=1024 dice=30501 floorA=.724      # stricter gate 3, judged births.  arm 1 (3301-3308): hand map and afterimage only; arm 2 (3309-3316): the hand map is born unsure too
-g3t 3301 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3302 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3303 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3304 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3305 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3306 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3307 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3308 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3309 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3310 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3311 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3312 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3313 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3314 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3315 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
-g3t 3316 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3301 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3302 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3303 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3304 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3305 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3306 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3307 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3308 ADGHKNPR gifts=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3309 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3310 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3311 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3312 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3313 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3314 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3315 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3t 3316 ADGHKNPR gifts=11 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 lr=.001 cool=.75 fed=.5
