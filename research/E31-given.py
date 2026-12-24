@@ -7,10 +7,11 @@ from armed import DEV, D, L, K, F, World, WORTH, MOVE, P5, ONE
 N.fwd = R.fwd; T_ = lambda a: torch.tensor(a, dtype=torch.float32, device=DEV)
 HAND = int(os.environ.get('HAND', 0))      # HAND=1 (12-24 07:50): what stands around is told from the hand's own place: what is at the hand, what is next on its one side, what is next on its other (nothing there: empty). Living brains have such nerves for the space around the hand
 BLINK = [float(x) for x in os.environ.get('BLINK', '').split(',') if x]      # one a birth: how often a thing is seen at all in one beat, and then only as well as the infants' own glances tell it (colour .90, size .86, shape .43 of the spread; measured 12-24 05:55). 1 = always and exactly
+BLUR = [float(x) for x in os.environ.get('BLUR', '').split(',') if x] or [float(q < 1) for q in BLINK]      # one a birth, 1 = as blurred as its own glances, 0 = exact. Left out: blurred whenever it blinks, as in the first reading
 TELL = torch.tensor([.9] * 3 + [.86] + [.43] * 4, device=DEV)
 def dimmed(look, M, g):
     if not BLINK: return look
-    q = torch.tensor(BLINK, device=DEV).repeat_interleave(len(look) // M)[:, None, None]; n = look + torch.randn(look.shape, generator=g, device=DEV) * (.125 * (1 / TELL - 1)).sqrt(); see = torch.rand(look.shape[:2], generator=g, device=DEV)[..., None] < q; return torch.where(q >= 1, look, n * see * (look.abs().sum(2, keepdim=True) > 0))
+    q = torch.tensor(BLINK, device=DEV).repeat_interleave(len(look) // M)[:, None, None]; blur = torch.tensor(BLUR, device=DEV).repeat_interleave(len(look) // M)[:, None, None]; n = look + blur * torch.randn(look.shape, generator=g, device=DEV) * (.125 * (1 / TELL - 1)).sqrt(); see = torch.rand(look.shape[:2], generator=g, device=DEV)[..., None] < q; return torch.where((q >= 1) & (blur == 0), look, n * see * (look.abs().sum(2, keepdim=True) > 0))
 def by_hand(look, at, yaw):
     j = np.abs(at - yaw[:, None]).argmin(1); i = np.arange(len(at)); pad = torch.cat([look * 0, look, look * 0], 1); J = torch.tensor(np.stack([j, j - 1, j + 1], 1) + 3, device=DEV).long(); return pad[torch.tensor(i, device=DEV)[:, None], J]
 @torch.no_grad()
