@@ -1,17 +1,17 @@
-ups=1200 every=100 lives=2048 n=1024 dice=30201      # which levers lift the stricter readings: unsure hands, afterimage taken off the scene, price of an empty grasp instead of any reach in K, faster lamp in R, half words in H, hungrier H, K never fed, shares squared
-g3s 3201 ADGHKNPR gifts=3 con=0 reachK=.01 lampR=0 half=0 hungerH=1 fromH=.15 sharp=1 lr=.001 cool=.75 fed=.5
-g3s 3202 ADGHKNPR gifts=3 con=0 reachK=.01 lampR=0.5 half=0.5 hungerH=2.4 fromH=.15 sharp=2 lr=.001 cool=.75 fed=.5
-g3s 3203 ADGHKNPR gifts=3 con=0 miss=.01 lampR=0 half=0.5 hungerH=2.4 fromH=.15 bare=K sharp=1 lr=.001 cool=.75 fed=.5
-g3s 3204 ADGHKNPR gifts=3 con=0 miss=.01 lampR=0.5 half=0 hungerH=1 fromH=.15 bare=K sharp=2 lr=.001 cool=.75 fed=.5
-g3s 3205 ADGHKNPR gifts=3 con=0.25 reachK=.01 lampR=0 half=0.5 hungerH=1 fromH=.15 bare=K sharp=2 lr=.001 cool=.75 fed=.5
-g3s 3206 ADGHKNPR gifts=3 con=0.25 reachK=.01 lampR=0.5 half=0 hungerH=2.4 fromH=.15 bare=K sharp=1 lr=.001 cool=.75 fed=.5
-g3s 3207 ADGHKNPR gifts=3 con=0.25 miss=.01 lampR=0 half=0 hungerH=2.4 fromH=.15 sharp=2 lr=.001 cool=.75 fed=.5
-g3s 3208 ADGHKNPR gifts=3 con=0.25 miss=.01 lampR=0.5 half=0.5 hungerH=1 fromH=.15 sharp=1 lr=.001 cool=.75 fed=.5
-g3s 3209 ADGHKNPR gifts=11 con=0 reachK=.01 lampR=0 half=0 hungerH=2.4 fromH=.15 bare=K sharp=2 lr=.001 cool=.75 fed=.5
-g3s 3210 ADGHKNPR gifts=11 con=0 reachK=.01 lampR=0.5 half=0.5 hungerH=1 fromH=.15 bare=K sharp=1 lr=.001 cool=.75 fed=.5
-g3s 3211 ADGHKNPR gifts=11 con=0 miss=.01 lampR=0 half=0.5 hungerH=1 fromH=.15 sharp=2 lr=.001 cool=.75 fed=.5
-g3s 3212 ADGHKNPR gifts=11 con=0 miss=.01 lampR=0.5 half=0 hungerH=2.4 fromH=.15 sharp=1 lr=.001 cool=.75 fed=.5
-g3s 3213 ADGHKNPR gifts=11 con=0.25 reachK=.01 lampR=0 half=0.5 hungerH=2.4 fromH=.15 sharp=1 lr=.001 cool=.75 fed=.5
-g3s 3214 ADGHKNPR gifts=11 con=0.25 reachK=.01 lampR=0.5 half=0 hungerH=1 fromH=.15 sharp=2 lr=.001 cool=.75 fed=.5
-g3s 3215 ADGHKNPR gifts=11 con=0.25 miss=.01 lampR=0 half=0 hungerH=1 fromH=.15 bare=K sharp=1 lr=.001 cool=.75 fed=.5
-g3s 3216 ADGHKNPR gifts=11 con=0.25 miss=.01 lampR=0.5 half=0.5 hungerH=2.4 fromH=.15 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+ups=1200 every=100 lives=2048 n=1024 dice=30201      # which levers lift the stricter readings: unsure hands, price of an empty grasp instead of any reach in K, faster lamp in R, half words in H, hungrier H, K never fed, shares squared
+g3s 3201 ADGHKNPR gifts=3 reachK=.01 lampR=0 half=0 hungerH=1 fromH=.15 sharp=1 lr=.001 cool=.75 fed=.5
+g3s 3202 ADGHKNPR gifts=3 reachK=.01 lampR=0.5 half=0.5 hungerH=2.4 fromH=.15 sharp=2 lr=.001 cool=.75 fed=.5
+g3s 3203 ADGHKNPR gifts=3 miss=.01 lampR=0 half=0.5 hungerH=2.4 fromH=.15 bare=K sharp=1 lr=.001 cool=.75 fed=.5
+g3s 3204 ADGHKNPR gifts=3 miss=.01 lampR=0.5 half=0 hungerH=1 fromH=.15 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3s 3205 ADGHKNPR gifts=3 reachK=.01 lampR=0 half=0.5 hungerH=1 fromH=.15 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3s 3206 ADGHKNPR gifts=3 reachK=.01 lampR=0.5 half=0 hungerH=2.4 fromH=.15 bare=K sharp=1 lr=.001 cool=.75 fed=.5
+g3s 3207 ADGHKNPR gifts=3 miss=.01 lampR=0 half=0 hungerH=2.4 fromH=.15 sharp=2 lr=.001 cool=.75 fed=.5
+g3s 3208 ADGHKNPR gifts=3 miss=.01 lampR=0.5 half=0.5 hungerH=1 fromH=.15 sharp=1 lr=.001 cool=.75 fed=.5
+g3s 3209 ADGHKNPR gifts=11 reachK=.01 lampR=0 half=0 hungerH=2.4 fromH=.15 bare=K sharp=2 lr=.001 cool=.75 fed=.5
+g3s 3210 ADGHKNPR gifts=11 reachK=.01 lampR=0.5 half=0.5 hungerH=1 fromH=.15 bare=K sharp=1 lr=.001 cool=.75 fed=.5
+g3s 3211 ADGHKNPR gifts=11 miss=.01 lampR=0 half=0.5 hungerH=1 fromH=.15 sharp=2 lr=.001 cool=.75 fed=.5
+g3s 3212 ADGHKNPR gifts=11 miss=.01 lampR=0.5 half=0 hungerH=2.4 fromH=.15 sharp=1 lr=.001 cool=.75 fed=.5
+g3s 3213 ADGHKNPR gifts=11 reachK=.01 lampR=0 half=0.5 hungerH=2.4 fromH=.15 sharp=1 lr=.001 cool=.75 fed=.5
+g3s 3214 ADGHKNPR gifts=11 reachK=.01 lampR=0.5 half=0 hungerH=1 fromH=.15 sharp=2 lr=.001 cool=.75 fed=.5
+g3s 3215 ADGHKNPR gifts=11 miss=.01 lampR=0 half=0 hungerH=1 fromH=.15 bare=K sharp=1 lr=.001 cool=.75 fed=.5
+g3s 3216 ADGHKNPR gifts=11 miss=.01 lampR=0.5 half=0.5 hungerH=2.4 fromH=.15 bare=K sharp=2 lr=.001 cool=.75 fed=.5
