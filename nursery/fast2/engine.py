@@ -1,0 +1,112 @@
+"""The fast nursery (begun 12-24 23:55). Same rooms, same net (corr), same learning as flock.py; only the machinery is new.
+   living    life.cu: a whole life, rooms and brain together, in one launch on the card, one thread a life
+   learning  the same whole-life PPO, every loop over the 64 beats replaced by one stroke
+What is reared here is examined for the record by the old, untouched code (g3.py look / being.py look), so a slip in this file can cost learning but cannot flatter a score.
+   python engine.py check       net, learning and rooms against the old code
+   python engine.py time M N    M births, N lives each"""
+import os, sys, time, math
+from pathlib import Path
+import torch
+from torch.nn import functional as f_
+HERE = Path(__file__).parent; sys.path[:0] = [str(HERE.parent), str(HERE)]; os.chdir(HERE.parent)
+_argv, sys.argv = sys.argv, sys.argv[:1] + ['-']
+import rt, flock as F, broad as Bd, infant2 as I, rooms4 as R4
+sys.argv = _argv
+from infant2 import DEV, K, D, A, W, L
+KINDS = 'ADGHKNPRU'; H, Q, P, NX = 176, 12, 24, 51; HID, GREEDY, WIPE, RECORD, SILENT, SWAPPED, ANSWER, DICE = 1, 2, 4, 8, 16, 32, 64, 128
+DRAWN = os.environ.get('FIRM') is None
+FIRM = float(os.environ.get('FIRM', 4.3))
+# ---------------------------------------------------------------- a brain as one row of numbers
+HANDS, AFTER, GAINS, UNSURE, BACK, ASK, XL = 1, 2, 4, 8, 16, 32, 24
+SPEC = [(k, tuple(v.shape)) for k, v in F.make('corr', 1).state_dict().items() if k != 'eye'] + [('after.weight', (P, XL)), ('gain.weight', (128, H)), ('back.weight', (3 * H, K * Q + Q)), ('ask.weight', (P, H))]; ZERO = ('after.weight', 'gain.weight', 'back.weight'); SIZE = sum(math.prod(s) for _, s in SPEC); OFF, _o = {}, 0
+for k, s in SPEC: OFF[k] = (_o, _o + math.prod(s), s); _o += math.prod(s)
+def one(sd): return torch.cat([(sd[k] if k in sd else torch.zeros(s)).float().flatten() for k, s in SPEC])      # the afterimage's wires are silent at birth, so every twin is born the same
+def born(seeds):
+    th = torch.stack([one(F.make('corr', s).state_dict()) for s in seeds]).to(DEV); a, b, z = OFF['ask.weight']      # its own questions are thrown at birth, from dice of their own, so that every other wire stays the same for the same seed
+    for m, s in enumerate(seeds): th[m, a:b] = ((torch.rand(b - a, generator=torch.Generator().manual_seed(900000 + int(s))) * 2 - 1) / H ** .5).to(DEV)
+    return th
+def load(files): return torch.stack([one(torch.load(f, weights_only=True, map_location='cpu')) for f in files]).to(DEV)
+def named(th): return {k: th[:, a:b].view(len(th), *s) for k, (a, b, s) in OFF.items()}
+def _packing():
+    ix, at, n = [], [], 0; full = torch.arange(SIZE); part = lambda k: full[OFF[k][0]:OFF[k][1]].view(OFF[k][2])
+    def put(x): nonlocal n; x = x.flatten(); pad = -len(x) % 16; at.append(n); ix.append(f_.pad(x, (0, pad), value=SIZE)); n += len(x) + pad
+    def strips(w): r = -w.shape[0] % 16; w = f_.pad(w, (0, 0, 0, r), value=SIZE); return w.view(-1, 16, w.shape[1]).transpose(1, 2)
+    pre = part('pre.weight'); pre = torch.cat([pre[:, H:], pre[:, :H], part('after.weight')], 1)
+    for w, b in ((part('cell.weight_ih_l0'), 'cell.bias_ih_l0'), (part('cell.weight_hh_l0'), 'cell.bias_hh_l0'), (pre, 'pre.bias'), (part('post.weight'), 'post.bias')): put(strips(w)); put(part(b))
+    put(part('gate.weight').T); put(part('gate.bias')); put(strips(part('look.weight'))); put(strips(part('act.0.weight'))); put(part('act.0.bias')); put(part('act.2.weight').T); put(part('act.2.bias')); put(strips(part('ctx.weight'))); put(strips(part('see.weight'))); put(part('see.bias')); put(part('where')); put(strips(part('read.weight')))
+    put(part('thing.1.weight').T); put(part('thing.1.bias')); put(part('val.weight')); put(part('val.bias')); put(strips(part('gain.weight'))); put(strips(part('back.weight'))); put(strips(part('ask.weight'))); return torch.cat(ix).to(DEV), torch.tensor(at, dtype=torch.int32, device=DEV), n
+PACK, AT, STRIDE = _packing()
+def pack(th): return f_.pad(th, (0, 1)).index_select(1, PACK).contiguous()
+def lean(th, con):
+    """con (one number a birth): the afterimage reaches the memory with -con of the very wires the scene itself uses, on top of what those births learn for it (12-25 01:45).  The memory is shown each scene against the one just before."""
+    if con is None or not bool((con != 0).any()): return th
+    a, b, s = OFF['after.weight']; t = th.clone(); t[:, a:b] -= con.view(-1, 1) * named(th)['pre.weight'][:, :, H:H + XL].reshape(len(th), -1); return t
+# ---------------------------------------------------------------- living
+_q = {h: I.QUAD[h].cpu() for h in (False, True)}; _i = [_q[False], _q[True], I.PERMS.cpu(), torch.where(~R4.OUTP)[0].cpu(), torch.where(R4.OUTP)[0].cpu(), torch.where(~I.PH)[0].cpu(), torch.where(I.PH)[0].cpu()]; _off = [0]
+for x in _i: _off.append(_off[-1] + x.numel())
+TI = torch.cat([x.flatten() for x in _i]).int().to(DEV); TF = torch.cat([x.flatten() for x in (I.SHAPE, I.SKIN, I.SAY1, I.SAY2, R4.DIRS)]).float().contiguous(); TN = torch.tensor([len(_q[False]), len(_q[True]), len(_i[3]), len(_i[4]), len(_i[5]), len(_i[6]), *_off[1:7]], dtype=torch.int32, device=DEV)
+LIFE = rt.build((HERE / 'life.cu').read_text())
+def rooms(plan):      # plan: for every birth a dict room -> lives (the same total)  ->  the room of every life
+    return torch.cat([torch.cat([torch.full((c,), KINDS.index(k), dtype=torch.uint8) for k, c in sorted(q.items())]) for q in plan]).to(DEV)
+def live(th, kinds, seed, flags=RECORD, harm=None, hunger=None, floor=0., T=L, packed=None, opts=None, form=None, con=None):
+    """kinds: M*n uint8.  -> record (X M T n 51, act, log chance, worth, feeling, marks) and per-life sums (right, asked, touched, alive at the end, right where misled, misled, mean wholeness, room)"""
+    M = len(th); N = len(kinds); n = N // M; e = lambda *s, t=torch.float32: torch.empty(*s, dtype=t, device=DEV); w = pack(lean(th, con)) if packed is None else packed; harm = torch.ones(M, device=DEV) if harm is None else harm.float(); hunger = torch.ones(M, 9, device=DEV) if hunger is None else hunger.expand(M, 9).contiguous(); form = torch.zeros(M, 4, dtype=torch.int32, device=DEV) if form is None else form
+    rec = flags & RECORD; X = e(M, T, n, NX) if rec else e(1); LP, VAL, RW = [e(M, T, n) if rec else e(1) for _ in range(3)]; a, mk = e(M, T, n, t=torch.uint8), e(M, T, n, t=torch.uint8); hand = e(M, T, n, t=torch.uint8) if rec else e(1, t=torch.uint8); end = e(M, n, 8); opts = torch.zeros(M, dtype=torch.int32, device=DEV) if opts is None else opts
+    LIFE.life(N, N, n, w, AT, STRIDE, kinds, harm, hunger, floor, flags, seed & 0x7fffffff, FIRM, opts, form, TF, TI, TN, T, X, a, LP, VAL, RW, mk, hand, end, block=128); return X, a, LP, VAL, RW, mk, end, hand
+# ---------------------------------------------------------------- learning
+LEARN = rt.build((HERE / 'learn.cu').read_text(), ('-maxrregcount=160',)); J_ = 38
+def push(th, X, a, lp0, adv, ret, R, mk, hand, last, opts, clip=.2, con=None):
+    """one part of the lives (M T b): the push on every weight, one row a birth.  mk: uint8, bit 0 = alive"""
+    M, T, b = a.shape; N = T * b; p = named(th); e = lambda *s: torch.empty(*s, device=DEV); tr = lambda x: x.transpose(1, 2); H3 = 3 * H; has = ((opts & GAINS) > 0).view(M, 1, 1)
+    Xf = X.view(M, N, NX); XW = torch.baddbmm(p['cell.bias_ih_l0'][:, None], Xf, tr(p['cell.weight_ih_l0'])); HS, SV = e(M, T + 1, b, H), e(M, T, b, 4 * H); HS[:, 0] = 0; Wh, bh, hw = tr(p['cell.weight_hh_l0']).contiguous(), p['cell.bias_hh_l0'][:, None], e(M, b, H3)
+    tell = torch.cat([((opts & BACK) > 0).float().view(M, 1, 1).expand(M, 1, K * Q), ((opts & ASK) > 0).float().view(M, 1, 1).expand(M, 1, Q)], 2); asks = ((opts & ASK) > 0).float().view(M, 1, 1); turns = bool(((opts & (BACK | ASK)) > 0).any()); J2 = J_ + P      # turns: core and sheet must take turns, for the core hears what the sheet recalls
+    if not turns:
+        for t in range(T): torch.baddbmm(bh, HS[:, t], Wh, out=hw); LEARN.cell_fwd(M * b * H, M, b, T, t, XW, hw, HS, SV, block=H)
+        del XW; Y = HS[:, 1:].reshape(M, N, H)
+    pw = p['pre.weight']; Wy = torch.cat([pw[:, :, :H], p['gate.weight'], p['post.weight']], 1); Wx = torch.cat([pw[:, :, H:], named(lean(th, con))['after.weight']], 2); bias = torch.cat([p['pre.bias'], p['gate.bias'], p['post.bias']], 1); Xa = torch.cat([Xf, last.view(M, N, XL)], 2)
+    lk = Xf[..., :24].reshape(M, N * K, D); KY = torch.bmm(lk, tr(p['look.weight'])); q, SS, E = e(M, N, K, Q), e(M, b, T, Q, P), e(M, N, Q); JX = torch.bmm(Xa, tr(Wx))
+    if not turns: J = torch.baddbmm(bias[:, None], Y, tr(Wy)); J[..., :P] += JX; LEARN.sheet_fwd(M * b, M, b, T, J, KY, q, SS, E, block=128)
+    else:
+        J, S_, RQ, WR, Wy2, JX = e(T, M, b, J2), torch.zeros(M, b, Q * P, device=DEV), torch.zeros(M, T, b, K * Q + Q, device=DEV), (p['back.weight'] * tell).contiguous(), torch.cat([Wy, p['ask.weight'] * asks], 1), JX.view(M, T, b, P); WyT, bias2 = tr(Wy2).contiguous(), f_.pad(bias, (0, P))[:, None]; WRt, XWt = tr(WR).contiguous(), XW.view(M, T, b, H3)
+        for t in range(T):
+            torch.baddbmm(bh, HS[:, t], Wh, out=hw)
+            if t: XWt[:, t].baddbmm_(RQ[:, t], WRt)
+            LEARN.cell_fwd(M * b * H, M, b, T, t, XW, hw, HS, SV, block=H); torch.baddbmm(bias2, HS[:, t + 1], WyT, out=J[t]); J[t][..., :P] += JX[:, t]; LEARN.turn_fwd(M * b, M, b, T, t, J[t], KY, S_, q, SS, E, RQ, block=128)
+        del XW, XWt; Y = HS[:, 1:].reshape(M, N, H)
+    YS = torch.cat([Y, Xf[..., 24:32]], 2); z8 = p['ctx.weight'].new_zeros(M, 129, W); Wz = torch.cat([p['ctx.weight'], torch.cat([torch.cat([p['act.0.weight'], p['val.weight'], p['gain.weight'] * has], 1), torch.cat([z8, z8[:, :128]], 1)], 2)], 1); bz = torch.cat([z8[:, :128, 0], p['act.0.bias'], p['val.bias'], z8[:, :128, 0]], 1); ZU = torch.baddbmm(bz[:, None], YS, tr(Wz)); LQ = torch.cat([lk, q.view(M, N * K, Q)], 2); Wk = torch.cat([p['see.weight'], p['read.weight']], 2); ZK = torch.baddbmm(p['see.bias'][:, None], LQ, tr(Wk)); cnt = (mk & 1).sum((1, 2)).float()
+    DZU, DZK, DO = e(M, N, 385), e(M, N * K, 128), e(M, N, 14); LEARN.top(M * N * 128, M * N, N, ZU, ZK, p['where'].contiguous(), p['thing.1.weight'].contiguous(), p['thing.1.bias'].contiguous(), p['act.2.weight'].contiguous(), p['act.2.bias'].contiguous(), hand, a, lp0, adv, ret, R, mk, cnt, clip, FIRM, DZU, DZK, DO, block=128)
+    g = {}; gz = torch.bmm(tr(DZU), YS); g['ctx.weight'], g['act.0.weight'], g['val.weight'] = gz[:, :128], gz[:, 128:256, :H], gz[:, 256:257, :H]; g['gain.weight'] = gz[:, 257:, :H] * has; sz = DZU.sum(1); g['act.0.bias'], g['val.bias'] = sz[:, 128:256], sz[:, 256:257]; gk = torch.bmm(tr(DZK), LQ); g['see.weight'], g['read.weight'] = gk[:, :, :D], gk[:, :, D:]; g['where'] = DZK.view(M, N, K, 128).sum(1); g['see.bias'] = g['where'].sum(1)
+    dt = DO[..., :6].reshape(M, N * K, 2); g['thing.1.weight'] = torch.bmm(tr(dt), ZK); g['thing.1.bias'] = dt.sum(1); da = DO[..., 6:]; g['act.2.weight'] = torch.bmm(tr(da), ZU[..., 128:256]); g['act.2.bias'] = da.sum(1); dY = torch.bmm(DZU, Wz[..., :H]); dq = torch.bmm(DZK, p['read.weight']); del ZU, ZK, DZU, DZK, YS
+    DD = e(M, T, b, 4 * H); cr, gs = torch.zeros(M, b, H, device=DEV), e(M, b, H); Wb = p['cell.weight_hh_l0'].contiguous(); dKY = e(M, N, K, P)
+    if not turns: dJ = e(M, N, J_); LEARN.sheet_bwd(M * b, M, b, T, J, KY, SS, E, dq, dJ, dKY, block=128); dY.baddbmm_(dJ, Wy); del SS
+    else:
+        dJ, B_, dR, Wcrz, dYt = e(T, M, b, J2), torch.zeros(M, b, Q * P, device=DEV), torch.zeros(M, b, K * Q + Q, device=DEV), torch.cat([WR[:, 2 * H:], WR[:, :2 * H]], 1), dY.view(M, T, b, H)
+        for t in reversed(range(T)):
+            LEARN.turn_bwd(M * b, M, b, T, t, J[t], KY, SS, E, dq, dR, B_, dJ[t], dKY, block=128); dYt[:, t].baddbmm_(dJ[t], Wy2); LEARN.cell_bwd(M * b * H, M, b, T, t, HS, SV, dY, cr, gs, DD, block=H)
+            if t: torch.baddbmm(gs, DD[:, t, :, H:], Wb, out=cr); torch.bmm(DD[:, t, :, :H3], Wcrz, out=dR)
+        dJ = dJ.transpose(0, 1).reshape(M, N, J2); del SS
+    gy = torch.bmm(tr(dJ), Y); gb = dJ.sum(1); gx = torch.bmm(tr(dJ[..., :P]), Xa); g['pre.weight'] = torch.cat([gy[:, :P], gx[:, :, :NX]], 2); g['after.weight'] = gx[:, :, NX:]; g['pre.weight'][:, :, H:H + XL] -= 0. if con is None else con.view(M, 1, 1) * gx[:, :, NX:]; g['gate.weight'], g['post.weight'] = gy[:, P:P + 2], gy[:, P + 2:J_]; g['ask.weight'] = gy[:, J_:] * asks if turns else torch.zeros_like(p['ask.weight']); g['pre.bias'], g['gate.bias'], g['post.bias'] = gb[:, :P], gb[:, P:P + 2], gb[:, P + 2:J_]; g['look.weight'] = torch.bmm(tr(dKY.view(M, N * K, P)), lk)
+    for t in reversed(range(0 if turns else T)):
+        LEARN.cell_bwd(M * b * H, M, b, T, t, HS, SV, dY, cr, gs, DD, block=H)
+        if t: torch.baddbmm(gs, DD[:, t, :, H:], Wb, out=cr)
+    DD = DD.view(M, N, 4 * H); gi = torch.bmm(tr(DD[..., :H3]), Xf); gh = torch.bmm(tr(DD[..., H:]), HS[:, :T].reshape(M, N, H)); s = DD.sum(1)
+    if turns: gr = torch.bmm(tr(DD[..., :H3]), RQ.view(M, N, K * Q + Q)) * tell; g['back.weight'] = torch.cat([gr[:, H:], gr[:, :H]], 1)
+    else: g['back.weight'] = torch.zeros_like(p['back.weight'])
+    g['cell.weight_ih_l0'] = torch.cat([gi[:, H:], gi[:, :H]], 1); g['cell.weight_hh_l0'] = gh; g['cell.bias_ih_l0'] = torch.cat([s[:, H:H3], s[:, :H]], 1); g['cell.bias_hh_l0'] = s[:, H:]
+    return torch.cat([g[k].reshape(M, -1) for k, _ in SPEC], 1)
+class Adam:      # flock.Adam on one row a birth
+    def __init__(s, th): s.m, s.v, s.t = torch.zeros_like(th), torch.zeros_like(th), torch.zeros(len(th), 1, device=DEV)
+    def step(s, th, g, lr, b1=.9, b2=.999): s.t += 1; g = g * (1. / (g.square().sum(1, keepdim=True).sqrt() + 1e-6)).clamp(max=1.); s.m.lerp_(g, 1 - b1); s.v.mul_(b2).addcmul_(g, g, value=1 - b2); th -= lr * (s.m / (1 - b1 ** s.t)) / ((s.v / (1 - b2 ** s.t)).sqrt() + 1e-8)
+def gae(R, V, mk, gam, lam): M, T, n = R.shape; adv = torch.empty_like(R); LEARN.gae(M * n, M, n, T, R, V, mk, gam if torch.is_tensor(gam) else torch.full((M,), float(gam), device=DEV), lam, adv, block=128); return adv
+@torch.no_grad()
+def learn(th, opt, Z, g, opts=None, own=None, gam=.95, lam=.95, epochs=4, parts=4, clip=.2, lr=5e-4, con=None, near=None):      # near: births whose choosing is pushed by a shorter look ahead (lambda, one a birth); the worth keeps lam
+    X, a, LP, V, R, mk, _, hand = Z; M, T, n = a.shape; last = torch.zeros(M, T, n, XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]
+    opts = torch.zeros(M, dtype=torch.int32, device=DEV) if opts is None else opts; last *= ((opts & AFTER) > 0).view(M, 1, 1, 1)
+    adv = gae(R, V, mk, gam, lam); m = (mk & 1).float(); s2 = lambda x: x.sum((1, 2), keepdim=True); ret = adv + V
+    if near is not None:
+        for l in sorted(set(near.tolist()) - {lam}): adv = torch.where((near == l).view(M, 1, 1), gae(R, V, mk, gam, l), adv)
+    mu = s2(adv * m) / s2(m); adv = (adv - mu) / ((s2((adv - mu) ** 2 * m) / s2(m)).sqrt() + 1e-6)
+    if own is not None:      # own: births whose surprises are weighed against the surprises of that same life (as the gain of dopamine cells follows the spread of what a setting offers); no room name is used
+        one = adv / ((adv * adv * m).sum(1, keepdim=True) / m.sum(1, keepdim=True).clamp(min=1) + .01).sqrt(); one = one / ((s2(one * one * m) / s2(m)).sqrt() + 1e-6); adv = torch.where(own.view(M, 1, 1), one, adv)
+    for _ in range(epochs):
+        for q in torch.randperm(n, generator=g, device=DEV).chunk(parts): opt.step(th, push(th, *[x.index_select(2, q) for x in (X, a, LP, adv, ret, R, mk, hand, last)], opts, clip=clip, con=con), lr)

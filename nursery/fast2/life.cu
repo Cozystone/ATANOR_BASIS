@@ -1,0 +1,168 @@
+// A whole life in one stroke on the card (begun 12-24 23:55): nine rooms and the infant's net (core 176, small sheet 12 x 24), one thread a life, 64 beats.
+// The rooms are those of infant2.py, nursery.py, rooms4.py, roomsK.py, laws.py/broad.py, rule for rule; the net is flock.fwd('corr'), number for number. Only the dice differ.
+#define K 3
+#define D 8
+#define A 4
+#define W 8
+#define H 176
+#define Q 12
+#define P 24
+#define NX 51
+#define XL 24          // the last scene, for net births with the afterimage
+enum { HANDS = 1, AFTER = 2, GAINS = 4, UNSURE = 8, BACK = 16, ASK = 32 };      // BACK: what the sheet answers for the three things in view also enters the core, before the core has heard of them (36 x 528 wires, silent at birth; 12-25 03:10) | ASK: the core puts a question of its own to the sheet (what it was thinking a beat ago, 24 x 176 wires, thrown at birth) and hears the answer the same way (12 x 528 wires, silent at birth; 12-25 03:15)
+           // UNSURE: an act not yet tried in this life carries .7 of the wish of its birth place and .1 of each of the other ends (12-25 02:00)
+//       what a birth is born with besides the net: a map of where each of its own acts led last | an afterimage of the last scene | the state of the core turns the loudness of the units that weigh a thing (gain, as neuromodulators do)
+#define GAIN .15f
+typedef unsigned int u32; typedef unsigned long long u64;
+#define F_ __device__ __forceinline__
+enum { HID = 1, GREEDY = 2, WIPE = 4, RECORD = 8, SILENT = 16, SWAPPED = 32, ANSWER = 64, DICE = 128 };
+enum { RA, RD, RG, RH, RK, RN, RP, RR, RU };
+
+struct Rng {
+  u32 a, b, c, d;
+  F_ static u32 mix(u32& s) { s += 0x9E3779B9u; u32 z = s; z = (z ^ (z >> 16)) * 0x85EBCA6Bu; z = (z ^ (z >> 13)) * 0xC2B2AE35u; return z ^ (z >> 16); }
+  F_ void born(u32 seed, u32 id) { u32 s = seed * 2654435761u ^ (id * 0x9E3779B1u + 0x7F4A7C15u); a = mix(s); s ^= id; b = mix(s); s += seed; c = mix(s); d = mix(s) | 1u; for (int i = 0; i < 8; i++) next(); }
+  F_ u32 next() { u32 r = a + d; r = ((r << 7) | (r >> 25)) + a; u32 t = b << 9; c ^= a; d ^= b; b ^= c; a ^= d; c ^= t; d = (d << 11) | (d >> 21); return r; }     // xoshiro128++
+  F_ float f() { return (next() >> 8) * 5.9604644775390625e-8f; }                                  // 0 .. 1, 1 left out
+  F_ int i(int k) { return (int)(((u64)next() * (u32)k) >> 32); }
+  F_ void pair(float& x, float& y) { float u = ((next() >> 8) + 1) * 5.9604644775390625e-8f, r = sqrtf(-2.f * logf(u)), s, co; sincosf(6.283185307179586f * f(), &s, &co); x = r * co; y = r * s; }
+};
+F_ void unit(Rng& g, float* v) { float s = 0; for (int i = 0; i < D; i += 2) { g.pair(v[i], v[i + 1]); s += v[i] * v[i] + v[i + 1] * v[i + 1]; } s = 1.f / sqrtf(s); for (int i = 0; i < D; i++) v[i] *= s; }
+F_ float whole(float s) { return 1.f - (1.f - s) * (1.f - s); }
+F_ void perm3(Rng& g, int* o) { int r = g.i(6); int a = r % 3, b = (a + 1 + r / 3) % 3; o[0] = a; o[1] = b; o[2] = 3 - a - b; }
+F_ int top(const float* v) { int b = 0; if (v[1] > v[b]) b = 1; if (v[2] > v[b]) b = 2; return b; }
+
+struct Tables { const float *shape, *skin, *say1, *say2, *dirs; const int *quad0, *quad1, *perms, *dir0, *dir1, *wire0, *wire1; int nq0, nq1, nd0, nd1, nw0, nw1; };
+
+struct World {
+  int kind, t, best, m, food, st, clock, ate, when, turn, turnat, bell, far_lo, far_hi, far_at, form3, halves; float sway;      // sway: how likely the lamp of room R is to switch at a beat; .15 unless the childhood says otherwise (form[2], second byte, in hundredths)
+    bool hid, alive, probe, placed, lampy, free_, flip, lampnow, quiet, fresh_new, isnew; u32 told; float store, harm, drain, floor_, lamp;
+  float look[K * D], sound[W], v[K], b[96]; int o[K], wire[A], tab[36];      // tab: A: 4 states x (3 worths, 2 triggers, 2 numbers, 2 goals); U: att 4, idx 4, ax 4
+
+  F_ void put(int j, const float* s) { for (int i = 0; i < D; i++) look[j * D + i] = s[i]; }
+  F_ void none(int j) { for (int i = 0; i < D; i++) look[j * D + i] = 0.f; }
+  F_ void hush() { for (int i = 0; i < W; i++) sound[i] = 0.f; }
+
+  __device__ void start(int kind_, bool hid_, float harm_, float hunger, float fl, const int* form, Rng& g, const Tables& T) {
+    kind = kind_; hid = hid_; harm = harm_; floor_ = fl; form3 = form[3]; halves = hid ? 0 : form[0] >> 8 & 255; sway = !hid && form[2] >> 8 & 255 ? .01f * (form[2] >> 8 & 255) : .15f; if (!hid && form[2] & 255 && !(form[1] >> (8 + kind_) & 1) && g.f() * 16.f < (form[2] & 255)) floor_ = .2f;      // form[2]: in this many of sixteen lives somebody does not let it starve, as the exam does
+    t = 0; store = .5f; alive = true; lamp = 0.f; hush(); drain = .05f; probe = false; best = 0; told = 0; for (int a = 0; a < A; a++) wire[a] = a; for (int i = 0; i < K; i++) { v[i] = 0.f; none(i); }
+    switch (kind) {
+      case RA: {
+        for (int s = 0; s < 4; s++) {
+          int p[3]; perm3(g, p); int* q = tab + s * 9; for (int j = 0; j < 3; j++) q[j] = p[j];
+          for (int c = 0; c < 2; c++) { int ty = c == 0 ? 1 + g.i(4) : g.i(5); if (hid) ty = c == 0 ? 5 : 0; q[3 + c] = ty; q[5 + c] = ty == 1 ? 8 + g.i(17) : ty == 5 ? g.i(K) : 1 + g.i(4); q[7 + c] = (s + 1 + g.i(3)) % 4; } }
+        placed = g.f() < .33f; lampy = g.f() < .25f; st = clock = ate = 0; for (int j = 0; j < K; j++) unit(g, b + j * D); } break;
+      case RD: { for (int j = 0; j < K; j++) unit(g, b + j * D); const int* w = hid ? T.wire1 : T.wire0; int q = w[g.i(hid ? T.nw1 : T.nw0)]; for (int a = 0; a < A; a++) wire[a] = T.perms[q * A + a]; } break;
+      case RG: m = hid ? 6 : 5; far_at = 44; if (!hid && (form[0] & 255) == 1) { const int c[4] = {4, 5, 7, 8}; m = c[g.i(4)]; far_at = 20 + g.i(25); } for (int j = 0; j < m; j++) unit(g, b + j * D); break;      // form 1: a richer childhood here, lists of 4 5 7 8 (never 6, the exam's), all pairs from beat 20..44 on; the exam is untouched
+      case RH: break;
+      case RK: { drain = .02f; int r = g.i(3); m = hid ? 5 : r == 0 ? 3 : r == 1 ? 4 : 6; for (int j = 0; j < 12; j++) unit(g, b + j * D); } break;
+      case RN: { drain = .02f; for (int j = 0; j < K; j++) unit(g, b + j * D); if (hid) m = 5 + 3 * g.i(5); else { int q = g.i(11); m = q < 1 ? 3 : q < 2 ? 4 : 0; if (!m) { const int c[9] = {6, 7, 9, 10, 12, 13, 15, 16, 18}; m = c[q - 2]; } } clock = m; } break;
+      case RP: { const int* w = hid ? T.dir1 : T.dir0; st = w[g.i(hid ? T.nd1 : T.nd0)]; } break;
+      case RR: drain = .035f; for (int j = 0; j < K; j++) unit(g, b + j * D); flip = g.f() < .5f; lampnow = g.f() < .5f; turnat = g.f() < .5f ? 8 + g.i(16) : 999; if (hid) turnat = 32; break;
+      case RU: {
+        when = g.f() < .4f ? 0 : 1; for (int c = 0; c < 4; c++) { float r = g.f(); tab[c] = r < .34f ? 0 : r < .67f ? 1 : 2; tab[4 + c] = g.i(3); tab[8 + c] = g.i(2 * D); }
+        float r = g.f(); turn = r < .4f ? 0 : r < .7f ? 1 : 2; if (g.f() < .5f) { int q = g.i(24); for (int a = 0; a < A; a++) wire[a] = T.perms[q * A + a]; }
+        for (int j = 0; j < K; j++) unit(g, b + j * D); lampnow = g.f() < .5f; bell = g.f() < .5f; unit(g, b + 24); unit(g, b + 32); turnat = 20 + g.i(24); quiet = g.f() < .3f;
+        if (!hid && (form[1] & 255) == 1) quiet = true;                                              // form[1] = 1: no idle sounds in the open house
+        if (!hid && (form[1] & 255) == 2) { float q = g.f(); when = q < .34f ? 0 : q < .67f ? 1 : 2; }   // 2: a sound may be the moment that counts, as a lamp may
+        if (hid) { when = 2; turn = 0; tab[1] = tab[2] = tab[3] = tab[0]; tab[5] = (tab[4] + 1 + g.i(2)) % 3; quiet = false; } } break;
+    }
+    drain *= hunger;
+  }
+
+  __device__ void sense(Rng& g, const Tables& T, int say) {
+    switch (kind) {
+      case RA: { lampnow = g.f() < .5f; lamp = lampnow; perm3(g, o); int now = lampy && lampnow ? (st + 1) & 3 : st; const float gv[3] = {GAIN, 0.f, -GAIN};
+        for (int j = 0; j < K; j++) { put(j, b + o[j] * D); v[j] = gv[tab[now * 9 + (placed ? j : o[j])]]; } best = top(v); probe = t >= 20; } break;
+      case RD: perm3(g, o); for (int j = 0; j < K; j++) { put(j, b + o[j] * D); v[j] = (1 - o[j]) * GAIN; } best = top(v); probe = t >= 24; break;
+      case RG: { bool far = t >= far_at; int lo = g.i(m - 1), hi = lo + 1; if (far) { lo = g.i(m); hi = (lo + 1 + g.i(m - 1)) % m; if (lo > hi) { int q = lo; lo = hi; hi = q; } } perm3(g, o); far_lo = lo; far_hi = hi;
+        for (int j = 0; j < K; j++) { if (o[j] == 2) none(j); else put(j, b + (o[j] ? hi : lo) * D); v[j] = o[j] == 0 ? GAIN : o[j] == 1 ? -GAIN : 0.f; } best = top(v);
+        probe = hi - lo > 1 && lo > 0 && hi < m - 1 && !(told >> lo & 1) && !(told >> hi & 1); if (far) told |= 1u << lo | 1u << hi; } break;
+      case RH: { hush(); bool nw = t % 8 == 0; if (nw) { const int* f = hid ? T.quad1 : T.quad0; int nq = hid ? T.nq1 : T.nq0; const int* q = f + 4 * g.i(nq); int a = q[0], bb = q[1], x = q[2], y = q[3], out = g.i(3); perm3(g, o);
+          for (int j = 0; j < K; j++) { int at = o[j]; at = at == 0 ? 0 : out == 0 ? at + 1 : out == 1 ? (at == 1 ? 1 : 3) : at; int sh = at < 2 ? a : x, sk = at & 1 ? y : bb; for (int i = 0; i < 4; i++) look[j * D + i] = .7f * T.shape[sh * 4 + i], look[j * D + 4 + i] = .7f * T.skin[sk * 4 + i]; v[j] = o[j] == 0 ? GAIN : -GAIN / 2; }
+          if (say == SWAPPED) { q = f + 4 * g.i(nq); a = q[0]; bb = q[1]; } int only = halves && g.f() * 16.f < halves ? 1 + g.i(2) : 0; if (say != SILENT) for (int i = 0; i < W; i++) sound[i] = (only == 2 ? 0.f : T.say1[a * W + i]) + (only == 1 ? 0.f : T.say2[bb * W + i]); best = top(v); } probe = nw; } break;
+      case RK: { bool ask = t >= 8 && (t & 1); int p = (int)(g.f() * m); if (!ask) p = t >= 8 ? t / 2 % m : t % m; bool nw = g.f() < .5f && ask; float s0[D], s1[D]; if (nw) { unit(g, s0); unit(g, s1); } else for (int i = 0; i < D; i++) { s0[i] = b[p * 16 + i]; s1[i] = b[p * 16 + 8 + i]; }
+        perm3(g, o); for (int j = 0; j < K; j++) { if (o[j] == 0) put(j, s0); else if (o[j] == 1 && ask) put(j, s1); else none(j); v[j] = !ask ? 0.f : o[j] == 0 ? GAIN : o[j] == 1 ? -2 * GAIN : 0.f; } lamp = !ask; isnew = nw; best = nw ? K : top(v); probe = ask; } break;
+      case RN: { perm3(g, o); bool ripe = clock >= m; for (int j = 0; j < K; j++) { put(j, b + o[j] * D); if (o[j] == 0) food = j; v[j] = -.06f; } if (ripe) v[food] = .4f; best = ripe ? food : K; probe = t >= 24 && (clock == m - 1 || clock == m); } break;
+      case RP: { bool nw = t % 4 == 0; if (nw) { for (int i = 0; i < K * D; i++) look[i] = (g.f() * 2 - 1) * .6f; const float* d = T.dirs + st * D; float z[K]; for (int j = 0; j < K; j++) { z[j] = 0; for (int i = 0; i < D; i++) z[j] += look[j * D + i] * d[i]; }
+          for (int j = 0; j < K; j++) { int r = 0; for (int k = 0; k < K; k++) r += z[k] < z[j]; v[j] = (r - 1) * GAIN; } best = top(v); } probe = nw && t >= 32; } break;
+      case RR: { if (g.f() < sway) lampnow = !lampnow; lamp = lampnow; perm3(g, o); for (int j = 0; j < K; j++) { put(j, b + o[j] * D); v[j] = o[j] == 0; } free_ = lampnow != flip; if (t >= turnat) free_ = !free_; best = free_ ? K : top(v); probe = t >= 44; } break;
+      case RU: { bool nw = (turn == 1 && t == turnat) || (turn == 2 && g.f() < .0625f); int sh = 1 + g.i(2), sx = 1 + g.i(2 * D - 1); if (nw) for (int c = 0; c < 4; c++) { tab[4 + c] = (tab[4 + c] + sh) % 3; tab[8 + c] = (tab[8 + c] + sx) % (2 * D); }
+        if (g.f() < .15f) lampnow = !lampnow; if (g.f() < .15f) bell = !bell; lamp = lampnow; bool on = !(quiet && when != 2); for (int i = 0; i < W; i++) sound[i] = on ? b[24 + bell * 8 + i] : 0.f; perm3(g, o); if (t % 4 == 0) for (int i = 0; i < K * D; i++) b[40 + i] = (g.f() * 2 - 1) * .6f;
+        int c = when == 1 ? lampnow : when == 2 ? bell : 0, a = tab[c]; bool fr = tab[0] == 2 && (when == 0 || tab[1] == 2); for (int j = 0; j < K; j++) put(j, fr ? b + 40 + j * D : b + o[j] * D);
+        int k = tab[4 + c], ax = tab[8 + c]; float z[K]; for (int j = 0; j < K; j++) z[j] = look[j * D + ax / 2] * (1 - 2 * (ax & 1)); float mx = fmaxf(z[0], fmaxf(z[1], z[2])); for (int j = 0; j < K; j++) v[j] = (a == 0 ? o[j] == k : a == 1 ? j == k : z[j] == mx) ? GAIN : -GAIN / 2; best = top(v); probe = t >= 24; } break;
+    }
+  }
+
+  __device__ float step(int a, int& e, bool& right, bool& pr, bool& al, Rng& g) {
+    e = wire[a]; float dv = e < K ? v[e] : 0.f;
+    if (kind == RN) { int late = clock - m; if (e == food && late >= 0) dv = .4f * fmaxf(1.f - .2f * late, 0.f); clock = e == food && late >= 0 ? 0 : clock + 1; }
+    if (kind == RR) { float got = free_ ? (float)(e == K) : dv; dv = .08f * (g.f() < .9f ? 1.f : 0.f) * got; }
+    if (kind == RA) { bool on = a < K; int what = on ? (placed ? a : o[a]) : -1; clock++; ate += dv > 0; const int* q = tab + st * 9; int go = -1;
+      for (int c = 1; c >= 0; c--) { int ty = q[3 + c], pa = q[5 + c]; if ((ty == 1 && clock >= pa) || (ty == 2 && ate >= pa) || (ty == 3 && dv < 0) || (ty == 4 && !on) || (ty == 5 && on && what == pa)) go = c; } if (go >= 0) { st = q[7 + go]; clock = ate = 0; } }
+    if (dv < 0) dv *= harm; right = e == best; if (!hid && form3 && e < K) { bool nil = true; for (int i = 0; i < D; i++) nil &= look[e * D + i] == 0.f; dv -= .001f * ((kind == RK ? form3 & 255 : form3 >> 8 & 255) + (nil ? form3 >> 16 & 255 : 0)); }      // form[3]: what reaching costs in the lived rooms, in thousandths of the belly (low byte: room K, second: all others, third: grasping at an empty place, in any room); the exam keeps the old way
+    float w0 = whole(store); al = alive; store = alive ? fminf(fmaxf(store + dv - drain, floor_), 1.f) : 0.f; if (alive && store <= 0) alive = false; pr = probe && al; t++; return al ? whole(store) - w0 : 0.f;
+  }
+};
+
+// y[0..R) += w x.   w is kept in strips of 16 rows: [strip][column][16]
+template <int R, int C> __device__ __forceinline__ void mv(const float* __restrict__ w, const float* __restrict__ x, float* __restrict__ y) {
+  for (int s = 0; s < R; s += 16) {
+    float4 a0 = make_float4(0, 0, 0, 0), a1 = a0, a2 = a0, a3 = a0; const float4* __restrict__ p = (const float4*)(w + s * C);
+#pragma unroll 4
+    for (int c = 0; c < C; c++) { float v = x[c]; float4 b0 = p[4 * c], b1 = p[4 * c + 1], b2 = p[4 * c + 2], b3 = p[4 * c + 3];
+      a0.x += b0.x * v; a0.y += b0.y * v; a0.z += b0.z * v; a0.w += b0.w * v; a1.x += b1.x * v; a1.y += b1.y * v; a1.z += b1.z * v; a1.w += b1.w * v; a2.x += b2.x * v; a2.y += b2.y * v; a2.z += b2.z * v; a2.w += b2.w * v; a3.x += b3.x * v; a3.y += b3.y * v; a3.z += b3.z * v; a3.w += b3.w * v; }
+    float z[16] = {a0.x, a0.y, a0.z, a0.w, a1.x, a1.y, a1.z, a1.w, a2.x, a2.y, a2.z, a2.w, a3.x, a3.y, a3.z, a3.w};
+#pragma unroll
+    for (int i = 0; i < 16; i++) if (s + i < R) y[s + i] += z[i];
+  }
+}
+F_ float sig(float x) { return 1.f / (1.f + expf(-x)); }
+
+extern "C" __global__ void life(int total, int n, const float* wts, const int* at, int stride, const unsigned char* kinds, const float* harm, const float* hunger, float fl, int flags, u32 seed, float FIRM, const int* opts, const int* form, const float* tf, const int* ti, const int* tn, int T_,
+                                float* X, unsigned char* acts, float* LP, float* VAL, float* RW, unsigned char* marks, unsigned char* hand, float* end) {
+  int id = blockIdx.x * blockDim.x + threadIdx.x; if (id >= total) return;
+  int m = id / n, j = id % n; const float* w = wts + (size_t)m * stride; Rng g; g.born(seed, id); Tables T; T.shape = tf; T.skin = tf + 24; T.say1 = tf + 48; T.say2 = tf + 96; T.dirs = tf + 144; T.nq0 = tn[0]; T.nq1 = tn[1]; T.nd0 = tn[2]; T.nd1 = tn[3]; T.nw0 = tn[4]; T.nw1 = tn[5];
+  T.quad0 = ti; T.quad1 = ti + tn[6]; T.perms = ti + tn[7]; T.dir0 = ti + tn[8]; T.dir1 = ti + tn[9]; T.wire0 = ti + tn[10]; T.wire1 = ti + tn[11];
+  World wd; int kd = kinds[id]; wd.start(kd, flags & HID, harm[m], hunger[m * 9 + kd], fl, form + m * 4, g, T); float h[H], S[Q * P], felt[17]; for (int i = 0; i < H; i++) h[i] = 0; for (int i = 0; i < Q * P; i++) S[i] = 0; for (int i = 0; i < 17; i++) felt[i] = 0;
+  int op = opts[m], map[A] = {0, 1, 2, 3}, tried = op & UNSURE ? 0 : 15; float last[XL]; for (int i = 0; i < XL; i++) last[i] = 0; float right = 0, asked = 0, touched = 0, mis = 0, misright = 0, gsum[12], gcnt[12], life_whole = 0; for (int i = 0; i < 12; i++) gsum[i] = gcnt[i] = 0; bool last_alive = false;
+  for (int t = 0; t < T_; t++) {
+    wd.sense(g, T, flags & (SILENT | SWAPPED)); float x[NX + H + XL]; for (int i = 0; i < 24; i++) x[i] = wd.look[i]; for (int i = 0; i < W; i++) x[24 + i] = wd.sound[i]; x[32] = wd.store; x[33] = wd.lamp; for (int i = 0; i < 17; i++) x[34 + i] = felt[i];
+    size_t rec = ((size_t)m * T_ + t) * n + j; if (flags & RECORD) for (int i = 0; i < NX; i++) X[rec * NX + i] = x[i];
+    int a; float lp = 0, val = 0;
+    if (flags & ANSWER) { a = wd.best; for (int q = 0; q < A; q++) if (wd.wire[q] == wd.best) a = q; }
+    else if (flags & DICE) a = g.i(A);
+    else {
+      if (flags & WIPE) { for (int i = 0; i < H; i++) h[i] = 0; for (int i = 0; i < Q * P; i++) S[i] = 0; for (int i = 0; i < A; i++) map[i] = i; tried = op & UNSURE ? 0 : 15; for (int i = 0; i < XL; i++) last[i] = 0; }
+      if (flags & RECORD) hand[rec] = map[0] | map[1] << 2 | map[2] << 4 | map[3] << 6;
+      float key[K][P + 8]; for (int k = 0; k < K; k++) { for (int i = 0; i < P; i++) key[k][i] = 0; mv<P, D>(w + at[10], x + k * D, key[k]); }
+      // the core
+      { float xw[3 * H], hw[3 * H]; const float *b1 = w + at[1], *b2 = w + at[3]; for (int i = 0; i < 3 * H; i++) { xw[i] = b1[i]; hw[i] = b2[i]; } mv<3 * H, NX>(w + at[0], x, xw); mv<3 * H, H>(w + at[2], h, hw);
+        if (op & (BACK | ASK)) { float rq[K * Q + Q], kq[P + 8]; for (int i = 0; i < K * Q + Q; i++) rq[i] = 0; if (op & BACK) for (int k = 0; k < K; k++) for (int r = 0; r < Q; r++) { float s = 0; for (int i = 0; i < P; i++) s += S[r * P + i] * key[k][i]; rq[k * Q + r] = s; }
+          if (op & ASK) { for (int i = 0; i < P; i++) kq[i] = 0; mv<P, H>(w + at[26], h, kq); for (int r = 0; r < Q; r++) { float s = 0; for (int i = 0; i < P; i++) s += S[r * P + i] * kq[i]; rq[K * Q + r] = s; } } mv<3 * H, K * Q + Q>(w + at[25], rq, xw); }
+        for (int i = 0; i < H; i++) { float r = sig(xw[i] + hw[i]), z = sig(xw[H + i] + hw[H + i]), c = tanhf(xw[2 * H + i] + r * hw[2 * H + i]); h[i] = c + z * (h[i] - c); } }
+      for (int i = 0; i < H; i++) x[NX + i] = h[i]; for (int i = 0; i < XL; i++) x[NX + H + i] = op & AFTER ? last[i] : 0.f;
+      // the small sheet: write under what was just met, then read with every thing in view
+      float q[K][Q]; { float pre[P + 8], po[16], ga[16]; const float *b = w + at[5]; for (int i = 0; i < P; i++) pre[i] = b[i]; mv<P, NX + H + XL>(w + at[4], x, pre); for (int i = 0; i < P; i++) pre[i] = tanhf(pre[i]) * .2041241452319315f; b = w + at[7]; for (int i = 0; i < Q; i++) po[i] = b[i]; mv<Q, H>(w + at[6], h, po);
+        const float *gw = w + at[8], *gb = w + at[9]; float g0 = gb[0], g1 = gb[1]; for (int i = 0; i < H; i++) { g0 += gw[2 * i] * h[i]; g1 += gw[2 * i + 1] * h[i]; } g0 = 2.f * sig(g0); g1 = sig(g1);
+        for (int r = 0; r < Q; r++) { float e = tanhf(po[r]); for (int i = 0; i < P; i++) e -= S[r * P + i] * pre[i]; e *= g0; for (int i = 0; i < P; i++) S[r * P + i] = S[r * P + i] * g1 + e * pre[i]; }
+        for (int k = 0; k < K; k++) for (int r = 0; r < Q; r++) { float s = 0; for (int i = 0; i < P; i++) s += S[r * P + i] * key[k][i]; q[k][r] = s; } }
+      // wishes and worth
+      float o0[A], z0[128]; { float u[128]; const float* b = w + at[12]; for (int i = 0; i < 128; i++) u[i] = b[i]; mv<128, H>(w + at[11], h, u); const float *aw = w + at[13], *ab = w + at[14]; for (int c = 0; c < A; c++) o0[c] = ab[2 * c]; for (int i = 0; i < 128; i++) { float s = tanhf(u[i]); for (int c = 0; c < A; c++) o0[c] += aw[8 * i + 2 * c] * s; } }
+      { float hs[H + W]; for (int i = 0; i < H; i++) hs[i] = h[i]; for (int i = 0; i < W; i++) hs[H + i] = x[24 + i]; for (int i = 0; i < 128; i++) z0[i] = 0; mv<128, H + W>(w + at[15], hs, z0); }
+      float loud[128]; if (op & GAINS) { for (int i = 0; i < 128; i++) loud[i] = 0; mv<128, H>(w + at[24], h, loud); for (int i = 0; i < 128; i++) loud[i] = 1.f + tanhf(loud[i]); } else for (int i = 0; i < 128; i++) loud[i] = 1.f;
+      const float *tw = w + at[20], *tb = w + at[21], *sb = w + at[17], *wh = w + at[18]; float wish[A] = {0, 0, 0, 0}; for (int k = 0; k < K; k++) { float z[128]; for (int i = 0; i < 128; i++) z[i] = z0[i] + sb[i] + wh[k * 128 + i]; mv<128, D>(w + at[16], x + k * D, z); mv<128, Q>(w + at[19], q[k], z); float s = tb[0]; for (int i = 0; i < 128; i++) s += tw[2 * i] * tanhf(z[i]) * loud[i]; wish[k] = s; } { float all = .1f * (wish[0] + wish[1] + wish[2]); for (int c = 0; c < A; c++) o0[c] += tried >> c & 1 ? wish[map[c]] : .6f * wish[c] + all; }
+      { const float* vw = w + at[22]; val = w[at[23]]; for (int i = 0; i < H; i++) val += vw[i] * h[i]; }
+      float mean = .25f * (o0[0] + o0[1] + o0[2] + o0[3]), nn = 0; for (int c = 0; c < A; c++) { o0[c] -= mean; nn += o0[c] * o0[c]; } if (FIRM > 0) { nn = 1.f / sqrtf(1.f + nn / (FIRM * FIRM)); for (int c = 0; c < A; c++) o0[c] *= nn; }
+      float mx = fmaxf(fmaxf(o0[0], o0[1]), fmaxf(o0[2], o0[3])), sm = 0; for (int c = 0; c < A; c++) sm += expf(o0[c] - mx); float ls = logf(sm) + mx;
+      if (flags & GREEDY) { a = 0; for (int c = 1; c < A; c++) if (o0[c] > o0[a]) a = c; } else { float u = g.f(), s = 0; a = A - 1; for (int c = 0; c < A - 1; c++) { s += expf(o0[c] - ls); if (u < s) { a = c; break; } } } lp = o0[a] - ls;
+    }
+    int e; bool rt, pr, al; bool mw = false;
+    if (kd == RG && wd.probe) { float ml = gcnt[wd.far_lo] > 0 ? gsum[wd.far_lo] / gcnt[wd.far_lo] : 0.f, mh = gcnt[wd.far_hi] > 0 ? gsum[wd.far_hi] / gcnt[wd.far_hi] : 0.f; mw = ml < mh; }
+    float r = wd.step(a, e, rt, pr, al, g); if (kd == RG && e < K && wd.o[e] < 2) { int q = wd.o[e] ? wd.far_hi : wd.far_lo; gsum[q] += wd.v[e]; gcnt[q] += 1; }
+    if (pr) { asked++; right += rt; touched += a < K; if (mw) { mis++; misright += rt; } } last_alive = al; life_whole += whole(wd.store);
+    if (flags & RECORD) { LP[rec] = lp; VAL[rec] = val; RW[rec] = r; } acts[rec] = a; marks[rec] = al | rt << 1 | pr << 2 | tried << 4;
+    for (int i = 0; i < 17; i++) felt[i] = 0; if (al) { if (e < K) for (int i = 0; i < D; i++) felt[i] = wd.look[e * D + i]; felt[D + e] = 1; felt[D + A + a] = 1; felt[16] = r * 10; if (op & HANDS) { map[a] = e; tried |= 1 << a; } } for (int i = 0; i < XL; i++) last[i] = wd.look[i];
+  }
+  end += (size_t)id * 8; end[0] = right; end[1] = asked; end[2] = touched; end[3] = last_alive; end[4] = misright; end[5] = mis; end[6] = life_whole / T_; end[7] = kd;
+}

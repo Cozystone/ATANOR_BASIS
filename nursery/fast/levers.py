@@ -16,10 +16,12 @@ for f in files:
     for l in open(f, encoding='utf-8'):
         m = re.match(r'\S+?_(\d{4})_u(\d+)', l)
         if m: S.setdefault(int(m[1]), []).append([float(re.search(p, l)[1]) for p in PAT.values()] + W.get(int(m[1]), []))
-names = list(PAT) + (['W', 'W4'] if W else []); Y = np.array([np.mean(S[int(j['seed'])], 0) for j in J]); Y = np.concatenate([Y, Y[:, [names.index('r' + k) for k in 'KRPGDHN']].mean(1, keepdims=True)], 1); names.append('7 rooms')
+names = list(PAT) + (['W', 'W4'] if W else []); Y = np.array([np.mean(S[int(j['seed'])], 0) for j in J]); Y = np.concatenate([Y, Y[:, [names.index('r' + k) for k in 'KRPGDHN']].mean(1, keepdims=True)], 1); names.append('7 rooms'); Y = np.concatenate([Y, np.array([np.mean([h['A'][0] for h in j['H'][-2:]]) for j in J])[:, None]], 1); names.append('rA')      # room A: the mean of the last two fast exams, the strict reader does not visit it
+
 X = np.stack([np.ones(len(J))] + list(LEV.values()), 1); b, *_ = np.linalg.lstsq(X, Y, rcond=None); left = Y - X @ b; df = len(J) - X.shape[1]; se = 2 * np.sqrt((left ** 2).sum(0) / df / len(J))
-print(f'{len(J)} births, {df} left for the scatter; difference with minus without (standard error at the foot); * more than twice the scatter\n' + ' ' * 9 + ''.join(f'{n:>8s}' for n in names)); print('mean     ' + ''.join(f'{x:8.3f}' for x in Y.mean(0)))
-for i, k in enumerate(LEV): print(f'{k:9s}' + ''.join(f'{2 * b[i + 1, q]:+7.3f}' + ('*' if abs(2 * b[i + 1, q]) > 2 * se[q] else ' ') for q in range(len(names))))
+print(f'{len(J)} births, {df} left for the scatter; difference with minus without (standard error at the foot); * up by more than twice the scatter, ! down by more than three times the scatter and by more than .02\n' + ' ' * 9 + ''.join(f'{n:>8s}' for n in names)); print('mean     ' + ''.join(f'{x:8.3f}' for x in Y.mean(0)))
+for i, k in enumerate(LEV): print(f'{k:9s}' + ''.join(f'{2 * b[i + 1, q]:+7.3f}' + ('*' if 2 * b[i + 1, q] > 2 * se[q] else '!' if 2 * b[i + 1, q] < -max(3 * se[q], .02) else ' ') for q in range(len(names))))
 print('scatter  ' + ''.join(f'{x:8.3f}' for x in se)); LINE = {'Kstr': .5, 'R4': .65, 'Gmis': .5, 'D3': .55, 'H2': .55, 'N1': .84, 'P': .48, **({'W': .6, 'W4': .6} if W else {})}
+print('births over the R4 line, with and without:', ', '.join(f"{k} {int(((Y[:, names.index('R4')] > .65) & (v > 0)).sum())} and {int(((Y[:, names.index('R4')] > .65) & (v < 0)).sum())}" for k, v in LEV.items()))
 print('\nbirth ' + ' '.join(f'{k:>7s}' for k in LEV) + ' | ' + ' '.join(f'{k:>6s}' for k in LINE) + ' | over')
 for m, j in enumerate(J): v = {k: Y[m, names.index(k)] for k in LINE}; print(f"{int(j['seed'])}  " + ' '.join(f"{'x' if LEV[k][m] > 0 else '-':>7s}" for k in LEV) + ' | ' + ' '.join(f'{v[k]:5.2f}' + (' ' if v[k] > LINE[k] - 1e-9 else '<') for k in LINE) + f' | {sum(v[k] > LINE[k] - 1e-9 for k in LINE)} of {len(LINE)}')

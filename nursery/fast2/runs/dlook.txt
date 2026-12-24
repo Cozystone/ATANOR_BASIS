@@ -1,0 +1,10 @@
+ups=600 every=100 lives=1024 n=512 dice=30401
+# a cheap look before the big trial: room D alone, no hand map, does hearing its own recall (16) or asking its memory (32) open crossed hands from its own feeling?  2 x 2, two births a cell, so four against four for each path.  12-25 03:12
+dl 3501 D gifts=2 lr=.001 cool=.5
+dl 3502 D gifts=2 lr=.001 cool=.5
+dl 3503 D gifts=18 lr=.001 cool=.5
+dl 3504 D gifts=18 lr=.001 cool=.5
+dl 3505 D gifts=34 lr=.001 cool=.5
+dl 3506 D gifts=34 lr=.001 cool=.5
+dl 3507 D gifts=50 lr=.001 cool=.5
+dl 3508 D gifts=50 lr=.001 cool=.5
