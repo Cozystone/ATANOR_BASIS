@@ -121,11 +121,12 @@ extern "C" __global__ void top(int total, int N, float* ZU, float* ZK, const flo
   __syncthreads();
   if (i < 14) { float q = 0; for (int j = 0; j < 128; j++) q += P_[i][j]; O[i] = q + (i < 6 ? tb[m * 2 + (i & 1)] : ab[m * 8 + i - 6]); } __syncthreads();
   if (i == 0) {
-    float o[4], f[4], d[14]; int map[4], h = hand[row], a = act[row]; for (int c = 0; c < 4; c++) { map[c] = h >> 2 * c & 3; o[c] = O[6 + 2 * c]; f[c] = O[7 + 2 * c]; if (map[c] < 3) { o[c] += O[2 * map[c]]; f[c] += O[2 * map[c] + 1]; } }
+    float o[4], f[4], d[14]; int map[4], h = hand[row], a = act[row], tr = mk[row] >> 4;      // tr: which acts were already tried in this life (all of them for a birth whose map is born sure)
+     for (int c = 0; c < 4; c++) { map[c] = h >> 2 * c & 3; o[c] = O[6 + 2 * c]; f[c] = O[7 + 2 * c]; if (tr >> c & 1) { if (map[c] < 3) { o[c] += O[2 * map[c]]; f[c] += O[2 * map[c] + 1]; } } else for (int k = 0; k < 3; k++) { float u = k == c ? .7f : .1f; o[c] += u * O[2 * k]; f[c] += u * O[2 * k + 1]; } }
     float w = (mk[row] & 1) / cnt[m], mean = .25f * (o[0] + o[1] + o[2] + o[3]), nn = 0, l[4]; for (int c = 0; c < 4; c++) { l[c] = o[c] - mean; nn += l[c] * l[c]; } float sc = FIRM > 0 ? 1.f / sqrtf(1.f + nn / (FIRM * FIRM)) : 1.f, mx = -1e30f, sm = 0, p[4]; for (int c = 0; c < 4; c++) mx = fmaxf(mx, l[c] * sc); for (int c = 0; c < 4; c++) { p[c] = expf(l[c] * sc - mx); sm += p[c]; } for (int c = 0; c < 4; c++) p[c] /= sm;
     float k = expf(l[a] * sc - mx - logf(sm) - lp0[row]), ad = adv[row], kc = fminf(fmaxf(k, 1 - clip), 1 + clip), g = (kc == k || k * ad < kc * ad) ? -w * ad * k : 0.f, G[4], lg = 0, dm = 0; for (int c = 0; c < 4; c++) { G[c] = g * ((c == a) - p[c]); lg += l[c] * G[c]; }
     for (int c = 0; c < 4; c++) { G[c] = FIRM > 0 ? sc * G[c] - l[c] * sc * sc * sc / (FIRM * FIRM) * lg : G[c]; dm += .25f * G[c]; } for (int j = 0; j < 14; j++) d[j] = 0; for (int c = 0; c < 4; c++) d[6 + 2 * c] = G[c] - dm; d[7 + 2 * a] = 2 * w * (f[a] - 10 * R[row]);
-    for (int c = 0; c < 4; c++) if (map[c] < 3) { d[2 * map[c]] += d[6 + 2 * c]; d[2 * map[c] + 1] += d[7 + 2 * c]; } for (int j = 0; j < 14; j++) { O[j] = d[j]; od[j] = d[j]; } dz[256] = w * (zu[256] - ret[row]);
+    for (int c = 0; c < 4; c++) if (tr >> c & 1) { if (map[c] < 3) { d[2 * map[c]] += d[6 + 2 * c]; d[2 * map[c] + 1] += d[7 + 2 * c]; } } else for (int k = 0; k < 3; k++) { float u = k == c ? .7f : .1f; d[2 * k] += u * d[6 + 2 * c]; d[2 * k + 1] += u * d[7 + 2 * c]; } for (int j = 0; j < 14; j++) { O[j] = d[j]; od[j] = d[j]; } dz[256] = w * (zu[256] - ret[row]);
   }
   __syncthreads(); float sum = 0, dg = 0;
 #pragma unroll

@@ -17,7 +17,7 @@ KINDS = 'ADGHKNPRU'; H, Q, P, NX = 176, 12, 24, 51; HID, GREEDY, WIPE, RECORD, S
 DRAWN = os.environ.get('FIRM') is None
 FIRM = float(os.environ.get('FIRM', 4.3))
 # ---------------------------------------------------------------- a brain as one row of numbers
-HANDS, AFTER, GAINS, XL = 1, 2, 4, 24
+HANDS, AFTER, GAINS, UNSURE, XL = 1, 2, 4, 8, 24
 SPEC = [(k, tuple(v.shape)) for k, v in F.make('corr', 1).state_dict().items() if k != 'eye'] + [('after.weight', (P, XL)), ('gain.weight', (128, H))]; ZERO = ('after.weight', 'gain.weight'); SIZE = sum(math.prod(s) for _, s in SPEC); OFF, _o = {}, 0
 for k, s in SPEC: OFF[k] = (_o, _o + math.prod(s), s); _o += math.prod(s)
 def one(sd): return torch.cat([(sd[k] if k in sd else torch.zeros(s)).float().flatten() for k, s in SPEC])      # the afterimage's wires are silent at birth, so every twin is born the same

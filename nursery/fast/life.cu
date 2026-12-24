@@ -9,7 +9,8 @@
 #define P 24
 #define NX 51
 #define XL 24          // the last scene, for net births with the afterimage
-enum { HANDS = 1, AFTER = 2, GAINS = 4 };      // what a birth is born with besides the net: a map of where each of its own acts led last | an afterimage of the last scene | the state of the core turns the loudness of the units that weigh a thing (gain, as neuromodulators do)
+enum { HANDS = 1, AFTER = 2, GAINS = 4, UNSURE = 8 };      // UNSURE: an act not yet tried in this life carries .7 of the wish of its birth place and .1 of each of the other ends (12-25 02:00)
+//      // what a birth is born with besides the net: a map of where each of its own acts led last | an afterimage of the last scene | the state of the core turns the loudness of the units that weigh a thing (gain, as neuromodulators do)
 #define GAIN .15f
 typedef unsigned int u32; typedef unsigned long long u64;
 #define F_ __device__ __forceinline__
@@ -122,7 +123,7 @@ extern "C" __global__ void life(int total, int n, const float* wts, const int* a
   int m = id / n, j = id % n; const float* w = wts + (size_t)m * stride; Rng g; g.born(seed, id); Tables T; T.shape = tf; T.skin = tf + 24; T.say1 = tf + 48; T.say2 = tf + 96; T.dirs = tf + 144; T.nq0 = tn[0]; T.nq1 = tn[1]; T.nd0 = tn[2]; T.nd1 = tn[3]; T.nw0 = tn[4]; T.nw1 = tn[5];
   T.quad0 = ti; T.quad1 = ti + tn[6]; T.perms = ti + tn[7]; T.dir0 = ti + tn[8]; T.dir1 = ti + tn[9]; T.wire0 = ti + tn[10]; T.wire1 = ti + tn[11];
   World wd; int kd = kinds[id]; wd.start(kd, flags & HID, harm[m], hunger[m * 9 + kd], fl, form + m * 4, g, T); float h[H], S[Q * P], felt[17]; for (int i = 0; i < H; i++) h[i] = 0; for (int i = 0; i < Q * P; i++) S[i] = 0; for (int i = 0; i < 17; i++) felt[i] = 0;
-  int op = opts[m], map[A] = {0, 1, 2, 3}; float last[XL]; for (int i = 0; i < XL; i++) last[i] = 0; float right = 0, asked = 0, touched = 0, mis = 0, misright = 0, gsum[12], gcnt[12], life_whole = 0; for (int i = 0; i < 12; i++) gsum[i] = gcnt[i] = 0; bool last_alive = false;
+  int op = opts[m], map[A] = {0, 1, 2, 3}, tried = op & UNSURE ? 0 : 15; float last[XL]; for (int i = 0; i < XL; i++) last[i] = 0; float right = 0, asked = 0, touched = 0, mis = 0, misright = 0, gsum[12], gcnt[12], life_whole = 0; for (int i = 0; i < 12; i++) gsum[i] = gcnt[i] = 0; bool last_alive = false;
   for (int t = 0; t < T_; t++) {
     wd.sense(g, T, flags & (SILENT | SWAPPED)); float x[NX + H + XL]; for (int i = 0; i < 24; i++) x[i] = wd.look[i]; for (int i = 0; i < W; i++) x[24 + i] = wd.sound[i]; x[32] = wd.store; x[33] = wd.lamp; for (int i = 0; i < 17; i++) x[34 + i] = felt[i];
     size_t rec = ((size_t)m * T_ + t) * n + j; if (flags & RECORD) for (int i = 0; i < NX; i++) X[rec * NX + i] = x[i];
@@ -130,7 +131,7 @@ extern "C" __global__ void life(int total, int n, const float* wts, const int* a
     if (flags & ANSWER) { a = wd.best; for (int q = 0; q < A; q++) if (wd.wire[q] == wd.best) a = q; }
     else if (flags & DICE) a = g.i(A);
     else {
-      if (flags & WIPE) { for (int i = 0; i < H; i++) h[i] = 0; for (int i = 0; i < Q * P; i++) S[i] = 0; for (int i = 0; i < A; i++) map[i] = i; for (int i = 0; i < XL; i++) last[i] = 0; }
+      if (flags & WIPE) { for (int i = 0; i < H; i++) h[i] = 0; for (int i = 0; i < Q * P; i++) S[i] = 0; for (int i = 0; i < A; i++) map[i] = i; tried = op & UNSURE ? 0 : 15; for (int i = 0; i < XL; i++) last[i] = 0; }
       if (flags & RECORD) hand[rec] = map[0] | map[1] << 2 | map[2] << 4 | map[3] << 6;
       // the core
       { float xw[3 * H], hw[3 * H]; const float *b1 = w + at[1], *b2 = w + at[3]; for (int i = 0; i < 3 * H; i++) { xw[i] = b1[i]; hw[i] = b2[i]; } mv<3 * H, NX>(w + at[0], x, xw); mv<3 * H, H>(w + at[2], h, hw);
@@ -145,7 +146,7 @@ extern "C" __global__ void life(int total, int n, const float* wts, const int* a
       float o0[A], z0[128]; { float u[128]; const float* b = w + at[12]; for (int i = 0; i < 128; i++) u[i] = b[i]; mv<128, H>(w + at[11], h, u); const float *aw = w + at[13], *ab = w + at[14]; for (int c = 0; c < A; c++) o0[c] = ab[2 * c]; for (int i = 0; i < 128; i++) { float s = tanhf(u[i]); for (int c = 0; c < A; c++) o0[c] += aw[8 * i + 2 * c] * s; } }
       { float hs[H + W]; for (int i = 0; i < H; i++) hs[i] = h[i]; for (int i = 0; i < W; i++) hs[H + i] = x[24 + i]; for (int i = 0; i < 128; i++) z0[i] = 0; mv<128, H + W>(w + at[15], hs, z0); }
       float loud[128]; if (op & GAINS) { for (int i = 0; i < 128; i++) loud[i] = 0; mv<128, H>(w + at[24], h, loud); for (int i = 0; i < 128; i++) loud[i] = 1.f + tanhf(loud[i]); } else for (int i = 0; i < 128; i++) loud[i] = 1.f;
-      const float *tw = w + at[20], *tb = w + at[21], *sb = w + at[17], *wh = w + at[18]; float wish[A] = {0, 0, 0, 0}; for (int k = 0; k < K; k++) { float z[128]; for (int i = 0; i < 128; i++) z[i] = z0[i] + sb[i] + wh[k * 128 + i]; mv<128, D>(w + at[16], x + k * D, z); mv<128, Q>(w + at[19], q[k], z); float s = tb[0]; for (int i = 0; i < 128; i++) s += tw[2 * i] * tanhf(z[i]) * loud[i]; wish[k] = s; } for (int c = 0; c < A; c++) o0[c] += wish[map[c]];
+      const float *tw = w + at[20], *tb = w + at[21], *sb = w + at[17], *wh = w + at[18]; float wish[A] = {0, 0, 0, 0}; for (int k = 0; k < K; k++) { float z[128]; for (int i = 0; i < 128; i++) z[i] = z0[i] + sb[i] + wh[k * 128 + i]; mv<128, D>(w + at[16], x + k * D, z); mv<128, Q>(w + at[19], q[k], z); float s = tb[0]; for (int i = 0; i < 128; i++) s += tw[2 * i] * tanhf(z[i]) * loud[i]; wish[k] = s; } { float all = .1f * (wish[0] + wish[1] + wish[2]); for (int c = 0; c < A; c++) o0[c] += tried >> c & 1 ? wish[map[c]] : .6f * wish[c] + all; }
       { const float* vw = w + at[22]; val = w[at[23]]; for (int i = 0; i < H; i++) val += vw[i] * h[i]; }
       float mean = .25f * (o0[0] + o0[1] + o0[2] + o0[3]), nn = 0; for (int c = 0; c < A; c++) { o0[c] -= mean; nn += o0[c] * o0[c]; } if (FIRM > 0) { nn = 1.f / sqrtf(1.f + nn / (FIRM * FIRM)); for (int c = 0; c < A; c++) o0[c] *= nn; }
       float mx = fmaxf(fmaxf(o0[0], o0[1]), fmaxf(o0[2], o0[3])), sm = 0; for (int c = 0; c < A; c++) sm += expf(o0[c] - mx); float ls = logf(sm) + mx;
@@ -155,8 +156,8 @@ extern "C" __global__ void life(int total, int n, const float* wts, const int* a
     if (kd == RG && wd.probe) { float ml = gcnt[wd.far_lo] > 0 ? gsum[wd.far_lo] / gcnt[wd.far_lo] : 0.f, mh = gcnt[wd.far_hi] > 0 ? gsum[wd.far_hi] / gcnt[wd.far_hi] : 0.f; mw = ml < mh; }
     float r = wd.step(a, e, rt, pr, al, g); if (kd == RG && e < K && wd.o[e] < 2) { int q = wd.o[e] ? wd.far_hi : wd.far_lo; gsum[q] += wd.v[e]; gcnt[q] += 1; }
     if (pr) { asked++; right += rt; touched += a < K; if (mw) { mis++; misright += rt; } } last_alive = al; life_whole += whole(wd.store);
-    if (flags & RECORD) { LP[rec] = lp; VAL[rec] = val; RW[rec] = r; } acts[rec] = a; marks[rec] = al | rt << 1 | pr << 2;
-    for (int i = 0; i < 17; i++) felt[i] = 0; if (al) { if (e < K) for (int i = 0; i < D; i++) felt[i] = wd.look[e * D + i]; felt[D + e] = 1; felt[D + A + a] = 1; felt[16] = r * 10; if (op & HANDS) map[a] = e; } for (int i = 0; i < XL; i++) last[i] = wd.look[i];
+    if (flags & RECORD) { LP[rec] = lp; VAL[rec] = val; RW[rec] = r; } acts[rec] = a; marks[rec] = al | rt << 1 | pr << 2 | tried << 4;
+    for (int i = 0; i < 17; i++) felt[i] = 0; if (al) { if (e < K) for (int i = 0; i < D; i++) felt[i] = wd.look[e * D + i]; felt[D + e] = 1; felt[D + A + a] = 1; felt[16] = r * 10; if (op & HANDS) { map[a] = e; tried |= 1 << a; } } for (int i = 0; i < XL; i++) last[i] = wd.look[i];
   }
   end += (size_t)id * 8; end[0] = right; end[1] = asked; end[2] = touched; end[3] = last_alive; end[4] = misright; end[5] = mis; end[6] = life_whole / T_; end[7] = kd;
 }

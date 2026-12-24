@@ -4,6 +4,7 @@ K  longest unseen of the five taken (last shown 9 beats ago, beats 17+) minus re
 R  mean of right where the lamp has just switched and right where it has not (beats 44+)                               must exceed .65 (never looking at the lamp: .50 at most)
 G  right where the mean feeling misleads                                                                               must exceed .50
 G2 right on asked pairs where every one-sided record of its own touches (running mean, times hurt, last hurt, moving mean) points to the wrong one    must exceed .50 (every such habit: 0 to .49, and the dice .48)
+D3 share of lives in which all three places are solved (at least .75 of the beats 24-62 in which the good look stands there are right)                must exceed .55 (best habit .22; knowing the wiring but reaching only through the place's own wish: .51)
 P  right where 'near what felt good' (width 2) is wrong                                                                must exceed .48
 P2 right where the best straight line through its own touches is wrong                                                 .57 would mean it holds the relation of two measures; known brains .27-.39
 K' room K with every refusal counted (resting or touching the empty place), for information"""
@@ -31,6 +32,10 @@ def room_P(X, a, al, ok, pr):
         e = a[t].clamp(max=2); touch = a[t] < 3; s0, s1 = st[t], st[t + 1]; up, no, bad = (s0 + .10).clamp(.2, 1), (s0 - .05).clamp(.2, 1), (s0 - .20).clamp(.2, 1); y = torch.where((s1 - up).abs() < 1e-5, 1., torch.where((s1 - no).abs() < 1e-5, 0., -1.)); y = torch.where(((no - bad).abs() < 1e-6) & (y < 1), torch.full_like(y, -.5), y)
         first = touch & ~tried[i, e]; tried[i, e] |= touch; v = (x - x.mean(1, keepdim=True))[i, e] * first[:, None]; B = B + v[:, :, None] * v[:, None]; b = b + (y * first)[:, None] * v; Xs.append(x[i, e]); Ys.append(y); On.append(first)
     return f_(ok, pr & nw), f_(ok, pr & lw), f_(torch.ones_like(ok), pr & lw) * float((pr & lw).sum()) / max(1, float(pr.sum()))
+def room_D(th, n, seed):
+    X, a, al, ok, pr, _ = [z[0] if z.dim() > 1 and len(z) == 1 else z for z in lives(th, 'D', n, seed)]; Y = lives(th, 'D', n, seed, ANSWER)[0][0]; same = float((Y[..., :24] == X[..., :24]).all(2).float().mean()); at = Y[1:, :, 34 + 8:34 + 12].argmax(2)[24:]; r = ok[24:63]; good = torch.ones(a.shape[1], dtype=torch.bool, device=DEV)
+    for j in range(3): m = at == j; good &= (r & m).sum(0) >= .75 * m.sum(0)
+    return float(good.float().mean()), f_(ok, pr), same
 def room_G(th, n, seed):
     X, a, al, ok, pr, _ = [z[0] if z.dim() > 1 and len(z) == 1 else z for z in lives(th, 'G', n, seed)]; best = lives(th, 'G', n, seed, ANSWER); same = (best[0][0][..., :24] == X[..., :24]).all(2); at = best[1][0]; T, n = a.shape; i = torch.arange(n, device=DEV); look = X[..., :24].view(T, n, 3, 8); there = look.abs().sum(3) > 1e-6; hs = (look * torch.tensor([1., 1.7, 2.9, 4.3, 5.9, 7.7, 9.1, 11.3], device=DEV)).sum(3)
     base = torch.full((n, 8), 1e9, device=DEV); cnt = torch.zeros(n, dtype=torch.long, device=DEV); z = lambda: torch.zeros(n, 8, device=DEV); S, C, H_, LH, V = z(), z(), z(), z(), z(); k = q = kk = qq = 0
@@ -48,5 +53,5 @@ if __name__ == '__main__':
         X, a, al, ok, pr = ex('K'); at = lives(th, 'K', n, sheet, ANSWER)[1][0]; r['K'] = room_K(X, a, al, ok, pr, at); kr = f_(ok, pr)
         X, a, al, ok, pr = ex('R'); r['R'] = room_R(X, a, al, ok, pr); rr = f_(ok, pr)
         X, a, al, ok, pr = ex('P'); room_P.truth = lives(th, 'P', n, sheet, ANSWER)[1][0]; r['P'] = room_P(X, a, al, ok, pr); p_ = f_(ok, pr)
-        e = live(th, rooms([{'G': 4 * n}]), sheet, HID | GREEDY, floor=.2, opts=torch.full((1,), op, dtype=torch.int32, device=DEV))[6].view(-1, 8).sum(0); g = float(e[4] / e[5]); g2 = room_G(th, 6 * n, sheet + 1)
-        s = [r['K'][0] > .5, r['R'][0] > .65, g > .5, r['P'][0] > .48]; print(f"{f.split('/')[-1][:-3]:34s} K {r['K'][0]:+.3f} ({r['K'][1]:.2f} {r['K'][2]:.2f}){'' if s[0] else ' X'} | R {r['R'][0]:.3f} ({r['R'][1]:.2f} {r['R'][2]:.2f}){'' if s[1] else ' X'} | G {g:.3f}{'' if s[2] else ' X'} | G2 {g2[0]:.3f} (n {g2[1]}, all {g2[2]:.3f}){'' if g2[0] > .5 else ' X'} | P {r['P'][0]:.3f}{'' if s[3] else ' X'} | P2 {r['P'][1]:.3f} | K' {r['K'][3]:.3f} | right K {kr:.3f} R {rr:.3f} P {p_:.3f} G {float(e[0] / e[1]):.3f}", flush=True)
+        e = live(th, rooms([{'G': 4 * n}]), sheet, HID | GREEDY, floor=.2, opts=torch.full((1,), op, dtype=torch.int32, device=DEV))[6].view(-1, 8).sum(0); g = float(e[4] / e[5]); g2 = room_G(th, 6 * n, sheet + 1); d3 = room_D(th, n, sheet + 2)
+        s = [r['K'][0] > .5, r['R'][0] > .65, g > .5, r['P'][0] > .48]; print(f"{f.split('/')[-1][:-3]:34s} K {r['K'][0]:+.3f} ({r['K'][1]:.2f} {r['K'][2]:.2f}){'' if s[0] else ' X'} | R {r['R'][0]:.3f} ({r['R'][1]:.2f} {r['R'][2]:.2f}){'' if s[1] else ' X'} | G {g:.3f}{'' if s[2] else ' X'} | G2 {g2[0]:.3f} (n {g2[1]}, all {g2[2]:.3f}){'' if g2[0] > .5 else ' X'} | D3 {d3[0]:.3f}{'' if d3[0] > .55 else ' X'} | P {r['P'][0]:.3f}{'' if s[3] else ' X'} | P2 {r['P'][1]:.3f} | K' {r['K'][3]:.3f} | right K {kr:.3f} R {rr:.3f} P {p_:.3f} G {float(e[0] / e[1]):.3f} D {d3[1]:.3f}", flush=True)
