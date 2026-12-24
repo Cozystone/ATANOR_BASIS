@@ -9,6 +9,7 @@ HAND = int(os.environ.get('HAND', 0))      # HAND=1 (12-24 07:50): what stands a
 BLINK = [float(x) for x in os.environ.get('BLINK', '').split(',') if x]      # one a birth: how often a thing is seen at all in one beat, and then only as well as the infants' own glances tell it (colour .90, size .86, shape .43 of the spread; measured 12-24 05:55). 1 = always and exactly
 HOLD = int(os.environ.get('HOLD', 0))      # HOLD=1 (12-24 10:35, a ruler): what was last seen at each place on the table stays there until something else is seen there (it goes stale when things change places); read from the hand's own place as in HAND
 BLUR = [float(x) for x in os.environ.get('BLUR', '').split(',') if x] or [float(q < 1) for q in BLINK]      # one a birth, 1 = as blurred as its own glances, 0 = exact. Left out: blurred whenever it blinks, as in the first reading
+WHOLE = int(os.environ.get('WHOLE', 0))      # WHOLE=1: a brain that already lived with this arm goes on with its hand's last layer too
 TELL = torch.tensor([.9] * 3 + [.86] + [.43] * 4, device=DEV)
 def dimmed(look, M, g):
     if not BLINK: return look
@@ -35,7 +36,7 @@ if __name__ == '__main__':
     torch.cuda.set_per_process_memory_fraction(.2); tag, ups, seeds = sys.argv[1], int(sys.argv[2]), [int(x) for x in sys.argv[3:]]; every, care0, n = int(os.environ.get('EVERY', 30)), float(os.environ.get('CARE', .3)), N.B
     sd = [{k: v for k, v in R.born('corr', q).state_dict().items() if not k.startswith('eye')} for q in seeds]
     for q, f in zip(sd, R.FROM):
-        if f != '-': old = torch.load(f'out/keep/{f}.pt', weights_only=True, map_location='cpu'); q.update({k: old[k].to(v) for k, v in q.items() if k in old and not k.startswith('act.2')})
+        if f != '-': old = torch.load(f'out/keep/{f}.pt', weights_only=True, map_location='cpu'); q.update({k: old[k].to(v) for k, v in q.items() if k in old and (WHOLE or not k.startswith('act.2'))})
     p = {k: torch.stack([q[k] for q in sd]).to(DEV) for k in sd[0]}; opt = N.Adam(p); g = torch.Generator(device=DEV).manual_seed(int(time.time())); print('weights', sum(v[0].numel() for v in p.values()), flush=True)
     for u in range(1, ups + 1):
         care = min(1., care0 + (1 - care0) * u / 120); t = time.time(); Z = live(p, n, g, int(torch.randint(1 << 30, (1,), generator=g, device=DEV)), care, True); b = time.time(); c = live.count.mean(1); LEARN("corr", p, opt, Z, g); del Z
