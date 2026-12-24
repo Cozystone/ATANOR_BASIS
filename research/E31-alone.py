@@ -6,7 +6,7 @@ from trough import life
 room, cap, C, B = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4:]; n = F.B; DEV = F.DEV; TOP = float(os.environ.get('NEED', .65)); EP, PT = int(os.environ.get('EP', 4)), int(os.environ.get('PT', 4))
 sd = [torch.load(f, weights_only=True, map_location=DEV) for f in B for _ in range(C)]; p = {k: torch.stack([s[k] for s in sd]).float() for k in sd[0] if k != 'eye'}; M = len(sd); opt = F.Adam(p); g = torch.Generator(device=DEV).manual_seed(int(os.environ.get('SEED', 1)))
 def read():
-    if room == 'J': return [life({k: v[m:m + 1].cpu() for k, v in p.items()}, False, 400)[1] for m in range(M)]
+    if room == 'J': return [life({k: v[m:m + 1] for k, v in p.items()}, False, 400)[1] for m in range(M)]
     I.Base.floor = .2; Z = F.live('corr', p, [{room: 400}] * M, torch.Generator(device=DEV).manual_seed(880000), True); I.Base.floor = 0.; return Z[9][:, 24:].float().mean((1, 2)).tolist()
 OLD, ONLY = os.environ.get('OLD', 'ADGHNP'), [x for x in os.environ.get('ONLY', '').split(',') if x]      # OLD: rooms it knew; ONLY=parts of the brain allowed to change (names begin with), empty = all
 def kept():      # right acts in the rooms it knew, a mean over rooms
