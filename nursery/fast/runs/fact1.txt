@@ -1,0 +1,17 @@
+ups=1000 every=120 lives=2048 n=1024 dice=11225
+f1 2001 ADGHKNPRU gifts=0 own=0 G=0 focus=U.5
+f1 2002 ADGHKNPRU gifts=1 own=0 G=0
+f1 2003 ADGHKNPRU gifts=2 own=0 G=0
+f1 2004 ADGHKNPRU gifts=3 own=0 G=0 focus=U.5
+f1 2005 ADGHKNPRU gifts=0 own=1 G=0
+f1 2006 ADGHKNPRU gifts=1 own=1 G=0 focus=U.5
+f1 2007 ADGHKNPRU gifts=2 own=1 G=0 focus=U.5
+f1 2008 ADGHKNPRU gifts=3 own=1 G=0
+f1 2009 ADGHKNPRU gifts=0 own=0 G=1
+f1 2010 ADGHKNPRU gifts=1 own=0 G=1 focus=U.5
+f1 2011 ADGHKNPRU gifts=2 own=0 G=1 focus=U.5
+f1 2012 ADGHKNPRU gifts=3 own=0 G=1
+f1 2013 ADGHKNPRU gifts=0 own=1 G=1 focus=U.5
+f1 2014 ADGHKNPRU gifts=1 own=1 G=1
+f1 2015 ADGHKNPRU gifts=2 own=1 G=1
+f1 2016 ADGHKNPRU gifts=3 own=1 G=1 focus=U.5

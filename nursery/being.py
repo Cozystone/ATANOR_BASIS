@@ -7,7 +7,7 @@
 As in living brains, where a quick habit system and the hippocampus are told the same things and keep them differently. Given by me: that there are two, their sizes, the rules inside the organ. Learnt: the lesson, what to do with what is recalled, whom of the two to heed when.
 Never told: which sense matters, what is good, what to try, which room this is.
 Twins: the seed gives the same birth weights as net corr (core, heads, small sheet) and net cells (core, heads, organ).
-env  ORGAN cells|cells2   JUDGE feeling|lesson (by which error the sheets of the organ earn their voice)   MUTE organ|sheet|both (exams only: recalled, but not heard)
+env  ORGAN cells|cells2   JUDGE feeling|belly|lesson (what a sheet of the organ must foretell to earn its voice: how it felt, how much the belly rose or fell, or the lesson itself)   MUTE organ|sheet|both (exams only: recalled, but not heard)
    QUEUE=.. EXAM=ADGHKNPRU python being.py SLOTS        python being.py check        python being.py time LIVES SEEDS        python being.py look ROOMS N FILE.."""
 import os, sys, time, json, torch
 _argv, sys.argv = sys.argv, sys.argv[:1] + ['-']
@@ -72,12 +72,13 @@ def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False, beats=L,
     les, raw, AA, I_ = torch.zeros(N, beats, Q, device=DEV), torch.zeros(N, beats, 1, device=DEV), [], torch.eye(beats, device=DEV) if carry else None; told = les if JUDGE == 'lesson' else raw; own = slice(0, Q) if JUDGE == 'lesson' else slice(Q, Q + 1)      # while reared the cells carry the matrix (which lessons, how much) instead of the lessons themselves
     aim = (lambda e: torch.bmm(e, told[:, :e.shape[2]])) if carry else (lambda e: e[..., own]); aim2 = (lambda e: e) if SURE else (lambda e: e.square().sum(-1) / 2); aim1 = aim if SURE else (lambda e: aim(e).square().sum(-1)); wrong = lambda e: e[..., own].square().sum(-1)
     sleep = O.SLEEP and not carry and beats > O.NIGHT and not reset; sc, gn = O.Stretches(N, sum(O.ONE), Q + 1) if sleep else None, torch.Generator(device=DEV).manual_seed(77); uj = said = None; ask = (lambda o, u, aim, t: o.ask(u, aim, t)) if SURE else (lambda o, u, aim, t: o.ask(u, t))
+    was = w.store.clone()
     if harm is not None: w.harm = harm.repeat_interleave(n)
     for t in range(beats):
         w.sense(); rest = torch.stack([w.store, w.lamp], 1); al = w.alive.float(); hit, came, went = felt[:, D:D + K], felt[:, D:D + A], felt[:, D + A:D + 2 * A]; now = torch.cat([rest, w.sound, felt], 1)
         if reset: h, S, one, two = born()
         x = torch.cat([V(w.look).flatten(3), V(w.sound), V(rest), V(felt)], 3); y = Bd.core(p, x, h); h = y[:, 0]; S, r = sheet(p, V(w.look), x, y, S)
-        le = torch.tanh(lin(p, 'post', y)).view(N, Q); les[:, t], raw[:, t] = le, felt[:, -1:]; carry and t and t % STEP == 0 and one.grow(t + STEP, t + STEP); what = I_[t, :one.out].expand(N, -1) if carry else torch.cat([le, felt[:, -1:]], 1)
+        le = torch.tanh(lin(p, 'post', y)).view(N, Q); came_of = ((w.store - was) / I.GAIN)[:, None] if JUDGE == 'belly' else felt[:, -1:]; was = w.store.clone(); les[:, t], raw[:, t] = le, came_of; carry and t and t % STEP == 0 and one.grow(t + STEP, t + STEP); what = I_[t, :one.out].expand(N, -1) if carry else torch.cat([le, came_of], 1)
         if sleep and t: j = hit.argmax(1); sc.keep(uj[i, j], what, (what - said[i, j])[:, own].square().sum(1), t, hit.sum(1), gn)
         one.write(hit, what, aim1, t)
         if asks: two.write(went, came, aim2, t)

@@ -1,0 +1,17 @@
+ups=1200 every=150 lives=2048 n=1024 dice=22225
+f2 2101 ADGHKNPR gifts=3 cool=0.0 gam=0.95 own=0 lr=0.0005
+f2 2102 ADGHKNPR gifts=7 cool=0.0 gam=0.95 own=1 lr=0.0005
+f2 2103 ADGHKNPR gifts=3 cool=0.5 gam=0.95 own=1 lr=0.001
+f2 2104 ADGHKNPR gifts=7 cool=0.5 gam=0.95 own=0 lr=0.001
+f2 2105 ADGHKNPRU gifts=3 cool=0.0 gam=0.95 own=1 lr=0.001
+f2 2106 ADGHKNPRU gifts=7 cool=0.0 gam=0.95 own=0 lr=0.001
+f2 2107 ADGHKNPRU gifts=3 cool=0.5 gam=0.95 own=0 lr=0.0005
+f2 2108 ADGHKNPRU gifts=7 cool=0.5 gam=0.95 own=1 lr=0.0005
+f2 2109 ADGHKNPR gifts=3 cool=0.0 gam=0.98 own=0 lr=0.001
+f2 2110 ADGHKNPR gifts=7 cool=0.0 gam=0.98 own=1 lr=0.001
+f2 2111 ADGHKNPR gifts=3 cool=0.5 gam=0.98 own=1 lr=0.0005
+f2 2112 ADGHKNPR gifts=7 cool=0.5 gam=0.98 own=0 lr=0.0005
+f2 2113 ADGHKNPRU gifts=3 cool=0.0 gam=0.98 own=1 lr=0.0005
+f2 2114 ADGHKNPRU gifts=7 cool=0.0 gam=0.98 own=0 lr=0.0005
+f2 2115 ADGHKNPRU gifts=3 cool=0.5 gam=0.98 own=0 lr=0.001
+f2 2116 ADGHKNPRU gifts=7 cool=0.5 gam=0.98 own=1 lr=0.001

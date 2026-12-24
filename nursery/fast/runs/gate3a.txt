@@ -1,0 +1,17 @@
+ups=2000 every=100 lives=2048 n=1024 dice=30001
+g3a 3001 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=1
+g3a 3002 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=1
+g3a 3003 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=1
+g3a 3004 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=1
+g3a 3005 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=1
+g3a 3006 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=1
+g3a 3007 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=1
+g3a 3008 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=1
+g3a 3009 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=2
+g3a 3010 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=2
+g3a 3011 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=2
+g3a 3012 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=2
+g3a 3013 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=2
+g3a 3014 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=2
+g3a 3015 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=2
+g3a 3016 ADGHKNPR gifts=3 lr=.001 cool=.75 fed=.5 sharp=2

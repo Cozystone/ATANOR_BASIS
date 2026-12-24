@@ -91,6 +91,7 @@ def night(mem, sc, g, wrong, always=None):
     pool.pri = (cnt + A0 / M) / (cnt.sum(1, keepdim=True) + A0); pool.take(keep); pool.pri = pool.pri / pool.pri.sum(1, keepdim=True); pool.L = pool.pri.clone()
     for k in Cells.PARTS: setattr(mem, k, getattr(pool, k))
     mem.W = mem.W - 2 * REST; mem.sim, mem.earned = None, S.float().sum(1).mean().item()
+JUDGE = E('JUDGE', 'feeling')      # what a sheet must foretell to be heard. feeling: how it felt; belly: how much the belly rose or fell since the last beat (over .15). Never told to the being itself: the last number of a word decides only whose voice is heard
 SC1 = torch.cat([torch.ones(D + K), torch.full((2,), r2), torch.ones(W), torch.full((FE,), .7)]).to(DEV); SC2 = torch.cat([torch.ones(A), torch.full((2,), r2), torch.ones(W), torch.full((FE,), .7)]).to(DEV)      # so that one sense differing is about as far as another
 @torch.no_grad()
 def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False, beats=L, worlds=None, carry=None):
@@ -99,12 +100,12 @@ def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False, beats=L,
         parts = [live(net, {k: v[a:a + GROUP] for k, v in p.items()}, plan[a:a + GROUP], g, hid, None if harm is None else harm[a:a + GROUP], act, reset, beats, worlds, carry) for a in range(0, len(plan), GROUP)]; return [torch.cat(z) for z in zip(*parts)]
     assert all(q == plan[0] for q in plan), 'one home per flock'; M = len(plan); (k, n), = plan[0].items(); N = M * n; w = (worlds or I.WORLDS[k])(N, g, hid); i = torch.arange(N, device=DEV); V = lambda x: x.view(M, 1, n, *x.shape[1:]); felt = torch.zeros(N, FE, device=DEV); Z = [[] for _ in range(12)]; both = p['BOTH'].repeat_interleave(n, 0)[:, None]; AE = EYE.expand(N, A, A); asks = bool(both.any()); carry = act if carry is None else carry      # carry: the cells hold the matrix instead of the lessons
     ex = lambda q: p[q].repeat_interleave(n, 0); born = lambda: (torch.zeros(M, n, H, device=DEV), Cells(ex('PK1'), ex('SPA1'), ONE, STEP if carry else C1, STEP if carry else Q + 1), Cells(ex('PK2'), ex('SPA2'), TWO, min(C2, beats), A) if asks else None); h, one, two = born(); les, raw, AA = torch.zeros(N, beats, Q, device=DEV), torch.zeros(N, beats, 1, device=DEV), []; I_ = torch.eye(beats, device=DEV) if carry else None
-    sleep = SLEEP and not carry and beats > NIGHT and not reset; sc, gn = Stretches(N, sum(ONE), Q + 1) if sleep else None, torch.Generator(device=DEV).manual_seed(77); wrong1 = (lambda e: torch.bmm(e, raw[:, :e.shape[2]])[..., 0] ** 2) if carry else (lambda e: e[..., -1] ** 2); wrong2 = lambda e: e.square().sum(-1) / 2; uj = None
+    was = w.store.clone(); sleep = SLEEP and not carry and beats > NIGHT and not reset; sc, gn = Stretches(N, sum(ONE), Q + 1) if sleep else None, torch.Generator(device=DEV).manual_seed(77); wrong1 = (lambda e: torch.bmm(e, raw[:, :e.shape[2]])[..., 0] ** 2) if carry else (lambda e: e[..., -1] ** 2); wrong2 = lambda e: e.square().sum(-1) / 2; uj = None
     if harm is not None: w.harm = harm.repeat_interleave(n)
     for t in range(beats):
         w.sense(); rest = torch.stack([w.store, w.lamp], 1); al = w.alive.float(); hit, came, went = felt[:, D:D + K], felt[:, D:D + A], felt[:, D + A:D + 2 * A]; now = torch.cat([rest, w.sound, felt], 1)
         if reset: h, one, two = born()
-        y = Bd.core(p, torch.cat([V(w.look).flatten(3), V(w.sound), V(rest), V(felt)], 3), h); h = y[:, 0]; le = torch.tanh(lin(p, 'post', y)).view(N, Q); les[:, t], raw[:, t] = le, felt[:, -1:]; carry and t and t % STEP == 0 and one.grow(t + STEP, t + STEP); what = I_[t, :one.out].expand(N, -1) if carry else torch.cat([le, felt[:, -1:]], 1)
+        y = Bd.core(p, torch.cat([V(w.look).flatten(3), V(w.sound), V(rest), V(felt)], 3), h); h = y[:, 0]; le = torch.tanh(lin(p, 'post', y)).view(N, Q); came_of = ((w.store - was) / I.GAIN)[:, None] if JUDGE == 'belly' else felt[:, -1:]; was = w.store.clone(); les[:, t], raw[:, t] = le, came_of; carry and t and t % STEP == 0 and one.grow(t + STEP, t + STEP); what = I_[t, :one.out].expand(N, -1) if carry else torch.cat([le, came_of], 1)
         if sleep and t: sc.keep(uj.gather(1, hit.argmax(1)[:, None, None].expand(-1, -1, uj.shape[2]))[:, 0], what, (what[:, -1] - said.gather(1, hit.argmax(1)[:, None])[:, 0]) ** 2, t, hit.sum(1), gn)
         one.write(hit, what, wrong1, t)
         if asks: two.write(went, came, wrong2, t)
