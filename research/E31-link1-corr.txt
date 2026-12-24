@@ -1,0 +1,13 @@
+corr 301,302,303,304 at end | SOUND five rooms: beats 24-64 0.69 0.69 0.70 0.67 | hushed 0.69 0.69 0.70 0.67 | LAST QUARTER OF 256 0.71 0.69 0.70 0.69
+   OLD   beats 24-64 0.83 0.83 0.84 0.83 | last quarter of 256 0.84 0.84 0.85 0.84
+   LAMP  beats 24-64 0.83 0.84 0.82 0.84 | last quarter of 256 0.84 0.85 0.84 0.85
+   NEW   beats 24-64 0.64 0.63 0.63 0.64 | last quarter of 256 0.64 0.60 0.64 0.64
+   place_once_X     beats 24-64 0.94 0.96 0.96 0.96 | last quarter 0.99 1.00 1.00 1.00
+   lamp_look_often  beats 24-64 0.79 0.81 0.80 0.82 | last quarter 0.79 0.82 0.81 0.84
+   sound_look       last quarter 0.77 0.74 0.76 0.75
+   sound_place      last quarter 0.77 0.78 0.75 0.78
+   sound_measure    last quarter 0.74 0.74 0.74 0.73
+   sound_look_X     last quarter 0.59 0.56 0.61 0.55
+   sound_place_X    last quarter 0.71 0.65 0.63 0.66
+   CROSSED HANDS (6 rooms) beats 24-64 0.73 0.72 0.73 0.71 | last quarter of 256 0.75 0.73 0.75 0.73
+   A BODY NEVER HAD, hands crossed only while the lamp is on (7 rooms) beats 24-64 0.67 0.68 0.67 0.54 | last quarter of 256 0.68 0.69 0.69 0.54
