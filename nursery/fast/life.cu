@@ -34,7 +34,7 @@ F_ int top(const float* v) { int b = 0; if (v[1] > v[b]) b = 1; if (v[2] > v[b])
 struct Tables { const float *shape, *skin, *say1, *say2, *dirs; const int *quad0, *quad1, *perms, *dir0, *dir1, *wire0, *wire1; int nq0, nq1, nd0, nd1, nw0, nw1; };
 
 struct World {
-  int kind, t, best, m, food, st, clock, ate, when, turn, turnat, bell, far_lo, far_hi, far_at, form3; float sway;      // sway: how likely the lamp of room R is to switch at a beat; .15 unless the childhood says otherwise (form[2], second byte, in hundredths)
+  int kind, t, best, m, food, st, clock, ate, when, turn, turnat, bell, far_lo, far_hi, far_at, form3, halves; float sway;      // sway: how likely the lamp of room R is to switch at a beat; .15 unless the childhood says otherwise (form[2], second byte, in hundredths)
     bool hid, alive, probe, placed, lampy, free_, flip, lampnow, quiet, fresh_new, isnew; u32 told; float store, harm, drain, floor_, lamp;
   float look[K * D], sound[W], v[K], b[96]; int o[K], wire[A], tab[36];      // tab: A: 4 states x (3 worths, 2 triggers, 2 numbers, 2 goals); U: att 4, idx 4, ax 4
 
@@ -43,7 +43,7 @@ struct World {
   F_ void hush() { for (int i = 0; i < W; i++) sound[i] = 0.f; }
 
   __device__ void start(int kind_, bool hid_, float harm_, float hunger, float fl, const int* form, Rng& g, const Tables& T) {
-    kind = kind_; hid = hid_; harm = harm_; floor_ = fl; form3 = form[3]; sway = !hid && form[2] >> 8 & 255 ? .01f * (form[2] >> 8 & 255) : .15f; if (!hid && form[2] & 255 && !(form[1] >> (8 + kind_) & 1) && g.f() * 16.f < (form[2] & 255)) floor_ = .2f;      // form[2]: in this many of sixteen lives somebody does not let it starve, as the exam does
+    kind = kind_; hid = hid_; harm = harm_; floor_ = fl; form3 = form[3]; halves = hid ? 0 : form[0] >> 8 & 255; sway = !hid && form[2] >> 8 & 255 ? .01f * (form[2] >> 8 & 255) : .15f; if (!hid && form[2] & 255 && !(form[1] >> (8 + kind_) & 1) && g.f() * 16.f < (form[2] & 255)) floor_ = .2f;      // form[2]: in this many of sixteen lives somebody does not let it starve, as the exam does
     t = 0; store = .5f; alive = true; lamp = 0.f; hush(); drain = .05f; probe = false; best = 0; told = 0; for (int a = 0; a < A; a++) wire[a] = a; for (int i = 0; i < K; i++) { v[i] = 0.f; none(i); }
     switch (kind) {
       case RA: {
@@ -52,7 +52,7 @@ struct World {
           for (int c = 0; c < 2; c++) { int ty = c == 0 ? 1 + g.i(4) : g.i(5); if (hid) ty = c == 0 ? 5 : 0; q[3 + c] = ty; q[5 + c] = ty == 1 ? 8 + g.i(17) : ty == 5 ? g.i(K) : 1 + g.i(4); q[7 + c] = (s + 1 + g.i(3)) % 4; } }
         placed = g.f() < .33f; lampy = g.f() < .25f; st = clock = ate = 0; for (int j = 0; j < K; j++) unit(g, b + j * D); } break;
       case RD: { for (int j = 0; j < K; j++) unit(g, b + j * D); const int* w = hid ? T.wire1 : T.wire0; int q = w[g.i(hid ? T.nw1 : T.nw0)]; for (int a = 0; a < A; a++) wire[a] = T.perms[q * A + a]; } break;
-      case RG: m = hid ? 6 : 5; far_at = 44; if (!hid && form[0] == 1) { const int c[4] = {4, 5, 7, 8}; m = c[g.i(4)]; far_at = 20 + g.i(25); } for (int j = 0; j < m; j++) unit(g, b + j * D); break;      // form 1: a richer childhood here, lists of 4 5 7 8 (never 6, the exam's), all pairs from beat 20..44 on; the exam is untouched
+      case RG: m = hid ? 6 : 5; far_at = 44; if (!hid && (form[0] & 255) == 1) { const int c[4] = {4, 5, 7, 8}; m = c[g.i(4)]; far_at = 20 + g.i(25); } for (int j = 0; j < m; j++) unit(g, b + j * D); break;      // form 1: a richer childhood here, lists of 4 5 7 8 (never 6, the exam's), all pairs from beat 20..44 on; the exam is untouched
       case RH: break;
       case RK: { drain = .02f; int r = g.i(3); m = hid ? 5 : r == 0 ? 3 : r == 1 ? 4 : 6; for (int j = 0; j < 12; j++) unit(g, b + j * D); } break;
       case RN: { drain = .02f; for (int j = 0; j < K; j++) unit(g, b + j * D); if (hid) m = 5 + 3 * g.i(5); else { int q = g.i(11); m = q < 1 ? 3 : q < 2 ? 4 : 0; if (!m) { const int c[9] = {6, 7, 9, 10, 12, 13, 15, 16, 18}; m = c[q - 2]; } } clock = m; } break;
@@ -79,7 +79,7 @@ struct World {
         probe = hi - lo > 1 && lo > 0 && hi < m - 1 && !(told >> lo & 1) && !(told >> hi & 1); if (far) told |= 1u << lo | 1u << hi; } break;
       case RH: { hush(); bool nw = t % 8 == 0; if (nw) { const int* f = hid ? T.quad1 : T.quad0; int nq = hid ? T.nq1 : T.nq0; const int* q = f + 4 * g.i(nq); int a = q[0], bb = q[1], x = q[2], y = q[3], out = g.i(3); perm3(g, o);
           for (int j = 0; j < K; j++) { int at = o[j]; at = at == 0 ? 0 : out == 0 ? at + 1 : out == 1 ? (at == 1 ? 1 : 3) : at; int sh = at < 2 ? a : x, sk = at & 1 ? y : bb; for (int i = 0; i < 4; i++) look[j * D + i] = .7f * T.shape[sh * 4 + i], look[j * D + 4 + i] = .7f * T.skin[sk * 4 + i]; v[j] = o[j] == 0 ? GAIN : -GAIN / 2; }
-          if (say == SWAPPED) { q = f + 4 * g.i(nq); a = q[0]; bb = q[1]; } if (say != SILENT) for (int i = 0; i < W; i++) sound[i] = T.say1[a * W + i] + T.say2[bb * W + i]; best = top(v); } probe = nw; } break;
+          if (say == SWAPPED) { q = f + 4 * g.i(nq); a = q[0]; bb = q[1]; } int only = halves && g.f() * 16.f < halves ? 1 + g.i(2) : 0; if (say != SILENT) for (int i = 0; i < W; i++) sound[i] = (only == 2 ? 0.f : T.say1[a * W + i]) + (only == 1 ? 0.f : T.say2[bb * W + i]); best = top(v); } probe = nw; } break;
       case RK: { bool ask = t >= 8 && (t & 1); int p = (int)(g.f() * m); if (!ask) p = t >= 8 ? t / 2 % m : t % m; bool nw = g.f() < .5f && ask; float s0[D], s1[D]; if (nw) { unit(g, s0); unit(g, s1); } else for (int i = 0; i < D; i++) { s0[i] = b[p * 16 + i]; s1[i] = b[p * 16 + 8 + i]; }
         perm3(g, o); for (int j = 0; j < K; j++) { if (o[j] == 0) put(j, s0); else if (o[j] == 1 && ask) put(j, s1); else none(j); v[j] = !ask ? 0.f : o[j] == 0 ? GAIN : o[j] == 1 ? -2 * GAIN : 0.f; } lamp = !ask; isnew = nw; best = nw ? K : top(v); probe = ask; } break;
       case RN: { perm3(g, o); bool ripe = clock >= m; for (int j = 0; j < K; j++) { put(j, b + o[j] * D); if (o[j] == 0) food = j; v[j] = -.06f; } if (ripe) v[food] = .4f; best = ripe ? food : K; probe = t >= 24 && (clock == m - 1 || clock == m); } break;
@@ -99,7 +99,7 @@ struct World {
     if (kind == RR) { float got = free_ ? (float)(e == K) : dv; dv = .08f * (g.f() < .9f ? 1.f : 0.f) * got; }
     if (kind == RA) { bool on = a < K; int what = on ? (placed ? a : o[a]) : -1; clock++; ate += dv > 0; const int* q = tab + st * 9; int go = -1;
       for (int c = 1; c >= 0; c--) { int ty = q[3 + c], pa = q[5 + c]; if ((ty == 1 && clock >= pa) || (ty == 2 && ate >= pa) || (ty == 3 && dv < 0) || (ty == 4 && !on) || (ty == 5 && on && what == pa)) go = c; } if (go >= 0) { st = q[7 + go]; clock = ate = 0; } }
-    if (dv < 0) dv *= harm; right = e == best; if (!hid && e < K) dv -= .001f * (kind == RK ? form3 & 255 : form3 >> 8 & 255);      // form[3]: what reaching costs in the lived rooms, in thousandths of the belly (low byte: room K, high byte: all others); the exam keeps the old way
+    if (dv < 0) dv *= harm; right = e == best; if (!hid && form3 && e < K) { bool nil = true; for (int i = 0; i < D; i++) nil &= look[e * D + i] == 0.f; dv -= .001f * ((kind == RK ? form3 & 255 : form3 >> 8 & 255) + (nil ? form3 >> 16 & 255 : 0)); }      // form[3]: what reaching costs in the lived rooms, in thousandths of the belly (low byte: room K, second: all others, third: grasping at an empty place, in any room); the exam keeps the old way
     float w0 = whole(store); al = alive; store = alive ? fminf(fmaxf(store + dv - drain, floor_), 1.f) : 0.f; if (alive && store <= 0) alive = false; pr = probe && al; t++; return al ? whole(store) - w0 : 0.f;
   }
 };
