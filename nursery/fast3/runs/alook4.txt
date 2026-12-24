@@ -1,0 +1,9 @@
+ups=500 every=100 lives=512 n=512 dice=31501 floorA=.724      # room A only: half of the lived lives have food that moves on with every meal; does foresight come?   267 no path from what had just happened | 1803 with it, as loud as before, 4 times, 10 times
+aq 3841 A gifts=1291 loudP=1 mealA=.5 care=.06 lr=.001 cool=.75 fed=.5
+aq 3842 A gifts=1291 loudP=1 mealA=.5 care=.06 lr=.001 cool=.75 fed=.5
+aq 3843 A gifts=1803 loudP=1 mealA=.5 care=.06 lr=.001 cool=.75 fed=.5
+aq 3844 A gifts=1803 loudP=1 mealA=.5 care=.06 lr=.001 cool=.75 fed=.5
+aq 3845 A gifts=1803 loudP=4 mealA=.5 care=.06 lr=.001 cool=.75 fed=.5
+aq 3846 A gifts=1803 loudP=4 mealA=.5 care=.06 lr=.001 cool=.75 fed=.5
+aq 3847 A gifts=1803 loudP=10 mealA=.5 care=.06 lr=.001 cool=.75 fed=.5
+aq 3848 A gifts=1803 loudP=10 mealA=.5 care=.06 lr=.001 cool=.75 fed=.5

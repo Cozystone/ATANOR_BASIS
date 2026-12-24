@@ -1,9 +1,9 @@
 # the wide question and the same stamp (gifts 64, 128): living and every push against the slow judge's net, differentiated by torch in double.  python fast3/t24.py
-import sys; sys.argv = sys.argv[:1]
+import sys; ARG_ = sys.argv[1:]; sys.argv = sys.argv[:1]
 import torch, plain_4 as PL, engine as E
 from engine import *
-B = [768, 771, 267, 3, 195, 779, 905]; M = len(B); th = E.born(range(1, M + 1)); g = torch.Generator(device=DEV).manual_seed(4); th = th + .15 * torch.randn(th.shape, generator=g, device=DEV) * th.abs().mean(); opts = torch.tensor(B, dtype=torch.int32, device=DEV)
-for k_, s_ in (('after.weight', .3), ('back.weight', .1), ('ask.weight', .08), ('wide.weight', .25), ('eye2.weight', .3), ('read2.weight', .3), ('past.weight', .2)): a_, b_, _z = OFF[k_]; th[:, a_:b_] = s_ * torch.randn(M, b_ - a_, generator=g, device=DEV)
+B = [int(x) for x in ARG_] or [1280, 1291, 1803, 267, 3, 779, 195]; M = len(B); th = E.born(range(1, M + 1)); g = torch.Generator(device=DEV).manual_seed(4); th = th + .15 * torch.randn(th.shape, generator=g, device=DEV) * th.abs().mean(); opts = torch.tensor(B, dtype=torch.int32, device=DEV)
+for k_, s_ in (('after.weight', .3), ('back.weight', .1), ('ask.weight', .08), ('wide.weight', .25), ('eye2.weight', .3), ('read2.weight', .3), ('past.weight', .2), ('rest.key', .3), ('rest.where', .3)): a_, b_, _z = OFF[k_]; th[:, a_:b_] = s_ * torch.randn(M, b_ - a_, generator=g, device=DEV)
 a_, b_, _z = OFF['gain.weight']; th[:, a_:b_] = 0
 X, a, LP, V_, R, mk, end, hand = live(th, rooms([{k: 7 for k in KINDS}] * M), 9, opts=opts); M, T, n = a.shape; al = (mk & 1).double(); last = torch.zeros(M, T, n, 24, device=DEV); last[:, 1:] = X[:, :-1, :, :24]; last *= ((opts & 2) > 0).view(M, 1, 1, 1); adv, ret, lp0 = torch.randn(M, T, n, generator=g, device=DEV), V_ + .3 * torch.randn(M, T, n, generator=g, device=DEV), LP + .1 * torch.randn(M, T, n, generator=g, device=DEV)
 with torch.no_grad(): mine = push(th, X, a, lp0, adv, ret, R, mk, hand, last, opts)

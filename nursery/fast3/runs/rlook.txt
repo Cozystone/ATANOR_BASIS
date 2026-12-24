@@ -1,0 +1,9 @@
+ups=600 every=100 lives=512 n=512 dice=31101      # room R only: does a rest that is stamped as an episode loosen the hold of the old meaning?  11 as judged | 267 second sheet | 1291 rest is an episode too | 1803 and what had just happened
+rl 3811 R gifts=11 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rl 3812 R gifts=11 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rl 3813 R gifts=267 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rl 3814 R gifts=267 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rl 3815 R gifts=1291 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rl 3816 R gifts=1291 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rl 3817 R gifts=1803 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rl 3818 R gifts=1803 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5

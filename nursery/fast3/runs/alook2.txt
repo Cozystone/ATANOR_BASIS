@@ -1,0 +1,9 @@
+ups=600 every=100 lives=512 n=512 dice=31301 floorA=.724      # room A only: more lives in which the lamp matters (lampA .5) | second sheet with rest as an episode, with and without what had just happened
+am 3821 A gifts=267 lampA=0 care=.05 lr=.001 cool=.75 fed=.5
+am 3822 A gifts=267 lampA=0 care=.05 lr=.001 cool=.75 fed=.5
+am 3823 A gifts=267 lampA=0.5 care=.05 lr=.001 cool=.75 fed=.5
+am 3824 A gifts=267 lampA=0.5 care=.05 lr=.001 cool=.75 fed=.5
+am 3825 A gifts=1803 lampA=0.5 care=.05 lr=.001 cool=.75 fed=.5
+am 3826 A gifts=1803 lampA=0.5 care=.05 lr=.001 cool=.75 fed=.5
+am 3827 A gifts=1291 lampA=0.5 care=.05 lr=.001 cool=.75 fed=.5
+am 3828 A gifts=1291 lampA=0.5 care=.05 lr=.001 cool=.75 fed=.5

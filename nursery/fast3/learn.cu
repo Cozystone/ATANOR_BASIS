@@ -4,6 +4,9 @@
 #define Q 12
 #define P 24
 #define K 3
+#ifndef TK
+#define TK 3
+#endif
 #define LN 32
 #define F_ __device__ __forceinline__
 F_ float sig(float x) { return 1.f / (1.f + expf(-x)); }
@@ -73,10 +76,10 @@ extern "C" __global__ void sheet_fwd(int M, int b, int T, const float* J, const 
   int id = blockIdx.x * blockDim.x + threadIdx.x; if (id >= M * b) return; int m = id / b, life = id % b; float S[Q * P];
   for (int i = 0; i < Q * P; i++) S[i] = 0.f;
   for (int t = 0; t < T; t++) {
-    size_t row = ((size_t)m * T + t) * b + life; const float *j = J + row * 38, *ky = KY + row * K * P; float pre[P]; float *ss = SS + ((size_t)id * T + t) * Q * P, *o = q + row * K * Q, *en = E + row * Q;
+    size_t row = ((size_t)m * T + t) * b + life; const float *j = J + row * 38, *ky = KY + row * TK * P; float pre[P]; float *ss = SS + ((size_t)id * T + t) * Q * P, *o = q + row * TK * Q, *en = E + row * Q;
     for (int i = 0; i < P; i++) pre[i] = tanhf(j[i]) * .2041241452319315f; float g = 2.f * sig(j[24]), k = sig(j[25]);
     for (int r = 0; r < Q; r++) { float e = tanhf(j[26 + r]); for (int i = 0; i < P; i++) { ss[r * P + i] = S[r * P + i]; e -= S[r * P + i] * pre[i]; } e *= g; en[r] = e; for (int i = 0; i < P; i++) S[r * P + i] = S[r * P + i] * k + e * pre[i]; }
-    for (int c = 0; c < K; c++) for (int r = 0; r < Q; r++) { float s = 0; for (int i = 0; i < P; i++) s += S[r * P + i] * ky[c * P + i]; o[c * Q + r] = s; }
+    for (int c = 0; c < TK; c++) for (int r = 0; r < Q; r++) { float s = 0; for (int i = 0; i < P; i++) s += S[r * P + i] * ky[c * P + i]; o[c * Q + r] = s; }
   }
 }
 // dq in, dJ and dKY out
@@ -84,10 +87,10 @@ extern "C" __global__ void sheet_bwd(int M, int b, int T, const float* J, const 
   int id = blockIdx.x * blockDim.x + threadIdx.x; if (id >= M * b) return; int m = id / b, life = id % b; float B[Q * P];      // B: what the sheet after this beat should have been moved by
   for (int i = 0; i < Q * P; i++) B[i] = 0.f;
   for (int t = T - 1; t >= 0; t--) {
-    size_t row = ((size_t)m * T + t) * b + life; const float *j = J + row * 38, *ky = KY + row * K * P, *ss = SS + ((size_t)id * T + t) * Q * P, *en = E + row * Q, *d = dq + row * K * Q; float *oj = dJ + row * 38, *ok = dKY + row * K * P; float pre[P], dpre[P]; for (int i = 0; i < P; i++) { pre[i] = tanhf(j[i]) * .2041241452319315f; dpre[i] = 0.f; } float sg = sig(j[24]), g = 2.f * sg, k = sig(j[25]), dk = 0.f, dg = 0.f;
-    for (int c = 0; c < K; c++) for (int i = 0; i < P; i++) { float s = 0; for (int r = 0; r < Q; r++) s += (ss[r * P + i] * k + en[r] * pre[i]) * d[c * Q + r]; ok[c * P + i] = s; }
+    size_t row = ((size_t)m * T + t) * b + life; const float *j = J + row * 38, *ky = KY + row * TK * P, *ss = SS + ((size_t)id * T + t) * Q * P, *en = E + row * Q, *d = dq + row * TK * Q; float *oj = dJ + row * 38, *ok = dKY + row * TK * P; float pre[P], dpre[P]; for (int i = 0; i < P; i++) { pre[i] = tanhf(j[i]) * .2041241452319315f; dpre[i] = 0.f; } float sg = sig(j[24]), g = 2.f * sg, k = sig(j[25]), dk = 0.f, dg = 0.f;
+    for (int c = 0; c < TK; c++) for (int i = 0; i < P; i++) { float s = 0; for (int r = 0; r < Q; r++) s += (ss[r * P + i] * k + en[r] * pre[i]) * d[c * Q + r]; ok[c * P + i] = s; }
     for (int r = 0; r < Q; r++) {
-      for (int c = 0; c < K; c++) { float v = d[c * Q + r]; for (int i = 0; i < P; i++) B[r * P + i] += v * ky[c * P + i]; }
+      for (int c = 0; c < TK; c++) { float v = d[c * Q + r]; for (int i = 0; i < P; i++) B[r * P + i] += v * ky[c * P + i]; }
       float dw = 0.f; for (int i = 0; i < P; i++) { dw += B[r * P + i] * pre[i]; dpre[i] += B[r * P + i] * en[r]; dk += B[r * P + i] * ss[r * P + i]; }
       dg += dw * en[r]; float po = tanhf(j[26 + r]); oj[26 + r] = g * dw * (1 - po * po); for (int i = 0; i < P; i++) { dpre[i] -= g * ss[r * P + i] * dw; B[r * P + i] = B[r * P + i] * k - g * dw * pre[i]; }
     }
@@ -111,28 +114,29 @@ extern "C" __global__ void cell_bwd(int M, int b, int T, int t, const float* HS,
   o[0] = dc; o[H] = dc * s * r * (1 - r); o[2 * H] = g * (h0 - c) * z * (1 - z); o[3 * H] = dc * r; gz[(size_t)row * H + i] = g * z;
 }
 // ---- wishes, worth, foresight and what each should have been moved by. A block = one beat of one life, a thread = one of the 128 units
-extern "C" __global__ void top(int total, int N, float* ZU, float* ZK, const float* where, const float* tw, const float* tb, const float* aw, const float* ab, const unsigned char* hand, const unsigned char* act, const float* lp0, const float* adv, const float* ret, const float* R, const unsigned char* mk, const float* cnt, float clip, float FIRM, float* DZU, float* DZK, float* DO) {
+extern "C" __global__ void top(int total, int N, float* ZU, float* ZK, const float* where, const float* tw, const float* tb, const float* aw, const float* ab, const unsigned char* hand, const unsigned char* act, const float* lp0, const float* adv, const float* ret, const float* R, const unsigned char* mk, const float* cnt, float clip, float FIRM, float* DZU, float* DZK, float* DO, const int* rests) {      // TK: how many are weighed, the three things and, where rest is an episode too (gift 1024), rest
+
   // ZU  beat x 385: ctx part, act part, worth, gain;  ZK  beat x 3 x 128: see and read part.  ZU's act part and ZK come back squashed.  tw 2 x 128, aw 8 x 128 a birth;  DO  beat x 14: things 3 x 2, acts 4 x 2
-  __shared__ float P_[14][128]; __shared__ float O[14]; int row = blockIdx.x, i = threadIdx.x; if (row >= total) return; int m = row / N; float *zu = ZU + (size_t)row * 385, *zk = ZK + (size_t)row * 384, *dz = DZU + (size_t)row * 385, *dk = DZK + (size_t)row * 384, *od = DO + (size_t)row * 14; float z0 = zu[i], s = tanhf(zu[128 + i]), tg = tanhf(zu[257 + i]), gn = 1.f + tg, tk[3]; const float *w0 = tw + (size_t)m * 256 + i, *a0 = aw + (size_t)m * 1024 + i;
+  __shared__ float P_[2 * TK + 8][128]; __shared__ float O[2 * TK + 8]; int row = blockIdx.x, i = threadIdx.x; if (row >= total) return; int m = row / N; float *zu = ZU + (size_t)row * 385, *zk = ZK + (size_t)row * (TK * 128), *dz = DZU + (size_t)row * 385, *dk = DZK + (size_t)row * (TK * 128), *od = DO + (size_t)row * (2 * TK + 8); float z0 = zu[i], s = tanhf(zu[128 + i]), tg = tanhf(zu[257 + i]), gn = 1.f + tg, tk[TK]; const float *w0 = tw + (size_t)m * 256 + i, *a0 = aw + (size_t)m * 1024 + i;
 #pragma unroll
-  for (int k = 0; k < 3; k++) { tk[k] = tanhf(z0 + zk[k * 128 + i] + where[((size_t)m * 3 + k) * 128 + i]); P_[2 * k][i] = tk[k] * gn * w0[0]; P_[2 * k + 1][i] = tk[k] * gn * w0[128]; }
+  for (int k = 0; k < TK; k++) { tk[k] = k < 3 || rests[m] ? tanhf(z0 + zk[k * 128 + i] + where[((size_t)m * TK + k) * 128 + i]) : 0.f; P_[2 * k][i] = tk[k] * gn * w0[0]; P_[2 * k + 1][i] = tk[k] * gn * w0[128]; }
 #pragma unroll
-  for (int c = 0; c < 8; c++) P_[6 + c][i] = s * a0[c * 128];
+  for (int c = 0; c < 8; c++) P_[2 * TK + c][i] = s * a0[c * 128];
   __syncthreads();
-  if (i < 14) { float q = 0; for (int j = 0; j < 128; j++) q += P_[i][j]; O[i] = q + (i < 6 ? tb[m * 2 + (i & 1)] : ab[m * 8 + i - 6]); } __syncthreads();
+  if (i < 2 * TK + 8) { float q = 0; for (int j = 0; j < 128; j++) q += P_[i][j]; O[i] = q + (i < 2 * TK ? (i < 6 || rests[m] ? tb[m * 2 + (i & 1)] : 0.f) : ab[m * 8 + i - 2 * TK]); } __syncthreads();
   if (i == 0) {
-    float o[4], f[4], d[14]; int map[4], h = hand[row], a = act[row], tr = mk[row] >> 4;      // tr: which acts were already tried in this life (all of them for a birth whose map is born sure)
-     for (int c = 0; c < 4; c++) { map[c] = h >> 2 * c & 3; o[c] = O[6 + 2 * c]; f[c] = O[7 + 2 * c]; if (tr >> c & 1) { if (map[c] < 3) { o[c] += O[2 * map[c]]; f[c] += O[2 * map[c] + 1]; } } else for (int k = 0; k < 3; k++) { float u = k == c ? .7f : .1f; o[c] += u * O[2 * k]; f[c] += u * O[2 * k + 1]; } }
+    float o[4], f[4], d[2 * TK + 8]; bool four = TK > 3 && rests[m]; int kn = four ? TK : 3; int map[4], h = hand[row], a = act[row], tr = mk[row] >> 4;      // tr: which acts were already tried in this life (all of them for a birth whose map is born sure)
+     for (int c = 0; c < 4; c++) { map[c] = h >> 2 * c & 3; o[c] = O[2 * TK + 2 * c]; f[c] = O[2 * TK + 1 + 2 * c]; if (tr >> c & 1) { if (map[c] < kn) { o[c] += O[2 * map[c]]; f[c] += O[2 * map[c] + 1]; } } else for (int k = 0; k < kn; k++) { float u = k == c ? .7f : .1f; o[c] += u * O[2 * k]; f[c] += u * O[2 * k + 1]; } }
     float w = (mk[row] & 1) / cnt[m], mean = .25f * (o[0] + o[1] + o[2] + o[3]), nn = 0, l[4]; for (int c = 0; c < 4; c++) { l[c] = o[c] - mean; nn += l[c] * l[c]; } float sc = FIRM > 0 ? 1.f / sqrtf(1.f + nn / (FIRM * FIRM)) : 1.f, mx = -1e30f, sm = 0, p[4]; for (int c = 0; c < 4; c++) mx = fmaxf(mx, l[c] * sc); for (int c = 0; c < 4; c++) { p[c] = expf(l[c] * sc - mx); sm += p[c]; } for (int c = 0; c < 4; c++) p[c] /= sm;
     float k = expf(l[a] * sc - mx - logf(sm) - lp0[row]), ad = adv[row], kc = fminf(fmaxf(k, 1 - clip), 1 + clip), g = (kc == k || k * ad < kc * ad) ? -w * ad * k : 0.f, G[4], lg = 0, dm = 0; for (int c = 0; c < 4; c++) { G[c] = g * ((c == a) - p[c]); lg += l[c] * G[c]; }
-    for (int c = 0; c < 4; c++) { G[c] = FIRM > 0 ? sc * G[c] - l[c] * sc * sc * sc / (FIRM * FIRM) * lg : G[c]; dm += .25f * G[c]; } for (int j = 0; j < 14; j++) d[j] = 0; for (int c = 0; c < 4; c++) d[6 + 2 * c] = G[c] - dm; d[7 + 2 * a] = 2 * w * (f[a] - 10 * R[row]);
-    for (int c = 0; c < 4; c++) if (tr >> c & 1) { if (map[c] < 3) { d[2 * map[c]] += d[6 + 2 * c]; d[2 * map[c] + 1] += d[7 + 2 * c]; } } else for (int k = 0; k < 3; k++) { float u = k == c ? .7f : .1f; d[2 * k] += u * d[6 + 2 * c]; d[2 * k + 1] += u * d[7 + 2 * c]; } for (int j = 0; j < 14; j++) { O[j] = d[j]; od[j] = d[j]; } dz[256] = w * (zu[256] - ret[row]);
+    for (int c = 0; c < 4; c++) { G[c] = FIRM > 0 ? sc * G[c] - l[c] * sc * sc * sc / (FIRM * FIRM) * lg : G[c]; dm += .25f * G[c]; } for (int j = 0; j < 2 * TK + 8; j++) d[j] = 0; for (int c = 0; c < 4; c++) d[2 * TK + 2 * c] = G[c] - dm; d[2 * TK + 1 + 2 * a] = 2 * w * (f[a] - 10 * R[row]);
+    for (int c = 0; c < 4; c++) if (tr >> c & 1) { if (map[c] < kn) { d[2 * map[c]] += d[2 * TK + 2 * c]; d[2 * map[c] + 1] += d[2 * TK + 1 + 2 * c]; } } else for (int k = 0; k < kn; k++) { float u = k == c ? .7f : .1f; d[2 * k] += u * d[2 * TK + 2 * c]; d[2 * k + 1] += u * d[2 * TK + 1 + 2 * c]; } for (int j = 0; j < 2 * TK + 8; j++) { O[j] = d[j]; od[j] = d[j]; } dz[256] = w * (zu[256] - ret[row]);
   }
   __syncthreads(); float sum = 0, dg = 0;
 #pragma unroll
-  for (int k = 0; k < 3; k++) { float v = w0[0] * O[2 * k] + w0[128] * O[2 * k + 1], q = (1 - tk[k] * tk[k]) * gn * v; dg += tk[k] * v; dk[k * 128 + i] = q; zk[k * 128 + i] = tk[k] * gn; sum += q; } dz[257 + i] = dg * (1 - tg * tg); dz[i] = sum; sum = 0;
+  for (int k = 0; k < TK; k++) { float v = w0[0] * O[2 * k] + w0[128] * O[2 * k + 1], q = k < 3 || rests[m] ? (1 - tk[k] * tk[k]) * gn * v : 0.f; dg += tk[k] * v; dk[k * 128 + i] = q; zk[k * 128 + i] = tk[k] * gn; sum += q; } dz[257 + i] = dg * (1 - tg * tg); dz[i] = sum; sum = 0;
 #pragma unroll
-  for (int c = 0; c < 8; c++) sum += a0[c * 128] * O[6 + c];
+  for (int c = 0; c < 8; c++) sum += a0[c * 128] * O[2 * TK + c];
   dz[128 + i] = sum * (1 - s * s); zu[128 + i] = s;
 }
 

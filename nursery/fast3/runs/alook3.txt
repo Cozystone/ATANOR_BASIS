@@ -1,0 +1,9 @@
+ups=500 every=100 lives=512 n=512 dice=31401 floorA=.724      # room A only: is foresight (what paid after I ate this) quicker when what had just happened is loud in the setting from birth?
+ap 3831 A gifts=1803 loudP=1 care=.06 lr=.001 cool=.75 fed=.5
+ap 3832 A gifts=1803 loudP=1 care=.06 lr=.001 cool=.75 fed=.5
+ap 3833 A gifts=1803 loudP=4 care=.06 lr=.001 cool=.75 fed=.5
+ap 3834 A gifts=1803 loudP=4 care=.06 lr=.001 cool=.75 fed=.5
+ap 3835 A gifts=1803 loudP=4 care=.06 lr=.001 cool=.75 fed=.5
+ap 3836 A gifts=1803 loudP=10 care=.06 lr=.001 cool=.75 fed=.5
+ap 3837 A gifts=1803 loudP=10 care=.06 lr=.001 cool=.75 fed=.5
+ap 3838 A gifts=1803 loudP=10 care=.06 lr=.001 cool=.75 fed=.5

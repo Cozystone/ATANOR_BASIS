@@ -1,0 +1,13 @@
+ups=600 every=100 lives=1024 n=512 dice=31201 floorA=.724      # all eight rooms: 267 second sheet | 1291 rest is an episode too | 1803 and what had just happened | 1801 the same without the afterimage
+wc 3741 ADGHKNPR gifts=267 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3742 ADGHKNPR gifts=267 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3743 ADGHKNPR gifts=267 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3744 ADGHKNPR gifts=1291 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3745 ADGHKNPR gifts=1291 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3746 ADGHKNPR gifts=1291 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3747 ADGHKNPR gifts=1803 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3748 ADGHKNPR gifts=1803 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3749 ADGHKNPR gifts=1803 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3750 ADGHKNPR gifts=1801 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3751 ADGHKNPR gifts=1801 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
+wc 3752 ADGHKNPR gifts=1801 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=2 care=.15 lr=.001 cool=.75 fed=.5
