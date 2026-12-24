@@ -2,6 +2,7 @@
 does any such sheet still know the good thing; how many of its answers for the room are left.   python recall_why.py WIRE R    env ORG, N and the organ's own"""
 import os, sys, time; wire, R = sys.argv[1], int(sys.argv[2]); BT, STAY, NEVER = 256, 16, 4; sys.argv = ['x', wire, 'life']; t0 = time.time()
 import torch; O = __import__(os.environ.get('ORG', 'organ37')); import laws as Lw, infant2 as I, day; from infant2 import DEV
+torch.manual_seed(1000 + int(wire))      # ties are broken by the same tosses every time (24 December, 22:55)
 if os.environ.get('KIND1'): day.KIND = [day.NEWK[int(os.environ['KIND1'])]] * 4
 order = torch.randperm(R + NEVER, generator=torch.Generator().manual_seed(3)).tolist(); st = dict(t=0, w=None); rows = {}; Mem = O.Pool if getattr(O, 'POOL', 0) else O.Memory; keys = list(O.SZ)
 class Long(day.Day):

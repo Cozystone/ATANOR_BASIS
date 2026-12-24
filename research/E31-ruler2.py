@@ -8,6 +8,7 @@ python we_ruler.py WIRE R   env ORG and the organ's own"""
 import os, sys, time; wire, R = sys.argv[1], int(sys.argv[2]); BT, STAY = 256, 16; sys.argv = ['x', wire, 'life']; t0 = time.time()
 E = lambda k, d: type(d)(os.environ.get(k, d)); OFF, JIT, WSEED, OSEED, NEVER, TURNS, KK = E('OFF', 0), E('JIT', 0), E('WSEED', 7), E('OSEED', 3), E('NEVER', 8), E('TURNS', 0), E('KK', 'new')
 import torch; O = __import__(os.environ.get('ORG', 'organ37')); import laws as Lw, infant2 as I, day; from infant2 import DEV
+torch.manual_seed(1000 + int(wire))      # ties are broken by the same tosses every time (24 December, 22:55)
 if KK == 'lived': day.KIND = day.OLDK
 if KK == 'hunger': day.KIND = [dict(when=Lw.HUNGER, att=Lw.LOOK), dict(when=Lw.HUNGER, att=Lw.PLACE)] * 2
 if KK == 'look': day.KIND = [dict(when=Lw.NONE, att=Lw.LOOK), dict(when=Lw.LAMP, att=Lw.LOOK), dict(when=Lw.SOUND, att=Lw.LOOK), dict(when=Lw.NONE, att=Lw.LOOK)]

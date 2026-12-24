@@ -3,6 +3,7 @@ Two readings of the first 8 beats: what it does (the scripted reader also likes 
 python recall.py WIRE R     env ORG KIND1 N and the organ's own"""
 import os, sys, time; wire, R = sys.argv[1], int(sys.argv[2]); BT, STAY, NEVER = 256, 16, 4; sys.argv = ['x', wire, 'life']; t0 = time.time()
 import torch; O = __import__(os.environ.get('ORG', 'organ28')); import laws as Lw, infant2 as I, day; from infant2 import DEV
+torch.manual_seed(1000 + int(wire))      # ties are broken by the same tosses every time (24 December, 22:55)
 if os.environ.get('KIND1'): day.KIND = [(day.NEWK + [dict(when=Lw.AFTER, att=Lw.LOOK), dict(when=Lw.AFTER, att=Lw.PLACE)])[int(os.environ['KIND1'])]] * 4
 order = torch.randperm(R + NEVER, generator=torch.Generator().manual_seed(3)).tolist(); st = dict(t=0, w=None, named=[])
 class Long(day.Day):

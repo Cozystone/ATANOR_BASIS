@@ -1,7 +1,7 @@
 """Reads the exam sheets in tmp/ex and prints the numbers of the fixed lines (20:06, 21:42, 22:25), nothing else."""
 import os, re, sys
 D = sys.argv[1] if len(sys.argv) > 1 else 'tmp/ex'; r = lambda n: open(f'{D}/{n}.txt').read() if os.path.exists(f'{D}/{n}.txt') and os.path.getsize(f'{D}/{n}.txt') > 500 else ''
-nums = lambda s: [float(x) for x in re.findall(r'(?<![\w.])\d\.\d\d(?!\d)', s)]
+nums = lambda s: [float(x) for x in re.findall(r'(?<![\w.])-?\d\.\d{2,4}(?!\d)', s)]
 def rooms(t):
     out = []
     for l in t.splitlines():

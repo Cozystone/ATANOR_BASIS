@@ -1,0 +1,185 @@
+# swap exam of 24 December 23:08, wirings 86-89: tmp/f5.sh. own = organ39, wake = organ35 WAKE=.4 REST=64 TR=16 SPAN=1,1024; NOV=1; holdout N=32, ruler2 N=48
+## hunger_own_86
+hunger WAKE=None REV=None wire 86 | names back 0.939 (never 0.674) | does 1-8 0.908 1-16 0.939 | new first 24 0.791 end 0.994 | names 9-16 0.986, does never 1-16 0.796 | 85 s
+## hunger_own_87
+hunger WAKE=None REV=None wire 87 | names back 0.959 (never 0.660) | does 1-8 0.929 1-16 0.948 | new first 24 0.786 end 0.998 | names 9-16 0.985, does never 1-16 0.793 | 81 s
+## hunger_own_88
+hunger WAKE=None REV=None wire 88 | names back 0.970 (never 0.694) | does 1-8 0.936 1-16 0.955 | new first 24 0.796 end 0.994 | names 9-16 0.988, does never 1-16 0.810 | 84 s
+## hunger_own_89
+hunger WAKE=None REV=None wire 89 | names back 0.904 (never 0.653) | does 1-8 0.893 1-16 0.921 | new first 24 0.768 end 0.999 | names 9-16 0.959, does never 1-16 0.776 | 74 s
+## hunger_wake_86
+hunger WAKE=.4 REV=None wire 86 | names back 0.806 (never 0.647) | does 1-8 0.738 1-16 0.815 | new first 24 0.776 end 0.993 | names 9-16 0.931, does never 1-16 0.775 | 88 s
+## hunger_wake_87
+hunger WAKE=.4 REV=None wire 87 | names back 0.823 (never 0.632) | does 1-8 0.734 1-16 0.814 | new first 24 0.786 end 0.996 | names 9-16 0.938, does never 1-16 0.762 | 75 s
+## hunger_wake_88
+hunger WAKE=.4 REV=None wire 88 | names back 0.900 (never 0.696) | does 1-8 0.823 1-16 0.876 | new first 24 0.774 end 0.996 | names 9-16 0.962, does never 1-16 0.800 | 76 s
+## hunger_wake_89
+hunger WAKE=.4 REV=None wire 89 | names back 0.800 (never 0.626) | does 1-8 0.719 1-16 0.804 | new first 24 0.768 end 0.991 | names 9-16 0.916, does never 1-16 0.746 | 73 s
+## lived_own_86
+lived WAKE=None REV=None wire 86 | names back 0.952 (never 0.636) | does 1-8 0.929 1-16 0.947 | new first 24 0.754 end 0.999 | names 9-16 0.985, does never 1-16 0.739 | 98 s
+## lived_own_87
+lived WAKE=None REV=None wire 87 | names back 0.955 (never 0.644) | does 1-8 0.909 1-16 0.933 | new first 24 0.788 end 0.999 | names 9-16 0.983, does never 1-16 0.758 | 74 s
+## lived_own_88
+lived WAKE=None REV=None wire 88 | names back 0.980 (never 0.650) | does 1-8 0.913 1-16 0.937 | new first 24 0.777 end 0.999 | names 9-16 0.988, does never 1-16 0.744 | 81 s
+## lived_own_89
+lived WAKE=None REV=None wire 89 | names back 0.892 (never 0.627) | does 1-8 0.890 1-16 0.922 | new first 24 0.788 end 0.998 | names 9-16 0.960, does never 1-16 0.729 | 161 s
+## lived_wake_86
+lived WAKE=.4 REV=None wire 86 | names back 0.843 (never 0.635) | does 1-8 0.754 1-16 0.824 | new first 24 0.776 end 0.980 | names 9-16 0.949, does never 1-16 0.759 | 164 s
+## lived_wake_87
+lived WAKE=.4 REV=None wire 87 | names back 0.799 (never 0.658) | does 1-8 0.691 1-16 0.793 | new first 24 0.785 end 0.993 | names 9-16 0.944, does never 1-16 0.766 | 149 s
+## lived_wake_88
+lived WAKE=.4 REV=None wire 88 | names back 0.946 (never 0.669) | does 1-8 0.770 1-16 0.845 | new first 24 0.783 end 0.993 | names 9-16 0.981, does never 1-16 0.764 | 83 s
+## lived_wake_89
+lived WAKE=.4 REV=None wire 89 | names back 0.763 (never 0.645) | does 1-8 0.700 1-16 0.789 | new first 24 0.777 end 0.990 | names 9-16 0.924, does never 1-16 0.738 | 142 s
+## moved_own_86
+moved WAKE=None REV=None wire 86 | names back 0.296 (never 0.602) | does 1-8 0.379 1-16 0.529 | new first 24 0.699 end 0.994 | names 9-16 0.631, does never 1-16 0.684 | 91 s
+## moved_own_87
+moved WAKE=None REV=None wire 87 | names back 0.288 (never 0.572) | does 1-8 0.393 1-16 0.534 | new first 24 0.708 end 0.991 | names 9-16 0.592, does never 1-16 0.674 | 100 s
+## moved_own_88
+moved WAKE=None REV=None wire 88 | names back 0.269 (never 0.625) | does 1-8 0.411 1-16 0.555 | new first 24 0.734 end 0.999 | names 9-16 0.602, does never 1-16 0.690 | 87 s
+## moved_own_89
+moved WAKE=None REV=None wire 89 | names back 0.345 (never 0.595) | does 1-8 0.410 1-16 0.544 | new first 24 0.718 end 0.973 | names 9-16 0.636, does never 1-16 0.704 | 104 s
+## moved_wake_86
+moved WAKE=.4 REV=None wire 86 | names back 0.409 (never 0.578) | does 1-8 0.509 1-16 0.633 | new first 24 0.710 end 0.959 | names 9-16 0.705, does never 1-16 0.685 | 103 s
+## moved_wake_87
+moved WAKE=.4 REV=None wire 87 | names back 0.373 (never 0.562) | does 1-8 0.505 1-16 0.622 | new first 24 0.714 end 0.971 | names 9-16 0.650, does never 1-16 0.673 | 110 s
+## moved_wake_88
+moved WAKE=.4 REV=None wire 88 | names back 0.307 (never 0.607) | does 1-8 0.502 1-16 0.629 | new first 24 0.728 end 0.987 | names 9-16 0.627, does never 1-16 0.697 | 100 s
+## moved_wake_89
+moved WAKE=.4 REV=None wire 89 | names back 0.415 (never 0.578) | does 1-8 0.512 1-16 0.623 | new first 24 0.718 end 0.959 | names 9-16 0.664, does never 1-16 0.692 | 102 s
+## noise_own_86
+NOISE=.1 NOV=1 ORG=organ39 wire 86 R 8 N 48 | 189 s
+  OLD   names beat 1 0.794 | 2-8 0.862 | 1-8 0.853 | by feeling: beat 1 0.437, 1-8 0.591 | does 1-8 0.742 1-16 0.788 | fired beat 1 0.00, a beat in 2-16 0.000 | words brought back at beat 1 0, a beat in 2-16 0.0
+  NEVER names beat 1 0.328 | 2-8 0.603 | 1-8 0.569 | by feeling: beat 1 0.346, 1-8 0.531 | does 1-8 0.540 1-16 0.650 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.33 0.43 0.54 0.61 0.63 0.66 0.68 0.68
+  names again: with a noise floor of .05 OLD beat 1 0.773 1-8 0.848 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.000, NEVER 1-8 0.007
+  LIVE  a new room: names beat 1 0.348 1-8 0.532 | does first 24 0.667 | last 64 0.971 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00
+  state 1 holds in 0.373 of beats (after beat 24 of a room) | store below .5 in 0.008, store at .9 or more in 0.942
+## noise_own_87
+NOISE=.1 NOV=1 ORG=organ39 wire 87 R 8 N 48 | 182 s
+  OLD   names beat 1 0.763 | 2-8 0.874 | 1-8 0.860 | by feeling: beat 1 0.419, 1-8 0.581 | does 1-8 0.740 1-16 0.788 | fired beat 1 0.00, a beat in 2-16 0.000 | words brought back at beat 1 0, a beat in 2-16 0.0
+  NEVER names beat 1 0.292 | 2-8 0.619 | 1-8 0.578 | by feeling: beat 1 0.312, 1-8 0.550 | does 1-8 0.564 1-16 0.663 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.29 0.44 0.55 0.61 0.66 0.66 0.71 0.70
+  names again: with a noise floor of .05 OLD beat 1 0.745 1-8 0.856 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.000, NEVER 1-8 0.001
+  LIVE  a new room: names beat 1 0.339 1-8 0.517 | does first 24 0.677 | last 64 0.966 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00
+  state 1 holds in 0.373 of beats (after beat 24 of a room) | store below .5 in 0.003, store at .9 or more in 0.932
+## noise_own_88
+NOISE=.1 NOV=1 ORG=organ39 wire 88 R 8 N 48 | 181 s
+  OLD   names beat 1 0.818 | 2-8 0.884 | 1-8 0.875 | by feeling: beat 1 0.469, 1-8 0.604 | does 1-8 0.761 1-16 0.798 | fired beat 1 0.00, a beat in 2-16 0.000 | words brought back at beat 1 0, a beat in 2-16 0.0
+  NEVER names beat 1 0.346 | 2-8 0.611 | 1-8 0.578 | by feeling: beat 1 0.336, 1-8 0.544 | does 1-8 0.561 1-16 0.671 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.35 0.46 0.54 0.60 0.62 0.67 0.68 0.70
+  names again: with a noise floor of .05 OLD beat 1 0.807 1-8 0.869 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.000, NEVER 1-8 0.003
+  LIVE  a new room: names beat 1 0.363 1-8 0.535 | does first 24 0.683 | last 64 0.972 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00
+  state 1 holds in 0.373 of beats (after beat 24 of a room) | store below .5 in 0.005, store at .9 or more in 0.947
+## noise_own_89
+NOISE=.1 NOV=1 ORG=organ39 wire 89 R 8 N 48 | 150 s
+  OLD   names beat 1 0.719 | 2-8 0.826 | 1-8 0.813 | by feeling: beat 1 0.453, 1-8 0.586 | does 1-8 0.726 1-16 0.777 | fired beat 1 0.00, a beat in 2-16 0.000 | words brought back at beat 1 0, a beat in 2-16 0.0
+  NEVER names beat 1 0.297 | 2-8 0.612 | 1-8 0.572 | by feeling: beat 1 0.357, 1-8 0.556 | does 1-8 0.556 1-16 0.661 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.30 0.46 0.54 0.61 0.58 0.70 0.68 0.71
+  names again: with a noise floor of .05 OLD beat 1 0.747 1-8 0.813 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.000, NEVER 1-8 0.000
+  LIVE  a new room: names beat 1 0.387 1-8 0.527 | does first 24 0.669 | last 64 0.946 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00
+  state 1 holds in 0.373 of beats (after beat 24 of a room) | store below .5 in 0.012, store at .9 or more in 0.905
+## noise_wake_86
+NOISE=.1 NOV=1 ORG=organ35 REST=64 SPAN=1,1024 TR=16 WAKE=.4 wire 86 R 8 N 48 | 183 s
+  OLD   names beat 1 0.630 | 2-8 0.756 | 1-8 0.740 | by feeling: beat 1 0.443, 1-8 0.607 | does 1-8 0.655 1-16 0.727 | fired beat 1 0.18, a beat in 2-16 0.003 | words brought back at beat 1 0, a beat in 2-16 0.0 | slept share beat 1 0.29
+  NEVER names beat 1 0.344 | 2-8 0.618 | 1-8 0.584 | by feeling: beat 1 0.370, 1-8 0.553 | does 1-8 0.563 1-16 0.662 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.34 0.51 0.57 0.63 0.61 0.66 0.67 0.68 | slept share beat 1 0.03
+  names again: with a noise floor of .05 OLD beat 1 0.602 1-8 0.737 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.007, NEVER 1-8 0.022
+  LIVE  a new room: names beat 1 0.339 1-8 0.546 | does first 24 0.680 | last 64 0.936 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00 | slept share beat 1 0.19
+  state 1 holds in 0.373 of beats (after beat 24 of a room) | store below .5 in 0.004, store at .9 or more in 0.912
+## noise_wake_87
+NOISE=.1 NOV=1 ORG=organ35 REST=64 SPAN=1,1024 TR=16 WAKE=.4 wire 87 R 8 N 48 | 194 s
+  OLD   names beat 1 0.643 | 2-8 0.767 | 1-8 0.752 | by feeling: beat 1 0.461, 1-8 0.618 | does 1-8 0.669 1-16 0.738 | fired beat 1 0.08, a beat in 2-16 0.001 | words brought back at beat 1 0, a beat in 2-16 0.0 | slept share beat 1 0.24
+  NEVER names beat 1 0.307 | 2-8 0.613 | 1-8 0.575 | by feeling: beat 1 0.313, 1-8 0.546 | does 1-8 0.567 1-16 0.665 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.31 0.46 0.57 0.61 0.62 0.66 0.68 0.70 | slept share beat 1 0.03
+  names again: with a noise floor of .05 OLD beat 1 0.638 1-8 0.748 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.006, NEVER 1-8 0.017
+  LIVE  a new room: names beat 1 0.348 1-8 0.548 | does first 24 0.684 | last 64 0.934 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00 | slept share beat 1 0.11
+  state 1 holds in 0.373 of beats (after beat 24 of a room) | store below .5 in 0.006, store at .9 or more in 0.899
+## noise_wake_88
+NOISE=.1 NOV=1 ORG=organ35 REST=64 SPAN=1,1024 TR=16 WAKE=.4 wire 88 R 8 N 48 | 155 s
+  OLD   names beat 1 0.693 | 2-8 0.802 | 1-8 0.789 | by feeling: beat 1 0.451, 1-8 0.616 | does 1-8 0.695 1-16 0.765 | fired beat 1 0.20, a beat in 2-16 0.002 | words brought back at beat 1 0, a beat in 2-16 0.0 | slept share beat 1 0.30
+  NEVER names beat 1 0.307 | 2-8 0.619 | 1-8 0.580 | by feeling: beat 1 0.333, 1-8 0.561 | does 1-8 0.581 1-16 0.671 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.31 0.48 0.54 0.59 0.65 0.65 0.71 0.71 | slept share beat 1 0.02
+  names again: with a noise floor of .05 OLD beat 1 0.693 1-8 0.786 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.004, NEVER 1-8 0.014
+  LIVE  a new room: names beat 1 0.348 1-8 0.535 | does first 24 0.682 | last 64 0.959 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00 | slept share beat 1 0.06
+  state 1 holds in 0.373 of beats (after beat 24 of a room) | store below .5 in 0.003, store at .9 or more in 0.936
+## noise_wake_89
+NOISE=.1 NOV=1 ORG=organ35 REST=64 SPAN=1,1024 TR=16 WAKE=.4 wire 89 R 8 N 48 | 129 s
+  OLD   names beat 1 0.635 | 2-8 0.756 | 1-8 0.741 | by feeling: beat 1 0.453, 1-8 0.595 | does 1-8 0.656 1-16 0.732 | fired beat 1 0.08, a beat in 2-16 0.001 | words brought back at beat 1 0, a beat in 2-16 0.0 | slept share beat 1 0.24
+  NEVER names beat 1 0.339 | 2-8 0.603 | 1-8 0.570 | by feeling: beat 1 0.380, 1-8 0.556 | does 1-8 0.563 1-16 0.660 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.34 0.46 0.57 0.62 0.59 0.64 0.67 0.68 | slept share beat 1 0.04
+  names again: with a noise floor of .05 OLD beat 1 0.635 1-8 0.740 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.007, NEVER 1-8 0.015
+  LIVE  a new room: names beat 1 0.333 1-8 0.535 | does first 24 0.674 | last 64 0.927 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00 | slept share beat 1 0.19
+  state 1 holds in 0.373 of beats (after beat 24 of a room) | store below .5 in 0.019, store at .9 or more in 0.882
+## rhythm_own_86
+rhythm WAKE=None REV=None wire 86 | names back 0.970 (never 0.562) | does 1-8 0.966 1-16 0.966 | new first 24 0.703 end 0.997 | visits 2-4 0.939, 5-8 0.993 | 70 s
+## rhythm_own_87
+rhythm WAKE=None REV=None wire 87 | names back 0.956 (never 0.570) | does 1-8 0.957 1-16 0.957 | new first 24 0.717 end 0.994 | visits 2-4 0.919, 5-8 0.985 | 80 s
+## rhythm_own_88
+rhythm WAKE=None REV=None wire 88 | names back 0.978 (never 0.574) | does 1-8 0.972 1-16 0.972 | new first 24 0.741 end 0.997 | visits 2-4 0.952, 5-8 0.997 | 78 s
+## rhythm_own_89
+rhythm WAKE=None REV=None wire 89 | names back 0.905 (never 0.569) | does 1-8 0.928 1-16 0.928 | new first 24 0.689 end 0.985 | visits 2-4 0.842, 5-8 0.952 | 80 s
+## rhythm_wake_86
+rhythm WAKE=.4 REV=None wire 86 | names back 0.943 (never 0.557) | does 1-8 0.911 1-16 0.911 | new first 24 0.702 end 0.970 | visits 2-4 0.908, 5-8 0.970 | 86 s
+## rhythm_wake_87
+rhythm WAKE=.4 REV=None wire 87 | names back 0.929 (never 0.549) | does 1-8 0.881 1-16 0.881 | new first 24 0.697 end 0.964 | visits 2-4 0.870, 5-8 0.973 | 79 s
+## rhythm_wake_88
+rhythm WAKE=.4 REV=None wire 88 | names back 0.980 (never 0.552) | does 1-8 0.965 1-16 0.965 | new first 24 0.731 end 0.992 | visits 2-4 0.960, 5-8 0.995 | 72 s
+## rhythm_wake_89
+rhythm WAKE=.4 REV=None wire 89 | names back 0.895 (never 0.551) | does 1-8 0.877 1-16 0.877 | new first 24 0.689 end 0.962 | visits 2-4 0.832, 5-8 0.942 | 92 s
+## turn_own_86
+KK=look NEVER=8 NOV=1 OFF=128 ORG=organ39 TURNS=2 wire 86 R 6 N 48 | 199 s
+  OLD   names beat 1 0.597 | 2-8 0.721 | 1-8 0.706 | by feeling: beat 1 0.583, 1-8 0.674 | does 1-8 0.701 1-16 0.697 | fired beat 1 0.00, a beat in 2-16 0.000 | words brought back at beat 1 0, a beat in 2-16 0.0
+  NEVER names beat 1 0.297 | 2-8 0.732 | 1-8 0.678 | by feeling: beat 1 0.326, 1-8 0.655 | does 1-8 0.660 1-16 0.706 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.30 0.53 0.70 0.78 0.78 0.77 0.79 0.78
+  names again: with a noise floor of .05 OLD beat 1 0.587 1-8 0.703 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.001, NEVER 1-8 0.011
+  LIVE  a new room: names beat 1 0.333 1-8 0.686 | does first 24 0.717 | last 64 0.731 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00
+  NIGHTS INSIDE A ROOM (6): names 16 before 0.711 | beat 1 after 0.642 | 2-8 0.672 | 9-24 0.707 || does 16 before 0.730 | beat 1 0.611 | 2-8 0.652 | 9-24 0.699 | fired beat 1 0.00 | words brought back beat 1 0, a beat in 2-24 0.0
+  state 1 holds in 0.250 of beats (after beat 24 of a room) | store below .5 in 0.166, store at .9 or more in 0.527
+## turn_own_87
+KK=look NEVER=8 NOV=1 OFF=128 ORG=organ39 TURNS=2 wire 87 R 6 N 48 | 205 s
+  OLD   names beat 1 0.576 | 2-8 0.706 | 1-8 0.690 | by feeling: beat 1 0.590, 1-8 0.667 | does 1-8 0.691 1-16 0.689 | fired beat 1 0.00, a beat in 2-16 0.000 | words brought back at beat 1 0, a beat in 2-16 0.0
+  NEVER names beat 1 0.307 | 2-8 0.739 | 1-8 0.685 | by feeling: beat 1 0.367, 1-8 0.641 | does 1-8 0.652 1-16 0.699 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.31 0.56 0.72 0.77 0.79 0.78 0.79 0.77
+  names again: with a noise floor of .05 OLD beat 1 0.576 1-8 0.688 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.003, NEVER 1-8 0.017
+  LIVE  a new room: names beat 1 0.358 1-8 0.699 | does first 24 0.717 | last 64 0.718 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00
+  NIGHTS INSIDE A ROOM (6): names 16 before 0.702 | beat 1 after 0.660 | 2-8 0.660 | 9-24 0.704 || does 16 before 0.715 | beat 1 0.625 | 2-8 0.636 | 9-24 0.684 | fired beat 1 0.00 | words brought back beat 1 0, a beat in 2-24 0.0
+  state 1 holds in 0.250 of beats (after beat 24 of a room) | store below .5 in 0.160, store at .9 or more in 0.520
+## turn_own_88
+KK=look NEVER=8 NOV=1 OFF=128 ORG=organ39 TURNS=2 wire 88 R 6 N 48 | 150 s
+  OLD   names beat 1 0.660 | 2-8 0.721 | 1-8 0.714 | by feeling: beat 1 0.646, 1-8 0.701 | does 1-8 0.732 1-16 0.723 | fired beat 1 0.00, a beat in 2-16 0.000 | words brought back at beat 1 0, a beat in 2-16 0.0
+  NEVER names beat 1 0.307 | 2-8 0.749 | 1-8 0.693 | by feeling: beat 1 0.331, 1-8 0.666 | does 1-8 0.678 1-16 0.715 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.31 0.55 0.74 0.80 0.79 0.78 0.80 0.78
+  names again: with a noise floor of .05 OLD beat 1 0.649 1-8 0.712 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.004, NEVER 1-8 0.017
+  LIVE  a new room: names beat 1 0.375 1-8 0.709 | does first 24 0.753 | last 64 0.749 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00
+  NIGHTS INSIDE A ROOM (6): names 16 before 0.707 | beat 1 after 0.701 | 2-8 0.678 | 9-24 0.715 || does 16 before 0.729 | beat 1 0.677 | 2-8 0.675 | 9-24 0.722 | fired beat 1 0.00 | words brought back beat 1 0, a beat in 2-24 0.0
+  state 1 holds in 0.250 of beats (after beat 24 of a room) | store below .5 in 0.139, store at .9 or more in 0.559
+## turn_own_89
+KK=look NEVER=8 NOV=1 OFF=128 ORG=organ39 TURNS=2 wire 89 R 6 N 48 | 268 s
+  OLD   names beat 1 0.594 | 2-8 0.692 | 1-8 0.680 | by feeling: beat 1 0.562, 1-8 0.648 | does 1-8 0.691 1-16 0.690 | fired beat 1 0.00, a beat in 2-16 0.000 | words brought back at beat 1 0, a beat in 2-16 0.0
+  NEVER names beat 1 0.284 | 2-8 0.744 | 1-8 0.687 | by feeling: beat 1 0.286, 1-8 0.658 | does 1-8 0.667 1-16 0.711 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.28 0.55 0.75 0.79 0.81 0.77 0.77 0.77
+  names again: with a noise floor of .05 OLD beat 1 0.587 1-8 0.681 | right only by elimination (nothing good is said of it) OLD beat 1 0.003 1-8 0.006, NEVER 1-8 0.014
+  LIVE  a new room: names beat 1 0.371 1-8 0.700 | does first 24 0.734 | last 64 0.727 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00
+  NIGHTS INSIDE A ROOM (6): names 16 before 0.699 | beat 1 after 0.688 | 2-8 0.663 | 9-24 0.698 || does 16 before 0.710 | beat 1 0.653 | 2-8 0.662 | 9-24 0.691 | fired beat 1 0.00 | words brought back beat 1 0, a beat in 2-24 0.0
+  state 1 holds in 0.250 of beats (after beat 24 of a room) | store below .5 in 0.163, store at .9 or more in 0.519
+## turn_wake_86
+KK=look NEVER=8 NOV=1 OFF=128 ORG=organ35 REST=64 SPAN=1,1024 TR=16 TURNS=2 WAKE=.4 wire 86 R 6 N 48 | 232 s
+  OLD   names beat 1 0.597 | 2-8 0.759 | 1-8 0.739 | by feeling: beat 1 0.490, 1-8 0.658 | does 1-8 0.722 1-16 0.737 | fired beat 1 0.90, a beat in 2-16 0.026 | words brought back at beat 1 0, a beat in 2-16 0.0 | slept share beat 1 0.51
+  NEVER names beat 1 0.297 | 2-8 0.767 | 1-8 0.708 | by feeling: beat 1 0.299, 1-8 0.670 | does 1-8 0.704 1-16 0.746 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.30 0.58 0.79 0.80 0.81 0.80 0.80 0.80 | slept share beat 1 0.05
+  names again: with a noise floor of .05 OLD beat 1 0.587 1-8 0.726 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.004, NEVER 1-8 0.025
+  LIVE  a new room: names beat 1 0.383 1-8 0.722 | does first 24 0.748 | last 64 0.814 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00 | slept share beat 1 0.01
+  NIGHTS INSIDE A ROOM (6): names 16 before 0.794 | beat 1 after 0.722 | 2-8 0.705 | 9-24 0.743 || does 16 before 0.788 | beat 1 0.691 | 2-8 0.704 | 9-24 0.737 | fired beat 1 1.00 | words brought back beat 1 0, a beat in 2-24 0.0
+  state 1 holds in 0.250 of beats (after beat 24 of a room) | store below .5 in 0.058, store at .9 or more in 0.656
+## turn_wake_87
+KK=look NEVER=8 NOV=1 OFF=128 ORG=organ35 REST=64 SPAN=1,1024 TR=16 TURNS=2 WAKE=.4 wire 87 R 6 N 48 | 233 s
+  OLD   names beat 1 0.528 | 2-8 0.737 | 1-8 0.711 | by feeling: beat 1 0.503, 1-8 0.638 | does 1-8 0.700 1-16 0.719 | fired beat 1 0.76, a beat in 2-16 0.031 | words brought back at beat 1 0, a beat in 2-16 0.0 | slept share beat 1 0.48
+  NEVER names beat 1 0.292 | 2-8 0.762 | 1-8 0.703 | by feeling: beat 1 0.281, 1-8 0.662 | does 1-8 0.690 1-16 0.730 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.29 0.54 0.77 0.83 0.82 0.79 0.80 0.79 | slept share beat 1 0.04
+  names again: with a noise floor of .05 OLD beat 1 0.524 1-8 0.710 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.005, NEVER 1-8 0.031
+  LIVE  a new room: names beat 1 0.367 1-8 0.719 | does first 24 0.748 | last 64 0.784 | fired beat 1 0.00, a beat in 2-128 0.0002 | words brought back at beat 1 0, a beat in 2-128 0.00 | slept share beat 1 0.02
+  NIGHTS INSIDE A ROOM (6): names 16 before 0.790 | beat 1 after 0.667 | 2-8 0.664 | 9-24 0.705 || does 16 before 0.778 | beat 1 0.646 | 2-8 0.649 | 9-24 0.700 | fired beat 1 0.99 | words brought back beat 1 0, a beat in 2-24 0.0
+  state 1 holds in 0.250 of beats (after beat 24 of a room) | store below .5 in 0.090, store at .9 or more in 0.602
+## turn_wake_88
+KK=look NEVER=8 NOV=1 OFF=128 ORG=organ35 REST=64 SPAN=1,1024 TR=16 TURNS=2 WAKE=.4 wire 88 R 6 N 48 | 204 s
+  OLD   names beat 1 0.653 | 2-8 0.775 | 1-8 0.760 | by feeling: beat 1 0.573, 1-8 0.706 | does 1-8 0.767 1-16 0.770 | fired beat 1 0.95, a beat in 2-16 0.031 | words brought back at beat 1 0, a beat in 2-16 0.0 | slept share beat 1 0.55
+  NEVER names beat 1 0.331 | 2-8 0.774 | 1-8 0.718 | by feeling: beat 1 0.344, 1-8 0.700 | does 1-8 0.718 1-16 0.755 | fired beat 1 0.00, a beat in 2-16 0.000 | curve 0.33 0.58 0.80 0.80 0.82 0.81 0.83 0.79 | slept share beat 1 0.04
+  names again: with a noise floor of .05 OLD beat 1 0.635 1-8 0.757 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.003, NEVER 1-8 0.021
+  LIVE  a new room: names beat 1 0.371 1-8 0.729 | does first 24 0.766 | last 64 0.820 | fired beat 1 0.00, a beat in 2-128 0.0000 | words brought back at beat 1 0, a beat in 2-128 0.00 | slept share beat 1 0.01
+  NIGHTS INSIDE A ROOM (6): names 16 before 0.792 | beat 1 after 0.691 | 2-8 0.696 | 9-24 0.749 || does 16 before 0.797 | beat 1 0.688 | 2-8 0.714 | 9-24 0.758 | fired beat 1 1.00 | words brought back beat 1 0, a beat in 2-24 0.0
+  state 1 holds in 0.250 of beats (after beat 24 of a room) | store below .5 in 0.063, store at .9 or more in 0.664
+## turn_wake_89
+KK=look NEVER=8 NOV=1 OFF=128 ORG=organ35 REST=64 SPAN=1,1024 TR=16 TURNS=2 WAKE=.4 wire 89 R 6 N 48 | 215 s
+  OLD   names beat 1 0.580 | 2-8 0.734 | 1-8 0.714 | by feeling: beat 1 0.524, 1-8 0.660 | does 1-8 0.706 1-16 0.730 | fired beat 1 0.85, a beat in 2-16 0.038 | words brought back at beat 1 0, a beat in 2-16 0.0 | slept share beat 1 0.51
+  NEVER names beat 1 0.326 | 2-8 0.769 | 1-8 0.714 | by feeling: beat 1 0.315, 1-8 0.673 | does 1-8 0.710 1-16 0.746 | fired beat 1 0.01, a beat in 2-16 0.000 | curve 0.33 0.57 0.80 0.80 0.80 0.81 0.79 0.80 | slept share beat 1 0.06
+  names again: with a noise floor of .05 OLD beat 1 0.559 1-8 0.701 | right only by elimination (nothing good is said of it) OLD beat 1 0.000 1-8 0.007, NEVER 1-8 0.018
+  LIVE  a new room: names beat 1 0.367 1-8 0.715 | does first 24 0.751 | last 64 0.788 | fired beat 1 0.00, a beat in 2-128 0.0018 | words brought back at beat 1 0, a beat in 2-128 0.00 | slept share beat 1 0.03
+  NIGHTS INSIDE A ROOM (6): names 16 before 0.755 | beat 1 after 0.674 | 2-8 0.677 | 9-24 0.724 || does 16 before 0.752 | beat 1 0.639 | 2-8 0.674 | 9-24 0.721 | fired beat 1 1.00 | words brought back beat 1 0, a beat in 2-24 0.0
+  state 1 holds in 0.250 of beats (after beat 24 of a room) | store below .5 in 0.101, store at .9 or more in 0.604

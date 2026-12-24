@@ -11,6 +11,7 @@ Otherwise it is thrown out. After this no further rule is added to the organ bef
 python holdout.py WIRE TYPE     env ORG and the organ's own"""
 import os, sys, time; wire, TYPE = sys.argv[1], sys.argv[2]; sys.argv = ['x', wire, 'life']; t0 = time.time()
 import torch; O = __import__(os.environ.get('ORG', 'organ37')); import laws as Lw, infant2 as I, day; from infant2 import DEV
+torch.manual_seed(1000 + int(wire))      # ties are broken by the same tosses every time (24 December, 22:55)
 BT, STAY, NEVER, R = 256, 16, 4, 10; gen = torch.Generator().manual_seed(3); st = dict(w=None, named=[])
 if TYPE == 'lived': day.KIND = day.OLDK
 if TYPE == 'hunger': day.KIND = [dict(when=Lw.HUNGER, att=Lw.LOOK), dict(when=Lw.HUNGER, att=Lw.PLACE)] * 2

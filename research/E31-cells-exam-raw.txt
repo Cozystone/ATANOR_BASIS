@@ -1,0 +1,526 @@
+# exam of cells 301-304, 24 December 22:33-23:11: E31-exam.sh
+## a_longb
+cells 301,302,303,304 at end | SOUND five rooms: beats 24-64 0.79 0.79 0.66 0.80 | hushed 0.61 0.63 0.58 0.65 | LAST QUARTER OF 256 0.84 0.80 0.77 0.83
+   OLD   beats 24-64 0.77 0.78 0.77 0.83 | last quarter of 256 0.77 0.77 0.80 0.83
+   LAMP  beats 24-64 0.85 0.85 0.80 0.83 | last quarter of 256 0.90 0.89 0.88 0.90
+   NEW   beats 24-64 0.61 0.66 0.64 0.63 | last quarter of 256 0.72 0.69 0.73 0.73
+   place_once_X     beats 24-64 0.95 0.95 0.95 0.95 | last quarter 1.00 0.99 0.99 1.00
+   lamp_look_often  beats 24-64 0.57 0.62 0.64 0.75 | last quarter 0.48 0.52 0.66 0.71
+   sound_look       last quarter 1.00 0.97 0.90 0.95
+   sound_place      last quarter 1.00 1.00 0.96 1.00
+   sound_measure    last quarter 0.76 0.72 0.72 0.78
+   sound_look_X     last quarter 0.60 0.51 0.51 0.63
+   sound_place_X    last quarter 0.85 0.83 0.78 0.81
+   CROSSED HANDS (6 rooms) beats 24-64 0.76 0.74 0.71 0.76 | last quarter of 256 0.78 0.75 0.74 0.78
+   A BODY NEVER HAD, hands crossed only while the lamp is on (7 rooms) beats 24-64 0.70 0.68 0.65 0.58 | last quarter of 256 0.79 0.70 0.72 0.61
+   SOUND HUSHED, the same 256 beats: beats 24-64 0.61 0.63 0.57 0.65 | last quarter 0.63 0.61 0.60 0.65
+## a_longb_mute
+MEMORY ALONE SILENT (what is recalled never reaches the wishes; the core lives on)
+cells 301,302,303,304 at end | SOUND five rooms: beats 24-64 0.44 0.47 0.43 0.53 | hushed 0.44 0.47 0.44 0.53 | LAST QUARTER OF 256 0.48 0.46 0.44 0.56
+   OLD   beats 24-64 0.51 0.52 0.49 0.53 | last quarter of 256 0.53 0.51 0.49 0.54
+   LAMP  beats 24-64 0.48 0.51 0.48 0.58 | last quarter of 256 0.51 0.50 0.48 0.62
+   NEW   beats 24-64 0.47 0.50 0.46 0.46 | last quarter of 256 0.48 0.49 0.46 0.47
+   place_once_X     beats 24-64 0.83 0.91 0.81 0.92 | last quarter 0.88 0.91 0.85 0.99
+   lamp_look_often  beats 24-64 0.36 0.34 0.33 0.33 | last quarter 0.39 0.34 0.34 0.33
+   sound_look       last quarter 0.37 0.34 0.33 0.34
+   sound_place      last quarter 0.49 0.54 0.47 0.76
+   sound_measure    last quarter 0.64 0.57 0.62 0.65
+   sound_look_X     last quarter 0.33 0.27 0.27 0.32
+   sound_place_X    last quarter 0.57 0.56 0.49 0.73
+   CROSSED HANDS (6 rooms) beats 24-64 0.56 0.58 0.53 0.61 | last quarter of 256 0.56 0.54 0.51 0.64
+   A BODY NEVER HAD, hands crossed only while the lamp is on (7 rooms) beats 24-64 0.46 0.49 0.48 0.50 | last quarter of 256 0.51 0.49 0.49 0.52
+   SOUND HUSHED, the same 256 beats: beats 24-64 0.44 0.47 0.44 0.53 | last quarter 0.48 0.45 0.44 0.56
+## a_longb_norule
+cells 301,302,303,304 at end | SOUND five rooms: beats 24-64 0.79 0.79 0.66 0.80 | hushed 0.61 0.63 0.58 0.65 | LAST QUARTER OF 256 0.84 0.80 0.78 0.83
+   OLD   beats 24-64 0.77 0.78 0.77 0.83 | last quarter of 256 0.78 0.77 0.82 0.83
+   LAMP  beats 24-64 0.85 0.85 0.80 0.83 | last quarter of 256 0.90 0.89 0.88 0.90
+   NEW   beats 24-64 0.61 0.66 0.64 0.63 | last quarter of 256 0.73 0.69 0.74 0.73
+   place_once_X     beats 24-64 0.95 0.95 0.95 0.95 | last quarter 1.00 0.99 0.99 1.00
+   lamp_look_often  beats 24-64 0.57 0.62 0.64 0.75 | last quarter 0.50 0.52 0.73 0.72
+   sound_look       last quarter 1.00 0.97 0.91 0.95
+   sound_place      last quarter 1.00 1.00 0.96 1.00
+   sound_measure    last quarter 0.76 0.72 0.72 0.78
+   sound_look_X     last quarter 0.60 0.51 0.52 0.63
+   sound_place_X    last quarter 0.85 0.83 0.78 0.81
+   CROSSED HANDS (6 rooms) beats 24-64 0.76 0.74 0.71 0.76 | last quarter of 256 0.78 0.75 0.74 0.78
+   A BODY NEVER HAD, hands crossed only while the lamp is on (7 rooms) beats 24-64 0.70 0.68 0.65 0.58 | last quarter of 256 0.79 0.70 0.73 0.61
+   SOUND HUSHED, the same 256 beats: beats 24-64 0.61 0.63 0.57 0.65 | last quarter 0.63 0.61 0.61 0.65
+## b_home4
+cells at end, births 301,302,303,304 | kinds it never lived | 4 rooms of 256 beats in one uncut life (1088 beats)
+   room 1: beats 1-8 0.58 0.61 0.51 0.63 | 9-24 0.79 0.82 0.63 0.78 | last quarter 0.99 0.97 0.93 0.96
+   room 2: beats 1-8 0.42 0.49 0.47 0.52 | 9-24 0.71 0.72 0.69 0.75 | last quarter 0.97 0.92 0.92 0.94
+   room 3: beats 1-8 0.50 0.49 0.50 0.51 | 9-24 0.76 0.74 0.70 0.72 | last quarter 0.95 0.91 0.93 0.93
+   room 4: beats 1-8 0.53 0.53 0.49 0.57 | 9-24 0.77 0.74 0.72 0.77 | last quarter 0.96 0.92 0.94 0.93
+   HOME AGAIN: beats 1-8 0.95 0.88 0.84 0.91 | 9-24 0.98 0.93 0.91 0.92
+   a room never seen, right after: beats 1-8 0.63 0.64 0.64 0.63 | 9-24 0.86 0.85 0.83 0.85
+## b_home4_mute
+MEMORY ALONE SILENT (what is recalled never reaches the wishes; the core lives on)
+cells at end, births 301,302,303,304 | kinds it never lived | 4 rooms of 256 beats in one uncut life (1088 beats)
+   room 1: beats 1-8 0.41 0.39 0.33 0.47 | 9-24 0.32 0.36 0.37 0.43 | last quarter 0.41 0.44 0.38 0.53
+   room 2: beats 1-8 0.31 0.39 0.41 0.41 | 9-24 0.36 0.41 0.43 0.45 | last quarter 0.41 0.43 0.40 0.48
+   room 3: beats 1-8 0.36 0.40 0.43 0.41 | 9-24 0.39 0.43 0.42 0.41 | last quarter 0.44 0.43 0.41 0.47
+   room 4: beats 1-8 0.36 0.42 0.40 0.42 | 9-24 0.38 0.44 0.45 0.45 | last quarter 0.44 0.43 0.43 0.49
+   HOME AGAIN: beats 1-8 0.40 0.44 0.40 0.38 | 9-24 0.42 0.45 0.42 0.41
+   a room never seen, right after: beats 1-8 0.40 0.44 0.40 0.42 | 9-24 0.44 0.45 0.41 0.43
+## b_home4_norule
+cells at end, births 301,302,303,304 | kinds it never lived | 4 rooms of 256 beats in one uncut life (1088 beats)
+   room 1: beats 1-8 0.58 0.61 0.51 0.63 | 9-24 0.79 0.82 0.63 0.78 | last quarter 0.99 0.97 0.94 0.96
+   room 2: beats 1-8 0.42 0.49 0.47 0.52 | 9-24 0.71 0.72 0.69 0.75 | last quarter 0.97 0.92 0.93 0.94
+   room 3: beats 1-8 0.50 0.49 0.50 0.52 | 9-24 0.77 0.74 0.70 0.72 | last quarter 0.95 0.91 0.93 0.93
+   room 4: beats 1-8 0.52 0.53 0.49 0.57 | 9-24 0.78 0.73 0.73 0.76 | last quarter 0.95 0.92 0.94 0.94
+   HOME AGAIN: beats 1-8 0.83 0.75 0.82 0.79 | 9-24 0.92 0.89 0.91 0.90
+   a room never seen, right after: beats 1-8 0.64 0.60 0.61 0.64 | 9-24 0.87 0.84 0.83 0.87
+## b_home4_shift
+cells at end, births 301,302,303,304 | kinds it never lived | 4 rooms of 256 beats in one uncut life (1088 beats)
+   room 1: beats 1-8 0.58 0.61 0.51 0.63 | 9-24 0.79 0.82 0.63 0.78 | last quarter 0.99 0.97 0.92 0.96
+   room 2: beats 1-8 0.47 0.53 0.50 0.55 | 9-24 0.73 0.73 0.71 0.76 | last quarter 0.99 0.97 0.97 0.97
+   room 3: beats 1-8 0.53 0.54 0.51 0.54 | 9-24 0.77 0.76 0.71 0.74 | last quarter 0.98 0.96 0.96 0.97
+   room 4: beats 1-8 0.54 0.55 0.50 0.57 | 9-24 0.77 0.76 0.73 0.76 | last quarter 0.98 0.95 0.96 0.95
+   HOME AGAIN: beats 1-8 0.95 0.90 0.89 0.91 | 9-24 0.98 0.95 0.93 0.94
+   a room never seen, right after: beats 1-8 0.65 0.64 0.64 0.65 | 9-24 0.86 0.87 0.84 0.85
+## c_k0_dice
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.57 0.48 0.50 0.52 | 9-24 0.75 0.83 0.60 0.77 | last quarter 1.00 0.98 0.89 0.95
+   room 2: beats 1-8 0.37 0.47 0.49 0.58 | 9-24 0.68 0.69 0.68 0.73 | last quarter 0.99 0.94 0.90 0.95
+   room 3: beats 1-8 0.46 0.51 0.49 0.59 | 9-24 0.74 0.69 0.74 0.75 | last quarter 0.99 0.95 0.92 0.93
+   room 4: beats 1-8 0.48 0.52 0.50 0.56 | 9-24 0.73 0.73 0.71 0.74 | last quarter 0.97 0.93 0.90 0.92
+   room 5: beats 1-8 0.47 0.51 0.50 0.57 | 9-24 0.74 0.74 0.71 0.74 | last quarter 0.96 0.94 0.92 0.93
+   room 6: beats 1-8 0.48 0.51 0.47 0.56 | 9-24 0.72 0.75 0.72 0.78 | last quarter 0.95 0.92 0.91 0.93
+   room 7: beats 1-8 0.54 0.51 0.54 0.57 | 9-24 0.74 0.78 0.76 0.77 | last quarter 0.97 0.94 0.93 0.93
+   room 8: beats 1-8 0.49 0.55 0.56 0.57 | 9-24 0.77 0.75 0.75 0.73 | last quarter 0.96 0.94 0.95 0.95
+   room 9: beats 1-8 0.54 0.52 0.54 0.57 | 9-24 0.77 0.79 0.78 0.77 | last quarter 0.96 0.94 0.95 0.94
+   room 10: beats 1-8 0.52 0.57 0.55 0.55 | 9-24 0.77 0.79 0.78 0.77 | last quarter 0.97 0.94 0.94 0.95
+   room 11: beats 1-8 0.49 0.57 0.51 0.59 | 9-24 0.78 0.80 0.78 0.79 | last quarter 0.97 0.94 0.94 0.95
+   room 12: beats 1-8 0.51 0.58 0.57 0.54 | 9-24 0.76 0.82 0.80 0.82 | last quarter 0.96 0.94 0.94 0.95
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.63 0.65 0.61 0.69 | 0.65 0.67 0.64 0.69 | 0.68 0.69 0.69 0.70 | 0.68 0.73 0.71 0.71
+   last quarter of a room, by quarter of life:   0.99 0.95 0.90 0.94 | 0.96 0.93 0.91 0.93 | 0.96 0.94 0.94 0.94 | 0.96 0.94 0.94 0.95
+   HOME AGAIN: beats 1-8 0.84 0.79 0.84 0.94 | 9-24 0.90 0.91 0.90 0.96
+   a room never seen, right after: beats 1-8 0.66 0.71 0.69 0.69 | 9-24 0.86 0.88 0.88 0.91
+## c_k0_main
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.57 0.48 0.50 0.52 | 9-24 0.75 0.83 0.60 0.77 | last quarter 1.00 0.98 0.89 0.95
+   room 2: beats 1-8 0.53 0.67 0.69 0.72 | 9-24 0.87 0.90 0.90 0.93 | last quarter 1.00 0.99 0.98 0.99
+   room 3: beats 1-8 0.62 0.71 0.68 0.75 | 9-24 0.91 0.92 0.94 0.93 | last quarter 1.00 0.99 1.00 1.00
+   room 4: beats 1-8 0.70 0.71 0.72 0.76 | 9-24 0.91 0.91 0.93 0.93 | last quarter 1.00 1.00 1.00 1.00
+   room 5: beats 1-8 0.69 0.73 0.69 0.73 | 9-24 0.92 0.95 0.94 0.94 | last quarter 1.00 1.00 1.00 1.00
+   room 6: beats 1-8 0.72 0.74 0.66 0.76 | 9-24 0.93 0.93 0.93 0.95 | last quarter 1.00 1.00 1.00 0.99
+   room 7: beats 1-8 0.74 0.72 0.68 0.76 | 9-24 0.93 0.93 0.93 0.94 | last quarter 1.00 1.00 1.00 1.00
+   room 8: beats 1-8 0.76 0.76 0.72 0.74 | 9-24 0.96 0.93 0.92 0.95 | last quarter 1.00 1.00 1.00 1.00
+   room 9: beats 1-8 0.77 0.70 0.67 0.76 | 9-24 0.94 0.93 0.94 0.96 | last quarter 1.00 1.00 1.00 1.00
+   room 10: beats 1-8 0.75 0.72 0.73 0.76 | 9-24 0.94 0.96 0.95 0.94 | last quarter 1.00 1.00 1.00 1.00
+   room 11: beats 1-8 0.75 0.75 0.71 0.76 | 9-24 0.95 0.94 0.93 0.96 | last quarter 1.00 1.00 1.00 1.00
+   room 12: beats 1-8 0.75 0.75 0.72 0.71 | 9-24 0.94 0.96 0.95 0.94 | last quarter 1.00 1.00 1.00 0.99
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.75 0.79 0.75 0.81 | 0.85 0.86 0.85 0.88 | 0.88 0.86 0.85 0.88 | 0.88 0.88 0.87 0.88
+   last quarter of a room, by quarter of life:   1.00 0.99 0.96 0.98 | 1.00 1.00 1.00 1.00 | 1.00 1.00 1.00 1.00 | 1.00 1.00 1.00 1.00
+   HOME AGAIN: beats 1-8 0.96 0.80 0.93 1.00 | 9-24 0.99 0.95 0.98 0.99
+   a room never seen, right after: beats 1-8 0.73 0.76 0.75 0.77 | 9-24 0.95 0.95 0.95 0.96
+## c_k0_mute
+MEMORY ALONE SILENT (what is recalled never reaches the wishes; the core lives on)
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.36 0.31 0.31 0.30 | 9-24 0.36 0.33 0.32 0.33 | last quarter 0.39 0.33 0.33 0.33
+   room 2: beats 1-8 0.42 0.34 0.32 0.32 | 9-24 0.42 0.34 0.29 0.33 | last quarter 0.39 0.33 0.33 0.30
+   room 3: beats 1-8 0.38 0.34 0.38 0.32 | 9-24 0.41 0.33 0.34 0.28 | last quarter 0.40 0.33 0.32 0.29
+   room 4: beats 1-8 0.39 0.30 0.32 0.28 | 9-24 0.39 0.35 0.34 0.30 | last quarter 0.36 0.32 0.32 0.30
+   room 5: beats 1-8 0.42 0.33 0.33 0.30 | 9-24 0.37 0.34 0.34 0.32 | last quarter 0.38 0.33 0.34 0.31
+   room 6: beats 1-8 0.39 0.33 0.33 0.33 | 9-24 0.39 0.33 0.33 0.31 | last quarter 0.38 0.34 0.33 0.32
+   room 7: beats 1-8 0.39 0.31 0.34 0.28 | 9-24 0.37 0.34 0.32 0.28 | last quarter 0.36 0.32 0.33 0.30
+   room 8: beats 1-8 0.38 0.33 0.35 0.30 | 9-24 0.38 0.34 0.30 0.33 | last quarter 0.38 0.33 0.34 0.32
+   room 9: beats 1-8 0.38 0.33 0.35 0.32 | 9-24 0.37 0.33 0.33 0.31 | last quarter 0.37 0.33 0.33 0.32
+   room 10: beats 1-8 0.37 0.35 0.34 0.31 | 9-24 0.37 0.33 0.33 0.33 | last quarter 0.36 0.32 0.34 0.31
+   room 11: beats 1-8 0.39 0.32 0.33 0.31 | 9-24 0.39 0.33 0.33 0.32 | last quarter 0.36 0.32 0.32 0.32
+   room 12: beats 1-8 0.37 0.34 0.34 0.31 | 9-24 0.35 0.34 0.33 0.33 | last quarter 0.37 0.33 0.32 0.33
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.39 0.34 0.32 0.31 | 0.39 0.33 0.33 0.31 | 0.38 0.33 0.33 0.30 | 0.37 0.33 0.33 0.32
+   last quarter of a room, by quarter of life:   0.39 0.33 0.33 0.31 | 0.37 0.33 0.33 0.31 | 0.37 0.33 0.33 0.31 | 0.37 0.33 0.33 0.32
+   HOME AGAIN: beats 1-8 0.40 0.33 0.37 0.33 | 9-24 0.40 0.32 0.33 0.32
+   a room never seen, right after: beats 1-8 0.41 0.32 0.32 0.33 | 9-24 0.39 0.35 0.33 0.32
+## c_k0_nonight
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.57 0.48 0.50 0.52 | 9-24 0.75 0.83 0.60 0.77 | last quarter 1.00 0.98 0.89 0.95
+   room 2: beats 1-8 0.46 0.52 0.63 0.61 | 9-24 0.71 0.77 0.76 0.78 | last quarter 0.98 0.98 0.90 0.94
+   room 3: beats 1-8 0.45 0.55 0.59 0.68 | 9-24 0.78 0.72 0.75 0.79 | last quarter 1.00 0.98 0.92 0.95
+   room 4: beats 1-8 0.53 0.54 0.62 0.67 | 9-24 0.75 0.75 0.74 0.75 | last quarter 1.00 0.98 0.91 0.94
+   room 5: beats 1-8 0.47 0.53 0.63 0.61 | 9-24 0.76 0.80 0.72 0.77 | last quarter 1.00 0.98 0.90 0.96
+   room 6: beats 1-8 0.53 0.53 0.57 0.64 | 9-24 0.76 0.76 0.74 0.79 | last quarter 1.00 0.98 0.90 0.95
+   room 7: beats 1-8 0.49 0.54 0.59 0.63 | 9-24 0.76 0.79 0.74 0.77 | last quarter 1.00 0.98 0.89 0.95
+   room 8: beats 1-8 0.47 0.54 0.62 0.61 | 9-24 0.76 0.77 0.73 0.80 | last quarter 1.00 0.98 0.90 0.95
+   room 9: beats 1-8 0.48 0.53 0.60 0.65 | 9-24 0.76 0.77 0.75 0.78 | last quarter 1.00 0.98 0.88 0.95
+   room 10: beats 1-8 0.53 0.56 0.61 0.64 | 9-24 0.78 0.79 0.75 0.79 | last quarter 1.00 0.98 0.89 0.95
+   room 11: beats 1-8 0.47 0.55 0.65 0.62 | 9-24 0.77 0.76 0.73 0.78 | last quarter 1.00 0.97 0.89 0.94
+   room 12: beats 1-8 0.47 0.55 0.64 0.56 | 9-24 0.77 0.80 0.74 0.79 | last quarter 1.00 0.98 0.88 0.94
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.66 0.69 0.66 0.72 | 0.67 0.69 0.69 0.73 | 0.67 0.70 0.69 0.73 | 0.68 0.71 0.70 0.73
+   last quarter of a room, by quarter of life:   0.99 0.98 0.90 0.95 | 1.00 0.98 0.90 0.95 | 1.00 0.98 0.89 0.95 | 1.00 0.98 0.89 0.94
+   HOME AGAIN: beats 1-8 0.81 0.65 0.63 0.82 | 9-24 0.90 0.75 0.75 0.81
+   a room never seen, right after: beats 1-8 0.52 0.64 0.64 0.64 | 9-24 0.81 0.81 0.78 0.83
+## c_k0_norule
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.57 0.48 0.50 0.52 | 9-24 0.75 0.83 0.60 0.77 | last quarter 1.00 0.98 0.90 0.95
+   room 2: beats 1-8 0.53 0.67 0.69 0.71 | 9-24 0.87 0.90 0.90 0.93 | last quarter 1.00 0.99 0.98 0.99
+   room 3: beats 1-8 0.62 0.71 0.68 0.75 | 9-24 0.91 0.92 0.94 0.93 | last quarter 1.00 0.99 1.00 1.00
+   room 4: beats 1-8 0.70 0.73 0.72 0.77 | 9-24 0.91 0.92 0.93 0.93 | last quarter 1.00 1.00 1.00 1.00
+   room 5: beats 1-8 0.70 0.73 0.70 0.73 | 9-24 0.92 0.95 0.93 0.94 | last quarter 1.00 1.00 1.00 1.00
+   room 6: beats 1-8 0.73 0.74 0.68 0.75 | 9-24 0.93 0.94 0.94 0.95 | last quarter 1.00 1.00 1.00 0.99
+   room 7: beats 1-8 0.74 0.73 0.69 0.77 | 9-24 0.93 0.94 0.93 0.95 | last quarter 1.00 1.00 1.00 1.00
+   room 8: beats 1-8 0.76 0.75 0.71 0.75 | 9-24 0.96 0.94 0.92 0.94 | last quarter 1.00 1.00 1.00 1.00
+   room 9: beats 1-8 0.77 0.72 0.68 0.76 | 9-24 0.94 0.93 0.94 0.95 | last quarter 1.00 1.00 1.00 1.00
+   room 10: beats 1-8 0.76 0.74 0.73 0.76 | 9-24 0.94 0.96 0.95 0.94 | last quarter 1.00 1.00 1.00 1.00
+   room 11: beats 1-8 0.75 0.76 0.71 0.76 | 9-24 0.95 0.94 0.93 0.96 | last quarter 1.00 1.00 1.00 1.00
+   room 12: beats 1-8 0.75 0.77 0.72 0.71 | 9-24 0.94 0.97 0.95 0.94 | last quarter 1.00 1.00 1.00 0.99
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.75 0.79 0.75 0.80 | 0.85 0.87 0.86 0.88 | 0.88 0.87 0.85 0.88 | 0.88 0.89 0.87 0.88
+   last quarter of a room, by quarter of life:   1.00 0.99 0.96 0.98 | 1.00 1.00 1.00 1.00 | 1.00 1.00 1.00 1.00 | 1.00 1.00 1.00 1.00
+   HOME AGAIN: beats 1-8 0.98 0.98 0.99 0.98 | 9-24 0.99 0.99 0.99 0.99
+   a room never seen, right after: beats 1-8 0.74 0.76 0.71 0.75 | 9-24 0.95 0.95 0.92 0.96
+## c_k0_others
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.73 0.70 0.59 0.69 | 9-24 0.92 0.93 0.62 0.90 | last quarter 1.00 1.00 0.96 1.00
+   room 2: beats 1-8 0.73 0.71 0.69 0.73 | 9-24 0.91 0.94 0.88 0.93 | last quarter 1.00 0.99 0.99 1.00
+   room 3: beats 1-8 0.71 0.76 0.72 0.77 | 9-24 0.93 0.95 0.94 0.93 | last quarter 0.99 1.00 1.00 0.99
+   room 4: beats 1-8 0.75 0.74 0.76 0.74 | 9-24 0.92 0.94 0.94 0.92 | last quarter 1.00 0.99 1.00 1.00
+   room 5: beats 1-8 0.76 0.75 0.74 0.75 | 9-24 0.93 0.95 0.94 0.94 | last quarter 0.99 0.99 1.00 1.00
+   room 6: beats 1-8 0.74 0.77 0.73 0.73 | 9-24 0.93 0.95 0.94 0.95 | last quarter 0.99 0.99 1.00 1.00
+   room 7: beats 1-8 0.76 0.77 0.78 0.77 | 9-24 0.93 0.95 0.95 0.95 | last quarter 0.99 0.99 1.00 1.00
+   room 8: beats 1-8 0.73 0.79 0.77 0.75 | 9-24 0.95 0.94 0.95 0.94 | last quarter 0.99 1.00 1.00 1.00
+   room 9: beats 1-8 0.75 0.76 0.76 0.78 | 9-24 0.94 0.97 0.96 0.95 | last quarter 0.99 1.00 1.00 1.00
+   room 10: beats 1-8 0.76 0.76 0.75 0.79 | 9-24 0.95 0.96 0.95 0.95 | last quarter 0.99 0.99 1.00 1.00
+   room 11: beats 1-8 0.38 0.38 0.39 0.36 | 9-24 0.64 0.66 0.60 0.68 | last quarter 0.92 0.85 0.86 0.92
+   room 12: beats 1-8 0.61 0.68 0.61 0.61 | 9-24 0.85 0.92 0.89 0.88 | last quarter 0.99 0.99 0.99 0.97
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.85 0.87 0.76 0.86 | 0.87 0.88 0.87 0.87 | 0.88 0.89 0.89 0.89 | 0.74 0.77 0.74 0.75
+   last quarter of a room, by quarter of life:   1.00 1.00 0.98 1.00 | 0.99 0.99 1.00 1.00 | 0.99 1.00 1.00 1.00 | 0.97 0.94 0.95 0.96
+   HOME AGAIN: beats 1-8 0.88 0.83 0.73 0.91 | 9-24 0.97 0.94 0.88 0.95
+   a room never seen, right after: beats 1-8 0.57 0.62 0.58 0.60 | 9-24 0.87 0.89 0.86 0.92
+## c_k1_dice
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.73 0.70 0.59 0.69 | 9-24 0.92 0.93 0.62 0.90 | last quarter 1.00 1.00 0.96 1.00
+   room 2: beats 1-8 0.69 0.65 0.58 0.67 | 9-24 0.84 0.85 0.72 0.84 | last quarter 0.99 0.98 0.97 0.98
+   room 3: beats 1-8 0.67 0.67 0.62 0.67 | 9-24 0.85 0.85 0.76 0.83 | last quarter 0.98 0.97 0.96 0.97
+   room 4: beats 1-8 0.70 0.65 0.59 0.66 | 9-24 0.83 0.84 0.76 0.81 | last quarter 0.97 0.97 0.96 0.96
+   room 5: beats 1-8 0.66 0.64 0.60 0.65 | 9-24 0.82 0.80 0.75 0.81 | last quarter 0.97 0.94 0.94 0.96
+   room 6: beats 1-8 0.66 0.63 0.59 0.65 | 9-24 0.83 0.83 0.78 0.83 | last quarter 0.97 0.95 0.96 0.96
+   room 7: beats 1-8 0.70 0.66 0.59 0.65 | 9-24 0.83 0.83 0.79 0.83 | last quarter 0.95 0.95 0.97 0.95
+   room 8: beats 1-8 0.63 0.63 0.64 0.64 | 9-24 0.82 0.78 0.79 0.82 | last quarter 0.96 0.94 0.96 0.96
+   room 9: beats 1-8 0.68 0.62 0.60 0.69 | 9-24 0.84 0.84 0.81 0.82 | last quarter 0.96 0.94 0.96 0.95
+   room 10: beats 1-8 0.67 0.63 0.62 0.69 | 9-24 0.85 0.84 0.79 0.82 | last quarter 0.96 0.94 0.95 0.95
+   room 11: beats 1-8 0.66 0.64 0.58 0.69 | 9-24 0.81 0.81 0.81 0.82 | last quarter 0.95 0.94 0.97 0.95
+   room 12: beats 1-8 0.66 0.64 0.63 0.66 | 9-24 0.83 0.81 0.80 0.83 | last quarter 0.94 0.93 0.96 0.95
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.81 0.81 0.66 0.79 | 0.77 0.76 0.71 0.76 | 0.78 0.76 0.74 0.77 | 0.77 0.76 0.74 0.78
+   last quarter of a room, by quarter of life:   0.99 0.98 0.96 0.98 | 0.97 0.95 0.95 0.96 | 0.96 0.95 0.96 0.96 | 0.95 0.94 0.96 0.95
+   HOME AGAIN: beats 1-8 0.81 0.74 0.70 0.84 | 9-24 0.92 0.94 0.87 0.94
+   a room never seen, right after: beats 1-8 0.76 0.73 0.68 0.72 | 9-24 0.91 0.92 0.86 0.92
+## c_k1_main
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.73 0.70 0.59 0.69 | 9-24 0.92 0.93 0.62 0.90 | last quarter 1.00 1.00 0.96 1.00
+   room 2: beats 1-8 0.73 0.71 0.69 0.73 | 9-24 0.91 0.94 0.88 0.93 | last quarter 1.00 0.99 0.99 1.00
+   room 3: beats 1-8 0.71 0.76 0.72 0.77 | 9-24 0.93 0.95 0.94 0.93 | last quarter 0.99 1.00 1.00 0.99
+   room 4: beats 1-8 0.75 0.74 0.76 0.74 | 9-24 0.92 0.94 0.94 0.92 | last quarter 1.00 0.99 1.00 1.00
+   room 5: beats 1-8 0.76 0.75 0.74 0.75 | 9-24 0.93 0.95 0.94 0.94 | last quarter 0.99 0.99 1.00 1.00
+   room 6: beats 1-8 0.74 0.77 0.73 0.73 | 9-24 0.93 0.95 0.94 0.95 | last quarter 0.99 0.99 1.00 1.00
+   room 7: beats 1-8 0.76 0.77 0.78 0.77 | 9-24 0.93 0.95 0.95 0.95 | last quarter 0.99 0.99 1.00 1.00
+   room 8: beats 1-8 0.73 0.79 0.77 0.75 | 9-24 0.95 0.94 0.95 0.94 | last quarter 0.99 1.00 1.00 1.00
+   room 9: beats 1-8 0.75 0.76 0.76 0.78 | 9-24 0.94 0.97 0.96 0.95 | last quarter 0.99 1.00 1.00 1.00
+   room 10: beats 1-8 0.76 0.76 0.75 0.79 | 9-24 0.95 0.96 0.95 0.95 | last quarter 0.99 0.99 1.00 1.00
+   room 11: beats 1-8 0.74 0.80 0.76 0.77 | 9-24 0.95 0.96 0.95 0.95 | last quarter 0.99 0.99 1.00 1.00
+   room 12: beats 1-8 0.73 0.75 0.77 0.74 | 9-24 0.95 0.96 0.95 0.94 | last quarter 0.99 1.00 1.00 0.99
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.85 0.87 0.76 0.86 | 0.87 0.88 0.87 0.87 | 0.88 0.89 0.89 0.89 | 0.88 0.90 0.89 0.89
+   last quarter of a room, by quarter of life:   1.00 1.00 0.98 1.00 | 0.99 0.99 1.00 1.00 | 0.99 1.00 1.00 1.00 | 0.99 1.00 1.00 1.00
+   HOME AGAIN: beats 1-8 0.85 0.78 0.80 0.84 | 9-24 0.97 0.94 0.94 0.96
+   a room never seen, right after: beats 1-8 0.78 0.76 0.75 0.75 | 9-24 0.95 0.95 0.94 0.96
+## c_k1_mute
+MEMORY ALONE SILENT (what is recalled never reaches the wishes; the core lives on)
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.48 0.45 0.37 0.64 | 9-24 0.30 0.43 0.46 0.58 | last quarter 0.49 0.55 0.48 0.78
+   room 2: beats 1-8 0.46 0.47 0.48 0.65 | 9-24 0.54 0.56 0.53 0.74 | last quarter 0.57 0.55 0.48 0.75
+   room 3: beats 1-8 0.49 0.47 0.45 0.69 | 9-24 0.57 0.55 0.52 0.74 | last quarter 0.58 0.56 0.51 0.77
+   room 4: beats 1-8 0.57 0.50 0.48 0.64 | 9-24 0.61 0.57 0.50 0.74 | last quarter 0.60 0.56 0.50 0.76
+   room 5: beats 1-8 0.55 0.50 0.47 0.63 | 9-24 0.60 0.57 0.54 0.76 | last quarter 0.61 0.55 0.52 0.76
+   room 6: beats 1-8 0.59 0.55 0.50 0.64 | 9-24 0.66 0.55 0.51 0.76 | last quarter 0.64 0.55 0.50 0.76
+   room 7: beats 1-8 0.61 0.50 0.50 0.65 | 9-24 0.66 0.53 0.51 0.73 | last quarter 0.64 0.55 0.50 0.76
+   room 8: beats 1-8 0.57 0.49 0.51 0.62 | 9-24 0.66 0.55 0.51 0.72 | last quarter 0.66 0.54 0.50 0.77
+   room 9: beats 1-8 0.59 0.50 0.46 0.66 | 9-24 0.64 0.57 0.54 0.74 | last quarter 0.65 0.55 0.52 0.79
+   room 10: beats 1-8 0.60 0.48 0.51 0.69 | 9-24 0.67 0.57 0.53 0.74 | last quarter 0.65 0.54 0.51 0.78
+   room 11: beats 1-8 0.58 0.48 0.46 0.64 | 9-24 0.68 0.55 0.52 0.73 | last quarter 0.66 0.54 0.52 0.76
+   room 12: beats 1-8 0.59 0.50 0.49 0.64 | 9-24 0.68 0.60 0.55 0.75 | last quarter 0.67 0.52 0.51 0.78
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.47 0.50 0.48 0.68 | 0.60 0.55 0.51 0.71 | 0.63 0.53 0.51 0.70 | 0.65 0.54 0.52 0.71
+   last quarter of a room, by quarter of life:   0.54 0.55 0.49 0.77 | 0.62 0.55 0.51 0.76 | 0.65 0.55 0.51 0.77 | 0.66 0.54 0.51 0.77
+   HOME AGAIN: beats 1-8 0.59 0.52 0.48 0.64 | 9-24 0.65 0.55 0.54 0.73
+   a room never seen, right after: beats 1-8 0.64 0.50 0.49 0.66 | 9-24 0.70 0.58 0.52 0.77
+## c_k1_nonight
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.73 0.70 0.59 0.69 | 9-24 0.92 0.93 0.62 0.90 | last quarter 1.00 1.00 0.96 1.00
+   room 2: beats 1-8 0.72 0.71 0.63 0.68 | 9-24 0.90 0.92 0.74 0.88 | last quarter 1.00 1.00 0.99 1.00
+   room 3: beats 1-8 0.70 0.74 0.62 0.71 | 9-24 0.89 0.91 0.77 0.87 | last quarter 1.00 1.00 1.00 1.00
+   room 4: beats 1-8 0.74 0.74 0.67 0.67 | 9-24 0.88 0.89 0.76 0.87 | last quarter 1.00 0.99 1.00 1.00
+   room 5: beats 1-8 0.71 0.75 0.65 0.67 | 9-24 0.87 0.92 0.76 0.87 | last quarter 1.00 1.00 1.00 1.00
+   room 6: beats 1-8 0.72 0.76 0.65 0.66 | 9-24 0.88 0.91 0.79 0.87 | last quarter 1.00 1.00 1.00 0.99
+   room 7: beats 1-8 0.73 0.74 0.63 0.70 | 9-24 0.88 0.91 0.79 0.88 | last quarter 1.00 0.99 1.00 1.00
+   room 8: beats 1-8 0.70 0.75 0.66 0.68 | 9-24 0.88 0.90 0.79 0.88 | last quarter 1.00 1.00 1.00 0.99
+   room 9: beats 1-8 0.73 0.73 0.62 0.70 | 9-24 0.89 0.92 0.79 0.88 | last quarter 1.00 0.99 1.00 1.00
+   room 10: beats 1-8 0.73 0.72 0.64 0.72 | 9-24 0.88 0.91 0.78 0.85 | last quarter 1.00 0.99 1.00 0.99
+   room 11: beats 1-8 0.70 0.75 0.64 0.69 | 9-24 0.88 0.91 0.76 0.85 | last quarter 1.00 0.99 0.99 1.00
+   room 12: beats 1-8 0.70 0.72 0.66 0.67 | 9-24 0.88 0.92 0.79 0.87 | last quarter 0.99 1.00 1.00 0.99
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.84 0.85 0.68 0.82 | 0.83 0.85 0.73 0.80 | 0.83 0.85 0.74 0.82 | 0.82 0.85 0.74 0.80
+   last quarter of a room, by quarter of life:   1.00 1.00 0.98 1.00 | 1.00 0.99 1.00 1.00 | 1.00 0.99 1.00 1.00 | 1.00 0.99 0.99 0.99
+   HOME AGAIN: beats 1-8 0.85 0.75 0.72 0.77 | 9-24 0.91 0.92 0.84 0.91
+   a room never seen, right after: beats 1-8 0.76 0.74 0.63 0.69 | 9-24 0.90 0.91 0.79 0.90
+## c_k1_norule
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.73 0.70 0.59 0.69 | 9-24 0.92 0.93 0.62 0.90 | last quarter 1.00 1.00 0.96 1.00
+   room 2: beats 1-8 0.73 0.71 0.69 0.73 | 9-24 0.91 0.94 0.88 0.93 | last quarter 1.00 0.99 0.99 1.00
+   room 3: beats 1-8 0.71 0.76 0.72 0.77 | 9-24 0.93 0.95 0.94 0.93 | last quarter 0.99 1.00 1.00 0.99
+   room 4: beats 1-8 0.75 0.75 0.76 0.74 | 9-24 0.93 0.94 0.93 0.92 | last quarter 1.00 0.99 1.00 1.00
+   room 5: beats 1-8 0.76 0.76 0.74 0.75 | 9-24 0.93 0.96 0.94 0.94 | last quarter 0.99 0.99 1.00 1.00
+   room 6: beats 1-8 0.75 0.77 0.74 0.73 | 9-24 0.93 0.95 0.94 0.95 | last quarter 0.99 0.99 1.00 1.00
+   room 7: beats 1-8 0.75 0.77 0.77 0.76 | 9-24 0.93 0.95 0.95 0.95 | last quarter 0.99 0.99 1.00 1.00
+   room 8: beats 1-8 0.73 0.79 0.77 0.74 | 9-24 0.95 0.95 0.95 0.95 | last quarter 0.99 1.00 1.00 1.00
+   room 9: beats 1-8 0.75 0.76 0.76 0.78 | 9-24 0.94 0.97 0.96 0.95 | last quarter 0.99 1.00 1.00 1.00
+   room 10: beats 1-8 0.76 0.76 0.75 0.79 | 9-24 0.95 0.97 0.96 0.95 | last quarter 0.99 0.99 1.00 1.00
+   room 11: beats 1-8 0.74 0.81 0.76 0.77 | 9-24 0.96 0.96 0.96 0.95 | last quarter 1.00 0.99 1.00 1.00
+   room 12: beats 1-8 0.74 0.76 0.78 0.74 | 9-24 0.95 0.97 0.95 0.95 | last quarter 0.99 1.00 1.00 0.99
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.85 0.87 0.76 0.86 | 0.87 0.89 0.88 0.87 | 0.88 0.90 0.89 0.89 | 0.88 0.90 0.89 0.89
+   last quarter of a room, by quarter of life:   1.00 1.00 0.98 1.00 | 0.99 0.99 1.00 1.00 | 0.99 1.00 1.00 1.00 | 0.99 1.00 1.00 1.00
+   HOME AGAIN: beats 1-8 0.83 0.79 0.87 0.85 | 9-24 0.97 0.96 0.98 0.96
+   a room never seen, right after: beats 1-8 0.79 0.77 0.76 0.76 | 9-24 0.96 0.96 0.95 0.96
+## c_k1_others
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.47 0.46 0.49 0.54 | 9-24 0.69 0.68 0.63 0.80 | last quarter 0.94 0.92 0.88 0.92
+   room 2: beats 1-8 0.49 0.57 0.63 0.67 | 9-24 0.74 0.81 0.84 0.85 | last quarter 0.98 0.95 0.95 0.97
+   room 3: beats 1-8 0.55 0.61 0.61 0.67 | 9-24 0.79 0.85 0.85 0.87 | last quarter 0.99 0.99 0.98 0.99
+   room 4: beats 1-8 0.58 0.66 0.63 0.71 | 9-24 0.81 0.88 0.84 0.89 | last quarter 0.99 1.00 0.99 0.99
+   room 5: beats 1-8 0.63 0.65 0.62 0.71 | 9-24 0.82 0.86 0.83 0.89 | last quarter 1.00 1.00 0.99 1.00
+   room 6: beats 1-8 0.65 0.66 0.62 0.70 | 9-24 0.85 0.86 0.85 0.88 | last quarter 1.00 1.00 0.99 0.99
+   room 7: beats 1-8 0.66 0.65 0.65 0.69 | 9-24 0.85 0.86 0.84 0.88 | last quarter 0.99 1.00 0.99 0.99
+   room 8: beats 1-8 0.67 0.66 0.68 0.71 | 9-24 0.86 0.85 0.86 0.88 | last quarter 1.00 1.00 1.00 0.99
+   room 9: beats 1-8 0.67 0.67 0.65 0.70 | 9-24 0.86 0.88 0.86 0.90 | last quarter 1.00 1.00 1.00 1.00
+   room 10: beats 1-8 0.69 0.62 0.66 0.72 | 9-24 0.86 0.88 0.86 0.90 | last quarter 1.00 1.00 1.00 1.00
+   room 11: beats 1-8 0.40 0.37 0.36 0.42 | 9-24 0.73 0.75 0.59 0.67 | last quarter 0.89 0.86 0.85 0.91
+   room 12: beats 1-8 0.54 0.55 0.56 0.55 | 9-24 0.81 0.85 0.80 0.84 | last quarter 0.95 0.95 0.97 0.97
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.66 0.70 0.71 0.77 | 0.76 0.80 0.77 0.83 | 0.80 0.80 0.79 0.83 | 0.71 0.72 0.68 0.72
+   last quarter of a room, by quarter of life:   0.97 0.95 0.94 0.96 | 1.00 1.00 0.99 0.99 | 1.00 1.00 1.00 0.99 | 0.95 0.94 0.94 0.96
+   HOME AGAIN: beats 1-8 0.74 0.68 0.75 0.80 | 9-24 0.92 0.88 0.92 0.90
+   a room never seen, right after: beats 1-8 0.58 0.59 0.55 0.57 | 9-24 0.85 0.85 0.83 0.88
+## c_k2_dice
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.47 0.46 0.49 0.54 | 9-24 0.69 0.68 0.63 0.80 | last quarter 0.94 0.92 0.88 0.92
+   room 2: beats 1-8 0.37 0.43 0.50 0.55 | 9-24 0.62 0.59 0.69 0.72 | last quarter 0.92 0.85 0.92 0.89
+   room 3: beats 1-8 0.41 0.43 0.49 0.52 | 9-24 0.63 0.62 0.68 0.73 | last quarter 0.91 0.87 0.92 0.92
+   room 4: beats 1-8 0.42 0.46 0.51 0.51 | 9-24 0.62 0.65 0.70 0.75 | last quarter 0.91 0.89 0.91 0.91
+   room 5: beats 1-8 0.48 0.49 0.51 0.55 | 9-24 0.67 0.67 0.69 0.74 | last quarter 0.93 0.87 0.90 0.93
+   room 6: beats 1-8 0.49 0.45 0.51 0.54 | 9-24 0.65 0.64 0.72 0.72 | last quarter 0.94 0.87 0.92 0.90
+   room 7: beats 1-8 0.48 0.50 0.53 0.57 | 9-24 0.68 0.68 0.72 0.73 | last quarter 0.93 0.91 0.92 0.92
+   room 8: beats 1-8 0.51 0.55 0.61 0.58 | 9-24 0.70 0.68 0.74 0.72 | last quarter 0.95 0.90 0.94 0.90
+   room 9: beats 1-8 0.48 0.47 0.52 0.57 | 9-24 0.70 0.68 0.75 0.76 | last quarter 0.94 0.93 0.93 0.94
+   room 10: beats 1-8 0.52 0.51 0.55 0.60 | 9-24 0.73 0.69 0.76 0.76 | last quarter 0.94 0.91 0.94 0.93
+   room 11: beats 1-8 0.53 0.57 0.56 0.55 | 9-24 0.74 0.75 0.73 0.76 | last quarter 0.95 0.92 0.92 0.92
+   room 12: beats 1-8 0.54 0.52 0.56 0.57 | 9-24 0.73 0.75 0.75 0.75 | last quarter 0.94 0.92 0.94 0.92
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.57 0.57 0.61 0.68 | 0.59 0.59 0.64 0.67 | 0.63 0.62 0.67 0.68 | 0.66 0.67 0.68 0.70
+   last quarter of a room, by quarter of life:   0.93 0.88 0.90 0.91 | 0.93 0.88 0.91 0.91 | 0.94 0.91 0.93 0.92 | 0.94 0.92 0.93 0.92
+   HOME AGAIN: beats 1-8 0.71 0.72 0.72 0.84 | 9-24 0.82 0.81 0.85 0.87
+   a room never seen, right after: beats 1-8 0.63 0.67 0.66 0.68 | 9-24 0.79 0.80 0.83 0.87
+## c_k2_main
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.47 0.46 0.49 0.54 | 9-24 0.69 0.68 0.63 0.80 | last quarter 0.94 0.92 0.88 0.92
+   room 2: beats 1-8 0.49 0.57 0.63 0.67 | 9-24 0.74 0.81 0.84 0.85 | last quarter 0.98 0.95 0.95 0.97
+   room 3: beats 1-8 0.55 0.61 0.61 0.67 | 9-24 0.79 0.85 0.85 0.87 | last quarter 0.99 0.99 0.98 0.99
+   room 4: beats 1-8 0.58 0.66 0.63 0.71 | 9-24 0.81 0.88 0.84 0.89 | last quarter 0.99 1.00 0.99 0.99
+   room 5: beats 1-8 0.63 0.65 0.62 0.71 | 9-24 0.82 0.86 0.83 0.89 | last quarter 1.00 1.00 0.99 1.00
+   room 6: beats 1-8 0.65 0.66 0.62 0.70 | 9-24 0.85 0.86 0.85 0.88 | last quarter 1.00 1.00 0.99 0.99
+   room 7: beats 1-8 0.66 0.65 0.65 0.69 | 9-24 0.85 0.86 0.84 0.88 | last quarter 0.99 1.00 0.99 0.99
+   room 8: beats 1-8 0.67 0.66 0.68 0.71 | 9-24 0.86 0.85 0.86 0.88 | last quarter 1.00 1.00 1.00 0.99
+   room 9: beats 1-8 0.67 0.67 0.65 0.70 | 9-24 0.86 0.88 0.86 0.90 | last quarter 1.00 1.00 1.00 1.00
+   room 10: beats 1-8 0.69 0.62 0.66 0.72 | 9-24 0.86 0.88 0.86 0.90 | last quarter 1.00 1.00 1.00 1.00
+   room 11: beats 1-8 0.69 0.70 0.64 0.69 | 9-24 0.87 0.87 0.87 0.89 | last quarter 1.00 1.00 1.00 0.99
+   room 12: beats 1-8 0.70 0.64 0.67 0.69 | 9-24 0.87 0.88 0.85 0.89 | last quarter 0.99 1.00 1.00 0.99
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.66 0.70 0.71 0.77 | 0.76 0.80 0.77 0.83 | 0.80 0.80 0.79 0.83 | 0.81 0.80 0.79 0.83
+   last quarter of a room, by quarter of life:   0.97 0.95 0.94 0.96 | 1.00 1.00 0.99 0.99 | 1.00 1.00 1.00 0.99 | 1.00 1.00 1.00 0.99
+   HOME AGAIN: beats 1-8 0.88 0.78 0.83 0.88 | 9-24 0.95 0.94 0.96 0.93
+   a room never seen, right after: beats 1-8 0.72 0.71 0.71 0.69 | 9-24 0.88 0.89 0.90 0.93
+## c_k2_mute
+MEMORY ALONE SILENT (what is recalled never reaches the wishes; the core lives on)
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.32 0.31 0.33 0.30 | 9-24 0.33 0.34 0.32 0.31 | last quarter 0.39 0.34 0.33 0.33
+   room 2: beats 1-8 0.38 0.35 0.34 0.35 | 9-24 0.39 0.35 0.34 0.34 | last quarter 0.37 0.34 0.33 0.29
+   room 3: beats 1-8 0.43 0.34 0.32 0.30 | 9-24 0.41 0.33 0.33 0.30 | last quarter 0.39 0.33 0.33 0.30
+   room 4: beats 1-8 0.38 0.35 0.37 0.32 | 9-24 0.36 0.34 0.34 0.32 | last quarter 0.37 0.34 0.34 0.29
+   room 5: beats 1-8 0.37 0.35 0.32 0.29 | 9-24 0.37 0.34 0.34 0.30 | last quarter 0.38 0.35 0.34 0.31
+   room 6: beats 1-8 0.38 0.33 0.36 0.32 | 9-24 0.37 0.34 0.31 0.32 | last quarter 0.35 0.33 0.34 0.33
+   room 7: beats 1-8 0.35 0.34 0.33 0.30 | 9-24 0.36 0.34 0.35 0.30 | last quarter 0.36 0.32 0.34 0.32
+   room 8: beats 1-8 0.37 0.32 0.36 0.32 | 9-24 0.38 0.34 0.32 0.33 | last quarter 0.38 0.34 0.33 0.32
+   room 9: beats 1-8 0.41 0.30 0.35 0.28 | 9-24 0.39 0.32 0.34 0.30 | last quarter 0.38 0.35 0.34 0.32
+   room 10: beats 1-8 0.36 0.35 0.32 0.34 | 9-24 0.38 0.33 0.34 0.32 | last quarter 0.38 0.33 0.34 0.32
+   room 11: beats 1-8 0.41 0.33 0.35 0.35 | 9-24 0.38 0.33 0.35 0.34 | last quarter 0.38 0.32 0.32 0.33
+   room 12: beats 1-8 0.34 0.30 0.32 0.32 | 9-24 0.36 0.34 0.32 0.34 | last quarter 0.37 0.35 0.33 0.33
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.38 0.34 0.33 0.32 | 0.37 0.34 0.34 0.31 | 0.38 0.33 0.34 0.31 | 0.37 0.33 0.33 0.33
+   last quarter of a room, by quarter of life:   0.38 0.34 0.33 0.31 | 0.37 0.34 0.34 0.31 | 0.37 0.34 0.34 0.32 | 0.38 0.33 0.33 0.33
+   HOME AGAIN: beats 1-8 0.40 0.32 0.34 0.32 | 9-24 0.37 0.32 0.33 0.33
+   a room never seen, right after: beats 1-8 0.36 0.34 0.32 0.32 | 9-24 0.37 0.34 0.34 0.32
+## c_k2_nonight
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.47 0.46 0.49 0.54 | 9-24 0.69 0.68 0.63 0.80 | last quarter 0.94 0.92 0.88 0.92
+   room 2: beats 1-8 0.42 0.48 0.56 0.66 | 9-24 0.66 0.65 0.76 0.79 | last quarter 0.97 0.92 0.91 0.91
+   room 3: beats 1-8 0.45 0.49 0.57 0.66 | 9-24 0.65 0.67 0.75 0.81 | last quarter 0.97 0.95 0.91 0.93
+   room 4: beats 1-8 0.48 0.48 0.60 0.65 | 9-24 0.64 0.67 0.74 0.79 | last quarter 0.98 0.94 0.90 0.91
+   room 5: beats 1-8 0.51 0.49 0.61 0.65 | 9-24 0.68 0.73 0.77 0.80 | last quarter 0.98 0.94 0.90 0.91
+   room 6: beats 1-8 0.48 0.47 0.60 0.66 | 9-24 0.66 0.66 0.77 0.82 | last quarter 0.98 0.93 0.89 0.92
+   room 7: beats 1-8 0.48 0.50 0.62 0.66 | 9-24 0.64 0.68 0.75 0.78 | last quarter 0.98 0.92 0.91 0.91
+   room 8: beats 1-8 0.45 0.52 0.64 0.66 | 9-24 0.67 0.66 0.77 0.78 | last quarter 0.98 0.94 0.90 0.92
+   room 9: beats 1-8 0.46 0.47 0.58 0.64 | 9-24 0.69 0.70 0.77 0.82 | last quarter 0.97 0.93 0.91 0.91
+   room 10: beats 1-8 0.50 0.50 0.61 0.68 | 9-24 0.69 0.69 0.78 0.79 | last quarter 0.98 0.94 0.91 0.92
+   room 11: beats 1-8 0.47 0.56 0.60 0.63 | 9-24 0.67 0.72 0.76 0.80 | last quarter 0.98 0.93 0.90 0.90
+   room 12: beats 1-8 0.48 0.54 0.64 0.63 | 9-24 0.68 0.70 0.76 0.80 | last quarter 0.97 0.95 0.89 0.89
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.59 0.60 0.66 0.74 | 0.60 0.62 0.71 0.75 | 0.60 0.62 0.71 0.75 | 0.61 0.65 0.72 0.74
+   last quarter of a room, by quarter of life:   0.96 0.93 0.90 0.92 | 0.98 0.94 0.90 0.92 | 0.98 0.93 0.91 0.91 | 0.98 0.94 0.90 0.90
+   HOME AGAIN: beats 1-8 0.64 0.56 0.65 0.77 | 9-24 0.75 0.69 0.77 0.81
+   a room never seen, right after: beats 1-8 0.51 0.60 0.66 0.65 | 9-24 0.71 0.74 0.82 0.87
+## c_k2_norule
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.47 0.46 0.49 0.54 | 9-24 0.69 0.68 0.63 0.80 | last quarter 0.95 0.92 0.90 0.92
+   room 2: beats 1-8 0.48 0.56 0.63 0.68 | 9-24 0.75 0.81 0.85 0.85 | last quarter 0.97 0.95 0.96 0.97
+   room 3: beats 1-8 0.57 0.61 0.64 0.67 | 9-24 0.79 0.85 0.87 0.87 | last quarter 0.99 0.99 0.98 0.99
+   room 4: beats 1-8 0.59 0.66 0.64 0.71 | 9-24 0.82 0.88 0.84 0.89 | last quarter 0.99 1.00 0.99 0.99
+   room 5: beats 1-8 0.63 0.65 0.65 0.72 | 9-24 0.82 0.86 0.85 0.88 | last quarter 0.99 1.00 0.99 1.00
+   room 6: beats 1-8 0.66 0.67 0.62 0.70 | 9-24 0.86 0.86 0.85 0.88 | last quarter 1.00 1.00 0.99 0.99
+   room 7: beats 1-8 0.65 0.67 0.65 0.70 | 9-24 0.85 0.86 0.84 0.89 | last quarter 0.99 1.00 0.99 1.00
+   room 8: beats 1-8 0.67 0.67 0.67 0.70 | 9-24 0.87 0.85 0.85 0.88 | last quarter 1.00 1.00 1.00 1.00
+   room 9: beats 1-8 0.68 0.67 0.64 0.69 | 9-24 0.86 0.88 0.86 0.90 | last quarter 0.99 1.00 1.00 1.00
+   room 10: beats 1-8 0.71 0.63 0.67 0.72 | 9-24 0.88 0.88 0.86 0.89 | last quarter 1.00 1.00 1.00 0.99
+   room 11: beats 1-8 0.69 0.71 0.63 0.69 | 9-24 0.87 0.88 0.86 0.89 | last quarter 1.00 1.00 1.00 0.99
+   room 12: beats 1-8 0.68 0.64 0.67 0.69 | 9-24 0.87 0.89 0.86 0.89 | last quarter 0.99 1.00 1.00 0.99
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.66 0.70 0.72 0.77 | 0.76 0.80 0.78 0.83 | 0.80 0.80 0.78 0.82 | 0.81 0.81 0.79 0.83
+   last quarter of a room, by quarter of life:   0.97 0.95 0.95 0.96 | 0.99 1.00 0.99 0.99 | 0.99 1.00 1.00 1.00 | 1.00 1.00 1.00 0.99
+   HOME AGAIN: beats 1-8 0.96 0.97 0.96 0.96 | 9-24 0.99 0.99 0.98 0.97
+   a room never seen, right after: beats 1-8 0.74 0.68 0.68 0.68 | 9-24 0.87 0.89 0.86 0.92
+## c_k2_others
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.67 0.64 0.52 0.60 | 9-24 0.82 0.85 0.58 0.71 | last quarter 1.00 0.99 0.93 0.96
+   room 2: beats 1-8 0.70 0.64 0.65 0.66 | 9-24 0.85 0.83 0.82 0.83 | last quarter 0.99 0.97 0.96 0.97
+   room 3: beats 1-8 0.68 0.65 0.61 0.71 | 9-24 0.86 0.87 0.85 0.87 | last quarter 0.99 0.98 0.98 0.99
+   room 4: beats 1-8 0.71 0.66 0.64 0.70 | 9-24 0.88 0.86 0.85 0.88 | last quarter 0.99 0.98 0.99 0.99
+   room 5: beats 1-8 0.72 0.70 0.67 0.68 | 9-24 0.87 0.87 0.85 0.87 | last quarter 0.99 0.99 0.99 0.99
+   room 6: beats 1-8 0.68 0.68 0.68 0.71 | 9-24 0.86 0.88 0.88 0.89 | last quarter 0.99 0.99 0.99 0.99
+   room 7: beats 1-8 0.70 0.67 0.70 0.73 | 9-24 0.89 0.86 0.87 0.88 | last quarter 1.00 0.99 0.99 0.99
+   room 8: beats 1-8 0.67 0.71 0.70 0.70 | 9-24 0.88 0.89 0.88 0.87 | last quarter 1.00 0.99 0.99 0.99
+   room 9: beats 1-8 0.70 0.69 0.69 0.69 | 9-24 0.88 0.90 0.88 0.89 | last quarter 0.99 1.00 0.99 0.99
+   room 10: beats 1-8 0.70 0.71 0.74 0.74 | 9-24 0.87 0.88 0.88 0.89 | last quarter 0.99 0.99 0.99 0.99
+   room 11: beats 1-8 0.35 0.34 0.33 0.34 | 9-24 0.54 0.56 0.55 0.60 | last quarter 0.84 0.82 0.83 0.84
+   room 12: beats 1-8 0.53 0.61 0.53 0.52 | 9-24 0.75 0.78 0.77 0.79 | last quarter 0.97 0.96 0.95 0.93
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.79 0.78 0.70 0.75 | 0.81 0.81 0.79 0.82 | 0.82 0.82 0.82 0.82 | 0.66 0.68 0.67 0.68
+   last quarter of a room, by quarter of life:   0.99 0.98 0.96 0.97 | 0.99 0.99 0.99 0.99 | 0.99 0.99 0.99 0.99 | 0.93 0.92 0.93 0.92
+   HOME AGAIN: beats 1-8 0.83 0.79 0.68 0.74 | 9-24 0.93 0.89 0.85 0.85
+   a room never seen, right after: beats 1-8 0.53 0.54 0.55 0.47 | 9-24 0.79 0.79 0.76 0.82
+## c_k3_dice
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.67 0.64 0.52 0.60 | 9-24 0.82 0.85 0.58 0.71 | last quarter 1.00 0.99 0.93 0.96
+   room 2: beats 1-8 0.67 0.60 0.60 0.58 | 9-24 0.78 0.76 0.72 0.68 | last quarter 0.98 0.95 0.92 0.93
+   room 3: beats 1-8 0.60 0.59 0.54 0.62 | 9-24 0.78 0.75 0.72 0.72 | last quarter 0.97 0.92 0.91 0.92
+   room 4: beats 1-8 0.66 0.57 0.55 0.58 | 9-24 0.77 0.74 0.70 0.72 | last quarter 0.97 0.94 0.92 0.93
+   room 5: beats 1-8 0.67 0.61 0.52 0.58 | 9-24 0.74 0.77 0.69 0.69 | last quarter 0.95 0.93 0.93 0.92
+   room 6: beats 1-8 0.62 0.57 0.51 0.63 | 9-24 0.77 0.78 0.74 0.74 | last quarter 0.97 0.93 0.93 0.92
+   room 7: beats 1-8 0.62 0.58 0.56 0.66 | 9-24 0.76 0.75 0.72 0.74 | last quarter 0.95 0.94 0.91 0.92
+   room 8: beats 1-8 0.61 0.60 0.61 0.63 | 9-24 0.77 0.74 0.75 0.73 | last quarter 0.94 0.94 0.92 0.93
+   room 9: beats 1-8 0.62 0.56 0.59 0.61 | 9-24 0.75 0.77 0.72 0.75 | last quarter 0.95 0.92 0.94 0.93
+   room 10: beats 1-8 0.65 0.59 0.62 0.66 | 9-24 0.79 0.79 0.77 0.77 | last quarter 0.96 0.94 0.92 0.94
+   room 11: beats 1-8 0.61 0.64 0.59 0.65 | 9-24 0.77 0.78 0.73 0.75 | last quarter 0.95 0.94 0.94 0.92
+   room 12: beats 1-8 0.63 0.61 0.59 0.60 | 9-24 0.78 0.80 0.75 0.74 | last quarter 0.95 0.93 0.94 0.92
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.75 0.73 0.63 0.67 | 0.72 0.70 0.65 0.68 | 0.72 0.70 0.68 0.70 | 0.73 0.73 0.70 0.72
+   last quarter of a room, by quarter of life:   0.98 0.96 0.92 0.94 | 0.96 0.94 0.93 0.92 | 0.95 0.93 0.93 0.93 | 0.95 0.94 0.94 0.92
+   HOME AGAIN: beats 1-8 0.74 0.73 0.67 0.66 | 9-24 0.91 0.88 0.82 0.81
+   a room never seen, right after: beats 1-8 0.72 0.69 0.66 0.63 | 9-24 0.85 0.85 0.81 0.82
+## c_k3_main
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.67 0.64 0.52 0.60 | 9-24 0.82 0.85 0.58 0.71 | last quarter 1.00 0.99 0.93 0.96
+   room 2: beats 1-8 0.70 0.64 0.65 0.66 | 9-24 0.85 0.83 0.82 0.83 | last quarter 0.99 0.97 0.96 0.97
+   room 3: beats 1-8 0.68 0.65 0.61 0.71 | 9-24 0.86 0.87 0.85 0.87 | last quarter 0.99 0.98 0.98 0.99
+   room 4: beats 1-8 0.71 0.66 0.64 0.70 | 9-24 0.88 0.86 0.85 0.88 | last quarter 0.99 0.98 0.99 0.99
+   room 5: beats 1-8 0.72 0.70 0.67 0.68 | 9-24 0.87 0.87 0.85 0.87 | last quarter 0.99 0.99 0.99 0.99
+   room 6: beats 1-8 0.68 0.68 0.68 0.71 | 9-24 0.86 0.88 0.88 0.89 | last quarter 0.99 0.99 0.99 0.99
+   room 7: beats 1-8 0.70 0.67 0.70 0.73 | 9-24 0.89 0.86 0.87 0.88 | last quarter 1.00 0.99 0.99 0.99
+   room 8: beats 1-8 0.67 0.71 0.70 0.70 | 9-24 0.88 0.89 0.88 0.87 | last quarter 1.00 0.99 0.99 0.99
+   room 9: beats 1-8 0.70 0.69 0.69 0.69 | 9-24 0.88 0.90 0.88 0.89 | last quarter 0.99 1.00 0.99 0.99
+   room 10: beats 1-8 0.70 0.71 0.74 0.74 | 9-24 0.87 0.88 0.88 0.89 | last quarter 0.99 0.99 0.99 0.99
+   room 11: beats 1-8 0.67 0.70 0.66 0.70 | 9-24 0.88 0.89 0.88 0.89 | last quarter 1.00 0.99 1.00 0.99
+   room 12: beats 1-8 0.70 0.71 0.70 0.66 | 9-24 0.87 0.91 0.86 0.89 | last quarter 0.99 1.00 1.00 0.99
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.79 0.78 0.70 0.75 | 0.81 0.81 0.79 0.82 | 0.82 0.82 0.82 0.82 | 0.81 0.83 0.82 0.83
+   last quarter of a room, by quarter of life:   0.99 0.98 0.96 0.97 | 0.99 0.99 0.99 0.99 | 0.99 0.99 0.99 0.99 | 0.99 0.99 1.00 0.99
+   HOME AGAIN: beats 1-8 0.79 0.74 0.73 0.70 | 9-24 0.92 0.90 0.88 0.85
+   a room never seen, right after: beats 1-8 0.74 0.73 0.68 0.68 | 9-24 0.89 0.89 0.88 0.89
+## c_k3_mute
+MEMORY ALONE SILENT (what is recalled never reaches the wishes; the core lives on)
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.38 0.42 0.31 0.58 | 9-24 0.28 0.39 0.44 0.55 | last quarter 0.42 0.52 0.47 0.69
+   room 2: beats 1-8 0.39 0.45 0.47 0.59 | 9-24 0.46 0.53 0.50 0.64 | last quarter 0.50 0.52 0.49 0.65
+   room 3: beats 1-8 0.45 0.47 0.49 0.60 | 9-24 0.49 0.52 0.50 0.69 | last quarter 0.52 0.51 0.48 0.70
+   room 4: beats 1-8 0.50 0.47 0.51 0.56 | 9-24 0.56 0.51 0.50 0.66 | last quarter 0.55 0.53 0.48 0.67
+   room 5: beats 1-8 0.54 0.50 0.50 0.60 | 9-24 0.53 0.53 0.51 0.64 | last quarter 0.57 0.52 0.51 0.68
+   room 6: beats 1-8 0.51 0.49 0.47 0.59 | 9-24 0.58 0.52 0.53 0.65 | last quarter 0.58 0.53 0.50 0.68
+   room 7: beats 1-8 0.57 0.48 0.48 0.62 | 9-24 0.59 0.50 0.52 0.66 | last quarter 0.58 0.52 0.50 0.68
+   room 8: beats 1-8 0.50 0.53 0.50 0.58 | 9-24 0.60 0.52 0.50 0.63 | last quarter 0.57 0.51 0.49 0.65
+   room 9: beats 1-8 0.55 0.46 0.46 0.58 | 9-24 0.56 0.52 0.51 0.67 | last quarter 0.60 0.52 0.49 0.67
+   room 10: beats 1-8 0.56 0.49 0.46 0.60 | 9-24 0.60 0.51 0.53 0.65 | last quarter 0.59 0.52 0.51 0.70
+   room 11: beats 1-8 0.49 0.49 0.48 0.61 | 9-24 0.60 0.53 0.50 0.64 | last quarter 0.59 0.49 0.50 0.66
+   room 12: beats 1-8 0.54 0.46 0.51 0.57 | 9-24 0.61 0.54 0.53 0.64 | last quarter 0.59 0.52 0.50 0.66
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.41 0.47 0.46 0.61 | 0.54 0.51 0.51 0.63 | 0.57 0.51 0.50 0.63 | 0.58 0.51 0.51 0.63
+   last quarter of a room, by quarter of life:   0.48 0.52 0.48 0.68 | 0.56 0.53 0.50 0.68 | 0.58 0.52 0.50 0.67 | 0.59 0.51 0.50 0.67
+   HOME AGAIN: beats 1-8 0.51 0.49 0.47 0.56 | 9-24 0.59 0.51 0.53 0.65
+   a room never seen, right after: beats 1-8 0.60 0.48 0.47 0.58 | 9-24 0.57 0.51 0.50 0.66
+## c_k3_nonight
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.67 0.64 0.52 0.60 | 9-24 0.82 0.85 0.58 0.71 | last quarter 1.00 0.99 0.93 0.96
+   room 2: beats 1-8 0.70 0.64 0.62 0.60 | 9-24 0.84 0.81 0.77 0.70 | last quarter 1.00 0.98 0.96 0.95
+   room 3: beats 1-8 0.64 0.66 0.57 0.62 | 9-24 0.83 0.85 0.74 0.74 | last quarter 1.00 0.99 0.97 0.97
+   room 4: beats 1-8 0.70 0.64 0.63 0.57 | 9-24 0.83 0.84 0.73 0.71 | last quarter 1.00 0.98 0.97 0.96
+   room 5: beats 1-8 0.69 0.68 0.64 0.59 | 9-24 0.81 0.84 0.74 0.68 | last quarter 0.99 0.99 0.98 0.96
+   room 6: beats 1-8 0.67 0.67 0.59 0.60 | 9-24 0.83 0.84 0.74 0.73 | last quarter 0.99 0.99 0.98 0.95
+   room 7: beats 1-8 0.65 0.66 0.62 0.64 | 9-24 0.83 0.82 0.75 0.74 | last quarter 0.99 0.99 0.97 0.95
+   room 8: beats 1-8 0.66 0.69 0.65 0.62 | 9-24 0.82 0.83 0.76 0.71 | last quarter 0.99 0.99 0.97 0.94
+   room 9: beats 1-8 0.67 0.64 0.62 0.63 | 9-24 0.82 0.84 0.75 0.73 | last quarter 0.99 0.99 0.97 0.92
+   room 10: beats 1-8 0.67 0.67 0.63 0.64 | 9-24 0.82 0.82 0.75 0.73 | last quarter 0.99 0.99 0.96 0.94
+   room 11: beats 1-8 0.64 0.70 0.62 0.63 | 9-24 0.82 0.85 0.73 0.74 | last quarter 0.99 0.99 0.96 0.92
+   room 12: beats 1-8 0.64 0.67 0.64 0.61 | 9-24 0.82 0.85 0.73 0.72 | last quarter 0.99 0.99 0.95 0.92
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.77 0.77 0.65 0.68 | 0.78 0.78 0.70 0.67 | 0.77 0.77 0.71 0.69 | 0.76 0.79 0.70 0.70
+   last quarter of a room, by quarter of life:   1.00 0.99 0.95 0.96 | 1.00 0.99 0.98 0.95 | 0.99 0.99 0.97 0.94 | 0.99 0.99 0.96 0.93
+   HOME AGAIN: beats 1-8 0.78 0.73 0.63 0.65 | 9-24 0.89 0.85 0.78 0.74
+   a room never seen, right after: beats 1-8 0.73 0.69 0.63 0.58 | 9-24 0.84 0.85 0.79 0.76
+## c_k3_norule
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.67 0.64 0.52 0.60 | 9-24 0.82 0.85 0.58 0.71 | last quarter 1.00 0.99 0.94 0.96
+   room 2: beats 1-8 0.69 0.64 0.65 0.65 | 9-24 0.85 0.83 0.82 0.82 | last quarter 0.99 0.97 0.97 0.97
+   room 3: beats 1-8 0.68 0.64 0.61 0.71 | 9-24 0.86 0.87 0.86 0.87 | last quarter 0.98 0.98 0.98 0.99
+   room 4: beats 1-8 0.71 0.67 0.64 0.70 | 9-24 0.88 0.86 0.86 0.88 | last quarter 0.99 0.98 0.99 0.99
+   room 5: beats 1-8 0.71 0.70 0.67 0.70 | 9-24 0.87 0.88 0.85 0.88 | last quarter 0.99 0.99 0.99 0.99
+   room 6: beats 1-8 0.68 0.68 0.66 0.71 | 9-24 0.87 0.88 0.88 0.89 | last quarter 0.99 0.99 0.99 1.00
+   room 7: beats 1-8 0.71 0.68 0.69 0.73 | 9-24 0.88 0.86 0.87 0.89 | last quarter 1.00 0.99 0.99 1.00
+   room 8: beats 1-8 0.68 0.71 0.71 0.71 | 9-24 0.89 0.89 0.87 0.86 | last quarter 1.00 1.00 0.99 0.99
+   room 9: beats 1-8 0.70 0.69 0.69 0.69 | 9-24 0.88 0.90 0.88 0.89 | last quarter 0.99 1.00 0.99 0.99
+   room 10: beats 1-8 0.71 0.70 0.73 0.74 | 9-24 0.88 0.88 0.88 0.89 | last quarter 1.00 0.99 0.99 0.99
+   room 11: beats 1-8 0.68 0.71 0.68 0.70 | 9-24 0.89 0.89 0.88 0.89 | last quarter 1.00 0.99 1.00 0.99
+   room 12: beats 1-8 0.69 0.71 0.70 0.67 | 9-24 0.87 0.91 0.88 0.89 | last quarter 0.99 1.00 1.00 0.99
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.79 0.78 0.70 0.75 | 0.81 0.81 0.79 0.82 | 0.82 0.82 0.82 0.82 | 0.82 0.83 0.82 0.83
+   last quarter of a room, by quarter of life:   0.99 0.98 0.96 0.97 | 0.99 0.99 0.99 0.99 | 0.99 1.00 0.99 0.99 | 0.99 0.99 1.00 0.99
+   HOME AGAIN: beats 1-8 0.82 0.78 0.81 0.82 | 9-24 0.93 0.91 0.93 0.94
+   a room never seen, right after: beats 1-8 0.73 0.70 0.67 0.68 | 9-24 0.89 0.89 0.88 0.91
+## c_k3_others
+cells at end, births 301,302,303,304 | kinds it never lived | 12 rooms of 256 beats in one uncut life (3136 beats)
+   room 1: beats 1-8 0.57 0.48 0.50 0.52 | 9-24 0.75 0.83 0.60 0.77 | last quarter 1.00 0.98 0.89 0.95
+   room 2: beats 1-8 0.53 0.67 0.69 0.72 | 9-24 0.87 0.90 0.90 0.93 | last quarter 1.00 0.99 0.98 0.99
+   room 3: beats 1-8 0.62 0.71 0.68 0.75 | 9-24 0.91 0.92 0.94 0.93 | last quarter 1.00 0.99 1.00 1.00
+   room 4: beats 1-8 0.70 0.71 0.72 0.76 | 9-24 0.91 0.91 0.93 0.93 | last quarter 1.00 1.00 1.00 1.00
+   room 5: beats 1-8 0.69 0.73 0.69 0.73 | 9-24 0.92 0.95 0.94 0.94 | last quarter 1.00 1.00 1.00 1.00
+   room 6: beats 1-8 0.72 0.74 0.66 0.76 | 9-24 0.93 0.93 0.93 0.95 | last quarter 1.00 1.00 1.00 0.99
+   room 7: beats 1-8 0.74 0.72 0.68 0.76 | 9-24 0.93 0.93 0.93 0.94 | last quarter 1.00 1.00 1.00 1.00
+   room 8: beats 1-8 0.76 0.76 0.72 0.74 | 9-24 0.96 0.93 0.92 0.95 | last quarter 1.00 1.00 1.00 1.00
+   room 9: beats 1-8 0.77 0.70 0.67 0.76 | 9-24 0.94 0.93 0.94 0.96 | last quarter 1.00 1.00 1.00 1.00
+   room 10: beats 1-8 0.75 0.72 0.73 0.76 | 9-24 0.94 0.96 0.95 0.94 | last quarter 1.00 1.00 1.00 1.00
+   room 11: beats 1-8 0.40 0.39 0.34 0.43 | 9-24 0.65 0.68 0.59 0.59 | last quarter 0.89 0.85 0.88 0.86
+   room 12: beats 1-8 0.60 0.57 0.55 0.59 | 9-24 0.77 0.85 0.76 0.81 | last quarter 0.96 0.97 0.96 0.97
+   FIRST 24 BEATS OF A ROOM, by quarter of life: 0.75 0.79 0.75 0.81 | 0.85 0.86 0.85 0.88 | 0.88 0.86 0.85 0.88 | 0.72 0.74 0.69 0.72
+   last quarter of a room, by quarter of life:   1.00 0.99 0.96 0.98 | 1.00 1.00 1.00 1.00 | 1.00 1.00 1.00 1.00 | 0.95 0.94 0.95 0.94
+   HOME AGAIN: beats 1-8 0.80 0.67 0.81 0.93 | 9-24 0.95 0.88 0.94 0.96
+   a room never seen, right after: beats 1-8 0.59 0.58 0.53 0.53 | 9-24 0.82 0.82 0.82 0.83
+## d_back
+cells at end, births 301,302,303,304 |  | 12 rooms, then all of them again | 316 s
+   new rooms, first 24 beats: first half 0.69 0.70 0.65 0.71 | second half 0.75 0.75 0.74 0.76 | end of a room 0.98 0.98 0.98 0.98
+   BACK beats 1-8: all 0.91 0.83 0.83 0.85 | 1-3 rooms ago 0.98 0.91 0.93 0.92 | 4-6 0.94 0.87 0.84 0.84 | older 0.85 0.76 0.77 0.81 | never seen 0.60 0.60 0.57 0.60
+   BACK beats 9-16: all 0.94 0.91 0.90 0.90 | never seen 0.82 0.83 0.78 0.83
+## d_back_norule
+cells at end, births 301,302,303,304 | WAKE=2 | 12 rooms, then all of them again | 297 s
+   new rooms, first 24 beats: first half 0.69 0.70 0.65 0.71 | second half 0.75 0.75 0.74 0.76 | end of a room 0.98 0.98 0.98 0.98
+   BACK beats 1-8: all 0.81 0.78 0.82 0.80 | 1-3 rooms ago 0.88 0.85 0.89 0.88 | 4-6 0.82 0.75 0.82 0.79 | older 0.77 0.76 0.79 0.76 | never seen 0.60 0.57 0.58 0.58
+   BACK beats 9-16: all 0.90 0.89 0.89 0.89 | never seen 0.82 0.80 0.76 0.80
