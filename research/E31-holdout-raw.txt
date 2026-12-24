@@ -1,0 +1,64 @@
+hunger WAKE=.4 REV=0 wire 78 | names back 0.889 (never 0.669) | does 1-8 0.824 1-16 0.875 | new first 24 0.799 end 0.999 | names 9-16 0.963, does never 1-16 0.773 | 67 s
+hunger WAKE=.4 REV=0 wire 79 | names back 0.922 (never 0.672) | does 1-8 0.842 1-16 0.900 | new first 24 0.787 end 0.997 | names 9-16 0.980, does never 1-16 0.783 | 65 s
+hunger WAKE=.4 REV=0 wire 80 | names back 0.821 (never 0.674) | does 1-8 0.729 1-16 0.814 | new first 24 0.790 end 0.990 | names 9-16 0.950, does never 1-16 0.785 | 64 s
+hunger WAKE=.4 REV=0 wire 81 | names back 0.888 (never 0.664) | does 1-8 0.854 1-16 0.904 | new first 24 0.815 end 0.997 | names 9-16 0.970, does never 1-16 0.810 | 79 s
+hunger WAKE=.4 REV=1 wire 78 | names back 0.947 (never 0.669) | does 1-8 0.907 1-16 0.937 | new first 24 0.802 end 0.999 | names 9-16 0.983, does never 1-16 0.804 | 67 s
+hunger WAKE=.4 REV=1 wire 79 | names back 0.943 (never 0.683) | does 1-8 0.897 1-16 0.930 | new first 24 0.773 end 0.996 | names 9-16 0.984, does never 1-16 0.795 | 69 s
+hunger WAKE=.4 REV=1 wire 80 | names back 0.916 (never 0.683) | does 1-8 0.884 1-16 0.915 | new first 24 0.787 end 0.989 | names 9-16 0.969, does never 1-16 0.780 | 71 s
+hunger WAKE=.4 REV=1 wire 81 | names back 0.934 (never 0.680) | does 1-8 0.895 1-16 0.929 | new first 24 0.808 end 0.998 | names 9-16 0.980, does never 1-16 0.801 | 93 s
+hunger WAKE=2 REV=0 wire 78 | names back 0.802 (never 0.651) | does 1-8 0.766 1-16 0.837 | new first 24 0.801 end 0.999 | names 9-16 0.932, does never 1-16 0.774 | 67 s
+hunger WAKE=2 REV=0 wire 79 | names back 0.812 (never 0.665) | does 1-8 0.767 1-16 0.835 | new first 24 0.783 end 0.998 | names 9-16 0.935, does never 1-16 0.764 | 65 s
+hunger WAKE=2 REV=0 wire 80 | names back 0.755 (never 0.635) | does 1-8 0.706 1-16 0.800 | new first 24 0.789 end 0.990 | names 9-16 0.928, does never 1-16 0.757 | 64 s
+hunger WAKE=2 REV=0 wire 81 | names back 0.806 (never 0.645) | does 1-8 0.775 1-16 0.844 | new first 24 0.815 end 0.997 | names 9-16 0.937, does never 1-16 0.785 | 67 s
+hunger WAKE=2 REV=1 wire 78 | names back 0.881 (never 0.636) | does 1-8 0.863 1-16 0.899 | new first 24 0.800 end 0.999 | names 9-16 0.938, does never 1-16 0.777 | 69 s
+hunger WAKE=2 REV=1 wire 79 | names back 0.863 (never 0.634) | does 1-8 0.836 1-16 0.875 | new first 24 0.773 end 0.996 | names 9-16 0.934, does never 1-16 0.748 | 68 s
+hunger WAKE=2 REV=1 wire 80 | names back 0.843 (never 0.662) | does 1-8 0.838 1-16 0.880 | new first 24 0.787 end 0.987 | names 9-16 0.944, does never 1-16 0.763 | 71 s
+hunger WAKE=2 REV=1 wire 81 | names back 0.909 (never 0.663) | does 1-8 0.879 1-16 0.919 | new first 24 0.809 end 0.998 | names 9-16 0.980, does never 1-16 0.793 | 96 s
+lived WAKE=.4 REV=0 wire 78 | names back 0.828 (never 0.671) | does 1-8 0.754 1-16 0.835 | new first 24 0.787 end 0.996 | names 9-16 0.934, does never 1-16 0.775 | 85 s
+lived WAKE=.4 REV=0 wire 79 | names back 0.942 (never 0.664) | does 1-8 0.821 1-16 0.873 | new first 24 0.782 end 0.996 | names 9-16 0.983, does never 1-16 0.754 | 89 s
+lived WAKE=.4 REV=0 wire 80 | names back 0.858 (never 0.670) | does 1-8 0.763 1-16 0.840 | new first 24 0.783 end 0.991 | names 9-16 0.955, does never 1-16 0.770 | 79 s
+lived WAKE=.4 REV=0 wire 81 | names back 0.833 (never 0.672) | does 1-8 0.748 1-16 0.835 | new first 24 0.802 end 0.991 | names 9-16 0.963, does never 1-16 0.773 | 99 s
+lived WAKE=.4 REV=1 wire 78 | names back 0.934 (never 0.670) | does 1-8 0.910 1-16 0.941 | new first 24 0.789 end 0.996 | names 9-16 0.982, does never 1-16 0.767 | 96 s
+lived WAKE=.4 REV=1 wire 79 | names back 0.978 (never 0.660) | does 1-8 0.934 1-16 0.955 | new first 24 0.773 end 0.994 | names 9-16 0.995, does never 1-16 0.743 | 76 s
+lived WAKE=.4 REV=1 wire 80 | names back 0.930 (never 0.677) | does 1-8 0.896 1-16 0.922 | new first 24 0.784 end 0.988 | names 9-16 0.974, does never 1-16 0.756 | 103 s
+lived WAKE=.4 REV=1 wire 81 | names back 0.907 (never 0.654) | does 1-8 0.880 1-16 0.922 | new first 24 0.798 end 0.992 | names 9-16 0.975, does never 1-16 0.770 | 112 s
+lived WAKE=2 REV=0 wire 78 | names back 0.713 (never 0.637) | does 1-8 0.687 1-16 0.792 | new first 24 0.787 end 0.996 | names 9-16 0.907, does never 1-16 0.758 | 85 s
+lived WAKE=2 REV=0 wire 79 | names back 0.762 (never 0.629) | does 1-8 0.711 1-16 0.797 | new first 24 0.783 end 0.996 | names 9-16 0.921, does never 1-16 0.741 | 70 s
+lived WAKE=2 REV=0 wire 80 | names back 0.741 (never 0.614) | does 1-8 0.715 1-16 0.807 | new first 24 0.783 end 0.991 | names 9-16 0.918, does never 1-16 0.746 | 78 s
+lived WAKE=2 REV=0 wire 81 | names back 0.723 (never 0.639) | does 1-8 0.693 1-16 0.790 | new first 24 0.803 end 0.991 | names 9-16 0.916, does never 1-16 0.753 | 99 s
+lived WAKE=2 REV=1 wire 78 | names back 0.836 (never 0.653) | does 1-8 0.824 1-16 0.886 | new first 24 0.789 end 0.996 | names 9-16 0.952, does never 1-16 0.752 | 94 s
+lived WAKE=2 REV=1 wire 79 | names back 0.835 (never 0.631) | does 1-8 0.831 1-16 0.888 | new first 24 0.774 end 0.995 | names 9-16 0.950, does never 1-16 0.748 | 78 s
+lived WAKE=2 REV=1 wire 80 | names back 0.818 (never 0.658) | does 1-8 0.819 1-16 0.868 | new first 24 0.783 end 0.988 | names 9-16 0.920, does never 1-16 0.756 | 109 s
+lived WAKE=2 REV=1 wire 81 | names back 0.834 (never 0.651) | does 1-8 0.830 1-16 0.883 | new first 24 0.802 end 0.991 | names 9-16 0.949, does never 1-16 0.764 | 103 s
+moved WAKE=.4 REV=0 wire 78 | names back 0.399 (never 0.580) | does 1-8 0.504 1-16 0.631 | new first 24 0.727 end 0.970 | names 9-16 0.689, does never 1-16 0.691 | 173 s
+moved WAKE=.4 REV=0 wire 79 | names back 0.342 (never 0.601) | does 1-8 0.515 1-16 0.638 | new first 24 0.720 end 0.978 | names 9-16 0.664, does never 1-16 0.699 | 160 s
+moved WAKE=.4 REV=0 wire 80 | names back 0.401 (never 0.596) | does 1-8 0.520 1-16 0.637 | new first 24 0.717 end 0.964 | names 9-16 0.701, does never 1-16 0.688 | 111 s
+moved WAKE=.4 REV=0 wire 81 | names back 0.391 (never 0.574) | does 1-8 0.515 1-16 0.635 | new first 24 0.723 end 0.971 | names 9-16 0.679, does never 1-16 0.687 | 105 s
+moved WAKE=.4 REV=1 wire 78 | names back 0.327 (never 0.578) | does 1-8 0.412 1-16 0.558 | new first 24 0.724 end 0.971 | names 9-16 0.643, does never 1-16 0.697 | 132 s
+moved WAKE=.4 REV=1 wire 79 | names back 0.310 (never 0.587) | does 1-8 0.436 1-16 0.578 | new first 24 0.717 end 0.979 | names 9-16 0.633, does never 1-16 0.697 | 174 s
+moved WAKE=.4 REV=1 wire 80 | names back 0.350 (never 0.583) | does 1-8 0.448 1-16 0.582 | new first 24 0.711 end 0.962 | names 9-16 0.664, does never 1-16 0.695 | 115 s
+moved WAKE=.4 REV=1 wire 81 | names back 0.361 (never 0.590) | does 1-8 0.455 1-16 0.591 | new first 24 0.725 end 0.966 | names 9-16 0.653, does never 1-16 0.689 | 93 s
+moved WAKE=2 REV=0 wire 78 | names back 0.417 (never 0.563) | does 1-8 0.501 1-16 0.622 | new first 24 0.729 end 0.971 | names 9-16 0.691, does never 1-16 0.682 | 161 s
+moved WAKE=2 REV=0 wire 79 | names back 0.457 (never 0.574) | does 1-8 0.523 1-16 0.635 | new first 24 0.721 end 0.979 | names 9-16 0.716, does never 1-16 0.671 | 125 s
+moved WAKE=2 REV=0 wire 80 | names back 0.449 (never 0.576) | does 1-8 0.503 1-16 0.619 | new first 24 0.717 end 0.963 | names 9-16 0.708, does never 1-16 0.697 | 115 s
+moved WAKE=2 REV=0 wire 81 | names back 0.426 (never 0.561) | does 1-8 0.518 1-16 0.628 | new first 24 0.724 end 0.971 | names 9-16 0.691, does never 1-16 0.684 | 127 s
+moved WAKE=2 REV=1 wire 78 | names back 0.380 (never 0.573) | does 1-8 0.449 1-16 0.566 | new first 24 0.725 end 0.971 | names 9-16 0.634, does never 1-16 0.693 | 169 s
+moved WAKE=2 REV=1 wire 79 | names back 0.378 (never 0.588) | does 1-8 0.448 1-16 0.583 | new first 24 0.716 end 0.980 | names 9-16 0.664, does never 1-16 0.681 | 178 s
+moved WAKE=2 REV=1 wire 80 | names back 0.394 (never 0.573) | does 1-8 0.461 1-16 0.581 | new first 24 0.711 end 0.961 | names 9-16 0.652, does never 1-16 0.678 | 132 s
+moved WAKE=2 REV=1 wire 81 | names back 0.373 (never 0.576) | does 1-8 0.443 1-16 0.579 | new first 24 0.725 end 0.965 | names 9-16 0.665, does never 1-16 0.698 | 97 s
+rhythm WAKE=.4 REV=0 wire 78 | names back 0.945 (never 0.570) | does 1-8 0.925 1-16 0.925 | new first 24 0.723 end 0.965 | visits 2-4 0.921, 5-8 0.962 | 68 s
+rhythm WAKE=.4 REV=0 wire 79 | names back 0.975 (never 0.559) | does 1-8 0.954 1-16 0.954 | new first 24 0.726 end 0.981 | visits 2-4 0.954, 5-8 0.990 | 65 s
+rhythm WAKE=.4 REV=0 wire 80 | names back 0.939 (never 0.577) | does 1-8 0.898 1-16 0.898 | new first 24 0.714 end 0.970 | visits 2-4 0.898, 5-8 0.970 | 71 s
+rhythm WAKE=.4 REV=0 wire 81 | names back 0.933 (never 0.551) | does 1-8 0.906 1-16 0.906 | new first 24 0.730 end 0.965 | visits 2-4 0.902, 5-8 0.956 | 70 s
+rhythm WAKE=.4 REV=1 wire 78 | names back 0.968 (never 0.550) | does 1-8 0.968 1-16 0.968 | new first 24 0.719 end 0.995 | visits 2-4 0.935, 5-8 0.993 | 68 s
+rhythm WAKE=.4 REV=1 wire 79 | names back 0.981 (never 0.576) | does 1-8 0.977 1-16 0.977 | new first 24 0.728 end 0.997 | visits 2-4 0.961, 5-8 0.995 | 70 s
+rhythm WAKE=.4 REV=1 wire 80 | names back 0.964 (never 0.559) | does 1-8 0.950 1-16 0.950 | new first 24 0.711 end 0.982 | visits 2-4 0.934, 5-8 0.987 | 74 s
+rhythm WAKE=.4 REV=1 wire 81 | names back 0.962 (never 0.570) | does 1-8 0.957 1-16 0.957 | new first 24 0.729 end 0.988 | visits 2-4 0.930, 5-8 0.986 | 73 s
+rhythm WAKE=2 REV=0 wire 78 | names back 0.911 (never 0.566) | does 1-8 0.881 1-16 0.881 | new first 24 0.726 end 0.956 | visits 2-4 0.877, 5-8 0.937 | 71 s
+rhythm WAKE=2 REV=0 wire 79 | names back 0.881 (never 0.546) | does 1-8 0.825 1-16 0.825 | new first 24 0.730 end 0.927 | visits 2-4 0.856, 5-8 0.899 | 72 s
+rhythm WAKE=2 REV=0 wire 80 | names back 0.880 (never 0.558) | does 1-8 0.841 1-16 0.841 | new first 24 0.715 end 0.939 | visits 2-4 0.849, 5-8 0.904 | 73 s
+rhythm WAKE=2 REV=0 wire 81 | names back 0.882 (never 0.556) | does 1-8 0.840 1-16 0.840 | new first 24 0.731 end 0.937 | visits 2-4 0.858, 5-8 0.900 | 73 s
+rhythm WAKE=2 REV=1 wire 78 | names back 0.943 (never 0.571) | does 1-8 0.932 1-16 0.932 | new first 24 0.724 end 0.985 | visits 2-4 0.902, 5-8 0.974 | 73 s
+rhythm WAKE=2 REV=1 wire 79 | names back 0.956 (never 0.579) | does 1-8 0.949 1-16 0.949 | new first 24 0.736 end 0.973 | visits 2-4 0.928, 5-8 0.978 | 75 s
+rhythm WAKE=2 REV=1 wire 80 | names back 0.940 (never 0.571) | does 1-8 0.930 1-16 0.930 | new first 24 0.713 end 0.964 | visits 2-4 0.907, 5-8 0.965 | 74 s
+rhythm WAKE=2 REV=1 wire 81 | names back 0.943 (never 0.563) | does 1-8 0.930 1-16 0.930 | new first 24 0.735 end 0.969 | visits 2-4 0.911, 5-8 0.966 | 72 s

@@ -7,6 +7,9 @@ THE ORGAN (class Cells)
   night   (only in lives longer than NIGHT beats, SLEEP=1) the stretches that were not foretold are re-lived by the sheets, by children of the useful ones and by new guesses, all starting empty;
           a guess gets a seat only if it lowers what is left unexplained by more than PRICE; nobody else's seat is touched but TURN a night; prior voice = the share of the stretches it explains.
 QUESTION ONE, about each thing in view: what did such a situation mean?       QUESTION TWO (seeds 1301..), about each of its own acts: where will this take me?   both as in ears.py
+  waking  (organ35.py, 12-24 20:50) a place left long ago wakes cells that slept for long. When at least WAKE of all answers come from cells that slept more than REST beats, the voice is dealt out anew among those who know,
+          exp(-TR x mean error of the cells now awake), whatever it had been. After a night every cell has slept long. WAKE=2: without this rule (301-304 were reared so; in 64 beats nothing is left and come back to).
+          REST 64 (12-24 21:40): with 16 it fired by mistake in rooms whose rule keeps turning. Kept by the throw-out exam holdout.py (+.06 to +.11 in kinds never used to choose it, no harm); the comeback rule of organ37.py was thrown out there (-.06 where the world had moved).
 Inborn (given by me): how a cell takes, mends, ages, gives way; the spans; the voice rule; the night; the list of senses and their scale.   Learnt: what an experience means (the lesson), what to do with what is recalled.   Never told: which sense matters, what is good, what to try.
 The organ holds no learnt weight: a life's whole recall is a fixed matrix times its lessons, q[t,j] = sum_s A[t,j,s] lesson_s. While rearing, the cells carry that matrix along instead of the lessons themselves.
    QUEUE=.. python cells.py SLOTS      python cells.py check      python cells.py time LIVES SEEDS"""
@@ -16,7 +19,7 @@ from ears import heads, whole_life
 from infant2 import DEV, K, D, A, W, L
 from torch.nn import functional as f_
 E = lambda k, d: type(d)(os.environ.get(k, d)); MS, MA, KAP, TH, RATE, BETA, ALPHA, PG = E('MS', 24), E('MA', 16), E('KAP', 4.), E('TH', .5), E('RATE', .6), E('BETA', 1.), E('ALPHA', .01), E('PG', .5); C1, C2 = E('MC', 128), E('MC2', 64); LO, HI = [float(x) for x in os.environ.get('SPAN', '1,1024').split(',')]
-SLEEP, NIGHT, GEN, KIDS, SLOTS, LEN, GATE, PRICE, TURN, A0, MUT, FRESH, KEEPB = E('SLEEP', 1), E('NIGHT', 256), E('GEN', 2), E('KIDS', 24), E('SLOTS', 16), E('LEN', 32), E('GATE', .06), E('PRICE', 1.), E('TURN', 2), E('A0', 2.), E('MUT', .15), E('FRESH', .25), E('KEEPB', .25); GROUP, STEP = E('GROUP', 2), 8
+SLEEP, NIGHT, GEN, KIDS, SLOTS, LEN, GATE, PRICE, TURN, A0, MUT, FRESH, KEEPB = E('SLEEP', 1), E('NIGHT', 256), E('GEN', 2), E('KIDS', 24), E('SLOTS', 16), E('LEN', 32), E('GATE', .06), E('PRICE', 1.), E('TURN', 2), E('A0', 2.), E('MUT', .15), E('FRESH', .25), E('KEEPB', .25); GROUP, STEP = E('GROUP', 2), 8; WAKE, REST, TR = E('WAKE', .4), E('REST', 64.), E('TR', 16.)
 FE = D + 2 * A + 1; ONE, TWO = [D, K, 1, 1, W, FE], [A, 1, 1, W, FE]; Q, H = Er.Q, Er.H; E3, EYE, lin = Er.E3, F.EYE, F.lin; r2 = 2 ** .5
 def picks(seed, G, m, always=None):
     g = torch.Generator().manual_seed(seed); pk = (torch.rand(m, G, generator=g) < PG).float(); pk[pk.sum(1) == 0, 0] = 1.
@@ -28,22 +31,26 @@ def adopt(sd, seed): return {**{k: v for k, v in sd.items() if not k.startswith(
 def make(net, seed): return Bd.Born(adopt(Bd.make('wide', seed % 1000).state_dict(), seed)) if net == 'cells' else Er.make(net, seed)
 Er.FIXED = Er.FIXED + ('PK1', 'PK2')
 class Cells:
-    PARTS = ('pk', 'span', 'P', 'P2', 'V', 'cnt', 'last', 'L', 'pri', 'use', 'age')
+    PARTS = ('pk', 'span', 'P', 'P2', 'V', 'cnt', 'last', 'L', 'pri', 'use', 'age', 'X', 'N', 'W')
     def __init__(s, pk, span, sizes, c, out):      # pk: lives x sheets x senses
         B, m, G = pk.shape; z = lambda *d: torch.zeros(B, m, *d, device=DEV); s.pk, s.span, s.B, s.m, s.c, s.out, s.sizes = pk, span, B, m, c, out, sizes; s.b = torch.arange(B, device=DEV); s.own = torch.repeat_interleave(torch.arange(G, device=DEV), torch.tensor(sizes, device=DEV)); s.O = f_.one_hot(s.own, G).float()
-        s.P, s.P2, s.V, s.cnt, s.last, s.L, s.pri, s.use, s.age = z(c, len(s.own)), z(c), z(c, out), z(c), z(c), z() + 1 / m, z() + 1 / m, z(), z(); s.sim = None
+        s.P, s.P2, s.V, s.cnt, s.last, s.L, s.pri, s.use, s.age, s.X, s.N, s.W = z(c, len(s.own)), z(c), z(c, out), z(c), z(c), z() + 1 / m, z() + 1 / m, z(), z(), z(c), z(c), z(c); s.sim = None
     def grow(s, c, out):      # more empty cells (and more columns, when the cells carry the matrix): nothing else changes
-        dc, do = c - s.c, out - s.out; s.P = f_.pad(s.P, (0, 0, 0, dc)); s.P2, s.cnt, s.last = [f_.pad(x, (0, dc)) for x in (s.P2, s.cnt, s.last)]; s.V = f_.pad(s.V, (0, do, 0, dc)); s.c, s.out = c, out
+        dc, do = c - s.c, out - s.out; s.P = f_.pad(s.P, (0, 0, 0, dc)); s.P2, s.cnt, s.last, s.X, s.N, s.W = [f_.pad(x, (0, dc)) for x in (s.P2, s.cnt, s.last, s.X, s.N, s.W)]; s.V = f_.pad(s.V, (0, do, 0, dc)); s.c, s.out = c, out
         if s.sim is not None: s.sim, s.each = f_.pad(s.sim, (0, 0, 0, dc)), f_.pad(s.each, (0, do))
-    def ask(s, u):      # u: lives x questions x senses
+    def ask(s, u, t=None):      # u: lives x questions x senses;  t: the clock, one number
         B, J = u.shape[:2]; m, c = s.m, s.c; q2 = torch.bmm((u * u) @ s.O, s.pk.transpose(1, 2)).transpose(1, 2)[:, :, None]; d2 = q2 + s.P2[..., None] - 2 * torch.bmm(s.P.view(B, m * c, -1), u.transpose(1, 2)).view(B, m, c, J); s.u, s.sim = u, (-KAP / 2 * d2.clamp(min=0)).exp() * (s.cnt > 0)[..., None]; s.tot = s.sim.sum(2)
-        s.each = torch.bmm(s.sim.view(B * m, c, J).transpose(1, 2), s.V.view(B * m, c, s.out)).view(B, m, J, s.out) / s.tot.clamp(min=1)[..., None]; return (s.each * s.L[:, :, None, None]).sum(1)
+        s.each = torch.bmm(s.sim.view(B * m, c, J).transpose(1, 2), s.V.view(B * m, c, s.out)).view(B, m, J, s.out) / s.tot.clamp(min=1)[..., None]
+        if t is not None and WAKE < 2:
+            sm, bc = s.sim.max(2); kn = (sm >= TH).float(); at = lambda v: v.gather(2, bc); s.back = (kn * (t - at(s.W) > REST)).mean((1, 2)) >= WAKE; new = (-TR * ((at(s.X) * kn).sum(2) + .25) / ((at(s.N) * kn).sum(2) + 1)).softmax(1); s.L = torch.where(s.back[:, None], new, s.L); s.W = torch.where(s.sim.amax(3) >= TH, float(t), s.W)
+        return (s.each * s.L[:, :, None, None]).sum(1)
     def write(s, which, what, wrong, t):      # which: lives x questions, one-hot of the thing reached / the act taken (all zero: nothing is written);  t: a clock time, one number or one a life
         if s.sim is None: return
         B, m, c, b = s.B, s.m, s.c, s.b; on = which.sum(1); j = which.argmax(1); T = (t if torch.is_tensor(t) else torch.full((B,), float(t), device=DEV))[:, None]; sim, tot, each = s.sim[b, :, :, j], s.tot[b, :, j], s.each[b, :, j]; old = (-s.sim.amax(3) / s.span[..., None]).exp()
         best, bc = sim.max(2); known = best >= TH; need = torch.where(s.cnt > 0, (1 + s.cnt).log() - .5 * (1 + (T[..., None] - s.last).clamp(min=0)).log(), -99.); cc = torch.where(known, bc, need.argmin(2))[..., None]; O = on[:, None]; new = (~known & (O > 0)).float(); hot = torch.zeros_like(sim).scatter_(2, cc, 1.); fresh = hot * new[..., None]
         im = (s.u[b, j][:, None] * s.pk[:, :, s.own]); at = cc[..., None].expand(-1, -1, 1, im.shape[2]); s.P.scatter_(2, at, torch.where(new[..., None, None] > 0, im[:, :, None], s.P.gather(2, at))); s.P2 += fresh * (im.square().sum(2)[..., None] - s.P2); s.cnt *= 1 - fresh; s.cnt += hot * O[..., None]; s.last += hot * O[..., None] * (T[..., None] - s.last)
-        e = what[:, None] - each; x = wrong(e); w = torch.where(known[..., None], RATE * sim / tot.clamp(min=1e-6)[..., None], hot) * O[..., None]; s.V *= (old * (1 - fresh))[..., None]; torch.baddbmm(s.V.view(B * m, c, s.out), w.view(B * m, c, 1), torch.where(known[..., None], e, what[:, None].expand_as(e)).reshape(B * m, 1, s.out), out=s.V.view(B * m, c, s.out))
+        s.X *= 1 - fresh; s.N *= 1 - fresh; s.W += fresh * (T[..., None] - s.W); kn = hot * (O * known)[..., None]
+        e = what[:, None] - each; x = wrong(e); s.X += kn * x[..., None]; s.N += kn; w = torch.where(known[..., None], RATE * sim / tot.clamp(min=1e-6)[..., None], hot) * O[..., None]; s.V *= (old * (1 - fresh))[..., None]; torch.baddbmm(s.V.view(B * m, c, s.out), w.view(B * m, c, 1), torch.where(known[..., None], e, what[:, None].expand_as(e)).reshape(B * m, 1, s.out), out=s.V.view(B * m, c, s.out))
         z = s.L * (-BETA * x).exp(); z = z / z.sum(1, keepdim=True).clamp(min=1e-30); s.L = torch.where(O > 0, (1 - ALPHA) * z + ALPHA * s.pri, s.L); s.use, s.age = s.use + O * s.L, s.age + O; return x
     def take(s, idx):
         for k in Cells.PARTS: x = getattr(s, k); setattr(s, k, x.gather(1, idx.view(*idx.shape, *[1] * (x.dim() - 2)).expand(-1, -1, *x.shape[2:])))
@@ -83,7 +90,7 @@ def night(mem, sc, g, wrong, always=None):
     for k in Cells.PARTS: setattr(pool, k, torch.cat([getattr(mem, k), getattr(pool, k)[:, M:]], 1))
     pool.pri = (cnt + A0 / M) / (cnt.sum(1, keepdim=True) + A0); pool.take(keep); pool.pri = pool.pri / pool.pri.sum(1, keepdim=True); pool.L = pool.pri.clone()
     for k in Cells.PARTS: setattr(mem, k, getattr(pool, k))
-    mem.sim, mem.earned = None, S.float().sum(1).mean().item()
+    mem.W = mem.W - 2 * REST; mem.sim, mem.earned = None, S.float().sum(1).mean().item()
 SC1 = torch.cat([torch.ones(D + K), torch.full((2,), r2), torch.ones(W), torch.full((FE,), .7)]).to(DEV); SC2 = torch.cat([torch.ones(A), torch.full((2,), r2), torch.ones(W), torch.full((FE,), .7)]).to(DEV)      # so that one sense differing is about as far as another
 @torch.no_grad()
 def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False, beats=L, worlds=None, carry=None):
@@ -102,9 +109,9 @@ def live(net, p, plan, g, hid=False, harm=None, act=False, reset=False, beats=L,
         one.write(hit, what, wrong1, t)
         if asks: two.write(went, came, wrong2, t)
         if sleep and t and t % NIGHT == 0: night(one, sc, gn, wrong1)
-        uj = torch.cat([w.look, E3.expand(N, K, K), now[:, None].expand(-1, K, -1)], 2) * SC1; rec = one.ask(uj); q = torch.bmm(rec, les[:, :one.out]) if carry else rec[..., :Q]; said = rec[..., -1]; M_ = AE
+        uj = torch.cat([w.look, E3.expand(N, K, K), now[:, None].expand(-1, K, -1)], 2) * SC1; rec = one.ask(uj, t); q = torch.bmm(rec, les[:, :one.out]) if carry else rec[..., :Q]; said = rec[..., -1]; M_ = AE
         if carry: AA.append(f_.pad(rec, (0, beats - one.out)))
-        if asks: T_ = two.ask(torch.cat([AE, now[:, None].expand(-1, A, -1)], 2) * SC2); M_ = both * (T_ + (1 - T_.sum(-1, keepdim=True)) * AE) + (1 - both) * AE
+        if asks: T_ = two.ask(torch.cat([AE, now[:, None].expand(-1, A, -1)], 2) * SC2, t); M_ = both * (T_ + (1 - T_.sum(-1, keepdim=True)) * AE) + (1 - both) * AE
         lg, v, _ = heads(p, V(w.look), V(w.sound), y, V(q), V(M_)); lp = lg.reshape(N, A).log_softmax(1); a = torch.multinomial(lp.exp(), 1, generator=g)[:, 0] if act else lp.argmax(1)
         rw, e, ok, pr, _ = w.step(a); [z.append(x) for z, x in zip(Z, (w.look, rest, felt, w.sound, a, lp[i, a], v.reshape(N), rw, al, ok.float(), pr.float(), M_))]
         felt = torch.cat([f_.pad(w.look, (0, 0, 0, 1))[i, e], EYE[e], EYE[a], rw[:, None] * 10], 1) * al[:, None]
