@@ -1,0 +1,5 @@
+__pycache__/
+nursery/out/
+nursery/trial/
+nursery/tmp/
+nursery/*.txt
