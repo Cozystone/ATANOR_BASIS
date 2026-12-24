@@ -7,6 +7,7 @@ from armed import DEV, D, L, K, F, World, WORTH, MOVE, P5, ONE
 N.fwd = R.fwd; T_ = lambda a: torch.tensor(a, dtype=torch.float32, device=DEV)
 HAND = int(os.environ.get('HAND', 0))      # HAND=1 (12-24 07:50): what stands around is told from the hand's own place: what is at the hand, what is next on its one side, what is next on its other (nothing there: empty). Living brains have such nerves for the space around the hand
 BLINK = [float(x) for x in os.environ.get('BLINK', '').split(',') if x]      # one a birth: how often a thing is seen at all in one beat, and then only as well as the infants' own glances tell it (colour .90, size .86, shape .43 of the spread; measured 12-24 05:55). 1 = always and exactly
+HOLD = int(os.environ.get('HOLD', 0))      # HOLD=1 (12-24 10:35, a ruler): what was last seen at each place on the table stays there until something else is seen there (it goes stale when things change places); read from the hand's own place as in HAND
 BLUR = [float(x) for x in os.environ.get('BLUR', '').split(',') if x] or [float(q < 1) for q in BLINK]      # one a birth, 1 = as blurred as its own glances, 0 = exact. Left out: blurred whenever it blinks, as in the first reading
 TELL = torch.tensor([.9] * 3 + [.86] + [.43] * 4, device=DEV)
 def dimmed(look, M, g):
@@ -18,9 +19,12 @@ def by_hand(look, at, yaw):
 def live(p, n, g, seed, care=1., act=False, reset=False, shut=False, others=False):
     M = len(next(iter(p.values()))); Q = M * n; w = World(Q, seed, (.8, 1.2), False, threads=min(8, Q), drain=WORTH[0] * care, gain=WORTH[1], hurt=WORTH[2] * care, move=MOVE); i = torch.arange(Q, device=DEV); h = torch.zeros(M, n, N.HID['corr'], device=DEV); felt = torch.zeros(Q, 17, device=DEV); Z = [[] for _ in range(11)]
     true = F.normalize(torch.randn(Q, 3, D, generator=torch.Generator(device=DEV).manual_seed(seed + 1), device=DEV), dim=2); V = lambda x: x.view(M, 1, n, *x.shape[1:]); count = torch.zeros(Q, 2, device=DEV); sound = torch.zeros(Q, 8, device=DEV)
-    eg = torch.Generator(device=DEV).manual_seed(seed + 2)
+    kept = true * 0; eg = torch.Generator(device=DEV).manual_seed(seed + 2)
     for beat in range(L):
-        ang = T_(w.arm()); al = T_(w.alive); rest = torch.stack([T_(w.store), torch.zeros(Q, device=DEV)], 1); o = np.argsort(w.at, 1); look = true[i[:, None], torch.tensor(o, device=DEV).long()]; look = by_hand(look, np.take_along_axis(w.at, o, 1), w.arm()[:, 0]) if HAND else look; look = dimmed(look, M, eg); look = look * 0 if shut else look.roll(1, 0) if others else look
+        ang = T_(w.arm()); al = T_(w.alive); rest = torch.stack([T_(w.store), torch.zeros(Q, device=DEV)], 1); o = np.argsort(w.at, 1); look = true[i[:, None], torch.tensor(o, device=DEV).long()]; at_ = np.take_along_axis(w.at, o, 1)
+        if HOLD: seen = dimmed(look, M, eg); here = seen.abs().sum(2, keepdim=True) > 0; kept = torch.where(here, seen, kept); look = by_hand(kept, at_, w.arm()[:, 0]) if HAND else kept
+        else: look = by_hand(look, at_, w.arm()[:, 0]) if HAND else look; look = dimmed(look, M, eg)
+        look = look * 0 if shut else look.roll(1, 0) if others else look
         felt[:, :5] = torch.cat([ang.sin(), ang.cos(), T_(w.on >= 0)[:, None]], 1); felt = felt * al[:, None]; ob = (look, rest, felt, sound)
         h, lg, v, _ = R.fwd('corr', p, *map(V, ob), h * 0 if reset else h); lp = lg.reshape(Q, P5).log_softmax(1); a = torch.multinomial(lp.exp(), 1, generator=g)[:, 0] if act else lp.argmax(1)
         rw, hit = w.step(a.cpu().numpy()); rw, hit = T_(rw), torch.tensor(hit, device=DEV); ok = hit == torch.tensor(w.food, device=DEV); count[:, 0] += ok; count[:, 1] += (hit >= 0) & ~ok
