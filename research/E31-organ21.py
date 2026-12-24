@@ -34,11 +34,14 @@ def climb(f, seed=5, world=None, beats=BEATS, whole=False):
     if whole: return ok
     return [ok[24:64].mean().item(), ok[BEATS * 3 // 4:].mean().item()]
 if os.environ.get('ONLY') == 'both': Lw.GROUPS = dict(BOTH={'lamp+sound_look': dict(when=Lw.BOTH, att=Lw.LOOK, turn=0, cross=0), 'lamp+sound_place': dict(when=Lw.BOTH, att=Lw.PLACE, turn=0, cross=0)})
+SKIP = os.environ.get('SKIP') == '1'
+if SKIP: Lw.GROUPS = {}
 o = {grp: {k: climb(f) for k, f in d.items()} for grp, d in Lw.GROUPS.items()}
 print(f'AW {AW} {M}x{NC}:{ON} pg={PG} wire={WIRE} {len(USE)} senses {RULE} beta={BETA} LOUD-BY-RAW gain={GAIN} rho={RHO} fades={"span " + SPAN if SPAN else os.environ.get("FADES", "1")} rates={os.environ.get("RATES", ".4")} unk={UNK} {WAY} act-by-{ACT} act-span {AS}{" lamp-crossed hands" if SWAP else ""} | 24-64 / last quarter of {BEATS} | ' + ' | '.join(f'{grp} ' + '/'.join(f'{sum(x[j] for x in d.values()) / len(d):.2f}' for j in (0, 1)) for grp, d in o.items()), flush=True)
 
-print('      ' + ' '.join(f'{k} {x[0]:.2f}/{x[1]:.2f}' for k, x in o['CHANGE'].items()), flush=True)
+if not SKIP: print('      ' + ' '.join(f'{k} {x[0]:.2f}/{x[1]:.2f}' for k, x in o['CHANGE'].items()), flush=True)
 
 if os.environ.get('LIFE') == '1':
-    import day; day.R, day.BT = ROOMS, 256; E_ = ROOMS * 256; ok = climb(None, 7, day.Day, E_ + 64, True); m = lambda a, b: f'{ok[a:b].mean().item():.2f}'
+    import day; day.R, day.BT = ROOMS, 256; E_ = ROOMS * 256; ok = climb(None, 7, day.Day, E_ + 64, True); m = lambda a, b: f'{ok[a:b].mean().item():.2f}'; third = lambda q: f'{torch.stack([ok[r * 256 + 192:r * 256 + 256].mean() for r in range(q * ROOMS // 4, (q + 1) * ROOMS // 4)]).mean().item():.2f} (first 24 beats {torch.stack([ok[r * 256:r * 256 + 24].mean() for r in range(q * ROOMS // 4, (q + 1) * ROOMS // 4)]).mean().item():.2f})'
+    print('      last quarter of a room, averaged over the first, second, third and last quarter of the life: ' + ' | '.join(third(q) for q in range(4)), flush=True)
     print(f'      one uncut life of {ROOMS} rooms: ' + ' | '.join(f'room {r + 1} {m(r * 256, r * 256 + 8)} {m(r * 256 + 8, r * 256 + 24)} {m(r * 256 + 192, r * 256 + 256)}' for r in sorted({0, 1, ROOMS // 2, ROOMS - 1})) + f' | HOME AGAIN {m(E_, E_ + 8)} {m(E_ + 8, E_ + 24)} | never seen {m(E_ + 32, E_ + 40)} {m(E_ + 40, E_ + 56)}', flush=True)
