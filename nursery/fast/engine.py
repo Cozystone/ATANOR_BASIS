@@ -75,11 +75,15 @@ def push(th, X, a, lp0, adv, ret, R, mk, hand, last, opts, clip=.2, con=None):
 class Adam:      # flock.Adam on one row a birth
     def __init__(s, th): s.m, s.v, s.t = torch.zeros_like(th), torch.zeros_like(th), torch.zeros(len(th), 1, device=DEV)
     def step(s, th, g, lr, b1=.9, b2=.999): s.t += 1; g = g * (1. / (g.square().sum(1, keepdim=True).sqrt() + 1e-6)).clamp(max=1.); s.m.lerp_(g, 1 - b1); s.v.mul_(b2).addcmul_(g, g, value=1 - b2); th -= lr * (s.m / (1 - b1 ** s.t)) / ((s.v / (1 - b2 ** s.t)).sqrt() + 1e-8)
+def gae(R, V, mk, gam, lam): M, T, n = R.shape; adv = torch.empty_like(R); LEARN.gae(M * n, M, n, T, R, V, mk, gam if torch.is_tensor(gam) else torch.full((M,), float(gam), device=DEV), lam, adv, block=128); return adv
 @torch.no_grad()
-def learn(th, opt, Z, g, opts=None, own=None, gam=.95, lam=.95, epochs=4, parts=4, clip=.2, lr=5e-4, con=None):
+def learn(th, opt, Z, g, opts=None, own=None, gam=.95, lam=.95, epochs=4, parts=4, clip=.2, lr=5e-4, con=None, near=None):      # near: births whose choosing is pushed by a shorter look ahead (lambda, one a birth); the worth keeps lam
     X, a, LP, V, R, mk, _, hand = Z; M, T, n = a.shape; last = torch.zeros(M, T, n, XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]
     opts = torch.zeros(M, dtype=torch.int32, device=DEV) if opts is None else opts; last *= ((opts & AFTER) > 0).view(M, 1, 1, 1)
-    adv = torch.empty_like(R); LEARN.gae(M * n, M, n, T, R, V, mk, gam if torch.is_tensor(gam) else torch.full((M,), float(gam), device=DEV), lam, adv, block=128); m = (mk & 1).float(); s2 = lambda x: x.sum((1, 2), keepdim=True); ret = adv + V; mu = s2(adv * m) / s2(m); adv = (adv - mu) / ((s2((adv - mu) ** 2 * m) / s2(m)).sqrt() + 1e-6)
+    adv = gae(R, V, mk, gam, lam); m = (mk & 1).float(); s2 = lambda x: x.sum((1, 2), keepdim=True); ret = adv + V
+    if near is not None:
+        for l in sorted(set(near.tolist()) - {lam}): adv = torch.where((near == l).view(M, 1, 1), gae(R, V, mk, gam, l), adv)
+    mu = s2(adv * m) / s2(m); adv = (adv - mu) / ((s2((adv - mu) ** 2 * m) / s2(m)).sqrt() + 1e-6)
     if own is not None:      # own: births whose surprises are weighed against the surprises of that same life (as the gain of dopamine cells follows the spread of what a setting offers); no room name is used
         one = adv / ((adv * adv * m).sum(1, keepdim=True) / m.sum(1, keepdim=True).clamp(min=1) + .01).sqrt(); one = one / ((s2(one * one * m) / s2(m)).sqrt() + 1e-6); adv = torch.where(own.view(M, 1, 1), one, adv)
     for _ in range(epochs):
