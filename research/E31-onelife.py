@@ -7,7 +7,7 @@ import torch, laws as Lw, infant2 as I, flock as F
 if net == 'ears': import ears as Bd
 else: import broad as Bd
 from infant2 import DEV
-import day; from day import *; day.R, day.BT = R, BT
+import day; from day import Day, KIND, OLDK; day.R, day.BT = R, BT
 load = lambda s: torch.load(f'out/inffull{net}-{net}_{home}_{s}.pt' if at == 'end' else f'out/snap/full{net}_{home}_{s}_u{at}.pt', weights_only=True, map_location=DEV); sd = [load(s) for s in seeds]; p = {k: torch.stack([q[k].float() for q in sd]) for k in sd[0] if k != 'eye'}; M, n = len(seeds), int(os.environ.get('N', 96))
 if os.environ.get('KEEP1') == '1': p['gate.weight'][:, 1] = 0; p['gate.bias'][:, 1] = 20.      # a look inside, not a being of its own: the memory may not fade
 I.Base.floor = .2; g = torch.Generator(device=DEV).manual_seed(4242); T = R * BT + 64; ok = Bd.live(net, p, [{'x': n}] * M, g, False, beats=T, worlds=Day, reset=os.environ.get('WIPE') == '1')[9].mean(2)      # M x T
