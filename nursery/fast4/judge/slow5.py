@@ -57,7 +57,7 @@ class Seconds:
         return torch.where(e < K, w.v[w.i, e.clamp(max=K - 1)], 0.) * d, torch.zeros_like(w.fresh)
     def step(w, a, d, on):
         """act a is held for d seconds. Returns the feeling (by the second), what was reached, right among the asked, asked"""
-        al = w.alive & on; e = w.eff(a); right = e == w.best; dv, bite = w.pays(a, e, d); w0 = whole(w.store)
+        al = w.alive & on; e = w.eff(a); right = e == w.best; dv, bite = w.pays(a, e, d); w.savour = dv / d * al; w0 = whole(w.store)
         store = (w.store + dv - w.drain * d).clamp(w.floor, 1) * w.alive; died = al & (store <= w.dead)
         r = (whole(store) - w0) / torch.where(bite, 1., d) * al
         if w.apart: mid = whole((w.store + dv).clamp(max=1)); r = torch.where(bite, (mid - w0 + (whole(store) - mid) / d) * al, r)
@@ -197,7 +197,7 @@ def judge(p, room, n, seed, opts, pace, wipe=False, choose=None, spy=None):
         else: a = choose(w)
         r, e, hit, ask = w.step(a, d, on); hits += hit; asks += ask
         if spy: spy(w, c, d, on, a, e, r, hit, ask, look, store, felt, el)
-        felt = Pl.felt_of(look, e, a, r, al)
+        felt = Pl.felt_of(look, e, a, w.savour if opts & getattr(Pl, 'TASTE', 0) else r, al)
         if choose is None: led = st[3].view(B, A, A); k = al > 0; led[i[k], a[k]] = one[e[k]]
         c = c + d.double(); el = d
     return hits.view(M, n), asks.view(M, n), w

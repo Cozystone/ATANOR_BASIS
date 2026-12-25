@@ -18,6 +18,8 @@ DRAWN = os.environ.get('FIRM') is None
 FIRM = float(os.environ.get('FIRM', 4.3))
 # ---------------------------------------------------------------- a brain as one row of numbers
 HANDS, AFTER, GAINS, UNSURE, BACK, ASK, WIDE, SAME, TWO, PAST, STILL, TIME, TRACE, BIND, ONCE, EVENT, LAW, SLOW, AON, GLANCE, XL, XU = 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 24, D + K + 1 + W
+TASTE = 4194304      # gift 4194304: what is felt of an act is what it did to the body (food, harm), a second of it, not how much better off the infant is for it: a full belly dulls the second, not the first (12-25 16:50)
+MEND = 134217728      # gift 134217728: how badly a sheet of the bank foresaw is counted by the share of the error this look mended, so that a second cut into looks counts as one (12-25 16:50)
 SCENE = 2097152      # gift 2097152: the bank's fifth ear hears what had been felt when the scene in view came up, and keeps it as long as that scene stays (12-25 16:30)
 BOTH = 1073741824      # gift 1073741824: the joined bank does not take the place of the second sheet; the weighing units hear both, each through wires of its own (12-25 16:20)
 LEAD = 536870912      # gift 536870912, in place of 1 and 8: where an act leads is learnt (lead.cu)

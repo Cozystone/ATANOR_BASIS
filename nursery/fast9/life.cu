@@ -22,6 +22,8 @@ enum { HANDS = 1, AFTER = 2, GAINS = 4, UNSURE = 8, BACK = 16, ASK = 32, WIDE = 
            // BIND: in the second sheet the setting of a thing and what had just been felt also turn its key, unit by unit (key x (1 + wires x setting and feeling)), so that the same thing in another setting is another entry
            // TIME: every gate of the brain (what the core keeps, what the sheets keep, how firmly they are written) opens and shuts by the time gone by since the last look, not by the look (12-25 05:2x) | TRACE: with TIME, a thing met is written as firmly however short it was
            // TWO: a second sheet for what happened in which setting (12-25 04:15)
+#define TASTE 4194304      // what is felt of an act is what it did to the body, not how much better off the infant is for it
+#define MEND 134217728      // how badly a sheet foresaw is counted by the share of the error this look mended
 #define SCENE 2097152      // the bank's fifth ear hears what had been felt when the scene in view came up, however often that scene is looked at
 #define BOTH 1073741824      // the joined bank does not take the second sheet's place: both are heard, each through wires of its own
 #define LEAD 536870912      // where an act leads is learnt (lead.cu)
@@ -54,6 +56,7 @@ struct Rng {
   F_ void pair(float& x, float& y) { float u = ((next() >> 8) + 1) * 5.9604644775390625e-8f, r = sqrtf(-2.f * logf(u)), s, co; sincosf(6.283185307179586f * f(), &s, &co); x = r * co; y = r * s; }
 };
 F_ void unit(Rng& g, float* v) { float s = 0; for (int i = 0; i < D; i += 2) { g.pair(v[i], v[i + 1]); s += v[i] * v[i] + v[i + 1] * v[i + 1]; } s = 1.f / sqrtf(s); for (int i = 0; i < D; i++) v[i] *= s; }
+F_ float mended(float k, float dt) { if (dt >= 1.f) return 1.f; float L = 2.f * logf(fminf(fmaxf(fabsf(k), 1e-6f), .999999f)); return expm1f(L) / expm1f(L / dt); }      // of the error a whole second would have counted, the share this look counts for: k, what is left of the error after it; the shares of a second cut into looks add up to one
 F_ float whole(float s) { return 1.f - (1.f - s) * (1.f - s); }
 F_ void perm3(Rng& g, int* o) { int r = g.i(6); int a = r % 3, b = (a + 1 + r / 3) % 3; o[0] = a; o[1] = b; o[2] = 3 - a - b; }
 F_ int top(const float* v) { int b = 0; if (v[1] > v[b]) b = 1; if (v[2] > v[b]) b = 2; return b; }
@@ -61,7 +64,7 @@ F_ int top(const float* v) { int b = 0; if (v[1] > v[b]) b = 1; if (v[2] > v[b])
 struct Tables { const float *shape, *skin, *say1, *say2, *dirs; const int *quad0, *quad1, *perms, *dir0, *dir1, *wire0, *wire1; int nq0, nq1, nd0, nd1, nw0, nw1; };
 
 struct World {
-  int kind, t, sec, pend, best, m, food, st, when, turn, turnat, bell, far_lo, far_hi, far_at, form3, halves; float sway, now, clock, ate, meal, mealw; bool chew, busy;      // now: seconds lived; sec: the last whole second the infant saw; a scene lasts a second (eight in room H, four in P), however often it is looked at; pend: where the hidden state goes when this second is over
+  int kind, t, sec, pend, best, m, food, st, when, turn, turnat, bell, far_lo, far_hi, far_at, form3, halves; float savour, sway, now, clock, ate, meal, mealw; bool chew, busy;      // now: seconds lived; sec: the last whole second the infant saw; a scene lasts a second (eight in room H, four in P), however often it is looked at; pend: where the hidden state goes when this second is over
         // sway: how likely the lamp of room R is to switch at a beat; .15 unless the childhood says otherwise (form[2], second byte, in hundredths)
     bool hid, alive, probe, placed, lampy, free_, flip, lampnow, quiet, isnew, fresh, luck, bad; u32 told; float store, harm, drain, floor_, lamp; int door, sgn, rd, gd, sf, lands, landn; bool newroom, lawless, samehands; float taste[D];      // RV: when the next door comes, the sign that counts, what worth follows, the good number, the shift, which lands are asked
  
@@ -90,7 +93,7 @@ struct World {
       case RG: m = hid ? 6 : 5; far_at = hid || !thin ? 44 : thin == 2 ? 24 : 36; if (!hid && (form[0] & 255) == 1) { const int c[4] = {4, 5, 7, 8}; m = c[g.i(4)]; far_at = 20 + g.i(25); } for (int j = 0; j < m; j++) unit(g, b + j * D); break;      // form 1: a richer childhood here, lists of 4 5 7 8 (never 6, the exam's), all pairs from beat 20..44 on; the exam is untouched
       case RH: break;
       case RK: { drain = .02f; int r = g.i(3); m = hid ? 5 : r == 0 ? 3 : r == 1 ? 4 : 6; for (int j = 0; j < 12; j++) unit(g, b + j * D); } break;
-      case RN: { drain = .02f; for (int j = 0; j < K; j++) unit(g, b + j * D); if (hid) m = 5 + 3 * g.i(5); else { int q = g.i(11); m = q < 1 ? 3 : q < 2 ? 4 : 0; if (!m) { const int c[9] = {6, 7, 9, 10, 12, 13, 15, 16, 18}; m = c[q - 2]; } int ti = form[1] >> 25 & 15; if (ti && g.f() < .125f * ti) mealw = fminf(.4f, .028f * m); } clock = m; } break;      // small fruit (setting small, childhood only, 12-25 16:05): what ripens soon is small (.028 x its seconds, at most .4), so that nobody is full and being a second late always costs a fifth of a meal.  Before, whoever's food ripened soon was full and lost nothing by being late.  A quicker emptying belly in its place (tight, 15:20) made infants grab at everything
+      case RN: { drain = .02f; for (int j = 0; j < K; j++) unit(g, b + j * D); if (hid) m = 5 + 3 * g.i(5); else { int q = g.i(11); m = q < 1 ? 3 : q < 2 ? 4 : 0; if (!m) { const int c[9] = {6, 7, 9, 10, 12, 13, 15, 16, 18}; m = c[q - 2]; } } clock = m; } break;
       case RP: { const int* w = hid ? T.dir1 : T.dir0; st = w[g.i(hid ? T.nd1 : T.nd0)]; } break;
       case RR: drain = .035f; for (int j = 0; j < K; j++) unit(g, b + j * D); flip = g.f() < .5f; lampnow = g.f() < .5f; turnat = g.f() < .5f ? 8 + g.i(16) : 999; if (hid) turnat = 32; break;
       case RU: {
@@ -148,7 +151,7 @@ struct World {
     if (kind == RA) { bool on = a < K; int what = on ? (placed ? a : o[a]) : -1; clock += dt; if (dv > 0) ate += dt; const int* q = tab + st * 9; int go = -1;
       for (int c = 1; c >= 0; c--) { int ty = q[3 + c], pa = q[5 + c]; if ((ty == 1 && clock >= pa - EP) || (ty == 2 && ate >= pa - EP) || (ty == 3 && dv < 0) || (ty == 4 && !on) || (ty == 5 && on && what == pa)) go = c; } if (go >= 0 && pend < 0) pend = q[7 + go]; }      // the food moves on when this second is over
     if (dv < 0) dv *= harm; right = okay; if (!hid && form3 && e < K && !busy) { bool nil = true; for (int i = 0; i < D; i++) nil &= look[e * D + i] == 0.f; dv -= .001f * dt * ((kind == RK ? form3 & 255 : form3 >> 8 & 255) + (nil ? form3 >> 16 & 255 : 0)); }      // form[3]: what reaching costs in the lived rooms, in thousandths of the belly a second (low byte: room K, second: all others, third: grasping at an empty place, in any room); the exam keeps the old way
-    float w0 = whole(store); al = alive; store = alive ? fminf(fmaxf(store + dv - drain * dt, floor_), 1.f) : 0.f; if (alive && store <= 0) alive = false; pr = ask && al; now += dt; float r = al ? whole(store) - w0 : 0.f; feel = lump ? r : r / dt; return r;
+    float w0 = whole(store); al = alive; store = alive ? fminf(fmaxf(store + dv - drain * dt, floor_), 1.f) : 0.f; if (alive && store <= 0) alive = false; pr = ask && al; now += dt; float r = al ? whole(store) - w0 : 0.f; feel = lump ? r : r / dt; savour = al ? dv / dt : 0.f; return r;
   }
 };
 
@@ -189,7 +192,8 @@ extern "C" __global__ void life(int total, int n, const float* wts, const int* a
   int id = blockIdx.x * blockDim.x + threadIdx.x; if (id >= total) return;
   int m = id / n, j = id % n; const float* w = wts + (size_t)m * stride; Rng g; g.born(seed, id); Tables T; T.shape = tf; T.skin = tf + 24; T.say1 = tf + 48; T.say2 = tf + 96; T.dirs = tf + 144; T.nq0 = tn[0]; T.nq1 = tn[1]; T.nd0 = tn[2]; T.nd1 = tn[3]; T.nw0 = tn[4]; T.nw1 = tn[5];
   T.quad0 = ti; T.quad1 = ti + tn[6]; T.perms = ti + tn[7]; T.dir0 = ti + tn[8]; T.dir1 = ti + tn[9]; T.wire0 = ti + tn[10]; T.wire1 = ti + tn[11];
-  World wd; int kd = kinds[id]; bool thin = gap < 0 || (gap == 0 && uneven[m] > 0 && (uneven[m] >= 1 || g.f() < uneven[m])); bool steady = thin && gap == 0 && runs[m] > 0 && (runs[m] >= 1 || g.f() < runs[m]); float pace = 1.f; wd.lawless = (flags & LAWLESS) != 0 || (!(flags & HID) && (form[m * 4 + 1] >> 24 & 1)); wd.samehands = !(flags & LAWLESS) || (flags & KEEPMAP); wd.newroom = false; wd.start(kd, flags & HID, harm[m], hunger[m * 10 + kd], fl, form + m * 4, g, T, steady ? 2 : thin); wd.chew = (opts[m] & CHEW) != 0; float el = 1.f, lived = 0.f;      // el: the time gone by since the last look
+  World wd; int kd = kinds[id]; bool thin = gap < 0 || (gap == 0 && uneven[m] > 0 && (uneven[m] >= 1 || g.f() < uneven[m])); { int st = form[m * 4 + 1] >> 25 & 15; if (thin && gap == 0 && kd == RN && st && g.f() < .125f * st) thin = false; }      // setting steady (childhood only, 12-25 16:30): in this share of the lives in the room of ripening food the looks come once a second, evenly
+  bool steady = thin && gap == 0 && runs[m] > 0 && (runs[m] >= 1 || g.f() < runs[m]); float pace = 1.f; wd.lawless = (flags & LAWLESS) != 0 || (!(flags & HID) && (form[m * 4 + 1] >> 24 & 1)); wd.samehands = !(flags & LAWLESS) || (flags & KEEPMAP); wd.newroom = false; wd.start(kd, flags & HID, harm[m], hunger[m * 10 + kd], fl, form + m * 4, g, T, steady ? 2 : thin); wd.chew = (opts[m] & CHEW) != 0; float el = 1.f, lived = 0.f;      // el: the time gone by since the last look
   const Far S{BENCH + id, total}, S2 = S + Q * P, Sm = S2 + Q * P, S2m = Sm + Q * P, xw = S2m + Q * P, hw = xw + 3 * H, hm = hw + 3 * H, base = hm + H, zb = base + PB, z0 = zb + PB, loud = z0 + 128, ub = loud + 128, zw = ub + 128; float h[H], felt[17], was[17]; for (int i = 0; i < 17; i++) was[i] = 0; for (int i = 0; i < Q * P; i++) S2[i] = 0; for (int i = 0; i < H; i++) h[i] = 0; for (int i = 0; i < Q * P; i++) S[i] = 0; for (int i = 0; i < 17; i++) felt[i] = 0;
   const Far BS = zw + 128, BM = BS + GB * Q * CB, KU = BM + GB * Q * CB; float BR[GB], LV[16], ctx[17], lampb = 0.f; for (int i = 0; i < 17; i++) ctx[i] = 0; for (int i = 0; i < 16; i++) LV[i] = 0; for (int i = 0; i < GB; i++) BR[i] = 0; if (opts[m] & BANK) for (int i = 0; i < GB * Q * CB; i++) BS[i] = 0;
   int op = opts[m], map[A] = {0, 1, 2, 3}, tried = op & UNSURE ? 0 : 15; float last[XL], around[XU]; for (int i = 0; i < XL; i++) last[i] = 0; for (int i = 0; i < XU; i++) around[i] = 0; float right = 0, asked = 0, touched = 0, mis = 0, misright = 0, gsum[12], gcnt[12], life_whole = 0; for (int i = 0; i < 12; i++) gsum[i] = gcnt[i] = 0; bool last_alive = false;
@@ -228,7 +232,7 @@ extern "C" __global__ void life(int total, int n, const float* wts, const int* a
           float did = met >= 0 ? 1.f : 0.f, fade = es != 1.f ? powf(LAMB, es) : LAMB, part = did * fminf(es, 1.f), sh = expf(tu[0]), lt[GB], top = -1e30f, sum = 0;
           for (int g = 0; g < GB; g++) { float lw = lg0 + pc[g], lk = lg1 + pc[GB + g], sw = sig(lw), sk = sig(lk), gw = ew != 1.f ? 2.f * (1.f - kept(-lw, ew)) : 2.f * sw, gk = es != 1.f ? kept(lk, es) : sk, bad = 0, pg[CB]; for (int i = 0; i < CB; i++) pg[i] = met >= 0 ? KU[met * PB + g * CB + i] : 0.f; const Far B = BS + g * Q * CB;      // written under the very key under which it was asked
             for (int r = 0; r < Q; r++) { float e = tanhf(po[r]); for (int i = 0; i < CB; i++) e -= B[r * CB + i] * pg[i]; bad += e * e; for (int i = 0; i < CB; i++) { float s0 = B[r * CB + i], s1 = s0 * gk + gw * e * pg[i]; if (gl) { BM[(g * Q + r) * CB + i] = s1; s1 = s0 * sk + 2.f * sw * e * pg[i]; } B[r * CB + i] = s1; } }
-            BR[g] = fade * BR[g] + part * bad / Q; lt[g] = tu[1 + g] - sh * BR[g]; top = fmaxf(top, lt[g]); }
+            BR[g] = fade * BR[g] + (op & MEND ? did * mended(1.f - gw, es) : part) * bad / Q; lt[g] = tu[1 + g] - sh * BR[g]; top = fmaxf(top, lt[g]); }
           for (int g = 0; g < GB; g++) { lt[g] = expf(lt[g] - top); sum += lt[g]; } for (int g = 0; g < GB; g++) lt[g] /= sum;
           const Far z = zb; float op_[5][GB]; for (int s = 0; s < 5; s++) for (int g = 0; g < GB; g++) op_[s][g] = sig(er[s * GB + g]);
           { float li[2] = {x[33], 1.f - x[33]}; for (int i = 0; i < PB; i++) z[i] = 0; mv<PB, 2>(w + at[41], li, z); for (int i = 0; i < PB; i++) base[i] = 1.f + op_[2][i / CB] * (tanhf(z[i]) - 1.f); }
@@ -256,7 +260,7 @@ extern "C" __global__ void life(int total, int n, const float* wts, const int* a
     }
     int e; bool rt, pr, al; bool mw = false;
     if (kd == RG && wd.probe) { float ml = gcnt[wd.far_lo] > 0 ? gsum[wd.far_lo] / gcnt[wd.far_lo] : 0.f, mh = gcnt[wd.far_hi] > 0 ? gsum[wd.far_hi] / gcnt[wd.far_hi] : 0.f; mw = ml < mh; }
-    float ripe_ = kd == RN ? wd.clock / wd.m : 0.f, now_ = wd.now; int food_ = wd.food; float feel, r = wd.step(a, dt, e, rt, pr, al, feel, g); if (op & STRONG) feel = r / dt; if (kd == RG && e < K && wd.o[e] < 2) { int q = wd.o[e] ? wd.far_hi : wd.far_lo; gsum[q] += wd.v[e] * dt; gcnt[q] += dt; }
+    float ripe_ = kd == RN ? wd.clock / wd.m : 0.f, now_ = wd.now; int food_ = wd.food; float feel, r = wd.step(a, dt, e, rt, pr, al, feel, g); if (op & STRONG) feel = r / dt; if (op & TASTE) feel = wd.savour; if (kd == RG && e < K && wd.o[e] < 2) { int q = wd.o[e] ? wd.far_hi : wd.far_lo; gsum[q] += wd.v[e] * dt; gcnt[q] += dt; }
     if (pr) { asked++; right += rt; touched += a < K; if (mw) { mis++; misright += rt; } } last_alive = al; life_whole += whole(wd.store) * dt; lived += dt;
     if (flags & RECORD) { LP[rec] = flags & TIMING ? ripe_ : lp; VAL[rec] = flags & TIMING ? (e == food_ && !wd.busy ? 1.f : 0.f) + (now_ >= 24 - EP ? 2.f : 0.f) : val; RW[rec] = r; DTS[rec] = dt; FE[rec] = feel; } acts[rec] = a; marks[rec] = al | rt << 1 | pr << 2 | tried << 4; if (wd.busy) for (int q = 0; q < A; q++) if (wd.wire[q] == e) a = q;      // what is felt is the hand that is eating, whatever was chosen meanwhile
    

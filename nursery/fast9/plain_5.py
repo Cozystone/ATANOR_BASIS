@@ -9,6 +9,8 @@ import flock as F, broad as Bd, infant2 as I, rooms4, roomsK
 sys.argv = _argv
 from infant2 import DEV, K, D, A, W, L
 FIRM = float(os.environ.get('FIRM', 4.3)); H, Q, P = 176, 12, 24; F.FLOOR['A'] = .61
+TASTE = 4194304      # gift 4194304: what is felt of an act is what it did to the body, not how much better off the infant is for it (the worlds give it as w.taste)
+MEND = 134217728      # gift 134217728: how badly a sheet foresaw is counted by the share of the error this look mended
 SCENE = 2097152      # gift 2097152: the bank's fifth ear hears what had been felt when the scene in view came up, and keeps it as long as that scene stays
 BOTH = 1073741824      # gift 1073741824: the joined bank does not take the place of the second sheet; both are heard, each through wires of its own
 LEAD = 536870912      # gift 536870912, in place of the notebook of the hands (1) and its doubt (8): where an act leads is itself learnt: what to expect at the start of a life, how far one try moves it and how fast it slides back are all numbers of the brain
@@ -44,7 +46,7 @@ def beat(p, look, store, lamp, sound, felt, st, opts, el=None):
         if opts & 1024: set_ = torch.cat([look.sum(2), torch.zeros(M, n, K, device=DEV, dtype=look.dtype), lamps], 2); ask_.append(torch.tanh(turn_(p['rest.key'][:, None].expand(M, n, P), set_) + ein(set_, v_) + now_))
         q2 = torch.einsum('mnqp,mnkp->mnkq', S2, torch.stack(ask_, 2))
     if opts & BANK:      # the joined bank (12-25 14:40): sixteen sheets; a cell of a sheet speaks for several senses at once (their answers are multiplied, not added), every sheet with an ear of its own for each sense, open or nearly shut; the key is brought to length one
-        assert opts & 256 and not opts & (134217728 | 16384 | 65536 | 32768 | 4096 | 8192 | 67108864); Sb, Lr = st[4], st[5]; ctx_ = torch.where(((look.flatten(2) != last[..., :K * D]).any(2) | (lampl[..., 0] != last[..., K * D]))[..., None], felt.to(look.dtype), st[6]) if opts & SCENE else felt; fe_ = st[6] if opts & SCENE else fe_; one_ = torch.ones_like(store) if not timed else el; lg_ = lin(p, 'gate', h); lw_, lk_ = lg_[..., 0:1] + p['bank.pace'][:, None, 0], lg_[..., 1:2] + p['bank.pace'][:, None, 1]; open_ = p['bank.ear'].sigmoid()[..., None].expand(M, 5, GB, CB).reshape(M, 5, 1, PB)
+        assert opts & 256 and not opts & (16384 | 65536 | 32768 | 4096 | 8192 | 67108864); Sb, Lr = st[4], st[5]; ctx_ = torch.where(((look.flatten(2) != last[..., :K * D]).any(2) | (lampl[..., 0] != last[..., K * D]))[..., None], felt.to(look.dtype), st[6]) if opts & SCENE else felt; fe_ = st[6] if opts & SCENE else fe_; one_ = torch.ones_like(store) if not timed else el; lg_ = lin(p, 'gate', h); lw_, lk_ = lg_[..., 0:1] + p['bank.pace'][:, None, 0], lg_[..., 1:2] + p['bank.pace'][:, None, 1]; open_ = p['bank.ear'].sigmoid()[..., None].expand(M, 5, GB, CB).reshape(M, 5, 1, PB)
         def joined(thing, near_, place, lamp_, tone, before_):      # thing: its look (None: rest); near_: the looks of the others together; place: one-hot (None: rest); before_: what had just been felt when it was reached
             f_ = [torch.tanh((ein(thing, p['bank.look']) if thing is not None else p['bank.rest'][:, None]) + ein(near_, p['bank.near'])), torch.tanh(ein(place, p['bank.place'])) if place is not None else torch.ones(M, n, PB, device=DEV, dtype=look.dtype), torch.tanh(ein(torch.cat([lamp_, 1 - lamp_], 2), p['bank.lamp'])), torch.tanh(ein(tone, p['bank.sound'])), torch.tanh(ein(before_, p['bank.past'])) if opts & 512 else torch.ones(M, n, PB, device=DEV, dtype=look.dtype)]
             u_ = 1.
@@ -53,7 +55,7 @@ def beat(p, look, store, lamp, sound, felt, st, opts, el=None):
         was_ = l_.sum(2); lampw, tonew = la_[..., :1], la_[..., 1:]; touch_ = joined(felt[..., :D], was_ - (l_ * e_[..., None]).sum(2), e_, lampw, tonew, fe_); still_ = joined(None, was_, None, lampw, tonew, fe_); pb = touch_ * on[..., None] + still_ * rested[..., None]
         raw_ = post[:, :, None] - torch.einsum('mngqc,mngc->mngq', Sb, pb); up_ = raw_[..., None] * pb[..., None, :]; ex = lambda x_: x_[..., None, None]
         stay_ = Sb * ex(lk_.sigmoid() ** one_[..., None]) + ex(2 * (1 - (-lw_).sigmoid() ** one_[..., None])) * up_; o1_ = one_.clamp(min=1)[..., None]; seen_ = Sb * ex(lk_.sigmoid() ** o1_) + ex(2 * (1 - (-lw_).sigmoid() ** o1_)) * up_ if gl else stay_
-        Lr = (LAMB ** one_[..., None] * Lr + did * one_.clamp(max=1)[..., None] * (raw_ ** 2).mean(3)).detach(); tr_ = (-p['bank.trust'][:, None, :1].exp() * Lr + p['bank.trust'][:, None, 1:]).softmax(2); eye_ = torch.eye(K, device=DEV, dtype=look.dtype)
+        Lr = (LAMB ** one_[..., None] * Lr + did * (mended(1 - 2 * (1 - (-lw_).sigmoid() ** one_[..., None]), one_[..., None]) if opts & MEND else one_.clamp(max=1)[..., None]) * (raw_ ** 2).mean(3)).detach(); tr_ = (-p['bank.trust'][:, None, :1].exp() * Lr + p['bank.trust'][:, None, 1:]).softmax(2); eye_ = torch.eye(K, device=DEV, dtype=look.dtype)
         askb = [joined(look[:, :, k_], look.sum(2) - look[:, :, k_], eye_[k_].expand(M, n, K), lampl, sound, ctx_) for k_ in range(K)] + ([joined(None, look.sum(2), None, lampl, sound, ctx_)] if opts & 1024 else [])
         qb_ = torch.einsum('mng,mngqc,mnkgc->mnkq', tr_, seen_, torch.stack(askb, 2) * 3 ** .5); bank_ = (stay_, Lr, *((ctx_,) if opts & SCENE else ())); q2 = q2 if opts & BOTH else qb_
     head_ = lin(p, 'ctx', torch.cat([h, sound], 2))[:, :, None] + p['see.bias'][:, None, None]; t = torch.einsum('mnki,moi->mnko', look, p['see.weight']) + p['where'][:, None] + head_ + torch.einsum('mnki,moi->mnko', q, p['read.weight'])
@@ -68,6 +70,7 @@ def beat(p, look, store, lamp, sound, felt, st, opts, el=None):
     o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', h))).view(M, n, A, 2) + t; w = o[..., 0]; w = w - w.mean(2, keepdim=True)
     if FIRM: w = w / (1 + (w * w).sum(2, keepdim=True) / FIRM ** 2).sqrt()
     return w, lin(p, 'val', h)[..., 0], o[..., 1], (hm, torch.cat([Sm, S2m if opts & 256 else S2], 2), torch.cat([look.flatten(2), lampl, sound, felt.to(look.dtype)], 2), led, *(bank_ if opts & BANK else ()), *lead_)
+def mended(k, dt): L = 2 * k.abs().clamp(1e-6, .999999).log(); return torch.where(dt >= 1, torch.ones_like(L), torch.expm1(L) / torch.expm1(L / dt))
 def fresh(M, n, dt=torch.float32, opts=0): z = lambda *s: torch.zeros(M, n, *s, device=DEV, dtype=dt); return z(H), z(2 * Q, P), z(K * D + 1 + W + 17), (torch.eye(A, device=DEV, dtype=dt) * (.6 if opts & 8 else 1.) + (.1 if opts & 8 else 0.)).expand(M, n, A, A).clone(), *((z(GB, Q, CB), z(GB)) if opts & BANK else ()), *((z(17),) if opts & BANK and opts & SCENE else ()), *((z(A, A),) if opts & LEAD else ())
 def felt_of(look, e, a, r, al): B = len(e); i = torch.arange(B, device=DEV); return torch.cat([torch.cat([look, torch.zeros(B, 1, D, device=DEV, dtype=look.dtype)], 1)[i, e], torch.eye(A, device=DEV)[e], torch.eye(A, device=DEV)[a], r[:, None] * 10], 1) * al[:, None]
 @torch.no_grad()
@@ -75,7 +78,7 @@ def sit(p, room, n, seed, opts, wipe=False, fed=False, say='true', watch=None):
     """M infants in the exam form of one room: right share among the asked beats, one number an infant"""
     M = len(p['where']); N = M * n; g = torch.Generator(device=DEV).manual_seed(seed); I.Base.floor = .2 if fed else 0.; I.WH.say = say; w = (watch or I.WORLDS[room])(N, g, True); V = lambda x: x.view(M, n, *x.shape[1:]).float(); st = fresh(M, n, opts=opts); felt = torch.zeros(N, 17, device=DEV); hit = ask = 0.; mis = [0., 0.]
     for _ in range(L):
-        w.sense(); st = fresh(M, n, opts=opts) if wipe else st; look, al = w.look, w.alive.float(); lg, _, _, st = beat(p, V(look), V(w.store), V(w.lamp), V(w.sound), V(felt), st, opts); a = lg.reshape(N, A).argmax(1); r, e, ok, pr, _ = w.step(a); hit = hit + V(ok & pr).sum(1); ask = ask + V(pr).sum(1); felt = felt_of(look, e, a, r, al)
+        w.sense(); st = fresh(M, n, opts=opts) if wipe else st; look, al = w.look, w.alive.float(); lg, _, _, st = beat(p, V(look), V(w.store), V(w.lamp), V(w.sound), V(felt), st, opts); a = lg.reshape(N, A).argmax(1); r, e, ok, pr, _ = w.step(a); hit = hit + V(ok & pr).sum(1); ask = ask + V(pr).sum(1); felt = felt_of(look, e, a, w.savour if opts & TASTE else r, al)
         led = st[3].view(N, A, A); led[torch.arange(N, device=DEV)[al > 0], a[al > 0]] = torch.eye(A, device=DEV)[e[al > 0]]
         if watch: q = w.wrong[-1]; mis[0] = mis[0] + V(ok & q).sum(1); mis[1] = mis[1] + V(q).sum(1)
     I.Base.floor = 0.; I.WH.say = 'true'; return (hit / ask.clamp(min=1)).cpu() if not watch else (mis[0] / mis[1].clamp(min=1)).cpu()

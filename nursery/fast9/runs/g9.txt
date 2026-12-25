@@ -1,0 +1,18 @@
+ups=600 every=100 lives=1024 n=1024 dice=31719 floorA=.724 cuts=2      # all eight rooms, both memories and the learnt hand; steady looks in half of the lives of room N; the same births and dice as tlook13 (old memory), g8join and g8both
+# written 12-25 16:50, before any score of it.  na = learnt hand + both memories + all-or-none gate (262144) + the pace-free trust record (134217728) + taste (4194304: what is felt of an act is what it did to the body, so that a full belly does not hush it); nb = na without the taste; nc = na with the ear for the scene (2097152)
+# rule 1 (which brain is reared for the second judgement of gate 3): at u600, against the four births with the old memory (tlook13: A .830 D .978 G .795 H .758 K .645 P .650 R .705), room A is higher by .02 or more on the average and in three of the four, no other of the rooms D G H K P R is lower by more than .03 on the average, room N is .90 or more on the average, and in each of the seven rooms A D G H K P R the worst of 2, 4 and uneven looks a second is on the average of the four no more than .05 below the score at one look a second
+# rule 2 (the taste): it stays only if without it (nb against na) the loss of room A at the worst pace is greater by .015 or more on the average, or the mean of the eight rooms at one a second is lower by .01 or more; else it is left out
+# rule 3 (the ear for the scene): it enters only if with it (nc against na) the loss of room A at the worst pace is smaller by .015 or more on the average and in three of the four, and no room falls by more than .03 on the average
+# if rule 1 fails, this brain does not go to the judgement as it is
+na 4283 ADGHKNPR gifts=2036076288 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+na 4284 ADGHKNPR gifts=2036076288 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+na 4285 ADGHKNPR gifts=2036076288 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+na 4286 ADGHKNPR gifts=2036076288 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+nb 4283 ADGHKNPR gifts=2031881984 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+nb 4284 ADGHKNPR gifts=2031881984 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+nb 4285 ADGHKNPR gifts=2031881984 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+nb 4286 ADGHKNPR gifts=2031881984 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+nc 4283 ADGHKNPR gifts=2038173440 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+nc 4284 ADGHKNPR gifts=2038173440 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+nc 4285 ADGHKNPR gifts=2038173440 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+nc 4286 ADGHKNPR gifts=2038173440 uneven=1 steady=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5

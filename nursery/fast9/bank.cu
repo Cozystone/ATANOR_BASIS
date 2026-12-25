@@ -13,6 +13,8 @@
 #define LAMB .98f
 #define KG 1.7320508075688772f      // a question is as loud as this times its key of length one
 #define F_ __device__ __forceinline__
+#define MEND 134217728
+F_ float mended(float k, float dt) { if (dt >= 1.f) return 1.f; float L = 2.f * logf(fminf(fmaxf(fabsf(k), 1e-6f), .999999f)); return expm1f(L) / expm1f(L / dt); }      // of the error a whole second would have counted, the share this look counts for: k, what is left of the error after it; the shares of a second cut into looks add up to one
 F_ float sig(float x) { return 1.f / (1.f + expf(-x)); }
 F_ float lsig(float x) { return x < -30.f ? x : -log1pf(expf(-x)); }
 F_ float kept(float x, float dt) { return dt == 1.f ? sig(x) : expf(dt * lsig(x)); }
@@ -25,7 +27,7 @@ extern "C" __global__ void bank_fwd(int M, int b, int T, const float* J, const f
     if (on) {
       const float *j = J + row * JB, *ky = KY + row * TK * PB + g * CB; float pre[CB]; for (int i = 0; i < CB; i++) pre[i] = j[g * CB + i]; float el = EL[row], ew = fabsf(EW[row]), lw = j[PB] + pw, lk = j[PB + 1] + pk, sw = 2.f * sig(lw), sk = sig(lk), gw = ew == 1.f ? sw : 2.f * (1.f - kept(-lw, ew)), gk = kept(lk, el), bad = 0.f; bool gl = (opts[m] & GLANCE) && el < 1.f; float* ss = SS + (((size_t)id * T + t) * GB + g) * Q * CB;
       for (int r = 0; r < Q; r++) { float e = tanhf(j[PB + 2 + r]); for (int i = 0; i < CB; i++) e -= S[r * CB + i] * pre[i]; bad += e * e; for (int i = 0; i < CB; i++) { float s0 = S[r * CB + i]; ss[r * CB + i] = s0; S[r * CB + i] = s0 * gk + gw * e * pre[i]; if (gl) SA[r * CB + i] = s0 * sk + sw * e * pre[i]; } } const float* Z = gl ? SA : S;
-      R = (el == 1.f ? LAMB : powf(LAMB, el)) * R + did[row] * fminf(el, 1.f) * bad / Q; LR[row * GB + g] = R; SL[l][g] = pr - sh * R;
+      R = (el == 1.f ? LAMB : powf(LAMB, el)) * R + did[row] * (opts[m] & MEND ? mended(1.f - gw, el) : fminf(el, 1.f)) * bad / Q; LR[row * GB + g] = R; SL[l][g] = pr - sh * R;
       for (int c = 0; c < TK; c++) for (int r = 0; r < Q; r++) { float s = 0; for (int i = 0; i < CB; i++) s += Z[r * CB + i] * ky[c * PB + i]; SQ[l][g][c * Q + r] = s * KG; }
     }
     __syncthreads();

@@ -28,7 +28,7 @@ class Base:
     def eff(s, a): return a
     def gain(s, a, e): return torch.where(e < K, s.v[s.i, e.clamp(max=K - 1)], 0.)
     def step(s, a):
-        e = s.eff(a); dv = s.gain(a, e); dv = torch.where(dv < 0, dv * s.harm, dv); right = e == s.best; w0 = whole(s.store)
+        e = s.eff(a); dv = s.gain(a, e); dv = torch.where(dv < 0, dv * s.harm, dv); s.savour = dv * s.alive; right = e == s.best; w0 = whole(s.store)
         s.store = (s.store + dv - s.drain - s.effort * (a < K)).clamp(s.floor, 1) * s.alive; died = s.alive & (s.store <= 0); al = s.alive; s.alive = al & ~died; s.t += 1
         return (whole(s.store) - w0) * al, e, right, s.probe & al, died
 
