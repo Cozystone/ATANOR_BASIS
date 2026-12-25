@@ -11,7 +11,7 @@ def note(kind, **k):
     with open('parent/diary.jsonl', 'a', encoding='utf-8') as f: f.write(json.dumps({'day': time.strftime('%m-%d'), **LOG[-1]}, ensure_ascii=False) + '\n')
 @torch.no_grad()
 def live():
-    p = J.load([BRAIN]); g = torch.Generator(device=DEV).manual_seed(int(time.time())); w = R8.W8(1, g, True); w.base = eye8.look(torch.tensor([[[1., .1, .1], [.1, .2, 1.], [1., .9, .1]]], device=DEV)); w.slip[:] = 0; w.haz[:] = 0; w.know[:] = 1; w.stay[:] = True; w.o[:] = torch.arange(3, device=DEV); w.drain[:] = .05; w.floor = .2; st = J.fresh(1, 1, opts=OP); felt = torch.zeros(1, 17, device=DEV); V = talk.voices()[1]; mean = torch.zeros(3, 8, device=DEV); heard = [0, 0, 0]; met, looks, habit = None, 0, True; ev = lambda x: x.view(1, 1, *x.shape[1:]).float()
+    p = J.load([BRAIN]); g = torch.Generator(device=DEV).manual_seed(int(time.time())); w = R8.W8(1, g, True); w.base = eye8.look(torch.tensor([[[1., .1, .1], [.1, .2, 1.], [1., .9, .1]]], device=DEV)); w.slip[:] = 0; w.haz[:] = 0; w.know[:] = 1; w.stay[:] = True; w.o[:] = torch.arange(3, device=DEV); w.drain[:] = .05; w.floor = .2; st = J.fresh(1, 1, opts=OP); felt = torch.zeros(1, 17, device=DEV); V = talk.voices()[1]; mean = torch.zeros(3, 8, device=DEV); heard = [0, 0, 0]; M0 = torch.load('body/ear/mean0.pt').to(DEV); met, looks, habit = None, 0, True; ev = lambda x: x.view(1, 1, *x.shape[1:]).float()
     if os.path.exists(LIFE): z = torch.load(LIFE, map_location=DEV, weights_only=False); st, felt, mean, heard, looks = z['st'], z['felt'], z['mean'], z['heard'], z['looks']; w.role, w.o, w.store = z['role'], z['o'], z['store']; note('woke', looks=looks)
     else: note('born', brain=os.path.basename(BRAIN))
     while True:
@@ -25,7 +25,7 @@ def live():
             elif q['act'] in ('name', 'call') and k is not None: said, call, by = k, q['act'] == 'call', q['who']
         if said is None and habit and met is not None: said, by = met, 'habit'
         w.t = 0 if w.t > 60 else w.t; w.sense(); snd = torch.zeros(1, 8, device=DEV)
-        if said is not None: x = V[WID[said], int(torch.randint(0, 9, (1,), generator=g, device=DEV))]; heard[said] += 1; mean[said] += (x - mean[said]) / min(heard[said], 20); known = [i for i in range(3) if heard[i]]; x = x - mean[known].mean(0) * (sum(heard) >= 2); snd = 1.4 * f_.normalize(x, dim=0)[None]
+        if said is not None: x = V[WID[said], int(torch.randint(0, 9, (1,), generator=g, device=DEV))]; heard[said] += 1; mean[said] += (x - mean[said]) / min(heard[said], 20); known = [i for i in range(3) if heard[i]]; k_ = min(sum(heard), 60); x = x - (20 * M0 + k_ * mean[known].mean(0)) / (20 + k_); snd = 1.4 * f_.normalize(x, dim=0)[None]
         lg, v, _, st = J.beat(p, ev(w.look), ev(w.store), ev(torch.full((1,), float(call), device=DEV)), ev(snd), ev(felt), st, OP); pr = lg[0, 0].softmax(0).tolist(); a = lg.reshape(1, 4).argmax(1); al = w.alive.clone(); look = w.look.clone(); order = w.o[0].tolist(); feeds = int(w.role[0].argmin()); r, e, *_ = w.step(a); felt = J.felt_of(look, e, a, r, al); e = int(e); met = order[e] if e < 3 else None; looks += 1
         if call: note('call', who=by, word=WORD[said], thing=COL[said], went=COL[met] if met is not None else 'rest', right=met == said)
         elif said is not None and by != 'habit': note('name', who=by, word=WORD[said], thing=COL[said])

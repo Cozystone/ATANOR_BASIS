@@ -13,7 +13,7 @@ def voices():
         out.append(V)
     return torch.tensor(np.stack(out),dtype=torch.float32,device=DEV)      # voice, word, recording, eight numbers
 class Person:
-    def __init__(s,n,seed,way): s.n,s.way=n,way; s.g=torch.Generator(device=DEV).manual_seed(seed); s.V=voices(); s.i=torch.arange(n,device=DEV); s.v=torch.randint(0,2,(n,),generator=s.g,device=DEV); s.w=torch.rand(n,12,generator=s.g,device=DEV).argsort(1)[:,:3]; s.m=torch.zeros(n,8,device=DEV); s.k=torch.zeros(n,device=DEV)
+    def __init__(s,n,seed,way): s.n,s.way=n,way; s.g=torch.Generator(device=DEV).manual_seed(seed); s.V=voices(); s.i=torch.arange(n,device=DEV); s.v=torch.randint(0,2,(n,),generator=s.g,device=DEV); s.w=torch.rand(n,12,generator=s.g,device=DEV).argsort(1)[:,:3]; s.m=torch.load('body/ear/mean0.pt').to(DEV).expand(n,8).clone(); s.k=torch.full((n,),20.,device=DEV)      # the ear is born with the average of another voice's other words (12-26 00:45), worth twenty sounds; before, the first name of a life sounded unlike itself later
     def say(s,t,thing):      # lives t hear the name of that thing
         if s.way=='shuffled': thing=torch.randint(0,3,thing.shape,generator=s.g,device=DEV)
         x=s.V[s.v[t],s.w[t,thing],torch.randint(0,9,(len(t),),generator=s.g,device=DEV)]; s.k[t]+=1; s.m[t]+=(x-s.m[t])/s.k[t][:,None]; x=x-s.m[t]*(s.k[t]>=2)[:,None]; x=1.4*F.normalize(x,dim=1); return x*(s.way!='silent')
