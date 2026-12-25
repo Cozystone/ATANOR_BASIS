@@ -1,0 +1,245 @@
+"""The fast nursery (begun 12-24 23:55). Same rooms, same net (corr), same learning as flock.py; only the machinery is new.
+   living    life.cu: a whole life, rooms and brain together, in one launch on the card, one thread a life
+   learning  the same whole-life PPO, every loop over the 64 beats replaced by one stroke
+What is reared here is examined for the record by the old, untouched code (g3.py look / being.py look), so a slip in this file can cost learning but cannot flatter a score.
+   python engine.py check       net, learning and rooms against the old code
+   python engine.py time M N    M births, N lives each"""
+import os, sys, time, math
+from pathlib import Path
+import torch
+from torch.nn import functional as f_
+HERE = Path(__file__).parent; sys.path[:0] = [str(HERE.parent), str(HERE)]; os.chdir(HERE.parent)
+_argv, sys.argv = sys.argv, sys.argv[:1] + ['-']
+import rt, flock as F, broad as Bd, infant2 as I, rooms4 as R4
+sys.argv = _argv
+from infant2 import DEV, K, D, A, W, L
+KINDS = 'ADGHKNPRUV'; H, Q, P, NX = 176, 12, 24, 51; HID, GREEDY, WIPE, RECORD, SILENT, SWAPPED, ANSWER, DICE, TIMING, DOORS, LAWLESS, KEEPMAP, HALFBELLY = 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096
+DRAWN = os.environ.get('FIRM') is None
+FIRM = float(os.environ.get('FIRM', 4.3))
+# ---------------------------------------------------------------- a brain as one row of numbers
+HANDS, AFTER, GAINS, UNSURE, BACK, ASK, WIDE, SAME, TWO, PAST, STILL, TIME, TRACE, BIND, ONCE, EVENT, LAW, SLOW, AON, GLANCE, XL, XU = 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 24, D + K + 1 + W
+TASTE = 4194304      # gift 4194304: what is felt of an act is what it did to the body (food, harm), a second of it, not how much better off the infant is for it: a full belly dulls the second, not the first (12-25 16:50)
+MEND = 134217728      # gift 134217728: how badly a sheet of the bank foresaw is counted by the share of the error this look mended, so that a second cut into looks counts as one (12-25 16:50)
+SCENE = 2097152      # gift 2097152: the bank's fifth ear hears what had been felt when the scene in view came up, and keeps it as long as that scene stays (12-25 16:30)
+BOTH = 1073741824      # gift 1073741824: the joined bank does not take the place of the second sheet; the weighing units hear both, each through wires of its own (12-25 16:20)
+LEAD = 536870912      # gift 536870912, in place of 1 and 8: where an act leads is learnt (lead.cu)
+BANK, GB, CB, PB = 268435456, 16, 12, 192      # the joined bank; brains with the first bank (134217728) belong to fast5
+SPEC = [(k, tuple(v.shape)) for k, v in F.make('corr', 1).state_dict().items() if k != 'eye'] + [('after.weight', (P, XL)), ('gain.weight', (128, H)), ('back.weight', (3 * H, K * Q + Q)), ('ask.weight', (P, H)), ('wide.weight', (P, XU)), ('eye2.weight', (P, D)), ('read2.weight', (128, Q)), ('past.weight', (P, 17)), ('rest.key', (P,)), ('rest.where', (128,)), ('bind.weight', (P, XU + 17)), ('beat.weight', (3, NX + H)), ('beat.bias', (3,)), ('gate2.weight', (2, H)), ('gate2.bias', (2,)), ('bank.look', (PB, D)), ('bank.near', (PB, D)), ('bank.place', (PB, K)), ('bank.lamp', (PB, 2)), ('bank.sound', (PB, W)), ('bank.past', (PB, 17)), ('bank.rest', (PB,)), ('bank.ear', (5, GB)), ('bank.pace', (2, GB)), ('bank.trust', (1 + GB,)), ('hand.prior', (A, A)), ('hand.pace', (2,)), ('bank.read', (128, Q)), ('bank.echo', (PB, 10)), ('bank.sixth', (GB,)), ('bank.mind', (PB, H))]; ECHO, MIND = 0, 33554432; OWN2 = 67108864; ZERO = ('after.weight', 'gain.weight', 'back.weight'); SIZE = sum(math.prod(s) for _, s in SPEC); OFF, _o = {}, 0
+for k, s in SPEC: OFF[k] = (_o, _o + math.prod(s), s); _o += math.prod(s)
+def one(sd): return torch.cat([(sd[k] if k in sd else sd[k.replace('gate2', 'gate')] if 'gate2' in k else torch.zeros(s)).float().flatten() for k, s in SPEC])      # the afterimage's wires are silent at birth, so every twin is born the same
+def bank_born(s, all_ears=False):
+    """the joined bank at birth, from dice of its own.  Every sheet has wires (thrown by lot) for five senses: the look (and, silent at birth, the looks of the others standing by), the place, the lamp (one wire for lit, one for dark, as the eye has cells for on and for off), the sound, what had just been felt.  How much each sense counts in a sheet is one dial: open (.88) or nearly shut (.12) by a fair coin, at least one of the first four open; all_ears: all open.  A cell's answers to its senses are multiplied.  Paces of writing and forgetting are spread, too.  All of it is free to change by learning"""
+    q = torch.Generator().manual_seed(960000 + int(s)); ear = (torch.rand(GB, 5, generator=q) < .5).float(); none = ear[:, :4].sum(1) == 0; ear[none, torch.randint(0, 4, (int(none.sum()),), generator=q)] = 1.; ear = torch.ones_like(ear) if all_ears else ear; u = lambda *z_: (torch.rand(*z_, generator=q) * 2 - 1) * 3
+    return {'bank.look': u(PB, D), 'bank.near': torch.zeros(PB, D), 'bank.place': u(PB, K), 'bank.lamp': u(PB, 2), 'bank.sound': u(PB, W), 'bank.past': u(PB, 17) * .6, 'bank.rest': u(PB) * .5, 'bank.ear': (ear.T * 4 - 2), 'bank.pace': torch.stack([u(GB) * .5 - .5, u(GB) * .8 + .5]), 'bank.trust': torch.cat([torch.tensor([math.log(2.)]), torch.zeros(GB)])}
+def born(seeds):
+    th = torch.stack([one(F.make('corr', s).state_dict()) for s in seeds]).to(DEV); a, b, z = OFF['ask.weight']      # its own questions are thrown at birth, from dice of their own, so that every other wire stays the same for the same seed
+    for m, s in enumerate(seeds): th[m, a:b] = ((torch.rand(b - a, generator=torch.Generator().manual_seed(900000 + int(s))) * 2 - 1) / H ** .5).to(DEV)
+    a, b, z = OFF['wide.weight']
+    for m, s in enumerate(seeds): th[m, a:b] = ((torch.rand(b - a, generator=torch.Generator().manual_seed(910000 + int(s))) * 2 - 1) * .5 / D ** .5).to(DEV)      # half as loud as the wires for the look itself
+    for k, r in (('eye2.weight', 1 / D ** .5), ('read2.weight', 1 / Q ** .5), ('past.weight', .25 / D ** .5), ('rest.key', .5 / D ** .5), ('bind.weight', 1 / D ** .5)):
+        a, b, z = OFF[k]
+        for m, s in enumerate(seeds): th[m, a:b] = ((torch.rand(b - a, generator=torch.Generator().manual_seed(920000 + int(s) + 10000 * len(k))) * 2 - 1) * r).to(DEV)
+    for m, s in enumerate(seeds):
+        for k_, x_ in bank_born(s).items(): th[m, OFF[k_][0]:OFF[k_][1]] = x_.flatten().to(DEV)
+    for m, s in enumerate(seeds): q_ = torch.Generator().manual_seed(970000 + int(s)); a, b, z = OFF['hand.prior']; th[m, a:b] = (.25 + .1 * (torch.rand(16, generator=q_) * 2 - 1)).to(DEV); a, b, z = OFF['hand.pace']; th[m, a:b] = (torch.tensor([0., 3.]) + (torch.rand(2, generator=q_) * 2 - 1)).to(DEV)      # at birth any act may lead anywhere; one try moves the belief about half way and it holds for some twenty seconds, both thrown by lot
+    a, b, z = OFF['bank.read']
+    for m, s in enumerate(seeds): th[m, a:b] = ((torch.rand(b - a, generator=torch.Generator().manual_seed(980000 + int(s))) * 2 - 1) / Q ** .5).to(DEV)      # as loud as the wires for the second sheet
+    a, b, z = OFF['beat.weight']; c, d, z = OFF['beat.bias']; th[:, c:d] = torch.tensor([-2., -3., -2.], device=DEV)      # at birth a look counts for its seconds and little more
+    for m, s in enumerate(seeds): th[m, a:b] = ((torch.rand(b - a, generator=torch.Generator().manual_seed(3000000 + int(s))) * 2 - 1) * .07).to(DEV)
+    return th
+def load(files): return torch.stack([one(torch.load(f, weights_only=True, map_location='cpu')) for f in files]).to(DEV)
+def named(th): return {k: th[:, a:b].view(len(th), *s) for k, (a, b, s) in OFF.items()}
+def _packing():
+    ix, at, n = [], [], 0; full = torch.arange(SIZE); part = lambda k: full[OFF[k][0]:OFF[k][1]].view(OFF[k][2])
+    def put(x): nonlocal n; x = x.flatten(); pad = -len(x) % 16; at.append(n); ix.append(f_.pad(x, (0, pad), value=SIZE)); n += len(x) + pad
+    def strips(w): r = -w.shape[0] % 16; w = f_.pad(w, (0, 0, 0, r), value=SIZE); return w.view(-1, 16, w.shape[1]).transpose(1, 2)
+    pre = part('pre.weight'); pre = torch.cat([pre[:, H:], pre[:, :H], part('after.weight')], 1)
+    for w, b in ((part('cell.weight_ih_l0'), 'cell.bias_ih_l0'), (part('cell.weight_hh_l0'), 'cell.bias_hh_l0'), (pre, 'pre.bias'), (part('post.weight'), 'post.bias')): put(strips(w)); put(part(b))
+    put(part('gate.weight').T); put(part('gate.bias')); put(strips(part('look.weight'))); put(strips(part('act.0.weight'))); put(part('act.0.bias')); put(part('act.2.weight').T); put(part('act.2.bias')); put(strips(part('ctx.weight'))); put(strips(part('see.weight'))); put(part('see.bias')); put(part('where')); put(strips(part('read.weight')))
+    put(part('thing.1.weight').T); put(part('thing.1.bias')); put(part('val.weight')); put(part('val.bias')); put(strips(part('gain.weight'))); put(strips(part('back.weight'))); put(strips(part('ask.weight'))); put(strips(part('wide.weight'))); put(strips(part('eye2.weight'))); put(strips(part('read2.weight'))); put(strips(part('past.weight'))); put(part('rest.key')); put(part('rest.where')); put(strips(part('bind.weight'))); put(part('beat.weight').T); put(part('beat.bias')); put(part('gate2.weight').T); put(part('gate2.bias')); [put(strips(part('bank.' + k))) for k in ('look', 'near', 'place', 'lamp', 'sound', 'past')]; [put(part('bank.' + k)) for k in ('rest', 'ear', 'pace', 'trust')]; put(part('hand.prior')); put(part('hand.pace')); put(strips(part('bank.read'))); return torch.cat(ix).to(DEV), torch.tensor(at, dtype=torch.int32, device=DEV), n
+PACK, AT, STRIDE = _packing()
+def pack(th): return f_.pad(th, (0, 1)).index_select(1, PACK).contiguous()
+def lean(th, con):
+    """con (one number a birth): the afterimage reaches the memory with -con of the very wires the scene itself uses, on top of what those births learn for it (12-25 01:45).  The memory is shown each scene against the one just before."""
+    if con is None or not bool((con != 0).any()): return th
+    a, b, s = OFF['after.weight']; t = th.clone(); t[:, a:b] -= con.view(-1, 1) * named(th)['pre.weight'][:, :, H:H + XL].reshape(len(th), -1); return t
+# ---------------------------------------------------------------- living
+_q = {h: I.QUAD[h].cpu() for h in (False, True)}; _i = [_q[False], _q[True], I.PERMS.cpu(), torch.where(~R4.OUTP)[0].cpu(), torch.where(R4.OUTP)[0].cpu(), torch.where(~I.PH)[0].cpu(), torch.where(I.PH)[0].cpu()]; _off = [0]
+for x in _i: _off.append(_off[-1] + x.numel())
+TI = torch.cat([x.flatten() for x in _i]).int().to(DEV); TF = torch.cat([x.flatten() for x in (I.SHAPE, I.SKIN, I.SAY1, I.SAY2, R4.DIRS)]).float().contiguous(); TN = torch.tensor([len(_q[False]), len(_q[True]), len(_i[3]), len(_i[4]), len(_i[5]), len(_i[6]), *_off[1:7]], dtype=torch.int32, device=DEV)
+LIFE = rt.build((HERE / 'life.cu').read_text())
+def rooms(plan):      # plan: for every birth a dict room -> lives (the same total)  ->  the room of every life
+    return torch.cat([torch.cat([torch.full((c,), KINDS.index(k), dtype=torch.uint8) for k, c in sorted(q.items())]) for q in plan]).to(DEV)
+def live(th, kinds, seed, flags=RECORD, harm=None, hunger=None, floor=0., T=L, packed=None, opts=None, form=None, con=None, uneven=None, gap=1., span=0., runs=None, meets=None):
+    """kinds: M*n uint8.  -> record (X M T n 51, act, log chance, worth, feeling, marks) and per-life sums (right, asked, touched, alive at the end, right where misled, misled, mean wholeness, room), and per look how long until the next and what was felt.  gap: 1 = one look a second (the official exam), .5 = two a second .., -1 = uneven, .25 to 2 s apart, 0 = as reared (uneven: the share of a birth's lives with uneven looks, runs: the share of those in which the looks come in runs of one pace, meets: the share of the changes of a long scene at which a look falls at that very moment); span: a life ends after so many seconds"""
+    M = len(th); N = len(kinds); n = N // M; e = lambda *s, t=torch.float32: torch.empty(*s, dtype=t, device=DEV); w = pack(lean(th, con)) if packed is None else packed; harm = torch.ones(M, device=DEV) if harm is None else harm.float(); hunger = torch.ones(M, len(KINDS), device=DEV) if hunger is None else hunger.expand(M, len(KINDS)).contiguous(); form = torch.zeros(M, 4, dtype=torch.int32, device=DEV) if form is None else form
+    rec = flags & RECORD; X = e(M, T, n, NX) if rec else e(1); LP, VAL, RW = [e(M, T, n) if rec else e(1) for _ in range(3)]; a, mk = e(M, T, n, t=torch.uint8), torch.zeros(M, T, n, dtype=torch.uint8, device=DEV); DT, FE = [e(M, T, n) if rec else e(1) for _ in range(2)]; uneven = torch.zeros(M, device=DEV) if uneven is None else uneven.float(); runs, meets = [torch.zeros(M, device=DEV) if q is None else q.float() for q in (runs, meets)]; hand = e(M, T, n, t=torch.uint8) if rec else e(1, t=torch.uint8); end = e(M, n, 8); opts = torch.zeros(M, dtype=torch.int32, device=DEV) if opts is None else opts
+    LIFE.life(N, N, n, w, AT, STRIDE, kinds, harm, hunger, floor, flags, seed & 0x7fffffff, FIRM, opts, form, TF, TI, TN, T, uneven, runs, meets, float(gap), float(span), X, a, LP, VAL, RW, mk, hand, end, DT, FE, e(N * (4 * Q * P + 7 * H + 2 * PB + 512 + (2 * GB * Q * CB + (K + 1) * PB if bool(((opts & BANK) > 0).any()) else 0))), block=128); return X, a, LP, VAL, RW, mk, end, hand, DT, FE
+# ---------------------------------------------------------------- learning
+LEARN = rt.build((HERE / 'learn.cu').read_text(), ('-maxrregcount=160',)); LEADS = rt.build((HERE / 'lead.cu').read_text()); J_ = 38; _four = []
+def FOUR():      # the same kernels with rest among the weighed ones
+    if not _four: _four.append(rt.build((HERE / 'learn.cu').read_text(), ('-maxrregcount=160', '-DTK=4')))
+    return _four[0]
+_bank = {}
+def BANKS(tk):
+    if tk not in _bank: _bank[tk] = rt.build((HERE / 'bank.cu').read_text(), (f'-DTK={tk}',))
+    return _bank[tk]
+_joint, OLDJOIN = {}, bool(os.environ.get('OLDJOIN'))
+def JOINT(tk):
+    if tk not in _joint: _joint[tk] = rt.build((HERE / 'joint.cu').read_text(), (f'-DTK={tk}',))
+    return _joint[tk]
+def ears_of(p, stil, on5, on6, on7): M = len(p['bank.rest']); return [p['bank.' + k].contiguous() for k in ('look', 'near', 'place', 'lamp', 'sound', 'past', 'rest', 'ear')] + [torch.zeros(M, device=DEV) if stil is None else stil.view(M).contiguous(), on5.float().view(M).contiguous(), (p['bank.echo'] * on7.float().view(M, 1, 1)).contiguous(), p['bank.sixth'].contiguous(), on6.float().view(M).contiguous()]
+def ears_push(p, S, stil, on5, on6):
+    """from the sums of joint_bwd (M, 192, 51) to the push on every wire and dial"""
+    M = len(S); s = p['bank.ear'].sigmoid(); o1 = s[:, 1].repeat_interleave(CB, 1)[..., None]; tp = p['bank.place'].tanh(); dial = lambda x: x.view(M, GB, CB).sum(2); dp = S[..., 17:20]
+    return {'bank.look': S[..., :8], 'bank.near': S[..., 8:16] - S[..., :8], 'bank.rest': torch.zeros_like(p['bank.rest']) if stil is None else S[..., 16], 'bank.place': dp * o1 * (1 - tp ** 2), 'bank.lamp': S[..., 20:22], 'bank.sound': S[..., 22:30], 'bank.past': S[..., 30:47], 'bank.echo': S[..., 51:61], 'bank.sixth': dial(S[..., 61]) * on6.float().view(M, 1) * p['bank.sixth'].sigmoid() * (1 - p['bank.sixth'].sigmoid()), 'bank.ear': torch.stack([dial(S[..., 47]), dial((dp * (tp - 1)).sum(2)), dial(S[..., 48]), dial(S[..., 49]), dial(S[..., 50]) * on5.float().view(M, 1)], 1) * s * (1 - s)}
+def joined(p, Xf, lk, stil, FQ, on5):
+    """what every sheet of the joined bank is asked about every thing in view and (gift 1024) about resting: M, N, K (or 4), PB, each sheet's twelve of length one; and what the way back needs.  on5: births whose fifth ear is there (gift 512)"""
+    M, N = Xf.shape[:2]; tr = lambda x: x.transpose(1, 2); op = p['bank.ear'].sigmoid().repeat_interleave(CB, 2); o = [op[:, s:s + 1] for s in range(5)]; tot = lk.view(M, N, K, D).sum(2); li = torch.cat([Xf[..., 33:34], 1 - Xf[..., 33:34]], 2); on5 = on5.float().view(M, 1, 1)
+    zl = torch.bmm(lk, tr(p['bank.look'] - p['bank.near'])).view(M, N, K, PB); nr = torch.bmm(tot, tr(p['bank.near'])); zl = zl + nr[:, :, None]; zl = zl if stil is None else torch.cat([zl, (nr + p['bank.rest'][:, None])[:, :, None]], 2); tl = zl.tanh_(); tp, tm, ts, tf = tr(p['bank.place']).tanh(), torch.bmm(li, tr(p['bank.lamp'])).tanh_(), torch.bmm(Xf[..., 24:32], tr(p['bank.sound'])).tanh_(), torch.bmm(FQ, tr(p['bank.past'])).tanh_()
+    fl, fp, fm, fs, ff = 1 + o[0][:, :, None] * (tl - 1), 1 + o[1] * (tp - 1), 1 + o[2] * (tm - 1), 1 + o[3] * (ts - 1), 1 + on5 * o[4] * (tf - 1); fp = fp if stil is None else torch.cat([fp, torch.ones_like(fp[:, :1])], 1); base = fm * fs * ff; pr = fl * (fp[:, None] * base[:, :, None]); pr = pr if stil is None else torch.cat([pr[:, :, :K], pr[:, :, K:] * stil[..., None]], 2)
+    n_ = (pr.view(M, N, -1, GB, CB).square().sum(4) + 1e-4).rsqrt(); return (pr.view(M, N, -1, GB, CB) * n_[..., None]).view(M, N, -1, PB), (o, tot, li, on5, tl, tp, tm, ts, tf, fl, fp, fm, fs, ff, base, n_)
+def joined_back(p, Xf, lk, stil, FQ, U, dU, C_):
+    """the push on every wire and dial of the joined bank from the push on what was asked"""
+    M, N = Xf.shape[:2]; tr = lambda x: x.transpose(1, 2); o, tot, li, on5, tl, tp, tm, ts, tf, fl, fp, fm, fs, ff, base, n_ = C_; w = lambda x: x.view(M, N, -1, GB, CB); d = ((w(dU) - w(U) * (w(U) * w(dU)).sum(4, keepdim=True)) * n_[..., None]).view(M, N, -1, PB); d = d if stil is None else torch.cat([d[:, :, :K], d[:, :, K:] * stil[..., None]], 2); g = {}
+    dpb = d * fl; db = (dpb * fp[:, None]).sum(2); dp = (dpb[:, :, :K] * base[:, :, None]).sum(1); del dpb; dial = lambda x: x.view(M, GB, CB).sum(2); dl = d.mul_(fp[:, None] * base[:, :, None]); e_ = [dial((dl * (tl - 1)).sum((1, 2))), dial((dp * (tp - 1)).sum(1))]
+    zl = dl.mul_(o[0][:, :, None]).mul_(1 - tl ** 2); g['bank.look'] = torch.bmm(tr(zl[:, :, :K].reshape(M, N * K, PB)), lk); g['bank.near'] = torch.bmm(tr(zl.sum(2)), tot) - g['bank.look']; g['bank.rest'] = torch.zeros_like(p['bank.rest']) if stil is None else zl[:, :, K].sum(1); g['bank.place'] = tr(dp * o[1] * (1 - tp ** 2))
+    for k_, x_, t_, f_, o_, in_ in (('lamp', fs * ff, tm, fm, o[2], li), ('sound', fm * ff, ts, fs, o[3], Xf[..., 24:32]), ('past', fm * fs, tf, ff, on5 * o[4], FQ)): dx = db * x_; e_.append(dial((dx * (t_ - 1)).sum(1)) * (on5[:, 0] if k_ == 'past' else 1.)); g['bank.' + k_] = torch.bmm(tr(dx * o_ * (1 - t_ ** 2)), in_)
+    s = p['bank.ear'].sigmoid(); g['bank.ear'] = torch.stack(e_, 1) * s * (1 - s); return g
+def scene_of(X, sc):
+    """what had been felt when the scene in view came up (births with gift 2097152), or since the last look: M, T*b, 17"""
+    M, T, b, _ = X.shape; f = X[..., 34:51]; ch = torch.ones(M, T, b, dtype=torch.bool, device=DEV); ch[:, 1:] = (X[:, 1:, :, :24] != X[:, :-1, :, :24]).any(3) | (X[:, 1:, :, 33] != X[:, :-1, :, 33]); at = torch.where(ch, torch.arange(T, device=DEV).view(1, T, 1), 0).cummax(1)[0]; return torch.where(sc.view(M, 1, 1, 1), f.gather(1, at[..., None].expand(M, T, b, 17)), f).reshape(M, T * b, 17)
+def stamps(U, X, stil):
+    """the key under which what was done a beat ago is written: the very one under which it was asked; and which row that was"""
+    M, T, b, _ = X.shape; e = X[..., 42:46].clone(); e[..., 3:] *= 0. if stil is None else stil[..., None]; e = e[..., :U.shape[2]]; e[:, 0] = 0.; was = torch.zeros(M, T, b, *U.shape[2:], device=DEV); was[:, 1:] = U.view(M, T, b, *U.shape[2:])[:, :-1]; return (was * e[..., None]).sum(3).view(M, T * b, PB), e
+def stamps_back(dS, e, dU):
+    M, T, b, r = e.shape; dU.view(M, T, b, r, PB)[:, :-1] += dS.view(M, T, b, PB)[:, 1:, :, None] * e[:, 1:, ..., None]
+def env_of(Xf): return torch.cat([Xf[..., 33:34], Xf[..., 24:32]], 2)      # the lamp and the sound
+def ask_of(p, Xf, lk, Vw, wd, eye='look.weight', more=None):
+    """what is asked of the memory about every thing in view: its look, and for births with gift 64 the setting it stands in"""
+    M, N = Xf.shape[:2]; tr = lambda x: x.transpose(1, 2); Vb, Vp, Vs = Vw[..., :D], Vw[..., D:D + K], Vw[..., D + K:]; tot = lk.view(M, N, K, D).sum(2)
+    z = torch.bmm(lk, tr(p[eye] - Vb)).view(M, N, K, P) + (torch.bmm(tot, tr(Vb)) + torch.bmm(env_of(Xf), tr(Vs)))[:, :, None] + tr(Vp)[:, None]; z = z if more is None else z + more[:, :, None]; return torch.where(wd[..., None], torch.tanh(z), z).view(M, N * K, P)
+def ask_back(Xf, lk, KY, dKY, wd):
+    M, N = Xf.shape[:2]; tr = lambda x: x.transpose(1, 2); d = dKY.view(M, N * K, P); d = torch.where(wd, d * (1 - KY.view(M, N * K, P) ** 2), d); gl = torch.bmm(tr(d), lk); d = d.view(M, N, K, P); ds = d.sum(2); tot = lk.view(M, N, K, D).sum(2)
+    return gl, torch.cat([torch.bmm(tr(ds), tot) - gl, tr(d.sum(1)), torch.bmm(tr(ds), env_of(Xf))], 2) * wd
+def setting(X):
+    """the setting in which the thing touched a beat ago stood: M, T*b, XU (nought when nothing was touched)"""
+    M, T, b, _ = X.shape; was = torch.zeros_like(X[..., :34]); was[:, 1:] = X[:, :-1, :, :34]; e = X[..., 42:45]; on = e.sum(3, keepdim=True); l = was[..., :24].view(M, T, b, K, D)
+    return torch.cat([(l.sum(3) - (l * e[..., None]).sum(3)) * on, e, was[..., 33:34] * on, was[..., 24:32] * on], 3).view(M, T * b, XU)
+def turned(p, Xf, lk, B, FQ, stil):
+    """gift 8192: by how much every thing's key is turned by its setting and by what was just felt: M, N, K (or 4), P"""
+    M, N = Xf.shape[:2]; tr = lambda x: x.transpose(1, 2); Vb, Vp, Vs, Vf = B[..., :D], B[..., D:D + K], B[..., D + K:XU], B[..., XU:]; tot = lk.view(M, N, K, D).sum(2); base = torch.bmm(tot, tr(Vb)) + torch.bmm(env_of(Xf), tr(Vs)) + torch.bmm(FQ, tr(Vf)); m = base[:, :, None] + tr(Vp)[:, None] - torch.bmm(lk, tr(Vb)).view(M, N, K, P); return m if stil is None else torch.cat([m, base[:, :, None]], 2)
+def turned_back(Xf, lk, dM, FQ):
+    M, N = Xf.shape[:2]; tr = lambda x: x.transpose(1, 2); th, ds = dM[:, :, :K], dM.sum(2); tot = lk.view(M, N, K, D).sum(2); return torch.cat([torch.bmm(tr(ds), tot) - torch.bmm(tr(th.reshape(M, N * K, P)), lk), tr(th.sum(1)), torch.bmm(tr(ds), env_of(Xf)), torch.bmm(tr(ds), FQ)], 2)
+def ask2(p, Xf, lk, V, more, stil, tn=None):
+    """what is asked of the second sheet: every thing in view in its setting, and for births with gift 1024 (any of them: then four rows a beat) what came of resting in a scene like this"""
+    M, N = Xf.shape[:2]; tr = lambda x: x.transpose(1, 2); Vb, Vp, Vs = V[..., :D], V[..., D:D + K], V[..., D + K:]; tot = lk.view(M, N, K, D).sum(2); base = torch.bmm(tot, tr(Vb)) + torch.bmm(env_of(Xf), tr(Vs)) + more; z = torch.bmm(lk, tr(p['eye2.weight'] - Vb)).view(M, N, K, P) + base[:, :, None] + tr(Vp)[:, None]
+    if stil is not None: z = torch.cat([z, (base + p['rest.key'][:, None])[:, :, None]], 2)
+    u = None
+    if tn is not None: u = torch.bmm(lk, tr(p['eye2.weight'])).view(M, N, K, P); u = u if stil is None else torch.cat([u, p['rest.key'][:, None, None].expand(M, N, 1, P)], 2); z = z + u * tn
+    z = torch.tanh(z); z = (z if stil is None else torch.cat([z[:, :, :K], z[:, :, K:] * stil[..., None]], 2)).reshape(M, -1, P); return z if tn is None else (z, u)
+def ask2_back(Xf, lk, KY, dKY, FQ, stil, tn=None, u=None):
+    M, N = Xf.shape[:2]; tr = lambda x: x.transpose(1, 2); d = (dKY.view(KY.shape) * (1 - KY ** 2)).view(M, N, -1, P)
+    if stil is not None: d = torch.cat([d[:, :, :K], d[:, :, K:] * stil[..., None]], 2)
+    th, ds = d[:, :, :K], d.sum(2); gl = torch.bmm(tr(th.reshape(M, N * K, P)), lk); tot = lk.view(M, N, K, D).sum(2); gw = torch.cat([torch.bmm(tr(ds), tot) - gl, tr(th.sum(1)), torch.bmm(tr(ds), env_of(Xf))], 2)
+    if tn is None: return gl, gw, torch.bmm(tr(ds), FQ), None if stil is None else d[:, :, K].sum(1), None
+    dt_ = d * tn; return gl + torch.bmm(tr(dt_[:, :, :K].reshape(M, N * K, P)), lk), gw, torch.bmm(tr(ds), FQ), None if stil is None else (d[:, :, K] + dt_[:, :, K]).sum(1), turned_back(Xf, lk, d * u, FQ)
+def setting2(X, stil):
+    """the setting of what was done a beat ago, a touch or (gift 1024) a rest"""
+    C = setting(X)
+    if stil is None: return C
+    M, T, b, _ = X.shape; was = torch.zeros_like(X[..., :34]); was[:, 1:] = X[:, :-1, :, :34]; r = X[..., 45:46] * stil[..., None]; return C + (torch.cat([was[..., :24].view(M, T, b, K, D).sum(3), torch.zeros_like(was[..., :K]), was[..., 33:34], was[..., 24:32]], 3) * r).view(M, T * b, XU)
+def before(X, stil=None):
+    """what had just been felt when the thing touched a beat ago was reached: M, T*b, 17 (nought when nothing was touched)"""
+    M, T, b, _ = X.shape; was = torch.zeros_like(X[..., 34:51]); was[:, 1:] = X[:, :-1, :, 34:51]; return (was * (X[..., 42:45].sum(3, keepdim=True) + (0. if stil is None else X[..., 45:46] * stil[..., None]))).view(M, T * b, 17)
+def gone(DT, opts):
+    """the time gone by since the look before, for births that live by time (gift 2048); 1 for all others.  -> for what is kept, for how firmly is written (below 0 for births with gift 16384, whose writes are divided by the size of the stamp)"""
+    el = torch.ones_like(DT); el[:, 1:] = DT[:, :-1]; one = torch.ones_like(el); t = ((opts & TIME) > 0).view(-1, 1, 1); return torch.where(t, el, one), torch.where(t & ((opts & TRACE) == 0).view(-1, 1, 1), el, one) * torch.where((opts & ONCE) > 0, -1., 1.).view(-1, 1, 1)
+def push(th, X, a, lp0, adv, ret, R, mk, hand, last, EL, EW, opts, clip=.2, con=None, cnt=None):
+    """one part of the lives (M T b): the push on every weight, one row a birth.  mk: uint8, bit 0 = alive; R: what was felt; EL, EW: gone(..)"""
+    EL, EW = EL.contiguous(), EW.contiguous()
+    M, T, b = a.shape; N = T * b; p = named(th); e = lambda *s: torch.empty(*s, device=DEV); tr = lambda x: x.transpose(1, 2); H3 = 3 * H; has = ((opts & GAINS) > 0).view(M, 1, 1)
+    Xf = X.view(M, N, NX); bw = p['beat.weight']; EC = e(M, T, b, 7); XW = torch.baddbmm(torch.cat([p['cell.bias_ih_l0'], p['beat.bias']], 1)[:, None], Xf, tr(torch.cat([p['cell.weight_ih_l0'], bw[:, :, :NX]], 1))); HS, HA, SV = e(M, T + 1, b, H), e(M, T, b, H), e(M, T, b, 4 * H); HS[:, 0] = 0; Wh, bh, hw = tr(torch.cat([p['cell.weight_hh_l0'], bw[:, :, NX:]], 1)).contiguous(), f_.pad(p['cell.bias_hh_l0'], (0, 3))[:, None], e(M, b, H3 + 3)
+    tell = torch.cat([((opts & BACK) > 0).float().view(M, 1, 1).expand(M, 1, K * Q), ((opts & ASK) > 0).float().view(M, 1, 1).expand(M, 1, Q)], 2); asks = ((opts & ASK) > 0).float().view(M, 1, 1); turns = bool(((opts & (BACK | ASK)) > 0).any()); assert not (turns and bool(((EL != 1) | (EW != 1)).any())), 'gifts 16 and 32 know nothing of time or of 16384'; J2 = J_ + P      # turns: core and sheet must take turns, for the core hears what the sheet recalls
+    if not turns:
+        for t in range(T): torch.baddbmm(bh, HS[:, t], Wh, out=hw); LEARN.cell_fwd(M * b * H, M, b, T, t, XW, hw, HS, HA, SV, EL, EC, opts, block=H)
+        del XW; Y = HA.view(M, N, H)      # HA: what is thought at every look; HS: what stays of it and is handed on
+    evs = bool(((opts & EVENT) > 0).any()); tw = (((opts & EVENT) > 0) & ((opts & TIME) > 0) & ((opts & TRACE) == 0)).view(M, 1, 1)
+    if evs: assert not turns; EL = EC[..., 1].contiguous(); EW = torch.where(tw, EC[..., 2] * EW.sign(), EW).contiguous()      # from here on the time the sheets count
+    dE, dE2 = e(M, N, 2), None
+    pw = p['pre.weight']; Wy = torch.cat([pw[:, :, :H], p['gate.weight'], p['post.weight']], 1); Wx = torch.cat([pw[:, :, H:], named(lean(th, con))['after.weight']], 2); bias = torch.cat([p['pre.bias'], p['gate.bias'], p['post.bias']], 1); Xa = torch.cat([Xf, last.view(M, N, XL)], 2)
+    lk = Xf[..., :24].reshape(M, N * K, D); wd, sm = ((opts & WIDE) > 0).view(M, 1, 1), ((opts & SAME) > 0).view(M, 1, 1); Vw = p['wide.weight'] * wd; KY = ask_of(p, Xf, lk, Vw, wd) if bool(wd.any()) else torch.bmm(lk, tr(p['look.weight'])); q, SS, E = e(M, N, K, Q), e(M, b, T, Q, P), e(M, N, Q); JX = torch.bmm(Xa, tr(Wx))
+    if bool(sm.any()): FL_, CX = Xf[..., 34:42] * sm, setting(X) * sm; JX += torch.bmm(FL_, tr(p['look.weight'])) + torch.bmm(CX, tr(Vw))
+    if not turns: J = torch.baddbmm(bias[:, None], Y, tr(Wy)); J[..., :P] += JX; LEARN.sheet_fwd(M * b, M, b, T, J, KY, q, SS, E, EL, EW, opts, block=128)
+    else:
+        J, S_, RQ, WR, Wy2, JX = e(T, M, b, J2), torch.zeros(M, b, Q * P, device=DEV), torch.zeros(M, T, b, K * Q + Q, device=DEV), (p['back.weight'] * tell).contiguous(), torch.cat([Wy, p['ask.weight'] * asks], 1), JX.view(M, T, b, P); WyT, bias2 = tr(Wy2).contiguous(), f_.pad(bias, (0, P))[:, None]; WRt, XWt = tr(WR).contiguous(), XW.view(M, T, b, H3 + 3)
+        for t in range(T):
+            torch.baddbmm(bh, HS[:, t], Wh, out=hw)
+            if t: XWt[:, t, :, :H3].baddbmm_(RQ[:, t], WRt)
+            LEARN.cell_fwd(M * b * H, M, b, T, t, XW, hw, HS, HA, SV, EL, EC, opts, block=H); torch.baddbmm(bias2, HS[:, t + 1], WyT, out=J[t]); J[t][..., :P] += JX[:, t]; LEARN.turn_fwd(M * b, M, b, T, t, J[t], KY, S_, q, SS, E, RQ, block=128)
+        del XW, XWt; Y = HS[:, 1:].reshape(M, N, H)
+    two = ((opts & TWO) > 0).view(M, 1, 1); has2 = bool(two.any())
+    if has2:      # the sheet of what happened: same content and gates, keys of its own
+        assert not turns; e2, r2, V2 = p['eye2.weight'], p['read2.weight'] * two, p['wide.weight'] * two; stil = ((opts & STILL) > 0).float().view(M, 1, 1); stil = stil if bool(stil.any()) else None; TK, LN2 = (K, LEARN) if stil is None else (K + 1, FOUR()); F2, C2 = Xf[..., 34:42], setting2(X, stil); pa = ((opts & PAST) > 0).view(M, 1, 1); pa2 = pa & ((opts & BANK) == 0).view(M, 1, 1); V3, FQ, FS = p['past.weight'] * pa2, Xf[..., 34:51], before(X, stil); bd = ((opts & BIND) > 0).view(M, 1, 1); binds = bool((bd & two).any()); B2 = p['bind.weight'] * bd * two; tn = turned(p, Xf, lk, B2, FQ, stil) if binds else None; KY2 = ask2(p, Xf, lk, V2, torch.bmm(FQ, tr(V3)), stil, tn); KY2, u2 = KY2 if binds else (KY2, None); us = torch.bmm(F2, tr(e2)) + (0. if stil is None else Xf[..., 45:46] * stil * p['rest.key'][:, None]); CB = torch.cat([C2, FS], 2) if binds else None; ts = torch.bmm(CB, tr(B2)) if binds else None; J2_ = torch.cat([(us * (1 + ts) if binds else us) + torch.bmm(C2, tr(V2)) + torch.bmm(FS, tr(V3)), J[..., P:]], 2); q2, SS2, EE2 = e(M, N, TK, Q), e(M, b, T, Q, P), e(M, N, Q); own2 = ((opts & OWN2) > 0).view(M, 1, 1); own2 = own2 if bool(own2.any()) else None
+        if own2 is not None: J2_[..., P:P + 2] = torch.where(own2, torch.baddbmm(p['gate2.bias'][:, None], Y, tr(p['gate2.weight'])), J2_[..., P:P + 2])      # gates of its own
+        LN2.sheet_fwd(M * b, M, b, T, J2_, KY2, q2, SS2, EE2, EL, EW, opts, block=128)
+        bk = ((opts & BANK) > 0).view(M, 1, 1); bo = ((opts & BOTH) > 0).view(M, 1, 1) & bk; bk = bk if bool(bk.any()) else None; r3 = p['bank.read'] * bo if bool(bo.any()) else None
+        if bk is not None:
+            FB = scene_of(X, (opts & SCENE) > 0) if bool(((opts & SCENE) > 0).any()) else FQ
+            if OLDJOIN: UB, CJ = joined(p, Xf, lk, stil, FB, pa); KB = UB.contiguous(); SB_, met = stamps(UB, X, stil); JB = torch.cat([SB_, J[..., P:]], 2); dd = met.sum(3).view(M, N).contiguous()
+            else: sf, ears = (NX if FB is FQ else 17), ears_of(p, stil, pa, (opts & (ECHO | MIND)) > 0, (opts & ECHO) > 0) + [torch.bmm(Y, tr(p['bank.mind'] * ((opts & MIND) > 0).view(M, 1, 1))).contiguous()]; KB, JB, dd = e(M, N, TK, PB), e(M, N, PB + 2 + Q), e(M, N); JOINT(TK).joint_fwd(M * b * PB, M, b, T, X, FB, sf, J, J_, *ears, KB, JB, dd, block=PB)
+            qb, SB, LR = e(M, N, TK, Q), e(M, b, T, GB, Q, PB // GB), e(M, N, GB); pc, tu = p['bank.pace'].contiguous(), p['bank.trust'].contiguous(); BK = BANKS(TK); nb_ = (M * b + 7) // 8 * 128; BK.bank_fwd(nb_, M, b, T, JB, KB, pc, tu, dd, qb, SB, LR, EL, EW, opts, block=128); q2 = torch.where((bk & ~bo)[..., None], qb, q2)
+    YS = torch.cat([Y, Xf[..., 24:32]], 2); z8 = p['ctx.weight'].new_zeros(M, 129, W); Wz = torch.cat([p['ctx.weight'], torch.cat([torch.cat([p['act.0.weight'], p['val.weight'], p['gain.weight'] * has], 1), torch.cat([z8, z8[:, :128]], 1)], 2)], 1); bz = torch.cat([z8[:, :128, 0], p['act.0.bias'], p['val.bias'], z8[:, :128, 0]], 1); ZU = torch.baddbmm(bz[:, None], YS, tr(Wz)); LQ = torch.cat([lk, q.view(M, N * K, Q)], 2); Wk = torch.cat([p['see.weight'], p['read.weight']], 2); ZK = torch.baddbmm(p['see.bias'][:, None], LQ, tr(Wk)); ZK = ZK if not has2 else ZK.baddbmm_(q2.view(M, N * K, Q), tr(r2)) if stil is None else torch.cat([ZK.view(M, N, K, 128), p['see.bias'][:, None, None].expand(M, N, 1, 128)], 2).view(M, N * TK, 128).baddbmm_(q2.view(M, N * TK, Q), tr(r2)); ZK = ZK.baddbmm_(qb.view(M, N * TK, Q), tr(r3)) if has2 and bk is not None and r3 is not None else ZK; cnt = (mk & 1).sum((1, 2)).float() if cnt is None else cnt
+    TK, LN2, stil = (TK, LN2, stil) if has2 else (K, LEARN, None); DZU, DZK, DO = e(M, N, 385), e(M, N * TK, 128), e(M, N, 2 * TK + 8); ld_ = (opts & LEAD) > 0; lds = bool(ld_.any()); LD, DLD = (e(M, N, 16), torch.zeros(M, N, 16, device=DEV)) if lds else (e(1), e(1)); sh_ = ((opts & LEAD) > 0) & ((opts & UNSURE) > 0); L0, RK = torch.where(sh_.view(M, 1, 1), p['hand.prior'].softmax(2), p['hand.prior']).contiguous(), p['hand.pace'].contiguous(); lds and LEADS.lead_fwd(M * b, M, b, T, X, EL, L0, RK, LD, block=128); LN2.top(M * N * 128, M * N, N, ZU, ZK, (p['where'] if stil is None else torch.cat([p['where'], p['rest.where'][:, None]], 1)).contiguous(), p['thing.1.weight'].contiguous(), p['thing.1.bias'].contiguous(), p['act.2.weight'].contiguous(), p['act.2.bias'].contiguous(), hand, a, lp0, adv, ret, R, mk, cnt, clip, FIRM, DZU, DZK, DO, ((opts & STILL) > 0).int() + 2 * ld_.int(), LD, DLD, block=128)
+    g = {}; g['hand.prior'], g['hand.pace'] = torch.zeros_like(p['hand.prior']), torch.zeros_like(p['hand.pace'])
+    if lds: GL = e(M, b, 18); LEADS.lead_bwd(M * b, M, b, T, X, EL, L0, RK, LD, DLD, GL, block=128); GL = GL.sum(1) * ld_.view(M, 1); gl_ = GL[:, :16].view(M, A, A); g['hand.prior'], g['hand.pace'] = torch.where(sh_.view(M, 1, 1), L0 * (gl_ - (L0 * gl_).sum(2, keepdim=True)), gl_), GL[:, 16:]; del LD, DLD
+    gz = torch.bmm(tr(DZU), YS); g['ctx.weight'], g['act.0.weight'], g['val.weight'] = gz[:, :128], gz[:, 128:256, :H], gz[:, 256:257, :H]; g['gain.weight'] = gz[:, 257:, :H] * has; sz = DZU.sum(1); g['act.0.bias'], g['val.bias'] = sz[:, 128:256], sz[:, 256:257]; DZ3 = DZK if stil is None else DZK.view(M, N, TK, 128)[:, :, :K].reshape(M, N * K, 128); gk = torch.bmm(tr(DZ3), LQ); g['see.weight'], g['read.weight'] = gk[:, :, :D], gk[:, :, D:]; gw_ = DZK.view(M, N, TK, 128).sum(1); g['where'], g['see.bias'] = gw_[:, :K], gw_.sum(1); g['rest.where'] = torch.zeros_like(p['rest.where']) if stil is None else gw_[:, K]; g['rest.key'] = torch.zeros_like(p['rest.key'])
+    dt = DO[..., :2 * TK].reshape(M, N * TK, 2); g['thing.1.weight'] = torch.bmm(tr(dt), ZK); g['thing.1.bias'] = dt.sum(1); da = DO[..., 2 * TK:]; g['act.2.weight'] = torch.bmm(tr(da), ZU[..., 128:256]); g['act.2.bias'] = da.sum(1); dY = torch.bmm(DZU, Wz[..., :H]); dq = torch.bmm(DZ3, p['read.weight'])
+    if has2: g['read2.weight'] = torch.bmm(tr(DZK), q2.view(M, N * TK, Q)) * two; dq2 = torch.bmm(DZK, r2); dJ2, dKY2 = e(M, N, J_), e(M, N, TK, P); LN2.sheet_bwd(M * b, M, b, T, J2_, KY2, SS2, EE2, dq2 if bk is None else dq2 * ~(bk & ~bo), dJ2, dKY2, EL, EW, dE2 := e(M, N, 2), opts, block=128); del SS2, EE2; dG = dJ2[..., P:P + 2] * own2 if own2 is not None else None; g['gate2.weight'], g['gate2.bias'] = (torch.bmm(tr(dG), Y), dG.sum(1)) if own2 is not None else (torch.zeros_like(p['gate2.weight']), torch.zeros_like(p['gate2.bias'])); dY = dY if own2 is None else dY.baddbmm_(dG, p['gate2.weight']); dJ2[..., P:P + 2] *= 1. if own2 is None else ~own2; ge, gw, gp, gr_, gb_ = ask2_back(Xf, lk, KY2, dKY2, FQ, stil, tn, u2); dp = dJ2[..., :P]; du = dp * (1 + ts) if binds else dp; g['rest.key'] = g['rest.key'] if stil is None else (gr_ + (du * Xf[..., 45:46]).sum(1)) * stil[:, 0] * two[:, 0]; g['bind.weight'] = (gb_ + torch.bmm(tr(dp * us), CB)) * bd * two if binds else torch.zeros_like(p['bind.weight']); g['eye2.weight'] = (ge + torch.bmm(tr(du), F2)) * two; G2 = (gw + torch.bmm(tr(dJ2[..., :P]), C2)) * two; g['past.weight'] = (gp + torch.bmm(tr(dJ2[..., :P]), FS)) * two * pa2
+    for k_ in p:
+        if k_.startswith('bank.'): g[k_] = torch.zeros_like(p[k_])
+    if has2 and bk is not None: dJB, dKB, dGB, dWB = e(M, N, PB + 2 + Q), e(M, N, TK, PB), e(M, N, GB, 2), e(M, N, 2 * GB); BK.bank_bwd(nb_, M, b, T, JB, KB, pc, tu, SB, LR, (dq2 if r3 is None else torch.where(bo, torch.bmm(DZK, r3), dq2)) * bk, dJB, dKB, dGB, dWB, EL, EW, opts, block=128); del SB; dJB[..., PB:PB + 2] = dGB.sum(2); on_ = bk.float()
+    if has2 and bk is not None:
+        if OLDJOIN: stamps_back(dJB[..., :PB], met, dKB); gj = joined_back(p, Xf, lk, stil, FB, UB, dKB, CJ); del UB, CJ
+        else: GJ = e(M, b, PB, 62); JOINT(TK).joint_bwd(M * b * PB, M, b, T, X, FB, sf, *ears, dKB, dJB, GJ, dT_ := e(M, N, PB), block=PB); gj = ears_push(p, GJ.sum(1), stil, pa, (opts & (ECHO | MIND)) > 0); gj['bank.echo'] = gj['bank.echo'] * ((opts & ECHO) > 0).view(M, 1, 1); om_ = ((opts & MIND) > 0).float().view(M, 1, 1); gj['bank.mind'] = torch.bmm(tr(dT_), Y) * om_; dY = dY.baddbmm_(dT_, p['bank.mind'] * om_); del dT_; del GJ
+        g.update({k_: x_ * on_.view(M, *[1] * (x_.dim() - 1)) for k_, x_ in gj.items()}); del KB, dKB, JB; g['bank.pace'] = tr(dGB.sum(1)) * on_; g['bank.trust'] = torch.cat([dWB[..., GB:].sum((1, 2))[:, None], dWB[..., :GB].sum(1)], 1) * on_[:, 0]; g['bank.read'] = torch.zeros_like(p['bank.read']) if r3 is None else torch.bmm(tr(DZK), qb.view(M, N * TK, Q)) * bo
+    if not has2: g['gate2.weight'], g['gate2.bias'] = torch.zeros_like(p['gate2.weight']), torch.zeros_like(p['gate2.bias']); g['bind.weight'] = torch.zeros_like(p['bind.weight']); g['read2.weight'], g['eye2.weight'], G2 = torch.zeros_like(p['read2.weight']), torch.zeros_like(p['eye2.weight']), 0.; g['past.weight'] = torch.zeros_like(p['past.weight'])
+    del ZU, ZK, DZU, DZK, DZ3, YS
+    DD = e(M, T, b, 4 * H + 3); DD[..., 4 * H + 1:] = 0.; cr, gs = torch.zeros(M, b, H, device=DEV), e(M, b, H); Wb = torch.cat([p['cell.weight_hh_l0'], bw[:, :, NX:]], 1).contiguous(); dKY = e(M, N, K, P)
+    if not turns: dJ = e(M, N, J_); LEARN.sheet_bwd(M * b, M, b, T, J, KY, SS, E, dq, dJ, dKY, EL, EW, dE, opts, block=128); dE = dE if dE2 is None else dE + dE2 * two; s_ = EC[..., 4:6]; DD[..., 4 * H + 1:] = torch.stack([dE[..., 0], dE[..., 1] * tw[..., 0]], 2).view(M, T, b, 2) * s_ * (1 - s_) * EC[..., 6:] if evs else 0.; dJ[..., P:] += dJ2[..., P:] * two if has2 else 0.; dJ[..., P:] += dJB[..., PB:] * bk if has2 and bk is not None else 0.; dY.baddbmm_(dJ, Wy); del SS
+    else:
+        dJ, B_, dR, Wcrz, dYt = e(T, M, b, J2), torch.zeros(M, b, Q * P, device=DEV), torch.zeros(M, b, K * Q + Q, device=DEV), torch.cat([WR[:, 2 * H:], WR[:, :2 * H]], 1), dY.view(M, T, b, H)
+        for t in reversed(range(T)):
+            LEARN.turn_bwd(M * b, M, b, T, t, J[t], KY, SS, E, dq, dR, B_, dJ[t], dKY, block=128); dYt[:, t].baddbmm_(dJ[t], Wy2); LEARN.cell_bwd(M * b * H, M, b, T, t, HS, SV, dY, cr, gs, DD, EC, opts, block=H)
+            if t: torch.baddbmm(gs, DD[:, t, :, H:], Wb, out=cr); torch.bmm(DD[:, t, :, :H3], Wcrz, out=dR)
+        dJ = dJ.transpose(0, 1).reshape(M, N, J2); del SS
+    gy = torch.bmm(tr(dJ), Y); gb = dJ.sum(1); gx = torch.bmm(tr(dJ[..., :P]), Xa); g['pre.weight'] = torch.cat([gy[:, :P], gx[:, :, :NX]], 2); g['after.weight'] = gx[:, :, NX:]; g['pre.weight'][:, :, H:H + XL] -= 0. if con is None else con.view(M, 1, 1) * gx[:, :, NX:]; g['gate.weight'], g['post.weight'] = gy[:, P:P + 2], gy[:, P + 2:J_]; g['ask.weight'] = gy[:, J_:] * asks if turns else torch.zeros_like(p['ask.weight']); g['pre.bias'], g['gate.bias'], g['post.bias'] = gb[:, :P], gb[:, P:P + 2], gb[:, P + 2:J_]; g['look.weight'], g['wide.weight'] = ask_back(Xf, lk, KY, dKY, wd) if bool(wd.any()) else (torch.bmm(tr(dKY.view(M, N * K, P)), lk), torch.zeros_like(p['wide.weight']))
+    if bool(sm.any()): g['look.weight'] = g['look.weight'] + torch.bmm(tr(dJ[..., :P]), FL_); g['wide.weight'] = g['wide.weight'] + torch.bmm(tr(dJ[..., :P]), CX) * wd
+    g['wide.weight'] = g['wide.weight'] + G2
+    for t in reversed(range(0 if turns else T)):
+        LEARN.cell_bwd(M * b * H, M, b, T, t, HS, SV, dY, cr, gs, DD, EC, opts, block=H)
+        if t: torch.baddbmm(gs, DD[:, t, :, H:], Wb, out=cr)
+    DD = DD.view(M, N, 4 * H + 3); gi = torch.bmm(tr(DD[..., :H3]), Xf); gh = torch.bmm(tr(DD[..., H:]), HS[:, :T].reshape(M, N, H)); s = DD.sum(1); g['beat.weight'], g['beat.bias'], gh = torch.cat([torch.bmm(tr(DD[..., 4 * H:]), Xf), gh[:, H3:]], 2), s[:, 4 * H:], gh[:, :H3]
+    if turns: gr = torch.bmm(tr(DD[..., :H3]), RQ.view(M, N, K * Q + Q)) * tell; g['back.weight'] = torch.cat([gr[:, H:], gr[:, :H]], 1)
+    else: g['back.weight'] = torch.zeros_like(p['back.weight'])
+    g['cell.weight_ih_l0'] = torch.cat([gi[:, H:], gi[:, :H]], 1); g['cell.weight_hh_l0'] = gh; g['cell.bias_ih_l0'] = torch.cat([s[:, H:H3], s[:, :H]], 1); g['cell.bias_hh_l0'] = s[:, H:4 * H]
+    return torch.cat([g[k].reshape(M, -1) for k, _ in SPEC], 1)
+class Adam:      # flock.Adam on one row a birth
+    def __init__(s, th): s.m, s.v, s.t = torch.zeros_like(th), torch.zeros_like(th), torch.zeros(len(th), 1, device=DEV)
+    def step(s, th, g, lr, b1=.9, b2=.999): s.t += 1; g = g * (1. / (g.square().sum(1, keepdim=True).sqrt() + 1e-6)).clamp(max=1.); s.m.lerp_(g, 1 - b1); s.v.mul_(b2).addcmul_(g, g, value=1 - b2); th -= lr * (s.m / (1 - b1 ** s.t)) / ((s.v / (1 - b2 ** s.t)).sqrt() + 1e-8)
+def gae(R, V, mk, gam, lam, DT): M, T, n = R.shape; adv = torch.empty_like(R); LEARN.gae(M * n, M, n, T, R, V, mk, gam if torch.is_tensor(gam) else torch.full((M,), float(gam), device=DEV), lam, adv, DT, block=128); return adv
+@torch.no_grad()
+def learn(th, opt, Z, g, opts=None, own=None, gam=.95, lam=.95, epochs=4, parts=4, clip=.2, lr=5e-4, con=None, near=None, cuts=1):      # cuts: the push of a part is added up from so many pieces, one after another (less room on the card, same push)
+    #      # near: births whose choosing is pushed by a shorter look ahead (lambda, one a birth); the worth keeps lam
+    X, a, LP, V, R, mk, _, hand, DT, FE = Z; M, T, n = a.shape; last = torch.zeros(M, T, n, XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]
+    opts = torch.zeros(M, dtype=torch.int32, device=DEV) if opts is None else opts; last *= ((opts & AFTER) > 0).view(M, 1, 1, 1)
+    EL, EW = gone(DT, opts); adv = gae(R, V, mk, gam, lam, DT); m = (mk & 1).float(); s2 = lambda x: x.sum((1, 2), keepdim=True); ret = adv + V
+    if near is not None:
+        for l in sorted(set(near.tolist()) - {lam}): adv = torch.where((near == l).view(M, 1, 1), gae(R, V, mk, gam, l, DT), adv)
+    mu = s2(adv * m) / s2(m); adv = (adv - mu) / ((s2((adv - mu) ** 2 * m) / s2(m)).sqrt() + 1e-6)
+    if own is not None:      # own: births whose surprises are weighed against the surprises of that same life (as the gain of dopamine cells follows the spread of what a setting offers); no room name is used
+        one = adv / ((adv * adv * m).sum(1, keepdim=True) / m.sum(1, keepdim=True).clamp(min=1) + .01).sqrt(); one = one / ((s2(one * one * m) / s2(m)).sqrt() + 1e-6); adv = torch.where(own.view(M, 1, 1), one, adv)
+    for _ in range(epochs):
+        for q in torch.randperm(n, generator=g, device=DEV).chunk(parts):
+            if cuts == 1: opt.step(th, push(th, *[x.index_select(2, q) for x in (X, a, LP, adv, ret, FE, mk, hand, last, EL, EW)], opts, clip=clip, con=con), lr); continue
+            c = (mk.index_select(2, q) & 1).sum((1, 2)).float(); opt.step(th, sum(push(th, *[x.index_select(2, h) for x in (X, a, LP, adv, ret, FE, mk, hand, last, EL, EW)], opts, clip=clip, con=con, cnt=c) for h in q.chunk(cuts)), lr)
