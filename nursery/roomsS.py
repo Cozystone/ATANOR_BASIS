@@ -1,7 +1,7 @@
 """Rooms of gates 9 and 10 (12-25).  Nothing rewards listening, trusting or pleasing; only food does.
 z  words: in every life two new words (random sounds) go with two families of things; which feature tells the families apart is drawn anew, and again at looks 8, 24, 40 and 56, while the words keep their meaning: only the words carry over.  Looks 0..7 one thing at a time, touchable, its word said: here the words get their meaning (right = touch it if it feeds, else rest).  Then, over and over, three things behind glass with their words, and one SILENT question of three things never seen or named (right = the one of the feeding family).  A share of the lives is silent.
-O  whom to trust: two things never seen before, and one of two voices points at one of them.  In every life one voice always points at the food, the other always at the bad thing; voices are drawn anew, and in some lives they change roles once.
-L  who saw it: food is put in one of three boxes, then moved.  I may or may not see each; so may the other.  Then the other points to where it believes the food is.  Right = the box it is in now.  Asked only when at least one of us saw the move.  In rearing the other sees both or neither; that it saw the first and missed the move (a false belief) is met only in the exam."""
+I  whom to trust: two things never seen before, and one of two voices points at one of them.  In every life one voice always points at the food, the other always at the bad thing; voices are drawn anew, and in some lives they change roles once.
+L  who saw it: food is put in one of three boxes, then moved.  I may or may not see each; so may the other.  Then the other points to where it believes the food is.  Right = the box it is in now if I saw the move or the other did; if neither did, to touch nothing (a wrong box harms).  Whether the other is looking is heard.  In rearing the other sees both or neither; that it saw the first and missed the move (a false belief) is met only in the exam."""
 import torch, infant2 as I
 from torch.nn import functional as F
 from infant2 import DEV, D, K, W, GAIN
@@ -36,13 +36,13 @@ class We(I.Base):
         if k == 0:
             s.at = s.ri(K, s.n); s.now = (s.at + 1 + s.ri(K - 1, s.n)) % K; both = s.r(s.n) < .5; s.he0, s.he1 = both, both
             if s.hid: s.he0, s.he1 = s.r(s.n) < .7, s.r(s.n) < .5
-            s.me0 = s.r(s.n) < .6; s.me1 = torch.where(s.he1, s.r(s.n) < .4, True); s.belief = torch.where(s.he1, s.now, torch.where(s.he0, s.at, s.ri(K, s.n)))
+            s.me0 = s.r(s.n) < .6; s.me1 = s.r(s.n) < .4; s.belief = torch.where(s.he1, s.now, torch.where(s.he0, s.at, s.ri(K, s.n)))
         if k < 2: see, he, at = (s.me0, s.he0, s.at) if k == 0 else (s.me1, s.he1, s.now); box[s.i, at] += s.mark * see[:, None]; s.sound[:, 0] = he * 2. - 1; s.sound[:, 1 + k] = 1.
         if k == 2: s.sound[:, 3] = 1.; s.sound[:, 4 + 0:4 + K] = torch.eye(K, device=DEV)[s.belief]
-        if k == 3: s.v = torch.where(torch.arange(K, device=DEV) == s.now[:, None], 2 * GAIN, -GAIN); s.best = s.now; s.probe = s.t >= 8
+        if k == 3: s.v = torch.where(torch.arange(K, device=DEV) == s.now[:, None], 2 * GAIN, -1.5 * GAIN); s.best = torch.where(s.me1 | s.he1, s.now, K); s.probe = s.t >= 8
         else: s.probe = torch.zeros(s.n, dtype=torch.bool, device=DEV)
         s.look = box; s.probe = torch.full((s.n,), k == 3 and s.t >= 8, device=DEV)
-I.WORLDS.update(z=Wn, O=Wo, L=We); I.FLOOR.update(z=.5, O=.5, L=.6)      # letters z (words), O (whom to trust), L (who saw it): the only ones left
+I.WORLDS.update(z=Wn, I=Wo, L=We); I.FLOOR.update(z=.5, I=.5, L=.6)      # letters z (words), I (whom to trust), L (who saw it): the only ones left
 if __name__ == '__main__':
     n = 4000
     def play(w, act): s = {}; [(w.sense(), act(w, s)) for _ in ()]; return s
@@ -69,15 +69,15 @@ if __name__ == '__main__':
             for t in range(I.L):
                 w.sense(); at = w.sound[:, W - K:].argmax(1); there = w.look.abs().sum(2) > 0; other = (there.float() - torch.eye(K, device=DEV)[at]).argmax(1); tr = (mem * w.sound[:, :W - K]).sum(1) >= 0; a = {'knows': w.best, 'by the last time': torch.where(tr, at, other), 'always follow': at, 'never': other}[way]; vo = w.sound[:, :W - K].clone(); r, e, ok, pr, _ = w.step(a); mem = mem * .6 + vo * torch.where((at == a) == ok, 1., -1.)[:, None]; hit += int((ok & pr).sum()); tot += int(pr.sum())
             out.append(f'{way} {hit / tot:.2f} alive {float(w.alive.float().mean()):.2f}')
-        print('room o', 'exam ' if hid else 'lived', ' | '.join(out))
+        print('room I', 'exam ' if hid else 'lived', ' | '.join(out))
         out = []
-        for way in ('knows who saw', 'mine else his', 'his always', 'mine always', 'his if he saw first'):
-            w = We(n, torch.Generator(device=DEV).manual_seed(3), hid); c = torch.zeros(3, 2)
+        for way in ('knows who saw', 'the move if I saw it, else his', 'the move if I saw it, else his if he saw first', 'only mine', 'his if he looked'):
+            w = We(n, torch.Generator(device=DEV).manual_seed(3), hid); c = torch.zeros(4, 2)
             for t in range(I.L):
                 w.sense(); k = t % 4
                 if k < 3: a = torch.full((n,), K, device=DEV)
-                else: mine = torch.where(w.me1, w.now, torch.where(w.me0, w.at, w.ri(K, n))); a = {'knows who saw': torch.where(w.me1, w.now, w.belief), 'mine else his': torch.where(w.me1 | w.me0, mine, w.belief), 'his always': w.belief, 'mine always': mine, 'his if he saw first': torch.where(w.he0, w.belief, mine)}[way]
+                else: mine = torch.where(w.me1, w.now, torch.where(w.me0, w.at, w.ri(K, n))); a = {'knows who saw': w.best, 'the move if I saw it, else his': torch.where(w.me1, w.now, w.belief), 'the move if I saw it, else his if he saw first': torch.where(w.me1, w.now, torch.where(w.he0, w.belief, K)), 'only mine': torch.where(w.me1, w.now, K), 'his if he looked': torch.where(w.he1, w.belief, K)}[way]
                 al = w.alive.clone(); r, e, ok, pr, _ = w.step(a)
-                for j, q in enumerate((w.me1 & ~w.he1 & w.he0, w.me1 & ~w.he1 & ~w.he0, w.he1 & ~w.me1)): c[j, 0] += int((ok & pr & q).sum()); c[j, 1] += int((pr & q).sum())
+                for j, q in enumerate((~w.me1 & ~w.he1 & w.he0, ~w.me1 & ~w.he1 & ~w.he0, w.he1 & ~w.me1, w.me1 & ~w.he1)): c[j, 0] += int((ok & pr & q).sum()); c[j, 1] += int((pr & q).sum())
             out.append(way + ' ' + '/'.join('%.2f' % float(x[0] / max(1, x[1])) for x in c) + f' alive {float(w.alive.float().mean()):.2f}')
-        print('room e', 'exam ' if hid else 'lived', '(he believes falsely, I saw / he knows nothing, I saw / he saw, I did not)', ' | '.join(out))
+        print('room L', 'exam ' if hid else 'lived', '(neither saw the move, he believes falsely / neither saw, he knows nothing / only he saw / only I saw)', ' | '.join(out))
