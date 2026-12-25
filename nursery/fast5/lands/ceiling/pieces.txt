@@ -1,0 +1,12 @@
+taste: places that differ from the slow reading 0 | lamp flips 0.15 bell 0.15 | crossed but straight 0.044 | each place good [0.333 0.333 0.334] | taste the same all life True
+told: nothing                                W 1 2.44, rooms 9-16 2.436 (never lived 2.445) | thing 2.21 place 2.95 taste 2.15 | F 0.700
+told: hands                                  W 1 1.97, rooms 9-16 1.968 (never lived 1.981) | thing 1.69 place 2.62 taste 1.59 | F 0.651
+told: hands, sign                            W 1 1.52, rooms 9-16 1.519 (never lived 1.520) | thing 1.23 place 2.22 taste 1.11 | F 0.651
+told: hands, worth                           W 1 1.61, rooms 9-16 1.596 (never lived 1.603) | thing 1.64 place 1.64 taste 1.52 | F 0.651
+told: hands, sign, worth                     W 1 1.19, rooms 9-16 1.174 (never lived 1.177) | thing 1.22 place 1.22 taste 1.09 | F 0.651
+told: hands, taste (if it is a taste)        W 1 1.69, rooms 9-16 1.673 (never lived 1.693) | thing 1.97 place 2.47 taste 0.59 | F 0.529
+told: hands, worth, taste                    W 1 1.28, rooms 9-16 1.274 (never lived 1.320) | thing 1.64 place 1.64 taste 0.55 | F 0.528
+told: all                                    W 1 0.82, rooms 9-16 0.813 (never lived 0.831) | thing 1.22 place 1.22 taste 0.00 | F 0.445
+told: sign, worth, taste, not the hands      W 1 1.40, rooms 9-16 1.400 (never lived 1.410) | thing 1.76 place 1.50 taste 0.94 | F 0.597
+wiped at the doors, last act still felt      W 1 2.44, rooms 9-16 2.285 (never lived 2.299) | thing 2.02 place 2.92 taste 1.96 | F 0.716
+Fri Dec 25 12:47:42     2026

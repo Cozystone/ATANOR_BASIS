@@ -1,0 +1,5 @@
+ups=800 every=100 stop=200 lives=256 looks=128 only=V nv=256 dice=41287
+k_ears 4287 V gifts=152833289 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01 ears=0
+k_ears 4288 V gifts=152833289 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01 ears=0
+k_ears 4289 V gifts=152833289 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01 ears=0
+k_ears 4290 V gifts=152833289 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01 ears=0

@@ -1,0 +1,86 @@
+lives for the counts: 20000; processor only: True
+
+1. THE KINDS
+  the kinds never lived and the twelve lived are those of the sheet: yes
+  numbers and pieces agree: yes | never lived: 3 crossed/lamp/thing, 4 straight/bell/thing, 7 crossed/none/place, 8 straight/lamp/place, 12 straight/none/taste, 17 crossed/bell/taste
+  every pair of pieces of the 18 kinds is lived somewhere: yes
+  exam: only its own 6 kinds yes; 60000 draws, 0.1632 .. 0.1688 (want 0.1667), largest |z| 2.3, chi2 9.7 on 5
+    straight hands are straight yes; crossed: 24 orders, 29661 draws, 0.0392 .. 0.0441 (want 0.0417), largest |z| 2.1, chi2 26.7 on 23; straight among the crossed 0.0424 (want 0.0417, z +0.7)
+  childhood: only its own 12 kinds yes; 60000 draws, 0.0822 .. 0.0847 (want 0.0833), largest |z| 1.2, chi2 5.5 on 11
+    straight hands are straight yes; crossed: 24 orders, 29926 draws, 0.0392 .. 0.0453 (want 0.0417), largest |z| 3.1, chi2 33.7 on 23; straight among the crossed 0.0427 (want 0.0417, z +0.9)
+  childhood: 200000 lives whose number is a lived kind; in 2123 of them (0.0106; expected 0.0104) the crossed hands came out straight and the life is in truth one of the other set: {4: 709, 8: 702, 12: 712}
+  exam: 200000 lives whose number is a never lived kind; in 4328 of them (0.0216; expected 0.0208) the crossed hands came out straight and the life is in truth one of the other set: {2: 1465, 6: 1437, 16: 1426}
+  childhood: belly held in 0.4974 (want 0.5000, z -0.7) of the lives; exam: held at .2 in all yes ; childhood floors are .2 or 0 yes
+  a list of kinds asked for is kept: yes 0.4961 (want 0.5000, z -1.1)
+
+2. A WHOLE LIFE SEEN FROM OUTSIDE (128 seconds)
+  exam: looks have length 1 yes, mean of a number +0.0003, spread 0.3536 (want 0.3536), two looks of a room: mean product +0.0036, spread 0.3528 (want .3536)
+    tones have length 1 yes, product of the two of a life: mean +0.0000, spread 0.3559 (want .3536)
+    doors: new looks exactly where the room says there is a door yes; a look of the old room met again in the new one at 0.000000 of doors: none yes; doors at 0, 8, .. 120 and nowhere else yes
+    the sound is one of the two tones of the life, always yes; at second 0: lamp on 0.4933 (want 0.5000, z -1.9), bell on 0.5048 (want 0.5000, z +1.4), both 0.2457 (want 0.2500, z -1.4)
+    flicker a second: lamp 0.1498 (want 0.1500, z -1.0), bell 0.1500 (want 0.1500, z -0.1), both at once 0.0223 (want 0.0225, z -1.9); at a door: lamp 0.1496 (want 0.1500, z -0.6), bell 0.1493 (want 0.1500, z -1.1)
+    order of the things: 2560000 draws, 0.1665 .. 0.1671 (want 0.1667), largest |z| 2.0, chi2 4.6 on 5; same as the second before 0.1667 (want 0.1667, z +0.1)
+    at doors: g 320000 draws, 0.3332 .. 0.3336 (want 0.3333), largest |z| 0.4, chi2 0.1 on 2; s 320000 draws, 0.4991 .. 0.5009 (want 0.5000), largest |z| 1.0, chi2 0.9 on 1; the good place is each of the three equally often: 380000 draws, 0.3325 .. 0.3340 (want 0.3333), largest |z| 1.1, chi2 1.2 on 2
+    from room to room: g the same again 0.3335 (want 0.3333, z +0.2), s the same again 0.4990 (want 0.5000, z -1.1)
+    kind, hands and taste never change: yes
+  childhood: looks have length 1 yes, mean of a number -0.0004, spread 0.3536 (want 0.3536), two looks of a room: mean product -0.0030, spread 0.3550 (want .3536)
+    tones have length 1 yes, product of the two of a life: mean -0.0001, spread 0.3514 (want .3536)
+    doors: new looks exactly where the room says there is a door yes; a look of the old room met again in the new one at 0.000000 of doors: none yes; first nine rooms (always whole): 5 to 11 s; lengths 180000 draws, 0.1420 .. 0.1435 (want 0.1429), largest |z| 1.0, chi2 2.7 on 6; rooms in 128 s: 16.47; neighbouring lengths go together: r = -0.0047
+    the sound is one of the two tones of the life, always yes; at second 0: lamp on 0.4964 (want 0.5000, z -1.0), bell on 0.5000 (want 0.5000, z +0.0), both 0.2482 (want 0.2500, z -0.6)
+    flicker a second: lamp 0.1502 (want 0.1500, z +1.0), bell 0.1503 (want 0.1500, z +1.1), both at once 0.0225 (want 0.0225, z +0.2); at a door: lamp 0.1501 (want 0.1500, z +0.1), bell 0.1502 (want 0.1500, z +0.3)
+    order of the things: 2560000 draws, 0.1663 .. 0.1672 (want 0.1667), largest |z| 2.1, chi2 7.8 on 5; same as the second before 0.1667 (want 0.1667, z +0.0)
+    at doors: g 329400 draws, 0.3331 .. 0.3337 (want 0.3333), largest |z| 0.4, chi2 0.2 on 2; s 329400 draws, 0.4990 .. 0.5010 (want 0.5000), largest |z| 1.1, chi2 1.3 on 1; the good place is each of the three equally often: 380000 draws, 0.3329 .. 0.3338 (want 0.3333), largest |z| 0.5, chi2 0.4 on 2
+    from room to room: g the same again 0.3334 (want 0.3333, z +0.0), s the same again 0.5007 (want 0.5000, z +0.8)
+    kind, hands and taste never change: yes
+  exam, lawless: looks have length 1 yes, mean of a number +0.0002, spread 0.3536 (want 0.3536), two looks of a room: mean product +0.0014, spread 0.3533 (want .3536)
+    tones have length 1 yes, product of the two of a life: mean +0.0013, spread 0.3518 (want .3536)
+    doors: new looks exactly where the room says there is a door yes; a look of the old room met again in the new one at 0.000000 of doors: none yes; doors at 0, 8, .. 120 and nowhere else yes
+    the sound is one of the two tones of the life, always yes; at second 0: lamp on 0.5031 (want 0.5000, z +0.9), bell on 0.5016 (want 0.5000, z +0.4), both 0.2493 (want 0.2500, z -0.2)
+    flicker a second: lamp 0.1498 (want 0.1500, z -1.0), bell 0.1500 (want 0.1500, z -0.0), both at once 0.0225 (want 0.0225, z +0.2); at a door: lamp 0.1497 (want 0.1500, z -0.4), bell 0.1506 (want 0.1500, z +1.0)
+    order of the things: 2560000 draws, 0.1664 .. 0.1668 (want 0.1667), largest |z| 1.2, chi2 1.7 on 5; same as the second before 0.1664 (want 0.1667, z -1.3)
+    at doors: g 320000 draws, 0.3319 .. 0.3345 (want 0.3333), largest |z| 1.7, chi2 3.2 on 2; s 320000 draws, 0.4996 .. 0.5004 (want 0.5000), largest |z| 0.4, chi2 0.2 on 1; the good place is each of the three equally often: 380000 draws, 0.3328 .. 0.3344 (want 0.3333), largest |z| 1.3, chi2 1.8 on 2
+    from room to room: g the same again 0.3337 (want 0.3333, z +0.5), s the same again 0.5029 (want 0.5000, z +3.2)
+    from a room of crossed hands to the next with crossed hands: the same order again 0.0425 (want 0.0417, z +1.1)
+    between doors kind, hands and taste stay yes; at a door the taste is always new yes, the kind is the same again 0.1667 (want 0.1667, z +0.1); kinds of all rooms 320000 draws, 0.1655 .. 0.1676 (want 0.1667), largest |z| 1.8, chi2 5.0 on 5
+  childhood, lawless: looks have length 1 yes, mean of a number -0.0006, spread 0.3536 (want 0.3536), two looks of a room: mean product +0.0006, spread 0.3538 (want .3536)
+    tones have length 1 yes, product of the two of a life: mean -0.0026, spread 0.3544 (want .3536)
+    doors: new looks exactly where the room says there is a door yes; a look of the old room met again in the new one at 0.000000 of doors: none yes; first nine rooms (always whole): 5 to 11 s; lengths 180000 draws, 0.1414 .. 0.1437 (want 0.1429), largest |z| 1.7, chi2 4.0 on 6; rooms in 128 s: 16.47; neighbouring lengths go together: r = +0.0001
+    the sound is one of the two tones of the life, always yes; at second 0: lamp on 0.5034 (want 0.5000, z +1.0), bell on 0.5047 (want 0.5000, z +1.3), both 0.2540 (want 0.2500, z +1.3)
+    flicker a second: lamp 0.1500 (want 0.1500, z +0.0), bell 0.1500 (want 0.1500, z +0.1), both at once 0.0227 (want 0.0225, z +2.0); at a door: lamp 0.1511 (want 0.1500, z +1.7), bell 0.1505 (want 0.1500, z +0.7)
+    order of the things: 2560000 draws, 0.1662 .. 0.1672 (want 0.1667), largest |z| 2.3, chi2 12.9 on 5; same as the second before 0.1672 (want 0.1667, z +2.4)
+    at doors: g 329465 draws, 0.3327 .. 0.3342 (want 0.3333), largest |z| 1.1, chi2 1.2 on 2; s 329465 draws, 0.4996 .. 0.5004 (want 0.5000), largest |z| 0.5, chi2 0.3 on 1; the good place is each of the three equally often: 380000 draws, 0.3317 .. 0.3345 (want 0.3333), largest |z| 2.1, chi2 4.6 on 2
+    from room to room: g the same again 0.3318 (want 0.3333, z -1.8), s the same again 0.4984 (want 0.5000, z -1.8)
+    from a room of crossed hands to the next with crossed hands: the same order again 0.0414 (want 0.0417, z -0.4)
+    between doors kind, hands and taste stay yes; at a door the taste is always new yes, the kind is the same again 0.0837 (want 0.0833, z +0.7); kinds of all rooms 329465 draws, 0.0826 .. 0.0839 (want 0.0833), largest |z| 1.4, chi2 7.8 on 11
+
+3. THE GOOD PLACE AND THE BELLY WORKED OUT AGAIN BY HAND (plain Python numbers), all 18 kinds
+  exam                                        knows : 69120 asked; good place differs 0, end 0, right 0, asked 0, death 0 times; belly differs by at most 3.6e-08; right 1.0000; held lives 1.00, died 0.000, lowest belly of held lives 0.600, of the others 9.000
+  exam                                        random: 69120 asked; good place differs 0, end 0, right 0, asked 0, death 0 times; belly differs by at most 2.5e-07; right 0.2516; held lives 1.00, died 0.000, lowest belly of held lives 0.200, of the others 9.000
+  childhood                                   knows : 69120 asked; good place differs 0, end 0, right 0, asked 0, death 0 times; belly differs by at most 3.6e-08; right 1.0000; held lives 0.48, died 0.000, lowest belly of held lives 0.600, of the others 0.600
+  childhood                                   random: 36555 asked; good place differs 0, end 0, right 0, asked 0, death 0 times; belly differs by at most 2.5e-07; right 0.2516; held lives 0.48, died 0.517, lowest belly of held lives 0.200, of the others 0.000
+  childhood, nobody held, hunger 1.3, harm .5 knows : 69120 asked; good place differs 0, end 0, right 0, asked 0, death 0 times; belly differs by at most 1.3e-07; right 1.0000; held lives 0.00, died 0.000, lowest belly of held lives 9.000, of the others 0.585
+  childhood, nobody held, hunger 1.3, harm .5 random: 6666 asked; good place differs 0, end 0, right 0, asked 0, death 0 times; belly differs by at most 2.6e-07; right 0.2621; held lives 0.00, died 1.000, lowest belly of held lives 9.000, of the others 0.000
+  exam, lawless                               knows : 69120 asked; good place differs 0, end 0, right 0, asked 0, death 0 times; belly differs by at most 3.6e-08; right 1.0000; held lives 1.00, died 0.000, lowest belly of held lives 0.600, of the others 9.000
+  exam, lawless                               random: 69120 asked; good place differs 0, end 0, right 0, asked 0, death 0 times; belly differs by at most 2.3e-07; right 0.2484; held lives 1.00, died 0.000, lowest belly of held lives 0.200, of the others 9.000
+  one who only rests from birth (straight hands, act 3): .5 - 10 x .05 = 0, dead after second 10; by hand dead 1.00, WV dies at another second in 0 cases
+  childhood, the belly counted in whole steps of .025, 20000 random lives: 9957 deaths, 0 at another second; belly differs by at most 3.5e-07
+  exam, the belly counted in whole steps of .025, 20000 random lives: 0 deaths, 0 at another second; belly differs by at most 3.4e-07
+  the same childhood lives if rounding decides (store <= 0 in single precision): 351 of 9957 deaths (0.035) fall at another second, on average +1.70 s
+
+4. PLAYERS, many lives
+  exam           knows         right 1.0000, W(1) 0.000, W(9..16) 0.000; mean belly 0.988, alive at the end: held 1.000
+  exam           random        right 0.2499 (z -0.5 from .25), W(1) 5.998, W(9..16) 5.999; mean belly 0.264, alive at the end: held 1.000
+  exam           always act 0  right 0.2914, W(1) 5.654, W(9..16) 5.666; mean belly 0.318, alive at the end: held 1.000
+  exam           always act 3  right 0.1252, W(1) 7.009, W(9..16) 6.997; mean belly 0.258, alive at the end: held 1.000
+  childhood      knows         right 1.0000; mean belly 0.988, alive at the end: held 1.000, not held 1.000
+  childhood      random        right 0.2494 (z -1.5 from .25); mean belly 0.146, alive at the end: held 1.000, not held 0.000
+  childhood      always act 0  right 0.2937; mean belly 0.174, alive at the end: held 1.000, not held 0.000
+  childhood      always act 3  right 0.1285; mean belly 0.140, alive at the end: held 1.000, not held 0.000
+  exam, lawless  knows         right 1.0000, W(1) 0.000, W(9..16) 0.000; mean belly 0.988, alive at the end: held 1.000
+  exam, lawless  random        right 0.2496 (z -1.6 from .25), W(1) 5.998, W(9..16) 6.003; mean belly 0.264, alive at the end: held 1.000
+  exam, lawless  always act 0  right 0.2924, W(1) 5.654, W(9..16) 5.657; mean belly 0.333, alive at the end: held 1.000
+  exam, lawless  always act 3  right 0.1249, W(1) 7.009, W(9..16) 7.006; mean belly 0.270, alive at the end: held 1.000
+
+209 shares compared with their expected value: 11 beyond 2 chance errors (expected about 10), 2 beyond 3 (expected 0.6), largest 3.2
+FAILURES: none (25 s)
+Fri Dec 25 12:53:13     2026

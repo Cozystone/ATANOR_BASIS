@@ -1,0 +1,34 @@
+ok     nothing changed                              -> FAILURES: none (10 s)
+ok     lamp and bell turn with chance .16           -> FAILURES: ['lamp flicker', 'bell flicker', 'both flicker', 'lamp at doors', 'bell at doors', 'lamp flicker', 'bell flicker', 'both flicker', 'lamp at doors', 'bell at doors', 'lamp flicker', 'bell flicker', 'both flicker', 'lamp a
+ok     the shift is always 1                        -> FAILURES: ['s', 's again', 's', 's again', 's', 's again', 's', 's again'] (11 s)
+ok     taste does not turn with the sign            -> FAILURES: ['exam knows place', 'exam knows right', 'exam knows belly', 'exam random place', 'exam random right', 'exam random belly', 'childhood knows place', 'childhood knows right', 'childhood knows asked', 'childhood knows deat
+ok     thing and place changed over                 -> FAILURES: ['exam knows place', 'exam knows right', 'exam knows belly', 'exam random place', 'exam random right', 'exam random belly', 'childhood knows place', 'childhood knows right', 'childhood knows asked', 'childhood knows deat
+ok     lamp and bell changed over                   -> FAILURES: ['exam knows place', 'exam knows right', 'exam knows belly', 'exam random place', 'exam random right', 'exam random belly', 'childhood knows place', 'childhood knows right', 'childhood knows asked', 'childhood knows deat
+ok     the shift is taken off, not added            -> FAILURES: ['exam knows place', 'exam knows right', 'exam knows belly', 'exam random place', 'exam random right', 'exam random belly', 'childhood knows place', 'childhood knows right', 'childhood knows asked', 'childhood knows deat
+ok     crossed hands are never straight             -> FAILURES: ['orders of the ends', 'straight among crossed', 'orders of the ends', 'straight among crossed'] (10 s)
+ok     gain bounded before hunger is taken          -> FAILURES: ['exam knows belly', 'exam random belly', 'childhood knows belly', 'childhood random belly', 'childhood, nobody held, hunger 1.3, harm .5 knows belly', 'childhood, nobody held, hunger 1.3, harm .5 random belly', 'exam, l
+ok     the loss is .08                              -> FAILURES: ['exam random belly', 'childhood random asked', 'childhood random death', 'childhood random belly', 'childhood, nobody held, hunger 1.3, harm .5 random asked', 'childhood, nobody held, hunger 1.3, harm .5 random death', 
+ok     harm weighs on the gain too                  -> FAILURES: ['childhood, nobody held, hunger 1.3, harm .5 knows belly', 'childhood, nobody held, hunger 1.3, harm .5 random asked', 'childhood, nobody held, hunger 1.3, harm .5 random death', 'childhood, nobody held, hunger 1.3, har
+ok     the good number stays through the doors      -> FAILURES: ['g', 'g again', 'g', 'g again', 'g', 'g again', 'g again'] (9 s)
+MISSED only two of the three looks are new          -> FAILURES: none (10 s)
+ok     lamp is tossed anew at a door                -> FAILURES: ['lamp flicker', 'both flicker', 'lamp at doors', 'lamp flicker', 'both flicker', 'lamp at doors', 'lamp flicker', 'both flicker', 'lamp at doors', 'lamp flicker', 'both flicker', 'lamp at doors'] (10 s)
+ok     rooms of 5 to 10 seconds                     -> FAILURES: ['room lengths', 'room lengths'] (10 s)
+ok     exam doors every 9 seconds                   -> FAILURES: ['exam doors', 'exam doors'] (10 s)
+ok     only three orders of the things              -> FAILURES: ['orders', 'order again', 'orders', 'order again', 'orders', 'order again', 'orders', 'order again'] (10 s)
+ok     no sound while the bell is off               -> FAILURES: ['tones', 'tones', 'tones', 'tones', 'exam knows place', 'exam knows right', 'exam knows belly', 'exam random place', 'exam random right', 'exam random belly', 'childhood knows place', 'childhood knows right', 'childhood
+ok     belly held at .2 in every childhood too      -> stopped with ZeroDivisionError: division by zero
+ok     lawless land keeps the order of the ends     -> FAILURES: ['order of ends again', 'order of ends again'] (10 s)
+ok     rounding decides about death                 -> FAILURES: ['childhood random asked', 'childhood random death', 'childhood random belly', 'childhood, nobody held, hunger 1.3, harm .5 random asked', 'childhood, nobody held, hunger 1.3, harm .5 random death', 'childhood, nobody he
+MISSED a never lived kind slips into childhood      -> FAILURES: none (11 s)
+planted 21 | not as it should be: 2
+
+real	3m43.351s
+user	0m0.030s
+sys	0m0.000s
+
+after two checks were sharpened (the two that had been missed, and the untouched rooms):
+ok     nothing changed                              -> FAILURES: none (10 s)
+ok     only two of the three looks are new          -> FAILURES: ['three new looks', 'three new looks', 'three new looks', 'three new looks'] (11 s)
+ok     belly held at .2 in every childhood too      -> FAILURES: ['held half'] (10 s)
+ok     a never lived kind slips into childhood      -> FAILURES: ['lists of kinds'] (11 s)
+planted 3 | not as it should be: 0

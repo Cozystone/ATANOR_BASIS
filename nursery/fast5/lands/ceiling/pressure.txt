@@ -1,0 +1,93 @@
+exam form, 3600 lives, all eighteen kinds alike, belly starts at .5 and is not held; dead = wholeness 0
+drain 0.050 | breaks even at 0.556 right if every miss is a wrong place, at 0.333 if every miss is a rest
+   told         alive 1.000+-0.000 (never lived 1.000) | wholeness 0.988+-0.000 (never lived 0.988) | alive at 16 s 1.00 32 s 1.00 64 s 1.00 | half are dead by - s | right share while alive 0.898
+   learns       alive 0.944+-0.004 (never lived 0.951) | wholeness 0.923+-0.004 (never lived 0.930) | alive at 16 s 0.94 32 s 0.94 64 s 0.94 | half are dead by - s | right share while alive 0.868
+   keeps_rule   alive 0.940+-0.004 (never lived 0.949) | wholeness 0.914+-0.004 (never lived 0.923) | alive at 16 s 0.94 32 s 0.94 64 s 0.94 | half are dead by - s | right share while alive 0.804
+   keeps_hands  alive 0.899+-0.005 (never lived 0.911) | wholeness 0.870+-0.004 (never lived 0.882) | alive at 16 s 0.93 32 s 0.92 64 s 0.91 | half are dead by - s | right share while alive 0.755
+   forgets_all  alive 0.825+-0.006 (never lived 0.848) | wholeness 0.815+-0.005 (never lived 0.828) | alive at 16 s 0.92 32 s 0.89 64 s 0.86 | half are dead by - s | right share while alive 0.706
+   habit_thing  alive 0.391+-0.008 (never lived 0.368) | wholeness 0.470+-0.007 (never lived 0.450) | alive at 16 s 0.63 32 s 0.54 64 s 0.48 | half are dead by 52 s | right share while alive 0.736
+   newborn      alive 0.000+-0.000 (never lived 0.000) | wholeness 0.039+-0.001 (never lived 0.040) | alive at 16 s 0.14 32 s 0.01 64 s 0.00 | half are dead by 9 s | right share while alive 0.252
+   what learning the land pays: against keeping only the hands +0.053+-0.004 alive +0.046 | against forgetting all +0.108+-0.005 alive +0.120 | against the habit +0.453+-0.007 alive +0.553
+drain 0.065 | breaks even at 0.622 right if every miss is a wrong place, at 0.433 if every miss is a rest
+   told         alive 1.000+-0.000 (never lived 1.000) | wholeness 0.983+-0.000 (never lived 0.983) | alive at 16 s 1.00 32 s 1.00 64 s 1.00 | half are dead by - s | right share while alive 0.898
+   learns       alive 0.908+-0.005 (never lived 0.921) | wholeness 0.881+-0.005 (never lived 0.893) | alive at 16 s 0.91 32 s 0.91 64 s 0.91 | half are dead by - s | right share while alive 0.868
+   keeps_rule   alive 0.891+-0.005 (never lived 0.894) | wholeness 0.856+-0.005 (never lived 0.861) | alive at 16 s 0.90 32 s 0.89 64 s 0.89 | half are dead by - s | right share while alive 0.806
+   keeps_hands  alive 0.771+-0.007 (never lived 0.803) | wholeness 0.761+-0.006 (never lived 0.784) | alive at 16 s 0.88 32 s 0.84 64 s 0.81 | half are dead by - s | right share while alive 0.762
+   forgets_all  alive 0.635+-0.008 (never lived 0.613) | wholeness 0.662+-0.006 (never lived 0.651) | alive at 16 s 0.85 32 s 0.78 64 s 0.72 | half are dead by - s | right share while alive 0.718
+   habit_thing  alive 0.317+-0.008 (never lived 0.281) | wholeness 0.402+-0.007 (never lived 0.377) | alive at 16 s 0.56 32 s 0.48 64 s 0.41 | half are dead by 29 s | right share while alive 0.751
+   newborn      alive 0.000+-0.000 (never lived 0.000) | wholeness 0.028+-0.000 (never lived 0.029) | alive at 16 s 0.05 32 s 0.00 64 s 0.00 | half are dead by 8 s | right share while alive 0.251
+   what learning the land pays: against keeping only the hands +0.120+-0.005 alive +0.137 | against forgetting all +0.219+-0.006 alive +0.273 | against the habit +0.479+-0.007 alive +0.591
+drain 0.080 | breaks even at 0.689 right if every miss is a wrong place, at 0.533 if every miss is a rest
+   told         alive 0.995+-0.001 (never lived 0.996) | wholeness 0.969+-0.001 (never lived 0.969) | alive at 16 s 1.00 32 s 0.99 64 s 0.99 | half are dead by - s | right share while alive 0.899
+   learns       alive 0.831+-0.006 (never lived 0.842) | wholeness 0.797+-0.006 (never lived 0.806) | alive at 16 s 0.84 32 s 0.83 64 s 0.83 | half are dead by - s | right share while alive 0.869
+   keeps_rule   alive 0.752+-0.007 (never lived 0.743) | wholeness 0.724+-0.006 (never lived 0.720) | alive at 16 s 0.81 32 s 0.78 64 s 0.77 | half are dead by - s | right share while alive 0.813
+   keeps_hands  alive 0.555+-0.008 (never lived 0.554) | wholeness 0.576+-0.007 (never lived 0.577) | alive at 16 s 0.77 32 s 0.69 64 s 0.62 | half are dead by - s | right share while alive 0.773
+   forgets_all  alive 0.415+-0.008 (never lived 0.334) | wholeness 0.466+-0.007 (never lived 0.418) | alive at 16 s 0.72 32 s 0.60 64 s 0.50 | half are dead by 62 s | right share while alive 0.736
+   habit_thing  alive 0.244+-0.007 (never lived 0.193) | wholeness 0.323+-0.007 (never lived 0.287) | alive at 16 s 0.49 32 s 0.41 64 s 0.32 | half are dead by 16 s | right share while alive 0.766
+   newborn      alive 0.000+-0.000 (never lived 0.000) | wholeness 0.021+-0.000 (never lived 0.022) | alive at 16 s 0.01 32 s 0.00 64 s 0.00 | half are dead by 7 s | right share while alive 0.250
+   what learning the land pays: against keeping only the hands +0.221+-0.007 alive +0.276 | against forgetting all +0.331+-0.007 alive +0.416 | against the habit +0.474+-0.008 alive +0.588
+drain 0.095 | breaks even at 0.756 right if every miss is a wrong place, at 0.633 if every miss is a rest
+   told         alive 0.944+-0.004 (never lived 0.938) | wholeness 0.908+-0.003 (never lived 0.899) | alive at 16 s 0.97 32 s 0.95 64 s 0.95 | half are dead by - s | right share while alive 0.901
+   learns       alive 0.668+-0.008 (never lived 0.672) | wholeness 0.634+-0.007 (never lived 0.639) | alive at 16 s 0.71 32 s 0.68 64 s 0.67 | half are dead by - s | right share while alive 0.870
+   keeps_rule   alive 0.498+-0.008 (never lived 0.505) | wholeness 0.497+-0.007 (never lived 0.504) | alive at 16 s 0.66 32 s 0.58 64 s 0.53 | half are dead by 123 s | right share while alive 0.825
+   keeps_hands  alive 0.298+-0.008 (never lived 0.278) | wholeness 0.362+-0.006 (never lived 0.350) | alive at 16 s 0.63 32 s 0.49 64 s 0.39 | half are dead by 28 s | right share while alive 0.784
+   forgets_all  alive 0.189+-0.007 (never lived 0.203) | wholeness 0.269+-0.006 (never lived 0.273) | alive at 16 s 0.58 32 s 0.40 64 s 0.28 | half are dead by 19 s | right share while alive 0.747
+   habit_thing  alive 0.209+-0.007 (never lived 0.172) | wholeness 0.260+-0.006 (never lived 0.231) | alive at 16 s 0.43 32 s 0.32 64 s 0.24 | half are dead by 11 s | right share while alive 0.784
+   newborn      alive 0.000+-0.000 (never lived 0.000) | wholeness 0.017+-0.000 (never lived 0.017) | alive at 16 s 0.00 32 s 0.00 64 s 0.00 | half are dead by 5 s | right share while alive 0.250
+   what learning the land pays: against keeping only the hands +0.273+-0.007 alive +0.370 | against forgetting all +0.365+-0.007 alive +0.478 | against the habit +0.374+-0.008 alive +0.458
+drain 0.110 | breaks even at 0.822 right if every miss is a wrong place, at 0.733 if every miss is a rest
+   told         alive 0.714+-0.008 (never lived 0.693) | wholeness 0.718+-0.006 (never lived 0.699) | alive at 16 s 0.90 32 s 0.84 64 s 0.78 | half are dead by - s | right share while alive 0.911
+   learns       alive 0.437+-0.008 (never lived 0.437) | wholeness 0.428+-0.007 (never lived 0.431) | alive at 16 s 0.58 32 s 0.51 64 s 0.47 | half are dead by 36 s | right share while alive 0.869
+   keeps_rule   alive 0.268+-0.007 (never lived 0.278) | wholeness 0.295+-0.006 (never lived 0.308) | alive at 16 s 0.52 32 s 0.39 64 s 0.31 | half are dead by 18 s | right share while alive 0.834
+   keeps_hands  alive 0.154+-0.006 (never lived 0.129) | wholeness 0.206+-0.005 (never lived 0.191) | alive at 16 s 0.49 32 s 0.31 64 s 0.20 | half are dead by 14 s | right share while alive 0.788
+   forgets_all  alive 0.087+-0.005 (never lived 0.128) | wholeness 0.143+-0.004 (never lived 0.171) | alive at 16 s 0.42 32 s 0.22 64 s 0.12 | half are dead by 11 s | right share while alive 0.750
+   habit_thing  alive 0.164+-0.006 (never lived 0.138) | wholeness 0.187+-0.005 (never lived 0.167) | alive at 16 s 0.34 32 s 0.23 64 s 0.18 | half are dead by 9 s | right share while alive 0.788
+   newborn      alive 0.000+-0.000 (never lived 0.000) | wholeness 0.014+-0.000 (never lived 0.014) | alive at 16 s 0.00 32 s 0.00 64 s 0.00 | half are dead by 5 s | right share while alive 0.249
+   what learning the land pays: against keeping only the hands +0.223+-0.006 alive +0.283 | against forgetting all +0.285+-0.006 alive +0.350 | against the habit +0.241+-0.007 alive +0.272
+childhood form, 3600 lives, all eighteen kinds alike, belly starts at .5 and is not held; dead = wholeness 0
+drain 0.050 | breaks even at 0.556 right if every miss is a wrong place, at 0.333 if every miss is a rest
+   told         alive 1.000+-0.000 (never lived 1.000) | wholeness 0.987+-0.000 (never lived 0.987) | alive at 16 s 1.00 32 s 1.00 64 s 1.00 | half are dead by - s | right share while alive 0.896
+   learns       alive 0.926+-0.004 (never lived 0.928) | wholeness 0.905+-0.004 (never lived 0.907) | alive at 16 s 0.93 32 s 0.93 64 s 0.93 | half are dead by - s | right share while alive 0.865
+   keeps_rule   alive 0.910+-0.005 (never lived 0.912) | wholeness 0.885+-0.005 (never lived 0.885) | alive at 16 s 0.91 32 s 0.91 64 s 0.91 | half are dead by - s | right share while alive 0.802
+   keeps_hands  alive 0.863+-0.006 (never lived 0.885) | wholeness 0.844+-0.005 (never lived 0.856) | alive at 16 s 0.91 32 s 0.90 64 s 0.88 | half are dead by - s | right share while alive 0.756
+   forgets_all  alive 0.791+-0.007 (never lived 0.796) | wholeness 0.791+-0.005 (never lived 0.795) | alive at 16 s 0.90 32 s 0.87 64 s 0.84 | half are dead by - s | right share while alive 0.707
+   habit_thing  alive 0.381+-0.008 (never lived 0.338) | wholeness 0.463+-0.007 (never lived 0.430) | alive at 16 s 0.62 32 s 0.54 64 s 0.48 | half are dead by 51 s | right share while alive 0.734
+   newborn      alive 0.000+-0.000 (never lived 0.000) | wholeness 0.039+-0.001 (never lived 0.038) | alive at 16 s 0.14 32 s 0.01 64 s 0.00 | half are dead by 9 s | right share while alive 0.250
+   what learning the land pays: against keeping only the hands +0.061+-0.005 alive +0.063 | against forgetting all +0.114+-0.005 alive +0.136 | against the habit +0.442+-0.008 alive +0.546
+drain 0.065 | breaks even at 0.622 right if every miss is a wrong place, at 0.433 if every miss is a rest
+   told         alive 0.998+-0.001 (never lived 0.999) | wholeness 0.981+-0.001 (never lived 0.981) | alive at 16 s 1.00 32 s 1.00 64 s 1.00 | half are dead by - s | right share while alive 0.896
+   learns       alive 0.882+-0.005 (never lived 0.884) | wholeness 0.855+-0.005 (never lived 0.856) | alive at 16 s 0.88 32 s 0.88 64 s 0.88 | half are dead by - s | right share while alive 0.865
+   keeps_rule   alive 0.847+-0.006 (never lived 0.846) | wholeness 0.815+-0.006 (never lived 0.815) | alive at 16 s 0.86 32 s 0.85 64 s 0.85 | half are dead by - s | right share while alive 0.805
+   keeps_hands  alive 0.725+-0.007 (never lived 0.733) | wholeness 0.727+-0.006 (never lived 0.729) | alive at 16 s 0.85 32 s 0.81 64 s 0.78 | half are dead by - s | right share while alive 0.763
+   forgets_all  alive 0.611+-0.008 (never lived 0.562) | wholeness 0.646+-0.006 (never lived 0.621) | alive at 16 s 0.83 32 s 0.76 64 s 0.69 | half are dead by - s | right share while alive 0.719
+   habit_thing  alive 0.304+-0.008 (never lived 0.253) | wholeness 0.392+-0.007 (never lived 0.353) | alive at 16 s 0.56 32 s 0.48 64 s 0.40 | half are dead by 27 s | right share while alive 0.748
+   newborn      alive 0.000+-0.000 (never lived 0.000) | wholeness 0.028+-0.000 (never lived 0.027) | alive at 16 s 0.05 32 s 0.00 64 s 0.00 | half are dead by 8 s | right share while alive 0.250
+   what learning the land pays: against keeping only the hands +0.128+-0.006 alive +0.157 | against forgetting all +0.209+-0.006 alive +0.271 | against the habit +0.463+-0.008 alive +0.578
+drain 0.080 | breaks even at 0.689 right if every miss is a wrong place, at 0.533 if every miss is a rest
+   told         alive 0.992+-0.002 (never lived 0.988) | wholeness 0.965+-0.001 (never lived 0.962) | alive at 16 s 0.99 32 s 0.99 64 s 0.99 | half are dead by - s | right share while alive 0.897
+   learns       alive 0.794+-0.007 (never lived 0.787) | wholeness 0.761+-0.006 (never lived 0.754) | alive at 16 s 0.80 32 s 0.80 64 s 0.79 | half are dead by - s | right share while alive 0.865
+   keeps_rule   alive 0.707+-0.008 (never lived 0.694) | wholeness 0.683+-0.007 (never lived 0.676) | alive at 16 s 0.77 32 s 0.74 64 s 0.72 | half are dead by - s | right share while alive 0.813
+   keeps_hands  alive 0.517+-0.008 (never lived 0.497) | wholeness 0.552+-0.007 (never lived 0.535) | alive at 16 s 0.75 32 s 0.66 64 s 0.60 | half are dead by - s | right share while alive 0.772
+   forgets_all  alive 0.383+-0.008 (never lived 0.333) | wholeness 0.451+-0.007 (never lived 0.426) | alive at 16 s 0.71 32 s 0.59 64 s 0.49 | half are dead by 58 s | right share while alive 0.735
+   habit_thing  alive 0.236+-0.007 (never lived 0.192) | wholeness 0.315+-0.006 (never lived 0.276) | alive at 16 s 0.48 32 s 0.40 64 s 0.31 | half are dead by 15 s | right share while alive 0.763
+   newborn      alive 0.000+-0.000 (never lived 0.000) | wholeness 0.021+-0.000 (never lived 0.021) | alive at 16 s 0.01 32 s 0.00 64 s 0.00 | half are dead by 6 s | right share while alive 0.250
+   what learning the land pays: against keeping only the hands +0.209+-0.007 alive +0.277 | against forgetting all +0.310+-0.007 alive +0.411 | against the habit +0.446+-0.008 alive +0.557
+drain 0.095 | breaks even at 0.756 right if every miss is a wrong place, at 0.633 if every miss is a rest
+   told         alive 0.922+-0.004 (never lived 0.921) | wholeness 0.890+-0.004 (never lived 0.888) | alive at 16 s 0.95 32 s 0.94 64 s 0.94 | half are dead by - s | right share while alive 0.900
+   learns       alive 0.625+-0.008 (never lived 0.610) | wholeness 0.596+-0.007 (never lived 0.582) | alive at 16 s 0.67 32 s 0.64 64 s 0.63 | half are dead by - s | right share while alive 0.866
+   keeps_rule   alive 0.471+-0.008 (never lived 0.469) | wholeness 0.477+-0.007 (never lived 0.476) | alive at 16 s 0.63 32 s 0.56 64 s 0.51 | half are dead by 78 s | right share while alive 0.824
+   keeps_hands  alive 0.285+-0.008 (never lived 0.265) | wholeness 0.354+-0.006 (never lived 0.338) | alive at 16 s 0.60 32 s 0.48 64 s 0.38 | half are dead by 27 s | right share while alive 0.782
+   forgets_all  alive 0.182+-0.006 (never lived 0.208) | wholeness 0.266+-0.006 (never lived 0.278) | alive at 16 s 0.55 32 s 0.39 64 s 0.26 | half are dead by 19 s | right share while alive 0.748
+   habit_thing  alive 0.204+-0.007 (never lived 0.168) | wholeness 0.252+-0.006 (never lived 0.218) | alive at 16 s 0.41 32 s 0.31 64 s 0.24 | half are dead by 10 s | right share while alive 0.780
+   newborn      alive 0.000+-0.000 (never lived 0.000) | wholeness 0.017+-0.000 (never lived 0.017) | alive at 16 s 0.00 32 s 0.00 64 s 0.00 | half are dead by 6 s | right share while alive 0.249
+   what learning the land pays: against keeping only the hands +0.242+-0.007 alive +0.339 | against forgetting all +0.330+-0.007 alive +0.443 | against the habit +0.344+-0.008 alive +0.421
+drain 0.110 | breaks even at 0.822 right if every miss is a wrong place, at 0.733 if every miss is a rest
+   told         alive 0.707+-0.008 (never lived 0.690) | wholeness 0.719+-0.006 (never lived 0.710) | alive at 16 s 0.90 32 s 0.84 64 s 0.78 | half are dead by - s | right share while alive 0.910
+   learns       alive 0.411+-0.008 (never lived 0.372) | wholeness 0.405+-0.007 (never lived 0.376) | alive at 16 s 0.54 32 s 0.48 64 s 0.44 | half are dead by 24 s | right share while alive 0.867
+   keeps_rule   alive 0.268+-0.007 (never lived 0.263) | wholeness 0.294+-0.006 (never lived 0.292) | alive at 16 s 0.49 32 s 0.37 64 s 0.31 | half are dead by 16 s | right share while alive 0.834
+   keeps_hands  alive 0.151+-0.006 (never lived 0.141) | wholeness 0.209+-0.005 (never lived 0.200) | alive at 16 s 0.46 32 s 0.31 64 s 0.21 | half are dead by 14 s | right share while alive 0.788
+   forgets_all  alive 0.092+-0.005 (never lived 0.136) | wholeness 0.153+-0.004 (never lived 0.182) | alive at 16 s 0.40 32 s 0.22 64 s 0.14 | half are dead by 13 s | right share while alive 0.755
+   habit_thing  alive 0.159+-0.006 (never lived 0.136) | wholeness 0.185+-0.005 (never lived 0.163) | alive at 16 s 0.34 32 s 0.23 64 s 0.17 | half are dead by 8 s | right share while alive 0.784
+   newborn      alive 0.000+-0.000 (never lived 0.000) | wholeness 0.014+-0.000 (never lived 0.014) | alive at 16 s 0.00 32 s 0.00 64 s 0.00 | half are dead by 5 s | right share while alive 0.249
+   what learning the land pays: against keeping only the hands +0.196+-0.006 alive +0.260 | against forgetting all +0.253+-0.006 alive +0.319 | against the habit +0.221+-0.007 alive +0.252
+Fri Dec 25 12:49:09     2026

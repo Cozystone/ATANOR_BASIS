@@ -1,0 +1,4 @@
+v1_V_4287_u400     rooms 9-16, false signs less true signs (above 0: the signs are heeded): no sign -0.01+-0.01 | thing+sign  0.06+-0.01 | place+sign -0.00+-0.01 | taste+sign  0.11+-0.01
+v1_V_4288_u400     rooms 9-16, false signs less true signs (above 0: the signs are heeded): no sign  0.01+-0.01 | thing+sign  0.10+-0.01 | place+sign  0.01+-0.01 | taste+sign  0.10+-0.01
+v1_V_4290_u400     rooms 9-16, false signs less true signs (above 0: the signs are heeded): no sign  0.01+-0.01 | thing+sign  0.15+-0.01 | place+sign  0.01+-0.01 | taste+sign  0.16+-0.01
+v1_V_4291_u400     rooms 9-16, false signs less true signs (above 0: the signs are heeded): no sign  0.00+-0.01 | thing+sign -0.00+-0.01 | place+sign  0.00+-0.02 | taste+sign -0.01+-0.01

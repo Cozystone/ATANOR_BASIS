@@ -1,0 +1,7 @@
+
+after two checks were sharpened (the two that had been missed, and the untouched rooms):
+ok     nothing changed                              -> FAILURES: none (10 s)
+ok     only two of the three looks are new          -> FAILURES: ['three new looks', 'three new looks', 'three new looks', 'three new looks'] (11 s)
+ok     belly held at .2 in every childhood too      -> FAILURES: ['held half'] (10 s)
+ok     a never lived kind slips into childhood      -> FAILURES: ['lists of kinds'] (11 s)
+planted 3 | not as it should be: 0

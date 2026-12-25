@@ -1,0 +1,70 @@
+
+-- verdict
+build with the changes named
+
+-- summary
+FIRST: infants already live in this world. v1 (8 births) and v2 (8) were born from 12:32 on. I read them at 100 to 400 updates on the processor, in the slow twin's rooms with the slow judge's net. My lines are therefore calibrated on v1 up to 400 updates and are meant for births that do not exist yet. v1's 500 reading appeared at 13:27; I did not open it. Read it by these lines: a free blind check.
+
+THE READING. G = wrong acts of 8 in rooms 9-16, all 18 kinds, belly back to .5 at every door. It is the SMALLER of two gaps to the lawful land: (a) all but the notebook wiped at the doors, (b) law new at every door, hands stay. No land carried = 0 or less. Perfect = 1.07 with the notebook, 1.53 without.
+
+CAN THE WORLD SHOW IT? Yes, it has begun to.
+- G at 400 updates (+-.01 to .02): with notebook .37 .35 .12 .43; without .58 .53 .53 .51.
+- It grows from rooms 2-4 to rooms 9-16 by .07 to .22 in all eight.
+- Most direct sign: straight-handed place lands without a sign, share wrong at the third look of a room. Five births read, four show it: room 1 .38-.44, rooms 2-4 .09-.19, rooms 9-16 .01-.11. Wiped: .40-.47. Law new: .41-.54. The fifth (4289) does not: .42 to .40.
+
+THE NOTEBOOK did 69 to 98 % of the fall at 300 updates and 54 to 79 % at 400. It delays the finding: at 300, G was .15 or more in 4 of 4 births without it, in 1 of 4 (v1) and 1 of 8 (v2) with it. But it gives the better level: 2.03 to 2.35 wrong against 2.99 to 3.18.
+
+A TRICK THE SHEET MISSES. A plain memory that never forgets scores +.63 +-.02 on the sheet's main reading (b), yet its errors RISE from 2.60 to 3.48, and wiping would help it by .88. It also reaches F .41 in never-lived taste lands, so the helper's line of .45 proves nothing alone. Infants are flattered too: v2s_4289 at 300 has +.14 by the sheet, -.06 by wiping.
+
+WHAT WILL GO WRONG. So far they have mainly found one law: the place counts. False lamp and bell cost them only .06 to .16 of 8 with the notebook, .00 without, yet 12 of 18 kinds have a sign. Inside a room, heeding the lamp pays .46 of 8 at the exam's flicker, and only with perfect reckoning; at .30 a second it would pay 1.29. A sign-blind being cannot get much under 1.9, so I expect a stall there. Also, a birth in four may miss the law: count births.
+
+DISCOUNT .95 is enough: births found the law with it, and the ceiling's reasoner gains nothing by looking ahead (.002).
+
+12 AND 6 KINDS: fine for a look, not for 'a land it never met'. All nine laws (sign x worth) are lived; only the hands are new, and the notebook undoes the hands.
+
+A SCEPTIC WOULD SAY: it only finds out which of nine known laws holds; most of the gain comes in the first rooms (even perfect: 2.42, 1.31, 1.13 .. .92); room 1 may have got worse through this childhood (only a twin can tell).
+
+ALSO MEASURED. Fast rooms and twin agree: 216 logged scores at 300 updates, squares summed 156, largest 2.5 chance errors. Gates of its own (v2) show no gain at 300: mean G +.03 and +.09 against +.08 in v1.
+
+NOT CHECKED: childhood form of the fast code, paces other than one look a second, acts drawn by chance, any twin or livelier-lamp births (none exist).
+
+Files: D:/claude-tmp/claude/s/395610002517/scratchpad/nursery/tmp/voyage/critic : infants.py (G), within_room.py, fake_sign.py, hands_split.py, sheet_reading.py, sign_push.py, fast_against_twin.py, childhood.py, two_sheets.py, each with its .txt (infants.py: u100, u200, v1_u300, v1_u400, v2_u300).
+
+-- changes
+  * {"change": "LANDS.md, main reading: take the SMALLER of two gaps in rooms 9-16: (a) all but the notebook wiped at the doors, (b) law new at every door, hands stay. Belly .5 at every door. Also give the same number for rooms 2-4, so that growth can be read. Do not steer by the log lines of rear.py: there the belly still runs on and the notebook's work is counted.", "why": "Gap (b) alone gives +.63 to a plain memory that gets worse from room to room, and +.10 to +.14 to three v2 births whose own memory only hurt them (-.03 to -.08 by wiping). Gap (a) alone is fooled by a cold start after the wipe (ceiling helper). In the log, birth 4287 at 300 updates shows .59; its true G is .06.", "cost": "No rearing time. gain.py already has both numbers; rooms 2-4 must be added. My infants.py does it on the processor in 12 to 20 s an infant."}
+  * {"change": "Lawless childhood: the hands must stay there too, only sign, worth and taste are drawn anew at the doors.", "why": "Needed for the twin arm. In fast5/life.cu line 171 'samehands' is set only by the exam's flags, so a childhood with lawless=1 would redraw the hands as well, and the twin would lose for the wrong reason.", "cost": "One line of code."}
+  * {"change": "For arm D only: in half of the childhood lives lamp and bell flip with chance .4 a second instead of .15. The exam stays at .15. Put it on the sheet only if arm D passes.", "why": "Signs are hardly heeded at 400 updates, and the world pushes weakly toward them (.46 of 8 inside a room, against 1.29 at .30). This changes the childhood and hands the infant no rule.", "cost": "One setting in room V and in rear.py."}
+  * {"change": "Wording: 'never lived' means hands never met together with this law. For the claim later (not now), rear births with lands=10: they never live the law 'taste turned by the bell' (kinds 16 and 17) with either hands.", "why": "All nine laws are lived today, so with the notebook nothing in the exam is new.", "cost": "None now; the setting already exists."}
+  * {"change": "Do not start fast5/runs/lands1.txt as drafted. Replace its arms with gates of their own (m2, n2) by the twin and the livelier lamp, use 256 lives, and stop at 500 updates.", "why": "Gates of their own showed nothing in 8 births at 300 updates, and forgetting is not the wall: one-pace births carry the place law through the doors. As drafted (16 births x 512 lives x 2000 updates) it would take about 8 hours at the speed seen on the shared card.", "cost": "Saves about 7 hours of card time. My reckoning assumes time grows in proportion to the number of lives."}
+  * {"change": "Leave alone for now: discount, length of life, number of kinds, hunger. Crossed hands that come out straight: mend before the claim.", "why": "The law is found with the present settings. The crossed-hands slip touches about 1 life in 100.", "cost": "None"}
+
+-- first_experiment
+Sixteen fresh births, four arms of four, the same seeds 4295 to 4298 in every arm. Settings as v1: 256 lives, 128 looks, ups=800 (for the cooling), hungerV 1.6, half of the lives held, discount .95.
+A. Notebook, lawful childhood (gifts 18615561).
+B. No notebook, lawful childhood (gifts 18615552).
+C. The twin of A: law new at every door in childhood, hands stay. It takes the same lawful exam.
+D. As A, but with the livelier lamp and bell in half of the childhood lives. Exam unchanged.
+Why these: A and B ask whether v1 repeats, with and without the given notebook. C asks whether the gain is owed to lawful lands or only to a worse room 1. D attacks the wall I expect next.
+Read at 300, 400 and 500 updates on the processor: infants.py with 7200 lives, within_room.py with 1500, fake_sign.py with 5400. Always look by law of the land and by birth, not only at the mean.
+Time: 8 births ran at 15 to 16 updates a minute on the shared card, so 16 births should run at about 8; 500 updates take about an hour, less once the card is free. Decide at 500. Go on to 800 only if pass lines 1 to 4 hold.
+If they hold, the claim comes next, with stricter rules: eight fresh births and eight twins, lands=10, other paces too, lines fixed beforehand.
+If births stall on the signs in D as well, there is a fallback. A hand-made being with seven plain memory sheets, leaning on those that foretold best lately, came from 2.24-2.35 down to 1.53-1.56 (hands given, no door marked). That is a designer's rule, so only as a last resort.
+
+-- pass_lines
+  * All lines at 500 updates unless said otherwise; G as defined in the summary. Values in brackets are v1's, which I had seen.
+  * 1. It repeats: G at least .25 in 3 of 4 births of A, and at least .40 in 3 of 4 births of B. (v1 at 400: .37 .35 .12 .43 and .58 .53 .53 .51)
+  * 2. The more rooms, the faster: G in rooms 9-16 minus the gain over wiping in rooms 2-4 is at least .10 in 3 of 4 births of A and of B. (v1 at 400: .14 .17 .07 .16 and .14 .22 .18 .19; perfect about .26 with the notebook)
+  * 3. Faster inside a room: in straight-handed place lands without a sign (kind 6), the share wrong at the third look falls from room 1 to rooms 9-16 by at least .20 in 3 of 4 births of A and of B, and by less than .05 both when wiped at the doors and when the law is new. (v1 at 400: .32 .31 .02 .39 with the notebook, .43 in the one read without)
+  * 4. Owed to lawful lands: wrong acts in rooms 9-16 of the lawful exam, C minus A, at least .20 on average over the four seeds and above 0 in at least 3 of 4 pairs.
+  * 5. Not bought elsewhere: none of the six groups (thing, place, taste, each without and with a sign) has a mean gain over wiping below -.05 in A or in B. (some v1 births stood at -.13 and -.17 at 300, none below 0 at 400)
+  * 6. Never-lived kinds: the gain over wiping there is at least two thirds of that in the twelve lived kinds, in A and in B.
+  * 7. Signs, arm D: errors with false lamp and bell minus errors with true ones, mean of thing and taste lands with a sign, at the exam's flicker: at least .30 on average and at least .15 above arm A. (v1 at 400: .06 to .16 with the notebook, .00 without)
+  * 8. Bonus, a proof that needs no control: a birth of A under 1.98 wrong of 8 in rooms 9-16 by 800 updates. (v1 at 400: 2.03 to 2.35)
+
+-- stop_lines
+  * 1. At 400 updates: fewer than 2 of 4 births with G of .15 or more in A, and the same in B: v1 did not repeat. Stop all four arms and find the difference before any more births.
+  * 2. At 500: C minus A below .10: the gain is not owed to lawful lands. No claim; change the world first. Between .10 and .20: four more pairs, once, then decide.
+  * 3. At 400: D heeds the signs less than .05 more than A, or errs more than .15 above A in rooms 9-16 at the exam's flicker: stop D.
+  * 4. G grows by less than .03 from 400 to 500 in an arm: no more hours at these settings. The expected wall is about 1.9 wrong of 8, near the best a sign-blind being can do; the work then goes to the signs, not to longer rearing.
+  * 5. Broken ruler: with everything wiped at the doors (notebook too) and the belly at .5, rooms 9-16 differ from room 1 by more than .10. Stop judging and mend the reading. (v1's four births without the notebook: .05 or less at 300 and 400)
+  * 6. Time: 500 updates or 70 minutes of card, whichever comes first; then decide by these lines.

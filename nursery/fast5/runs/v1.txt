@@ -1,0 +1,9 @@
+ups=800 every=100 lives=256 looks=128 only=V nv=256 dice=41287
+v1 4287 V gifts=18615561 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
+v1 4288 V gifts=18615561 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
+v1 4289 V gifts=18615561 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
+v1 4290 V gifts=18615561 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
+v1 4291 V gifts=18615560 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
+v1 4292 V gifts=18615560 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
+v1 4293 V gifts=18615560 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
+v1 4294 V gifts=18615560 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
