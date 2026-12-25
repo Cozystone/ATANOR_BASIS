@@ -18,4 +18,4 @@ def paces(th, opts, n, seed, ks=R8, floor=.2, flags=0):
 if __name__ == '__main__':
     n, seed = int(ARG[0]), int(ARG[1]); F_ = [a.rsplit(':', 1) for a in ARG[2:]]; th = load([f for f, _ in F_]); opts = torch.tensor([int(o) for _, o in F_], dtype=torch.int32, device=DEV); a, al = paces(th, opts, n, seed); b, _ = paces(th, opts, n, seed, floor=0.) if os.environ.get('ALONE') else (None, None)
     print('room by room: 1 a second / 2 / 4 / uneven;  X: more than .05 below the first')
-    for m, (f, o) in enumerate(F_): print(os.path.basename(f)[:-3], o, ' '.join(f"| {k} " + '/'.join('%.2f' % float(a[m, i, j]) + ('X' if a[m, i, j] < a[m, i, 0] - .05 else '') for j in range(4)) for i, k in enumerate(R8)), '| rooms that hold', sum(bool((a[m, i] >= a[m, i, 0] - .05).all()) for i in range(8)), flush=True)
+    for m, (f, o) in enumerate(F_): print(os.path.basename(f)[:-3], o, ' '.join(f"| {k} " + '/'.join('%.3f' % float(a[m, i, j]) + ('X' if a[m, i, j] < a[m, i, 0] - .05 else '') for j in range(4)) for i, k in enumerate(R8)), '| rooms that hold', sum(bool((a[m, i] >= a[m, i, 0] - .05).all()) for i in range(8)), flush=True)

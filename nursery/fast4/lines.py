@@ -25,7 +25,7 @@ if __name__ == '__main__':
             if k == 'H': w = max(float(q[:, 0].sum() / q[:, 1].sum()) for q in (go(th, k, m, s, op, fl, 0.) for fl in (SILENT, SWAPPED)))
             else: q = go(th, k, m, s, op, WIPE); w = float(q[:, 0].sum() / q[:, 1].sum().clamp(min=1))
             v = float(fed[:, 0].sum() / fed[:, 1].sum()); free = go(th, k, m, s + 1, op, floor=0.); r[k] = [v, w, v - max(w, PLAIN.get(k, 0)), float(free[:, 3].mean()), float(free[:, 0].sum() / flawless[:, 1].sum())]
-            if k == 'N': r['Nmark'] = float(fed[:, 0].sum() / flawless[:, 1].sum())
+            if k == 'N': r['Nmark'] = float(fed[:, 0].sum() / flawless[:, 1].sum()); r['Nasked'] = float(fed[:, 1].sum()) / m
             if k == 'G': r['misled'] = float(fed[:, 4].sum() / fed[:, 5].sum())
         X, a, al, ok, pr = ex('K'); at = lives(th, 'K', n, sheet, ANSWER)[1][0]; q = room_K(X, a, al, ok, pr, at); r['Kstrict'], r['Kworst'], r['K2'] = q[0], room_K.worst, room_K.two
         X, a, al, ok, pr = ex('R'); r4 = room_R4(X, ok, pr, lives(th, 'R', n, sheet, ANSWER)[1][0]); r['R4'], r['R4cells'], r['J'] = min(r4), r4, .5 * (r4[0] + r4[1] - 1 + r4[2] + r4[3] - 1)

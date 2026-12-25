@@ -32,5 +32,6 @@ Tried and left out: 32768 (three learned gates by which a look may count for mor
 | `t27.py` | at one look a second the new nursery is the old one |
 | `paces.py`, `clockN.py` | the eight rooms at 1, 2, 4 looks a second and uneven; the timing ruler of room N |
 | `lines.py`, `strict.py`, `led.py`, `hungD.py` | the stricter readings |
+| `verdict.py`, `readings/hard4.sh` | the published lines of the stricter gate 3 applied to all readings of an age; written before the judged infants' first exam |
 | `alone.py`, `floors.json` | nobody holds the belly, and the best memoryless habit in the same terms |
 | `judge/slow5.py` | the eight rooms in seconds written a second time by somebody else from `SECONDS.md` alone, on the processor |
