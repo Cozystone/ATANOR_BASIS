@@ -17,7 +17,7 @@ def sit(p, op, seed, how='', fed=True):
         if how == 'stuck' and t >= HALF:
             ix = len(st) - 1 if op & led_ else 3      # the learnt hand keeps its table in the last state, the given one in the fourth
             if stuck is None: stuck = st[ix].clone()
-            st = tuple(stuck if q == ix else v for q, v in enumerate(st))
+            st = tuple(stuck.clone() if q == ix else v for q, v in enumerate(st))
         lg, _, _, st = J.beat(p, V(look), V(w.store), V(w.lamp), V(w.sound), V(felt), st, op); a = lg.reshape(N, A).argmax(1); kept = w.kept; r, e, ok, pr, _ = w.step(a)
         for k, m in (('early', torch.full_like(kept, 24 <= t < HALF)), ('mended', ~kept & (t >= 48)), ('world', kept & (t >= HALF + 2))): z[k][:, 0] += V(ok & al & m).sum(1); z[k][:, 1] += V(m).sum(1)      # the starved count as wrong
         felt = J.felt_of(look, e, a, w.savour if op & getattr(J, 'TASTE', 0) else r, al.float())
