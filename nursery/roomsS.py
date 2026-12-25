@@ -38,7 +38,7 @@ class We(I.Base):
             if s.hid: s.he0, s.he1 = s.r(s.n) < .7, s.r(s.n) < .5
             s.me0 = s.r(s.n) < .6; s.me1 = s.r(s.n) < .4; s.belief = torch.where(s.he1, s.now, torch.where(s.he0, s.at, s.ri(K, s.n)))
         if k < 2: see, he, at = (s.me0, s.he0, s.at) if k == 0 else (s.me1, s.he1, s.now); box[s.i, at] += s.mark * see[:, None]; s.sound[:, 0] = he * 2. - 1; s.sound[:, 1 + k] = 1.
-        if k == 2: s.sound[:, 3] = 1.; s.sound[:, 4 + 0:4 + K] = torch.eye(K, device=DEV)[s.belief]
+        if k == 2: s.sound[:, 3] = 1.; s.sound[:, 4 + 0:4 + K] = torch.eye(K, device=DEV)[s.belief] * (1. if s.hid else (s.r(s.n) < .7).float()[:, None])      # in rearing (not in the exam) the other points nowhere three times in ten: what I saw myself must do
         if k == 3: s.v = torch.where(torch.arange(K, device=DEV) == s.now[:, None], 2 * GAIN, -1.5 * GAIN); s.best = torch.where(s.me1 | s.he1, s.now, K); s.probe = s.t >= 8
         else: s.probe = torch.zeros(s.n, dtype=torch.bool, device=DEV)
         s.look = box; s.probe = torch.full((s.n,), k == 3 and s.t >= 8, device=DEV)
