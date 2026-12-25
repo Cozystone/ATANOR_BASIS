@@ -32,6 +32,9 @@ class Being:
         for j in range(K): q = s.view == j; c = (col * q).argmax(1); s.side[:, j] = torch.where(q.any(1), body[:, 0] * YAW - RAY[c], s.side[:, j])      # which way each thing was when last seen
         s.since += 1; return torch.cat([pool(w) * 3, pool(o) * 3, spot(w), spot(o), s.side.gather(1, s.wish[:, None]), w.any(1, keepdim=True) * 1., (s.wish < K)[:, None] * 1., store[:, None], body, s.act_], 1)
     def step(s, x, greedy=True): lg, v = (torch.cat(q) for q in zip(*[l(y) for l, y in zip(s.legs, x.split(s.per))])); lp = lg.log_softmax(1); a = lp.argmax(1) if greedy else torch.multinomial(lp.exp(), 1, generator=s.g)[:, 0]; s.act_ = F.one_hot(a, 9).float(); return a, lp[s.i, a], v
+    def moment(s, t):      # somebody speaks while the hand is under way (12-26 02:05): the look before is over and is remembered, and what is heard now is a look of its own, in which nothing was met.  Before, the call was heard in place of that look, and the last thing's name was lost
+        for q, v in zip(s.was, s.st): q[t // s.per, t % s.per] = v[t // s.per, t % s.per]
+        look = eye8.look(s.hues[t]) * s.know[t][..., None]; s.felt[t] = J.felt_of(look, torch.full((len(t),), K, device=DEV), s.wish[t], s.acc[t], torch.ones(len(t), device=DEV)); s.acc[t] = 0.; s.need[t] = True
     def feel(s, a, hit, dr, col):      # hit: which of the room's things was met (-1 none); the being knows it only by its hue
         s.acc = s.acc + dr; t = (hit >= 0).nonzero()[:, 0]      # what a look felt like: all that happened to the belly since the hand last met something, hunger too, as in the nursery
         if len(t):

@@ -29,7 +29,7 @@ def live(where,n,sheet,op,legsfile,brain,way):
     for t in range(768):
         if t and t%96==0:
             if got is not None: hit1.append(got==1); again.append(got!=0)
-            change(t//96-1); f=food(); al=torch.as_tensor(w.alive,device=DEV).bool(); q=al.nonzero()[:,0]; b.snd[q]=who.say(q,f[q]); b.lmp[q]=1.; b.need[q]=True; got=torch.zeros(n,dtype=torch.long,device=DEV); nm.append(named[who.i,f])
+            change(t//96-1); f=food(); al=torch.as_tensor(w.alive,device=DEV).bool(); q=al.nonzero()[:,0]; b.moment(q); b.snd[q]=who.say(q,f[q]); b.lmp[q]=1.; b.need[q]=True; got=torch.zeros(n,dtype=torch.long,device=DEV); nm.append(named[who.i,f])
         x=b.see(w.picture(),w.store,w.body())
         if way=='called' and got is not None:      # the ceiling: one who always wishes the called thing, on these legs
             m=(b.hues[:,:,None]*Lg.eye8.unit(torch.as_tensor(w.col,device=DEV))[:,None]).sum(3).argmax(2); sc=(m==food()[:,None])&b.know; b.wish=torch.where(sc.any(1),sc.float().argmax(1),b.wish); x=b.see(w.picture(),w.store,w.body()); b.wish=torch.where(sc.any(1),sc.float().argmax(1),b.wish)
