@@ -1,16 +1,16 @@
 """Room 9 (gate 13's playroom, 12-25): names said by a person.  Room 8 (three coloured things, one feeds, which one turns now and then), and somebody who talks.
 When the hand has met a thing, its NAME is said at the next look (lamp 0).  Three names a life, sounds never used before.  When the feeding thing has turned, the person calls ONCE at some look: lamp 1 and the name of the thing that feeds now.  Nobody says what a name or a call means, and nothing is paid for listening: only food is.
-Right = the first thing the hand goes for at the call.  Counted only if that thing had been named before.  In rearing two calls in ten are missing, three lives in ten have no voice, and in one life in five the caller names any thing (so a caller can be worthless).  In the exam every turn is called once, truly."""
+Right = the first thing the hand goes for at the call.  Counted only if that thing had been named before.  In rearing one call in ten is missing, one life in seven has no voice, in one life in ten the caller names any thing; in seven lives of ten the feeding thing turns at every other touch, and now and then the person calls though nothing has turned: so that being called does not by itself say 'leave this one', and only the name helps (12-25 23:35, after the first rearing had learnt just that).  In the exam every turn is called once, truly."""
 import torch, infant2 as I, room8n as R8
 from torch.nn import functional as F
 from infant2 import DEV, D, K, W
 class W9(R8.W8):
     say = None      # None as lived; 'silent' 'shuffled' for the twins
     def start(s):
-        super().start(); s.names = 1.4 * F.normalize(torch.randn(s.n, 3, W, generator=s.g, device=DEV), dim=-1); s.told = torch.zeros(s.n, 3, dtype=torch.bool, device=DEV); s.met = torch.full((s.n,), -1, device=DEV); s.call = torch.zeros(s.n, dtype=torch.bool, device=DEV); s.mute = s.r(s.n) < (0. if s.hid else .3); s.liar = s.r(s.n) < (0. if s.hid else .2); s.miss = 0. if s.hid else .2; s.wait = torch.zeros(s.n, dtype=torch.long, device=DEV)
+        super().start(); s.names = 1.4 * F.normalize(torch.randn(s.n, 3, W, generator=s.g, device=DEV), dim=-1); s.told = torch.zeros(s.n, 3, dtype=torch.bool, device=DEV); s.met = torch.full((s.n,), -1, device=DEV); s.call = torch.zeros(s.n, dtype=torch.bool, device=DEV); s.mute = s.r(s.n) < (0. if s.hid else .15); s.liar = s.r(s.n) < (0. if s.hid else .1); s.miss = 0. if s.hid else .1; s.haz = s.haz if s.hid else torch.where(s.r(s.n) < .7, .5, s.haz); s.chat = 0. if s.hid else .15; s.wait = torch.zeros(s.n, dtype=torch.long, device=DEV)
         if s.say == 'silent': s.mute = torch.ones_like(s.mute)
     def sense(s):
-        super().sense(); food = (s.role == 0).float().argmax(1); now = s.call & (s.wait <= 0); s.wait = s.wait - 1; who = torch.where(s.liar | (s.say == 'shuffled'), s.ri(3, s.n), food); said = torch.where(now, who, s.met); on = (said >= 0) & ~s.mute
+        super().sense(); food = (s.role == 0).float().argmax(1); s.call = s.call | (s.r(s.n) < s.chat); now = s.call & (s.wait <= 0); s.wait = s.wait - 1; who = torch.where(s.liar | (s.say == 'shuffled'), s.ri(3, s.n), food); said = torch.where(now, who, s.met); on = (said >= 0) & ~s.mute
         s.sound = s.names[s.i, said.clamp(min=0)] * on[:, None]; s.lamp = now.float(); s.told[s.i[on & ~now], said[on & ~now]] = True; s.call = s.call & ~now; s.probe = now & s.told[s.i, food] if s.say != 'silent' else now & s.seen[s.i, food]; s.probe = s.probe & (s.t >= 8); s.met = torch.full_like(s.met, -1)
     def step(s, a):
         old = s.role.clone(); o = s.o; out = super().step(a); e = out[1]; t = e < K; k = o[s.i, e.clamp(max=K - 1)]; s.met = torch.where(t & (s.know[s.i, k] > 0), k, s.met); s.seen[s.i[t], k[t]] = True
