@@ -1,0 +1,17 @@
+ups=600 every=100 lives=1024 n=1024 dice=31708 floorA=.724 quick=4      # in three of four changes of a long scene a look falls at that very moment (meets); the lives at four looks a second go where a birth loses most at that pace.  the simple brain (3337), two gates and forgetting always by the second (167177), three gates (36105)
+th 4051 ADGHKNPR gifts=3337 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4052 ADGHKNPR gifts=3337 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4053 ADGHKNPR gifts=3337 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4054 ADGHKNPR gifts=3337 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4055 ADGHKNPR gifts=3337 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4056 ADGHKNPR gifts=167177 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4057 ADGHKNPR gifts=167177 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4058 ADGHKNPR gifts=167177 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4059 ADGHKNPR gifts=167177 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4060 ADGHKNPR gifts=167177 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4061 ADGHKNPR gifts=167177 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4062 ADGHKNPR gifts=36105 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4063 ADGHKNPR gifts=36105 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4064 ADGHKNPR gifts=36105 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4065 ADGHKNPR gifts=36105 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+th 4066 ADGHKNPR gifts=36105 uneven=1 meets=.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5

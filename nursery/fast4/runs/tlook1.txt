@@ -1,0 +1,17 @@
+ups=600 every=100 lives=1024 n=1024 dice=31701 floorA=.724      # the first infants that live in seconds, eight rooms: all lives uneven or half of them x writing by time or one touch one trace (4096) x with or without the afterimage
+ta 3901 ADGHKNPR gifts=3339 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3902 ADGHKNPR gifts=3339 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3903 ADGHKNPR gifts=3337 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3904 ADGHKNPR gifts=3337 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3905 ADGHKNPR gifts=7435 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3906 ADGHKNPR gifts=7435 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3907 ADGHKNPR gifts=7433 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3908 ADGHKNPR gifts=7433 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3909 ADGHKNPR gifts=3339 uneven=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3910 ADGHKNPR gifts=3339 uneven=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3911 ADGHKNPR gifts=3337 uneven=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3912 ADGHKNPR gifts=3337 uneven=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3913 ADGHKNPR gifts=7435 uneven=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3914 ADGHKNPR gifts=7435 uneven=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3915 ADGHKNPR gifts=7433 uneven=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ta 3916 ADGHKNPR gifts=7433 uneven=.5 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5

@@ -1,0 +1,19 @@
+ups=300 every=100 lives=512 n=512 dice=31712      # room R only, in seconds: does a rest that is stamped as an episode (1024) loosen the hold of the old meaning?  eight births with it, eight without
+# written 12-25 08:08, before any score.  In tlook10 (all eight rooms, 614k lives, four births an arm) leaving it out cost less than .05 everywhere, so by the line written there it goes.  But room R alone had split four to four (rlook, 12-25 04:20), and the strict line R4 (the lowest of the four lamp cases above .65) hangs on it.  Line: it is reared on in one arm only if at u300 at least six of the eight with it, and at most two of the eight without, have their lowest lamp case above .50
+# 12-25 08:20, before any birth: in both arms the core now stays in the present (1048576), because that is the brain that keeps the food clock.  The line is unchanged
+rm 4131 R gifts=1576201 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4132 R gifts=1576201 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4133 R gifts=1576201 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4134 R gifts=1576201 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4135 R gifts=1576201 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4136 R gifts=1576201 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4137 R gifts=1576201 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4138 R gifts=1576201 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4139 R gifts=1575177 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4140 R gifts=1575177 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4141 R gifts=1575177 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4142 R gifts=1575177 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4143 R gifts=1575177 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4144 R gifts=1575177 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4145 R gifts=1575177 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5
+rm 4146 R gifts=1575177 uneven=1 lampR=.5 easeR=.5 care=.05 lr=.001 cool=.75 fed=.5

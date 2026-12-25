@@ -1,0 +1,17 @@
+ups=600 every=100 lives=1024 n=1024 dice=31709 floorA=.724      # no lives of quick looks only (they taught less than they cost).  at three of four, or at all, changes of a long scene a look falls at that very moment (meets).  the simple brain (3337); two gates and forgetting always by the second (167177)
+ti 4071 ADGHKNPR gifts=3337 uneven=1 meets=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4072 ADGHKNPR gifts=3337 uneven=1 meets=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4073 ADGHKNPR gifts=3337 uneven=1 meets=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4074 ADGHKNPR gifts=3337 uneven=1 meets=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4075 ADGHKNPR gifts=3337 uneven=1 meets=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4076 ADGHKNPR gifts=3337 uneven=1 meets=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4077 ADGHKNPR gifts=3337 uneven=1 meets=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4078 ADGHKNPR gifts=3337 uneven=1 meets=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4079 ADGHKNPR gifts=167177 uneven=1 meets=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4080 ADGHKNPR gifts=167177 uneven=1 meets=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4081 ADGHKNPR gifts=167177 uneven=1 meets=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4082 ADGHKNPR gifts=167177 uneven=1 meets=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4083 ADGHKNPR gifts=167177 uneven=1 meets=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4084 ADGHKNPR gifts=167177 uneven=1 meets=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4085 ADGHKNPR gifts=167177 uneven=1 meets=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+ti 4086 ADGHKNPR gifts=167177 uneven=1 meets=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5

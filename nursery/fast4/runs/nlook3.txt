@@ -1,0 +1,20 @@
+ups=300 every=100 lives=512 n=512 dice=31717      # room N only: is it only the willingness that is early?  In childhood the unripe fruit is more bitter (.06 a second more, .12, .24; the exam room is as it was)
+# written 12-25 09:18, before any score.  Before it, on grown brains: a push towards rest at the exam alone (+4) and 8 of 8 keep the food clock at all four paces, so the clock is good and the hand too early: an early touch costs .06 a second, a late one more
+# control: births 4179-4186 of nlook1 (same all but the price): keep all four 2 of 8, 4 looks a second .209, right at one a second .830
+# line: the smallest price with which at least three quarters of the births keep all four paces at u300 and N right at one look a second is not more than .02 under the control
+nn 4231 N gifts=1838345 green=0.06 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4232 N gifts=1838345 green=0.06 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4233 N gifts=1838345 green=0.06 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4234 N gifts=1838345 green=0.06 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4235 N gifts=1838345 green=0.06 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4236 N gifts=1838345 green=0.12 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4237 N gifts=1838345 green=0.12 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4238 N gifts=1838345 green=0.12 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4239 N gifts=1838345 green=0.12 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4240 N gifts=1838345 green=0.12 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4241 N gifts=1838345 green=0.12 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4242 N gifts=1838345 green=0.24 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4243 N gifts=1838345 green=0.24 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4244 N gifts=1838345 green=0.24 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4245 N gifts=1838345 green=0.24 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4246 N gifts=1838345 green=0.24 uneven=1 care=.05 lr=.001 cool=.75 fed=.5

@@ -1,0 +1,18 @@
+ups=300 every=100 lives=512 n=512 dice=31716      # room N only again: thought that finishes what opens wide (8388608); a bite felt by the second (16777216); both; neither
+# written 12-25 09:03, before any score: it only sorts causes, four births a wiring
+nn 4211 N gifts=9964809 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4212 N gifts=9964809 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4213 N gifts=9964809 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4214 N gifts=9964809 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4215 N gifts=18353417 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4216 N gifts=18353417 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4217 N gifts=18353417 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4218 N gifts=18353417 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4219 N gifts=26742025 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4220 N gifts=26742025 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4221 N gifts=26742025 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4222 N gifts=26742025 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4223 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4224 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4225 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4226 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5

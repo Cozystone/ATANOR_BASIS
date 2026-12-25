@@ -1,0 +1,20 @@
+ups=300 every=100 lives=512 n=512 dice=31718      # room N only: a bite takes a second to eat (33554432, a rule of the room, not of the brain): 4251-4256 with all or none, 4257-4262 without; 4263-4266: bite swallowed at once but felt by the second (16777216), with all or none
+# written 12-25 09:34, before any score.  Why: every other room pays by the second; only a bite was felt for as long as the look lasted (at four looks a second a quarter of a second).  On grown brains, writing the bite whole into the two sheets at the exam alone brings the clock at 4 looks a second from .115 to .067 and its middle touch from .89 to 1.05; writing every look whole does not (.188); taking it whole into the core ruins it (.718)
+# control: nlook1, u300: with all or none .209 at 4 looks a second, keep all four 2 of 8, right .830; without .142, 3 of 8, right .785
+# line: the one-second meal is taken if at u300 at least three quarters of its births keep all four paces, and N right at one look a second is not more than .02 under the control of the same wiring
+nn 4251 N gifts=35392777 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4252 N gifts=35392777 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4253 N gifts=35392777 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4254 N gifts=35392777 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4255 N gifts=35392777 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4256 N gifts=35392777 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4257 N gifts=35130633 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4258 N gifts=35130633 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4259 N gifts=35130633 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4260 N gifts=35130633 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4261 N gifts=35130633 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4262 N gifts=35130633 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4263 N gifts=18615561 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4264 N gifts=18615561 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4265 N gifts=18615561 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4266 N gifts=18615561 uneven=1 care=.05 lr=.001 cool=.75 fed=.5

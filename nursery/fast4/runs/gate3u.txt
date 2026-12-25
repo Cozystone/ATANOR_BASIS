@@ -1,0 +1,21 @@
+ups=8000 every=300 lives=1024 n=1024 dice=30601 floorA=.724      # the judged births of the stricter gate 3; lines and arms are in research/E31-small-gates.md, written and pushed before these were born
+# 18614529 and all or none in the core
+g3u 3321 ADGHKNPR gifts=18614529 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3322 ADGHKNPR gifts=18614529 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3323 ADGHKNPR gifts=18614529 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3324 ADGHKNPR gifts=18614529 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+# 18352393 and an untried act is not known
+g3u 3325 ADGHKNPR gifts=18352393 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3326 ADGHKNPR gifts=18352393 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3327 ADGHKNPR gifts=18352393 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3328 ADGHKNPR gifts=18352393 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+# 18353409 and a rest is an episode too
+g3u 3329 ADGHKNPR gifts=18353409 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3330 ADGHKNPR gifts=18353409 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3331 ADGHKNPR gifts=18353409 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3332 ADGHKNPR gifts=18353409 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+# 18615561 and all three
+g3u 3333 ADGHKNPR gifts=18615561 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3334 ADGHKNPR gifts=18615561 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3335 ADGHKNPR gifts=18615561 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5
+g3u 3336 ADGHKNPR gifts=18615561 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.3 lr=.001 cool=.75 fed=.5

@@ -1,0 +1,9 @@
+ups=500 every=100 lives=1024 n=1024 dice=31801 cuts=2 floorA=.724      # room A alone, one look a second: the setting and what was just felt turn the key of a thing (8192), as loud as the look or three times louder; with the added wires for the past too (512)
+bb 3921 A gifts=9483 loudB=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1 care=.15 lr=.001 cool=.75 fed=.5
+bb 3922 A gifts=9483 loudB=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1 care=.15 lr=.001 cool=.75 fed=.5
+bb 3923 A gifts=9483 loudB=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1 care=.15 lr=.001 cool=.75 fed=.5
+bb 3924 A gifts=9483 loudB=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1 care=.15 lr=.001 cool=.75 fed=.5
+bb 3925 A gifts=9483 loudB=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1 care=.15 lr=.001 cool=.75 fed=.5
+bb 3926 A gifts=9483 loudB=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1 care=.15 lr=.001 cool=.75 fed=.5
+bb 3927 A gifts=9995 loudB=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1 care=.15 lr=.001 cool=.75 fed=.5
+bb 3928 A gifts=9995 loudB=3 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1 care=.15 lr=.001 cool=.75 fed=.5

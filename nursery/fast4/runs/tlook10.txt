@@ -1,0 +1,18 @@
+ups=600 every=100 lives=1024 n=1024 dice=31710 floorA=.724      # all or none (262144) in all of them; and one inborn part left out at a time: all (265481) | without 'an untried act is unsure' (8) | without 'a rest is an episode too' (1024) | without the second sheet and with it 1024 (256)
+# written 12-25 07:40, before any score: a part stays only if leaving it out costs .05 or more of the rights of a room at one look a second (mean of four births against mean of four, u500 and u600 together), or loses the pace rule in a room where the whole brain keeps it.  Rooms H and N at two and four looks a second are read over all sixteen
+tj 4091 ADGHKNPR gifts=265481 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4092 ADGHKNPR gifts=265481 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4093 ADGHKNPR gifts=265481 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4094 ADGHKNPR gifts=265481 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4095 ADGHKNPR gifts=265473 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4096 ADGHKNPR gifts=265473 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4097 ADGHKNPR gifts=265473 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4098 ADGHKNPR gifts=265473 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4099 ADGHKNPR gifts=264457 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4100 ADGHKNPR gifts=264457 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4101 ADGHKNPR gifts=264457 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4102 ADGHKNPR gifts=264457 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4103 ADGHKNPR gifts=264201 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4104 ADGHKNPR gifts=264201 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4105 ADGHKNPR gifts=264201 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tj 4106 ADGHKNPR gifts=264201 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5

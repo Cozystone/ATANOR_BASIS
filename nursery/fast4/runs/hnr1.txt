@@ -1,0 +1,18 @@
+ups=500 every=100 lives=768 n=768 dice=31715      # only the three rooms that shake at quick looks (H, N, R), so that each is lived long: core in the present; with and without all or none; with and without the one exception in feeling (a bite felt whole however short the look)
+# written 12-25 08:57, before any score: this look only sorts causes, four births a wiring.  What is looked for: the food clock at every pace, H and R within .05
+hn 4191 HNR gifts=1576201 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4192 HNR gifts=1576201 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4193 HNR gifts=1576201 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4194 HNR gifts=1576201 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4195 HNR gifts=18353417 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4196 HNR gifts=18353417 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4197 HNR gifts=18353417 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4198 HNR gifts=18353417 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4199 HNR gifts=1838345 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4200 HNR gifts=1838345 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4201 HNR gifts=1838345 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4202 HNR gifts=1838345 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4203 HNR gifts=18615561 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4204 HNR gifts=18615561 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4205 HNR gifts=18615561 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5
+hn 4206 HNR gifts=18615561 uneven=1 lampR=.5 easeR=.5 half=.5 care=.1 lr=.001 cool=.75 fed=.5

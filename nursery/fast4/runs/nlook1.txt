@@ -1,0 +1,18 @@
+ups=300 every=100 lives=512 n=512 dice=31714      # room N only, in seconds: what does the food clock come to when an infant has lived long enough in its room?  core in the present; the last eight also all or none
+# written 12-25 08:38, before any score: this look only explains; the choice of the wiring is made by the line in tlook12.txt
+nn 4171 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4172 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4173 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4174 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4175 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4176 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4177 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4178 N gifts=1576201 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4179 N gifts=1838345 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4180 N gifts=1838345 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4181 N gifts=1838345 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4182 N gifts=1838345 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4183 N gifts=1838345 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4184 N gifts=1838345 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4185 N gifts=1838345 uneven=1 care=.05 lr=.001 cool=.75 fed=.5
+nn 4186 N gifts=1838345 uneven=1 care=.05 lr=.001 cool=.75 fed=.5

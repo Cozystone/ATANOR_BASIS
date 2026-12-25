@@ -1,0 +1,17 @@
+ups=600 every=100 lives=1024 n=1024 dice=31706 floorA=.724      # three gates by which a look may count for more than its seconds: for the core, for what is kept, for what is written (gift 32768, third form); four births write equally firm however short the look (4096)
+tf 4011 ADGHKNPR gifts=36105 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4012 ADGHKNPR gifts=36105 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4013 ADGHKNPR gifts=36105 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4014 ADGHKNPR gifts=36105 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4015 ADGHKNPR gifts=36105 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4016 ADGHKNPR gifts=36105 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4017 ADGHKNPR gifts=36105 uneven=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4018 ADGHKNPR gifts=36105 uneven=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4019 ADGHKNPR gifts=36105 uneven=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4020 ADGHKNPR gifts=36105 uneven=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4021 ADGHKNPR gifts=36105 uneven=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4022 ADGHKNPR gifts=36105 uneven=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4023 ADGHKNPR gifts=40201 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4024 ADGHKNPR gifts=40201 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4025 ADGHKNPR gifts=40201 uneven=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+tf 4026 ADGHKNPR gifts=40201 uneven=0.75 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
