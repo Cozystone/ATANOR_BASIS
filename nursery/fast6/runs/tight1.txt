@@ -1,0 +1,13 @@
+ups=300 every=100 lives=512 n=1024 dice=50001 floorA=.724      # grown infants of the first judgement (all three parts) live on for 300 updates, with tight lives in half of their room-N lives, in all of them, and, the same four, without: does lateness at quickly ripening food go away?  A look; these infants are never judged again
+t8 3333 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=0.5 frm=out/snap/g3u_ADGHKNPR_3333_u8000.pt
+t8 3334 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=0.5 frm=out/snap/g3u_ADGHKNPR_3334_u8000.pt
+t8 3335 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=0.5 frm=out/snap/g3u_ADGHKNPR_3335_u8000.pt
+t8 3336 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=0.5 frm=out/snap/g3u_ADGHKNPR_3336_u8000.pt
+t16 3333 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=1 frm=out/snap/g3u_ADGHKNPR_3333_u8000.pt
+t16 3334 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=1 frm=out/snap/g3u_ADGHKNPR_3334_u8000.pt
+t16 3335 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=1 frm=out/snap/g3u_ADGHKNPR_3335_u8000.pt
+t16 3336 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=1 frm=out/snap/g3u_ADGHKNPR_3336_u8000.pt
+t0 3333 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=0 frm=out/snap/g3u_ADGHKNPR_3333_u8000.pt
+t0 3334 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=0 frm=out/snap/g3u_ADGHKNPR_3334_u8000.pt
+t0 3335 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=0 frm=out/snap/g3u_ADGHKNPR_3335_u8000.pt
+t0 3336 ADGHKNPR uneven=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 tight=0 frm=out/snap/g3u_ADGHKNPR_3336_u8000.pt
