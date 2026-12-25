@@ -6,7 +6,7 @@ import torch, infant2 as I
 from torch.nn import functional as F
 from infant2 import DEV, D, K, W
 NW, NS = 7, 9; HELD = [(0, 5), (1, 7), (2, 2), (3, 1), (4, 3), (5, 6), (6, 4), (0, 8), (2, 6), (3, 0), (4, 1), (1, 2)]; BAD = [(6, 2)]; ALL = [(a, b) for a in range(NW) for b in range(NS) if (a, b) not in BAD]; LIVED = [q for q in ALL if q not in HELD]; M_ = torch.tensor([1, 2, 3, 2, 3, 4, 2, 2, 3], device=DEV); PLAIN = 0.
-import os; MORE = [tuple(map(int, q.split(','))) for q in os.environ.get('MORE', '').split(';') if q]; MOREP = float(os.environ.get('MOREP', .5)); assert not set(MORE) & set(HELD)      # pairs lived more often than the rest in rearing; never a held one
+import os; SOFT = int(os.environ.get('SOFT', 0)); MORE = [tuple(map(int, q.split(','))) for q in os.environ.get('MORE', '').split(';') if q]; MOREP = float(os.environ.get('MOREP', .5)); assert not set(MORE) & set(HELD)      # pairs lived more often than the rest in rearing; never a held one
 class Wr(I.Base):
     only = None
     def draw(s): t = s.ri(3, s.n, 4); lone = s.r(s.n, 4); c = s.r(s.n) < .25; t = torch.where((lone < .3) & c[:, None], 3, t); same = (t[:, 0] == t[:, 1]) & (M_[s.when] > 1); t[:, 1] = torch.where(same, (t[:, 1] + 1 + s.ri(2, s.n)) % 3, t[:, 1]); t[:, 0] = torch.where(t[:, 0] == 3, s.ri(3, s.n), t[:, 0]); return t      # 3: nothing is good now
@@ -21,6 +21,7 @@ class Wr(I.Base):
         pl = torch.arange(3, device=DEV).expand(s.n, 3); f = torch.stack([o, pl, o, (pl - s.lastp[:, None]) % 3, (o - s.lastk[:, None]) % 3, s.ago.argsort(1).argsort(1).gather(1, o), (o - snd[:, None]) % 3], 1)[s.i, s.what]; hit = f == g[:, None]; no = g == 3
         s.v = torch.where(hit, s.good[:, None], -s.bad[:, None]); s.best = torch.where(no, K, hit.float().argmax(1)); s.l0, s.s0 = lamp, snd; s.probe = full(t >= 32)
     def step(s, a):
+        if SOFT and not s.hid: s.harm = 0. if s.t < SOFT else 1.      # rearing only: a sheltered childhood in every life, a wrong touch costs nothing yet (12-26)
         b, al, o = s.best, s.alive, s.o; out = super().step(a); t = (a < K) & al; k = o[s.i, a.clamp(max=K - 1)]; s.lastp = torch.where(t, a, s.lastp); s.lastk = torch.where(t, k, s.lastk); s.lg = torch.where(t, (a == b).long(), s.lg); s.ago = s.ago + 1.; s.ago[s.i[t], k[t]] = 0.; return out
 I.WORLDS['2'] = Wr; I.FLOOR['2'] = .4
 if __name__ == '__main__':
