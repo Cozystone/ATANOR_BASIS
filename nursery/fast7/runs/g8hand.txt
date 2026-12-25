@@ -1,0 +1,7 @@
+ups=600 every=100 lives=1024 n=1024 dice=31719 floorA=.724      # all eight rooms, the joined bank, and where an act leads is learnt (gift 536870912) instead of the notebook of the hands (1) and its doubt (8), both given by me: the same births, dice and childhood as fast6/runs/g8join.txt
+# written 12-25 14:46, before any score of it
+# rule: the learnt hand takes the place of the given notebook in infants for a second judgement if at u600, against the same four births with the notebook (g8join), no room falls by more than .03 on the average of the four, and room D by no more than .05.  Being about as good is enough: it gives the infant less.  Four births; a look, not a proof
+gh 4283 ADGHKNPR gifts=823922432 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+gh 4284 ADGHKNPR gifts=823922432 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+gh 4285 ADGHKNPR gifts=823922432 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+gh 4286 ADGHKNPR gifts=823922432 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5

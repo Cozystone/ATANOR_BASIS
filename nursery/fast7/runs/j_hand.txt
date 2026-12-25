@@ -1,0 +1,5 @@
+ups=800 every=100 lives=256 looks=128 only=V nv=256 dice=41287      # the world of lands, joined bank, the learnt hand instead of the notebook; beside j1 (fast6), the same births and dice
+jh 4287 V gifts=823922432 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
+jh 4288 V gifts=823922432 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
+jh 4289 V gifts=823922432 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
+jh 4290 V gifts=823922432 uneven=1 fed=.5 sharp=1.5 care=.05 lr=.001 cool=.75 hungerV=1.6 miss=.01
