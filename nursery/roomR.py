@@ -6,11 +6,12 @@ import torch, infant2 as I
 from torch.nn import functional as F
 from infant2 import DEV, D, K, W
 NW, NS = 7, 9; HELD = [(0, 5), (1, 7), (2, 2), (3, 1), (4, 3), (5, 6), (6, 4), (0, 8), (2, 6), (3, 0), (4, 1), (1, 2)]; BAD = [(6, 2)]; ALL = [(a, b) for a in range(NW) for b in range(NS) if (a, b) not in BAD]; LIVED = [q for q in ALL if q not in HELD]; M_ = torch.tensor([1, 2, 3, 2, 3, 4, 2, 2, 3], device=DEV); PLAIN = 0.
+import os; MORE = [tuple(map(int, q.split(','))) for q in os.environ.get('MORE', '').split(';') if q]; MOREP = float(os.environ.get('MOREP', .5)); assert not set(MORE) & set(HELD)      # pairs lived more often than the rest in rearing; never a held one
 class Wr(I.Base):
     only = None
     def draw(s): t = s.ri(3, s.n, 4); lone = s.r(s.n, 4); c = s.r(s.n) < .25; t = torch.where((lone < .3) & c[:, None], 3, t); same = (t[:, 0] == t[:, 1]) & (M_[s.when] > 1); t[:, 1] = torch.where(same, (t[:, 1] + 1 + s.ri(2, s.n)) % 3, t[:, 1]); t[:, 0] = torch.where(t[:, 0] == 3, s.ri(3, s.n), t[:, 0]); return t      # 3: nothing is good now
     def start(s):
-        P = torch.tensor([s.only] if s.only else (HELD if s.hid else LIVED), device=DEV); s.kind = P[s.ri(len(P), s.n)]; s.what, s.when = s.kind.T.clone(); s.when = torch.where(s.r(s.n) < (0. if s.hid or s.only else PLAIN), 0, s.when); s.table = s.draw(); s.new = s.draw(); s.turn = torch.where(s.r(s.n) < .33, 16 + s.ri(28, s.n), 999)
+        P = torch.tensor([s.only] if s.only else (HELD if s.hid else LIVED), device=DEV); s.kind = P[s.ri(len(P), s.n)] if s.only or s.hid or not MORE else torch.where((s.r(s.n) < MOREP)[:, None], torch.tensor(MORE, device=DEV)[s.ri(len(MORE), s.n)], P[s.ri(len(P), s.n)]); s.what, s.when = s.kind.T.clone(); s.when = torch.where(s.r(s.n) < (0. if s.hid or s.only else PLAIN), 0, s.when); s.table = s.draw(); s.new = s.draw(); s.turn = torch.where(s.r(s.n) < .33, 16 + s.ri(28, s.n), 999)
         s.base = s.looks(K); s.q = s.looks(1)[:, 0]; s.codes = 1.2 * F.normalize(torch.randn(s.n, 3, W, generator=s.g, device=DEV), dim=-1); s.lastp, s.lastk = s.ri(3, s.n), s.ri(3, s.n); s.lg = torch.zeros(s.n, dtype=torch.long, device=DEV); s.l0, s.s0 = s.ri(2, s.n), s.ri(3, s.n); s.ago = s.r(s.n, 3)
         s.still = (s.r(s.n) < .3) & (s.when != 1) & (s.when != 7); s.mute = (s.r(s.n) < .4) & (s.when != 2) & (s.when != 8) & (s.what != 6); s.fix = s.r(s.n) < .3; s.o = s.order(); s.good = .2 + .15 * s.r(s.n); s.bad = .08 + .17 * s.r(s.n); s.drain = .03 + .025 * s.r(s.n); s.clear = (.7 + .6 * s.r(s.n))[:, None, None]; s.lamp_ = s.ri(2, s.n)
     def sense(s):
