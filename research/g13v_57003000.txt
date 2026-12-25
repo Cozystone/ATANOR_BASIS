@@ -1,0 +1,13 @@
+mujoco sheet 57003000 256 lives | first met after a call was the called thing: of all calls, of calls whose name it had heard | met anything after a call | alive at the end
+nam3_9_4283_u300.pt true      0.393 0.437 0.708 0.637
+nam3_9_4283_u300.pt silent    0.227 0.250 0.619 0.508
+nam3_9_4283_u300.pt shuffled  0.212 0.231 0.664 0.547
+nam3_9_4283_u300.pt wiped     0.219 0.240 0.631 0.504
+nam3_9_4284_u300.pt true      0.412 0.449 0.737 0.668
+nam3_9_4284_u300.pt silent    0.232 0.255 0.701 0.609
+nam3_9_4284_u300.pt shuffled  0.231 0.253 0.710 0.617
+nam3_9_4284_u300.pt wiped     0.204 0.227 0.642 0.480
+nam3_9_4285_u300.pt true      0.357 0.408 0.721 0.645
+nam3_9_4285_u300.pt silent    0.229 0.249 0.670 0.551
+nam3_9_4285_u300.pt shuffled  0.227 0.248 0.704 0.598
+nam3_9_4285_u300.pt wiped     0.147 0.222 0.451 0.262
