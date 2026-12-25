@@ -105,6 +105,7 @@ class WV(I.Base):
         # (LOOKS) the hand stays d seconds: gain, loss and hunger times d, the clamp once a look, the feeling divided by d, and the life's own time grows by d in place of s.t += 1.
         e = s.eff(a); right = e == s.best; al = s.alive; before = whole(s.store)
         dv = torch.where(right, GOOD, torch.where(e < K, -BAD * torch.as_tensor(s.harm, device=DEV), 0.))
+        s.savour = dv * al      # what the act did to the body (food, harm), hunger left out, however full the belly: heard by infants with the gift 4194304 in place of the feeling
         x = s.store + dv - SINK * torch.as_tensor(s.hunger, device=DEV)      # gain and hunger in one sum, then the bounds
         x = torch.where(x.abs() < HAIR, 0., x)
         s.store = torch.minimum(torch.maximum(x, s.floor), torch.ones_like(x)) * al

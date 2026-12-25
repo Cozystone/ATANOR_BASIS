@@ -1,5 +1,5 @@
 """The judge of a life of many rooms (gate 5, second half).  Nothing here comes from the fast code: the rooms are lands_slow.py (written from LANDS.md alone by another hand), the net is plain_5.py (plain torch, one beat at a time).  Processor only, weights still, nothing carried from life to life.
-   python fast6/judge/judge5.py N SEED OUT.json FILE:GIFTS ..      N lives in each of the 18 kinds of land and in every condition; 128 seconds, a door every 8 seconds, one look a second, the belly set back to .5 at every door (and never let below .2)
+   python fast9/judge/judge5.py N SEED OUT.json FILE:GIFTS ..      N lives in each of the 18 kinds of land and in every condition; 128 seconds, a door every 8 seconds, one look a second, the belly set back to .5 at every door (and never let below .2)
      plain       the land stays all life
      forgotten   at every door everything is forgotten but the notebook of the hands (infants without that notebook: everything), the echo of the last act too
      new law     the hands stay, but which sign counts, what worth follows and the taste are drawn anew at every door
@@ -17,7 +17,7 @@ torch.set_num_threads(int(os.environ['OMP_NUM_THREADS']))
 import lands_slow as L
 from lands_slow import WV, NEVER, LIVED, DEV, K, A
 import plain_5 as J
-assert not torch.cuda.is_available() and Path(J.__file__).parent.name == 'fast7' and Path(L.__file__).parent.name == 'judge'
+assert not torch.cuda.is_available() and Path(J.__file__).parent.name == 'fast9' and Path(L.__file__).parent.name == 'judge'
 HOW = ('plain', 'forgotten', 'new law', 'false signs')
 GROUPS = dict(thing=(0, 1), thing_sign=(2, 3, 4, 5), place=(6, 7), place_sign=(8, 9, 10, 11), taste=(12, 13), taste_sign=(14, 15, 16, 17))
 class Rooms(WV):
@@ -35,7 +35,7 @@ def live(p, opts, n, seed, how, every=8, T=128):
         w.sense(); d = w.door; w.store = torch.where(d, .5, w.store); lam, bel = lam ^ (torch.rand(N, generator=pre) < .15), bel ^ (torch.rand(N, generator=pre) < .15); lamp, sound = (lam.float(), w.tones[i, bel.long()]) if how == 'false signs' else (w.lamp, w.sound)
         if how == 'forgotten':
             new = J.fresh(1, N, opts=opts); new = (*new[:3], st[3], *new[4:]) if opts & 1 else (*new[:-1], st[-1]) if opts & J.LEAD else new; st = tuple(torch.where(d.view(1, N, *[1] * (x.dim() - 2)), x, y) for x, y in zip(new, st)); felt = torch.where(d[:, None], 0., felt)
-        look, al = w.look, w.alive.float(); lg, _, _, st = J.beat(p, V(look), V(w.store), V(lamp), V(sound), V(felt), st, opts); a = lg.reshape(N, A).argmax(1); r, e, ok, pr, _ = w.step(a); felt = J.felt_of(look, e, a, r, al); led = st[3].view(N, A, A); led[i, a] = torch.eye(A)[e]; wrong.append(~ok); rest.append(e == K)
+        look, al = w.look, w.alive.float(); lg, _, _, st = J.beat(p, V(look), V(w.store), V(lamp), V(sound), V(felt), st, opts); a = lg.reshape(N, A).argmax(1); r, e, ok, pr, _ = w.step(a); felt = J.felt_of(look, e, a, w.savour if opts & J.TASTE else r, al); led = st[3].view(N, A, A); led[i, a] = torch.eye(A)[e]; wrong.append(~ok); rest.append(e == K)
     assert bool(w.alive.all()); f = lambda z: torch.stack(z, 1).view(18, n, T // 8, 8).float(); return f(wrong), f(rest)
 def over(x, kinds):      # x: 18 x n, one number a life -> mean over the kinds, chance error
     z = x[list(kinds)]; return float(z.mean()), float((z.var(1) / z.shape[1]).sum() ** .5 / len(z))
