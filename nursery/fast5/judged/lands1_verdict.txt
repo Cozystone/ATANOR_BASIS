@@ -1,0 +1,30 @@
+== a: with the notebook of the hands
+   u700
+     la_V_4295_u700     room 1 2.90  2-4 2.18  9-16 2.001 | carried +0.418  never lived +0.404  growth +0.135  third look +0.042  worst group +0.061  twin +0.436 | signs +0.20  twin: room 1 2.92  9-16 2.44 carried +0.00
+     la_V_4296_u700     room 1 2.93  2-4 2.15  9-16 1.964 | carried +0.455  never lived +0.463  growth +0.164  third look +0.013  worst group -0.019  twin +0.491 | signs +0.13  twin: room 1 2.89  9-16 2.46 carried -0.02
+     la_V_4297_u700     room 1 2.93  2-4 2.18  9-16 1.986 | carried +0.422  never lived +0.423  growth +0.163  third look +0.018  worst group -0.139 X  twin +0.456 | signs +0.19  twin: room 1 2.91  9-16 2.44 carried -0.01
+     la_V_4298_u700     room 1 2.92  2-4 2.20  9-16 2.003 | carried +0.431  never lived +0.429  growth +0.161  third look +0.060  worst group -0.019  twin +0.445 | signs +0.14  twin: room 1 2.90  9-16 2.45 carried -0.02
+     twins on the average +0.457   under 1.98: 1 of 4
+   u800
+     la_V_4295_u800     room 1 2.90  2-4 2.16  9-16 1.965 | carried +0.453  never lived +0.440  growth +0.166  third look +0.041  worst group +0.092  twin +0.475 | signs +0.23  twin: room 1 2.92  9-16 2.44 carried -0.00
+     la_V_4296_u800     room 1 2.94  2-4 2.11  9-16 1.941 | carried +0.462  never lived +0.476  growth +0.132  third look +0.016  worst group -0.009  twin +0.510 | signs +0.10  twin: room 1 2.93  9-16 2.45 carried -0.01
+     la_V_4297_u800     room 1 2.92  2-4 2.13  9-16 1.971 | carried +0.422  never lived +0.418  growth +0.127  third look +0.020  worst group -0.196 X  twin +0.460 | signs +0.19  twin: room 1 2.92  9-16 2.43 carried -0.01
+     la_V_4298_u800     room 1 2.91  2-4 2.16  9-16 1.997 | carried +0.429  never lived +0.437  growth +0.140  third look +0.038  worst group -0.053 X  twin +0.432 | signs +0.16  twin: room 1 2.91  9-16 2.43 carried -0.00
+     twins on the average +0.469   under 1.98: 3 of 4
+   readings that pass, of 8 {'carried': 8, 'never lived': 8, 'growth': 8, 'third look': 8, 'no harm': 5, 'twin': 8} | lines 1-5 NOT PASSED | with the twin NOT PASSED
+== b: without it
+   u700
+     lb_V_4295_u700     room 1 3.34  2-4 2.72  9-16 2.547 | carried +0.775  never lived +0.736  growth +0.160  third look +0.005  worst group +0.666  twin +0.466 | signs +0.05  twin: room 1 3.36  9-16 3.01 carried +0.05
+     lb_V_4296_u700     room 1 3.35  2-4 2.72  9-16 2.535 | carried +0.752  never lived +0.725  growth +0.175  third look +0.002  worst group +0.625  twin +0.449 | signs +0.00  twin: room 1 3.27  9-16 2.98 carried +0.05
+     lb_V_4297_u700     room 1 3.44  2-4 2.87  9-16 2.693 | carried +0.740  never lived +0.686  growth +0.170  third look +0.017  worst group +0.570  twin +0.281 | signs +0.04  twin: room 1 3.33  9-16 2.97 carried +0.06
+     lb_V_4298_u700     room 1 3.35  2-4 2.72  9-16 2.540 | carried +0.828  never lived +0.789  growth +0.175  third look +0.002  worst group +0.731  twin +0.472 | signs +0.03  twin: room 1 3.31  9-16 3.01 carried +0.03
+     twins on the average +0.417   under 1.98: 0 of 4
+   u800
+     lb_V_4295_u800     room 1 3.35  2-4 2.66  9-16 2.484 | carried +0.806  never lived +0.778  growth +0.150  third look +0.004  worst group +0.739  twin +0.517 | signs +0.07  twin: room 1 3.34  9-16 3.00 carried +0.04
+     lb_V_4296_u800     room 1 3.36  2-4 2.70  9-16 2.510 | carried +0.764  never lived +0.771  growth +0.147  third look +0.001  worst group +0.687  twin +0.464 | signs +0.00  twin: room 1 3.29  9-16 2.97 carried +0.05
+     lb_V_4297_u800     room 1 3.41  2-4 2.84  9-16 2.639 | carried +0.772  never lived +0.717  growth +0.158  third look +0.017  worst group +0.611  twin +0.308 | signs +0.03  twin: room 1 3.32  9-16 2.95 carried +0.06
+     lb_V_4298_u800     room 1 3.32  2-4 2.66  9-16 2.496 | carried +0.807  never lived +0.793  growth +0.141  third look +0.003  worst group +0.708  twin +0.482 | signs +0.02  twin: room 1 3.29  9-16 2.98 carried +0.04
+     twins on the average +0.443   under 1.98: 0 of 4
+   readings that pass, of 8 {'carried': 8, 'never lived': 8, 'growth': 8, 'third look': 8, 'no harm': 8, 'twin': 8} | lines 1-5 PASS | with the twin PASS
+
+NAME: only one arm passes all six lines: without it
