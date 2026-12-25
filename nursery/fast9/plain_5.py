@@ -65,7 +65,7 @@ def beat(p, look, store, lamp, sound, felt, st, opts, el=None):
     if opts & 1: t = torch.einsum('mnae,mneo->mnao', led, t)
     lead_ = ()
     if opts & LEAD:
-        assert not opts & 9; L0 = p['hand.prior'].view(M, 1, A, A); dv = st[-1] * (p['hand.pace'][:, 1].sigmoid()[:, None] ** (torch.ones_like(store) if not timed else el))[..., None, None]; act_, end_ = felt[..., D + A:D + 2 * A, None], felt[..., None, D:D + A]
+        assert not opts & 1; L0 = p['hand.prior'].view(M, 1, A, A); L0 = L0.softmax(3) if opts & 8 else L0; dv = st[-1] * (p['hand.pace'][:, 1].sigmoid()[:, None] ** (torch.ones_like(store) if not timed else el))[..., None, None]; act_, end_ = felt[..., D + A:D + 2 * A, None], felt[..., None, D:D + A]
         dv = dv + p['hand.pace'][:, 0].sigmoid().view(M, 1, 1, 1) * act_ * (end_ - L0 - dv); lead_ = (dv,); t = torch.einsum('mnae,mneo->mnao', L0 + dv, t)
     o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', h))).view(M, n, A, 2) + t; w = o[..., 0]; w = w - w.mean(2, keepdim=True)
     if FIRM: w = w / (1 + (w * w).sum(2, keepdim=True) / FIRM ** 2).sqrt()
