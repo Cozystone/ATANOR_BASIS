@@ -1,0 +1,14 @@
+## hard4_g3u_u7800_5521
+plain_5 against the fast rooms               128 cells, rms z 0.92, farthest +2.54 (3333 D +0.000)
+plain_5 against slow5                        128 cells, rms z 0.89, farthest +2.23 (3331 R +0.004)
+the fast rooms against slow5                 128 cells, rms z 0.87, farthest +2.32 (3321 A +0.013)
+the fast rooms against slow5, every pace     512 cells, rms z 1.02, farthest -3.92 (3325 D u -0.002)
+timing ruler                                 64 cells, farthest 0.014 (3321, 0.25)
+the judges agree
+## hard4_g3u_u8000_5522
+plain_5 against the fast rooms               128 cells, rms z 1.11, farthest -4.02 (3333 D -0.001)
+plain_5 against slow5                        128 cells, rms z 1.04, farthest -2.57 (3333 D -0.001)
+the fast rooms against slow5                 128 cells, rms z 0.98, farthest -2.16 (3328 A -0.011)
+the fast rooms against slow5, every pace     512 cells, rms z 0.99, farthest -3.26 (3328 A 1 -0.019)
+timing ruler                                 64 cells, farthest 0.029 (3332, 0.5)
+the judges agree

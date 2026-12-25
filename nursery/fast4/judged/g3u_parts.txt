@@ -1,0 +1,9 @@
+8 an untried act's place is unknown: with 8, without 8 | without minus with (chance error): A -0.001 (0.001) D -0.008 (0.003) G +0.006 (0.012) H +0.004 (0.012) K -0.002 (0.007) N +0.058 (0.030) P +0.001 (0.007) R -0.000 (0.004)
+     second tier, passing with / without: Ks 8/8 K2 8/8 R4 8/8 L6 8/8 L8 8/8 D3 8/8 F 8/8 H2 8/8 N1 3/5 Pn 8/8
+     -> dropped from the next brain
+1024 rest is an episode too: with 8, without 8 | without minus with (chance error): A -0.003 (0.001) D -0.004 (0.003) G -0.010 (0.012) H -0.002 (0.012) K +0.000 (0.007) N -0.046 (0.032) P -0.007 (0.006) R +0.005 (0.004)
+     second tier, passing with / without: Ks 8/8 K2 8/8 R4 8/8 L6 8/8 L8 8/8 D3 8/8 F 8/8 H2 8/8 N1 6/2 Pn 8/8
+     -> KEPT for line 4 N1
+262144 all or none: with 8, without 8 | without minus with (chance error): A -0.001 (0.001) D +0.002 (0.003) G -0.005 (0.012) H -0.011 (0.012) K -0.003 (0.007) N -0.019 (0.034) P -0.005 (0.006) R -0.010 (0.004)
+     second tier, passing with / without: Ks 8/8 K2 8/8 R4 8/8 L6 8/8 L8 8/8 D3 8/8 F 8/8 H2 8/8 N1 5/3 Pn 8/8
+     -> dropped from the next brain

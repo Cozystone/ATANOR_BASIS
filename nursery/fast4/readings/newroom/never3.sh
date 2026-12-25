@@ -1,0 +1,4 @@
+# after the judgement: the grown judged infants (u8000) in the rooms none of them ever lived in, by the slow judge on the processor, exactly as at 10:56-11:02 on 12-25 (never2.py): right share, wiped twin, floors.   bash tmp/newroom/never3.sh N ROOMS
+cd /d/claude-tmp/claude/s/395610002517/scratchpad/nursery; export PYTHONUTF8=1 CUDA_VISIBLE_DEVICES=-1; until grep -q "side readings done" trial/judge_g3u/steps.txt 2>/dev/null; do sleep 20; done
+sed -e "s#^G = .*#G = {g: (o, [f'{S}g3u_ADGHKNPR_{x}_u8000.pt' for x in range(a, a + 4)]) for g, o, a in (('a', 18614529, 3321), ('b', 18352393, 3325), ('c', 18353409, 3329), ('d', 18615561, 3333))}#" tmp/newroom/never2.py > tmp/newroom/never3.py
+for g in a b c d; do python tmp/newroom/never3.py $g $1 $2 > tmp/newroom/grown_$g.txt 2>&1 & done; wait; echo "$(date +%H:%M:%S) grown infants read in rooms never lived" >> trial/judge_g3u/steps.txt
