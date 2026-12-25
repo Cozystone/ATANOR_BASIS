@@ -1,0 +1,12 @@
+ups=600 every=100 lives=1024 n=1024 dice=31719 floorA=.724      # all eight rooms with the bank of eight sheets: the same births, dice and childhood as the last practice run before the verdict (fast4/runs/tlook13.txt, births tp 4283-4286, gifts 18615561), which is the arm without it
+# written 12-25 14:16, before any score.  Why: in room A a hand-made being with running sums over thing, place, lamp and thing, lamp and place reaches .886-.890 whatever its paces, and .93-.95 if some of its sheets also hear what has just happened (tmp/bankprice/handbank.py): the wall there is what the memory can be asked, not how well it is used
+# rule (written 12-25 14:18, before any score): the bank is worth a place in infants for a second judgement of gate 3 if at u600, against the same four births without it, the rooms in which the first judgement was missed rise by .02 or more on the average and in three of the four, and no other of the eight falls by more than .03 on the average.  The fifth ear is kept only if room A is better with it than without by .01 on the average and in three of the four.  Four births an arm; a look, not a proof
+# g8a: the bank (134217728) | g8b: the bank with a fifth ear for what had just been felt (512)
+g8a 4283 ADGHKNPR gifts=152833289 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+g8a 4284 ADGHKNPR gifts=152833289 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+g8a 4285 ADGHKNPR gifts=152833289 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+g8a 4286 ADGHKNPR gifts=152833289 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+g8b 4283 ADGHKNPR gifts=152833801 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+g8b 4284 ADGHKNPR gifts=152833801 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+g8b 4285 ADGHKNPR gifts=152833801 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+g8b 4286 ADGHKNPR gifts=152833801 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
