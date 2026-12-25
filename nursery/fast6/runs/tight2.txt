@@ -1,0 +1,13 @@
+ups=300 every=100 lives=512 n=1024 dice=50001 floorA=.724 cuts=4      # as tight1 (its t0 is the control: same dice): half of all lives at even looks a second apart (e8); quickly ripening fruit is small (s16); both (es).  A look; these infants are never judged again
+e8 3333 ADGHKNPR uneven=.5 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3333_u8000.pt
+e8 3334 ADGHKNPR uneven=.5 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3334_u8000.pt
+e8 3335 ADGHKNPR uneven=.5 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3335_u8000.pt
+e8 3336 ADGHKNPR uneven=.5 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3336_u8000.pt
+s16 3333 ADGHKNPR uneven=1 small=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3333_u8000.pt
+s16 3334 ADGHKNPR uneven=1 small=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3334_u8000.pt
+s16 3335 ADGHKNPR uneven=1 small=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3335_u8000.pt
+s16 3336 ADGHKNPR uneven=1 small=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3336_u8000.pt
+es 3333 ADGHKNPR uneven=.5 small=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3333_u8000.pt
+es 3334 ADGHKNPR uneven=.5 small=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3334_u8000.pt
+es 3335 ADGHKNPR uneven=.5 small=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3335_u8000.pt
+es 3336 ADGHKNPR uneven=.5 small=1 lampR=.5 half=.5 miss=.01 bare=K sharp=1.5 fed=.5 care=0 lr=.0003 cool=.5 gifts=18615561 frm=out/snap/g3u_ADGHKNPR_3336_u8000.pt

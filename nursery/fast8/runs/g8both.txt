@@ -1,0 +1,13 @@
+ups=600 every=100 lives=1024 n=1024 dice=31719 floorA=.724 cuts=2      # all eight rooms: the adding second sheet and the joined bank both speak, each heard through wires of its own (gift 1073741824).  The same births, dice and childhood as fast4/runs/tlook13.txt (old memory) and fast6/runs/g8join.txt (joined bank in the place of the second sheet)
+# written 12-25 16:10, before any score of it.  Why: g8join at u600 rose in A (.87 against .83, all four) and fell in G (.65 against .80): cells that answer only to conjunctions cannot say which of two things never seen together is better; the sheet that adds can
+# bk = notebook of the hands, no doubt (8) and no 262144 (both dropped by the parts rule of the first judgement); bl = the same, the learnt hand in place of the notebook
+# rule 1: a brain with both memories is taken for the second judgement of gate 3 if at u600, against the same four births with the old memory (tlook13), room A rises by .02 or more on the average and in three of the four, and no other of the eight rooms falls by more than .03 on the average.  The rule is read for bk; bl may take its place only by rule 2
+# rule 2: the learnt hand takes the place of the notebook if, against bk, no room falls by more than .03 on the average and room D by no more than .05.  Being about as good is enough: it gives the infant less.  Four births an arm; a look, not a proof
+bk 4283 ADGHKNPR gifts=1360531201 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+bk 4284 ADGHKNPR gifts=1360531201 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+bk 4285 ADGHKNPR gifts=1360531201 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+bk 4286 ADGHKNPR gifts=1360531201 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+bl 4283 ADGHKNPR gifts=1897402112 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+bl 4284 ADGHKNPR gifts=1897402112 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+bl 4285 ADGHKNPR gifts=1897402112 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
+bl 4286 ADGHKNPR gifts=1897402112 uneven=1 lampR=.5 easeR=.5 half=.5 miss=.01 easeD=.5 bare=K sharp=1.5 care=.15 lr=.001 cool=.75 fed=.5
