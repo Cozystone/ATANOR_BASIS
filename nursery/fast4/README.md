@@ -33,5 +33,9 @@ Tried and left out: 32768 (three learned gates by which a look may count for mor
 | `paces.py`, `clockN.py` | the eight rooms at 1, 2, 4 looks a second and uneven; the timing ruler of room N |
 | `lines.py`, `strict.py`, `led.py`, `hungD.py` | the stricter readings |
 | `verdict.py`, `readings/hard4.sh` | the published lines of the stricter gate 3 applied to all readings of an age; written before the judged infants' first exam |
+| `verdict_guarded.py` | the same thirty-six lines, but gives no verdict unless ages, sheets, lives, births and gifts are the published ones; this is the one that is used |
+| `bell.py` | how far the three judges lie apart; rings (no verdict) beyond the limits written down before the scores |
+| `parts.py` | what each of the three disputed parts is worth, eight births with it against eight without |
+| `doubt/` | scripts of the three doubters and of the one who checked them: hand-written beings that pass a line by a cheaper way, leaks, slips of the scoring sheet; `doubt/extra.py` gives the side readings |
 | `alone.py`, `floors.json` | nobody holds the belly, and the best memoryless habit in the same terms |
 | `judge/slow5.py` | the eight rooms in seconds written a second time by somebody else from `SECONDS.md` alone, on the processor |
