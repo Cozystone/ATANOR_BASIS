@@ -8,7 +8,7 @@ def calm(hid, wipe):
     for t in range(I.L):
         w.sense(); st = J.fresh(M, n, opts=op) if wipe else st; look = w.look; hu, kn, al = w.hungry.clone(), w.know.clone(), w.alive.clone(); lg, _, _, st = J.beat(p, V(look), V(w.store), V(w.lamp), V(w.sound), V(felt), st, op); a = lg.reshape(N, 4).argmax(1); T = a < K; quiet = ~hu & al; toy = T & (w.o[i, a.clamp(max=K - 1)] == 2)
         for g, m in (('b', quiet & ~kn), ('a', quiet & kn)): c[g] += S(m); c[g + 't'] += S(T & m); c[g + 'y'] += S(toy & m)
-        fb = T & hu & ~bit & al; good |= fb & (a == w.best); bit |= fb; r, e, *_ = w.step(a); felt = J.felt_of(look, e, a, r, al.float())
+        fb = T & hu & ~bit & al; good |= fb & (a == w.best); bit |= fb; r, e, *_ = w.step(a); felt = J.felt_of(look, e, a, w.savour if op & J.TASTE else r, al.float())
     d = lambda x, y: x / y.clamp(min=1); return good.view(M, n).float().mean(1), d(c['bt'], c['b']), d(c['at'], c['a']), d(c['by'], c['bt']), d(c['ay'], c['a']), w.alive.view(M, n).float().mean(1)
 P = torch.ones(M, dtype=torch.bool, device=DEV)
 with torch.no_grad():
