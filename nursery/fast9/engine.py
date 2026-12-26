@@ -232,6 +232,19 @@ class Adam:      # flock.Adam on one row a birth
         th -= ok * lr * (s.m / (1 - b1 ** s.t.clamp(min=1))) / ((s.v / (1 - b2 ** s.t.clamp(min=1))).sqrt() + 1e-8)
 def gae(R, V, mk, gam, lam, DT): M, T, n = R.shape; adv = torch.empty_like(R); LEARN.gae(M * n, M, n, T, R, V, mk, gam if torch.is_tensor(gam) else torch.full((M,), float(gam), device=DEV), lam, adv, DT, block=128); return adv
 @torch.no_grad()
+def learn_many(th, opt, Zs, g, opts=None, gams=None, lam=.95, epochs=4, parts=4, clip=.2, lr=5e-4, cuts=None):
+    """several kinds of life in every push (12-26): each push holds a quarter of the lives of every kind, added up as one mean over all looks lived; surprises are weighed within their own kind.  With one kind it is learn()."""
+    M = Zs[0][1].shape[0]; opts = torch.zeros(M, dtype=torch.int32, device=DEV) if opts is None else opts; K_ = []
+    for (X, a, LP, V, R, mk, _, hand, DT, FE), gam in zip(Zs, gams):
+        T, n = a.shape[1:]; last = torch.zeros(M, T, n, XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]; last *= ((opts & AFTER) > 0).view(M, 1, 1, 1); EL, EW = gone(DT, opts); adv = gae(R, V, mk, gam, lam, DT); m = (mk & 1).float(); s2 = lambda x: x.sum((1, 2), keepdim=True); ret = adv + V; mu = s2(adv * m) / s2(m); adv = (adv - mu) / ((s2((adv - mu) ** 2 * m) / s2(m)).sqrt() + 1e-6); K_.append((X, a, LP, adv, ret, FE, mk, hand, last, EL, EW))
+    for _ in range(epochs):
+        qs = [torch.randperm(k[1].shape[2], generator=g, device=DEV).chunk(parts) for k in K_]
+        for j in range(parts):
+            c = sum((k[6].index_select(2, q[j]) & 1).sum((1, 2)).float() for k, q in zip(K_, qs)); d = 0
+            for k, q, cu in zip(K_, qs, cuts or [1] * len(K_)):
+                for h in q[j].chunk(cu): d = d + push(th, *[x.index_select(2, h) for x in k], opts, clip=clip, cnt=c)
+            opt.step(th, d, lr)
+@torch.no_grad()
 def learn(th, opt, Z, g, opts=None, own=None, gam=.95, lam=.95, epochs=4, parts=4, clip=.2, lr=5e-4, con=None, near=None, cuts=1):      # cuts: the push of a part is added up from so many pieces, one after another (less room on the card, same push)
     #      # near: births whose choosing is pushed by a shorter look ahead (lambda, one a birth); the worth keeps lam
     X, a, LP, V, R, mk, _, hand, DT, FE = Z; M, T, n = a.shape; last = torch.zeros(M, T, n, XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]

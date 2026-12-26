@@ -35,13 +35,21 @@ if __name__ == '__main__':
         tot = sum(share.values()); cnt = {k: int(B * v / tot) for k, v in share.items()}; cnt[ROOMS[0]] += B - sum(cnt.values())
         DAY = int(os.environ.get('DAY', 0)); DR = os.environ.get('DAYROOM', 'd'); DT = int(os.environ.get('DAYT', roomL.Wd.DAY)); long_ = DAY and u % int(os.environ.get('DAYEVERY', 3)) == 0; CYC = os.environ.get('CYCLE', ''); DR = CYC[u % len(CYC)] if CYC else DR; long_ = DAY and DR != '-' if CYC else long_; GD = float(os.environ.get('GAMD', os.environ.get('GAM_', .95))) if long_ and DR != 'd' else float(os.environ.get('GAM_', .95))      # CYCLE like -2-2-d: which updates are lived as long lives, and in which room
              # DAY=lives: every third time a whole long day is lived in room d instead (12-26)
-        with torch.no_grad(): _, Z = lives(E.named(th), [(DR, DAY)] if long_ else list(cnt.items()), OP, DICE * 100000 + u, act=True, floors=(0., .2), harm=min(1., u * B / 1e6 / CARE) if not frm else 1., rec=True, T=DT if long_ else L)
-        E.learn(th, opt, Z, g, opts=opts, gam=GD, lr=LR * (1 if u < COOL * UPS else .3), cuts=int(os.environ.get('CUTS', 1))); del Z
+        MIX = os.environ.get('MIX')      # MIX=-:2048:64:.95,2:256:256:.99  room:lives:looks:how far ahead ('-' all the rooms): every kind is lived anew and all of them share every push (12-26)
+        if MIX:
+            ks = [x.split(':') for x in MIX.split(',')]; Zs = []
+            for j, (r_, n_, T_, g_) in enumerate(ks):
+                n_ = int(n_); pl_ = [(k, int(n_ * v / tot)) for k, v in share.items()] if r_ == '-' else [(r_, n_)]; pl_[0] = (pl_[0][0], pl_[0][1] + n_ - sum(c for _, c in pl_))
+                with torch.no_grad(): Zs.append(lives(E.named(th), pl_, OP, DICE * 100000 + u * 10 + j, act=True, floors=(0., .2), harm=1., rec=True, T=int(T_))[1])
+            E.learn_many(th, opt, Zs, g, opts=opts, gams=[float(x[3]) for x in ks], lr=LR * (1 if u < COOL * UPS else .3), cuts=[max(1, int(x[1]) * int(x[2]) // 65536) for x in ks]); del Zs
+        else:
+          with torch.no_grad(): _, Z = lives(E.named(th), [(DR, DAY)] if long_ else list(cnt.items()), OP, DICE * 100000 + u, act=True, floors=(0., .2), harm=min(1., u * B / 1e6 / CARE) if not frm else 1., rec=True, T=DT if long_ else L)
+          E.learn(th, opt, Z, g, opts=opts, gam=GD, lr=LR * (1 if u < COOL * UPS else .3), cuts=int(os.environ.get('CUTS', 1))); del Z
         if u % EVERY == 0 or u == UPS:
             with torch.no_grad(): p = E.named(th); pl = [(k, 1024) for k in ROOMS]; a_, w_, f_r = lives(p, pl, OP, 880000 + u, True, floors=(.2,)), lives(p, pl, OP, 880000 + u, True, reset=True, floors=(.2,)), lives(p, pl, OP, 880000 + u, True)
             for m, s in enumerate(SEEDS): torch.save({k: v[m].clone().cpu() for k, v in p.items()}, f'out/snap/{TAG}_{ROOMS}_{s}_u{u}.pt'); say(time.strftime('%H:%M'), TAG, s, u, *(f"| {k} {a_[k][0][m]:.2f} wiped {w_[k][0][m]:.2f} alone {f_r[k][0][m]:.2f} alive {f_r[k][1][m]:.2f}" for k in ROOMS))
             lv = lives(p, pl, OP, 880000 + u, False, floors=(.2,)) if set('xy2') & set(ROOMS) else None; [say('   as lived in rearing', s, *(f'{k} {lv[k][0][m]:.2f}' for k in ROOMS)) for m, s in enumerate(SEEDS)] if lv else None
             if '9' in ROOMS: roomN.W9.say = 'silent'; q_ = lives(p, [('9', 1024)], OP, 880000 + u, True, floors=(.2,))['9'][0]; roomN.W9.say = None; say('   room 9 with the voice off', ' '.join('%.2f' % x for x in q_))
-            if DAY and (DR == 'd' or 'd' in CYC): c_, al_d = roomL.read(sys.modules['__main__'], p, OP, 256, 880000 + u); say('   the long day (room d): calls before', ' '.join('%.2f' % x for x in c_['before']), '| after 150 dull looks', ' '.join('%.2f' % x for x in c_['after']), '| alive', ' '.join('%.2f' % x for x in al_d))
+            if (DAY and (DR == 'd' or 'd' in CYC)) or ',d:' in (MIX or ''): c_, al_d = roomL.read(sys.modules['__main__'], p, OP, 256, 880000 + u); say('   the long day (room d): calls before', ' '.join('%.2f' % x for x in c_['before']), '| after 150 dull looks', ' '.join('%.2f' % x for x in c_['after']), '| alive', ' '.join('%.2f' % x for x in al_d))
             share = {k: 1 / (.1 + max(0., min(.4, float((a_[k][0] - w_[k][0]).mean())))) for k in ROOMS}; say(f'-- {u}/{UPS}, {u / (time.time() - t0) * 60:.1f} updates a minute, broken pushes thrown away', opt.bad.int().tolist())
     say(time.strftime('%H:%M'), 'END', TAG)
