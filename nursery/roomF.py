@@ -6,7 +6,7 @@ HELD shapes (3 and 5) are never lived in rearing: a being that finds those has f
 import torch, os, infant2 as I
 from torch.nn import functional as F
 from infant2 import DEV, D, K, W
-HELD = [3, 5]; LIVED = [0, 1, 2, 4, 6, 7]; NAMES = ['odd', 'patches', 'chain', 'key', 'two signs', 'before', 'patience', 'use']
+HELD = [3, 5]; LIVED = [int(c) for c in os.environ.get('FLIVE', '012467')]; NAMES = ['odd', 'patches', 'chain', 'key', 'two signs', 'before', 'patience', 'use']
 class Wf(I.Base):
     only = None
     def start(s):

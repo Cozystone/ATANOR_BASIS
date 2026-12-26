@@ -2,7 +2,7 @@
 python fast9/anyroom.py TAG ROOMS GIFTS UPS LIVES DICE SEED [SEED ..]      brains to out/snap/TAG_ROOMS_SEED_uN.pt, scores to trial/TAG.log
 FROM=pattern with SEED in it: go on from grown brains instead of newborn ones"""
 import sys, os, time, json; ARG = sys.argv[1:]; sys.path[:0] = ['fast9', '.']; sys.argv = sys.argv[:1] + ['-']
-import torch, engine as E, plain_5 as J, infant2 as I, roomsS, roomM, roomsQ, roomW, roomX, room8n, roomR, roomN, roomL, roomT, roomF
+import torch, engine as E, plain_5 as J, infant2 as I, roomsS, roomM, roomsQ, roomW, roomX, room8n, roomR, roomN, roomL, roomT, roomF, roomO
 from torch.nn import functional as f_
 DEV, L, A, K, D = I.DEV, J.L, I.A, I.K, I.D
 def lives(p, plan, op, seed, hid=False, act=False, reset=False, floors=(0.,), harm=1., rec=False, T=L, watch=None, state=None):
