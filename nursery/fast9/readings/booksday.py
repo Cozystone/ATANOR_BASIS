@@ -9,6 +9,7 @@ with torch.no_grad():
         w.floor=.2; w.drain=.05
         if hasattr(w,'know') and w.know.dim()==2: w.know[:]=1.
     def go(w,st,felt,store,T):
+        st=books.sleep(st)
         z=os.environ.get('NIGHT','').split(','); st=tuple(torch.zeros_like(x) if str(i) in z else x for i,x in enumerate(st)); out=[]; w.store,w.alive=store.clone(),torch.ones(N,dtype=torch.bool,device=DEV)
         for t in range(T):
             w.sense(); look,al=w.look,w.alive.float(); lg,_,_,st=J.beat(p,V(look),V(w.store),V(w.lamp),V(w.sound),V(felt),st,op); a=lg.reshape(N,A).argmax(1); rw,e,ok,pr,_=w.step(a); felt=J.felt_of(look,e,a,w.savour,al); out.append(V(ok&(al>0)).mean(1))
@@ -16,5 +17,5 @@ with torch.no_grad():
     st=J.fresh(M,n,opts=op); felt=torch.zeros(N,17,device=DEV); store=ws[0].store; end=[]
     for d in range(days): o,st,felt,store=go(ws[d],st,felt,store,BT); end.append(o[-32:].mean(0))
     new,turn=C['new']/days,C['turn']/days; bk=[go(twin(ws[d]),st,felt,store,16)[0] for d in range(days-1)]; nw=[go(twin(ws[days+j]),st,felt,store,16)[0] for j in range(len(kinds))]; m=lambda L:torch.stack([x[:8].mean(0) for x in L]).mean(0); nv=m([nw[kinds.index(kn[d])] for d in range(days-1)])
-    print(f'night clears [{os.environ.get("NIGHT","")}] books {books.G} | evening {f(torch.stack(end).mean(0))} | back {f(m(bk))} never {f(nv)} LEAD {f(m(bk)-nv)} | begun a day {f(new)} turned {f(turn)}',flush=True)
+    print(f'{"night" if books.NIGHT else "any time"} {"carry" if books.CARRY else "blank"} night clears [{os.environ.get("NIGHT","")}] books {books.G} | evening {f(torch.stack(end).mean(0))} | back {f(m(bk))} never {f(nv)} LEAD {f(m(bk)-nv)} | begun a day {f(new)} turned {f(turn)}',flush=True)
     print('   lead by kind',' '.join(f'{k} {float((m([bk[d] for d in range(days-1) if kn[d]==k])-m([nw[j]])).mean()):+.2f}' for j,k in enumerate(kinds) if k in kn[:days-1]),flush=True)

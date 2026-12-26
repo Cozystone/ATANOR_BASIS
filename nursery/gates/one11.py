@@ -16,12 +16,13 @@ def life(p, wipe=False, seed=sheet):
     st = J.fresh(M, n, opts=op); blank = J.fresh(M, n, opts=op); felt = torch.zeros(N, 17, device=DEV); V = lambda x: x.view(M, n, *x.shape[1:]).float(); store, alive = ws[0].store, ws[0].alive; back = {r: torch.zeros(STAY, M, device=DEV) for r in order}; end = torch.zeros(days, M, device=DEV); first = torch.zeros(days, M, device=DEV); live_ = []
     for r, t in plan:
         w = ws[r]; w.store, w.alive = store, alive
+        if hasattr(J, 'night') and t in (0, 1000): st = J.night(st)      # with notebooks (fast9/books.py): a night lies before every room, on the days and on the way back
         if wipe and (r, t) == (order[0], 1000): st = tuple(x if j == 0 else y for j, (x, y) in enumerate(zip(st, blank)))
         w.sense(); look, al = w.look, w.alive.float(); lg, _, _, st = J.beat(p, V(look), V(w.store), V(w.lamp), V(w.sound), V(felt), st, op); a = lg.reshape(N, A).argmax(1); rw, e, ok, pr, _ = w.step(a); felt = J.felt_of(look, e, a, w.savour if op & J.TASTE else rw, al); store, alive = w.store, w.alive
         z = V(ok & (al > 0)).mean(1)
         if t >= 1000: back[r][t - 1000] = z
         else:
-            if t >= BT - 64: end[r] += z / 64
+            if t >= BT - min(64, BT // 2): end[r] += z / min(64, BT // 2)
             if t < 24: first[r] += z / 24
         if t == BT - 1: live_.append(V(alive).mean(1))
     return kn, back, first, end, torch.stack(live_)
