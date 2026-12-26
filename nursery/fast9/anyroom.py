@@ -37,11 +37,12 @@ if __name__ == '__main__':
              # DAY=lives: every third time a whole long day is lived in room d instead (12-26)
         MIX = os.environ.get('MIX')      # MIX=-:2048:64:.95,2:256:256:.99  room:lives:looks:how far ahead ('-' all the rooms): every kind is lived anew and all of them share every push (12-26)
         if MIX:
-            ks = [x.split(':') for x in MIX.split(',')]; Zs = []
-            for j, (r_, n_, T_, g_) in enumerate(ks):
-                n_ = int(n_); pl_ = [(k, int(n_ * v / tot)) for k, v in share.items()] if r_ == '-' else [(r_, n_)]; pl_[0] = (pl_[0][0], pl_[0][1] + n_ - sum(c for _, c in pl_))
-                with torch.no_grad(): Zs.append(lives(E.named(th), pl_, OP, DICE * 100000 + u * 10 + j, act=True, floors=(0., .2), harm=1., rec=True, T=int(T_))[1])
-            E.learn_many(th, opt, Zs, g, opts=opts, gams=[float(x[3]) for x in ks], lr=LR * (1 if u < COOL * UPS else .3), cuts=[max(1, int(x[1]) * int(x[2]) // 65536) for x in ks]); del Zs
+            ks = [x.split(':') for x in MIX.split(',')]; by = {}; [by.setdefault(int(x[2]), []).append((x[0], int(x[1]), float(x[3]))) for x in ks]; Zs, gs = [], []
+            for j, (T_, kk) in enumerate(by.items()):      # kinds of equal length live side by side
+                pl_ = []
+                for r_, n_, g_ in kk: q_ = [(k, int(n_ * v / tot)) for k, v in share.items()] if r_ == '-' else [(r_, n_)]; pl_ += [(q_[0][0], q_[0][1] + n_ - sum(c for _, c in q_))] + q_[1:]
+                with torch.no_grad(): Zs.append(lives(E.named(th), pl_, OP, DICE * 100000 + u * 10 + j, act=True, floors=(0., .2), harm=1., rec=True, T=T_)[1]); gs.append([(n_, g_) for _, n_, g_ in kk])
+            E.learn_many(th, opt, Zs, g, opts=opts, gams=gs, lr=LR * (1 if u < COOL * UPS else .3), cuts=[max(1, sum(n_ for _, n_, _ in kk) * T_ // 32768) for T_, kk in by.items()]); del Zs
         else:
           with torch.no_grad(): _, Z = lives(E.named(th), [(DR, DAY)] if long_ else list(cnt.items()), OP, DICE * 100000 + u, act=True, floors=(0., .2), harm=min(1., u * B / 1e6 / CARE) if not frm else 1., rec=True, T=DT if long_ else L)
           E.learn(th, opt, Z, g, opts=opts, gam=GD, lr=LR * (1 if u < COOL * UPS else .3), cuts=int(os.environ.get('CUTS', 1))); del Z

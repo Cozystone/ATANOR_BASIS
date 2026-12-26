@@ -233,12 +233,19 @@ class Adam:      # flock.Adam on one row a birth
 def gae(R, V, mk, gam, lam, DT): M, T, n = R.shape; adv = torch.empty_like(R); LEARN.gae(M * n, M, n, T, R, V, mk, gam if torch.is_tensor(gam) else torch.full((M,), float(gam), device=DEV), lam, adv, DT, block=128); return adv
 @torch.no_grad()
 def learn_many(th, opt, Zs, g, opts=None, gams=None, lam=.95, epochs=4, parts=4, clip=.2, lr=5e-4, cuts=None):
-    """several kinds of life in every push (12-26): each push holds a quarter of the lives of every kind, added up as one mean over all looks lived; surprises are weighed within their own kind.  With one kind it is learn()."""
-    M = Zs[0][1].shape[0]; opts = torch.zeros(M, dtype=torch.int32, device=DEV) if opts is None else opts; K_ = []
+    """several kinds of life in every push (12-26): each push holds a quarter of the lives of every kind, added up as one mean over all looks lived; surprises are weighed within their own kind.  With one kind it is learn().
+    Zs: records; gams: for each record a number, or the kinds lived side by side in it [(lives, how far ahead), ..]: kinds of equal length are lived and pushed in one stroke, for the cost is counted in beats"""
+    M = Zs[0][1].shape[0]; opts = torch.zeros(M, dtype=torch.int32, device=DEV) if opts is None else opts; K_, C_ = [], []
     for (X, a, LP, V, R, mk, _, hand, DT, FE), gam in zip(Zs, gams):
-        T, n = a.shape[1:]; last = torch.zeros(M, T, n, XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]; last *= ((opts & AFTER) > 0).view(M, 1, 1, 1); EL, EW = gone(DT, opts); adv = gae(R, V, mk, gam, lam, DT); m = (mk & 1).float(); s2 = lambda x: x.sum((1, 2), keepdim=True); ret = adv + V; mu = s2(adv * m) / s2(m); adv = (adv - mu) / ((s2((adv - mu) ** 2 * m) / s2(m)).sqrt() + 1e-6); K_.append((X, a, LP, adv, ret, FE, mk, hand, last, EL, EW))
+        T, n = a.shape[1:]; ks = gam if isinstance(gam, list) else [(n, gam)]; assert sum(c for c, _ in ks) == n; last = torch.zeros(M, T, n, XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]; last *= ((opts & AFTER) > 0).view(M, 1, 1, 1); EL, EW = gone(DT, opts); s2 = lambda x: x.sum((1, 2), keepdim=True); AD, RT, s = [], [], 0
+        for c, gm in ks: Rk, Vk, mkk, DTk = (x[:, :, s:s + c].contiguous() for x in (R, V, mk, DT)); s += c; adv = gae(Rk, Vk, mkk, gm, lam, DTk); m = (mkk & 1).float(); RT.append(adv + Vk); mu = s2(adv * m) / s2(m); AD.append((adv - mu) / ((s2((adv - mu) ** 2 * m) / s2(m)).sqrt() + 1e-6))
+        K_.append((X, a, LP, torch.cat(AD, 2), torch.cat(RT, 2), FE, mk, hand, last, EL, EW)); C_.append([c for c, _ in ks])
     for _ in range(epochs):
-        qs = [torch.randperm(k[1].shape[2], generator=g, device=DEV).chunk(parts) for k in K_]
+        qs = []
+        for cs in C_:
+            s, ch = 0, []
+            for c in cs: ch.append([x + s for x in torch.randperm(c, generator=g, device=DEV).chunk(parts)]); s += c
+            qs.append([torch.cat(x) for x in zip(*ch)])
         for j in range(parts):
             c = sum((k[6].index_select(2, q[j]) & 1).sum((1, 2)).float() for k, q in zip(K_, qs)); d = 0
             for k, q, cu in zip(K_, qs, cuts or [1] * len(K_)):
