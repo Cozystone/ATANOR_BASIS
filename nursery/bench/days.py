@@ -1,0 +1,52 @@
+"""One uncut life by day and night (12-27).  Copies of one child, each living its own days: a day is DAY looks (seconds) of visits, half in fields new every time (@ and +), half in rooms of the kinds of its childhood.  Belly, memory and notebooks go on from place to place and from day to day; nothing is lived again from the start.
+Someone feeds it when the belly falls under .2 (a parent), so the life is never cut.  At night the notebooks are closed (books.sleep), and with WAY=food or guess the day just lived is gone through EP times and the child's own weights are changed by it; nothing of earlier days is kept for that.  A dream begins with an empty memory, so what the brain would have thought then is worked out anew.
+WAY=none: no change of weights.  FULL=1: the belly is full all day (what a thing does to the body is still tasted), so food can move no choice.
+python bench/days.py TAG DAYS DAY COPIES LR EP DICE FILE        exam every night on brains with nothing in memory: fields and workshop never seen, childhood kinds, z and x never lived"""
+import sys, os, time; ARG=sys.argv[1:]; sys.path[:0]=['fast9','.']; sys.argv=['x','-']
+import torch, anyroom as Y
+E,J,I,DEV,A=Y.E,Y.J,Y.I,Y.DEV,Y.A; TAG,DAYS,DAY,M,LR,EP,DICE,FILE=ARG[0],int(ARG[1]),int(ARG[2]),int(ARG[3]),float(ARG[4]),int(ARG[5]),int(ARG[6]),ARG[7]; WAY,FULL=os.environ.get('WAY','food'),os.environ.get('FULL')=='1'
+OP=1901858568; CHILD='yIL892ADGHKNPRJm'; plain=(J.fresh,J.beat); f=lambda x:' '.join('%.2f'%float(v) for v in x); torch.manual_seed(DICE)
+th=E.load([FILE]*M); opt=E.Adam(th); opts=torch.full((M,),OP,dtype=torch.int32,device=DEV); g=torch.Generator(device=DEV).manual_seed(DICE)
+def exam():
+    with torch.no_grad():
+        p=E.named(th); a=Y.lives(p,[('@',400),('+',400)],OP,515001,True,T=256); b=Y.lives(p,[(k,150) for k in CHILD]+[('z',400),('x',400)],OP,515002,True,floors=(.2,)); o=torch.stack([b[k][0] for k in CHILD])
+    return a['@'][1],a['+'][1],o.mean(0),b['z'][0],b['x'][0],o
+def day(d):      # every copy lives its day in a process of its own (bench/awake.py), then the days are laid side by side
+    import subprocess; W=f'tmp/days/{TAG}'; os.makedirs(W,exist_ok=True); p=E.named(th); ps=[]
+    for m in range(M):
+        torch.save({k:v[m].clone().cpu() for k,v in p.items()},f'{W}/brain{m}.pt'); O=f'{W}/day{m}.pt'
+        if os.path.exists(O): os.remove(O)
+        ps.append(subprocess.Popen([sys.executable,'bench/awake.py',f'{W}/brain{m}.pt',f'{W}/state{m}.pt',O,str(DAY),str(d),str(DICE+m*37),'1' if FULL else '0'],stdout=subprocess.DEVNULL))
+    assert all(q.wait()==0 for q in ps); out=[torch.load(f'{W}/day{m}.pt',weights_only=False) for m in range(M)]
+    for m,o in enumerate(out): torch.save(o['state'],f'{W}/state{m}.pt')
+    return {T:[torch.cat([o['rec'][T][j] for o in out],0).to(DEV) for j in range(4)] for T in out[0]['rec']},{k:[o['ate'][k] for o in out] for k in ('@','+')},[o['fed'] for o in out]
+@torch.no_grad()
+def again(X,a):      # what this brain, with nothing in memory, would think at every look of the day
+    p=E.named(th); m,T,n=a.shape; st=plain[0](m,n,opts=OP); L,W=[],[]
+    for t in range(T): x=X[:,t]; lg,v,_,st=plain[1](p,x[...,:24].reshape(m,n,3,8),x[...,32],x[...,33],x[...,24:32],x[...,34:],st,OP); L.append(lg.reshape(m,n,A).log_softmax(2).gather(2,a[:,t].long()[...,None])[...,0]); W.append(v.reshape(m,n))
+    return torch.stack(L,1),torch.stack(W,1)
+def night(rec):
+    Zs=[]
+    for T,(X,a,r,s) in rec.items(): lp,v=again(X,a); one=torch.ones_like(r); Zs.append((X.contiguous(),a.contiguous(),lp.contiguous(),v.contiguous(),r.contiguous(),torch.ones_like(a),None,torch.full_like(a,0|1<<2|2<<4|3<<6),one,s.contiguous()))
+    gam={64:.95,256:.90}; gs=[gam[T] for T in rec]; cuts=[max(1,z[1].shape[2]*z[1].shape[1]//4//16384) for z in Zs]
+    if WAY=='food': return E.learn_many(th,opt,Zs,g,opts=opts,gams=gs,lr=LR,epochs=EP,parts=4,cuts=cuts)
+    ks=[]
+    for (X,a,LP,VV,R,mk,_,hand,DT,FE),gm in zip(Zs,gs): EL,EW=E.gone(DT,opts); ks.append((X,a,LP,torch.zeros_like(R),E.gae(R,VV,mk,gm,.95,DT)+VV,FE,mk,hand,torch.zeros(*a.shape,E.XL,device=DEV),EL,EW))
+    for _ in range(EP):
+        qs=[torch.randperm(z[1].shape[2],generator=g,device=DEV).chunk(4) for z in ks]
+        for j in range(4):
+            c=sum((z[6].index_select(2,q[j])&1).sum((1,2)).float() for z,q in zip(ks,qs)); d=0
+            for z,q,cu in zip(ks,qs,cuts):
+                for h in q[j].chunk(cu): d=d+E.push(th,*[x.index_select(2,h) for x in z],opts,cnt=c)
+            opt.step(th,d,LR)
+def tell(d,ate=None,fed=None):
+    q=exam(); print(time.strftime('%H:%M'),TAG,'day',d,'| exam, new places: field alive',f(q[0]),'workshop alive',f(q[1]),'| childhood',f(q[2]),'worst',f((q[5]-base[5]).amin(0)) if base else '','| never lived z',f(q[3]),'x',f(q[4]),*([] if ate is None else ['| the day itself, belly in field',f(ate['@']),'workshop',f(ate['+']),'fed by the parent',f(fed)]),'| broken',opt.bad.int().tolist(),flush=True); return q
+if __name__=='__main__':
+    print(time.strftime('%Y-%m-%d %H:%M'),'START',ARG,'WAY',WAY,'FULL',FULL,flush=True); base=None; base=tell(0)
+    import shutil; shutil.rmtree(f'tmp/days/{TAG}',ignore_errors=True)
+    for d in range(1,DAYS+1):
+        t0=time.time(); rec,ate,fed=day(d)
+        t1=time.time()
+        if WAY!='none': night(rec)
+        torch.save(dict(brain=[{k:v[m].clone().cpu() for k,v in E.named(th).items()} for m in range(M)]),f'out/snap/days_{TAG}_d{d}.pt'); print('   a day took %.0f s, the night %.0f s'%(t1-t0,time.time()-t1),flush=True); tell(d,ate,fed)
+    print('END',TAG)
