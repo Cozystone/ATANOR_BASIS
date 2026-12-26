@@ -225,8 +225,11 @@ def push(th, X, a, lp0, adv, ret, R, mk, hand, last, EL, EW, opts, clip=.2, con=
     g['cell.weight_ih_l0'] = torch.cat([gi[:, H:], gi[:, :H]], 1); g['cell.weight_hh_l0'] = gh; g['cell.bias_ih_l0'] = torch.cat([s[:, H:H3], s[:, :H]], 1); g['cell.bias_hh_l0'] = s[:, H:4 * H]
     return torch.cat([g[k].reshape(M, -1) for k, _ in SPEC], 1)
 class Adam:      # flock.Adam on one row a birth
-    def __init__(s, th): s.m, s.v, s.t = torch.zeros_like(th), torch.zeros_like(th), torch.zeros(len(th), 1, device=DEV)
-    def step(s, th, g, lr, b1=.9, b2=.999): s.t += 1; g = g * (1. / (g.square().sum(1, keepdim=True).sqrt() + 1e-6)).clamp(max=1.); s.m.lerp_(g, 1 - b1); s.v.mul_(b2).addcmul_(g, g, value=1 - b2); th -= lr * (s.m / (1 - b1 ** s.t)) / ((s.v / (1 - b2 ** s.t)).sqrt() + 1e-8)
+    def __init__(s, th): s.m, s.v, s.t = torch.zeros_like(th), torch.zeros_like(th), torch.zeros(len(th), 1, device=DEV); s.bad = torch.zeros(len(th), device=DEV)      # bad: pushes thrown away because they were not numbers (12-26: a run of long lives broke on one)
+    def step(s, th, g, lr, b1=.9, b2=.999):
+        ok = g.square().sum(1, keepdim=True).isfinite(); s.bad += (~ok[:, 0]).float(); g = torch.where(ok, g, torch.zeros_like(g)); keep = (s.m.clone(), s.v.clone()) if not bool(ok.all()) else None; s.t += ok.float(); g = g * (1. / (g.square().sum(1, keepdim=True).sqrt() + 1e-6)).clamp(max=1.); s.m.lerp_(g, 1 - b1); s.v.mul_(b2).addcmul_(g, g, value=1 - b2)
+        if keep: s.m.copy_(torch.where(ok, s.m, keep[0])); s.v.copy_(torch.where(ok, s.v, keep[1]))
+        th -= ok * lr * (s.m / (1 - b1 ** s.t.clamp(min=1))) / ((s.v / (1 - b2 ** s.t.clamp(min=1))).sqrt() + 1e-8)
 def gae(R, V, mk, gam, lam, DT): M, T, n = R.shape; adv = torch.empty_like(R); LEARN.gae(M * n, M, n, T, R, V, mk, gam if torch.is_tensor(gam) else torch.full((M,), float(gam), device=DEV), lam, adv, DT, block=128); return adv
 @torch.no_grad()
 def learn(th, opt, Z, g, opts=None, own=None, gam=.95, lam=.95, epochs=4, parts=4, clip=.2, lr=5e-4, con=None, near=None, cuts=1):      # cuts: the push of a part is added up from so many pieces, one after another (less room on the card, same push)
