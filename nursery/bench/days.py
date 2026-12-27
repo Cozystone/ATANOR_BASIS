@@ -36,9 +36,17 @@ def again(X,a):      # what this brain, with nothing in memory, would think at e
     p=E.named(th); m,T,n=a.shape; st=plain[0](m,n,opts=OP); L,W=[],[]
     for t in range(T): x=X[:,t]; lg,v,_,st=plain[1](p,x[...,:24].reshape(m,n,3,8),x[...,32],x[...,33],x[...,24:32],x[...,34:],st,OP); L.append(lg.reshape(m,n,A).log_softmax(2).gather(2,a[:,t].long()[...,None])[...,0]); W.append(v.reshape(m,n))
     return torch.stack(L,1),torch.stack(W,1)
+def hungry(X,r,s):
+    """HUNGRY=1 (12-27): a full day is gone through at night as if it had been lived hungry.  What was met, done and tasted stays as it was; only the belly is another: it starts anywhere between .2 and full and runs by the child's own felt drain (read off its own belly from look to look, where it touched neither end)"""
+    was=X[...,32]; now=1-(1-(1-(1-was)**2+r)).clamp(min=0).sqrt(); d=was+s-now; ok=((now>.2005)&((now<.9995)|(s<=0))).float(); mean=(d*ok).sum(1,keepdim=True)/ok.sum(1,keepdim=True).clamp(min=1); d=torch.where(ok>0,d,mean.expand_as(d)); b=.2+.8*torch.rand(r.shape[0],r.shape[2],generator=g,device=DEV); X=X.clone(); R=torch.empty_like(r); W_=lambda b:1-(1-b)**2
+    for t in range(r.shape[1]): X[:,t,:,32]=b; n=(b+s[:,t]-d[:,t]).clamp(.2,1); R[:,t]=W_(n)-W_(b); b=n
+    return X,R
+HUNGRY=os.environ.get('HUNGRY')=='1'
 def night(rec):
     Zs=[]
-    for T,(X,a,r,s) in rec.items(): lp,v=again(X,a); one=torch.ones_like(r); Zs.append((X.contiguous(),a.contiguous(),lp.contiguous(),v.contiguous(),r.contiguous(),torch.ones_like(a),None,torch.full_like(a,0|1<<2|2<<4|3<<6),one,s.contiguous()))
+    for T,(X,a,r,s) in rec.items():
+        if HUNGRY: X,r=hungry(X,r,s)
+        lp,v=again(X,a); one=torch.ones_like(r); Zs.append((X.contiguous(),a.contiguous(),lp.contiguous(),v.contiguous(),r.contiguous(),torch.ones_like(a),None,torch.full_like(a,0|1<<2|2<<4|3<<6),one,s.contiguous()))
     gam={64:.95,256:.90}; gs=[gam[T] for T in rec]; cuts=[max(1,z[1].shape[2]*z[1].shape[1]//4//16384) for z in Zs]
     if HOLDS: weigh(Zs[list(rec).index(64)],.95)
     if WAY=='food': return E.learn_many(th,opt,Zs,g,opts=opts,gams=gs,lr=LR,epochs=EP,parts=4,cuts=cuts)
