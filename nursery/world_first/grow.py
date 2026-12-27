@@ -17,6 +17,8 @@ def main():
     torch.manual_seed(BIRTH); torch.backends.cuda.matmul.allow_tf32=True; torch.backends.cudnn.benchmark=True; MEM=os.environ.get('MEMORY')
     CHG=os.environ.get('CHANGE'); ME=os.environ.get('MINE')
     if ME: from change import mine_fair
+    GA=os.environ.get('GAUGE'); G_=[]
+    if GA: from change import gauge
     STK=os.environ.get('STROKES')
     if STK: from strokes import Strokes, lessons, wants; m=Strokes().to(DEV); XW=pickle.load(open(D+'out/want_5.pkl','rb'))[:300 if not QUICK else 50]
     PL=os.environ.get('PLACES')
@@ -55,6 +57,9 @@ def main():
         elif ME:
             with torch.autocast('cuda',torch.bfloat16): ml,me=mine_fair(m,y0,v,d,five.long(),tr)
             cl=cl+ml
+        if GA:
+            nw=torch.zeros(T-1,P+C,dtype=torch.bool,device=DEV); nw[:,:P]=(five[1:]!=five[:-1]).any(2); gl,gx=gauge(m,y,v,nw); cl=cl+gl; G_.append(gx)
+            if (u+1)%100==0: say('   of all that changed, foreseen with its size: %.3f'%torch.stack(G_).mean()); G_.clear()
         opt.zero_grad(set_to_none=True); (l.mean()+cl).backward(); n=nn.utils.clip_grad_norm_(m.parameters(),1.)
         if torch.isfinite(n): opt.step(); h=h2.detach().float(); mem=m.keep(tr) if MEM else None
         else: say('a broken push thrown away'); h=m.fresh(P+C,DEV)

@@ -22,6 +22,10 @@ def mine_fair(m,y,v,d,five,tr):
     for k in range(1,5): L.append((m.coming(m.about(y,pad(F5[...,k]),tr) if tr is not None else m.about(y,pad(F5[...,k])))[:-1,:B]*c).sum(2))
     F4=F5[...,1:]; ok=F4!=d[:-1,:B,None]; hit=F4==d[1:,:B,None]; go=(hit&ok).any(2)&live&same; a=(torch.stack(L,2)*m.sure.clamp(max=4.6).exp()).masked_fill(~ok,-1e4)[go]; t=hit[go].long().argmax(1)
     return F.cross_entropy(a,t),torch.stack([(a.argmax(1)==t).float().mean(),(1/ok[go].sum(1).float()).mean()])
+def gauge(m,y,v,new=None):
+    """How much will change, not only which way (12-28).  The lesson above asks for a direction and leaves still looks out, so the child could not foresee "nothing will happen", nor "a lot".  Here the same foreseen change, before its length is thrown away, is held against what came, still looks included.  No new part: a length that was there and never used.  new: looks where the world itself was changed, left out."""
+    p=m.alter(y[:-1][...,:m.H]).float(); x=m.turn((v[1:]-v[:-1]).detach().float()/8).float().detach(); s=x.square().sum(2); on=torch.ones_like(s,dtype=torch.bool) if new is None else ~new; s0=s[on].mean()+1e-6; e=((p-x).square().sum(2)/s0+1).sqrt()-1; b=(s/s0+1).sqrt()-1
+    return e[on].mean(),1-(p-x).square().sum(2)[on].mean().detach()/s[on].mean()
 class ChHanded(Change,Handed):
     def __init__(s): Handed.__init__(s); s.grow()
 class ChRecalling(Change,Recalling):
