@@ -243,3 +243,17 @@ Each read the other's report for the first time, with the task of refuting it an
 **Priced before building (`matter.py`):** does a movement do something against doing nothing, and can one life know which? Seed 41, 298 moments, 16 worlds never lived in rearing. Effect of the movement picked, against the mean of the five: by lot 1.07+-.06; a tally of this life, by likeness, **1.55+-.14**; one who had forked the world at four earlier moments **1.80+-.09**; the truth 2.36. So it can be known, and one life tells much of it.
 **Second design.** The child was taught only which way things change; the length of its foreseen change was thrown away and still looks were left out. `gauge` in `change.py` holds the same foreseen change, length and all, against what came, still looks included. No new part, no reward.
 **Line, fixed before the reading:** `k6` lives 1,500 more stretches with this lesson; then, on 768 fresh lives (seed 42), by "own effect, in size": ① effect of its choice at least 1.30 (k6 now: 1.11+-.08), and ② of two movements it names the stronger at least .60 (now .523+-.018; the likeness tally .678). If both are met the hand is given to it. If not, this counts as the second design spent, and plan B comes into force as written.
+
+### 07:04 (12-28) The second design missed. Plan A is spent; plan B comes into force. And where it was lost: in the eye
+
+`g6`, read once on 768 fresh lives (seed 42, 591 moments, 16 worlds), by "own effect, in size": ① effect of its choice **1.06+-.06**, line 1.30, **not met.** ② of two movements the stronger **.516+-.017**, line .60, **not met.** On the same lives: `k6` before the lesson 1.17+-.10 and .516; the likeness tally 1.70+-.13 and .708; four forks 1.88+-.12 and .791. The lesson was learnt as a lesson (.38 of the change foreseen), but what it foresees hardly depends on the movement: its five foresights part by a tenth of their length.
+**So both designs of plan A have failed and, by the rule written before the reading, plan B comes into force.** No third design of A.
+
+**Where it is lost (`where.py`, seed 41, already read, diagnosis only).** The same tally of how much moved under each movement:
+- counted in the picture: effect 1.55, pairs .678
+- counted in what the child's eye gives: **1.15+-.10** (k6) and 1.03+-.09 (g6), pairs .58 and .57
+- counted in its running thought: 1.37+-.12, pairs .64
+
+The size of what its movements do is there in the picture and mostly gone behind the eye. The eye learnt to tell scenes apart and turns a whole picture into one list of 512 numbers. This tests only the size of the change in the eye's own measure; a trained reading might still find it there.
+**This also speaks against the reason I had written for plan B.** I wrote "not the brain, the experience was too poor". The tally learns it from the same experience, so in this respect the experience was enough. Plan B is still started because the rule says so, but with a new eye, and with a twin that keeps the old eye in the same new world, so that body and eye can be told apart.
+**First price of plan B (`speed_b.py`):** a body in a physical world (MuJoCo: an arm of three joints it can see, five loose things, own eye 64x64): 3,320 looks a second on 8 processes beside two rearings. Fast enough for 64 lives at once.
