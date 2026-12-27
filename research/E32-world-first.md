@@ -27,3 +27,15 @@ On clips it did live: ② .037 ③ .564 ④ .641. So it is not a matter of carry
 **Change (second look, same birth, same lines):** it must also pick what came out of the forty moments of its own stretch, the one just gone by among them; and three lives in ten hear nothing of a whole scene while its sound is still to be foreseen.
 
 (17:32: two headings above first said 16:50 and 17:40, ahead of the clock; set to the true times, 16:40 and 17:28.)
+
+### 18:00 Second look: learnt now, but hardly carried over. No line met
+Birth 5001 again, 30 passes, own-scene choice added, three in ten deaf for a whole scene (`w2`).
+| | never lived | lived | blank | line |
+|---|---|---|---|---|
+| ① kinds | .444 | | .311 | .933 (three times blank) |
+| ② own sound out of 100, ears covered | .069 (first look .026) | **.294** (.037) | .009 | .10 |
+| ③ backwards noticed | .541 (.512) | **.702** (.564) | .508 | .65 |
+| ④ strange sound noticed | .567 (.535) | **.761** (.641) | .502 | none |
+
+What the first look could not do at all is now learnt for scenes it lived, and most of it stays with those scenes. 54 hours seen thirty times over is too few different scenes for a mind of 20.5 million weights: as I read it, a lack of variety, not of power to learn. Counted as missed. Step two is not opened by this.
+**Third look (`w3`), same birth, same lines, one change:** no scene comes twice in the same way. The eye stands nearer or farther and drifts, left and right may be swapped, light, loudness and pitch differ a little; one draw holds for a whole scene. Designer-given. 400 clips (taken from the lived ones) are watched during rearing to see whether it carries over; the 1,600 are left to the exam.
