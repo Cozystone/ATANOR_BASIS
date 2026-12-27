@@ -3,7 +3,7 @@ Given by the designer: that there is such a place, its size, that a movement cal
 import torch, torch.nn as nn, torch.nn.functional as F; from hands import Handed
 KEEP=256
 class Recalling(Handed):
-    def __init__(s,H=1024,o=512,d=512,heads=8):
+    def __init__(s,H=int(__import__("os").environ.get("SIZE",1024)),o=512,d=512,heads=8):
         super().__init__(H,o); s.d,s.heads=d,heads; s.act=nn.Embedding(19,64); s.kn=nn.LayerNorm(H); s.ky,s.ka=nn.Linear(H,d),nn.Linear(64,d,bias=False); s.qy,s.qa=nn.Linear(H,d),nn.Linear(64,d,bias=False); s.val=nn.Sequential(nn.LayerNorm(2*o),nn.Linear(2*o,d)); s.age=nn.Parameter(torch.linspace(-6,-2,heads)); s.out=nn.Sequential(nn.LayerNorm(d),nn.Linear(d+0,H),nn.GELU(),nn.Linear(H,2*H)); nn.init.zeros_(s.out[3].weight); nn.init.zeros_(s.out[3].bias)
         with torch.no_grad(): s.qa.weight.copy_(s.ka.weight); s.ky.weight*=.3; s.qy.weight.copy_(s.ky.weight)
     def start(s,n,dev): return dict(k=torch.zeros(KEEP,n,s.d,device=dev),v=torch.zeros(KEEP,n,s.d,device=dev),on=torch.zeros(KEEP,n,dtype=torch.bool,device=dev),y=torch.zeros(1,n,s.H,device=dev),x=torch.zeros(1,n,512,device=dev))

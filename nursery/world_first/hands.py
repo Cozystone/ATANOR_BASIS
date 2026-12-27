@@ -3,7 +3,7 @@ The hand moves by itself, as an infant's does before it has reasons: an act draw
 python hands.py NAME BIRTH FROM|blank STEPS"""
 import os, sys, pickle, time, threading, queue, numpy as np, torch, torch.nn as nn, torch.nn.functional as F; from brain import *
 class Handed(Mind):
-    def __init__(s,H=1024,o=512): super().__init__(H,o); s.did=nn.Embedding(19,2*o); s.will=nn.Sequential(nn.Embedding(19,64),nn.Linear(64,2*H)); nn.init.zeros_(s.did.weight); nn.init.zeros_(s.will[1].weight); nn.init.zeros_(s.will[1].bias)      # 18: no hand (the scenes)
+    def __init__(s,H=int(__import__("os").environ.get("SIZE",1024)),o=512): super().__init__(H,o); s.did=nn.Embedding(19,2*o); s.will=nn.Sequential(nn.Embedding(19,64),nn.Linear(64,2*H)); nn.init.zeros_(s.did.weight); nn.init.zeros_(s.will[1].weight); nn.init.zeros_(s.will[1].bias)      # 18: no hand (the scenes)
     def live(s,v,a,h,shut=None,deaf=None,did=None):
         if shut is not None: v=v*(~shut)[...,None]
         if deaf is not None: a=a*(~deaf)[...,None]

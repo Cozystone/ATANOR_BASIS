@@ -12,7 +12,7 @@ class Ear(nn.Module):
     def __init__(s,o): super().__init__(); s.net=nn.Sequential(nn.Conv1d(64,192,3,1,1),nn.GELU(),nn.Conv1d(192,192,4,2,1),nn.GELU(),nn.Flatten(),nn.Linear(192*5,o),nn.LayerNorm(o))
     def forward(s,x): return s.net(x.transpose(1,2))
 class Mind(nn.Module):
-    def __init__(s,H=1024,o=512):
+    def __init__(s,H=int(__import__("os").environ.get("SIZE",1024)),o=512):
         super().__init__(); s.H=H; s.eye,s.ear=Eye(o),Ear(o); s.low=nn.GRU(2*o,H); s.high=nn.GRU(H,H); s.norm=nn.LayerNorm(H); s.mid=nn.LayerNorm(H)
         s.fore=nn.ModuleList(nn.Sequential(nn.Linear(H,512),nn.GELU(),nn.Linear(512,Z)) for _ in range(2*len(AHEAD))); s.is_eye,s.is_ear=nn.Linear(o,Z),nn.Linear(o,Z); s.warm=nn.Parameter(torch.tensor([2.3]*2*len(AHEAD)))
     def fresh(s,n,dev): return torch.zeros(2,n,s.H,device=dev)
