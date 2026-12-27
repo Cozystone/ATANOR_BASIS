@@ -53,5 +53,6 @@ if __name__ == '__main__':
             if '9' in ROOMS: roomN.W9.say = 'silent'; q_ = lives(p, [('9', 1024)], OP, 880000 + u, True, floors=(.2,))['9'][0]; roomN.W9.say = None; say('   room 9 with the voice off', ' '.join('%.2f' % x for x in q_))
             if (DAY and (DR == 'd' or 'd' in CYC)) or ',d:' in (MIX or ''): c_, al_d = roomL.read(sys.modules['__main__'], p, OP, 256, 880000 + u); say('   the long day (room d): calls before', ' '.join('%.2f' % x for x in c_['before']), '| after 150 dull looks', ' '.join('%.2f' % x for x in c_['after']), '| alive', ' '.join('%.2f' % x for x in al_d))
             share = {k: 1 / (.1 + max(0., min(.4, float((a_[k][0] - w_[k][0]).mean())))) for k in ROOMS}; say(f'-- {u}/{UPS}, {u / (time.time() - t0) * 60:.1f} updates a minute, broken pushes thrown away', opt.bad.int().tolist())
-            if '&:' in (MIX or ''): r_ = roomE_on.TALLY[:, 0] / roomE_on.TALLY[:, 1].clamp(min=1); say('   uncut life, right in the first stay > in later stays (how often dealt)', ' '.join(f'{k} {r_[0, j]:.2f}>{r_[1, j]:.2f} x{roomE_on.weigh()[j]:.1f}' for j, k in enumerate(roomE_on.CHILD)))
+            if '&:' in (MIX or ''):
+                r_ = roomE_on.TALLY[:, 0] / roomE_on.TALLY[:, 1].clamp(min=1); W_ = roomE_on.weigh(); [say('   uncut life', s, 'right in the first stay > in later stays (how often dealt)', ' '.join(f'{k} {r_[0, m, j]:.2f}>{r_[1, m, j]:.2f} x{W_[m, j]:.1f}' for j, k in enumerate(roomE_on.CHILD))) for m, s in enumerate(SEEDS)]
     say(time.strftime('%H:%M'), 'END', TAG)
