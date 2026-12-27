@@ -5000,3 +5000,9 @@ before .36 (wiped .19). Day 5: rate .0002 .41 .44 | .0005 .45 .43 | **.001 .51 .
 Childhood at .001: .74 -> .75 .75, worst kind -.04. After living on through 16 rooms (practice sheet, 50 lives): .74 -> .73 .73. At .002 both suffer (.70, .65 after living on).
 Workshop alive .01 -> .00-.04: nothing learnt there. The field was lived in rearing too, so this is getting better at something known, not learning a new kind.
 Caution: the best of four rates, two copies each. Twin to come: the same brain, rates and dice with the old nights.
+
+### 16:24 The twin with the old nights learns almost as well: it is the brain, not the mended night
+Same brain, rates, dice and days as the search before it, nights as they used to be (every visit gone through from an empty mind). Field alive at day 5, 1500 lives, old night | mended night: .0002 .36 .38 | .41 .44; .0005 .39 .46 | .45 .43; **.001 .45 .47 | .51 .50**; .002 .39 .38 | .33 .34. Before .36. Mean of eight .41 | .43. Memory-wiped selves .15-.21 in both.
+Living on through 16 rooms afterwards: at .001 .71 .74 | .73 .73; nothing to choose between them.
+**Taken back:** that the mended night is what made the nights teach. The home brain with old nights had given no gain above its memory-wiped self (12-27 morning); the brain reared on uncut life gives one with either night. That is two changes apart only in time, not tested side by side on one sheet, but the cause left standing is the rearing. The mended night is at best worth about .04 at .001, two copies: not shown. It is kept because it is right in principle and costs nothing.
+Next in the free slot, not judged: four copies at .001, mended night, ten days, dice 9929: does the gain go on, and how far do four copies scatter?
