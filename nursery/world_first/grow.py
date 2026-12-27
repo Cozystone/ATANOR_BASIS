@@ -18,14 +18,14 @@ def main():
     CHG=os.environ.get('CHANGE'); ME=os.environ.get('MINE')
     if ME: from change import mine_fair
     GA=os.environ.get('GAUGE'); G_=[]; RE=os.environ.get('RETINA'); ARM=os.environ.get('ARM')
-    if RE: from retina import seen
+    if RE: from retina import seen, scene, where; seen={'1':seen,'2':scene,'3':where}[RE]
     if GA: from change import gauge
     STK=os.environ.get('STROKES')
     if STK: from strokes import Strokes, lessons, wants; m=Strokes().to(DEV); XW=pickle.load(open(D+'out/want_5.pkl','rb'))[:300 if not QUICK else 50]
     PL=os.environ.get('PLACES')
     if PL: import placed; m=placed.Placed().to(DEV)
     if STK: pass
-    elif os.environ.get('RETINA'): from retina import Retina; m=Retina().to(DEV)
+    elif os.environ.get('RETINA'): from retina import Retina,Where; m=(Where if os.environ['RETINA']=='3' else Retina)().to(DEV)
     elif os.environ.get('CERE'): from cere import Cere; m=Cere().to(DEV)
     elif os.environ.get('AGAIN'): from again import Again; m=Again().to(DEV)
     elif CHG: from change import ChHanded,ChRecalling; m=(ChRecalling if MEM else ChHanded)().to(DEV)
