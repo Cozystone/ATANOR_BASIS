@@ -29,9 +29,10 @@ def held_from(d,n):      # is the movement of look t+1 held through look t+n
     h=torch.ones_like(d[n:],dtype=torch.bool)
     for j in range(2,n+1): h&=d[j:len(d)-n+j]==d[1:len(d)-n+1]
     return h
-def lessons(m,y0,v,d,w,five,tr,n=768):
+def lessons(m,y0,v,d,w,five,tr,n=768,give=None):
     """what changes over a stroke, picked among the changes of its own stretch and of the other lives; and, at every fresh stroke, which of this body's movements it was"""
     T,B=y0.shape[:2]; P=five.shape[1]; zw=m.about(y0,w,tr); F5=torch.cat([five[1:],five[-1:]]); pad=lambda u:torch.cat([u,u.new_full((T,B-P),18)],1); Zs=[m.about(y0,pad(F5[...,k]),tr) for k in range(1,5)]; loss=0; info=[]
+    if give is not None: give+=[zw,Zs]
     for k,s in enumerate(ST):
         dv=(v[s:]-v[:-s]).detach(); go=(dv.norm(dim=2)>.5)&held_from(d,s); c=m.came(dv); own=m.own(zw[:-s],k); e=m.keen.clamp(max=4.6).exp(); a=torch.einsum('tbz,sbz->tbs',own,c)*e; L=torch.arange(T-s,device=v.device)[:,None].expand(T-s,B); a=a.masked_fill(~(dv.norm(dim=2)>.5).T[None],-1e4); i=go.flatten().nonzero()[:,0]; i=i[torch.randperm(len(i),device=v.device)[:n]]; q=own.flatten(0,1)[i]@c.flatten(0,1)[i].T*e; u=torch.arange(len(i),device=v.device); loss=loss+F.cross_entropy(a[go],L[go])+(F.cross_entropy(q,u)+F.cross_entropy(q.T,u))/2; info.append((a.argmax(2)==L)[:,:P][go[:,:P]].float().mean())
         F4=F5[:-s,:,1:]; prev=d[:-s,:P]; now=d[1:T-s+1,:P]; same=torch.ones(T-s,P,dtype=torch.bool,device=v.device)

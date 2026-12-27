@@ -19,6 +19,9 @@ def main():
     if ME: from change import mine_fair
     STK=os.environ.get('STROKES')
     if STK: from strokes import Strokes, lessons, wants; m=Strokes().to(DEV); XW=pickle.load(open(D+'out/want_5.pkl','rb'))[:300 if not QUICK else 50]
+    PL=os.environ.get('PLACES')
+    if PL: import placed; m=placed.Placed().to(DEV)
+    if STK: pass
     elif os.environ.get('CERE'): from cere import Cere; m=Cere().to(DEV)
     elif os.environ.get('AGAIN'): from again import Again; m=Again().to(DEV)
     elif CHG: from change import ChHanded,ChRecalling; m=(ChRecalling if MEM else ChHanded)().to(DEV)
@@ -29,7 +32,7 @@ def main():
     if FROM!='blank' and STK and any(k[:3]=='far' for k in g.missing_keys): [f.load_state_dict(m.alter.state_dict()) for f in m.far]
     mem=m.start(P+C,DEV) if MEM else None
     X,Y=pickle.load(open(D+'out/bodies.pkl','rb')); X,Y=X[:600 if not QUICK else 100],Y[:300 if not QUICK else 50]; WE,WA=np.load(D+'data/watch_eye.npy'),np.load(D+'data/watch_ear.npy'); S=Store(); r=np.random.default_rng(BIRTH); q=queue.Queue(3)
-    read=lambda: say('   my hand in worlds never lived, after 4 30 120 240 looks:',' '.join(f'{whose5(m,X,k):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k):.3f}' for k in (4,240)),*(['|| by the change it foresees:',' '.join(f'{whose5(m,X,k,change=True):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k,change=True):.3f}' for k in (4,240))] if CHG else []),*([f'|| a wanted moment 8 / 16 looks off, of five: {wants(m,XW,240,8):.3f} / {wants(m,XW,240,16):.3f}, after 4 looks {wants(m,XW,4,16):.3f}'] if STK else []))
+    read=lambda: say('   my hand in worlds never lived, after 4 30 120 240 looks:',' '.join(f'{whose5(m,X,k):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k):.3f}' for k in (4,240)),*(['|| by the change it foresees:',' '.join(f'{whose5(m,X,k,change=True):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k,change=True):.3f}' for k in (4,240))] if CHG else []),*([f'|| a wanted moment 8 / 16 looks off, of five: {wants(m,XW,240,8):.3f} / {wants(m,XW,240,16):.3f}, after 4 looks {wants(m,XW,4,16):.3f}'] if STK else []),*([f'|| place by place: whose doing after 4 30 240 looks',' '.join(f'{placed.whose(m,X,k):.3f}' for k in (4,30,240)),f'| wanted, four / sixteen looks off {placed.wants(m,XW,240,4,1):.3f} / {placed.wants(m,XW,240,16,2):.3f}'] if PL else []))
     def bring():
         many=bodies.ManyBodies(P,bodies.lived(),BIRTH)
         with ThreadPoolExecutor(2) as ex:
@@ -37,14 +40,18 @@ def main():
                 j=r.integers(0,len(S.where),C); f=ex.map(lambda x:S.clip(S.where[x]),j); e,a,d0,w0,five=many.stretch(T); o=list(f); d=np.full((T,P+C),18); w=np.full((T,P+C),18); d[:,:P],w[:,:P]=d0,w0
                 q.put([torch.from_numpy(x).pin_memory() for x in (e,a,d,w,np.stack([x[0] for x in o],1),np.stack([x[1] for x in o]).reshape(C,80,10,64).swapaxes(0,1).copy(),five)])
     threading.Thread(target=bring,daemon=True).start()
+    waited=[0.]
+    def take(): t_=time.time(); o_=q.get(); waited[0]+=time.time()-t_; return o_
     opt=torch.optim.AdamW([{'params':[p for n,p in m.named_parameters() if p.ndim>1 and n[:3] not in('did','act') and n[:4]!='will'],'weight_decay':.02},{'params':[p for n,p in m.named_parameters() if not(p.ndim>1 and n[:3] not in('did','act') and n[:4]!='will')],'weight_decay':0}],lr=1,betas=(.9,.98)); h=m.fresh(P+C,DEV); was=None; L=[]; say('START',sys.argv); read(); t0=time.time()
     for u in range(CH):
-        lr=3e-4*min(1,(u+1)/300)*(1 if u<.6*CH else .02+.98*(.5+.5*np.cos(np.pi*(u/CH-.6)/.4))); [x.update(lr=lr) for x in opt.param_groups]; e,a,d,w,se,sa,five=[y.to(DEV,non_blocking=True) for y in q.get()]
+        lr=3e-4*min(1,(u+1)/300)*(1 if u<.6*CH else .02+.98*(.5+.5*np.cos(np.pi*(u/CH-.6)/.4))); [x.update(lr=lr) for x in opt.param_groups]; e,a,d,w,se,sa,five=[y.to(DEV,non_blocking=True) for y in take()]
         se,sa=wander(se,sa,(0,)+draw(C)); e=torch.cat([e.float(),se],1); a=torch.cat([a.float(),sa],1); z=torch.rand(P+C,device=DEV); shut=(z<.05).expand(T,-1); deaf=((z>=.05)&(z<.25)).expand(T,-1); p=10
-        with torch.autocast('cuda',torch.bfloat16): v,b=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); tr=m.lay(mem,y,v*(~shut)[...,None],d) if MEM else None; y0=y; y=m.about(y,w,tr) if MEM else m.about(y,w)
+        with torch.autocast('cuda',torch.bfloat16): v,b,*pf=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,*([True] if PL else []),use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); tr=m.lay(mem,y,v*(~shut)[...,None],d) if MEM else None; y0=y; y=m.about(y,w,tr) if MEM else m.about(y,w)
         l,hit=guess(m,y.float(),v.float(),b.float()); cl,ch=m.lesson(y.float(),v.float()) if CHG and not STK else (l.new_zeros(()),l.new_zeros(())); me=l.new_zeros(2)
         if STK:
-            with torch.autocast('cuda',torch.bfloat16): cl,me=lessons(m,y0,v,d,w,five.long(),tr)
+            with torch.autocast('cuda',torch.bfloat16):
+                give=[]; cl,me=lessons(m,y0,v,d,w,five.long(),tr,give=give)
+                if PL: c2,m2=placed.lessons(m,y0,e,pf[0],d,five.long(),*give); cl=cl+c2; me=torch.cat([m2,me])
         elif ME:
             with torch.autocast('cuda',torch.bfloat16): ml,me=mine_fair(m,y0,v,d,five.long(),tr)
             cl=cl+ml
@@ -52,6 +59,6 @@ def main():
         if torch.isfinite(n): opt.step(); h=h2.detach().float(); mem=m.keep(tr) if MEM else None
         else: say('a broken push thrown away'); h=m.fresh(P+C,DEV)
         was=e[-1].detach(); L.append(torch.cat([l.detach(),hit,ch.detach()[None],me.detach()]))
-        if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(L).mean(0).tolist(); L=[]; say(f'{u+1}/{CH} {(u+1)/(time.time()-t0):.2f}/s | next of 768',' '.join(f'{x[6+2*i]:.2f}/{x[7+2*i]:.2f}' for i in range(3)),'| of 80 own',' '.join(f'{x[12+2*i]:.2f}/{x[13+2*i]:.2f}' for i in range(3)),f'| off {sum(x[:6])/6:.2f} | which change next, '+(f'which change, which movement (blind .30), strokes 1 4 8: {x[-6]:.2f} {x[-5]:.3f}, {x[-4]:.2f} {x[-3]:.3f}, {x[-2]:.2f} {x[-1]:.3f}' if STK else f'of 79: {x[-3]:.3f} | which movement of mine: {x[-2]:.3f} (blind {x[-1]:.3f})')+f' | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')
+        if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(L).mean(0).tolist(); L=[]; say(f'{u+1}/{CH} {(u+1)/(time.time()-t0):.2f}/s (waiting for the worlds {waited[0]/(time.time()-t0):.0%}) | next of 768',' '.join(f'{x[6+2*i]:.2f}/{x[7+2*i]:.2f}' for i in range(3)),'| of 80 own',' '.join(f'{x[12+2*i]:.2f}/{x[13+2*i]:.2f}' for i in range(3)),f'| off {sum(x[:6])/6:.2f} | which change next, '+(f'which change, which movement (blind .30), strokes 1 4 8: {x[-6]:.2f} {x[-5]:.3f}, {x[-4]:.2f} {x[-3]:.3f}, {x[-2]:.2f} {x[-1]:.3f}' +(f' | place by place, strokes 1 4 16: {x[-12]:.2f} {x[-11]:.3f}, {x[-10]:.2f} {x[-9]:.3f}, {x[-8]:.2f} {x[-7]:.3f}' if PL else '') if STK else f'of 79: {x[-3]:.3f} | which movement of mine: {x[-2]:.3f} (blind {x[-1]:.3f})')+f' | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')
         if (u+1)%(50 if QUICK else 500)==0 or u+1==CH: say('   trust in its pages',m.trust.tolist()) if hasattr(m,'trust') else None; read(); torch.save(m.state_dict(),f'{D}out/{NAME}.pt')
     say('real scenes never lived: own sound %.3f backwards %.3f strange %.3f'%exam(m,WE,WA)); say('END'); os._exit(0)
