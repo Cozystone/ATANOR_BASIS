@@ -29,6 +29,15 @@ class World:
         s.left-=1
         if s.left<=0: s.go()
         return f,e,r,lives,over
+def forked(names,seed,n,warm=40):
+    """n lives in worlds of these names, each moving by itself for warm looks; then from the very same moment two different acts, and what comes of each.  Kept only where the two pictures differ.  For the exam of the hand."""
+    from hands import Hand; g=np.random.default_rng(seed); out=[]; tries=0
+    while len(out)<n and tries<n*12:
+        tries+=1; w=World([names[tries%len(names)]],int(g.integers(1<<30))); w.left=10**9; h=Hand(1,int(g.integers(1<<30))); E,A,D=[],[],[]; a=0
+        for _ in range(warm): f,e,*_x=w.look(a); E.append(f); A.append(e); D.append(a); a=int(h.next()[0])
+        x,y=g.choice(18,2,replace=False); st=w.ale.cloneState(include_rng=True); tail=w.tail.copy(); fx=w.look(x)[0]; w.ale.restoreState(st); w.tail=tail; fy=w.look(y)[0]
+        if (np.abs(fx.astype(int)-fy).max(2)>40).sum()>=6: out.append((np.stack(E),np.stack(A),np.array(D),x,y,fx,fy,w.name))
+    return out
 def work(c,n,names,seed):
     w=[World(names,seed+i) for i in range(n)]
     while True:

@@ -4,11 +4,11 @@
 3 the world run backwards: does it foresee worse than forwards?  Share of clips (one half = nothing noticed).  Sight only, ears covered.
 4 a strange sound: the clip with another clip's sound: does it foresee sight and sound worse?"""
 import sys, csv, time, numpy as np, torch, torch.nn.functional as F; from brain import *
-NAME=sys.argv[1]; FROM=None; TR=int(sys.argv[2]) if len(sys.argv)>2 else 9000; D='D:/ATANOR-experiments/world-first/'; DEV='cuda'; torch.cuda.set_per_process_memory_fraction(.25); import live,cv2; S=live.Store(); _,last=live.kept(); names=[S.where[i] for i in np.random.default_rng(0).permutation([j for j,(k,_) in enumerate(S.where) if k=='old'])]; names=[open(D+'parts/old.txt').read().split('\n')[i] for _,i in names]+last; K=len(names); N=K-1600; XE,XA=np.load(D+'data/exam_eye.npy',mmap_mode='r'),np.load(D+'data/exam_ear.npy',mmap_mode='r')      # since 18:36 the scenes come from parts/; the 1600 exam clips are the very same bytes; import os; FROM=0 if os.environ.get('ON')=='lived' else N      # ON=lived: exams 2-4 on clips it did live, to tell not learnt from not carried over
+NAME=sys.argv[1]; FROM=None; TR=int(sys.argv[2]) if len(sys.argv)>2 else 9000; D='D:/ATANOR-experiments/world-first/'; DEV='cuda'; torch.cuda.set_per_process_memory_fraction(.25); import live,cv2; ST=live.Store(); _,last=live.kept(); names=[ST.where[i] for i in np.random.default_rng(0).permutation([j for j,(k,_) in enumerate(ST.where) if k=='old'])]; names=[open(D+'parts/old.txt').read().split('\n')[i] for _,i in names]+last; K=len(names); N=K-1600; XE,XA=np.load(D+'data/exam_eye.npy',mmap_mode='r'),np.load(D+'data/exam_ear.npy',mmap_mode='r')      # since 18:36 the scenes come from parts/; the 1600 exam clips are the very same bytes; import os; FROM=0 if os.environ.get('ON')=='lived' else N      # ON=lived: exams 2-4 on clips it did live, to tell not learnt from not carried over
 kind={f'{a}_{int(b)}':c for a,b,c,_ in csv.reader(open('D:/atanor_data/vggsound/vggsound.csv',encoding='utf-8'))}; ks=sorted(set(kind.values())); at=lambda n: (lambda a,b: f'{a}_{int(b)}')(*n[:-4].rsplit('_',1)); lab=torch.tensor([ks.index(kind[at(n)]) if at(n) in kind else -1 for n in names]); print('kinds',len(ks),'clips without a name',int((lab<0).sum()))
 def clip(j):
     if j>=N: return XE[j-N],XA[j-N]
-    e,a=S.clip(S.name[names[j]]); return np.stack([cv2.resize(x,(64,64),interpolation=cv2.INTER_AREA) for x in e]),a
+    e,a=ST.clip(ST.name[names[j]]); return np.stack([cv2.resize(x,(64,64),interpolation=cv2.INTER_AREA) for x in e]),a
 from concurrent.futures import ThreadPoolExecutor; ex=ThreadPoolExecutor(8)
 def load(i): o=list(ex.map(clip,[int(j) for j in i])); return torch.from_numpy(np.stack([x[0] for x in o])).to(DEV).transpose(0,1),torch.from_numpy(np.stack([x[1] for x in o])).to(DEV).view(len(i),80,10,64).transpose(0,1)
 @torch.no_grad()
@@ -24,7 +24,7 @@ def reader(X,Y,Xt,Yt):
             for q in torch.randperm(cut,device=DEV).split(256): l=F.cross_entropy(W(X[q]),Y[q]); o.zero_grad(); l.backward(); o.step()
         with torch.no_grad(): out.append((float((W(X[cut:]).argmax(1)==Y[cut:]).float().mean()),float((W(Xt).argmax(1)==Yt).float().mean()),float((W(Xt).topk(5,1)[1]==Yt[:,None]).any(1).float().mean())))
     return max(out)[1:]      # chosen on clips it lived, read on clips it did not
-tr=[i for i in range(TR) if lab[i]>=0]; te=[i for i in range(N,K) if lab[i]>=0]; m=Mind().to(DEV).eval(); B=100; res={}
+tr=[i for i in range(min(TR,N)) if lab[i]>=0]; te=[i for i in range(N,K) if lab[i]>=0]; m=Mind().to(DEV).eval(); B=100; res={}
 for who in (NAME,NAME+'_blank'):
     m.load_state_dict(torch.load(f'{D}out/{who}.pt',weights_only=True)); X=[]; R=[]
     for i in np.array_split(np.array(tr+te),(len(tr)+len(te))//B): e,a=load(i); y,_,_=run(m,e,a); X.append(torch.cat([y[8:].mean(0),y[8:].std(0)],1).cpu()); R.append(torch.cat([F.avg_pool2d(e.float().mean(0).permute(0,3,1,2),8).flatten(1),e.float().std(0).mean((1,2)),a.float().mean((0,2)),a.float().std((0,2))],1).cpu())
