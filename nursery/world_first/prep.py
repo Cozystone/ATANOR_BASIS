@@ -18,7 +18,7 @@ def one(x):
             while at<T and at<=t*FPS: fr[at]=z; at+=1
             if at>=T: break
         if at<T*.8: return None
-        fr[at:]=last; c.close(); c=av.open(x); a=c.streams.audio[0]; r=av.AudioResampler(format='flt',layout='mono',rate=SR); s=[]
+        fr[at:]=last; c.close(); hasattr(x,'seek') and x.seek(0); c=av.open(x); a=c.streams.audio[0]; r=av.AudioResampler(format='flt',layout='mono',rate=SR); s=[]
         for f in c.decode(a): s+=[y.to_ndarray()[0] for y in r.resample(f)]
         s=np.concatenate(s)[:SR*SEC]; 
         if len(s)<SR*SEC*.8: return None

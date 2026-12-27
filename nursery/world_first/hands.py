@@ -1,7 +1,7 @@
 """Step two: the same mind gets a hand.  Two lives in three go through answering worlds (worlds.py), one in three lives on in real scenes, so that what was seen is not lost.  Nothing is emptied between worlds.  It learns only by foreseeing, now also from what its hand is about to do.
 The hand moves by itself, as an infant's does before it has reasons: an act drawn anew now and then (held 1 to 16 looks, long holds rarer), some lives restless, some still.  Given by the designer, paid by nothing, to go when it has reasons of its own (step three).
 python hands.py NAME BIRTH FROM|blank STEPS"""
-import os, sys, time, threading, queue, numpy as np, torch, torch.nn as nn, torch.nn.functional as F; from brain import *
+import os, sys, pickle, time, threading, queue, numpy as np, torch, torch.nn as nn, torch.nn.functional as F; from brain import *
 class Handed(Mind):
     def __init__(s,H=1024,o=512): super().__init__(H,o); s.did=nn.Embedding(19,2*o); s.will=nn.Sequential(nn.Embedding(19,64),nn.Linear(64,2*H)); nn.init.zeros_(s.did.weight); nn.init.zeros_(s.will[1].weight); nn.init.zeros_(s.will[1].bias)      # 18: no hand (the scenes)
     def live(s,v,a,h,shut=None,deaf=None,did=None):
@@ -26,7 +26,9 @@ if __name__=='__main__':
     import worlds; from live import *; NAME,BIRTH,FROM,CH=sys.argv[1],int(sys.argv[2]),sys.argv[3],int(sys.argv[4]); T=40; P,C=64,32; say=lambda *x:print(time.strftime('%H:%M:%S'),*x,flush=True)
     torch.manual_seed(BIRTH); torch.backends.cuda.matmul.allow_tf32=True; torch.backends.cudnn.benchmark=True; m=Handed().to(DEV)
     if FROM!='blank': say(m.load_state_dict(torch.load(f'{D}out/{FROM}.pt',weights_only=True),strict=False).missing_keys)
-    XK,XL=worlds.forked(worlds.KEPT,77,400 if CH>1000 else 50),worlds.forked(worlds.lived(),78,400 if CH>1000 else 50); say('forked moments: worlds never lived',len(XK),'lived',len(XL)); WE,WA=np.load(D+'data/watch_eye.npy'),np.load(D+'data/watch_ear.npy'); S=Store(); r=np.random.default_rng(BIRTH); q=queue.Queue(4); q2=queue.Queue(8)
+    FK=D+f'out/forked_{"full" if CH>1000 else "small"}.pkl'
+    if not os.path.exists(FK): x=(worlds.forked(worlds.KEPT,77,400 if CH>1000 else 50),worlds.forked(worlds.lived(),78,400 if CH>1000 else 50)); pickle.dump(x,open(FK+'.part','wb')); os.replace(FK+'.part',FK)
+    XK,XL=pickle.load(open(FK,'rb')); say('forked moments: worlds never lived',len(XK),'lived',len(XL)); WE,WA=np.load(D+'data/watch_eye.npy'),np.load(D+'data/watch_ear.npy'); S=Store(); r=np.random.default_rng(BIRTH); q=queue.Queue(4); q2=queue.Queue(8)
     def scenes():
         n=0
         with ThreadPoolExecutor(4) as ex:
@@ -35,10 +37,9 @@ if __name__=='__main__':
                 n+=1; j=r.integers(0,len(S.where),C); o=list(ex.map(lambda x:S.clip(S.where[x]),j)); e,a=np.stack([x[0] for x in o],1),np.stack([x[1] for x in o]).reshape(C,80,10,64).swapaxes(0,1).copy()
                 for c in (0,1): q2.put((c,e[c*T:c*T+T],a[c*T:c*T+T]))
     def played():
-        many=worlds.Many(P,worlds.lived(),BIRTH); hand=Hand(P,BIRTH); did=np.zeros(P,int)
+        many=worlds.Many(P,worlds.lived(),BIRTH)
         while True:
-            e=np.empty((T,P,64,64,3),np.uint8); a=np.empty((T,P,10,64),np.uint8); d=np.full((T,P+C),18); w=np.full((T,P+C),18)
-            for t in range(T): e[t],a[t],_,_=many.step(did); d[t,:P]=did; did=hand.next(); w[t,:P]=did      # what came of the last act; then what the hand does next
+            e,a,d0,w0=many.stretch(T); d=np.full((T,P+C),18); w=np.full((T,P+C),18); d[:,:P],w[:,:P]=d0,w0      # what came of the last act; then what the hand does next
             c,se,sa=q2.get(); q.put([c]+[torch.from_numpy(x).pin_memory() for x in (e,a,d,w,se,sa)])
     for f in (scenes,played): threading.Thread(target=f,daemon=True).start()
     new=[p for n,p in m.named_parameters() if n[:3]=='did' or n[:4]=='will']; ids={id(p) for p in new}; old=[p for p in m.parameters() if id(p) not in ids]

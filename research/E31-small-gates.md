@@ -5006,3 +5006,17 @@ Same brain, rates, dice and days as the search before it, nights as they used to
 Living on through 16 rooms afterwards: at .001 .71 .74 | .73 .73; nothing to choose between them.
 **Taken back:** that the mended night is what made the nights teach. The home brain with old nights had given no gain above its memory-wiped self (12-27 morning); the brain reared on uncut life gives one with either night. That is two changes apart only in time, not tested side by side on one sheet, but the cause left standing is the rearing. The mended night is at best worth about .04 at .001, two copies: not shown. It is kept because it is right in principle and costs nothing.
 Next in the free slot, not judged: four copies at .001, mended night, ten days, dice 9929: does the gain go on, and how far do four copies scatter?
+
+### 19:08 (12-27) Fix 1, second and last judged attempt: PASSED, four births of four
+Sheet 719000, opened once at 19:02 after both rearings had ended; lines as written before.
+| | ① mean of 8th/16th/32nd room, mind never emptied (>= .65) | ② born anew, mean over visits, start -> now (not > .03 lower) | ③ cut twin, same ① (>= .15 below) | before |
+|---|---|---|---|---|
+| 4283 | **.69** | .71 -> .74 | .49 | .47 |
+| 4284 | **.69** | .67 -> .69 | .45 | .46 |
+| 4285 | **.68** | .75 -> .76 | .44 | .42 |
+| 4286 | **.75** | .74 -> .76 | .45 | .42 |
+
+What was missed by .03 to .05 at the first attempt (718000: .62 .60 .60 .72) is met: the thirty-second room of one unbroken life goes nearly as well as the first. What changed since: rooms are dealt more often where living on costs right acts, read for each birth by itself (designer-given), and 200 more updates.
+Still weak in it: room I (whom to believe) for 4283 and 4285 after another room (.50, .52 on the right act; 4284 .89, 4286 .83).
+What it does not say: these are rooms lived in rearing. It says that a mind need not be emptied to go on, not that it reads new kinds better (17:00: never-lived kinds .63 before and after). As announced at the change of the main line, no further work on hand-made rooms follows; the finding goes along to the new child, whose mind is never emptied from birth.
+The ten-day run (nights) was stopped at 16:37 for room on the card and gives no reading.

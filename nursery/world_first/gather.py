@@ -34,16 +34,18 @@ if __name__=='__main__':
     ahead=None
     with mp.Pool(W) as pool:
         for part in sys.argv[2:]:
-            if os.path.exists(OUT+('old' if part=='old' else 'p'+part)+'.eye'): continue
+            if os.path.exists(OUT+('old' if part=='old' else 'q'+part)+'.eye'): continue
             t=time.time()
             if part=='old':
                 fs=sorted(glob.glob('D:/atanor_data/vggsound/*.mp4')+glob.glob('D:/atanor_data/vggsound_direct/**/*.mp4',recursive=True)); seen={}; [seen.setdefault(os.path.basename(f),f) for f in fs]; say('old',shrink(((f,None) for f in sorted(seen.values())),'old',pool,room),'%.0f s'%(time.time()-t)); continue
             n=f'vggsound_{part}.tar.gz'; f=TMP+n; want=tree[n]; ahead and ahead.join(); fetch(n,want)
-            later=[p for p in sys.argv[sys.argv.index(part)+1:] if not os.path.exists(OUT+'p'+p+'.eye')]; ahead=None
+            later=[p for p in sys.argv[sys.argv.index(part)+1:] if not os.path.exists(OUT+'q'+p+'.eye')]; ahead=None
             if later and shutil.disk_usage('D:/').free>45e9: k=f'vggsound_{later[0]}.tar.gz'; ahead=threading.Thread(target=fetch,args=(k,tree[k]),daemon=True); ahead.start()      # the next one comes while this one is shrunk, when there is room
             t1=time.time(); h=hashlib.sha256()
             with open(f,'rb') as g:
                 for b in iter(lambda:g.read(1<<24),b''): h.update(b)
             if h.hexdigest()!=want['lfs']['oid']: say(n,'is not the file the site describes; dropped'); os.remove(f); continue
-            o=shrink(pictures(f),'p'+part,pool,room); os.remove(f); say(n,'fetched in %.0f s, shrunk in %.0f s, clips kept, lost, GB of eye:'%(t1-t,time.time()-t1),o)
+            o=shrink(pictures(f),'q'+part,pool,room)
+            if o[1]>.1*(o[0]+o[1]): say(n,'too many lost, stopped; the fetched file stays',o); break
+            os.remove(f); say(n,'fetched in %.0f s, shrunk in %.0f s, clips kept, lost, GB of eye:'%(t1-t,time.time()-t1),o)
     say('END')

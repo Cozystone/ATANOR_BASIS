@@ -59,3 +59,6 @@ Founder, about 18:53: watching should give only an early feel, and then the chil
 ④ told, no line: the same in lived worlds, and the three readings on 400 unseen scenes.
 One birth is a first look; said to hold only after four.
 Designer-given: the hand's own restlessness, 18 acts, the choice of worlds, how an act enters the foresight. No score is shown, nothing is paid.
+
+### 19:08 The hand moves; a mistake of mine in the fetching
+`h1` and its twin `h0` began at 19:05. The first new file (`vggsound_02`) gave only 7 clips of 10,000: a clip read out of the archive was opened twice without being wound back. Mended, tried on 120 clips of the real archive (none lost), the file is fetched again; from now on a fetched file is not dropped when more than a tenth of it is lost.

@@ -39,15 +39,25 @@ def forked(names,seed,n,warm=120):
         if (np.abs(fx.astype(int)-fy).max(2)>40).sum()>=6: out.append((np.stack(E),np.stack(A),np.array(D),x,y,fx,fy,w.name))
     return out
 def work(c,n,names,seed):
-    w=[World(names,seed+i) for i in range(n)]
+    w=[World(names,seed+i) for i in range(n)]; hand=None
     while True:
         a=c.recv()
         if a is None: return
+        if isinstance(a,int):      # play a whole stretch by yourselves, each with its own restless hand (while the mind does not steer yet)
+            if hand is None: from hands import Hand; hand=Hand(n,seed); did=np.zeros(n,int)
+            E,A,D,N=np.empty((a,n,64,64,3),np.uint8),np.empty((a,n,10,64),np.uint8),np.empty((a,n),int),np.empty((a,n),int)
+            for t in range(a):
+                for i,x in enumerate(w): E[t,i],A[t,i]=x.look(int(did[i]))[:2]
+                D[t]=did; did=hand.next(); N[t]=did
+            c.send((E,A,D,N)); continue
         o=[x.look(int(y)) for x,y in zip(w,a)]; c.send((np.stack([x[0] for x in o]),np.stack([x[1] for x in o]),np.array([x[2:] for x in o],np.float32),[x.name for x in w]))
 class Many:
     def __init__(s,n,names,seed,procs=16):
         s.cut=[len(x) for x in np.array_split(np.arange(n),procs)]; s.c=[]; at=0
         for k in s.cut: a,b=mp.Pipe(); p=mp.Process(target=work,args=(b,k,names,seed*1000+at),daemon=True); p.start(); s.c.append(a); at+=k
+    def stretch(s,T):
+        for c in s.c: c.send(T)
+        o=[c.recv() for c in s.c]; return [np.concatenate([x[i] for x in o],1) for i in range(4)]
     def step(s,a):
         at=0
         for c,k in zip(s.c,s.cut): c.send(a[at:at+k]); at+=k
