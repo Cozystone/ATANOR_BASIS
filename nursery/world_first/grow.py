@@ -16,7 +16,7 @@ def main():
     NAME,BIRTH,FROM,CH=sys.argv[1],int(sys.argv[2]),sys.argv[3],int(sys.argv[4]); T=80; P,C=64,16; say=lambda *x:print(time.strftime('%H:%M:%S'),*x,flush=True); QUICK=CH<500
     torch.manual_seed(BIRTH); torch.backends.cuda.matmul.allow_tf32=True; torch.backends.cudnn.benchmark=True; MEM=os.environ.get('MEMORY')
     CHG=os.environ.get('CHANGE'); ME=os.environ.get('MINE')
-    if ME: from change import mine
+    if ME: from change import mine_fair
     if os.environ.get('CERE'): from cere import Cere; m=Cere().to(DEV)
     elif os.environ.get('AGAIN'): from again import Again; m=Again().to(DEV)
     elif CHG: from change import ChHanded,ChRecalling; m=(ChRecalling if MEM else ChHanded)().to(DEV)
@@ -30,17 +30,17 @@ def main():
         many=bodies.ManyBodies(P,bodies.lived(),BIRTH)
         with ThreadPoolExecutor(2) as ex:
             while True:
-                j=r.integers(0,len(S.where),C); f=ex.map(lambda x:S.clip(S.where[x]),j); e,a,d0,w0=many.stretch(T); o=list(f); d=np.full((T,P+C),18); w=np.full((T,P+C),18); d[:,:P],w[:,:P]=d0,w0
-                q.put([torch.from_numpy(x).pin_memory() for x in (e,a,d,w,np.stack([x[0] for x in o],1),np.stack([x[1] for x in o]).reshape(C,80,10,64).swapaxes(0,1).copy())])
+                j=r.integers(0,len(S.where),C); f=ex.map(lambda x:S.clip(S.where[x]),j); e,a,d0,w0,five=many.stretch(T); o=list(f); d=np.full((T,P+C),18); w=np.full((T,P+C),18); d[:,:P],w[:,:P]=d0,w0
+                q.put([torch.from_numpy(x).pin_memory() for x in (e,a,d,w,np.stack([x[0] for x in o],1),np.stack([x[1] for x in o]).reshape(C,80,10,64).swapaxes(0,1).copy(),five)])
     threading.Thread(target=bring,daemon=True).start()
     opt=torch.optim.AdamW([{'params':[p for n,p in m.named_parameters() if p.ndim>1 and n[:3] not in('did','act') and n[:4]!='will'],'weight_decay':.02},{'params':[p for n,p in m.named_parameters() if not(p.ndim>1 and n[:3] not in('did','act') and n[:4]!='will')],'weight_decay':0}],lr=1,betas=(.9,.98)); h=m.fresh(P+C,DEV); was=None; L=[]; say('START',sys.argv); read(); t0=time.time()
     for u in range(CH):
-        lr=3e-4*min(1,(u+1)/300)*(1 if u<.6*CH else .02+.98*(.5+.5*np.cos(np.pi*(u/CH-.6)/.4))); [x.update(lr=lr) for x in opt.param_groups]; e,a,d,w,se,sa=[y.to(DEV,non_blocking=True) for y in q.get()]
+        lr=3e-4*min(1,(u+1)/300)*(1 if u<.6*CH else .02+.98*(.5+.5*np.cos(np.pi*(u/CH-.6)/.4))); [x.update(lr=lr) for x in opt.param_groups]; e,a,d,w,se,sa,five=[y.to(DEV,non_blocking=True) for y in q.get()]
         se,sa=wander(se,sa,(0,)+draw(C)); e=torch.cat([e.float(),se],1); a=torch.cat([a.float(),sa],1); z=torch.rand(P+C,device=DEV); shut=(z<.05).expand(T,-1); deaf=((z>=.05)&(z<.25)).expand(T,-1); p=10
         with torch.autocast('cuda',torch.bfloat16): v,b=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); tr=m.lay(mem,y,v*(~shut)[...,None],d) if MEM else None; y0=y; y=m.about(y,w,tr) if MEM else m.about(y,w)
         l,hit=guess(m,y.float(),v.float(),b.float()); cl,ch=m.lesson(y.float(),v.float()) if CHG else (l.new_zeros(()),l.new_zeros(())); me=l.new_zeros(2)
         if ME:
-            with torch.autocast('cuda',torch.bfloat16): ml,me=mine(m,y0,v,d,w,tr)
+            with torch.autocast('cuda',torch.bfloat16): ml,me=mine_fair(m,y0,v,d,five.long(),tr)
             cl=cl+ml
         opt.zero_grad(set_to_none=True); (l.mean()+cl).backward(); n=nn.utils.clip_grad_norm_(m.parameters(),1.)
         if torch.isfinite(n): opt.step(); h=h2.detach().float(); mem=m.keep(tr) if MEM else None

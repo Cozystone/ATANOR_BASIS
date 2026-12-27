@@ -17,10 +17,10 @@ def workb(c,n,names,seed):
     while True:
         T=c.recv()
         if T is None: return
-        E,A,D,N=np.empty((T,n,64,64,3),np.uint8),np.empty((T,n,10,64),np.uint8),np.empty((T,n),int),np.empty((T,n),int)
+        M,E,A,D,N=np.empty((T,n,5),int),np.empty((T,n,64,64,3),np.uint8),np.empty((T,n,10,64),np.uint8),np.empty((T,n),int),np.empty((T,n),int)
         for t in range(T):
-            for i,x in enumerate(w): E[t,i],A[t,i],D[t,i]=x.move(x.now); x.next(); N[t,i]=x.name5[x.now]      # after a change of world the new body's own next movement
-        c.send((E,A,D,N))
+            for i,x in enumerate(w): M[t,i]=x.name5; E[t,i],A[t,i],D[t,i]=x.move(x.now); x.next(); N[t,i]=x.name5[x.now]      # after a change of world the new body's own next movement
+        c.send((E,A,D,N,M))
 class ManyBodies(Many):
     def __init__(s,n,names,seed,procs=16):
         s.cut=[len(x) for x in np.array_split(np.arange(n),procs)]; s.c=[]; at=0

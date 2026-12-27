@@ -57,7 +57,7 @@ class Many:
         for k in s.cut: a,b=mp.Pipe(); p=mp.Process(target=work,args=(b,k,names,seed*1000+at),daemon=True); p.start(); s.c.append(a); at+=k
     def stretch(s,T):
         for c in s.c: c.send(T)
-        o=[c.recv() for c in s.c]; return [np.concatenate([x[i] for x in o],1) for i in range(4)]
+        o=[c.recv() for c in s.c]; return [np.concatenate([x[i] for x in o],1) for i in range(len(o[0]))]
     def step(s,a):
         at=0
         for c,k in zip(s.c,s.cut): c.send(a[at:at+k]); at+=k
