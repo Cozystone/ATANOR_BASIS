@@ -8,6 +8,16 @@ E,J,I,DEV,A=Y.E,Y.J,Y.I,Y.DEV,Y.A; TAG,DAYS,DAY,M,LR,EP,DICE,FILE=ARG[0],int(ARG
 OP=1901858568; CHILD='yIL892ADGHKNPRJm'; plain=(J.fresh,J.beat); f=lambda x:' '.join('%.2f'%float(v) for v in x); torch.manual_seed(DICE)
 th=E.load([FILE]*M); opt=E.Adam(th); LRS=os.environ.get('LRS'); LR=torch.tensor([float(x) for x in LRS.split(',')],device=DEV)[:,None] if LRS else LR; KEEP=int(os.environ.get('KEEP',1)); PAST=[]      # KEEP: how many days back a night can still go through (1: only the day just lived); LRS: one rate a copy, for searching
 opts=torch.full((M,),OP,dtype=torch.int32,device=DEV); g=torch.Generator(device=DEV).manual_seed(DICE)
+HOLDS=os.environ.get('HOLDS'); HOLD=torch.tensor([float(x) for x in HOLDS.split(',')],device=DEV)[:,None] if HOLDS else None      # one number a copy: how firmly the wires that its old skills lean on are held at night (12-27)
+class Held(E.Adam):
+    """a wire is drawn back to where it was at dusk after every push, the harder the more its choosing in the rooms of childhood lived these days leant on it (the squared push of its own choices, kept from night to night and fading by a tenth)"""
+    lean=dusk=None
+    def step(s,th,g,lr): super().step(th,g,lr); s.dusk is not None and th.sub_((1-(-HOLD*s.lean/s.lean.mean(1,keepdim=True)).exp())*(th-s.dusk))
+if HOLDS: opt=Held(th)
+def weigh(Z,gm):
+    X,a,LP,VV,R,mk,_,hand,DT,FE=Z; EL,EW=E.gone(DT,opts); last=torch.zeros(*a.shape,E.XL,device=DEV); f_=torch.zeros_like(th); n=a.shape[2]; c=torch.ones(M,device=DEV)
+    for h in torch.randperm(n,generator=g,device=DEV).split(8)[:48]: f_+=E.push(th,*[x.index_select(2,h) for x in (X,a,LP,torch.randn_like(R),VV,FE,mk,hand,last,EL,EW)],opts,cnt=c)**2
+    opt.lean=f_ if opt.lean is None else .9*opt.lean+f_; opt.dusk=th.clone()
 def exam():
     with torch.no_grad():
         p=E.named(th); a=Y.lives(p,[('@',400),('+',400)],OP,515001,True,T=256); b=Y.lives(p,[(k,150) for k in CHILD]+[('z',400),('x',400)],OP,515002,True,floors=(.2,)); o=torch.stack([b[k][0] for k in CHILD])
@@ -30,6 +40,7 @@ def night(rec):
     Zs=[]
     for T,(X,a,r,s) in rec.items(): lp,v=again(X,a); one=torch.ones_like(r); Zs.append((X.contiguous(),a.contiguous(),lp.contiguous(),v.contiguous(),r.contiguous(),torch.ones_like(a),None,torch.full_like(a,0|1<<2|2<<4|3<<6),one,s.contiguous()))
     gam={64:.95,256:.90}; gs=[gam[T] for T in rec]; cuts=[max(1,z[1].shape[2]*z[1].shape[1]//4//16384) for z in Zs]
+    if HOLDS: weigh(Zs[list(rec).index(64)],.95)
     if WAY=='food': return E.learn_many(th,opt,Zs,g,opts=opts,gams=gs,lr=LR,epochs=EP,parts=4,cuts=cuts)
     ks=[]
     for (X,a,LP,VV,R,mk,_,hand,DT,FE),gm in zip(Zs,gs): EL,EW=E.gone(DT,opts); ks.append((X,a,LP,torch.zeros_like(R),E.gae(R,VV,mk,gm,.95,DT)+VV,FE,mk,hand,torch.zeros(*a.shape,E.XL,device=DEV),EL,EW))
