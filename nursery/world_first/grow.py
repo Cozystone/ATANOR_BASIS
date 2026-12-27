@@ -8,14 +8,17 @@ def whose5(m,X,last,dev='cuda'):
         for b in range(0,len(X),50):
             o=X[b:b+50]; t=lambda f:torch.from_numpy(np.stack([f(x) for x in o])).to(dev); e,a,d=t(lambda x:x[0][-last:]).transpose(0,1),t(lambda x:x[1][-last:]).transpose(0,1),t(lambda x:x[2][-last:]).transpose(0,1).long(); x,y=[torch.tensor([z[i] for z in o],device=dev) for i in (3,4)]
             with torch.autocast('cuda',torch.bfloat16):
-                v,w=[torch.cat(z) for z in zip(*[m.sense(e[k:k+10],a[k:k+10],e[k-1] if k else None) for k in range(0,last,10)])]; h,_=m.live(v,w,m.fresh(len(o),dev),did=d); h=h[-1]; q=[m.ahead(m.about(h,k).float(),0) for k in (x,y)]; p=[F.normalize(m.is_eye(m.sense(t(lambda x:x[i])[None],a[-1:],e[-1])[0][0]).float(),dim=-1) for i in (5,6)]
+                v,w=[torch.cat(z) for z in zip(*[m.sense(e[k:k+10],a[k:k+10],e[k-1] if k else None) for k in range(0,last,10)])]; h,_=m.live(v,w,m.fresh(len(o),dev),did=d); mem=(m.lay(m.start(len(o),dev),h,v,d),) if hasattr(m,'lay') else (); h=h[-1]; q=[m.ahead(m.about(h,k,*mem).float(),0) for k in (x,y)]; p=[F.normalize(m.is_eye(m.sense(t(lambda x:x[i])[None],a[-1:],e[-1])[0][0]).float(),dim=-1) for i in (5,6)]
             g=((q[0]-q[1])*(p[0]-p[1])).sum(1); ok.append((g>0).float()+.5*(g==0).float())
     m.train(was); return float(torch.cat(ok).mean())
 def main():
     import numpy as np, torch, torch.nn as nn, bodies; from hands import Handed; from live import Store, wander, draw, exam, guess, checkpoint, ThreadPoolExecutor, D, DEV
     NAME,BIRTH,FROM,CH=sys.argv[1],int(sys.argv[2]),sys.argv[3],int(sys.argv[4]); T=80; P,C=64,16; say=lambda *x:print(time.strftime('%H:%M:%S'),*x,flush=True); QUICK=CH<500
-    torch.manual_seed(BIRTH); torch.backends.cuda.matmul.allow_tf32=True; torch.backends.cudnn.benchmark=True; m=Handed().to(DEV)
-    if FROM!='blank': m.load_state_dict(torch.load(f'{D}out/{FROM}.pt',weights_only=True))
+    torch.manual_seed(BIRTH); torch.backends.cuda.matmul.allow_tf32=True; torch.backends.cudnn.benchmark=True; MEM=os.environ.get('MEMORY')
+    if MEM: from recall import Recalling; m=Recalling().to(DEV)
+    else: m=Handed().to(DEV)
+    if FROM!='blank': g=m.load_state_dict(torch.load(f'{D}out/{FROM}.pt',weights_only=True),strict=not MEM); say('newly born parts',g.missing_keys)
+    mem=m.start(P+C,DEV) if MEM else None
     X,Y=pickle.load(open(D+'out/bodies.pkl','rb')); X,Y=X[:600 if not QUICK else 100],Y[:300 if not QUICK else 50]; WE,WA=np.load(D+'data/watch_eye.npy'),np.load(D+'data/watch_ear.npy'); S=Store(); r=np.random.default_rng(BIRTH); q=queue.Queue(3)
     read=lambda: say('   my hand in worlds never lived, after 4 30 120 240 looks:',' '.join(f'{whose5(m,X,k):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k):.3f}' for k in (4,240)))
     def bring():
@@ -25,13 +28,13 @@ def main():
                 j=r.integers(0,len(S.where),C); f=ex.map(lambda x:S.clip(S.where[x]),j); e,a,d0,w0=many.stretch(T); o=list(f); d=np.full((T,P+C),18); w=np.full((T,P+C),18); d[:,:P],w[:,:P]=d0,w0
                 q.put([torch.from_numpy(x).pin_memory() for x in (e,a,d,w,np.stack([x[0] for x in o],1),np.stack([x[1] for x in o]).reshape(C,80,10,64).swapaxes(0,1).copy())])
     threading.Thread(target=bring,daemon=True).start()
-    opt=torch.optim.AdamW([{'params':[p for n,p in m.named_parameters() if p.ndim>1 and n[:3]!='did' and n[:4]!='will'],'weight_decay':.02},{'params':[p for n,p in m.named_parameters() if not(p.ndim>1 and n[:3]!='did' and n[:4]!='will')],'weight_decay':0}],lr=1,betas=(.9,.98)); h=m.fresh(P+C,DEV); was=None; L=[]; say('START',sys.argv); read(); t0=time.time()
+    opt=torch.optim.AdamW([{'params':[p for n,p in m.named_parameters() if p.ndim>1 and n[:3] not in('did','act') and n[:4]!='will'],'weight_decay':.02},{'params':[p for n,p in m.named_parameters() if not(p.ndim>1 and n[:3] not in('did','act') and n[:4]!='will')],'weight_decay':0}],lr=1,betas=(.9,.98)); h=m.fresh(P+C,DEV); was=None; L=[]; say('START',sys.argv); read(); t0=time.time()
     for u in range(CH):
         lr=3e-4*min(1,(u+1)/300)*(1 if u<.6*CH else .02+.98*(.5+.5*np.cos(np.pi*(u/CH-.6)/.4))); [x.update(lr=lr) for x in opt.param_groups]; e,a,d,w,se,sa=[y.to(DEV,non_blocking=True) for y in q.get()]
         se,sa=wander(se,sa,(0,)+draw(C)); e=torch.cat([e.float(),se],1); a=torch.cat([a.float(),sa],1); z=torch.rand(P+C,device=DEV); shut=(z<.05).expand(T,-1); deaf=((z>=.05)&(z<.25)).expand(T,-1); p=10
-        with torch.autocast('cuda',torch.bfloat16): v,b=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); y=m.about(y,w)
+        with torch.autocast('cuda',torch.bfloat16): v,b=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); tr=m.lay(mem,y,v*(~shut)[...,None],d) if MEM else None; y=m.about(y,w,tr) if MEM else m.about(y,w)
         l,hit=guess(m,y.float(),v.float(),b.float()); opt.zero_grad(set_to_none=True); l.mean().backward(); n=nn.utils.clip_grad_norm_(m.parameters(),1.)
-        if torch.isfinite(n): opt.step(); h=h2.detach().float()
+        if torch.isfinite(n): opt.step(); h=h2.detach().float(); mem=m.keep(tr) if MEM else None
         else: say('a broken push thrown away'); h=m.fresh(P+C,DEV)
         was=e[-1].detach(); L.append(torch.cat([l.detach(),hit]))
         if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(L).mean(0).tolist(); L=[]; say(f'{u+1}/{CH} {(u+1)/(time.time()-t0):.2f}/s | next of 768',' '.join(f'{x[6+2*i]:.2f}/{x[7+2*i]:.2f}' for i in range(3)),'| of 80 own',' '.join(f'{x[12+2*i]:.2f}/{x[13+2*i]:.2f}' for i in range(3)),f'| off {sum(x[:6])/6:.2f} | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')

@@ -82,3 +82,8 @@ It climbs in the 72 lived worlds and stands still in the 16 others; 120 looks be
 One birth, a first look.
 
 **Trouble of my own making:** the helper processes of the worlds each loaded the whole brain library, 1.6 GB apiece, 48 of them; the swap file on D: grew to 104 GB and the disk ran full at 20:02. The fetching broke off, the fourth file was dropped. Helpers now come through a light door (`go.py`). The fetching stays off for now: 38,204 scenes are on hand, and experience of its own is the main thing now.
+
+### 20:20 `h2` has not moved after a seventh; a memory of its own doings, set beside it
+`h2` at 500 of 3,500: after 4 / 30 / 120 / 240 looks .522 .483 .503 .507 (its start .543 .523 .522 .525). It runs on to its end.
+The habit that reaches .689 has one thing this mind lacks: a place to keep "this movement, made there, brought that". `recall.py` gives it one: a trace a look (where things stood and the movement made -> what came), the last 256 looks kept and no more, called up when it is about to move. Designer-given: the place, its size, that the same movement calls up the same at birth, that fresh traces may weigh more. Learnt: what to call up and what to make of it, by foresight alone. Its voice starts at zero, so it begins as the same child.
+**`h3`: the same start, birth, bodies, worlds, amount and lines ①②③ as `h2`, plus this memory.** `h2` is its twin without it; ④ at least .10 above `h2` after 240 looks. Counted as a second attempt at the same lines.
