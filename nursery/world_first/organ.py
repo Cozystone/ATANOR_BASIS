@@ -1,0 +1,8 @@
+"""The verdict on the organ, as fixed at 04:55 (12-28): k8, k9 (reared without it) against k6, k7, once, on 1,200 fresh moments (seed 1205).  It goes if both reach .70 after 240 looks, or if their mean is no more than .02 below the twins'.  Beside it, as the auditors asked: both tallies, and the twin difference with doubt over worlds."""
+import pickle,numpy as np,torch,inspect,lived; from cere import Cere; from change import ChRecalling; from near import score
+O='D:/ATANOR-experiments/world-first/out/'; torch.cuda.set_per_process_memory_fraction(.3); X=pickle.load(open(O+'fresh_1205.pkl','rb')); W=np.array([o[-1] for o in X]); ws=sorted(set(W)); s=inspect.getsource(lived.on); assert s.count('return float(torch.cat(ok).mean())')==1; ns=dict(vars(lived)); exec(s.replace('return float(torch.cat(ok).mean())','return torch.cat(ok).cpu().numpy()'),ns)
+T=np.array([score(o) for o in X]); print(len(X),'moments | plain tally %.3f | by likeness %.3f'%tuple(T.mean(0)),flush=True); R={}
+se=lambda v:(np.mean([v[W==w].mean() for w in ws]),np.std([v[W==w].mean() for w in ws],ddof=1)/len(ws)**.5)
+for n in ('k6','k7','k8','k9'):
+    m=(Cere if n in('k6','k7') else ChRecalling)().cuda(); m.load_state_dict(torch.load(O+n+'.pt',weights_only=True)); m.eval(); R[n]=ns['on'](m,X,240); print(n,'with' if n in('k6','k7') else 'without','the organ %.3f | right where the likeness tally is wrong %.3f'%(R[n].mean(),R[n][T[:,1]<.5].mean()),flush=True)
+a,b=(R['k6']+R['k7'])/2,(R['k8']+R['k9'])/2; print('twins with %.3f, without %.3f, difference %+.3f | over worlds %+.3f+-%.3f'%(a.mean(),b.mean(),(b-a).mean(),*se(b-a))); print('THE ORGAN GOES' if (R['k8'].mean()>=.70 and R['k9'].mean()>=.70) or b.mean()>=a.mean()-.02 else 'THE ORGAN STAYS')

@@ -257,3 +257,20 @@ Each read the other's report for the first time, with the task of refuting it an
 The size of what its movements do is there in the picture and mostly gone behind the eye. The eye learnt to tell scenes apart and turns a whole picture into one list of 512 numbers. This tests only the size of the change in the eye's own measure; a trained reading might still find it there.
 **This also speaks against the reason I had written for plan B.** I wrote "not the brain, the experience was too poor". The tally learns it from the same experience, so in this respect the experience was enough. Plan B is still started because the rule says so, but with a new eye, and with a twin that keeps the old eye in the same new world, so that body and eye can be told apart.
 **First price of plan B (`speed_b.py`):** a body in a physical world (MuJoCo: an arm of three joints it can see, five loose things, own eye 64x64): 3,320 looks a second on 8 processes beside two rearings. Fast enough for 64 lives at once.
+
+### 07:14 (12-28) Plan B's world stands: a real company's arm among loose things
+
+The founder asked why I had drawn a stick arm when good robot models exist, and then left the choice to me. The stick arm is dropped. `arm.py`: the SO-ARM100, shape and strength untouched, all six joints and the gripper; two to five loose things of drawn shapes and colours; the eye across the table, because on 12-24 it was measured that from behind the shoulder the arm hides things.
+**Given by me:** the table, the things, where the eye stands, that a movement turns one joint one way, how fast, that a joint left alone drifts back to rest, and the sound (motors hum, things knock), which is made up from the physics. Still no touch.
+**A fault caught on the way:** at first joints turned to their end and stuck; only 22 movements in 100 did anything. With the drift back to rest it is 84.
+**Price, same measure as `matter.py`** (seed 43, 192 lives, 191 moments; doubt here is over lives, since there is only one kind of world, so it is not to be set beside the game worlds' doubt):
+
+| | game worlds (seed 41 and 42) | arm |
+|---|---|---|
+| movements that do something against doing nothing | .52 (seed 41) | **.84** |
+| pairs told by the likeness tally | .68, .71 | .75+-.01 |
+| pairs told by the plain tally | .67 (seed 41) | .77+-.01 |
+| pairs told by one who forked four times before | .76, .79 | **.89+-.01** |
+
+A thing moves in a fifth of all looks. So what its movements do is more often there to be seen, and can be told more surely. **No child has lived here yet.** Speed is a worry: about 1,000 looks a second on 8 processes beside the two rearings, where a rearing would like 5,000.
+**Next, fixed now:** two births in this world, alike but for the eye (the old one, and one that keeps where things are), beside the tallies.
