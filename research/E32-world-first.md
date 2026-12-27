@@ -87,3 +87,19 @@ One birth, a first look.
 `h2` at 500 of 3,500: after 4 / 30 / 120 / 240 looks .522 .483 .503 .507 (its start .543 .523 .522 .525). It runs on to its end.
 The habit that reaches .689 has one thing this mind lacks: a place to keep "this movement, made there, brought that". `recall.py` gives it one: a trace a look (where things stood and the movement made -> what came), the last 256 looks kept and no more, called up when it is about to move. Designer-given: the place, its size, that the same movement calls up the same at birth, that fresh traces may weigh more. Learnt: what to call up and what to make of it, by foresight alone. Its voice starts at zero, so it begins as the same child.
 **`h3`: the same start, birth, bodies, worlds, amount and lines ①②③ as `h2`, plus this memory.** `h2` is its twin without it; ④ at least .10 above `h2` after 240 looks. Counted as a second attempt at the same lines.
+
+### 20:55 The first look at the hand has ended: none of its three lines met. The memory of its own doings begins to show
+**`h1` at its end (12,000 stretches):** worlds never lived .602 (line ① .65: not met; its best reading on the way was .630). With 120 looks behind it against 4: .602 against .592 (line ② asks .05: not met). ③ not met, the twin having been stopped (see above). Lived worlds .712. On the exam of new bodies it gets .557 .543 .543 .545 after 4 / 30 / 120 / 240 looks: trying does not help it.
+**New bodies, on the way** (worlds never lived, 600 moments, noise about .02):
+| stretches | `h2` after 4 looks | after 240 | `h3` (memory of its doings) after 4 | after 240 |
+|---|---|---|---|---|
+| start | .543 | .525 | .543 | .525 |
+| 500 | .522 | .507 | .523 | .525 |
+| 1,000 | .533 | .517 | .533 | .553 |
+| 1,500 | .527 | .518 | .532 | .565 |
+| 2,000 | .547 | .548 | .535 | .582 |
+| 2,500 | .543 | .537 | | |
+| 3,000 | .542 | .530 | | |
+
+`h3` is the first here whose reading grows with the looks it has had (.535 .548 .565 .582 at 2,000), and it has grown four readings running; `h2`, the same but for that memory, stays flat. No verdict before the end; the lines (.70, +.15) are still far.
+**Next, published before it starts: `m2`, birth 5002, from blank** (the early watching has shown no benefit), with the memory, 12,000 stretches, the same bodies and worlds. Lines ① .70 after 240 looks and ② +.15 over 4 looks, as before. It answers whether the memory helps another birth and whether more living carries it to the line. Third attempt at these lines.
