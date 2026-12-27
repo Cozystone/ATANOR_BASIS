@@ -13,13 +13,13 @@ class Hand:
     def __init__(s,n,seed): s.g=np.random.default_rng(seed); s.n=n; s.a=np.zeros(n,int); s.left=np.zeros(n,int); s.rest=s.g.random(n)*.6
     def next(s): new=s.left<=0; k=new.sum(); s.a[new]=np.where(s.g.random(k)<s.rest[new],0,s.g.integers(0,18,k)); s.left[new]=np.exp(s.g.random(k)*np.log(17)).astype(int); s.left-=1; return s.a.copy()
 @torch.no_grad()
-def whose(m,X,dev='cuda'):
-    """two outcomes of two acts from one moment: does it say which outcome belongs to which act?  chance .50"""
+def whose(m,X,last=120,dev='cuda'):
+    """two outcomes of two acts from one moment: does it say which outcome belongs to which act?  chance .50.  last: how many looks of this stay it has behind it; 120 against 4 shows what it found out during the stay itself"""
     was=m.training; m.eval(); ok=[]
     for b in range(0,len(X),50):
-        o=X[b:b+50]; t=lambda i:torch.from_numpy(np.stack([x[i] for x in o])).to(dev); e,a,d=t(0).transpose(0,1),t(1).transpose(0,1),t(2).transpose(0,1); x,y=[torch.tensor([int(z[i]) for z in o],device=dev) for i in (3,4)]
+        o=X[b:b+50]; t=lambda i:torch.from_numpy(np.stack([x[i] for x in o])).to(dev); e,a,d=t(0).transpose(0,1)[-last:],t(1).transpose(0,1)[-last:],t(2).transpose(0,1)[-last:]; x,y=[torch.tensor([int(z[i]) for z in o],device=dev) for i in (3,4)]
         with torch.autocast('cuda',torch.bfloat16):
-            v,w=m.sense(e,a); h,_=m.live(v,w,m.fresh(len(o),dev),did=d); h=h[-1]; q=[m.ahead(m.about(h,k).float(),0) for k in (x,y)]; p=[F.normalize(m.is_eye(m.sense(t(i)[None],a[-1:],e[-1])[0][0]).float(),dim=-1) for i in (5,6)]
+            v,w=[torch.cat(z) for z in zip(*[m.sense(e[k:k+10],a[k:k+10],e[k-1] if k else None) for k in range(0,last,10)])]; h,_=m.live(v,w,m.fresh(len(o),dev),did=d); h=h[-1]; q=[m.ahead(m.about(h,k).float(),0) for k in (x,y)]; p=[F.normalize(m.is_eye(m.sense(t(i)[None],a[-1:],e[-1])[0][0]).float(),dim=-1) for i in (5,6)]
         g=((q[0]-q[1])*(p[0]-p[1])).sum(1); ok.append((g>0).float()+.5*(g==0).float())
     m.train(was); return float(torch.cat(ok).mean())
 if __name__=='__main__':
@@ -53,5 +53,5 @@ if __name__=='__main__':
         else: say('a broken push thrown away'); h=m.fresh(P+C,DEV)
         was=e[-1].detach(); L.append(torch.cat([l.detach(),hit]))
         if (u+1)%(200 if CH>1000 else 20)==0: x=torch.stack(L).mean(0).tolist(); L=[]; say(f'{u+1}/{CH} {(u+1)/(time.time()-t0):.2f}/s | next of 768',' '.join(f'{x[6+2*i]:.2f}/{x[7+2*i]:.2f}' for i in range(3)),'| of 40 own',' '.join(f'{x[12+2*i]:.2f}/{x[13+2*i]:.2f}' for i in range(3)),f'| off {sum(x[:6])/6:.2f} | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')
-        if (u+1)%(1000 if CH>1000 else 40)==0 or u+1==CH: say('   whose doing, worlds never lived %.3f, lived %.3f |'%(whose(m,XK),whose(m,XL)),'scenes: own sound %.3f backwards %.3f strange %.3f'%exam(m,WE,WA)); torch.save(m.state_dict(),f'{D}out/{NAME}.pt')
+        if (u+1)%(1000 if CH>1000 else 40)==0 or u+1==CH: say('   whose doing, worlds never lived %.3f (after 4 looks only %.3f), lived %.3f (%.3f) |'%(whose(m,XK),whose(m,XK,4),whose(m,XL),whose(m,XL,4)),'scenes: own sound %.3f backwards %.3f strange %.3f'%exam(m,WE,WA)); torch.save(m.state_dict(),f'{D}out/{NAME}.pt')
     say('END'); os._exit(0)      # the worlds close with it

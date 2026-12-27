@@ -29,7 +29,7 @@ class World:
         s.left-=1
         if s.left<=0: s.go()
         return f,e,r,lives,over
-def forked(names,seed,n,warm=40):
+def forked(names,seed,n,warm=120):
     """n lives in worlds of these names, each moving by itself for warm looks; then from the very same moment two different acts, and what comes of each.  Kept only where the two pictures differ.  For the exam of the hand."""
     from hands import Hand; g=np.random.default_rng(seed); out=[]; tries=0
     while len(out)<n and tries<n*12:

@@ -48,3 +48,14 @@ Cleaner than before: every clip cut from the same films as the exam clips is now
 
 ### 18:47 The fourth look lives; the exam of the hand is built, not opened
 `w4` began 18:46 on 18,241 scenes; the first new file is coming (about 40 MB a second). Step two now has its own exam (`hands.py`, `whose`): from one and the same moment in a game world two different acts are tried, and the child has to say which outcome belongs to which act (chance .50; 400 moments in 16 worlds never lived, 400 in lived ones). It only runs in a smoke test so far. Step two stays shut until two of the three lines are met.
+
+### 18:57 The founder's word: only a first feel from watching, then experience of its own. Step two opens now
+Founder, about 18:53: watching should give only an early feel, and then the child should learn by living it, as much as possible like a human baby. I agree; a baby acts from the first day. **This changes two rules set earlier today, openly:** `w4` ends at scene-step 2,000 without its exam (no verdict either way), and step two opens although two of the three lines have not been met. Those lines stay unmet; no claim is made for them.
+**The hand, first look (`h1`):** birth 5001, the very child of `w4` (its weights at step 2,000), now with a hand in 72 answering worlds; one life in three goes on with real scenes, new ones as they land. The twin (`h0`), same birth, the same hand and worlds and time, never had the looking-only childhood.
+12,000 stretches of 5 s. Lines, before any reading, at the end:
+① in 16 worlds never lived, from one same moment and two different acts, it says which outcome belongs to which act: at least .65 (chance .50; 400 moments, 120 looks behind it).
+② it finds this out while there: with 120 looks behind it at least .05 better than with 4.
+③ the early feel was worth it: at least .03 above the twin on ①.
+④ told, no line: the same in lived worlds, and the three readings on 400 unseen scenes.
+One birth is a first look; said to hold only after four.
+Designer-given: the hand's own restlessness, 18 acts, the choice of worlds, how an act enters the foresight. No score is shown, nothing is paid.
