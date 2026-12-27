@@ -39,3 +39,9 @@ Birth 5001 again, 30 passes, own-scene choice added, three in ten deaf for a who
 
 What the first look could not do at all is now learnt for scenes it lived, and most of it stays with those scenes. 54 hours seen thirty times over is too few different scenes for a mind of 20.5 million weights: as I read it, a lack of variety, not of power to learn. Counted as missed. Step two is not opened by this.
 **Third look (`w3`), same birth, same lines, one change:** no scene comes twice in the same way. The eye stands nearer or farther and drifts, left and right may be swapped, light, loudness and pitch differ a little; one draw holds for a whole scene. Designer-given. 400 clips (taken from the lived ones) are watched during rearing to see whether it carries over; the 1,600 are left to the exam.
+
+### 18:35 Third look broken off without an exam; the fourth lives on without a gap, with new scenes landing
+`w3` choked at 18:12: after the check on unseen scenes the card's memory ran over beside the E31 run. Stopped at 1,200 of 5,977 steps, no exam taken, so it counts neither way.
+The founder said yes to fetching the rest of VGGSound (18 files, about 305 GB, Hugging Face `Loie/VGGSound`; one file fetched at a time, hash checked, shrunk, the fetched original dropped) and to doing so from now on. `gather.py` does it; about 59 hours becomes over 500.
+**Fourth look (`w4`), birth 5001, same lines, two changes at once, said openly:** no scene comes twice in the same way (as in `w3`), and new scenes are lived as they land, always those met least. When the last has landed, 8,000 more scene-steps while learning calms down, then the exam.
+Cleaner than before: every clip cut from the same films as the exam clips is now kept out of the rearing (until now some films gave clips to both sides; that could only have helped looks one and two, which failed all the same).
