@@ -1,5 +1,5 @@
 """The sixteen rooms of childhood, same dice for every brain.  python tmp/oldrooms.py NAME=PATTERN ..  (SEED in the pattern)"""
-import sys; ARG=sys.argv[1:]; sys.path[:0]=['fast9','.']; sys.argv=['x','-']
+import sys, os; ARG=sys.argv[1:]; sys.path[:0]=[os.environ.get('NETDIR','fast9'),'.']; sys.argv=['x','-']
 import torch, anyroom as Y; E=Y.E; C='yIL892ADGHKNPRJm'; S=(4283,4284,4285,4286); base=None
 for x in ARG:
     n,pt=x.split('=')

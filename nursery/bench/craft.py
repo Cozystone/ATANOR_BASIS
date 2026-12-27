@@ -1,5 +1,5 @@
 """How a grown brain lives in the workshop field (room +).   python tmp/craft.py T LIVES FILE..    env RESET=1: memory emptied at every look.  FEW=4 kinds in every life unless told; DEEP=share of deep lives; SHEET=die"""
-import sys,os; ARG=sys.argv[1:]; sys.path[:0]=['fast9','.']; sys.argv=['x','-']
+import sys,os; ARG=sys.argv[1:]; sys.path[:0]=[os.environ.get('NETDIR','fast9'),'.']; sys.argv=['x','-']
 import torch, anyroom as Y, roomE_craft as R
 E,DEV=Y.E,Y.DEV; T,n,F=int(ARG[0]),int(ARG[1]),ARG[2:]; M=len(F); keep=[]; R.Wc.few=int(os.environ.get('FEW',4)); R.Wc.deep=float(os.environ.get('DEEP',.5))
 for floor in (0.,.2):

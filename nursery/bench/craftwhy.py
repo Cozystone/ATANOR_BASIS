@@ -1,5 +1,5 @@
 """What goes wrong in the workshop field: of the tries with a full hand, how many repeat a pair (thing held, thing shut) that already failed in this life, how many come at the very next look, and how often a pair that worked is used again.   python bench/craftwhy.py LIVES FILE.."""
-import sys,os; ARG=sys.argv[1:]; sys.path[:0]=['fast9','.']; sys.argv=['x','-']
+import sys,os; ARG=sys.argv[1:]; sys.path[:0]=[os.environ.get('NETDIR','fast9'),'.']; sys.argv=['x','-']
 import torch, anyroom as Y, roomE_craft as R
 E,DEV=Y.E,Y.DEV; n,F=int(ARG[0]),ARG[1:]; M=len(F); R.Wc.few=4; R.Wc.deep=0.; O=[]
 class P(R.Wc):

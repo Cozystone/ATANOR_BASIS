@@ -4,6 +4,7 @@ The hand is felt only as full or empty (the lamp); what is in it must be remembe
 import os, torch, infant2 as I, roomE_field as R
 from infant2 import DEV, D, K
 G = R.G; LOOSE, SHUT = 4, 2; KIND = 5 + LOOSE + 1 + SHUT      # 0 food 1 hurts 2 nothing 3 wall 4 empty | 5..8 loose | 9 the made thing | 10 11 shut
+PALM = os.environ.get('PALM') == '1'      # 12-27: the palm feels what it holds (the eight numbers of the thing, by the wires of the ear, which hears nothing else here); off: full or empty only
 class Wc(R.We):
     pfood, ploose, pshut, prize, deep, few = .03, .03, .07, (.45, .15), .5, 2      # few: a life has from this many to four loose kinds; only lives with three or more can be deep
     def start(s):
@@ -14,7 +15,7 @@ class Wc(R.We):
         for k in ('opened', 'tried', 'opened2', 'made', 'taken'): s.stat[k] = torch.zeros(n, device=DEV)
     def sense(s):
         super().sense(); i = s.i[:, None]; k = s.map[i, s.cell]; shut = (k >= 10); s.kind = torch.where(shut & (s.back[i, s.cell] > s.t), 4, s.kind); s.look = s.base[i, s.kind]
-        s.opens = (s.kind >= 10) & (s.key[i, s.kind] == s.hand[:, None]); s.v = torch.where(s.opens, s.rich[:, None], s.v); f = (s.kind == 0) | s.opens; s.any = f.any(1); s.best = torch.where(s.any, (s.v * f).argmax(1), K); s.probe = s.any & (s.store < .7); s.lamp = (s.hand > 0).float()
+        s.opens = (s.kind >= 10) & (s.key[i, s.kind] == s.hand[:, None]); s.v = torch.where(s.opens, s.rich[:, None], s.v); f = (s.kind == 0) | s.opens; s.any = f.any(1); s.best = torch.where(s.any, (s.v * f).argmax(1), K); s.probe = s.any & (s.store < .7); s.lamp = (s.hand > 0).float(); s.sound = s.base[s.i, s.hand] * s.lamp[:, None] if PALM else getattr(s, 'sound', None)
     def step(s, a):
         i, al = s.i, s.alive; go = (a < K) & al; c = a.clamp(max=K - 1); k = s.kind[i, c]; cell = s.cell[i, c]; loose = go & (k >= 5) & (k <= 9); shut = go & (k >= 10); ok = shut & s.opens[i, c]; S = s.stat
         S['tried'] += (shut & (s.hand > 0)).float(); S['opened'] += ok.float(); S['opened2'] += (ok & (k == 11)).float(); S['taken'] += loose.float()
