@@ -25,10 +25,13 @@ class Mind(nn.Module):
         x,l=s.low(torch.cat([v,a],2),h[:1]); y,u=s.high(s.mid(x),h[1:]); return s.norm(x+y),torch.cat([l,u])
     def ahead(s,h,j): return F.normalize(s.fore[j](h).float(),dim=-1)
     def marks(s,v,a): return F.normalize(s.is_eye(v).float(),dim=-1),F.normalize(s.is_ear(a).float(),dim=-1)
-def guess(m,h,v,a,g,n=768):
-    """how well each foresight picks what really came out of n moments (other scenes and other times of the same scene)"""
-    T,B=h.shape[:2]; E=m.marks(v,a); out,hit=[],[]
+def guess(m,h,v,a,g=None,n=768,within=True):
+    """how well each foresight picks what really came: out of n moments (other scenes, other times), and, since 17:40, also out of the forty moments of its own stretch, the one just gone by among them (the first childhood got by with knowing which scene it was in)"""
+    T,B=h.shape[:2]; E=m.marks(v,a); out,hit,own=[],[],[]
     for i,k in enumerate(AHEAD):
-        q=torch.randperm((T-k)*B,device=h.device)[:n]; t,b=q//B,q%B; H_=h[t,b]; lab=torch.arange(len(q),device=h.device)
-        for w in (0,1): j=2*i+w; l=m.ahead(H_,j)@E[w][t+k,b].T*m.warm[j].clamp(max=4.6).exp(); out.append((F.cross_entropy(l,lab)+F.cross_entropy(l.T,lab))/2); hit.append((l.argmax(1)==lab).float().mean())
-    return torch.stack(out),torch.stack(hit)
+        q=torch.randperm((T-k)*B,device=h.device)[:n]; t,b=q//B,q%B; H_=h[t,b]; lab=torch.arange(len(q),device=h.device); L2=(torch.arange(T-k,device=h.device)+k)[:,None].expand(T-k,B)
+        for w in (0,1):
+            j=2*i+w; c=m.warm[j].clamp(max=4.6).exp(); l=m.ahead(H_,j)@E[w][t+k,b].T*c; x=(F.cross_entropy(l,lab)+F.cross_entropy(l.T,lab))/2; hit.append((l.argmax(1)==lab).float().mean())
+            if within: z=torch.einsum('tbz,sbz->tbs',m.ahead(h[:T-k],j),E[w])*c; x=x+F.cross_entropy(z.flatten(0,1),L2.flatten()); own.append((z.argmax(2)==L2).float().mean())
+            out.append(x)
+    return torch.stack(out),torch.stack(hit+own)

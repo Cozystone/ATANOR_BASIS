@@ -1,0 +1,1 @@
+cd /d/ATANOR-experiments/world-first; python -u rear.py w2 5001 30 96 > out/w2.txt 2>&1; python -u exam.py w2 18000 > out/w2_exam.txt 2>&1; grep -v Warn out/w2_exam.txt; ON=lived python -u exam.py w2 1000 2>&1 | grep "2 sound"
