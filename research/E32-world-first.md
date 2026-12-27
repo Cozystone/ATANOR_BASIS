@@ -134,3 +134,15 @@ Started 21:10, stopped 21:17 at 500 and 400 stretches: foreseeing change stayed 
 On the fair question the pages do help, a little: .339 to .346 (after 20 s in the stay .349 to .353); most single looks show too little for anyone to tell. And what is foreseen comes nearer to what came: likeness .625 -> .73.
 **`m2` (birth 5002, born blank, memory, 12,000 stretches) at its end:** after 4 / 30 / 120 / 240 looks 0.517 0.590 0.622 0.638. ① .70 and ② +.15 not met; it does find things out in the stay, as `h3` did.
 **Now:** the fair question (`mine_fair`); its own expectation learns from foresight alone and the organ mends it only for the hand (mixed into "which change comes next" the pages blurred it: .86 -> .79 in 60 stretches). `k4` with the organ and `b4` without, both from `c3`, which never learnt the trick; 3,500 stretches. **Lines as for `k3`, read once at the end on 1,200 moments drawn afresh (seed 1201, not drawn yet), as life is:** ① `k4` at least .70 after 240 looks; ② +.15 over its own 4 looks; ③ +.05 over `b4`. Seventh attempt at ① and ②.
+
+### 00:11 (12-28) Verdict: it finds its hand out in worlds it never lived in. Two lines of three met
+Read once, on 1,200 moments drawn afresh (seed 1201), as life is: 240 looks in another world with another body just before, nothing emptied. By the change foreseen, noise about .013.
+| looks into the new stay | 4 | 30 | 120 | 240 (32 s) |
+|---|---|---|---|---|
+| `k4`, with the organ | .552 | .599 | .698 | **.726** |
+| `b4`, its twin without | .517 | .616 | .659 | .680 |
+
+① at least .70: **.726, met.** ② +.15 over its own 4 looks: **+.174, met.** ③ +.05 over the twin: +.046, **not met.** So what the organ adds is not shown to the size I had asked for. The twin climbed too (.610 to .683 on the old moments), most likely through the fair question, which it also had; that part has no twin of its own.
+Seventh attempt at ① and ②, one birth. The two that failed on the way through my own slips (the division at 21:10, the back door until 23:30) are told above. It counts as holding only with at least four births.
+In living, the child let go of its quick page (trust .5 -> -.08) and leaned less on the slow one (1.5 -> .84).
+**Next births, before their start:** `k2` goes on from `m2` (birth 5002, born blank) with the organ, foresight of change and the fair question, 3,500 stretches. `k6` (birth 5003) is born blank with all of it from the first day, no video beforehand beyond the 16 scene lives, 12,000 stretches. Lines ① and ② as above, each read once at its end on 1,200 fresh moments (seeds 1202, 1203). No twins this time; ③ stays where it is.
