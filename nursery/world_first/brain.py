@@ -26,7 +26,7 @@ class Mind(nn.Module):
     def ahead(s,h,j): return F.normalize(s.fore[j](h).float(),dim=-1)
     def marks(s,v,a): return F.normalize(s.is_eye(v).float(),dim=-1),F.normalize(s.is_ear(a).float(),dim=-1)
 def guess(m,h,v,a,g=None,n=768,within=True):
-    """how well each foresight picks what really came: out of n moments (other scenes, other times), and, since 17:40, also out of the forty moments of its own stretch, the one just gone by among them (the first childhood got by with knowing which scene it was in)"""
+    """how well each foresight picks what really came: out of n moments (other scenes, other times), and, since 17:28, also out of the forty moments of its own stretch, the one just gone by among them (the first childhood got by with knowing which scene it was in)"""
     T,B=h.shape[:2]; E=m.marks(v,a); out,hit,own=[],[],[]
     for i,k in enumerate(AHEAD):
         q=torch.randperm((T-k)*B,device=h.device)[:n]; t,b=q//B,q%B; H_=h[t,b]; lab=torch.arange(len(q),device=h.device); L2=(torch.arange(T-k,device=h.device)+k)[:,None].expand(T-k,B)

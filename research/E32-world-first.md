@@ -1,6 +1,6 @@
 # E32. The world first
 
-### 2026-12-27 16:50 Why the main line changes
+### 2026-12-27 16:40 Why the main line changes
 The founder (16:25 and after): "this will come to nothing, I feel it", then "stop measuring, you must have a feeling of your own". I share it. What E31 shows on the day's end: the home brain, the field brain and the uncut-life brain score .64 .65 .63 in rooms of kinds never lived (newborn .26, chance about a third), and about nothing in the workshop. All of today's rearing moved only rooms that were lived in. Rooms made by hand one by one teach those rooms. And the engine was still food, a day after the founder's ruling that it should be foresight.
 Plan B leads from now, three days before the date that was set (12-30). This changes the plan's rule openly: conditions 가 나 다 are not judged further. The last judged rearing of fix 1 (E31) runs to its end and is read once, and gets no third attempt. Child 4286 is kept as it is.
 
@@ -19,9 +19,11 @@ First look: one birth. Goes on if two of three are met; said to hold only after 
 Clips ready: 21,128 (76 could not be read), 19,528 lived, 1,600 kept. Birth 5001, 30 passes. After 200 scenes it picks the true next look out of 768 moments .31 of the time (chance .0013), the next sound .22, two seconds on .06 and .05. These are lived clips; the exam is on others.
 Step two (`worlds.py`, `hands.py`), built, not begun: 88 answering worlds from ale-py (72 lived, 16 kept), sight and the console's own sound, 18 acts, no score handed on, 12,500 looks a second for 96 lives. The hand moves by itself at first: designer-given, paid by nothing, to go when it has reasons of its own.
 
-### 17:40 First exam: none of the three lines met
+### 17:28 First exam: none of the three lines met
 (The first reading of exam ① was void: the clip names of the big archive were looked up wrongly, 19,938 had no kind. Mended, read again; ②-④ untouched by it.)
 On 1,600 clips never lived, birth 5001, 30 passes, 25 minutes. ① kinds right .453 | bare senses .213 | same birth blank .311: above twice the bare senses, **not** three times the blank. A blank eye and ear of this build already give .31, so that half of the line cannot be reached by anyone; the line was set without knowing it and stays, so from now ② and ③ must both be met. ② own sound out of 100: .026 (blank .009, line .10). ③ backwards noticed: .512 (line .65). ④ strange sound noticed: .535.
 On clips it did live: ② .037 ③ .564 ④ .641. So it is not a matter of carrying over: these things were hardly learnt.
 **Why, as I read it:** it picked the next moment out of 768 at .78, but most of the 768 were other scenes, so knowing which scene it is in was enough. Where things are going, and what a thing seen should sound like, it could do without.
 **Change (second look, same birth, same lines):** it must also pick what came out of the forty moments of its own stretch, the one just gone by among them; and three lives in ten hear nothing of a whole scene while its sound is still to be foreseen.
+
+(17:32: two headings above first said 16:50 and 17:40, ahead of the clock; set to the true times, 16:40 and 17:28.)
