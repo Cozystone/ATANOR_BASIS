@@ -17,13 +17,15 @@ def main():
     torch.manual_seed(BIRTH); torch.backends.cuda.matmul.allow_tf32=True; torch.backends.cudnn.benchmark=True; MEM=os.environ.get('MEMORY')
     CHG=os.environ.get('CHANGE'); ME=os.environ.get('MINE')
     if ME: from change import mine_fair
-    GA=os.environ.get('GAUGE'); G_=[]
+    GA=os.environ.get('GAUGE'); G_=[]; RE=os.environ.get('RETINA'); ARM=os.environ.get('ARM')
+    if RE: from retina import seen
     if GA: from change import gauge
     STK=os.environ.get('STROKES')
     if STK: from strokes import Strokes, lessons, wants; m=Strokes().to(DEV); XW=pickle.load(open(D+'out/want_5.pkl','rb'))[:300 if not QUICK else 50]
     PL=os.environ.get('PLACES')
     if PL: import placed; m=placed.Placed().to(DEV)
     if STK: pass
+    elif os.environ.get('RETINA'): from retina import Retina; m=Retina().to(DEV)
     elif os.environ.get('CERE'): from cere import Cere; m=Cere().to(DEV)
     elif os.environ.get('AGAIN'): from again import Again; m=Again().to(DEV)
     elif CHG: from change import ChHanded,ChRecalling; m=(ChRecalling if MEM else ChHanded)().to(DEV)
@@ -33,10 +35,10 @@ def main():
     if FROM!='blank': g=m.load_state_dict(torch.load(f'{D}out/{FROM}.pt',weights_only=True),strict=not(MEM or CHG)); say('newly born parts',g.missing_keys)
     if FROM!='blank' and STK and any(k[:3]=='far' for k in g.missing_keys): [f.load_state_dict(m.alter.state_dict()) for f in m.far]
     mem=m.start(P+C,DEV) if MEM else None
-    X,Y=pickle.load(open(D+'out/bodies.pkl','rb')); X,Y=X[:600 if not QUICK else 100],Y[:300 if not QUICK else 50]; WE,WA=np.load(D+'data/watch_eye.npy'),np.load(D+'data/watch_ear.npy'); S=Store(); r=np.random.default_rng(BIRTH); q=queue.Queue(3)
+    X,Y=pickle.load(open(D+('out/arms.pkl' if ARM else 'out/bodies.pkl'),'rb')); X,Y=X[:600 if not QUICK else 100],Y[:300 if not QUICK else 50]; WE,WA=np.load(D+'data/watch_eye.npy'),np.load(D+'data/watch_ear.npy'); S=Store(); r=np.random.default_rng(BIRTH); q=queue.Queue(3)
     read=lambda: say('   my hand in worlds never lived, after 4 30 120 240 looks:',' '.join(f'{whose5(m,X,k):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k):.3f}' for k in (4,240)),*(['|| by the change it foresees:',' '.join(f'{whose5(m,X,k,change=True):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k,change=True):.3f}' for k in (4,240))] if CHG else []),*([f'|| a wanted moment 8 / 16 looks off, of five: {wants(m,XW,240,8):.3f} / {wants(m,XW,240,16):.3f}, after 4 looks {wants(m,XW,4,16):.3f}'] if STK else []),*([f'|| place by place: whose doing after 4 30 240 looks',' '.join(f'{placed.whose(m,X,k):.3f}' for k in (4,30,240)),f'| wanted, four / sixteen looks off {placed.wants(m,XW,240,4,1):.3f} / {placed.wants(m,XW,240,16,2):.3f}'] if PL else []))
     def bring():
-        many=bodies.ManyBodies(P,bodies.lived(),BIRTH)
+        many=__import__('arm').ManyArms(P,BIRTH) if ARM else bodies.ManyBodies(P,bodies.lived(),BIRTH)
         with ThreadPoolExecutor(2) as ex:
             while True:
                 j=r.integers(0,len(S.where),C); f=ex.map(lambda x:S.clip(S.where[x]),j); e,a,d0,w0,five=many.stretch(T); o=list(f); d=np.full((T,P+C),18); w=np.full((T,P+C),18); d[:,:P],w[:,:P]=d0,w0
@@ -57,6 +59,11 @@ def main():
         elif ME:
             with torch.autocast('cuda',torch.bfloat16): ml,me=mine_fair(m,y0,v,d,five.long(),tr)
             cl=cl+ml
+        if RE:
+            nw=torch.zeros(T-1,P+C,dtype=torch.bool,device=DEV); nw[:,:P]=(five[1:]!=five[:-1]).any(2)
+            with torch.autocast('cuda',torch.bfloat16): rl,rg=seen(m,y,e,nw,P)
+            cl=cl+rl; G_.append(rg)
+            if (u+1)%(10 if QUICK else 100)==0: say('   of the change in the dots, foreseen: arm %.3f, scenes %.3f'%tuple(torch.stack(G_).mean(0).tolist())); G_.clear()
         if GA:
             nw=torch.zeros(T-1,P+C,dtype=torch.bool,device=DEV); nw[:,:P]=(five[1:]!=five[:-1]).any(2); gl,gx=gauge(m,y,v,nw); cl=cl+gl; G_.append(gx)
             if (u+1)%100==0: say('   of all that changed, foreseen with its size: %.3f'%torch.stack(G_).mean()); G_.clear()

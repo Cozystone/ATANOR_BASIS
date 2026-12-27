@@ -274,3 +274,14 @@ The founder asked why I had drawn a stick arm when good robot models exist, and 
 
 A thing moves in a fifth of all looks. So what its movements do is more often there to be seen, and can be told more surely. **No child has lived here yet.** Speed is a worry: about 1,000 looks a second on 8 processes beside the two rearings, where a rearing would like 5,000.
 **Next, fixed now:** two births in this world, alike but for the eye (the old one, and one that keeps where things are), beside the tallies.
+
+### 07:27 (12-28) The organ stays. Two births in the arm's world, alike but for what teaches the eye
+
+**The organ, read once as fixed** (`organ.py`, seed 1205, 1,200 moments): with it `k6` .704, `k7` .701; without it `k8` .687, `k9` .639. Without is **-.040** lower (over worlds -.037+-.014). Neither branch of the rule is met, **so it stays.** It is a running average made by me, written in a code the child learnt; that part of "finding its hand" is given. All four are again below the likeness tally (.717).
+
+**The arm's world is fast after all:** 10,000 looks a second on 14 processes once the rearings had ended.
+
+**What is compared.** `b1` and `b2`, both birth 5006, born blank into the arm's world, 6,000 stretches, the same worlds, lessons and organ. `b2` keeps the old lessons. `b1` has one lesson more (`retina.py`): it foresees, on a coarse retina of 16x16 dots in three colours, how the next look will differ. The old lessons let the eye throw away whatever does not tell scenes apart; the retina is not learnt, so nothing can be thrown away unseen. **Given by me:** that retina and a small painter. Correction to 07:14: I wrote there that the new eye would "keep where things are"; the eye's build is in fact unchanged, only what teaches it is new. Both can now also let go and do nothing, under a name of its own, so that "what if I do nothing" can be learnt.
+**Read once at the end** on 768 fresh lives (seed 52): which of its movements does more, against doing nothing. On the practice set (seed 51): by lot .515 and 1.02, plain tally .748 and 1.97, likeness tally .750 and 2.04, four forks .865 and 2.13.
+**Lines:** ① `b1` tells pairs at least **.70** and its choice has an effect of at least **1.60**; ② `b1` beats the better reading of `b2` in pairs by more than twice the doubt; ③ `b1` beats the better tally by more than twice the doubt. ① and ②: the eye was the cause, and the hand is given to `b1`. ③ as well: the first time a child here knows more than a tally. ① missed: the first of the two failures plan B allows.
+One birth each. Nothing is claimed as general before four.

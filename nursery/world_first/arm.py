@@ -26,7 +26,7 @@ class Arm:
         a=g.permutation(12)[:5]; s.real=np.stack([a//2,(a%2)*2-1],1); s.pace=g.uniform(.08,.22,6); s.name5=g.choice(18,5,replace=False); s.left=int(g.integers(225,676)); s.size=np.array([m.geom(f'thing{i}').size[0] for i in range(NT)]); s.name='arm'
         s.gid=[m.geom('floor').id]+[m.geom(f'wall{i}').id for i in range(3)]+[m.geom(f'thing{i}').id for i in range(NT)]; s.rest=g.random()*.4; s.hold=0; s.next()
     def next(s):
-        if s.hold<=0: s.now=0 if s.g.random()<s.rest else int(s.g.integers(5)); s.hold=int(np.exp(s.g.random()*np.log(17)))
+        if s.hold<=0: s.now=5 if s.g.random()<s.rest else int(s.g.integers(5)); s.hold=int(np.exp(s.g.random()*np.log(17)))
         s.hold-=1; return s.now
     def save(s): return [x.copy() for x in (s.d.qpos,s.d.qvel,s.d.ctrl,s.d.qacc_warmstart)]
     def load(s,o):
@@ -42,9 +42,36 @@ class Arm:
         for g_,c in zip(s.gid,s.look0): m.geom_rgba[g_,:3]=c
         s.mj.mj_kinematics(m,d); s.mj.mj_comPos(m,d); s.r.update_scene(d,'eye'); return s.r.render().copy(),np.clip(np.log1p(E*20)*50,0,255).astype(np.uint8)
     def move(s,i):
-        n=int(s.name5[i]); o=s.look(int(i)); s.left-=1
+        n=18 if i==5 else int(s.name5[i]); o=s.look(None if i==5 else int(i)); s.left-=1      # 5: it lets go and does nothing; that has a name of its own (18), so that it can know what comes when it does nothing
         if s.left<=0: s.go()
         return o[0],o[1],n
+def work(c,n,seed):
+    sh=Shapes(seed,4); w=[Arm(sh,seed+1+i) for i in range(n)]; name=lambda x:18 if x.now==5 else x.name5[x.now]
+    while True:
+        T=c.recv()
+        if T is None: return
+        M,E,A,D,N=np.empty((T,n,5),int),np.empty((T,n,64,64,3),np.uint8),np.empty((T,n,10,64),np.uint8),np.empty((T,n),int),np.empty((T,n),int)
+        for t in range(T):
+            for i,x in enumerate(w): M[t,i]=x.name5; E[t,i],A[t,i],D[t,i]=x.move(x.now); x.next(); N[t,i]=name(x)
+        c.send((E,A,D,N,M))
+class ManyArms:
+    def __init__(s,n,seed,procs=14):
+        s.c=[]; at=0
+        for k in np.array_split(np.arange(n),procs): a,b=mp.Pipe(); mp.Process(target=work,args=(b,len(k),seed*100000+at*100),daemon=True).start(); s.c.append(a); at+=len(k)
+    def stretch(s,T): [c.send(T) for c in s.c]; o=[c.recv() for c in s.c]; return [np.concatenate([x[i] for x in o],1) for i in range(5)]
+def pair(x):
+    """whose doing: two movements it has tried, from one moment, one look each held 4 looks long before; as bodies.one"""
+    seeds,s0=x; sh=Shapes(s0); O=[]
+    for s in seeds:
+        g=np.random.default_rng(s)
+        while True:
+            w=Arm(sh,int(g.integers(1<<30))); w.left=10**9; w.rest=.1; w.hold=0; E,A,D=[],[],[]
+            for _ in range(240): w.next(); f,e,n=w.move(w.now); E.append(f); A.append(e); D.append(n)
+            i,j=g.choice(5,2,replace=False)
+            if min(D.count(int(w.name5[i])),D.count(int(w.name5[j])))<6: continue
+            st=w.save(); a=w.look(int(i))[0]; w.load(st); b=w.look(int(j))[0]
+            if (np.abs(a.astype(int)-b).max(2)>40).sum()>=6: O.append((np.stack(E),np.stack(A),np.array(D),int(w.name5[i]),int(w.name5[j]),a,b,'arm')); break
+    return O
 def price(x):
     seeds,s0=x; sh=Shapes(s0); O=[]
     for s in seeds:
