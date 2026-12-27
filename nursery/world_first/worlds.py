@@ -24,7 +24,7 @@ class World:
         for k in range(8):
             r+=s.ale.act(s.acts[a]); snd.append(np.asarray(s.ale.getAudio(),np.float32).ravel())
             if k==6: last=s.ale.getScreenRGB()
-        over=s.ale.game_over(); f=np.maximum(last,s.ale.getScreenRGB()); f=s.cv.resize(f,(64,64),interpolation=s.cv.INTER_AREA); x=np.concatenate(snd); x=np.concatenate([s.tail,(x-x.mean())/128]); s.tail=x[-1024:]; n=len(x)-1024; at=(np.arange(1,11)*n//10); p=np.abs(np.fft.rfft(np.stack([x[i:i+1024] for i in at])*WIN,axis=1))**2; e=np.clip((np.log10(p@M.T+1e-6)+6)*28,0,255).astype(np.uint8); lives=s.ale.lives()
+        over=s.ale.game_over(); f=s.big=np.maximum(last,s.ale.getScreenRGB()); f=s.cv.resize(f,(64,64),interpolation=s.cv.INTER_AREA); x=np.concatenate(snd); x=np.concatenate([s.tail,(x-x.mean())/128]); s.tail=x[-1024:]; n=len(x)-1024; at=(np.arange(1,11)*n//10); p=np.abs(np.fft.rfft(np.stack([x[i:i+1024] for i in at])*WIN,axis=1))**2; e=np.clip((np.log10(p@M.T+1e-6)+6)*28,0,255).astype(np.uint8); lives=s.ale.lives()
         if over: s.ale.reset_game()
         s.left-=1
         if s.left<=0: s.go()
