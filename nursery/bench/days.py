@@ -6,7 +6,8 @@ import sys, os, time; ARG=sys.argv[1:]; sys.path[:0]=['fast9','.']; sys.argv=['x
 import torch, anyroom as Y
 E,J,I,DEV,A=Y.E,Y.J,Y.I,Y.DEV,Y.A; TAG,DAYS,DAY,M,LR,EP,DICE,FILE=ARG[0],int(ARG[1]),int(ARG[2]),int(ARG[3]),float(ARG[4]),int(ARG[5]),int(ARG[6]),ARG[7]; WAY,FULL=os.environ.get('WAY','food'),os.environ.get('FULL')=='1'
 OP=1901858568; CHILD='yIL892ADGHKNPRJm'; plain=(J.fresh,J.beat); f=lambda x:' '.join('%.2f'%float(v) for v in x); torch.manual_seed(DICE)
-th=E.load([FILE]*M); opt=E.Adam(th); opts=torch.full((M,),OP,dtype=torch.int32,device=DEV); g=torch.Generator(device=DEV).manual_seed(DICE)
+th=E.load([FILE]*M); opt=E.Adam(th); LRS=os.environ.get('LRS'); LR=torch.tensor([float(x) for x in LRS.split(',')],device=DEV)[:,None] if LRS else LR; KEEP=int(os.environ.get('KEEP',1)); PAST=[]      # KEEP: how many days back a night can still go through (1: only the day just lived); LRS: one rate a copy, for searching
+opts=torch.full((M,),OP,dtype=torch.int32,device=DEV); g=torch.Generator(device=DEV).manual_seed(DICE)
 def exam():
     with torch.no_grad():
         p=E.named(th); a=Y.lives(p,[('@',400),('+',400)],OP,515001,True,T=256); b=Y.lives(p,[(k,150) for k in CHILD]+[('z',400),('x',400)],OP,515002,True,floors=(.2,)); o=torch.stack([b[k][0] for k in CHILD])
@@ -46,7 +47,7 @@ if __name__=='__main__':
     import shutil; shutil.rmtree(f'tmp/days/{TAG}',ignore_errors=True)
     for d in range(1,DAYS+1):
         t0=time.time(); rec,ate,fed=day(d)
-        t1=time.time()
+        t1=time.time(); PAST.append(rec); PAST[:]=PAST[-KEEP:]; rec={T:[torch.cat([q[T][j] for q in PAST],2) for j in range(4)] for T in rec} if KEEP>1 else rec
         if WAY!='none': night(rec)
         torch.save(dict(brain=[{k:v[m].clone().cpu() for k,v in E.named(th).items()} for m in range(M)]),f'out/snap/days_{TAG}_d{d}.pt'); print('   a day took %.0f s, the night %.0f s'%(t1-t0,time.time()-t1),flush=True); tell(d,ate,fed)
     print('END',TAG)
