@@ -15,7 +15,8 @@ def main():
     import numpy as np, torch, torch.nn as nn, bodies; from hands import Handed; from live import Store, wander, draw, exam, guess, checkpoint, ThreadPoolExecutor, D, DEV
     NAME,BIRTH,FROM,CH=sys.argv[1],int(sys.argv[2]),sys.argv[3],int(sys.argv[4]); T=80; P,C=64,16; say=lambda *x:print(time.strftime('%H:%M:%S'),*x,flush=True); QUICK=CH<500
     torch.manual_seed(BIRTH); torch.backends.cuda.matmul.allow_tf32=True; torch.backends.cudnn.benchmark=True; MEM=os.environ.get('MEMORY')
-    CHG=os.environ.get('CHANGE')
+    CHG=os.environ.get('CHANGE'); ME=os.environ.get('MINE')
+    if ME: from change import mine
     if CHG: from change import ChHanded,ChRecalling; m=(ChRecalling if MEM else ChHanded)().to(DEV)
     elif MEM: from recall import Recalling; m=Recalling().to(DEV)
     else: m=Handed().to(DEV)
@@ -34,11 +35,15 @@ def main():
     for u in range(CH):
         lr=3e-4*min(1,(u+1)/300)*(1 if u<.6*CH else .02+.98*(.5+.5*np.cos(np.pi*(u/CH-.6)/.4))); [x.update(lr=lr) for x in opt.param_groups]; e,a,d,w,se,sa=[y.to(DEV,non_blocking=True) for y in q.get()]
         se,sa=wander(se,sa,(0,)+draw(C)); e=torch.cat([e.float(),se],1); a=torch.cat([a.float(),sa],1); z=torch.rand(P+C,device=DEV); shut=(z<.05).expand(T,-1); deaf=((z>=.05)&(z<.25)).expand(T,-1); p=10
-        with torch.autocast('cuda',torch.bfloat16): v,b=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); tr=m.lay(mem,y,v*(~shut)[...,None],d) if MEM else None; y=m.about(y,w,tr) if MEM else m.about(y,w)
-        l,hit=guess(m,y.float(),v.float(),b.float()); cl,ch=m.lesson(y.float(),v.float()) if CHG else (l.new_zeros(()),l.new_zeros(())); opt.zero_grad(set_to_none=True); (l.mean()+cl).backward(); n=nn.utils.clip_grad_norm_(m.parameters(),1.)
+        with torch.autocast('cuda',torch.bfloat16): v,b=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); tr=m.lay(mem,y,v*(~shut)[...,None],d) if MEM else None; y0=y; y=m.about(y,w,tr) if MEM else m.about(y,w)
+        l,hit=guess(m,y.float(),v.float(),b.float()); cl,ch=m.lesson(y.float(),v.float()) if CHG else (l.new_zeros(()),l.new_zeros(())); me=l.new_zeros(2)
+        if ME:
+            with torch.autocast('cuda',torch.bfloat16): ml,me=mine(m,y0,v,d,w,tr)
+            cl=cl+ml
+        opt.zero_grad(set_to_none=True); (l.mean()+cl).backward(); n=nn.utils.clip_grad_norm_(m.parameters(),1.)
         if torch.isfinite(n): opt.step(); h=h2.detach().float(); mem=m.keep(tr) if MEM else None
         else: say('a broken push thrown away'); h=m.fresh(P+C,DEV)
-        was=e[-1].detach(); L.append(torch.cat([l.detach(),hit,ch.detach()[None]]))
-        if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(L).mean(0).tolist(); L=[]; say(f'{u+1}/{CH} {(u+1)/(time.time()-t0):.2f}/s | next of 768',' '.join(f'{x[6+2*i]:.2f}/{x[7+2*i]:.2f}' for i in range(3)),'| of 80 own',' '.join(f'{x[12+2*i]:.2f}/{x[13+2*i]:.2f}' for i in range(3)),f'| off {sum(x[:6])/6:.2f} | which change next, of 79: {x[-1]:.3f} | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')
+        was=e[-1].detach(); L.append(torch.cat([l.detach(),hit,ch.detach()[None],me.detach()]))
+        if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(L).mean(0).tolist(); L=[]; say(f'{u+1}/{CH} {(u+1)/(time.time()-t0):.2f}/s | next of 768',' '.join(f'{x[6+2*i]:.2f}/{x[7+2*i]:.2f}' for i in range(3)),'| of 80 own',' '.join(f'{x[12+2*i]:.2f}/{x[13+2*i]:.2f}' for i in range(3)),f'| off {sum(x[:6])/6:.2f} | which change next, of 79: {x[-3]:.3f} | which movement of mine: {x[-2]:.3f} (blind {x[-1]:.3f}) | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')
         if (u+1)%(20 if QUICK else 500)==0 or u+1==CH: read(); torch.save(m.state_dict(),f'{D}out/{NAME}.pt')
     say('real scenes never lived: own sound %.3f backwards %.3f strange %.3f'%exam(m,WE,WA)); say('END'); os._exit(0)
