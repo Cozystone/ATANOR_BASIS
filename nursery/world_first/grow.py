@@ -1,6 +1,6 @@
 """python go.py grow NAME BIRTH FROM STRETCHES      a new body at every stay (bodies.py).  Learns over stretches of 80 looks (10.7 s), so that trying and knowing can meet inside one.  64 lives in answering worlds, 16 go on with real scenes.  Nothing is emptied; only foresight teaches."""
 import os, sys, pickle, time, threading, queue
-def whose5(m,X,last,dev='cuda'):
+def whose5(m,X,last,dev='cuda',change=False):
     """two outcomes of two movements from one moment: which belongs to which?  chance .50; the names of the movements were drawn anew for this stay, so with nothing behind it nobody can know"""
     import torch, numpy as np, torch.nn.functional as F
     was=m.training; m.eval(); ok=[]
@@ -8,19 +8,21 @@ def whose5(m,X,last,dev='cuda'):
         for b in range(0,len(X),50):
             o=X[b:b+50]; t=lambda f:torch.from_numpy(np.stack([f(x) for x in o])).to(dev); e,a,d=t(lambda x:x[0][-last:]).transpose(0,1),t(lambda x:x[1][-last:]).transpose(0,1),t(lambda x:x[2][-last:]).transpose(0,1).long(); x,y=[torch.tensor([z[i] for z in o],device=dev) for i in (3,4)]
             with torch.autocast('cuda',torch.bfloat16):
-                v,w=[torch.cat(z) for z in zip(*[m.sense(e[k:k+10],a[k:k+10],e[k-1] if k else None) for k in range(0,last,10)])]; h,_=m.live(v,w,m.fresh(len(o),dev),did=d); mem=(m.lay(m.start(len(o),dev),h,v,d),) if hasattr(m,'lay') else (); h=h[-1]; q=[m.ahead(m.about(h,k,*mem).float(),0) for k in (x,y)]; p=[F.normalize(m.is_eye(m.sense(t(lambda x:x[i])[None],a[-1:],e[-1])[0][0]).float(),dim=-1) for i in (5,6)]
+                v,w=[torch.cat(z) for z in zip(*[m.sense(e[k:k+10],a[k:k+10],e[k-1] if k else None) for k in range(0,last,10)])]; h,_=m.live(v,w,m.fresh(len(o),dev),did=d); mem=(m.lay(m.start(len(o),dev),h,v,d),) if hasattr(m,'lay') else (); h=h[-1]; z=[m.about(h,k,*mem).float() for k in (x,y)]; f=[m.sense(t(lambda x:x[i])[None],a[-1:],e[-1])[0][0].float() for i in (5,6)]; q=[m.coming(k) if change else m.ahead(k,0) for k in z]; p=[m.came(k-v[-1].float()) if change else F.normalize(m.is_eye(k).float(),dim=-1) for k in f]
             g=((q[0]-q[1])*(p[0]-p[1])).sum(1); ok.append((g>0).float()+.5*(g==0).float())
     m.train(was); return float(torch.cat(ok).mean())
 def main():
     import numpy as np, torch, torch.nn as nn, bodies; from hands import Handed; from live import Store, wander, draw, exam, guess, checkpoint, ThreadPoolExecutor, D, DEV
     NAME,BIRTH,FROM,CH=sys.argv[1],int(sys.argv[2]),sys.argv[3],int(sys.argv[4]); T=80; P,C=64,16; say=lambda *x:print(time.strftime('%H:%M:%S'),*x,flush=True); QUICK=CH<500
     torch.manual_seed(BIRTH); torch.backends.cuda.matmul.allow_tf32=True; torch.backends.cudnn.benchmark=True; MEM=os.environ.get('MEMORY')
-    if MEM: from recall import Recalling; m=Recalling().to(DEV)
+    CHG=os.environ.get('CHANGE')
+    if CHG: from change import ChHanded,ChRecalling; m=(ChRecalling if MEM else ChHanded)().to(DEV)
+    elif MEM: from recall import Recalling; m=Recalling().to(DEV)
     else: m=Handed().to(DEV)
-    if FROM!='blank': g=m.load_state_dict(torch.load(f'{D}out/{FROM}.pt',weights_only=True),strict=not MEM); say('newly born parts',g.missing_keys)
+    if FROM!='blank': g=m.load_state_dict(torch.load(f'{D}out/{FROM}.pt',weights_only=True),strict=not(MEM or CHG)); say('newly born parts',g.missing_keys)
     mem=m.start(P+C,DEV) if MEM else None
     X,Y=pickle.load(open(D+'out/bodies.pkl','rb')); X,Y=X[:600 if not QUICK else 100],Y[:300 if not QUICK else 50]; WE,WA=np.load(D+'data/watch_eye.npy'),np.load(D+'data/watch_ear.npy'); S=Store(); r=np.random.default_rng(BIRTH); q=queue.Queue(3)
-    read=lambda: say('   my hand in worlds never lived, after 4 30 120 240 looks:',' '.join(f'{whose5(m,X,k):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k):.3f}' for k in (4,240)))
+    read=lambda: say('   my hand in worlds never lived, after 4 30 120 240 looks:',' '.join(f'{whose5(m,X,k):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k):.3f}' for k in (4,240)),*(['|| by the change it foresees:',' '.join(f'{whose5(m,X,k,change=True):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k,change=True):.3f}' for k in (4,240))] if CHG else []))
     def bring():
         many=bodies.ManyBodies(P,bodies.lived(),BIRTH)
         with ThreadPoolExecutor(2) as ex:
@@ -33,10 +35,10 @@ def main():
         lr=3e-4*min(1,(u+1)/300)*(1 if u<.6*CH else .02+.98*(.5+.5*np.cos(np.pi*(u/CH-.6)/.4))); [x.update(lr=lr) for x in opt.param_groups]; e,a,d,w,se,sa=[y.to(DEV,non_blocking=True) for y in q.get()]
         se,sa=wander(se,sa,(0,)+draw(C)); e=torch.cat([e.float(),se],1); a=torch.cat([a.float(),sa],1); z=torch.rand(P+C,device=DEV); shut=(z<.05).expand(T,-1); deaf=((z>=.05)&(z<.25)).expand(T,-1); p=10
         with torch.autocast('cuda',torch.bfloat16): v,b=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); tr=m.lay(mem,y,v*(~shut)[...,None],d) if MEM else None; y=m.about(y,w,tr) if MEM else m.about(y,w)
-        l,hit=guess(m,y.float(),v.float(),b.float()); opt.zero_grad(set_to_none=True); l.mean().backward(); n=nn.utils.clip_grad_norm_(m.parameters(),1.)
+        l,hit=guess(m,y.float(),v.float(),b.float()); cl,ch=m.lesson(y.float(),v.float()) if CHG else (l.new_zeros(()),l.new_zeros(())); opt.zero_grad(set_to_none=True); (l.mean()+cl).backward(); n=nn.utils.clip_grad_norm_(m.parameters(),1.)
         if torch.isfinite(n): opt.step(); h=h2.detach().float(); mem=m.keep(tr) if MEM else None
         else: say('a broken push thrown away'); h=m.fresh(P+C,DEV)
-        was=e[-1].detach(); L.append(torch.cat([l.detach(),hit]))
-        if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(L).mean(0).tolist(); L=[]; say(f'{u+1}/{CH} {(u+1)/(time.time()-t0):.2f}/s | next of 768',' '.join(f'{x[6+2*i]:.2f}/{x[7+2*i]:.2f}' for i in range(3)),'| of 80 own',' '.join(f'{x[12+2*i]:.2f}/{x[13+2*i]:.2f}' for i in range(3)),f'| off {sum(x[:6])/6:.2f} | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')
+        was=e[-1].detach(); L.append(torch.cat([l.detach(),hit,ch.detach()[None]]))
+        if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(L).mean(0).tolist(); L=[]; say(f'{u+1}/{CH} {(u+1)/(time.time()-t0):.2f}/s | next of 768',' '.join(f'{x[6+2*i]:.2f}/{x[7+2*i]:.2f}' for i in range(3)),'| of 80 own',' '.join(f'{x[12+2*i]:.2f}/{x[13+2*i]:.2f}' for i in range(3)),f'| off {sum(x[:6])/6:.2f} | which change next, of 79: {x[-1]:.3f} | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')
         if (u+1)%(20 if QUICK else 500)==0 or u+1==CH: read(); torch.save(m.state_dict(),f'{D}out/{NAME}.pt')
     say('real scenes never lived: own sound %.3f backwards %.3f strange %.3f'%exam(m,WE,WA)); say('END'); os._exit(0)
