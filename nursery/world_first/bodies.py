@@ -1,10 +1,10 @@
 """A new body at every stay (12-27).  In step two's first look the child learnt by heart what each button does in each of 72 worlds (.70 there) and hardly found it out in new ones (.56).  Here nothing can be learnt by heart: at every stay it gets five movements of the eighteen, under names drawn anew, and the world may be mirrored or have its colours changed about.  What a movement does can only be known by trying it during the stay.
 The hand still moves by itself (restless, held 1 to 16 looks), now among its five."""
-import numpy as np, multiprocessing as mp; from worlds import World, Many, KEPT, lived
+import os, numpy as np, multiprocessing as mp; STAY=float(os.environ.get('STAY',1)); from worlds import World, Many, KEPT, lived
 class Body(World):
     def __init__(s,names,seed,plain=False): s.plain=plain; super().__init__(names,seed)
     def go(s):
-        super().go(); g=s.g; s.real=g.choice(18,5,replace=False); s.name5=g.choice(18,5,replace=False); s.flip=not s.plain and g.random()<.5; s.col=np.arange(3) if s.plain or g.random()<.3 else g.permutation(3); s.neg=not s.plain and g.random()<.15; s.rest=g.random()*.4; s.hold=0; s.next()
+        super().go(); s.left=int(s.left*STAY); g=s.g; s.real=g.choice(18,5,replace=False); s.name5=g.choice(18,5,replace=False); s.flip=not s.plain and g.random()<.5; s.col=np.arange(3) if s.plain or g.random()<.3 else g.permutation(3); s.neg=not s.plain and g.random()<.15; s.rest=g.random()*.4; s.hold=0; s.next()
     def next(s):
         if s.hold<=0: s.now=0 if s.g.random()<s.rest else int(s.g.integers(5)); s.hold=int(np.exp(s.g.random()*np.log(17)))
         s.hold-=1; return s.now

@@ -45,7 +45,10 @@ def wants(m,X,last=240,off=16,k=2,dev='cuda',how='own'):
     was=m.training; m.eval(); R=[]
     for b in range(0,len(X),25):
         o=X[b:b+25]; B=len(o); t=lambda i:torch.from_numpy(__import__('numpy').stack([x[i] for x in o])).to(dev); e,a,d=[t(i).transpose(0,1)[-last:] for i in (0,1,2)]; d=d.long(); five=t(3).long(); fl=t(4)[:,:,:off].flatten(0,1).transpose(0,1); al=t(5)[:,:,:off].flatten(0,1).transpose(0,1)
-        with torch.autocast('cuda',torch.bfloat16): v,s=[torch.cat(z) for z in zip(*[m.sense(e[j:j+20],a[j:j+20],e[j-1] if j else None) for j in range(0,last,20)])]; h,_=m.live(v,s,m.fresh(B,dev),did=d); mem=m.lay(m.start(B,dev),h,v,d); q=torch.stack([m.coming(m.about(h[-1],five[:,j],mem).float(),k) for j in range(5)],1); w=m.sense(fl[-1:],al[-1:],fl[-2] if off>1 else e[-1].repeat_interleave(5,0))[0][0].float().view(B,5,-1)
+        with torch.autocast('cuda',torch.bfloat16): v,s=[torch.cat(z) for z in zip(*[m.sense(e[j:j+20],a[j:j+20],e[j-1] if j else None) for j in range(0,last,20)])]; h,_=m.live(v,s,m.fresh(B,dev),did=d); mem=m.start(B,dev)
+        with torch.autocast('cuda',torch.bfloat16):
+            for j in range(0,last,80): mem=m.lay(m.keep(mem) if j else mem,h[j:j+80],v[j:j+80],d[j:j+80])
+        q=torch.stack([m.coming(m.about(h[-1],five[:,j],mem).float(),k) for j in range(5)],1); w=m.sense(fl[-1:],al[-1:],fl[-2] if off>1 else e[-1].repeat_interleave(5,0))[0][0].float().view(B,5,-1)
         S=torch.einsum('bjz,bwz->bwj',q,m.came(w-v[-1].float()[:,None])); n=ST[k]
         if how=='five': S=S-S.mean(1,keepdim=True)
         elif how=='own' and last>n: dv=v[n:].float()-v[:-n].float(); g=(dv.norm(dim=2)>.5).float(); U=torch.einsum('bjz,tbz->tbj',q,m.came(dv)); S=S-((U*g[...,None]).sum(0)/g.sum(0).clamp(min=1)[:,None])[:,None]

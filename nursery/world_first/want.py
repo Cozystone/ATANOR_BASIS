@@ -16,4 +16,4 @@ def one(x):
 def branches(names,seed,n,warm=240,hold=16,procs=6):
     with mp.Pool(procs) as p: return p.map(one,[(names,seed*100000+i,warm,hold) for i in range(n)],chunksize=2)
 if __name__=='__main__':
-    import sys,pickle,os; f=f'D:/ATANOR-experiments/world-first/out/want_{sys.argv[1]}.pkl'; X=branches(KEPT,int(sys.argv[1]),int(sys.argv[2])); pickle.dump(X,open(f,'wb')); print(len(X),'moments; worlds',len({x[-1] for x in X}))
+    import sys,pickle,os; f=f'D:/ATANOR-experiments/world-first/out/want_{sys.argv[1]}.pkl'; X=branches(KEPT,int(sys.argv[1]),int(sys.argv[2]),*(int(k) for k in sys.argv[3:])); pickle.dump(X,open(f,'wb')); print(len(X),'moments; worlds',len({x[-1] for x in X}))
