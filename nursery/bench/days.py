@@ -22,6 +22,11 @@ def exam():
     with torch.no_grad():
         p=E.named(th); a=Y.lives(p,[('@',400),('+',400)],OP,515001,True,T=256); b=Y.lives(p,[(k,150) for k in CHILD]+[('z',400),('x',400)],OP,515002,True,floors=(.2,)); o=torch.stack([b[k][0] for k in CHILD])
     return a['@'][1],a['+'][1],o.mean(0),b['z'][0],b['x'][0],o
+LINE=os.environ.get('LINE')=='1'; WARM,LEN=int(os.environ.get('WARM',128)),256      # LINE=1 (12-27, after the self-review): the night goes through the day in the order it was lived, in stretches that run on through the doors
+def pieces(ls):
+    """the day as stretches of WARM+LEN looks.  In the first WARM the mind only gets back to where it was; it learns from the LEN after them.  Every look but the first WARM of the day is learnt from once"""
+    n=(len(ls[0][1])-WARM)//LEN; at=(torch.arange(n)*LEN)[:,None]+torch.arange(WARM+LEN)
+    return [torch.stack([l[j][at.t()] for l in ls]).to(DEV) for j in range(6)]
 def day(d):      # every copy lives its day in a process of its own (bench/awake.py), then the days are laid side by side
     import subprocess; W=f'tmp/days/{TAG}'; os.makedirs(W,exist_ok=True); p=E.named(th); ps=[]
     for m in range(M):
@@ -30,6 +35,7 @@ def day(d):      # every copy lives its day in a process of its own (bench/awake
         ps.append(subprocess.Popen([sys.executable,'bench/awake.py',f'{W}/brain{m}.pt',f'{W}/state{m}.pt',O,str(DAY),str(d),str(DICE+m*37),'1' if FULL else '0'],stdout=subprocess.DEVNULL))
     assert all(q.wait()==0 for q in ps); out=[torch.load(f'{W}/day{m}.pt',weights_only=False) for m in range(M)]
     for m,o in enumerate(out): torch.save(o['state'],f'{W}/state{m}.pt')
+    if LINE: return {'line':pieces([o['line'] for o in out])},{k:[o['ate'][k] for o in out] for k in ('@','+')},[o['fed'] for o in out]
     return {T:[torch.cat([o['rec'][T][j] for o in out],0).to(DEV) for j in range(4)] for T in out[0]['rec']},{k:[o['ate'][k] for o in out] for k in ('@','+')},[o['fed'] for o in out]
 @torch.no_grad()
 def again(X,a):      # what this brain, with nothing in memory, would think at every look of the day
@@ -42,13 +48,18 @@ def hungry(X,r,s):
     for t in range(r.shape[1]): X[:,t,:,32]=b; n=(b+s[:,t]-d[:,t]).clamp(.2,1); R[:,t]=W_(n)-W_(b); b=n
     return X,R
 HUNGRY=os.environ.get('HUNGRY')=='1'
+def heard(a,q): m=torch.ones_like(a); (m[:,:WARM].zero_() if len(q)>4 else None); return m      # which looks are learnt from
 def night(rec):
     Zs=[]
-    for T,(X,a,r,s) in rec.items():
+    for T,q_ in rec.items():
+        X,a,r,s=q_[:4]
         if HUNGRY: X,r=hungry(X,r,s)
-        lp,v=again(X,a); one=torch.ones_like(r); Zs.append((X.contiguous(),a.contiguous(),lp.contiguous(),v.contiguous(),r.contiguous(),torch.ones_like(a),None,torch.full_like(a,0|1<<2|2<<4|3<<6),one,s.contiguous()))
-    gam={64:.95,256:.90}; gs=[gam[T] for T in rec]; cuts=[max(1,z[1].shape[2]*z[1].shape[1]//4//16384) for z in Zs]
-    if HOLDS: weigh(Zs[list(rec).index(64)],.95)
+        lp,v=again(X,a); one=torch.ones_like(r); Zs.append((X.contiguous(),a.contiguous(),lp.contiguous(),v.contiguous(),r.contiguous(),heard(a,q_),None,torch.full_like(a,0|1<<2|2<<4|3<<6),one,s.contiguous()))
+    gam={64:.95,256:.90,'line':.95}; gs=[gam[T] for T in rec]; cuts=[max(1,z[1].shape[2]*z[1].shape[1]//4//16384) for z in Zs]
+    if HOLDS:
+        Z=list(Zs[0 if LINE else list(rec).index(64)])
+        if LINE: k=rec['line'][5]; Z[5]=Z[5]*((k!=ord('@'))&(k!=ord('+'))).to(torch.uint8)
+        weigh(Z,.95)
     if WAY=='food': return E.learn_many(th,opt,Zs,g,opts=opts,gams=gs,lr=LR,epochs=EP,parts=4,cuts=cuts)
     ks=[]
     for (X,a,LP,VV,R,mk,_,hand,DT,FE),gm in zip(Zs,gs): EL,EW=E.gone(DT,opts); ks.append((X,a,LP,torch.zeros_like(R),E.gae(R,VV,mk,gm,.95,DT)+VV,FE,mk,hand,torch.zeros(*a.shape,E.XL,device=DEV),EL,EW))
@@ -66,7 +77,7 @@ if __name__=='__main__':
     import shutil; shutil.rmtree(f'tmp/days/{TAG}',ignore_errors=True)
     for d in range(1,DAYS+1):
         t0=time.time(); rec,ate,fed=day(d)
-        t1=time.time(); PAST.append(rec); PAST[:]=PAST[-KEEP:]; rec={T:[torch.cat([q[T][j] for q in PAST],2) for j in range(4)] for T in rec} if KEEP>1 else rec
+        t1=time.time(); PAST.append(rec); PAST[:]=PAST[-KEEP:]; rec={T:[torch.cat([q[T][j] for q in PAST],2) for j in range(len(rec[T]))] for T in rec} if KEEP>1 else rec
         if WAY!='none': night(rec)
         torch.save(dict(brain=[{k:v[m].clone().cpu() for k,v in E.named(th).items()} for m in range(M)]),f'out/snap/days_{TAG}_d{d}.pt'); print('   a day took %.0f s, the night %.0f s'%(t1-t0,time.time()-t1),flush=True); tell(d,ate,fed)
     print('END',TAG)
