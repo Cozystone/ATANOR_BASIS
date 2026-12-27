@@ -4,13 +4,13 @@
 3 the world run backwards: does it foresee worse than forwards?  Share of clips (one half = nothing noticed).  Sight only, ears covered.
 4 a strange sound: the clip with another clip's sound: does it foresee sight and sound worse?"""
 import sys, csv, time, numpy as np, torch, torch.nn.functional as F; from brain import *
-NAME=sys.argv[1]; TR=int(sys.argv[2]) if len(sys.argv)>2 else 9000; D='D:/ATANOR-experiments/world-first/'; DEV='cuda'; EY,EA=np.load(D+'data/eye.npy',mmap_mode='r'),np.load(D+'data/ear.npy',mmap_mode='r'); names=open(D+'data/names.txt').read().split('\n'); K=len(names); N=K-1600
+NAME=sys.argv[1]; TR=int(sys.argv[2]) if len(sys.argv)>2 else 9000; D='D:/ATANOR-experiments/world-first/'; DEV='cuda'; torch.cuda.set_per_process_memory_fraction(.25); EY,EA=np.load(D+'data/eye.npy',mmap_mode='r'),np.load(D+'data/ear.npy',mmap_mode='r'); names=open(D+'data/names.txt').read().split('\n'); K=len(names); N=K-1600
 kind={f'{a}_{int(b)}.mp4':c for a,b,c,_ in csv.reader(open('D:/atanor_data/vggsound/vggsound.csv',encoding='utf-8'))}; ks=sorted(set(kind.values())); lab=torch.tensor([ks.index(kind[n]) if n in kind else -1 for n in names]); print('kinds',len(ks),'clips without a name',int((lab<0).sum()))
 def load(i): i=np.asarray(i); return torch.from_numpy(np.stack([EY[j] for j in i])).to(DEV).transpose(0,1),torch.from_numpy(np.stack([EA[j] for j in i])).to(DEV).view(len(i),80,10,64).transpose(0,1)
 @torch.no_grad()
 def run(m,e,a,deaf=False):
     n=e.shape[1]
-    with torch.autocast('cuda',torch.bfloat16): v,w=m.sense(e,a); y,_=m.live(v,w,m.fresh(n,DEV),None,torch.ones(80,n,dtype=torch.bool,device=DEV) if deaf else None)
+    with torch.autocast('cuda',torch.bfloat16): v,w=[torch.cat(x) for x in zip(*[m.sense(e[t:t+10],a[t:t+10],e[t-1] if t else None) for t in range(0,80,10)])]; y,_=m.live(v,w,m.fresh(n,DEV),None,torch.ones(80,n,dtype=torch.bool,device=DEV) if deaf else None)
     return y.float(),v.float(),w.float()
 def reader(X,Y,Xt,Yt):
     best=0; mu,sd=X.mean(0),X.std(0)+1e-4; X,Xt=((X-mu)/sd).to(DEV),((Xt-mu)/sd).to(DEV); Y,Yt=Y.to(DEV),Yt.to(DEV); cut=len(X)*9//10; out=[]
@@ -29,7 +29,7 @@ for who in (NAME,NAME+'_blank'):
     hit=n_=0; back=[]; odd=[]
     for b in range(16):
         e,a=load(range(N+b*B,N+b*B+B)); y,v,w=run(m,e,a,True); _,mk=m.marks(v,w); S=0
-        for i,k in enumerate(AHEAD): p=m.ahead(y[8:80-k],2*i+1); S=S+torch.einsum('tbz,scz->bc',p,mk[8:])/len(p)/72 if False else S+p.mean(0)@F.normalize(mk[8:].mean(0),dim=-1).T
+        for i,k in enumerate(AHEAD): p=m.ahead(y[8:80-k],2*i+1); S=S+p.mean(0)@F.normalize(mk[8:].mean(0),dim=-1).T
         hit+=int((S.argmax(1)==torch.arange(B,device=DEV)).sum()); n_+=B
         def off(y,v,w,only=None):      # how badly each clip was foreseen, against moments of all hundred clips
             E=m.marks(v,w); s=0

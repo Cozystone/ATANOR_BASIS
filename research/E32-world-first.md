@@ -14,3 +14,7 @@ Not claimed: that this is living. It does not act yet. That is the second step.
 ③ run backwards, foresees worse: at least .65 of clips (one half = nothing noticed). Never taught, never met in rearing.
 ④ told, no line: another clip's sound.
 First look: one birth. Goes on if two of three are met; said to hold only after four births.
+
+### 17:02 First childhood begins; step two is built
+Clips ready: 21,128 (76 could not be read), 19,528 lived, 1,600 kept. Birth 5001, 30 passes. After 200 scenes it picks the true next look out of 768 moments .31 of the time (chance .0013), the next sound .22, two seconds on .06 and .05. These are lived clips; the exam is on others.
+Step two (`worlds.py`, `hands.py`), built, not begun: 88 answering worlds from ale-py (72 lived, 16 kept), sight and the console's own sound, 18 acts, no score handed on, 12,500 looks a second for 96 lives. The hand moves by itself at first: designer-given, paid by nothing, to go when it has reasons of its own.
