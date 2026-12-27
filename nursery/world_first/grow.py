@@ -17,7 +17,9 @@ def main():
     torch.manual_seed(BIRTH); torch.backends.cuda.matmul.allow_tf32=True; torch.backends.cudnn.benchmark=True; MEM=os.environ.get('MEMORY')
     CHG=os.environ.get('CHANGE'); ME=os.environ.get('MINE')
     if ME: from change import mine
-    if CHG: from change import ChHanded,ChRecalling; m=(ChRecalling if MEM else ChHanded)().to(DEV)
+    if os.environ.get('CERE'): from cere import Cere; m=Cere().to(DEV)
+    elif os.environ.get('AGAIN'): from again import Again; m=Again().to(DEV)
+    elif CHG: from change import ChHanded,ChRecalling; m=(ChRecalling if MEM else ChHanded)().to(DEV)
     elif MEM: from recall import Recalling; m=Recalling().to(DEV)
     else: m=Handed().to(DEV)
     if FROM!='blank': g=m.load_state_dict(torch.load(f'{D}out/{FROM}.pt',weights_only=True),strict=not(MEM or CHG)); say('newly born parts',g.missing_keys)
@@ -45,5 +47,5 @@ def main():
         else: say('a broken push thrown away'); h=m.fresh(P+C,DEV)
         was=e[-1].detach(); L.append(torch.cat([l.detach(),hit,ch.detach()[None],me.detach()]))
         if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(L).mean(0).tolist(); L=[]; say(f'{u+1}/{CH} {(u+1)/(time.time()-t0):.2f}/s | next of 768',' '.join(f'{x[6+2*i]:.2f}/{x[7+2*i]:.2f}' for i in range(3)),'| of 80 own',' '.join(f'{x[12+2*i]:.2f}/{x[13+2*i]:.2f}' for i in range(3)),f'| off {sum(x[:6])/6:.2f} | which change next, of 79: {x[-3]:.3f} | which movement of mine: {x[-2]:.3f} (blind {x[-1]:.3f}) | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')
-        if (u+1)%(20 if QUICK else 500)==0 or u+1==CH: read(); torch.save(m.state_dict(),f'{D}out/{NAME}.pt')
+        if (u+1)%(50 if QUICK else 500)==0 or u+1==CH: say('   trust in its pages',m.trust.tolist()) if hasattr(m,'trust') else None; read(); torch.save(m.state_dict(),f'{D}out/{NAME}.pt')
     say('real scenes never lived: own sound %.3f backwards %.3f strange %.3f'%exam(m,WE,WA)); say('END'); os._exit(0)
