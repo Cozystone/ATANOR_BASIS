@@ -62,3 +62,23 @@ Designer-given: the hand's own restlessness, 18 acts, the choice of worlds, how 
 
 ### 19:08 The hand moves; a mistake of mine in the fetching
 `h1` and its twin `h0` began at 19:05. The first new file (`vggsound_02`) gave only 7 clips of 10,000: a clip read out of the archive was opened twice without being wound back. Mended, tried on 120 clips of the real archive (none lost), the file is fetched again; from now on a fetched file is not dropped when more than a tenth of it is lost.
+
+### 20:11 The hand: known by heart where it lived, not found out where it did not. A new body at every stay
+**Readings of the first look so far** (which outcome belongs to which act, chance .50; 400 moments each):
+| stretches | child `h1`, never lived | lived | twin `h0` without the early watching, never lived | lived |
+|---|---|---|---|---|
+| 1,000 | .575 | .585 | .498 | .618 |
+| 3,000 | .575 | .657 | .623 | .632 |
+| 5,000 | .560 | .695 | .567 | .692 |
+| 6,000 | .548 | .715 | .560 | .710 |
+
+It climbs in the 72 lived worlds and stands still in the 16 others; 120 looks behind it are no better than 4. It learnt by heart what each button does in each world, it does not find out. The early watching brought nothing that shows (line ③ not met at half way). `h0` was stopped at 6,200 of 12,000 for want of memory, so ③ gets no final reading and counts as not met. `h1` runs to its end for ① and ②.
+**The same trouble a third time today** (scenes known by heart, rooms known by heart, worlds known by heart). So the change is not more worlds but a childhood in which knowing by heart is no use: `bodies.py`. At every stay (30 to 90 s) the child gets five movements of the eighteen, under names drawn anew; the world may be mirrored or its colours changed about. What a movement does can only be known by trying it there. Designer-given. The stretch it learns over goes from 5 to 10.7 s, real scenes from a third to a fifth of the lives.
+**The exam, priced first** (`bodies.pkl`: 600 moments in the 16 worlds never lived, plain colours, five movements under new names, 240 looks of trying, both movements tried at least six times): a mindless habit that keeps the mean change each movement brought gets .498 after 4 looks, .519 after 30, .609 after 120, **.689 after 240**. So the answer is there to be found.
+**Lines, before any reading of the reared child** (`h2`: starts from `h1` at 5,000; 3,500 stretches, as much lived as `h1` still has before it):
+① after 240 looks at least .70 (above the habit).
+② at least .15 better after 240 looks than after 4: found out there and then.
+③ at least .10 above `h1` at its end, read on the same moments.
+One birth, a first look.
+
+**Trouble of my own making:** the helper processes of the worlds each loaded the whole brain library, 1.6 GB apiece, 48 of them; the swap file on D: grew to 104 GB and the disk ran full at 20:02. The fetching broke off, the fourth file was dropped. Helpers now come through a light door (`go.py`). The fetching stays off for now: 38,204 scenes are on hand, and experience of its own is the main thing now.
