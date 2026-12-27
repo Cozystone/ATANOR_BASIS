@@ -1,4 +1,4 @@
-"""python go.py grow NAME BIRTH FROM STRETCHES      a new body at every stay (bodies.py).  Learns over stretches of 80 looks (10.7 s), so that trying and knowing can meet inside one.  64 lives in answering worlds, 16 go on with real scenes.  Nothing is emptied; only foresight teaches."""
+"""python go.py grow NAME BIRTH FROM STRETCHES      a new body at every stay (bodies.py).  Learns over stretches of 80 looks (10.7 s), so that trying and knowing can meet inside one.  64 lives in answering worlds, 16 go on with real scenes.  Nothing is emptied; what teaches is foresight, and with MINE or STROKES also the question which of its own movements made a change, nearly the question of the exam (12-28: this line used to say that only foresight teaches)."""
 import os, sys, pickle, time, threading, queue
 def whose5(m,X,last,dev='cuda',change=False):
     """two outcomes of two movements from one moment: which belongs to which?  chance .50; the names of the movements were drawn anew for this stay, so with nothing behind it nobody can know"""

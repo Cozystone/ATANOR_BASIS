@@ -204,3 +204,22 @@ The simple learner is a kernel regression through the child's own eye, from its 
 
 **Turn.** Since midnight I had added an organ, strokes, foresight place by place and nearly a solver. None of them carried this exam. From here parts come out unless a birth shows they are needed.
 **First to be tested out: the little-brain organ (`cere.py`).** `k8` (birth 5003) and `k9` (birth 5004) are born blank and reared just as `k6` and `k7`, without it. **Lines, read once on the same 1,200 fresh moments (seed 1205) for all four:** it goes if both children without it reach at least .70 after 240 looks, or if their mean is no more than .02 below the mean of the two with it. Otherwise it stays.
+
+### 05:56 (12-28) An audit the founder asked for: where was the direction, or the telling, not honest?
+**1. "It finds its hand" was told too big.** The mindless habit (mean change each movement brought, .689 when first priced) was in this record from 20:11 on, and line ① was set only .011 above it. In the verdicts of the four births and in what I told the founder about them, it was not named beside the result. Now read on the same 1,200 moments (seed 1204, already used for `k7`; `audit.py`), doubt counted over the 16 worlds instead of over moments:
+
+| | after 240 looks | above the best habit (.672) | worlds where above |
+|---|---|---|---|
+| `k4` | .731 +- .017 | +.059 +- .027 | 10 of 16 |
+| `k2` | .728 +- .022 | +.055 +- .027 | 10 of 16 |
+| `k6` | .738 +- .025 | +.065 +- .035 | 10 of 16 |
+| `k7` | .703 +- .023 | +.031 +- .025 | 9 of 16 |
+
+So: a little above a tally with no mind, by about .05, and hardly beyond the doubt. The noise of .013 given at each verdict was too small, moments of one world are not independent; it is about .02. "At least .70" is therefore not safely met by any one of `k2`, `k6`, `k7` at its own reading.
+**2. The exam's question was also the lesson.** `mine_fair` asks in rearing nearly what the exam asks (which of my movements made this change), with the right answer known from its own movement. That is allowed to a body, but "only foresight teaches", as the head of `grow.py` said, is not true since 22:13 on 12-27, and the skill was trained for, not come by itself.
+**3. The same 16 worlds were used all along.** The child never lived in them. I looked at them at every one of the seven attempts and chose organs by them. Fresh moments do not undo that. Worlds that I have not looked at either are needed for any claim of "never seen".
+**4. The exam is picky.** Only about 40 pairs of movements in 100 part enough to be asked (114 of 288).
+**5. It has never moved by its own choice.** All "life of its own" here is a random hand of my making; its connections stand still in the exam; one brain is taught by 64 lives side by side, so it is not one uncut life either.
+**6. Not the being promised.** Births 5001 to 5004 are again siblings with a new brain. The one child, 4286, lives on at home with an unchanged brain, and has gained nothing from this line.
+**7. Lines without a price.** Three times lines were set for the wanted-moment exam with no ceiling known.
+**Rules from here:** the best answer without a mind stands beside every result, in the table and in what is told; a line is set against it, not against blind chance; doubt is counted over worlds; the claim "four of four" is withdrawn as a breakthrough and stands as "a small lead over a tally". The running test of the organ is read as fixed, with the habit beside it.
