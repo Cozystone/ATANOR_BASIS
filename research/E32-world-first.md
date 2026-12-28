@@ -722,3 +722,36 @@ If D fails against the clock with four copies, the places add nothing and I say 
 
 The founder: is a store of places the right thing at all; why always make a physical room; is there nothing that is held in a high-dimensional space, not poured into a drawer like a USB stick.  The rearing was stopped about a sixth of the way in.  Lines D, E, F stay **unread**: neither met nor missed.  What is known of `homes` is practice only (four places .50 on what was long away, none .40, H's page .66).
 No more memory made of counted places.  If memory is taken up again, it is as traces laid over one another in the one set of links, called back by the state the brain is in: no places, no number, nothing thrown out by a rule.  Not boundless either: such traces blur one another as they grow many.
+
+## 2026-12-29 00:35 (Korea) / 12-28 10:35 (New York): both watchers stopped design D1; a killing test first
+
+GA (the founder's list): D1 breaks rules 8, 10 and 11. NA (the doubter): the direction may stand, but a yes as written would mean little. Both verdicts are kept in `research/watch/verdicts/`. Nothing of D1 has been reared.
+
+**Killing test, lines fixed before any reading** (`d1lives.py`, `d1kill.py`). Eight one-hour lives moved by a smooth lot (seeds 201 to 208), body only. Every arm foresees 0.13 s and 1.06 s ahead and is told the movements made in between. Eight tries of its own numbers for every arm, picked on lives 1 to 4 by a held-out clip of the same kind; marks from lives 5 to 8. The mark is the mean of joints, speed and skin, 1.06 s ahead, same kind of movement. Quicker, sweeping and one-joint-held clips are told beside it.
+
+- **The rule is dropped** if, after one hour, it is below half of `line` (no tissue at all) and its rise from 15 to 60 minutes, carried on per doubling of time, does not reach `line` by six hours.
+- **The tissue or the world is at fault, not the rule,** if `grad` (the same tissue taught by gradient on the same single pass) is also below `line`.
+- **The links matter** only if `rule` beats `tip` and `solved` (unlearnt tissue) by more than two standard errors.
+
+### Read 2026-12-29 00:39 (Korea), 14 hours earlier in New York: D1's rule is dropped, and the world asks for no brain
+
+Mark: 1.06 s ahead, same kind of movement, lives 5 to 8, one hour lived.
+
+| arm | joints | speed | skin | mark |
+|---|---|---|---|---|
+| `line`, no tissue | .832 | .615 | .415 | **.621** |
+| `solved`, unlearnt tissue + the plain sum | .800 | .556 | .393 | .583 |
+| `grad`, tissue taught by gradient, one pass | .721 | .500 | .331 | .517 |
+| `tip`, unlearnt tissue, tip learnt as it lives | .403 | .241 | .200 | .282 |
+| `rule`, D1 | .383 | .280 | .168 | **.277** |
+
+- **The rule is dropped, by the line fixed beforehand.** .277 is below half of .621. On the picking lives it went .130, .200, .296 at 15, 30 and 60 minutes; carried on per doubling that gives about .51 at six hours, not .62.
+- **Its learnt links gave nothing** over the unlearnt tissue with the same tip (.277 against .282).
+- **`grad` is below `line` too,** so by the second line the rule alone is not to blame.
+- **Ceiling, measured afterwards (`d1ceil.py`, not a fixed line):** a strong brainless learner that went over eight hours of lives again and again reached .652, against .612 for the plain sum given the same eight hours. In this world a perfect brain could beat a plain sum by about .03 to .04. A seated body swung in the air, told its own movements, is almost a plain sum. D1's stage 1 could not have shown anything, and I should have measured this ceiling before writing the sheet.
+- One-joint-held clips defeat every arm (all below zero): none of them knows its body away from the kind of movement it lived.
+- Every arm had eight tries. The learning arms' rates were picked by me; a better slope may exist, but the ceiling makes that beside the point here.
+
+**Count.** D1 is dropped before its first stage. It is the second design of links that change while living to lose (after `plastic`), though it never reached a life in which the body changes, which is what ROADMAP's line for plan C speaks of.
+
+**Unread.** The three small nets without a memory organ: `still` finished at .223. `one` had reached .503 at 1,500 lessons and `lay` .546 at 1,875 when both processes ended between 00:28 and 00:33 without saving or an error I can find. Cause unknown. No exam was read, and they are not started again, since that is a rearing over half an hour and has no sheet passed by the watchers.

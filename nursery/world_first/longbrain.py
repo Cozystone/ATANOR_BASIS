@@ -39,6 +39,7 @@ def net(kind,H=384,K=192,dev='cuda'):
                 if t%s.every==s.every-1: kept=(kept+[cur])[-s.K:]; Ek=(Ek+[Ec])[-s.K:]
             s.watch=torch.stack(W,1).detach(); return torch.stack(R,1)
     if kind=='keeps': return Keeps().to(dev)
+    if kind in('one','lay','still'): import onenet; return onenet.One(kind).to(dev)
     if kind=='bodies': return Bodies().to(dev)
     if kind=='pages': return Pages().to(dev)
     class M(nn.Module):
