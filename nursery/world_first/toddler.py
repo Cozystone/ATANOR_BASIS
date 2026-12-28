@@ -12,6 +12,7 @@ def thin(grid=.004):
     np.savez_compressed(f,**D); return np.load(f)
 REST=dict(shoulder_pitch=-1.17,shoulder_roll=.05,shoulder_yaw_drive=.47,elbow_roll=-.31,elbow_yaw_drive=0,wrist_pitch_drive=-.93,wrist_roll=-.22); MIRROR=dict(shoulder_pitch=-1,shoulder_roll=1,shoulder_yaw_drive=-1,elbow_roll=1,elbow_yaw_drive=-1,wrist_pitch_drive=-1,wrist_roll=1); POSE={**{'left_'+k:v for k,v in REST.items()},**{'right_'+k:v*MIRROR[k] for k,v in REST.items()}}
 V=lambda k,d:float(os.environ.get(k,d))
+LONG=int(os.environ.get('LONG','0'))      # LONG=4: the restless hand goes on with a movement for 4 to 32 looks (.5 to 4 s) instead of 1 to 16; as a reach does
 def build(g,top=V('TOP',.285),near=(V('NEAR',.09),V('FAR',.21)),wide=V('WIDE',.1)):
     import mujoco; G=mujoco.mjtGeom; s=mujoco.MjSpec.from_file(R+'toddlerbot_2xc_pos.xml'); m=s.compile(); d=mujoco.MjData(m); mujoco.mj_resetDataKeyframe(m,d,0); mujoco.mj_forward(m,d); H=d.body('head').xmat.reshape(3,3).copy(); z=d.body('torso').xpos.copy(); hc={m.actuator(i).name:float(d.ctrl[i]) for i in range(m.nu)}
     s=mujoco.MjSpec.from_file(R+'toddlerbot_2xc_pos.xml'); [s.delete(k) for k in list(s.keys)]; T=thin(); w=s.worldbody
@@ -38,8 +39,8 @@ def build(g,top=V('TOP',.285),near=(V('NEAR',.09),V('FAR',.21)),wide=V('WIDE',.1
     m=s.compile(); return m,hc,z,(x0,x1,top,wide)
 PART=['shoulder_yaw_link','elbow_roll_link','elbow_yaw_link','wrist_pitch_link']
 class Shapes:
-    def __init__(s,seed,k=3,**kw):
-        import mujoco; g=np.random.default_rng(seed); s.b=[build(g,**kw) for _ in range(k)]; s.r=[mujoco.Renderer(b[0],64,64) for b in s.b]
+    def __init__(s,seed,k=3,eyes=True,**kw):
+        import mujoco; g=np.random.default_rng(seed); s.b=[build(g,**kw) for _ in range(k)]; s.r=[mujoco.Renderer(b[0],64,64) if eyes else None for b in s.b]
 class Toddler:
     """a stay: five movements under names drawn anew, each one joint one way (arms and neck); other things, other colours.  Sees from its own head; hears motors and knocks; feels how its joints stand and turn, and where it is touched and how hard.  Nothing told."""
     def __init__(s,shapes,seed): import mujoco; s.mj=mujoco; s.sh=shapes; s.g=np.random.default_rng(seed); s.go()
@@ -67,7 +68,7 @@ class Toddler:
                     if n.endswith(p): s.part[b]=(h*10+i,False)
         s.next()
     def next(s):
-        if s.hold<=0: s.now=5 if s.g.random()<s.rest else int(s.g.integers(5)); s.hold=int(np.exp(s.g.random()*np.log(17)))
+        if s.hold<=0: s.now=5 if s.g.random()<s.rest else int(s.g.integers(5)); s.hold=int(LONG*np.exp(s.g.random()*np.log(33/LONG))) if LONG else int(np.exp(s.g.random()*np.log(17)))
         s.hold-=1; return s.now
     def save(s): return [x.copy() for x in (s.d.qpos,s.d.qvel,s.d.ctrl,s.d.qacc_warmstart)]+[s.at.copy(),s.sp.copy()]
     def load(s,o):

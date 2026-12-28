@@ -38,7 +38,7 @@ def main():
             with torch.no_grad():
                 for b in range(0,n,32):
                     o=X[b:b+32]; N=len(o); t=lambda i:torch.from_numpy(np.stack([x[i] for x in o])).cuda(); e,a=t(0).transpose(0,1),t(1).transpose(0,1); f5=t(3).long(); d=f5[torch.arange(N)[:,None],t(2).long()].transpose(0,1)
-                    with torch.autocast('cuda',torch.bfloat16): v,w=[torch.cat(z) for z in zip(*[m.sense(e[k:k+10],a[k:k+10],e[k-1] if k else None) for k in range(0,240,10)])]; v=v*(1-shut); h_,_=m.live(v,w,m.fresh(N,'cuda'),did=d); r=m.lay(m.start(N,'cuda'),h_,v,d); A.append(m.touch(h_[-1],f5,r)[:,:5].cpu())
+                    with torch.autocast('cuda',torch.bfloat16): v,w=[torch.cat(z) for z in zip(*[m.sense(e[k:k+10],a[k:k+10],e[k-1] if k else None) for k in range(0,240,10)])]; v=v*(1-shut); h_,_=m.live(v,w,m.fresh(N,'cuda'),did=d); r=m.lay(m.start(N,'cuda'),h_,v,d,*((w,) if m.whole else ())); A.append(m.touch(h_[-1],f5,r)[:,:5].cpu())
             nm=ch+(' eyes shut' if shut else ''); K[nm]=tell(f'{nm}: what it foresees to feel',torch.cat(A).numpy(),Y); best=max((k for k in K if k[:4] in('felt','more')),key=lambda k:np.nanmean(K[k])); 
             for k in((ch,) if shut else (best,'taught')): q=K[nm]-K[k]; print(f'      minus {k}: {np.nanmean(q):+.3f}+-{np.nanstd(q)/np.isfinite(q).sum()**.5:.3f}')
     pickle.dump(K,open(O+f'askread_{sys.argv[1]}.pkl','wb'))

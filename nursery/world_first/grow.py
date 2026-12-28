@@ -8,7 +8,7 @@ def whose5(m,X,last,dev='cuda',change=False):
         for b in range(0,len(X),50):
             o=X[b:b+50]; t=lambda f:torch.from_numpy(np.stack([f(x) for x in o])).to(dev); e,a,d=t(lambda x:x[0][-last:]).transpose(0,1),t(lambda x:x[1][-last:]).transpose(0,1),t(lambda x:x[2][-last:]).transpose(0,1).long(); x,y=[torch.tensor([z[i] for z in o],device=dev) for i in (3,4)]
             with torch.autocast('cuda',torch.bfloat16):
-                v,w=[torch.cat(z) for z in zip(*[m.sense(e[k:k+10],a[k:k+10],e[k-1] if k else None) for k in range(0,last,10)])]; h,_=m.live(v,w,m.fresh(len(o),dev),did=d); mem=(m.lay(m.start(len(o),dev),h,v,d),) if hasattr(m,'lay') else (); h=h[-1]; z=[m.about(h,k,*mem).float() for k in (x,y)]; f=[m.sense(t(lambda x:x[i])[None],a[-1:],e[-1])[0][0].float() for i in (5,6)]; q=[m.coming(k) if change else m.ahead(k,0) for k in z]; p=[m.came(k-v[-1].float()) if change else F.normalize(m.is_eye(k).float(),dim=-1) for k in f]
+                v,w=[torch.cat(z) for z in zip(*[m.sense(e[k:k+10],a[k:k+10],e[k-1] if k else None) for k in range(0,last,10)])]; h,_=m.live(v,w,m.fresh(len(o),dev),did=d); mem=(m.lay(m.start(len(o),dev),h,v,d,*((w,) if getattr(m,'whole',0) else ())),) if hasattr(m,'lay') else (); h=h[-1]; z=[m.about(h,k,*mem).float() for k in (x,y)]; f=[m.sense(t(lambda x:x[i])[None],a[-1:],e[-1])[0][0].float() for i in (5,6)]; q=[m.coming(k) if change else m.ahead(k,0) for k in z]; p=[m.came(k-v[-1].float()) if change else F.normalize(m.is_eye(k).float(),dim=-1) for k in f]
             g=((q[0]-q[1])*(p[0]-p[1])).sum(1); ok.append((g>0).float()+.5*(g==0).float())
     m.train(was); return float(torch.cat(ok).mean())
 def main():
@@ -52,7 +52,7 @@ def main():
     for u in range(CH):
         lr=3e-4*min(1,(u+1)/300)*(1 if u<.6*CH else .02+.98*(.5+.5*np.cos(np.pi*(u/CH-.6)/.4))); [x.update(lr=lr) for x in opt.param_groups]; e,a,d,w,se,sa,five=[y.to(DEV,non_blocking=True) for y in take()]
         se,sa=wander(se,sa,(0,)+draw(C)); e=torch.cat([e.float(),se],1); a=torch.cat([a.float(),torch.cat([sa.float(),torch.cat([sa.new_full((*sa.shape[:-1],32),128).float(),sa.new_zeros((*sa.shape[:-1],32)).float()],-1)],-1) if TOD else sa],1); z=torch.rand(P+C,device=DEV); shut=(z<.05).expand(T,-1); deaf=((z>=.05)&(z<.25)).expand(T,-1); p=10
-        with torch.autocast('cuda',torch.bfloat16): v,b,*pf=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,*([True] if PL else []),use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); tr=m.lay(mem,y,v*(~shut)[...,None],d) if MEM else None; y0=y; y=m.about(y,w,tr) if MEM else m.about(y,w)
+        with torch.autocast('cuda',torch.bfloat16): v,b,*pf=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,*([True] if PL else []),use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); tr=m.lay(mem,y,v*(~shut)[...,None],d,*((torch.cat([b[...,:m.o]*(~deaf)[...,None],b[...,m.o:]],-1),) if getattr(m,'whole',0) else ())) if MEM else None; y0=y; y=m.about(y,w,tr) if MEM else m.about(y,w)
         l,hit=guess(m,y.float(),v.float(),b.float()); cl,ch=m.lesson(y.float(),v.float()) if CHG and not STK else (l.new_zeros(()),l.new_zeros(())); me=l.new_zeros(2)
         if STK:
             with torch.autocast('cuda',torch.bfloat16):
@@ -69,7 +69,7 @@ def main():
         if TOD:
             with torch.autocast('cuda',torch.bfloat16): fl,fg=feels(m,y,a,d,w,nw,P)
             cl=cl+fl; FE_.append(fg)
-            if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(FE_).mean(0).tolist(); FE_.clear(); say('   of its own body, foreseen 1 4 8 looks on: joints',' '.join(f'{q:.2f}' for q in x[0::3]),'| turning',' '.join(f'{q:.2f}' for q in x[1::3]),'| skin',' '.join(f'{q:.2f}' for q in x[2::3]))
+            if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(FE_).mean(0).tolist(); FE_.clear(); say('   of its own body, foreseen 1 4 8 looks on: joints',' '.join(f'{q:.2f}' for q in x[0:9:3]),'| turning',' '.join(f'{q:.2f}' for q in x[1:9:3]),'| skin',' '.join(f'{q:.2f}' for q in x[2:9:3]),'|| at the beginning of a movement: joints',' '.join(f'{q:.2f}' for q in x[9::3]),'| skin',' '.join(f'{q:.2f}' for q in x[11::3]))
         if GA:
             nw=torch.zeros(T-1,P+C,dtype=torch.bool,device=DEV); nw[:,:P]=(five[1:]!=five[:-1]).any(2); gl,gx=gauge(m,y,v,nw); cl=cl+gl; G_.append(gx)
             if (u+1)%100==0: say('   of all that changed, foreseen with its size: %.3f'%torch.stack(G_).mean()); G_.clear()
