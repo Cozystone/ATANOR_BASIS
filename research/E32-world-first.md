@@ -362,3 +362,23 @@ Working apart from the first, on seed 52, with the simulator's hidden state wher
 2. f1 above the taught trees by more than twice the doubt.
 3. with its eyes shut at the exam it loses more than twice the doubt: what it sees serves what it will feel.
 If (1) is missed, plan B has failed twice, for by the corrected yardstick the arm's world was its first failure, and plan C begins.  One birth: no claim that it holds in general.  Two auditors before any claim at all.
+
+### 16:42 (12-28) f1 read once: line (1) missed, clearly.  Plan B has failed twice
+
+Seed 90, 768 lives, first and only reading.  The child finished its 6,000 stretches; the errors at the end of its log are the worlds' processes closing after END.
+
+| who answers "which of two movements will press my skin more" | right |
+|---|---|
+| by lot | .494+-.009 |
+| knowing only which joint and way (hidden state) | .688+-.009 |
+| best untaught count (how much more was felt, by likeness of its joints) | **.759+-.008** |
+| taught trees, all senses | .778+-.008 |
+| **f1** | **.670+-.009** |
+| f1, eyes shut | .493+-.009 |
+
+1. Above the best untaught rival: **missed**, -.090+-.011.
+2. Above the taught trees: **missed**, -.109+-.010.
+3. Loses with its eyes shut: met, -.177+-.012.  Weak evidence, though: with eyes shut it falls all the way to chance, while a count that uses only joints and skin makes .759.  It may be a brain thrown by darkness more than one that sees what it will touch.
+
+**What it means.** After some hundred thousand minutes of foreseeing in many bodies' lives, the child knows less about what its own movements will make it feel than a page of counting does after half a minute of the same life.  It is not even above knowing the joint alone.  It foresees where its joints will be (.78 of the change, eight looks on), so the body sense did take; what is weak is binding, inside one life, *this* movement to *that* outcome.
+**By the rule fixed beforehand plan B ends here.**  No parts are added, no longer childhood is tried, the exam is not changed.  Before plan C is begun, two auditors who do not know my reading are asked (a) whether this failure is real or my own mistake in the exam or the rearing, and (b) whether plan C is the right turn.
