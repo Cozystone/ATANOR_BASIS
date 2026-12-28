@@ -581,3 +581,14 @@ When the first body returns it leans on kept copies for .27 of its say at once (
   - **C, knowing its body.**  Last 10 before the change, and strokes 16 to 25 of the second body: above trees and still links.
 - Two auditors who do not see each other's work read the code and look for a stronger rival, on practice lives, before I call it anything.
 - Given by me and to be said beside any result: that copies are kept, every 12 strokes, 8 of them; that the best foreseer is gone back to; that a blank one is always at hand; two kinds of lessons (joints, skin).
+
+### 22:28 (12-28) Auditor G on the practice; the reader mended before the exam is read
+
+G looked for leaks and mismeasuring, on practice lives, birth 3 (scripts of its own).
+- **No leak found**: scrambling all that comes from a stroke on changes no earlier foresight, in any kind.  No life is shared between teaching and practice.
+- **It is recall.**  Copies of the first body hidden: .418; another life's copies: .414; only first-body copies left: .611, as with all.  In lives it was never taught, with three bodies in turn, the copies add .147 when the second returns, .166 when the first does, nothing for a fourth.
+- **My trees were again given too little:** their page never asks which past stretch explains the last strokes, the very question I gave to `keeps`.  With it: .542 for the first body back (was .484).  `keeps` still leads by .069 (5.3), but leads by as much when a third body comes: **over a page that can recall, its lead is general, not in memory.**
+- **Line C says nothing of the copies** (they add .006 and .002 there), and pages, left out of C, is level at strokes 16 to 25.
+- Forgetting is untested: the bank spans 96 strokes, and in these lives the first body never drops out of it.  With three copies only, no recall at all.
+
+**Mended before reading; the lines stand as they were:** twins are now matched life to life (my files were in the order the work was finished: about a quarter were not true twins); doubts are taken over lives and over tens that share their things, the larger counts.  Added, no line: movements not yet made since the return (practice: keeps .381, without copies .122, trees .238, pages .243).
