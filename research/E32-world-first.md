@@ -592,3 +592,22 @@ G looked for leaks and mismeasuring, on practice lives, birth 3 (scripts of its 
 - Forgetting is untested: the bank spans 96 strokes, and in these lives the first body never drops out of it.  With three copies only, no recall at all.
 
 **Mended before reading; the lines stand as they were:** twins are now matched life to life (my files were in the order the work was finished: about a quarter were not true twins); doubts are taken over lives and over tens that share their things, the larger counts.  Added, no line: movements not yet made since the return (practice: keeps .381, without copies .122, trees .238, pages .243).
+
+### 22:31 (12-28) Auditor H: a fuller hand-written page is level with `keeps` or above it
+
+H looked for a stronger rival, on practice lives, birth 3.  Its page judges after each stroke which of the 32 joint/way movements was made, keeps a tally of names for every past stretch, goes on, takes up an old one or opens a new one by evidence, and trees read posture, movement and this life's own map of pressing.
+
+| | trees (mine) | keeps, birth 3 | H's rival |
+|---|---|---|---|
+| first body back, 4 to 10 | .487 | .611 | **.666** |
+| a third body, 4 to 10 | .373 | .437 | **.467** |
+| last 10 before the change | .604 | .668 | .675 |
+| second body, 16 to 25 | .574 | .653 | .650 |
+
+- It is told what no brain here is told (a name moves one joint one way; there are 32 such; the arms mirror each other).  So it is a ruler of what can be known, as a solver is, not a rival with the same information; I say this **before** the exam is read.  It goes into the exam unchanged, beside the others, without a line, and "better than a hand-written page" is a claim I now drop.
+- **How long it remembers was given by me, whole**: 8 copies x 12 strokes.  With 60 strokes of other lives put in before the return, recall is gone (.361, copies off .346); with room for more copies and the same links it is there again (.552).
+- Nothing in it decides what is worth keeping.  The mechanism is known in kind (H names, from memory and unchecked, Ritter 2018 and Nagabandi 2019).  No new principle.
+
+**Whatever the exam says, then, this is a step and not a breakthrough:** a small brain that learnt by foresight alone what to write in its links and when to go back, with a store and a clock that I gave.
+
+**The next step, being made now:** lives of 300 strokes with up to six bodies that come back after 20 to 250 strokes, and room for fewer than six.  Then a clock cannot do it: one place must come to stand for one body, and something must decide what is kept (`manylives.py`).
