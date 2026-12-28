@@ -527,3 +527,21 @@ Seed 92, 768 lives, first and only reading of `w1` (birth 6001 as f1; 6,000 stre
 **Second design, `bodies`** (after how people are thought to do it: Wolpert and Kawato 1998, many paired models each answering for what it foresees well; Heald, Lengyel and Wolpert 2021, memories called up by inferring which context this is).  A few sets of links from the names of its movements to what they mean.  Each set foresees; the one that has foreseen well of late speaks, and it alone is rewritten.  Given by me: that there are such sets, how many (4), and that rule of who speaks.  Learnt: what a meaning is, how a stroke rewrites it, how quickly doubt grows.
 Beside it `pages`, a plain reader of its whole life so far (attention over 119 strokes), as a price of what memory could give: it piles up and does not abstract, so it is a ruler, not a candidate.
 All brains now also foresee their joints (the same lesson for each).
+
+### 20:54 (12-28) Practice, second design: learns its body better while it lives than all others here; keeps one body, not several
+
+400 practice lives, one birth each, share foreseen of the change of pressing:
+
+| | trees | still links | **bodies** | pages (ruler) |
+|---|---|---|---|---|
+| first body, strokes 6 to 15 | .501 | .508 | **.548** | .533 |
+| last 10 before the change | .605 | .590 | **.655** | .644 |
+| second body, 16 to 25 | .567 | .585 | **.658** | .636 |
+| first body back, 4 to 10 | .490 | .325 | .376 | **.501** |
+| a third body instead, 4 to 10 | .354 | .373 | .396 | **.413** |
+
+- **A rule of rewriting that is itself learnt over lives** (`bodies`) knows its body better, later in each stretch, than trees (4 to 8 doubts), than the same size with still links, and about as well as or better than the plain reader of the whole life.
+- **It does not remember.**  One of its four sets speaks for .82 to .92 of the time, always the same one, through every body: the other three lie idle.  What I had put in for several bodies does nothing yet.
+- Why, as I judge: the world hardly teaches it.  A body returns in half the lives, once.  While a young brain cannot yet use a second set, changing sets only costs.  My own rule from the audit, measure first how often the child meets what the world is to teach, not followed.
+
+**Next, still practice, same for all four kinds:** in half the lessons the names of its movements are also reshuffled now and then (about once in 33 strokes) among three namings that come back.  It costs no new lives.  Two starting numbers in `bodies` are changed too: the sets begin nearly equal and surer of their evidence.  This is the third practice round of plan C.

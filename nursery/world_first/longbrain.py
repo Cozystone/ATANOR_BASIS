@@ -13,7 +13,7 @@ def net(kind,H=384,K=192,dev='cuda'):
     class Bodies(nn.Module):
         def __init__(s,h=360,N=int(os.environ.get('SETS','4')),C=96):
             super().__init__(); s.N,s.C=N,C; s.i=nn.Sequential(nn.Linear(108,h),nn.GELU(),nn.Linear(h,h)); s.g=nn.GRU(h,h,2,batch_first=True); s.bend=nn.Linear(C,2*h); s.ln=nn.LayerNorm(h); s.o=nn.Sequential(nn.Linear(h,2*h),nn.GELU(),nn.Linear(2*h,38)); s.none=nn.Parameter(torch.randn(C)*.1)
-            s.w=nn.Sequential(nn.Linear(h+38+38+C,h),nn.GELU(),nn.Linear(h,2*C)); s.first=nn.Parameter(torch.arange(N)*-1.); s.sure=nn.Parameter(torch.tensor(1.)); s.fade=nn.Parameter(torch.tensor(1.)); s.wt=nn.Parameter(torch.zeros(2)); s.watch=None
+            s.w=nn.Sequential(nn.Linear(h+38+38+C,h),nn.GELU(),nn.Linear(h,2*C)); s.first=nn.Parameter(torch.arange(N)*-.3); s.sure=nn.Parameter(torch.tensor(3.)); s.fade=nn.Parameter(torch.tensor(1.)); s.wt=nn.Parameter(torch.zeros(2)); s.watch=None
         def forward(s,b,d):
             b=b.float()/64; b=torch.cat([b[...,:32]-2,b[...,32:]],-1); p=torch.cat([b[:,:1],b[:,:-1]],1); h=s.ln(s.g(s.i(torch.cat([b,4*(b-p)],-1)))[0][:,7:-1:8]).float(); a=d[:,8::8]; x=came(b); B,T=a.shape; n=torch.arange(B,device=b.device); m=s.none.expand(B,s.N,5,-1); E=h.new_zeros(B,s.N); R=[]; W=[]; j,k=F.softplus(s.wt)+.01
             for t in range(T):
@@ -40,6 +40,11 @@ def net(kind,H=384,K=192,dev='cuda'):
                 v=f[:,t,:,None]; e=y[:,t]+(L[0]@v)[...,0]+(L[1]@v)[...,0]; R.append(e); w=(x[:,t]-e)[...,None]*f[:,t,None]; L=[L[j]*q[j]+r[j][:,None]*w for j in(0,1)]
             return torch.stack(R,1)
     return M().to(dev)
+MIX=bool(os.environ.get('MIX'))      # in half the lessons the names of the movements are reshuffled now and then among three namings that come back; for brains and trees alike
+def renamed(d):
+    import torch
+    if not MIX: return d
+    n,v=len(d),d.device; pool=torch.rand(n,3,5,device=v).argsort(2); cut=(torch.rand(n,S,device=v)<.03)&(torch.rand(n,1,device=v)<.5); w=(cut*torch.randint(1,3,(n,S),device=v)).cumsum(1)%3; w=w.repeat_interleave(8,1); return pool[torch.arange(n,device=v)[:,None],w,d]
 def page(x):
     """for every stroke k of a life, before it is made: all a page can tell of it"""
     B,D=x; b=B.astype(np.float32); e=b[7::8]; st=e[:-1]; en=e[1:]; a=D[8::8].astype(int); n=len(a); dj=(en-st)[:,:16]; ds=(en-st)[:,32:]; tot=ds.sum(1); lv=en[:,32:].sum(1); t=np.arange(n); R=np.zeros((n,136),np.float32)
@@ -75,17 +80,19 @@ if __name__=='__main__':
         import torch,torch.nn as nn; kind,birth,N=sys.argv[2],int(sys.argv[3]),int(sys.argv[4]); dev=os.environ.get('DEV','cuda'); BS=int(os.environ.get('BS','64')); torch.manual_seed(birth); m=net(kind,dev=dev); print(kind,sum(p.numel() for p in m.parameters()),'links',flush=True); B,D,C=load(REAR if os.path.exists(O+'long_rear3.npz') else ('rear',)); hold=np.arange(len(B))%20==0; Bp,Dp,Cp=load(('practice',)); B3,D3,C3=load(('practice3',)); B,D=[torch.from_numpy(x[~hold]).to(dev) for x in(B,D)]; opt=torch.optim.AdamW(m.parameters(),1e-3,weight_decay=.02,betas=(.9,.98)); s=0
         for u in range(N):
             for g in opt.param_groups: g['lr']=1e-3*min(1,(u+1)/300)*(.5+.5*np.cos(np.pi*u/N))
-            i=torch.randint(len(B),(BS,)).to(dev); b=B[i]; d=torch.argsort(torch.rand(BS,5).to(dev),1).gather(1,D[i].long())
+            i=torch.randint(len(B),(BS,)).to(dev); b=B[i]; d=torch.argsort(torch.rand(BS,5).to(dev),1).gather(1,renamed(D[i].long()))
             with torch.autocast(dev,torch.bfloat16,enabled=dev=='cuda'): p=m(b,d)
             x=torch.cat([b[:,7::8,:16]*4.,b[:,7::8,32:].float()],-1)/64; x=x[:,1:]-x[:,:-1]; f=lambda c:(p.float()[...,c]-x[...,c]).square().mean()/(x[...,c].square().mean()+1e-3); l=f(slice(16,38))+.3*f(slice(0,16)); s2=f(slice(16,38)).item(); opt.zero_grad(); l.backward(); n=nn.utils.clip_grad_norm_(m.parameters(),1.); opt.step() if torch.isfinite(n) else print('thrown away'); s+=s2
             if (u+1)%max(N//8,1)==0: print(kind,birth,u+1,'foreseen %.3f'%(1-s/max(N//8,1)),round(time.time()-t0),'s',*([] if kind!='plastic' else ['rates',[round(q,2) for q in (2*m.rate.sigmoid()).mean(1).tolist()],'lasting',[round(q,3) for q in m.last.sigmoid().tolist()]]),flush=True); s=0
         torch.save(m.state_dict(),O+f'long_{kind}_{birth}.pt')
         for nm,(b,d,c) in(('comes back',(Bp,Dp,Cp)),('a third',(B3,D3,C3))): e=b[:,7::8,32:].astype(float).sum(2); print('practice,',nm); table({kind:says(f'{kind}_{birth}',b,d,dev)},e[:,1:]-e[:,:-1],c)
     elif do=='trees':
-        import multiprocessing as mp; from sklearn.ensemble import HistGradientBoostingRegressor as G; B,D,C=load(REAR if os.path.exists(O+'long_rear3.npz') else ('rear',)); n=int(sys.argv[2]) if len(sys.argv)>2 else len(B); B,D=B[:n],D[:n]
+        import multiprocessing as mp; from sklearn.ensemble import HistGradientBoostingRegressor as G; B,D,C=load(REAR if os.path.exists(O+'long_rear3.npz') else ('rear',)); 
+        if MIX: import torch; torch.manual_seed(0); B=np.concatenate([B,B]); D=np.concatenate([D,renamed(torch.from_numpy(D).long()).numpy().astype(D.dtype)])
+        n=len(B)
         with mp.Pool(int(os.environ.get('PROCS','5'))) as p: r=p.map(page,list(zip(B,D)),chunksize=20)
-        X=np.concatenate([x[0] for x in r]); y=np.concatenate([x[1] for x in r]); k=np.repeat(np.arange(n)%20>0,S-1); print(X.shape,round(time.time()-t0),'s',flush=True); best=None
-        for l,it,lr in((48,600,.05),(128,600,.04),(255,900,.03)):
+        X=np.concatenate([x[0] for x in r]); y=np.concatenate([x[1] for x in r]); k=np.repeat(np.arange(n)%8000%20>0,S-1); print(X.shape,round(time.time()-t0),'s',flush=True); best=None
+        for l,it,lr in((255,900,.03),(400,1200,.03)):
             f=G(max_iter=it,learning_rate=lr,max_leaf_nodes=l,min_samples_leaf=40,l2_regularization=1,max_features=.3,random_state=0,categorical_features=[21]).fit(X[k],y[k]); s=1-((f.predict(X[~k])-y[~k])**2).mean()/y[~k].var(); print(l,it,'foreseen, lives aside %.3f'%s,round(time.time()-t0),'s',flush=True)
             if best is None or s>best[0]: best=(s,f)
         pickle.dump(best[1],open(O+'long_trees.pkl','wb'))
