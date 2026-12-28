@@ -388,3 +388,31 @@ Seed 90, 768 lives, first and only reading.  The child finished its 6,000 stretc
 Rereading the code: the child keeps a page for each of its last 256 looks, "here I stood, this I did -> that came of it".  When I gave it a body sense I let that sense into its running thought and into its lessons, but **not onto the pages**: "that came of it" is still only what was *seen*.  So the one place meant to bind this movement to that outcome cannot say what a movement felt like.  It fits the third line too: with eyes shut the pages are empty and it falls to chance.  My mistake; not told to the auditors, so that they may find it or refute it.
 
 **What this does not do:** it does not undo the miss.  Line (1) was missed and plan B is counted as failed.  **What it does:** any plan C must now be measured against the same child with whole pages, or a won race would only be a race against my mistake.  `WHOLE=1` in `feeling.py` puts all that was sensed on the page (f1 loads and runs unchanged without it).  Not reared yet; what is asked of it will be fixed after the auditors are heard.
+
+### 16:59 (12-28) First auditor: the exam is sound; the loss is in the pages, and at the moment a movement begins
+
+Not told of my own finding, the auditor came to the same one, and measured it.
+- **The score is fair:** .671+-.009 from a reader written anew; all 768 lives run again came out the same; with names shuffled .486.  At most .03 of what it knows of touch is hidden by the head that says it.
+- **The pages:** they store what was seen after a movement, never what was felt.  With hand-made pages of what was felt set beside f1's own thought, readers taught only by what came of movements (no exam answers) go from .705 to .744-.759.  A hint, not a promise: those pages were tallies made by hand.
+- **New, and I had missed it:** my running log flatters the child.  It asks mostly in the middle of a movement; the exam asks at its beginning, the only moment at which a choice can be made.  Joints, eight looks on: .89 in the middle, **.28** at the beginning; skin .42 and .27.  Beginnings are 15 in 100 of the questions.  The thought knows the joint (a straight line reads it right 92 times in 100); the child's own foresight points to it in 54.  So "it foresees .78 of where its joints will be", in my entry of 16:4x, is an average that hides this.
+- At .759 the best count was picked as the best of six, so it is slightly flattered.
+
+### 17:29 (12-28) Second auditor: a tiny brain does in three minutes what f1 did not in two and a half hours
+
+**Its finding.** The same fault again (what was felt is never stored), with numbers: with the pages emptied f1 falls from .657 to .527; its own recall, untouched, but calling up what was *felt*, makes .730 with nothing trained.  And: a plain GRU of 2.6 million links, joints and skin only, no eyes, taught only by foreseeing its own skin over 16,000 lives, made **.805** on seed 90, above the best count (.759) and the trees taught the answers (.778).  One birth, and seed 90 was already spent: a hint, to be tested now.
+**On plan C it says:** as written it would repeat what gradient over many lives already does, with a weaker optimiser.  I agree, and take back that design of C.
+**Its corrections of me, accepted:** "what is weak is binding, inside one life" was not shown; line (3) proves nothing; f1 does not test whether a rich body suffices.
+
+**What I decide.** By the rule plan B has failed twice, and I do not strike that out.  But going to C now would mean leaving because of my own wiring fault, to a design found empty.  So one exception, once, in the open: the mended child is reared one time.  If it misses, there is no second mending, and the next plan is links that change during life (gradient-taught, long lives in which the body changes and comes back), not evolution.
+New habit, from the auditor: before hours of rearing, a brain that grows in minutes must show that the thing can be learnt.
+
+**Test 1, tiny brains (`tiny.py`, my own code).** Births 1 to 4, 2,500 steps each (chosen from the auditor's practice curve).  Read once on seed 91, 768 lives, not yet drawn.
+- each of the four above the best untaught count by more than twice the doubt;
+- each above *both* kinds of trees by more than twice the doubt: those taught by the same 16,000 lives, and those shown the exam's answers;
+- with the names of its doings drawn by lot, within .03 of chance.
+All three, or it does not stand.  Even then it says only: a small brain, by foresight alone, learns in its own life what its movements will make it feel, better than counting.  Its lives were cut like the exam (8 looks a movement): declared.
+
+**Test 2, the mended child `w1`** (birth 6001 as f1, 6,000 stretches).  Three changes against f1, all at once and declared: its pages hold all it sensed (WHOLE); foresight of its own body at the beginning of a movement weighs as much as all the rest (ONSET); its restless hand goes on for 4 to 32 looks instead of 1 to 16 (LONG).  Which of them helps is not asked now.  Read once on seed 92, 768 lives, not yet drawn.
+1. above the best untaught count by more than twice the doubt;
+2. no more than .02 below the mean of the four tiny brains.  "Eyes and size help" only if above them by more than twice the doubt.
+Both, or plan B is closed for good.
