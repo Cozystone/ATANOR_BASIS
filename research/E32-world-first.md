@@ -469,3 +469,13 @@ Seed 96, 160 lives.  Twenty chosen strokes each.
 - Told as promised: things are shifted more often than by lot (2.8 to 3.3 doubts), no more than by the trees.  **After a chosen life the brain knows its body less well than after a restless one** (-.03 to -.06).  So hill 1 as the roadmap words it, "learns more in a life it chose", is *not* met; if anything the contrary.
 
 **A flaw of mine found while writing this:** the trees were taught by 5 moments of each life (3 in the exam of test 1), the brains by 29.  That is not "the same lives".  A fairer rival is being taught now, on 25 moments of each and with its size chosen; until it is read, B is open.  Then two auditors.
+
+### 18:06 (12-28) The fairer rival overturns B, and the lead over trees in test 1
+
+Trees taught by 25 moments of each of the 16,000 lives (their size chosen on lives set aside):
+- **the exam of test 1 (seed 91): .803+-.008.**  The tiny brains made .799 to .808.  Level; the lead over trees reported at 17:4x came from my having taught them too little.
+- **the choosing hand (seed 96): felt change 401.**  The brains' 376 to 389 lie below it, by 1.5 to 2.8 doubts.  **B is missed.**  Things shifted: trees .411, brains .02 to .03 below.
+
+**So the case I had fixed beforehand holds: "A and C only: foresight moves the hand, but a brainless learner does as well."**  No claim of a breakthrough, and no auditors are called for one.
+What stands, four births of four: a tiny brain, taught by foresight alone, learns in its own life what its movements do far better than plain counting, chooses by it, and does not collapse onto one movement.  What the trees were given and the brains were not: the page itself, that is, which things to count and by what likeness, written by me.  The brains had to find a way of remembering by themselves and came out level.  That is a fact, not a victory.
+**My judgement:** racing brains against ever better counting on lives of half a minute has little more to teach.  A tally made for one kind of short life should fail where life goes on and the body changes and changes back.  That is hill 2 and it can be tried on the tiny brains in an hour or so (`longlives.py`: 2 minutes, the five movements silently become others, and later the first come back).  Its lines will be fixed after practice and before reading; the trees get the same lives, as many moments, and a page that forgets.
