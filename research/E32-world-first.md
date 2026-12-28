@@ -304,3 +304,19 @@ The founder felt no progress at all, and asked whether two arms and a first-pers
 3. a second way of the eye, for *where* (`Where` in `retina.py`): a map of 16x16 places made of the look now and what has just changed, never squeezed into the list of 512; what the child is about to do bends it. **It took: .03, .16, .23, .28, .32 of the change foreseen after 100 to 500 stretches.** After only these 500: effect of its choice **1.41+-.06**, pairs **.589+-.011** (by lot 1.02 and .515; tallies 2.0 and .75).
 **So this is a new part, and mine:** the second way, its map, that a movement bends it everywhere alike. An infant's eye has the two ways as well, and the founder has allowed position as inborn. What is in it is learnt from what came. My plan of 07:27, "only the lesson differs", no longer holds: `b3` differs from its twin by lesson and by this way together, and if it wins, the two cannot be told apart by this pair.
 **Now for good:** `b3` (this) and `b2` (old lessons, begun again), birth 5006, 6,000 stretches. The lines of 07:27 stand unchanged, `b3` in the place of `b1`; read once on seed 52, not yet drawn.
+
+### 13:22 (12-28) The two births in the arm's world, read once on seed 52 (768 lives, 760 asked)
+
+| who | effect of its choice | of two movements, which does more |
+|---|---|---|
+| by lot | 1.01+-.03 | .506+-.008 |
+| plain tally | 1.92+-.04 | .753+-.006 |
+| tally by likeness | 2.00+-.04 | .754+-.006 |
+| **b3** (lesson of the dots, way of *where*) | **2.03+-.04** | **.809+-.005** |
+| b2 (old lessons, old eye) | 2.02+-.04 | .783+-.006 |
+| forked four times before | 2.12+-.04 | .867+-.006 |
+
+**All three lines of 07:27 are met:** (1) .70 and 1.60; (2) b3 over b2 by +.026+-.006, life by life; (3) b3 over the better tally by .055.
+**What this does not say.** In the effect of its one best choice b3 is no better than a tally (2.03 against 2.00). And b2, with the old eye, passed line (1) too: **so the old eye was not what kept the child from knowing its own effect here, as I had said it was.** The world did more than the eye: 82 movements in 100 do something here, 52 did in the game worlds. The new way and lesson add something, not the whole.
+**A stronger rival, made after the reading (`shallow.py`):** counts from one life, and what they are worth learnt over 384 other lives (seed 51). Best of its three kinds: 2.06, .774+-.006. b3 is above it by +.035+-.007, b2 by +.009+-.007, which is nothing. It has lived far fewer lives than the children; it gets several thousand more and is read again.
+**Not a breakthrough yet.** One birth. **Fixed now, before any of it is seen:** births 5007 and 5008 are reared as b3 (`b5`, `b6`), then a fourth. All four are read once on seed 53, not yet drawn, beside the likeness tally and the shallow rival with its many lives (the better one counts). It holds if every one of the four is above that rival by more than twice the doubt. Two auditors look at the code and the numbers apart from each other meanwhile.
