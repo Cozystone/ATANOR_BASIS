@@ -449,3 +449,23 @@ Practice seen (seed 95; 20 lives, then 10 of the same with more rivals): felt ch
 - B. each above the trees by more than twice the doubt;
 - C. no collapse: its most used movement below .60 of its strokes, and on average three or more movements used at least 1 in 10.
 All three: the small loop "foresees, chooses, meets" is closed, for this body and this rule of going, and then two auditors.  A and C only: foresight moves the hand, but a brainless learner does as well.  Things shifted and knowledge after the life are told whatever they are.  **Not tested:** that it *learns more* for choosing; that the brain itself changes.
+
+### 17:57 (12-28) The small loop read: A, B and C met by all four births.  Not claimed yet
+
+Seed 96, 160 lives.  Twenty chosen strokes each.
+
+| hand | its feeling changed, a stroke | shifted a thing | same movement again | exam after the life |
+|---|---|---|---|---|
+| by lot | 233+-10 | .325 | .19 | **.820** |
+| plain count | 173+-7 | .311 | .59 | .719 |
+| count by likeness | 295+-13 | .374 | .23 | .786 |
+| trees, same lives | 353+-15 | .402 | .12 | .780 |
+| the same brain, names by lot | 166+-10 | .278 | .61 | .758 |
+| **tiny brains, four births** | **376 to 389** | .377 to .390 | .09 to .11 | .767 to .796 |
+
+- A: above lot, count, likeness and the cut twin, 7.9 to 19 doubts, all four.  **Met.**
+- B: above the trees by 23 to 36, 2.5 to 4.2 doubts, all four.  **Met.**
+- C: most used movement .43 to .44; 3.2 to 3.3 movements in use.  **Met.**
+- Told as promised: things are shifted more often than by lot (2.8 to 3.3 doubts), no more than by the trees.  **After a chosen life the brain knows its body less well than after a restless one** (-.03 to -.06).  So hill 1 as the roadmap words it, "learns more in a life it chose", is *not* met; if anything the contrary.
+
+**A flaw of mine found while writing this:** the trees were taught by 5 moments of each life (3 in the exam of test 1), the brains by 29.  That is not "the same lives".  A fairer rival is being taught now, on 25 moments of each and with its size chosen; until it is read, B is open.  Then two auditors.
