@@ -479,3 +479,33 @@ Trees taught by 25 moments of each of the 16,000 lives (their size chosen on liv
 **So the case I had fixed beforehand holds: "A and C only: foresight moves the hand, but a brainless learner does as well."**  No claim of a breakthrough, and no auditors are called for one.
 What stands, four births of four: a tiny brain, taught by foresight alone, learns in its own life what its movements do far better than plain counting, chooses by it, and does not collapse onto one movement.  What the trees were given and the brains were not: the page itself, that is, which things to count and by what likeness, written by me.  The brains had to find a way of remembering by themselves and came out level.  That is a fact, not a victory.
 **My judgement:** racing brains against ever better counting on lives of half a minute has little more to teach.  A tally made for one kind of short life should fail where life goes on and the body changes and changes back.  That is hill 2 and it can be tried on the tiny brains in an hour or so (`longlives.py`: 2 minutes, the five movements silently become others, and later the first come back).  Its lines will be fixed after practice and before reading; the trees get the same lives, as many moments, and a page that forgets.
+
+### 20:19 (12-28) The mended child read once: above counting, below the tiny brains.  Plan B is closed
+
+Seed 92, 768 lives, first and only reading of `w1` (birth 6001 as f1; 6,000 stretches).
+
+| who | which of two movements will press my skin more |
+|---|---|
+| f1, before the mending (seed 90) | .670+-.009 |
+| best untaught count | .755+-.008 |
+| trees shown the exam's answers, all senses | .778+-.008 |
+| **w1** | **.786+-.008** |
+| w1, eyes shut | .777+-.008 |
+| four tiny brains, no eyes | .810 to .816, mean .813 |
+| fair trees, no eyes, same lives as the tiny brains | .816+-.007 |
+
+1. Above the best untaught count by more than twice the doubt: **met**, +.031+-.009 (3.5).
+2. No more than .02 below the mean of the tiny brains: **missed**, .027 below.
+**Both were asked.  Plan B is closed for good, by the word fixed at 17:2x.**
+
+- The mending worked: from far below counting to above it.  f1's miss was largely my wiring.  Three things were changed at once, so I do not know which did it; and it is one birth.
+- **Its eyes add nothing that can be told here** (+.009+-.006).  A brain ten times the size, with eyes, two and a half hours old, knows its touch less well than one of 80 seconds that only feels.  It was asked to foresee a dozen things at once and the picture is the loudest of them.  Whether anything seen *could* help on this exam I never priced: my omission.
+
+**What I take from the day.**  Not "the world was too poor" (plan B's idea): the world was rich enough, and a small brain found its way in it.  What was wrong was the order.  I gave everything at once to a big brain and could not see what failed.  A child in the womb feels before it sees; touch is the first sense, sight the last.
+
+**Plan C, written anew (not evolution):**
+- *Small first.*  A thing is tried on tiny brains, in minutes, before it is given hours.
+- *Body first, then ears, then eyes.*  A sense is added only when it is measured that it can help, and the child must then do better with it than without.
+- *Links that change while it lives*, taught across lives how to change; in long lives, in which the body changes and comes back.
+- *Then its own hand,* and whether it learns more for having chosen.
+**When C has failed:** two different designs of changing links, each no better than the same brain with still links, or than the fair page with trees, in lives whose body changes.  Then I ask the founder which condition to relax.
