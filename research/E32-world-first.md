@@ -416,3 +416,26 @@ All three, or it does not stand.  Even then it says only: a small brain, by fore
 1. above the best untaught count by more than twice the doubt;
 2. no more than .02 below the mean of the four tiny brains.  "Eyes and size help" only if above them by more than twice the doubt.
 Both, or plan B is closed for good.
+
+### 17:40 (12-28) Test 1 read: four tiny brains beat counting clearly; the full line is missed by a hair
+
+Seed 91, 768 lives, new.  (A first start of all four died before a single step, the PC being out of memory; nothing was read of them then.  The reading was printed a second time only for more digits.)
+
+| who | right | above the best count | above trees taught by the same lives | above trees shown the answers |
+|---|---|---|---|---|
+| best untaught count | .756+-.008 | | | |
+| trees, same 16,000 lives | .785+-.008 | | | |
+| trees, exam's answers | .776+-.008 | | | |
+| tiny 1 | .801 | +.045 (6.0 doubts) | +.016 (2.3) | +.025 (3.6) |
+| tiny 2 | .803 | +.047 (6.0) | +.017 (2.5) | +.027 (3.7) |
+| tiny 3 | .808 | +.052 (6.6) | +.023 (3.3) | +.032 (4.5) |
+| tiny 4 | .799 | +.043 (5.5) | **+.014 (1.94)** | +.023 (3.2) |
+| names of its doings by lot | .496 to .513 | | | |
+
+- Above the count: met, four of four.
+- Above both kinds of trees by more than twice the doubt, *each* of the four: **missed**, three of four; the fourth stands at 1.94.
+- By lot it falls to chance: met.
+
+**So it does not stand in the full form I fixed.**  What can be said: by foresight alone, never shown an answer, a brain of 2.6 million links finds out inside half a minute of its own life what its movements will make it feel, better than counting does, in all four births.  Against the strongest brainless learner I could build its lead is small, one or two in a hundred.  It has no eyes, chooses nothing, and its lives were cut like the exam.  Not yet seen by auditors.
+
+**The lesson for me is larger than the result.**  80 seconds of learning against two and a half hours: I had been rearing heavy brains for hours to find faults a light one shows in a minute.
