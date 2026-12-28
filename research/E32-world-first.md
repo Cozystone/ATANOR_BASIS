@@ -759,3 +759,11 @@ Mark: 1.06 s ahead, same kind of movement, lives 5 to 8, one hour lived.
 ### The world priced first (after the ceiling lesson): hidden bodies
 
 `d2lives.py`: eight one-hour lives in which what a movement does to the body changes without a word, four hidden bodies a life, one to four minutes each, returning by lot. `d2price.py`, answered as it lives, 1.06 s ahead, lives 5 to 8, after the first 20 minutes: plain sum mended exactly every look (best of eight fadings) .452; the same told which body it is .598; **room .146 +- .010** (joints .41 against .82, skin nothing), against about .03 in D1's world. In the first pricing the three quickest-fading sums blew up in the arithmetic; the rival was made stable and priced again, and the room stayed. No brain has been tried here yet. Design sheet D2 is written on this world and goes to the watchers.
+
+### 2026-12-29 01:05 (Korea) / 12-28 11:05 (New York): D2 pulled back by its own writer before the watchers read it
+
+Three flaws found on re-reading, before any brain was tried in this world:
+
+1. **The rivals started empty.** The net would be shaped on 2,000 lives before birth, while the plain sum began each life knowing nothing. Rivals taught as much are now priced (`d2born.py`): `born` starts from what 240 other lives taught it (the average sum, and in which directions sums differ from body to body, by EM); `bank`, a hand-made mindless memory of several born sums; `told`, the ceiling.
+2. **One of the four bodies was the same in every life,** though the sheet said no one had met the exam's bodies. `d2draw.py` draws all four anew.
+3. **The lot flung the body.** It used .22 of each joint's range, taken over from the doubter's own rough test, which swung the shoulder by two radians at up to 37 rad/s and in one life broke the physics. The killing test of D1 ran in that same flailing world; its verdict on the rule stands as read, but its numbers belong to that world. `d2calm.py` tried four sizes; .4 rad was taken (about .3 rad of spread, .7 rad/s), for being calm and holding together, not for any score.
