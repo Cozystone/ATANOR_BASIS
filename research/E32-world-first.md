@@ -560,3 +560,24 @@ All brains now also foresee their joints (the same lesson for each).
 
 **Repair, `keeps`:** one living set instead of four, and copies of it laid by as time goes (every 12 strokes, 8 at most, the oldest goes).  Copies taken at different times differ by themselves.  After every stroke it asks which has foreseen best of late, the living one, a kept one, or a blank one, and goes on from there.  Given by me: that copies are kept, when, how many, and that question.  Learnt: everything written in them, how it is rewritten, how much evidence it takes to change.  It has its own ability-off twin: the same brain, copies out of reach.
 This is the fourth practice round of plan C and still its second design; no exam has been read.
+
+### 21:56 (12-28) Practice, fourth round: it goes back to its first body.  Lines fixed for the exam
+
+400 practice lives, one birth, share foreseen, strokes 4 to 10 after the second moment:
+
+| | trees | still links | pages (ruler) | **keeps** | the same, copies out of reach |
+|---|---|---|---|---|---|
+| first body back | .487 | .355 | .495 | **.611** | .415 |
+| a third body instead | .373 | .399 | .434 | .437 | .445 |
+
+When the first body returns it leans on kept copies for .27 of its say at once (.05 when a third body comes), .83 of that on copies laid by in the first body.  Without the copies the gain is gone.  This is the birth and the lives I practised on, after four rounds: it proves nothing yet.
+
+**The exam, written before any of it exists.**
+- Lives: seed 41, 400 lives in which the first body returns, and their 400 twins (same up to the second moment) in which a third comes.  Read once, by `longexam.py`.
+- Who: `keeps`, four new births (11, 12, 13, 14), 4,000 lessons each.  Rivals taught by the same lives with the same reshuffling: trees; still links given 12,000 lessons (as much *time* as keeps takes); pages given 12,000.
+- Bar: more than 2 doubts, **every one of the four births**.
+  - **A, recall.**  First body back, strokes 4 to 10: above trees, still links, pages, and itself without its copies.
+  - **B, that it is recall and not quick learning.**  What the copies add when the first body returns, less what they add when a third comes: above nought.
+  - **C, knowing its body.**  Last 10 before the change, and strokes 16 to 25 of the second body: above trees and still links.
+- Two auditors who do not see each other's work read the code and look for a stronger rival, on practice lives, before I call it anything.
+- Given by me and to be said beside any result: that copies are kept, every 12 strokes, 8 of them; that the best foreseer is gone back to; that a blank one is always at hand; two kinds of lessons (joints, skin).
