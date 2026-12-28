@@ -320,3 +320,19 @@ The founder felt no progress at all, and asked whether two arms and a first-pers
 **What this does not say.** In the effect of its one best choice b3 is no better than a tally (2.03 against 2.00). And b2, with the old eye, passed line (1) too: **so the old eye was not what kept the child from knowing its own effect here, as I had said it was.** The world did more than the eye: 82 movements in 100 do something here, 52 did in the game worlds. The new way and lesson add something, not the whole.
 **A stronger rival, made after the reading (`shallow.py`):** counts from one life, and what they are worth learnt over 384 other lives (seed 51). Best of its three kinds: 2.06, .774+-.006. b3 is above it by +.035+-.007, b2 by +.009+-.007, which is nothing. It has lived far fewer lives than the children; it gets several thousand more and is read again.
 **Not a breakthrough yet.** One birth. **Fixed now, before any of it is seen:** births 5007 and 5008 are reared as b3 (`b5`, `b6`), then a fourth. All four are read once on seed 53, not yet drawn, beside the likeness tally and the shallow rival with its many lives (the better one counts). It holds if every one of the four is above that rival by more than twice the doubt. Two auditors look at the code and the numbers apart from each other meanwhile.
+
+### 13:47 (12-28) Corrected: the child is above rivals that only see, not above one that also hears
+
+An auditor found it: **every rival I have set beside the child was deaf.** The child is given sound as well, and in the arm's world each joint hums in its own channel, as fast as it turns. Built again by me in my own code (`hearing.py`), taught over the 384 lives of seed 51, read on seed 52:
+
+| rival, taught over other lives | of two movements, which does more | b3 (.809) minus it |
+|---|---|---|
+| eyes only | .770+-.006 | +.039+-.007 |
+| ears only | .805+-.006 | +.004+-.007 |
+| **eyes and ears** | **.840+-.005** (the auditor's: .868) | **-.031+-.006** (the auditor's: -.058+-.005) |
+
+**So the earlier entry of today, "the first child above every tally", is withdrawn in that form.** What stands: it is above every rival that only sees. These rivals were taught with the exam's own answers and the child never was; that is a real difference, but no excuse.
+**What the auditor confirmed:** no leak; the same numbers out of other code on another device (.810, .784); with the names of its movements shuffled the child falls to .50, so it does find out in that very life which movement does what.
+**What it shows about the child:** it hardly uses its ears (made deaf: .803). A straight line on the hum of its joints knows nearly as much as all its foreseeing. The child has a body it does not feel. A born infant feels where its limbs are and how they move; mine has never been given that sense, and got a hum in its place, which I made and nothing taught it to heed.
+**What follows:** the next body, with two arms and its own eyes, is given the sense of its own joints and of touch from birth, as people have. Declared: given by me; what it means must be learnt.
+**The lines for the four births are made stricter, not looser:** they are read on seed 53 beside the rival with eyes *and* ears too. Only above that one will I say the child knows its own movements better than counting does.
