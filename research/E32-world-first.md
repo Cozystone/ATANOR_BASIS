@@ -755,3 +755,7 @@ Mark: 1.06 s ahead, same kind of movement, lives 5 to 8, one hour lived.
 **Count.** D1 is dropped before its first stage. It is the second design of links that change while living to lose (after `plastic`), though it never reached a life in which the body changes, which is what ROADMAP's line for plan C speaks of.
 
 **Unread.** The three small nets without a memory organ: `still` finished at .223. `one` had reached .503 at 1,500 lessons and `lay` .546 at 1,875 when both processes ended between 00:28 and 00:33 without saving or an error I can find. Cause unknown. No exam was read, and they are not started again, since that is a rearing over half an hour and has no sheet passed by the watchers.
+
+### The world priced first (after the ceiling lesson): hidden bodies
+
+`d2lives.py`: eight one-hour lives in which what a movement does to the body changes without a word, four hidden bodies a life, one to four minutes each, returning by lot. `d2price.py`, answered as it lives, 1.06 s ahead, lives 5 to 8, after the first 20 minutes: plain sum mended exactly every look (best of eight fadings) .452; the same told which body it is .598; **room .146 +- .010** (joints .41 against .82, skin nothing), against about .03 in D1's world. In the first pricing the three quickest-fading sums blew up in the arithmetic; the rival was made stable and priced again, and the room stayed. No brain has been tried here yet. Design sheet D2 is written on this world and goes to the watchers.
