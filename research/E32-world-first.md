@@ -717,3 +717,8 @@ Given by me: that there are places, how many, the lag, the threshold, that the l
 - **F.** returning stays that end in the place they had left: above .60 (four places by lot of the last four bodies would give .25 at best).
 Reported without a line: other absences, new bodies, six places unseen in teaching, the ruler told the truth, all 24 copies, H's page if it can be carried over.
 If D fails against the clock with four copies, the places add nothing and I say so.
+
+## 12-28 23:58 `homes` stopped before its exam, at the founder's word
+
+The founder: is a store of places the right thing at all; why always make a physical room; is there nothing that is held in a high-dimensional space, not poured into a drawer like a USB stick.  The rearing was stopped about a sixth of the way in.  Lines D, E, F stay **unread**: neither met nor missed.  What is known of `homes` is practice only (four places .50 on what was long away, none .40, H's page .66).
+No more memory made of counted places.  If memory is taken up again, it is as traces laid over one another in the one set of links, called back by the state the brain is in: no places, no number, nothing thrown out by a rule.  Not boundless either: such traces blur one another as they grow many.
