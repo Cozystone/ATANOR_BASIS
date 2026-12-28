@@ -611,3 +611,109 @@ H looked for a stronger rival, on practice lives, birth 3.  Its page judges afte
 **Whatever the exam says, then, this is a step and not a breakthrough:** a small brain that learnt by foresight alone what to write in its links and when to go back, with a store and a clock that I gave.
 
 **The next step, being made now:** lives of 300 strokes with up to six bodies that come back after 20 to 250 strokes, and room for fewer than six.  Then a clock cannot do it: one place must come to stand for one body, and something must decide what is kept (`manylives.py`).
+
+## 12-28 23:38 The exam of `keeps`, read once (seed 41, 400 lives and their twins, four births 11-14)
+
+Lines were fixed at 21:55 and not touched. **A met, B met, C met, in every one of four births.**
+
+```
+COMES BACK 400 lives
+                                     trees     still     pages  keeps 11    off 11  keeps 12    off 12  keeps 13    off 13  keeps 14    off 14
+first body, its strokes 1 to 5       0.286     0.274     0.239     0.298     0.298     0.309     0.309     0.311     0.311     0.302     0.302
+6 to 15                              0.494     0.500     0.553     0.557     0.557     0.562     0.562     0.563     0.563     0.565     0.565
+last 10 before the change            0.644     0.589     0.680     0.725     0.716     0.725     0.718     0.716     0.708     0.737     0.729
+second body, 1 to 5                  0.104     0.089     0.138     0.152     0.161     0.135     0.140     0.150     0.155     0.140     0.146
+6 to 15                              0.479     0.483     0.531     0.564     0.566     0.555     0.556     0.558     0.559     0.561     0.562
+16 to 25                             0.582     0.566     0.652     0.655     0.653     0.656     0.654     0.666     0.663     0.651     0.650
+after the second moment, 1 to 3      0.155     0.057     0.193     0.214     0.089     0.212     0.076     0.220     0.101     0.198     0.073
+4 to 10                              0.485     0.306     0.492     0.593     0.412     0.589     0.407     0.584     0.395     0.587     0.408
+11 to 20                             0.614     0.533     0.639     0.680     0.629     0.660     0.617     0.671     0.617     0.671     0.625
+
+A THIRD BODY 400 lives
+                                     trees     still     pages  keeps 11    off 11  keeps 12    off 12  keeps 13    off 13  keeps 14    off 14
+first body, its strokes 1 to 5       0.286     0.274     0.239     0.298     0.298     0.309     0.309     0.311     0.311     0.302     0.302
+6 to 15                              0.494     0.500     0.553     0.557     0.557     0.562     0.562     0.563     0.563     0.565     0.565
+last 10 before the change            0.644     0.589     0.680     0.725     0.716     0.725     0.718     0.716     0.708     0.737     0.729
+second body, 1 to 5                  0.104     0.089     0.138     0.152     0.161     0.135     0.140     0.150     0.155     0.140     0.146
+6 to 15                              0.479     0.483     0.531     0.564     0.566     0.555     0.556     0.558     0.559     0.561     0.562
+16 to 25                             0.583     0.567     0.645     0.650     0.650     0.653     0.653     0.662     0.662     0.648     0.649
+after the second moment, 1 to 3      0.064     0.005     0.014     0.030     0.034     0.020     0.019     0.019     0.013     0.030     0.033
+4 to 10                              0.364     0.370     0.396     0.437     0.444     0.457     0.463     0.444     0.449     0.447     0.449
+11 to 20                             0.562     0.538     0.621     0.637     0.638     0.628     0.625     0.621     0.621     0.627     0.628
+
+Added at auditor G's word before the exam was read, no line: movements not yet made since the second moment (within 12 strokes)
+  first body back                    0.265     0.064     0.247     0.354     0.118     0.364     0.111     0.357     0.111     0.350     0.108
+  a third body                       0.116     0.054     0.083     0.110     0.117     0.110     0.114     0.110     0.110     0.110     0.115
+
+A. the first body is back, strokes 4 to 10: above every rival and above itself without its copies, by more than 2 doubts
+  birth 11 trees +0.108 (5.9) still +0.287 (9.7) pages +0.101 (5.3) off 11 +0.180 (11.6)
+  birth 12 trees +0.105 (6.8) still +0.283 (9.9) pages +0.097 (5.2) off 12 +0.182 (11.5)
+  birth 13 trees +0.100 (5.8) still +0.278 (9.9) pages +0.092 (4.8) off 13 +0.189 (11.7)
+  birth 14 trees +0.102 (5.9) still +0.281 (10.2) pages +0.095 (4.9) off 14 +0.179 (11.7)
+B. it is memory, not only quick learning: what the copies add when the first body is back, less what they add when a third comes, by more than 2 doubts
+  birth 11 +0.187 (11.7)
+  birth 12 +0.188 (11.4)
+  birth 13 +0.194 (11.7)
+  birth 14 +0.181 (11.5)
+C. it knows its body better: last 10 of the first and strokes 16 to 25 of the second, above trees and still links by more than 2 doubts
+  birth 11 trees/first +0.081 (7.0) trees/second +0.073 (5.6) still/first +0.136 (8.7) still/second +0.089 (5.1)
+  birth 12 trees/first +0.082 (7.8) trees/second +0.074 (5.3) still/first +0.136 (9.0) still/second +0.090 (5.6)
+  birth 13 trees/first +0.073 (6.6) trees/second +0.084 (7.1) still/first +0.127 (8.2) still/second +0.100 (6.4)
+  birth 14 trees/first +0.093 (8.7) trees/second +0.069 (5.7) still/first +0.147 (9.5) still/second +0.085 (5.3)
+{'A': 'met', 'B': 'met', 'C': 'met'}
+```
+
+Beside it, auditor H's fuller hand-written page (told more about the body than the brains: names move one of 32 single joints, arms mirrored). No line. In brackets: birth less H, and doubts.
+
+```
+exam41
+first body, its strokes 1 to 5    H 0.347  0.298 (-0.048, -2.8)  0.309 (-0.038, -2.4)  0.311 (-0.035, -2.0)  0.302 (-0.044, -2.6)
+6 to 15                           H 0.576  0.557 (-0.019, -1.7)  0.562 (-0.014, -1.2)  0.563 (-0.013, -1.2)  0.565 (-0.011, -1.1)
+last 10 before the change         H 0.729  0.725 (-0.004, -0.4)  0.725 (-0.003, -0.4)  0.716 (-0.013, -1.4)  0.737 (+0.008, +0.9)
+second body, 1 to 5               H 0.170  0.152 (-0.019, -1.0)  0.135 (-0.036, -1.9)  0.150 (-0.020, -1.0)  0.140 (-0.030, -1.6)
+6 to 15                           H 0.562  0.564 (+0.002, +0.2)  0.555 (-0.007, -0.6)  0.558 (-0.004, -0.3)  0.561 (-0.000, -0.0)
+16 to 25                          H 0.669  0.655 (-0.013, -1.1)  0.656 (-0.012, -0.9)  0.666 (-0.003, -0.3)  0.651 (-0.018, -1.7)
+after the second moment, 1 to 3   H 0.359  0.214 (-0.145, -6.2)  0.212 (-0.146, -5.7)  0.220 (-0.138, -5.9)  0.198 (-0.160, -6.2)
+4 to 10                           H 0.649  0.593 (-0.056, -3.6)  0.589 (-0.059, -4.2)  0.584 (-0.064, -4.4)  0.587 (-0.062, -4.2)
+11 to 20                          H 0.694  0.680 (-0.014, -1.4)  0.660 (-0.034, -2.6)  0.671 (-0.022, -1.7)  0.671 (-0.022, -2.0)
+
+exam413
+first body, its strokes 1 to 5    H 0.347  0.298 (-0.048, -2.8)  0.309 (-0.038, -2.4)  0.311 (-0.035, -2.0)  0.302 (-0.044, -2.6)
+6 to 15                           H 0.576  0.557 (-0.019, -1.7)  0.562 (-0.014, -1.2)  0.563 (-0.013, -1.2)  0.565 (-0.011, -1.1)
+last 10 before the change         H 0.729  0.725 (-0.004, -0.4)  0.725 (-0.003, -0.4)  0.716 (-0.013, -1.4)  0.737 (+0.008, +0.9)
+second body, 1 to 5               H 0.170  0.152 (-0.019, -1.0)  0.135 (-0.036, -1.9)  0.150 (-0.020, -1.0)  0.140 (-0.030, -1.6)
+6 to 15                           H 0.562  0.564 (+0.002, +0.2)  0.555 (-0.007, -0.6)  0.558 (-0.004, -0.3)  0.561 (-0.000, -0.0)
+16 to 25                          H 0.666  0.650 (-0.016, -1.2)  0.653 (-0.013, -1.0)  0.662 (-0.004, -0.4)  0.648 (-0.018, -1.6)
+after the second moment, 1 to 3   H 0.020  0.030 (+0.010, +0.4)  0.020 (-0.000, -0.0)  0.019 (-0.001, -0.0)  0.030 (+0.010, +0.4)
+4 to 10                           H 0.450  0.437 (-0.013, -0.8)  0.457 (+0.007, +0.5)  0.444 (-0.006, -0.4)  0.447 (-0.003, -0.2)
+11 to 20                          H 0.640  0.637 (-0.003, -0.3)  0.628 (-0.012, -1.1)  0.621 (-0.019, -1.9)  0.627 (-0.013, -1.3)
+```
+
+What it says, no more: a small brain (2.3 M links, taught only to foresee) rewrites one set of links while it lives, and when the first body comes back it is back at .58-.59 within ten strokes, where still links have .31, a plain reader of the whole life .49, my own trees .48-.49, and itself without its copies .40-.41. The copies help only when a body really returns.
+What it does not say: that it beats a hand-written page. H's page is above it on the return (.65, 3.6 to 4.4 doubts) and level nearly everywhere else. How long it remembers was given by me (a copy every 12 strokes, 8 at most). A step, not a breakthrough. Plan C's second design therefore has not failed; its next question is the one H put: fewer places than bodies, and longer lives.
+
+## 12-28 23:45 Fewer places than bodies: `homes`
+
+**Longer lives** (`manylives.py`): five minutes, 300 strokes, up to six bodies (5.3 met on average); a body leaves after 20 to 50 strokes; then half and half a new one or one lived in before.
+
+**First look, nothing taught anew** (brain keeps_11 of the exam, put into 300 practice lives; share foreseen in strokes 4 to 10 of a stay):
+
+| away for | no copies | last 8 copies by the clock | all 24 copies | still links |
+|---|---|---|---|---|
+| up to 50 strokes | .445 | .619 | .625 | .355 |
+| 51 to 96 | .398 | .544 | .583 | .339 |
+| 97 and more | .385 | .382 | .582 | .312 |
+
+(keeps_12: .401 / .400 / .612 in the last row.) As H said: eight copies by the clock forget wholly what has been away for a hundred strokes; the links can still use it if it is there. So what is missing is only what to keep.
+
+**`homes.py`**: the same brain, link for link. Four places (or six). The living set has a home: the place whose copy foresees best of late. What the living set held eight strokes ago is written there once the strokes since have borne the home out. If a blank set foresees better than every place, a new place is opened and the one longest unused given up.
+Given by me: that there are places, how many, the lag, the threshold, that the longest unused goes. Not given: when the body changes, which it is, that it is back.
+
+200 practice lives, still nothing taught anew, away 97 and more: clock with 4 copies every 36 strokes .456, **4 places .497, 6 places .556**, told the true body 4 places .516, 6 places .565, all 24 copies .581. 82% (four places) and 94% (six) of returning stays end in the place they had left. Settings (lag 8, edge 2, slow .8) were picked on these practice lives out of ten tries.
+
+**Lines, fixed now, before the exam lives (seed 61, 400) are drawn.** Births homes 11, 12, 13, 14, each grown on from `keeps` of the same number for 900 lessons of 64 five-minute lives (seed 51, 2,500 lives), four places. Rivals get the same lives: the clock with four copies, every 36 strokes (births 11 and 12, as many lessons), the clock with eight every 12 (birth 11), still links and the reader of the whole life (3,000 lessons), and trees with a page that asks which past stretch explains the present one (auditor G's). Strokes 4 to 10 of a stay, more than 2 doubts (the larger of over lives and over tens), in every one of four births:
+- **D.** back after 97 strokes or more: above every rival, and above itself with its places out of reach.
+- **E.** what the places add there, less what they add when a body is new, is above zero.
+- **F.** returning stays that end in the place they had left: above .60 (four places by lot of the last four bodies would give .25 at best).
+Reported without a line: other absences, new bodies, six places unseen in teaching, the ruler told the truth, all 24 copies, H's page if it can be carried over.
+If D fails against the clock with four copies, the places add nothing and I say so.

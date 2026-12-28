@@ -27,7 +27,7 @@ def net(kind,H=384,K=192,dev='cuda'):
         def forward(s,b,d):
             b=b.float()/64; b=torch.cat([b[...,:32]-2,b[...,32:]],-1); e=b[:,7:-1:8]; q=torch.cat([e,4*(e-b[:,6:-2:8])],-1); a=d[:,8::8]; x=came(b); T=a.shape[1]; o=s.at.weight[:T]; z=torch.stack([s.q(q)+s.n(a)+o,s.c(torch.cat([x,b[:,15::8]],-1))+s.n(a)+o],2).flatten(1,2); return s.o(s.t(z,mask=torch.triu(torch.ones(2*T,2*T,dtype=torch.bool,device=b.device),1))[:,::2]).float()
     class Keeps(nn.Module):
-        def __init__(s,h=360,C=96,K=8,every=12):
+        def __init__(s,h=360,C=96,K=int(os.environ.get('SLOTS','8')),every=int(os.environ.get('EVERY','12'))):
             super().__init__(); s.K,s.every,s.C=K,every,C; s.i=nn.Sequential(nn.Linear(108,h),nn.GELU(),nn.Linear(h,h)); s.g=nn.GRU(h,h,2,batch_first=True); s.bend=nn.Linear(C,2*h); s.ln=nn.LayerNorm(h); s.o=nn.Sequential(nn.Linear(h,2*h),nn.GELU(),nn.Linear(2*h,38)); s.none=nn.Parameter(torch.randn(C)*.1); s.w=nn.Sequential(nn.Linear(h+38+38+C,h),nn.GELU(),nn.Linear(h,2*C))
             s.lean=nn.Parameter(torch.tensor([1.,-1.,-1.])); s.sure=nn.Parameter(torch.tensor(3.)); s.fade=nn.Parameter(torch.tensor(1.)); s.wt=nn.Parameter(torch.zeros(2)); s.watch=None; s.nokeep=bool(os.environ.get('NOKEEP'))
         def forward(s,b,d):
