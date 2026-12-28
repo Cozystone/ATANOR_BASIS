@@ -2,6 +2,7 @@
  gru      as in tiny.py: its links stand still while it lives; all it learns there it must hold in its running state
  plastic  as many links; and some that change while it lives: after every stroke, by how far what it felt was from what it foresaw (error times what was active; as in the cerebellum).  Two sets, one quick to change and to fade, one slow.  Given by me: that there are such links, that rule, two speeds as a start.  Learnt over lives: what drives them, how fast, how lasting
  bodies   some sets of links from the names of its movements to what they mean; each foresees, the one that foresaw well of late speaks and is rewritten (Wolpert and Kawato; Heald, Lengyel, Wolpert)
+ keeps    one set of such links, rewritten by a learnt rule; every 12 strokes a copy is laid by (8 at most, the oldest goes); after every stroke it asks which of these, the living one, a kept one or a blank one, has foreseen best of late, and goes on from there.  NOKEEP=1: the same brain, its copies out of reach
  pages    a plain reader of the whole life so far (attention): a ruler, not a candidate
  trees    no brain: the same lives, as many moments, and a page written by me that forgets at three speeds and also asks "when did a movement like this move me like this?", under whatever name
 Lesson for the brains: foresee where my joints will be and what my skin will feel 8 looks on.  Half the lives come back to the first body, half go to a third.
@@ -25,6 +26,19 @@ def net(kind,H=384,K=192,dev='cuda'):
             super().__init__(); s.q=nn.Sequential(nn.Linear(108,h),nn.GELU(),nn.Linear(h,h)); s.n=nn.Embedding(5,h); s.c=nn.Sequential(nn.Linear(92,h),nn.GELU(),nn.Linear(h,h)); s.at=nn.Embedding(S,h); s.t=nn.TransformerEncoder(nn.TransformerEncoderLayer(h,8,4*h,.1,F.gelu,batch_first=True,norm_first=True),3,enable_nested_tensor=False); s.o=nn.Sequential(nn.LayerNorm(h),nn.Linear(h,38))
         def forward(s,b,d):
             b=b.float()/64; b=torch.cat([b[...,:32]-2,b[...,32:]],-1); e=b[:,7:-1:8]; q=torch.cat([e,4*(e-b[:,6:-2:8])],-1); a=d[:,8::8]; x=came(b); T=a.shape[1]; o=s.at.weight[:T]; z=torch.stack([s.q(q)+s.n(a)+o,s.c(torch.cat([x,b[:,15::8]],-1))+s.n(a)+o],2).flatten(1,2); return s.o(s.t(z,mask=torch.triu(torch.ones(2*T,2*T,dtype=torch.bool,device=b.device),1))[:,::2]).float()
+    class Keeps(nn.Module):
+        def __init__(s,h=360,C=96,K=8,every=12):
+            super().__init__(); s.K,s.every,s.C=K,every,C; s.i=nn.Sequential(nn.Linear(108,h),nn.GELU(),nn.Linear(h,h)); s.g=nn.GRU(h,h,2,batch_first=True); s.bend=nn.Linear(C,2*h); s.ln=nn.LayerNorm(h); s.o=nn.Sequential(nn.Linear(h,2*h),nn.GELU(),nn.Linear(2*h,38)); s.none=nn.Parameter(torch.randn(C)*.1); s.w=nn.Sequential(nn.Linear(h+38+38+C,h),nn.GELU(),nn.Linear(h,2*C))
+            s.lean=nn.Parameter(torch.tensor([1.,-1.,-1.])); s.sure=nn.Parameter(torch.tensor(3.)); s.fade=nn.Parameter(torch.tensor(1.)); s.wt=nn.Parameter(torch.zeros(2)); s.watch=None; s.nokeep=bool(os.environ.get('NOKEEP'))
+        def forward(s,b,d):
+            b=b.float()/64; b=torch.cat([b[...,:32]-2,b[...,32:]],-1); p=torch.cat([b[:,:1],b[:,:-1]],1); h=s.ln(s.g(s.i(torch.cat([b,4*(b-p)],-1)))[0][:,7:-1:8]).float(); a=d[:,8::8]; x=came(b); B,T=a.shape; n=torch.arange(B,device=b.device); blank=s.none.expand(B,5,-1).float(); cur=blank; kept=[]; Ek=[]; Ec=Eb=h.new_zeros(B); R=[]; W=[]; j,k=F.softplus(s.wt)+.01; su=F.softplus(s.sure); fa=torch.sigmoid(s.fade)
+            for t in range(T):
+                m=torch.stack([cur,blank]+kept,1); E=torch.stack([Ec,Eb]+Ek,1); le=torch.cat([s.lean[:2],s.lean[2:].expand(len(kept))])-(1e4*(torch.arange(2+len(kept),device=b.device)>1) if s.nokeep else 0)
+                c=m[n,:,a[:,t]]; g,u=s.bend(c).chunk(2,-1); H=h[:,t,None]; y=s.o(H*(1+g)+u).float(); q=(le-su*E).softmax(1); R.append((q[...,None]*y).sum(1)); e=x[:,t,None]-y; E=fa*E+j*e[...,:16].square().mean(-1)+k*e[...,16:].square().mean(-1); q=(le-su*E).softmax(1); W.append(F.pad(q,(0,2+s.K-q.shape[1])))
+                cur=(q[...,None,None]*m).sum(1); ee=(q[...,None]*e).sum(1); c=cur[n,a[:,t]]; v,g=s.w(torch.cat([h[:,t],x[:,t],ee,c],-1)).float().chunk(2,-1); cur=cur.clone(); cur[n,a[:,t]]=c+torch.sigmoid(g)*(v-c); Ec=(q*E).sum(1); Eb=E[:,1]; Ek=[E[:,2+i] for i in range(len(kept))]
+                if t%s.every==s.every-1: kept=(kept+[cur])[-s.K:]; Ek=(Ek+[Ec])[-s.K:]
+            s.watch=torch.stack(W,1).detach(); return torch.stack(R,1)
+    if kind=='keeps': return Keeps().to(dev)
     if kind=='bodies': return Bodies().to(dev)
     if kind=='pages': return Pages().to(dev)
     class M(nn.Module):

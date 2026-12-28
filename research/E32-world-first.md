@@ -545,3 +545,18 @@ All brains now also foresee their joints (the same lesson for each).
 - Why, as I judge: the world hardly teaches it.  A body returns in half the lives, once.  While a young brain cannot yet use a second set, changing sets only costs.  My own rule from the audit, measure first how often the child meets what the world is to teach, not followed.
 
 **Next, still practice, same for all four kinds:** in half the lessons the names of its movements are also reshuffled now and then (about once in 33 strokes) among three namings that come back.  It costs no new lives.  Two starting numbers in `bodies` are changed too: the sets begin nearly equal and surer of their evidence.  This is the third practice round of plan C.
+
+### 21:25 (12-28) Practice, third round: more returning bodies did not make the four sets part company
+
+| 400 practice lives, one birth each | trees | still links | bodies | pages (ruler) |
+|---|---|---|---|---|
+| last 10 before the change | .604 | .604 | **.654** | .645 |
+| second body, 16 to 25 | .574 | .602 | **.644** | .646 |
+| first body back, 4 to 10 | .487 | .355 | .377 | **.495** |
+| a third body instead, 4 to 10 | .373 | .399 | .407 | **.434** |
+
+- Knowing its body better than trees and still links: seen again, with another birth and other lessons (4.5 and 6 doubts against the trees).
+- Recall: none again.  Three of the four sets now speak a third each, always the same share, in every body: **they have become copies of one another.**  They start equal, are shown the same and are rewritten together, so nothing ever parts them.  That is a fault of my design, not of the lessons; the lessons were my wrong guess.
+
+**Repair, `keeps`:** one living set instead of four, and copies of it laid by as time goes (every 12 strokes, 8 at most, the oldest goes).  Copies taken at different times differ by themselves.  After every stroke it asks which has foreseen best of late, the living one, a kept one, or a blank one, and goes on from there.  Given by me: that copies are kept, when, how many, and that question.  Learnt: everything written in them, how it is rewritten, how much evidence it takes to change.  It has its own ability-off twin: the same brain, copies out of reach.
+This is the fourth practice round of plan C and still its second design; no exam has been read.
