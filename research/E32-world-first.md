@@ -509,3 +509,21 @@ Seed 92, 768 lives, first and only reading of `w1` (birth 6001 as f1; 6,000 stre
 - *Links that change while it lives*, taught across lives how to change; in long lives, in which the body changes and comes back.
 - *Then its own hand,* and whether it learns more for having chosen.
 **When C has failed:** two different designs of changing links, each no better than the same brain with still links, or than the fair page with trees, in lives whose body changes.  Then I ask the founder which condition to relax.
+
+### 20:31 (12-28) Practice in long lives: neither brain remembers its first body.  First design of changing links given up
+
+400 practice lives, one birth of each.  Share of the change of pressing foreseen, strokes 4 to 10 after the second moment:
+
+| | first body comes back | a third body comes |
+|---|---|---|
+| fair trees with a page | **.490** | .354 |
+| still links (gru) | .297 | .347 |
+| links changed by error, quick and slow set (plastic) | .291 | .303 |
+
+- Both brains notice a change and learn the new body about as fast as the trees (strokes 6 to 25: gru .42 and .57, trees .41 and .57).
+- **Neither gains anything from having lived in this body before**; the still-linked one is even worse off when it returns than when it meets a new one.  The page-keeper has that memory and they do not.
+- Links changed by error are no better than still ones anywhere that matters.  They unlearn the first body while learning the second: what error writes, error rubs out.  **Counted as plan C's first failed design**, though it was only practice.
+
+**Second design, `bodies`** (after how people are thought to do it: Wolpert and Kawato 1998, many paired models each answering for what it foresees well; Heald, Lengyel and Wolpert 2021, memories called up by inferring which context this is).  A few sets of links from the names of its movements to what they mean.  Each set foresees; the one that has foreseen well of late speaks, and it alone is rewritten.  Given by me: that there are such sets, how many (4), and that rule of who speaks.  Learnt: what a meaning is, how a stroke rewrites it, how quickly doubt grows.
+Beside it `pages`, a plain reader of its whole life so far (attention over 119 strokes), as a price of what memory could give: it piles up and does not abstract, so it is a ruler, not a candidate.
+All brains now also foresee their joints (the same lesson for each).

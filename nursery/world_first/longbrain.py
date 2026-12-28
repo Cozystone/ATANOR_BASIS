@@ -1,21 +1,41 @@
 """Tiny brains through long lives in which the body changes, and either comes back or changes again (12-28).  Hill 2 made small.
  gru      as in tiny.py: its links stand still while it lives; all it learns there it must hold in its running state
  plastic  as many links; and some that change while it lives: after every stroke, by how far what it felt was from what it foresaw (error times what was active; as in the cerebellum).  Two sets, one quick to change and to fade, one slow.  Given by me: that there are such links, that rule, two speeds as a start.  Learnt over lives: what drives them, how fast, how lasting
+ bodies   some sets of links from the names of its movements to what they mean; each foresees, the one that foresaw well of late speaks and is rewritten (Wolpert and Kawato; Heald, Lengyel, Wolpert)
+ pages    a plain reader of the whole life so far (attention): a ruler, not a candidate
  trees    no brain: the same lives, as many moments, and a page written by me that forgets at three speeds and also asks "when did a movement like this move me like this?", under whatever name
-Lesson for the brains: foresee what my skin will feel 8 looks on.  Half the lives come back to the first body, half go to a third.
+Lesson for the brains: foresee where my joints will be and what my skin will feel 8 looks on.  Half the lives come back to the first body, half go to a third.
 python longbrain.py grow KIND BIRTH STEPS | trees | read NAME KIND_BIRTH..."""
 import sys,time,os,pickle,numpy as np; O='D:/ATANOR-experiments/world-first/out/'; S=120
 def net(kind,H=384,K=192,dev='cuda'):
     import torch,torch.nn as nn,torch.nn.functional as F
+    def came(b): x=torch.cat([b[:,7::8,:16]*4,b[:,7::8,32:]],-1).float(); return x[:,1:]-x[:,:-1]      # of every stroke but the first: how joints and skin changed
+    class Bodies(nn.Module):
+        def __init__(s,h=360,N=int(os.environ.get('SETS','4')),C=96):
+            super().__init__(); s.N,s.C=N,C; s.i=nn.Sequential(nn.Linear(108,h),nn.GELU(),nn.Linear(h,h)); s.g=nn.GRU(h,h,2,batch_first=True); s.bend=nn.Linear(C,2*h); s.ln=nn.LayerNorm(h); s.o=nn.Sequential(nn.Linear(h,2*h),nn.GELU(),nn.Linear(2*h,38)); s.none=nn.Parameter(torch.randn(C)*.1)
+            s.w=nn.Sequential(nn.Linear(h+38+38+C,h),nn.GELU(),nn.Linear(h,2*C)); s.first=nn.Parameter(torch.arange(N)*-1.); s.sure=nn.Parameter(torch.tensor(1.)); s.fade=nn.Parameter(torch.tensor(1.)); s.wt=nn.Parameter(torch.zeros(2)); s.watch=None
+        def forward(s,b,d):
+            b=b.float()/64; b=torch.cat([b[...,:32]-2,b[...,32:]],-1); p=torch.cat([b[:,:1],b[:,:-1]],1); h=s.ln(s.g(s.i(torch.cat([b,4*(b-p)],-1)))[0][:,7:-1:8]).float(); a=d[:,8::8]; x=came(b); B,T=a.shape; n=torch.arange(B,device=b.device); m=s.none.expand(B,s.N,5,-1); E=h.new_zeros(B,s.N); R=[]; W=[]; j,k=F.softplus(s.wt)+.01
+            for t in range(T):
+                c=m[n,:,a[:,t]]; g,u=s.bend(c).chunk(2,-1); H=h[:,t,None]; y=s.o(H*(1+g)+u).float(); q=(s.first-F.softplus(s.sure)*E).softmax(1); R.append((q[...,None]*y).sum(1)); e=x[:,t,None]-y; off=j*e[...,:16].square().mean(-1)+k*e[...,16:].square().mean(-1); E=torch.sigmoid(s.fade)*E+off; q=(s.first-F.softplus(s.sure)*E).softmax(1); W.append(q)
+                v,g=s.w(torch.cat([H.expand(-1,s.N,-1),x[:,t,None].expand(-1,s.N,-1),e,c],-1)).chunk(2,-1); c2=c+q[...,None]*torch.sigmoid(g)*(v-c); m=m.clone(); m[n,:,a[:,t]]=c2.to(m.dtype)
+            s.watch=torch.stack(W,1).detach(); return torch.stack(R,1)
+    class Pages(nn.Module):
+        def __init__(s,h=248):
+            super().__init__(); s.q=nn.Sequential(nn.Linear(108,h),nn.GELU(),nn.Linear(h,h)); s.n=nn.Embedding(5,h); s.c=nn.Sequential(nn.Linear(92,h),nn.GELU(),nn.Linear(h,h)); s.at=nn.Embedding(S,h); s.t=nn.TransformerEncoder(nn.TransformerEncoderLayer(h,8,4*h,.1,F.gelu,batch_first=True,norm_first=True),3,enable_nested_tensor=False); s.o=nn.Sequential(nn.LayerNorm(h),nn.Linear(h,38))
+        def forward(s,b,d):
+            b=b.float()/64; b=torch.cat([b[...,:32]-2,b[...,32:]],-1); e=b[:,7:-1:8]; q=torch.cat([e,4*(e-b[:,6:-2:8])],-1); a=d[:,8::8]; x=came(b); T=a.shape[1]; o=s.at.weight[:T]; z=torch.stack([s.q(q)+s.n(a)+o,s.c(torch.cat([x,b[:,15::8]],-1))+s.n(a)+o],2).flatten(1,2); return s.o(s.t(z,mask=torch.triu(torch.ones(2*T,2*T,dtype=torch.bool,device=b.device),1))[:,::2]).float()
+    if kind=='bodies': return Bodies().to(dev)
+    if kind=='pages': return Pages().to(dev)
     class M(nn.Module):
         def __init__(s):
-            super().__init__(); s.kind=kind; h=H if kind=='gru' else 360; s.i=nn.Sequential(nn.Linear(108,h),nn.GELU(),nn.Linear(h,h)); s.did=nn.Embedding(5,h); s.g=nn.GRU(h,h,2,batch_first=True); s.will=nn.Embedding(5,2*h); s.o=nn.Sequential(nn.LayerNorm(h),nn.Linear(h,2*h),nn.GELU(),nn.Linear(2*h,22))
-            if kind!='gru': s.k=nn.Sequential(nn.LayerNorm(h),nn.Linear(h,h),nn.GELU(),nn.Linear(h,K)); s.rate=nn.Parameter(torch.tensor([[0.],[-2.]]).repeat(1,22)); s.last=nn.Parameter(torch.tensor([2.,5.]))
+            super().__init__(); s.kind=kind; h=H if kind=='gru' else 360; s.i=nn.Sequential(nn.Linear(108,h),nn.GELU(),nn.Linear(h,h)); s.did=nn.Embedding(5,h); s.g=nn.GRU(h,h,2,batch_first=True); s.will=nn.Embedding(5,2*h); s.o=nn.Sequential(nn.LayerNorm(h),nn.Linear(h,2*h),nn.GELU(),nn.Linear(2*h,38))
+            if kind!='gru': s.k=nn.Sequential(nn.LayerNorm(h),nn.Linear(h,h),nn.GELU(),nn.Linear(h,K)); s.rate=nn.Parameter(torch.tensor([[0.],[-2.]]).repeat(1,38)); s.last=nn.Parameter(torch.tensor([2.,5.]))
         def forward(s,b,d,only=None):
             """b: lives x looks x 54, d: doings.  Out: at the end of every stroke but the last, what each of the five would make it feel (only: the one it then did)"""
             b=b.float()/64; b=torch.cat([b[...,:32]-2,b[...,32:]],-1); p=torch.cat([b[:,:1],b[:,:-1]],1); h,_=s.g(s.i(torch.cat([b,4*(b-p)],-1))+s.did(d)); h=h[:,7:-1:8]; a=d[:,8::8]; W=s.will(a); g,c=W.chunk(2,-1); z=h*(1+g)+c; y=s.o(z).float()
             if s.kind=='gru': return y
-            f=F.normalize(s.k(z).float(),dim=-1); x=b[:,7::8,32:].float(); x=x[:,1:]-x[:,:-1]; N,T=len(b),f.shape[1]; L=[f.new_zeros(N,22,K) for _ in(0,1)]; r=2*s.rate.sigmoid(); q=s.last.sigmoid(); R=[]
+            f=F.normalize(s.k(z).float(),dim=-1); x=came(b); N,T=len(b),f.shape[1]; L=[f.new_zeros(N,38,K) for _ in(0,1)]; r=2*s.rate.sigmoid(); q=s.last.sigmoid(); R=[]
             for t in range(T):
                 v=f[:,t,:,None]; e=y[:,t]+(L[0]@v)[...,0]+(L[1]@v)[...,0]; R.append(e); w=(x[:,t]-e)[...,None]*f[:,t,None]; L=[L[j]*q[j]+r[j][:,None]*w for j in(0,1)]
             return torch.stack(R,1)
@@ -42,11 +62,11 @@ def table(P,Y,C,ref=None):
     for (nm,*_),m in zip(PH,spans(C)):
         v=((Y-Y[m].mean())**2*m).sum(1); tot=v.mean(); s={k:((Y-p)**2*m).sum(1)/tot for k,p in P.items()}; print(f'   {nm:32s}',' '.join(f'{k} {1-x.mean():.3f}'+('' if ref is None or k==ref else f' ({(s[ref]-x).mean():+.3f}, {(s[ref]-x).mean()/((s[ref]-x).std()/len(x)**.5+1e-12):.1f})') for k,x in s.items()),flush=True)
 def says(nm,B,D,dev='cuda'):
-    import torch; k,b=nm.split('_')[:2]; m=net(k,dev=dev); m.load_state_dict(torch.load(O+f'long_{nm}.pt',weights_only=True,map_location=dev)); m.eval(); P=[]; g=torch.Generator().manual_seed(1)
+    import torch; k,b=nm.split('_')[:2]; m=net(k,dev=dev); globals()['BRAIN']=m; m.load_state_dict(torch.load(O+f'long_{nm}.pt',weights_only=True,map_location=dev)); m.eval(); P=[]; g=torch.Generator().manual_seed(1)
     with torch.no_grad():
         for i in range(0,len(B),100):
             b,d=torch.from_numpy(B[i:i+100]).to(dev),torch.from_numpy(D[i:i+100]).to(dev).long(); p=0
-            for _ in range(4): o=torch.argsort(torch.rand(len(d),5,generator=g),1).to(dev); p=p+m(b,o.gather(1,d)).sum(-1)/4*64
+            for _ in range(4): o=torch.argsort(torch.rand(len(d),5,generator=g),1).to(dev); p=p+m(b,o.gather(1,d))[...,16:].sum(-1)/4*64
             P.append(p.cpu())
     return torch.cat(P).numpy()
 if __name__=='__main__':
@@ -57,8 +77,8 @@ if __name__=='__main__':
             for g in opt.param_groups: g['lr']=1e-3*min(1,(u+1)/300)*(.5+.5*np.cos(np.pi*u/N))
             i=torch.randint(len(B),(BS,)).to(dev); b=B[i]; d=torch.argsort(torch.rand(BS,5).to(dev),1).gather(1,D[i].long())
             with torch.autocast(dev,torch.bfloat16,enabled=dev=='cuda'): p=m(b,d)
-            x=b[:,7::8,32:].float()/64; x=x[:,1:]-x[:,:-1]; l=(p.float()-x).square().mean()/(x.square().mean()+1e-3); opt.zero_grad(); l.backward(); n=nn.utils.clip_grad_norm_(m.parameters(),1.); opt.step() if torch.isfinite(n) else print('thrown away'); s+=l.item()
-            if (u+1)%max(N//8,1)==0: print(kind,birth,u+1,'foreseen %.3f'%(1-s/max(N//8,1)),round(time.time()-t0),'s',*([] if kind=='gru' else ['rates',[round(q,2) for q in (2*m.rate.sigmoid()).mean(1).tolist()],'lasting',[round(q,3) for q in m.last.sigmoid().tolist()]]),flush=True); s=0
+            x=torch.cat([b[:,7::8,:16]*4.,b[:,7::8,32:].float()],-1)/64; x=x[:,1:]-x[:,:-1]; f=lambda c:(p.float()[...,c]-x[...,c]).square().mean()/(x[...,c].square().mean()+1e-3); l=f(slice(16,38))+.3*f(slice(0,16)); s2=f(slice(16,38)).item(); opt.zero_grad(); l.backward(); n=nn.utils.clip_grad_norm_(m.parameters(),1.); opt.step() if torch.isfinite(n) else print('thrown away'); s+=s2
+            if (u+1)%max(N//8,1)==0: print(kind,birth,u+1,'foreseen %.3f'%(1-s/max(N//8,1)),round(time.time()-t0),'s',*([] if kind!='plastic' else ['rates',[round(q,2) for q in (2*m.rate.sigmoid()).mean(1).tolist()],'lasting',[round(q,3) for q in m.last.sigmoid().tolist()]]),flush=True); s=0
         torch.save(m.state_dict(),O+f'long_{kind}_{birth}.pt')
         for nm,(b,d,c) in(('comes back',(Bp,Dp,Cp)),('a third',(B3,D3,C3))): e=b[:,7::8,32:].astype(float).sum(2); print('practice,',nm); table({kind:says(f'{kind}_{birth}',b,d,dev)},e[:,1:]-e[:,:-1],c)
     elif do=='trees':
