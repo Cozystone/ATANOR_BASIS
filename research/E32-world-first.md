@@ -336,3 +336,16 @@ An auditor found it: **every rival I have set beside the child was deaf.** The c
 **What it shows about the child:** it hardly uses its ears (made deaf: .803). A straight line on the hum of its joints knows nearly as much as all its foreseeing. The child has a body it does not feel. A born infant feels where its limbs are and how they move; mine has never been given that sense, and got a hum in its place, which I made and nothing taught it to heed.
 **What follows:** the next body, with two arms and its own eyes, is given the sense of its own joints and of touch from birth, as people have. Declared: given by me; what it means must be learnt.
 **The lines for the four births are made stricter, not looser:** they are read on seed 53 beside the rival with eyes *and* ears too. Only above that one will I say the child knows its own movements better than counting does.
+
+### 13:47 (12-28) The second auditor: the exam asked "which joint is it?", and the table was hardly ever touched
+
+Working apart from the first, on seed 52, with the simulator's hidden state where marked:
+- **A rival with eyes and ears reaches .894+-.004** (chosen on seed 51, read once), .085+-.006 above b3. Six numbers alone (hear which joint, look up what it usually does) make .851. Ranking the joints by plain picture change, without the exam's answers, does as well on the practice set: so my excuse of 13 o'clock, that rivals were taught the answers, falls too.
+- **Knowing the joint alone (hidden state) makes .851.** Where that order misleads, b3 makes .537 and the tally .625.
+- b3 is not especially good where counting has little to go on; its lead over the tally is even everywhere.
+- **99.6 in 100 of the dots counted are the arm itself. 1.5 movements in 100 shift a thing by more than 3 mm.**
+
+**What may be said:** untaught, the child finds out within one life, better than a simple tally that only sees, which of its movements shifts more of its own arm. **What may not:** that it beats what can be done without a brain; that it knows anything of the things on the table.
+**My faults, plainly:** I built a world to let the child meet things and never measured how often it met one. I chose a price ("82 movements in 100 do something") that the arm pays by itself. The exam then rewarded knowing one's motors.
+**Stopped unread:** b5 and b6 at about a tenth of their childhood. Four births of a skill worth this little are not worth eight hours. So nothing is claimed about whether it holds over births.
+**What the next world must pass before any child is born into it,** fixed now: (1) of a restless life's movements (8 looks each), at least 20 in 100 shift a thing by more than 5 mm; (2) the exam is about the things, not the body: will this movement, now, move something; (3) knowing only which movement it is, with hidden state, must leave at least .15 of that exam open; (4) rivals get every sense the child gets.
