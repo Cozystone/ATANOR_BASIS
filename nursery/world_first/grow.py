@@ -18,6 +18,7 @@ def main():
     CHG=os.environ.get('CHANGE'); ME=os.environ.get('MINE')
     if ME: from change import mine_fair
     GA=os.environ.get('GAUGE'); G_=[]; RE=os.environ.get('RETINA'); ARM=os.environ.get('ARM')
+    TOD=os.environ.get('TODDLER'); FE_=[]
     if RE: from retina import seen, scene, where; seen={'1':seen,'2':scene,'3':where}[RE]
     if GA: from change import gauge
     STK=os.environ.get('STROKES')
@@ -25,6 +26,7 @@ def main():
     PL=os.environ.get('PLACES')
     if PL: import placed; m=placed.Placed().to(DEV)
     if STK: pass
+    elif TOD: from feeling import Feeling,feels; m=Feeling().to(DEV)
     elif os.environ.get('RETINA'): from retina import Retina,Where; m=(Where if os.environ['RETINA']=='3' else Retina)().to(DEV)
     elif os.environ.get('CERE'): from cere import Cere; m=Cere().to(DEV)
     elif os.environ.get('AGAIN'): from again import Again; m=Again().to(DEV)
@@ -35,10 +37,10 @@ def main():
     if FROM!='blank': g=m.load_state_dict(torch.load(f'{D}out/{FROM}.pt',weights_only=True),strict=not(MEM or CHG)); say('newly born parts',g.missing_keys)
     if FROM!='blank' and STK and any(k[:3]=='far' for k in g.missing_keys): [f.load_state_dict(m.alter.state_dict()) for f in m.far]
     mem=m.start(P+C,DEV) if MEM else None
-    X,Y=pickle.load(open(D+('out/arms.pkl' if ARM else 'out/bodies.pkl'),'rb')); X,Y=X[:600 if not QUICK else 100],Y[:300 if not QUICK else 50]; WE,WA=np.load(D+'data/watch_eye.npy'),np.load(D+'data/watch_ear.npy'); S=Store(); r=np.random.default_rng(BIRTH); q=queue.Queue(3)
+    X,Y=pickle.load(open(D+('out/toddlers.pkl' if TOD else 'out/arms.pkl' if ARM else 'out/bodies.pkl'),'rb')); X,Y=X[:600 if not QUICK else 100],Y[:300 if not QUICK else 50]; WE,WA=np.load(D+'data/watch_eye.npy'),np.load(D+'data/watch_ear.npy'); S=Store(); r=np.random.default_rng(BIRTH); q=queue.Queue(3)
     read=lambda: say('   my hand in worlds never lived, after 4 30 120 240 looks:',' '.join(f'{whose5(m,X,k):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k):.3f}' for k in (4,240)),*(['|| by the change it foresees:',' '.join(f'{whose5(m,X,k,change=True):.3f}' for k in (4,30,120,240)),'| lived',' '.join(f'{whose5(m,Y,k,change=True):.3f}' for k in (4,240))] if CHG else []),*([f'|| a wanted moment 8 / 16 looks off, of five: {wants(m,XW,240,8):.3f} / {wants(m,XW,240,16):.3f}, after 4 looks {wants(m,XW,4,16):.3f}'] if STK else []),*([f'|| place by place: whose doing after 4 30 240 looks',' '.join(f'{placed.whose(m,X,k):.3f}' for k in (4,30,240)),f'| wanted, four / sixteen looks off {placed.wants(m,XW,240,4,1):.3f} / {placed.wants(m,XW,240,16,2):.3f}'] if PL else []))
     def bring():
-        many=__import__('arm').ManyArms(P,BIRTH) if ARM else bodies.ManyBodies(P,bodies.lived(),BIRTH)
+        many=__import__('toddler').ManyToddlers(P,BIRTH) if TOD else __import__('arm').ManyArms(P,BIRTH) if ARM else bodies.ManyBodies(P,bodies.lived(),BIRTH)
         with ThreadPoolExecutor(2) as ex:
             while True:
                 j=r.integers(0,len(S.where),C); f=ex.map(lambda x:S.clip(S.where[x]),j); e,a,d0,w0,five=many.stretch(T); o=list(f); d=np.full((T,P+C),18); w=np.full((T,P+C),18); d[:,:P],w[:,:P]=d0,w0
@@ -49,7 +51,7 @@ def main():
     opt=torch.optim.AdamW([{'params':[p for n,p in m.named_parameters() if p.ndim>1 and n[:3] not in('did','act') and n[:4]!='will'],'weight_decay':.02},{'params':[p for n,p in m.named_parameters() if not(p.ndim>1 and n[:3] not in('did','act') and n[:4]!='will')],'weight_decay':0}],lr=1,betas=(.9,.98)); h=m.fresh(P+C,DEV); was=None; L=[]; say('START',sys.argv); read(); t0=time.time()
     for u in range(CH):
         lr=3e-4*min(1,(u+1)/300)*(1 if u<.6*CH else .02+.98*(.5+.5*np.cos(np.pi*(u/CH-.6)/.4))); [x.update(lr=lr) for x in opt.param_groups]; e,a,d,w,se,sa,five=[y.to(DEV,non_blocking=True) for y in take()]
-        se,sa=wander(se,sa,(0,)+draw(C)); e=torch.cat([e.float(),se],1); a=torch.cat([a.float(),sa],1); z=torch.rand(P+C,device=DEV); shut=(z<.05).expand(T,-1); deaf=((z>=.05)&(z<.25)).expand(T,-1); p=10
+        se,sa=wander(se,sa,(0,)+draw(C)); e=torch.cat([e.float(),se],1); a=torch.cat([a.float(),torch.cat([sa.float(),torch.cat([sa.new_full((*sa.shape[:-1],32),128).float(),sa.new_zeros((*sa.shape[:-1],32)).float()],-1)],-1) if TOD else sa],1); z=torch.rand(P+C,device=DEV); shut=(z<.05).expand(T,-1); deaf=((z>=.05)&(z<.25)).expand(T,-1); p=10
         with torch.autocast('cuda',torch.bfloat16): v,b,*pf=[torch.cat(x) for x in zip(*[checkpoint(m.sense,e[t:t+p],a[t:t+p],e[t-1] if t else was,*([True] if PL else []),use_reentrant=False) for t in range(0,T,p)])]; y,h2=m.live(v,b,h,shut,deaf,d); tr=m.lay(mem,y,v*(~shut)[...,None],d) if MEM else None; y0=y; y=m.about(y,w,tr) if MEM else m.about(y,w)
         l,hit=guess(m,y.float(),v.float(),b.float()); cl,ch=m.lesson(y.float(),v.float()) if CHG and not STK else (l.new_zeros(()),l.new_zeros(())); me=l.new_zeros(2)
         if STK:
@@ -64,6 +66,10 @@ def main():
             with torch.autocast('cuda',torch.bfloat16): rl,rg=seen(m,y,e,nw,P)
             cl=cl+rl; G_.append(rg)
             if (u+1)%(10 if QUICK else 100)==0: say('   of the change in the dots, foreseen: arm %.3f, scenes %.3f'%tuple(torch.stack(G_).mean(0).tolist())); G_.clear()
+        if TOD:
+            with torch.autocast('cuda',torch.bfloat16): fl,fg=feels(m,y,a,d,w,nw,P)
+            cl=cl+fl; FE_.append(fg)
+            if (u+1)%(10 if QUICK else 100)==0: x=torch.stack(FE_).mean(0).tolist(); FE_.clear(); say('   of its own body, foreseen 1 4 8 looks on: joints',' '.join(f'{q:.2f}' for q in x[0::3]),'| turning',' '.join(f'{q:.2f}' for q in x[1::3]),'| skin',' '.join(f'{q:.2f}' for q in x[2::3]))
         if GA:
             nw=torch.zeros(T-1,P+C,dtype=torch.bool,device=DEV); nw[:,:P]=(five[1:]!=five[:-1]).any(2); gl,gx=gauge(m,y,v,nw); cl=cl+gl; G_.append(gx)
             if (u+1)%100==0: say('   of all that changed, foreseen with its size: %.3f'%torch.stack(G_).mean()); G_.clear()
