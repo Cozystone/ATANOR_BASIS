@@ -439,3 +439,13 @@ Seed 91, 768 lives, new.  (A first start of all four died before a single step, 
 **So it does not stand in the full form I fixed.**  What can be said: by foresight alone, never shown an answer, a brain of 2.6 million links finds out inside half a minute of its own life what its movements will make it feel, better than counting does, in all four births.  Against the strongest brainless learner I could build its lead is small, one or two in a hundred.  It has no eyes, chooses nothing, and its lives were cut like the exam.  Not yet seen by auditors.
 
 **The lesson for me is larger than the result.**  80 seconds of learning against two and a half hours: I had been rearing heavy brains for hours to find faults a light one shows in a minute.
+
+### 17:45 (12-28) The loop, small and quick: a hand moved by the tiny brain's own foresight.  Lines fixed before reading
+
+While `w1` grows (its reading: seed 92) hill 1 is tried on the tiny brains, whose lives take seconds (`tinyhand.py`).  Ten strokes at random, the same for every hand; then twenty chosen.  The brain goes where it foresees its feeling will change most.  **Given by me:** that rule of going, "where my own doing will be felt most".  Paid by nothing; the brain is not taught by it.  Rivals without a brain: by lot; plain count; count by likeness of joints and skin; trees taught by the same 16,000 lives.  Twin: the same brain, the names of its doings reaching it by lot.
+Practice seen (seed 95; 20 lives, then 10 of the same with more rivals): felt change by lot 233, count 154, like 256, trees 327, cut 184, four births 332 to 367.  No collapse onto one movement, as plan A's hands had.  Things shifted: no more than by lot.
+**Lines,** seed 96, 160 lives, births 1 to 4, read once:
+- A. each birth's felt change above lot, count, like and the cut twin by more than twice the doubt;
+- B. each above the trees by more than twice the doubt;
+- C. no collapse: its most used movement below .60 of its strokes, and on average three or more movements used at least 1 in 10.
+All three: the small loop "foresees, chooses, meets" is closed, for this body and this rule of going, and then two auditors.  A and C only: foresight moves the hand, but a brainless learner does as well.  Things shifted and knowledge after the life are told whatever they are.  **Not tested:** that it *learns more* for choosing; that the brain itself changes.
