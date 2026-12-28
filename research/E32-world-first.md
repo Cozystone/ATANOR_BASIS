@@ -767,3 +767,23 @@ Three flaws found on re-reading, before any brain was tried in this world:
 1. **The rivals started empty.** The net would be shaped on 2,000 lives before birth, while the plain sum began each life knowing nothing. Rivals taught as much are now priced (`d2born.py`): `born` starts from what 240 other lives taught it (the average sum, and in which directions sums differ from body to body, by EM); `bank`, a hand-made mindless memory of several born sums; `told`, the ceiling.
 2. **One of the four bodies was the same in every life,** though the sheet said no one had met the exam's bodies. `d2draw.py` draws all four anew.
 3. **The lot flung the body.** It used .22 of each joint's range, taken over from the doubter's own rough test, which swung the shoulder by two radians at up to 37 rad/s and in one life broke the physics. The killing test of D1 ran in that same flailing world; its verdict on the rule stands as read, but its numbers belong to that world. `d2calm.py` tried four sizes; .4 rad was taken (about .3 rad of spread, .7 rad/s), for being calm and holding together, not for any score.
+
+
+### 01:33 (12-29) The whole blueprint, and the first thing mended while building: links, not cells
+
+The founder: stop measuring, finish the blueprint; and past a certain level one mends while doing.  `designs/BLUEPRINT.md` is the whole road, womb to speech.  Five reviewers are attacking its first form (100,000 overlap cells wired by lot, one-look foresight of *change*).  I began to build it at once.
+
+**What building showed within the hour** (practice lives; joints one second ahead; the same four hour-lives 4 to 7, after 20 minutes, same moments):
+
+| nothing learnt before birth | all | body back, first 5 s | body back, 5 to 20 s | after 20 s |
+|---|---|---|---|---|
+| lines alone, mended by error | .422 | -.03 | .01 | .489 |
+| 4,000 overlap cells by lot (the sheet's tissue, small) | .409 | .01 | .00 | .473 |
+| links that strengthen with what moves together of late and share a bounded strength | .715 | -.07 | .533 | .769 |
+| the same, and links that were strong together call one another | .746 | .25 | **.767** | .765 |
+
+- **The cells of the sheet do nothing here**, not even when only the wanted overlaps are wired by hand (.498 against .463 on the first 20 minutes of lives 0 to 3).  Two faults of mine: asking for the *change* by the next look can be answered by copying the present (this body follows its command within one look, r .99), a fault my own notes had warned of; and thresholds throw most of the evidence away.
+- **What works is simpler than the sheet**: Hebb's law on the links themselves, with the bounded, shared strength of 12-23.  Then one overlaid sheet of links among links, from nought, mended at every look by the same delta rule.  No places, no copies, no notice that the body changed.
+- **Price seen:** in a body never met the first 5 s get worse (-.17 to -.32): the old habit speaks first.
+- **What this is not yet:** these four lives have been looked at while choosing, so the marks may be kind; nothing here is a verdict.  The strongest mindless rival is now the third row itself (a tally of what moves together, best partner wins), not the plain sum; the sheet's exam must be rewritten around it.  The one-to-one hidden bodies of this world suit sharp sharing (power 6 to 8): told as given.
+- Same family as correlation and holographic memories (Longuet-Higgins 1968, Willshaw 1969, Hopfield 1982, fast weights).  The founder asked on 12-23, 12-24 and again today whether memory could be holographic; I had gone back to places instead.
