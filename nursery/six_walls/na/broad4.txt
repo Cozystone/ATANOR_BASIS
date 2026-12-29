@@ -1,0 +1,30 @@
+04:08:07 old4 old trust sheets 16 patches [] whole False lives 120 never lived 49
+    04:08:13 8 rooms
+    04:08:18 16 rooms
+    04:08:24 24 rooms
+    04:08:32 32 rooms
+    04:08:38 40 rooms
+    04:08:51 48 rooms
+    04:09:02 56 rooms
+    04:09:27 64 rooms
+    04:09:35 72 rooms
+
+  childhood 16 rooms 0.720 0.668 0.776 0.749 0.789 04:09:35
+  never lived 49 rooms 0.707 0.712 0.744 0.697 0.712 04:09:35
+04:09:35 END
+04:09:40 pairs4 food sheets 16 patches ['L', 'P', 'LL', 'LP', 'LA', 'LS', 'PA', 'PS', 'LE', 'PE'] whole True lives 120 never lived 49
+    04:09:48 8 rooms
+    04:09:57 16 rooms
+    04:10:07 24 rooms
+    04:10:18 32 rooms
+    04:10:30 40 rooms
+    04:10:41 48 rooms
+    04:10:51 56 rooms
+    04:11:14 64 rooms
+    04:11:28 72 rooms
+
+  childhood 16 rooms 0.728 0.668 0.775 0.751 0.796 04:11:28
+  never lived 49 rooms 0.729 0.740 0.754 0.739 0.749 04:11:28
+  against the old self, childhood: mean +0.008 -0.000 -0.000 +0.002 +0.007 | worst single '9' -0.04 '9' -0.04 'y' -0.02 '8' -0.03 '8' -0.02 | below -.05: 0 of 80 | above +.05: 5 | worst on the mean of brains '9' -0.03 '8' -0.01 'K' -0.01 'P' -0.00 'H' -0.00 | best 'm' +0.00 'N' +0.00 'A' +0.00 'G' +0.01 '2' +0.09
+  against the old self, never lived: mean +0.022 +0.028 +0.010 +0.042 +0.036 | worst single '@' -0.09 'd' -0.06 't' -0.04 'd' -0.01 '+' -0.19 | below -.05: 4 of 245 | above +.05: 42 | worst on the mean of brains 'd' -0.03 't' -0.01 'W' -0.01 '+' -0.01 '@' -0.00 | best 'x' +0.07 'i' +0.09 'l' +0.16 'g' +0.22 'h' +0.22
+04:11:28 END

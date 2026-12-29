@@ -1,0 +1,2 @@
+# runs home3.py without the card: the compiled kernels are left out (nothing here learns on the card)      python on_cpu.py BRAIN LIFE PORT
+import sys, types, os; os.environ['CPU'] = '1'; rt = types.ModuleType('rt'); rt.__file__ = 'rt.py'; none = lambda *a, **k: None; [setattr(rt, x, none) for x in ('build', 'run', 'launch', 'call', 'go')]; sys.modules['rt'] = rt; H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/home3.py'; sys.argv = [H, *sys.argv[1:]]; exec(compile(open(H, encoding='utf-8').read(), H, 'exec'), {'__name__': '__main__', '__file__': H})

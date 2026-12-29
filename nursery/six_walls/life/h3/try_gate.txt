@@ -1,0 +1,34 @@
+1 quiet life, stopped in the middle and begun again
+   out with 0
+   out with 0
+{"day": "12-30", "n": 0, "at": "04:10:10", "kind": "woke", "looks": 346800, "learning": true, "rule": "rule_still"}
+{"day": "12-30", "n": 0, "at": "04:10:18", "kind": "woke", "looks": 348000, "learning": true, "rule": "rule_still"}
+{"day": "12-30", "n": 9, "at": "04:11:04", "kind": "evening", "evening": 1, "looks": 348300, "learnt": 3, "childhood": 0.763, "change": 0.0, "worst": "y", "by": 0.0, "called": [0.82, 0.91], "came_with": [0.82, 0.91], "rested": 0.122, "learnt_today": true, "learning": true, "moves": 37, "told_by_people": 0, "told_by_keeper": 7, "came_at_once": 0.29}
+   links now = links of birth True | = of the evening before True | learning True | looks 349000 owes 38.0
+2 links shaken hard from the start: the first evening must send it back to the brain it came with
+   out with 0
+{"day": "12-30", "n": 0, "at": "04:11:13", "kind": "woke", "looks": 346800, "learning": true, "rule": "rule_still"}
+{"day": "12-30", "n": 25, "at": "04:12:14", "kind": "went back", "why": "childhood -0.469 on the mean; room L -0.718; called, right at once 0.29, as it came 0.77; called hungry 0.27, as it came 0.87; rest 0.30 of the day at home", "looks": 348300}
+{"day": "12-30", "n": 26, "at": "04:12:14", "kind": "stopped learning", "why": "childhood -0.469 on the mean; room L -0.718; called, right at once 0.29, as it came 0.77; called hungry 0.27, as it came 0.87; rest 0.30 of the day at home", "looks": 348300}
+{"day": "12-30", "n": 27, "at": "04:12:14", "kind": "evening", "evening": 1, "looks": 348300, "learnt": 3, "childhood": 0.285, "change": -0.469, "worst": "L", "by": -0.718, "called": [0.29, 0.27], "came_with": [0.77, 0.87], "rested": 0.3, "learnt_today": true, "learning": false, "moves": 24, "told_by_people": 0, "told_by_keeper": 4, "came_at_once": 0.25}
+   links now = links of birth True | = of the evening before True | learning False | looks 348500 owes 0.0
+3 a link that is no number
+   out with 0
+{"day": "12-30", "n": 0, "at": "04:12:21", "kind": "woke", "looks": 346800, "learning": true, "rule": "rule_still"}
+{"day": "12-30", "n": 20, "at": "04:12:25", "kind": "went back", "why": "a link is no number any more", "looks": 347648}
+{"day": "12-30", "n": 21, "at": "04:12:25", "kind": "stopped learning", "why": "a link is no number any more", "looks": 347648}
+   links now = links of birth True | = of the evening before True | learning False | looks 348200 owes 0.0
+4 a learning that breaks off
+   out with 0
+{"day": "12-30", "n": 0, "at": "04:12:34", "kind": "woke", "looks": 346800, "learning": true, "rule": "rule_still"}
+{"day": "12-30", "n": 20, "at": "04:12:37", "kind": "went wrong", "what": "RuntimeError('as asked for')"}
+{"day": "12-30", "n": 21, "at": "04:12:37", "kind": "went back", "why": "a learning broke off", "looks": 347648}
+{"day": "12-30", "n": 22, "at": "04:12:37", "kind": "stopped learning", "why": "a learning broke off", "looks": 347648}
+   links now = links of birth True | = of the evening before True | learning False | looks 348200 owes 0.0
+5 begun again by hand after 4, by another rule
+   out with 0
+{"day": "12-30", "n": 22, "at": "04:12:37", "kind": "stopped learning", "why": "a learning broke off", "looks": 347648}
+{"day": "12-30", "n": 0, "at": "04:12:45", "kind": "another rule", "was": "rule_still", "now": "rule_still_b"}
+{"day": "12-30", "n": 1, "at": "04:12:45", "kind": "woke", "looks": 348200, "learning": true, "rule": "rule_still_b"}
+{"day": "12-30", "n": 7, "at": "04:13:52", "kind": "evening", "evening": 1, "looks": 348300, "learnt": 2, "childhood": 0.763, "change": 0.0, "worst": "y", "by": 0.0, "called": [0.85, 0.93], "came_with": [0.85, 0.93], "rested": 0.114, "learnt_today": true, "learning": true, "moves": 47, "told_by_people": 0, "told_by_keeper": 9, "came_at_once": 0.33}
+   links now = links of birth True | = of the evening before True | learning True | looks 348600 owes 36.0

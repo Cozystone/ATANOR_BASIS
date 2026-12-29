@@ -1,0 +1,7 @@
+before arms: went yellow ate True feeds yellow belly 1.0
+  1.0s {'kind': 'cover', 'who': 'claude', 'thing': 'yellow'}  belly 0.95
+  1.0s {'kind': 'hold', 'who': 'claude', 'on': True}  belly 0.95
+  5.1s {'kind': 'says', 'word': 'bola', 'thing': 'yellow', 'held': True, 'belly': 0.75, 'voice': 5} pictured belly 0.75
+  7.1s {'kind': 'says', 'word': 'bola', 'thing': 'yellow', 'held': True, 'belly': 0.65, 'voice': 6} pictured belly 0.65
+ 19.2s {'kind': 'says', 'word': 'moloo', 'thing': 'red', 'held': True, 'belly': 0.2, 'voice': 7}  belly 0.2
+after giving yellow : ate False belly 0.35 [('give', True)]

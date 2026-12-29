@@ -41,15 +41,19 @@ class Arms:
         return z
     def lay(s, x):      # another cloth on the table (100 x 160 x 3)
         i = s.m.texture('cloth').id; a = s.m.tex_adr[i]; s.m.tex_data[a:a + x.size] = x.reshape(-1); s.see_._gl_context.make_current(); mujoco.mjr_uploadTexture(s.m, s.see_._mjr_context, i)
-    def picture(s, p, skins=None):
-        mujoco.mj_setState(s.m, s.show, s.state(p), STATE); mujoco.mj_forward(s.m, s.show)
+    def picture(s, p, skins=None, z=None):
+        mujoco.mj_setState(s.m, s.show, s.state(p) if z is None else z, STATE); mujoco.mj_forward(s.m, s.show)
         if skins is not None:
             for i, x in enumerate(skins):
                 a = s.m.tex_adr[s.tex[i]]; w = s.m.tex_width[s.tex[i]]; x = cv2.resize(x, (w, w), interpolation=cv2.INTER_LINEAR); s.m.tex_data[a:a + 6 * w * w * 3] = np.tile(x.reshape(1, -1), (6, 1)).reshape(-1); s.see_._gl_context.make_current(); mujoco.mjr_uploadTexture(s.m, s.see_._mjr_context, s.tex[i])
         s.see_.update_scene(s.show, 'head'); return s.see_.render().copy()
-    def stretch(s, p, arm, goal):
-        """n tables; arm n (0 left, 1 right, -1 none), goal n x 3 -> the thing first touched (-1 none), and what the arm was told at that moment"""
-        n = len(p); z = np.stack([s.state(x) for x in p]); go = np.repeat(s.c0[None], n, 0); i = np.where(arm >= 0)[0]; go[i[:, None], s.U[arm[i]]] = goal[i]; w = np.minimum(1, np.arange(1, SUB + STAY + 1) / SUB)[None, :, None]; c = s.c0 + (go - s.c0)[:, None] * w; _, on = s.pool.rollout(s.m, s.d, z, c); t = on.reshape(n, SUB + STAY, 3, 2) > 0; t = t[np.arange(n), :, :, np.maximum(arm, 0)]; any_ = t.any((1, 2)) & (arm >= 0); at = t.any(2).argmax(1); hit = np.where(any_, t[np.arange(n), at].argmax(1), -1); return hit, c[np.arange(n), at][np.arange(n)[:, None], s.U[np.maximum(arm, 0)]]
+    def stretch(s, p, arm, goal, after=False):
+        """n tables; arm n (0 left, 1 right, -1 none), goal n x 3 -> the thing first touched (-1 none), and what the arm was told at that moment (after: and how things lie when the arm is back)"""
+        n = len(p); z = np.stack([s.state(x) for x in p]); go = np.repeat(s.c0[None], n, 0); i = np.where(arm >= 0)[0]; go[i[:, None], s.U[arm[i]]] = goal[i]; w = np.minimum(1, np.arange(1, SUB + STAY + 1) / SUB)[None, :, None]; c = s.c0 + (go - s.c0)[:, None] * w; st, on = s.pool.rollout(s.m, s.d, z, c); t = on.reshape(n, SUB + STAY, 3, 2) > 0; t = t[np.arange(n), :, :, np.maximum(arm, 0)]; any_ = t.any((1, 2)) & (arm >= 0); at = t.any(2).argmax(1); hit = np.where(any_, t[np.arange(n), at].argmax(1), -1); told = c[np.arange(n), at][np.arange(n)[:, None], s.U[np.maximum(arm, 0)]]
+        if not after: return hit, told
+        end = np.repeat(s.z0[None], n, 0)
+        for i in range(3): end[:, 1 + s.q[i]:8 + s.q[i]] = st.reshape(n, SUB + STAY, -1)[:, -1, 1 + s.q[i]:8 + s.q[i]]
+        return hit, told, end
 def things(pic, bare, most=3):
     """what differs from the empty table: at most three patches, left to right -> boxes (x0 y0 x1 y1)"""
     d = np.abs(pic.astype(np.int16) - bare).max(2); on = cv2.morphologyEx((d > 26).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)); n, _, st, _ = cv2.connectedComponentsWithStats(on, connectivity=8); st = st[1:]; st = st[st[:, 4] >= 60]; st = st[np.argsort(-st[:, 4])][:most]; st = st[np.argsort(st[:, 0] + st[:, 2] / 2)]; return np.stack([st[:, 0], st[:, 1], st[:, 0] + st[:, 2], st[:, 1] + st[:, 3]], 1)

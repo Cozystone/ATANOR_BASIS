@@ -1,0 +1,18 @@
+03:59:02 step 1000 right of three at the table (learning films) 0.853 56 s
+03:59:55 step 2000 right of three at the table (learning films) 0.879 109 s
+04:00:38 step 3000 right of three at the table (learning films) 0.888 151 s
+04:01:11 step 4000 right of three at the table (learning films) 0.895 184 s
+04:02:03 step 5000 right of three at the table (learning films) 0.901 236 s
+04:02:48 step 6000 right of three at the table (learning films) 0.906 282 s
+dice 31 on 500 tables kept back: which is which 0.917 | to itself 0.926 | to the others 0.52 scenes with a pair above .9: 0.22 | from eye_t21.pt 6000 steps, tables 8382 heat 0.15 near 1.0
+2026-12-30 04:02:52 exam films 554 looks 4 | all three seen 0.768 | one look, then the next (moved, turned, up to a second on): which is which (guess .33)
+eye_t31.pt       same scene 0.902 | three scenes 0.989
+eye_t21.pt       same scene 0.652 | three scenes 0.887
+mean colour      same scene 0.474 | three scenes 0.935
+whole picture    same scene 0.460 | three scenes 0.704
+lines table      same scene 0.481 | three scenes 0.629
+born_2.pt        same scene 0.444 | three scenes 0.571
+2026-12-30 04:02:55 exam films 554 looks 4 | all three seen 0.964 | one look, then the next (moved, turned, up to a second on): which is which (guess .33)
+eye_t31.pt       same scene 0.945 | three scenes 0.990
+eye_t21.pt       same scene 0.960 | three scenes 0.995
+04:02:56

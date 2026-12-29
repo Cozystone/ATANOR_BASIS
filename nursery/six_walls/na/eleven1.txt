@@ -1,0 +1,3 @@
+04:13:18 START lives 100 orders 4 sheet 99411 kinds R9A8P2 12 days of 256 keeps [3.0, 9.0] patches ['L', 'P', 'LL', 'LP', 'LA', 'LS', 'PA', 'PS', 'LE', 'PE'] food on cuda
+    04:13:45 look 100 of 3360
+    04:18:50 look 1536 of 3360

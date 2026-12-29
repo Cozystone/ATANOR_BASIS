@@ -1,0 +1,6 @@
+04:17 t2 c7 spans 64 old visits of 8: 0 arms ['adam:8e-5*3', 'turn:8e-5*3', 'turn:2.4e-4*3', 'turnnow:4e-4*3', 'turn_l:4e-4*3', 'turn_d:2.4e-4*3', 'turn_h:2.4e-4*3'] dice 2 own (0.1, 30.0, 30.0, 0.999, 0.95, 10.0) | old at first 0.751 | new at first c 0.84 7 0.94 | 25 s
+   39s c span   4 | adam:8e-05 0.850 | turn:8e-05 0.849 | turn:2e-04 0.849 | turnnow:4e-04 0.854 | turn_l:4e-04 0.851 | turn_d:2e-04 0.855 | turn_h:2e-04 0.851 | steadiness 0.122 0.133 0.112 0.118 0.111 0.121 0.135
+   54s c span   8 | adam:8e-05 0.855 | turn:8e-05 0.853 | turn:2e-04 0.857 | turnnow:4e-04 0.866 | turn_l:4e-04 0.857 | turn_d:2e-04 0.864 | turn_h:2e-04 0.861 | steadiness 0.113 0.141 0.118 0.131 0.116 0.104 0.125
+          old after 16 | adam:8e-05 -0.007 | turn:8e-05 +0.001 | turn:2e-04 -0.002 | turnnow:4e-04 -0.003 | turn_l:4e-04 -0.002 | turn_d:2e-04 -0.002 | turn_h:2e-04 +0.001
+   92s c span  16 | adam:8e-05 0.863 | turn:8e-05 0.862 | turn:2e-04 0.866 | turnnow:4e-04 0.876 | turn_l:4e-04 0.867 | turn_d:2e-04 0.880 | turn_h:2e-04 0.876 | steadiness 0.088 0.112 0.094 0.103 0.092 0.083 0.096
+  152s c span  32 | adam:8e-05 0.873 | turn:8e-05 0.874 | turn:2e-04 0.884 | turnnow:4e-04 0.890 | turn_l:4e-04 0.880 | turn_d:2e-04 0.892 | turn_h:2e-04 0.892 | steadiness 0.051 0.077 0.065 0.054 0.070 0.050 0.058

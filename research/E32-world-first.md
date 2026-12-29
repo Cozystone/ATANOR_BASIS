@@ -1573,7 +1573,9 @@ The run that measures it best is f4 (home brain, one new kind a day, four kinds 
 | older self heard in dreams, only where its way was better, four times as loud, steady links | | −.005 / .81 .71 .78 .67 | −.007 / .82 .72 .79 .68 |
 | **turn, five times the step** | **+.001 / .82 .72 .78 .68** | see the run | see the run |
 
-### Does a day at home stay in the links? (life, one copy so far ; seven more being read, then ga tries to break it)
+### Does a day at home stay in the links? **Not decided: the first numbers below were inflated** (life ; struck by life on 12-30 at 04:00)
+
+> **Correction, 12-30 04:20.**  The table below is one copy, and it flatters.  Seven of eight copies had by chance lived in homes turning the same way, and copies from homes *without any order* lean to one side too (from −.18 to +.45).  Seven more copies: .61 / .36 with the memory emptied, .68 / .39 after eight quiet hours.  With such neighbours taken off, six pairs give +.10 +.17 +.28 +.10 +.14 +.39 (mean +.20, all on the right side, one measurer).  The deciding run has four copies in homes turning one way and four the other, half of them turned round on the second day ; ga then tries to break it.  Until that is read we do not claim that a day at home stays.
 
 In a home where food always goes round in the same order a copy lived ten hours with its links changing.  Then 256 doubles of it were given a new day, half in yesterday's order, half in the reverse.  First other place tried when the food runs out (chance .50):
 
@@ -1605,3 +1607,42 @@ Newborn sheets (wires by lot, trusted by how well they foretell food in this lif
 - maker: two arms at a table, three things in skins cut from never-seen films, names spoken by never-heard people: the unchanged brain first touches the named one .63 (four births .71 .53 .62 .65 ; ears shut, memory emptied or eyes covered .27 ; mean colour .36 ; drawn eyes and a hand that never misses .82).  Its hand learnt to reach by an hour of its own touching.  Given: what is not empty table is a thing, three free joints, words cut out for it.
 - speech: held in somebody's arms, seeing and not reaching, a copy says the name of the thing it wants .91 (other names .01, a brain with shuffled names .05), in its own throat (an ear that knows the grown voice understands 12 of 12, one that knows only strangers .40).  Two words never heard together are understood .99 at first meeting (na and speech ; whole table .34, one word .50) ; this is the form of an inborn board, not learning.  What is out of sight it cannot call (.03), and it calls on when nobody listens.
 - ga: in the small arm that lives on by itself yesterday's own play makes today's choosing (.36 to .47 between twins, two names), only while a skill is not yet mastered.  Whether it *chooses* better than a lot would: no (24 of 40).  The home child shows none of this yet (.01).
+
+## 2026-12-30 04:00 to 04:25 (Korean time): what we had counted wrongly, and the rule for the strict growth test
+
+### Our exam counted a full belly's rest as a mistake
+
+na found it, the lead read it again (`nursery/night/strict/two_counts.py`, home brain, sheet 515022, 200 lives a room).  At a look where one thing is the answer the child sometimes touches nothing, because it is full.  The exam called that wrong.  Two counts from now on, side by side: *done* (a rest is wrong, as every number before today) and *known* (which thing, if it had to touch one).
+
+| | y | I | L | 8 | 9 | 2 | A | D | G | H | K | N | P | R | J | m | mean of 16 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| done | .73 | .91 | .90 | .78 | .75 | .39 | .89 | 1.00 | .79 | .95 | .70 | 1.00 | .73 | 1.00 | .00 | .75 | .755 |
+| known | .95 | .91 | .92 | .86 | .85 | .51 | .89 | 1.00 | .79 | .95 | .89 | 1.00 | .74 | 1.00 | .98 | .96 | .862 |
+
+In the drawn kinds (k p r w, z, l) it rests only .02 to .05 of the time, so what was said about learning and losing there stands.  Bars already set stay as they were set ; the second count only stands beside them.
+
+Room J (and Q), the nought in the table: the exam asks at the very beat in which hunger begins, which nobody can foresee.  One beat later all four brains bite, and the first bite is right 1.00.  With the hands held while it was calm .48, with the memory wiped when hunger comes .44, always wiped .19 (chance .33).  So it does look while it is calm and does use what it saw.  This was already found on 12-26 (E31) and I had forgotten it.
+
+### Rooms nobody had measured
+
+maker asked what the new rule does to rooms that are not among the sixteen.  On a taught brain after two new kinds a five times bigger step cost −.028 there (24 rooms, the closed ones left out), while the sixteen looked almost whole.  On the home brain after a day of four new kinds it does not:
+
+| home brain, one day of k p r w, nothing old lived, two copies each | sixteen childhood rooms | rooms nobody measured | k p r w |
+|---|---|---|---|
+| new listening (f4), `turn` | −.000 +.001 | +.004 (34 rooms) | .80/.83 .71/.73 .78/.79 .67/.68 |
+| new listening, `turn*5` | +.003 −.001 | +.011 | .83/.86 .74/.76 .80/.80 .71/.70 |
+| new listening, `turn*5+grow` | −.002 −.000 | +.007 | .83/.86 .74/.76 .80/.80 .70/.70 |
+| present listening (f5), `turn` | −.002 +.001 | +.004 (33 rooms) | .70/.71 .62/.63 .73/.72 .63/.62 |
+| present listening, `turn*3` | −.001 −.002 | +.010 | .73/.77 .66/.68 .77/.74 .68/.66 |
+| **present listening, `turn*5+grow`** | −.003 −.003 | +.011 | .74/.81 .67/.72 .78/.78 .69/.69 |
+| for comparison, links as they are (f3, f2) | −.092 −.118 ; −.102 −.057 | not read yet | .82/.85 .74/.76 .76/.76 .68/.68 ; .77/.81 .70/.72 .77/.74 .69/.67 |
+
+Day 0: new listening k .76 p .66 r .74 w .62 ; present listening .67 .60 .70 .60.  Worst single rooms −.03 to −.04 (real things on the table among them).
+
+### Closed rooms that were opened
+
+While trying to break the rule three of us read rooms that were being kept for a first reading.  maker: C E S l on copies of a *taught* brain (03:46 to 03:51).  memory: C E S on the home brain, pushes only (03:57 to 04:05), and scores of twelve copies once (04:08).  na: z and l among forty-nine rooms with the links frozen.  Nobody has read what the home brain learns by living in z or l.  All programs now refuse the five.  C E S are no longer a first reading for the home brain ; l is not one for the taught brain.
+
+### The strict test of growth, fixed before it starts
+
+Line by na (`research/walls-1230/growth_line.md`), choice of the step by the lead, written at 04:11 before the numbers it needed were there (`nursery/night/strict/chosen.md`): among the three ways tried on practice kinds the biggest step that keeps both the sixteen childhood rooms and the unmeasured ones within −.01.  All three kept both, so `turn*5+grow`.  The home child's brain, its present way of listening, two kinds it never lived (z, l), two days each, no old room lived, 8 + 8 + 4 + 4 copies.

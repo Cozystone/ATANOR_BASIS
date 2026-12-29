@@ -25,6 +25,7 @@ if __name__ == '__main__':
     rooms = [k for k in I.WORLDS if k not in CH] if ARG[4] == 'all' else list(ARG[4]); print(time.strftime('%F %T'), ARG[0], 'copies', {g: len(sel[g]) for g in G}, 'lives', N, 'dice', DICE, 'rooms', ''.join(rooms), flush=True); tot = {g: [] for g in G}; seen = {}
     for k in list(rooms):      # the same room under several letters is lived once
         c = (I.WORLDS[k], I.FLOOR.get(k)); rooms.remove(k) if c[0] in seen.values() else seen.__setitem__(k, c[0])
+    rooms = [k for k in rooms if k not in 'zlCES']      # closed rooms, kept for strict readings: never opened here (12-30 03:46-03:51: C, E, S and l were opened once by mistake, copies of sib1, 300 lives, dice 901)
     print('lived once each:', ''.join(rooms), flush=True)
     for k in rooms:
         t = time.time()

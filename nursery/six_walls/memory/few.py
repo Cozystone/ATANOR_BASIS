@@ -5,7 +5,7 @@ python few.py BRAIN ROOMS_OLD KINDS FAR"""
 import sys, os, time; BRAIN, NO, KS, FAR = sys.argv[1], int(sys.argv[2]), sys.argv[3], sys.argv[4]; os.chdir('WORK/nursery'); sys.dont_write_bytecode = True; sys.path[:0] = ['fast9', '.', 'gates', 'body', 'tmp', 'night/live']; sys.argv = ['x', '-']
 import torch, anyroom as Y, dreamroom
 E, J, DEV = Y.E, Y.J, Y.DEV; torch.cuda.set_per_process_memory_fraction(3 / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30)); torch.set_grad_enabled(False); t0 = time.time()
-OP = 1901858568; CH = 'yIL892ADGHKNPRJm'; M = 16; th = E.load([BRAIN] * M); P = th.shape[1]; opts = torch.full((M,), OP, dtype=torch.int32, device=DEV); mu = sd = None
+assert not set(KS + FAR) & set('CESzl'), 'closed rooms'; OP = 1901858568; CH = 'yIL892ADGHKNPRJm'; M = 16; th = E.load([BRAIN] * M); P = th.shape[1]; opts = torch.full((M,), OP, dtype=torch.int32, device=DEV); mu = sd = None
 def rec(plan, seed, floors=(.2,)):
     global mu, sd
     X, a, LP, V, R, mk, _, hand, DT, FE = Y.lives(E.named(th), plan, OP, seed, act=True, floors=floors, T=64, rec=True)[1]; last = torch.zeros(*a.shape, E.XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]; last *= ((opts & E.AFTER) > 0).view(M, 1, 1, 1); EL, EW = E.gone(DT, opts); adv = E.gae(R, V, mk, .95, .95, DT); al = adv[(mk & 1) > 0]

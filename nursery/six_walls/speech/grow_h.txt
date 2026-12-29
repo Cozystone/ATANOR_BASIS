@@ -1,0 +1,14 @@
+listening 1 24s two words guessed: error 0.73 | what feeds pictured: error 0.385 (size of a look 0.98 )
+listening 100 57s two words guessed: error 0.718 | what feeds pictured: error 0.208 (size of a look 0.98 )
+listening 200 94s two words guessed: error 0.715 | what feeds pictured: error 0.202 (size of a look 0.98 )
+would say, never having spoken: new {'picture_likeness': 0.908, 'would_say': {'both': 0.591, 'one': 0.355, 'none': 0.055}}
+would say, never having spoken: old {'picture_likeness': 0.908, 'would_say': {'both': 0.858, 'one': 0.141, 'none': 0.002}}
+h new wires 26932
+1 17s words a look: listened 0.266 nobody 0.265 within reach 0.263 | words in a call 1.0 | understood 0.912 which one? 0.0 the food 0.505 | guess err 0.782 picture err 0.205 noise 0.25
+10 86s words a look: listened 0.085 nobody 0.09 within reach 0.068 | words in a call 1.0 | understood 0.895 which one? 0.0 the food 0.442 | guess err 0.781 picture err 0.203 noise 0.25
+20 144s words a look: listened 0.055 nobody 0.059 within reach 0.031 | words in a call 1.0 | understood 0.868 which one? 0.0 the food 0.371 | guess err 0.779 picture err 0.187 noise 0.25
+   exam new {'food': 0.048, 'other': 0.119, 'which_one': 0.189, 'not_understood': 0.202} words 1.416 within 12 0.063 after which one {'lives': 129, 'words_before': 1.178, 'words_next': 1.442, 'next_brings_the_food': 0.093}
+   exam old {'food': 0.084, 'other': 0.096, 'which_one': 0.233, 'not_understood': 0.142} words 1.409 within 12 0.106 after which one {'lives': 160, 'words_before': 1.131, 'words_next': 1.481, 'next_brings_the_food': 0.131}
+   exam apart {'food': 0.236, 'other': 0.159, 'which_one': 0.0, 'not_understood': 0.162} words 1.411 within 12 0.277 after which one {'lives': 0, 'words_before': None, 'words_next': None, 'next_brings_the_food': None}
+30 259s words a look: listened 0.053 nobody 0.058 within reach 0.021 | words in a call 1.0 | understood 0.883 which one? 0.0 the food 0.377 | guess err 0.773 picture err 0.184 noise 0.25
+40 354s words a look: listened 0.004 nobody 0.004 within reach 0.003 | words in a call 1.16 | understood 0.475 which one? 0.424 the food 0.139 | guess err 0.772 picture err 0.176 noise 0.25

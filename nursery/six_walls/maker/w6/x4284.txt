@@ -1,0 +1,22 @@
+04:10:04
+axes of out/snap/one5_yIL892ADGHKNPRJm_4284_u300.pt from 2048 rooms of each of 1 sorts, 46 s
+04:11 ../maker/w6/x4284 kr spans 64 old visits of 8: 0 arms ['adam:8e-5*3', 'turn:8e-5*3', 'turn:2.4e-4*3', 'turnnow:4e-4*3'] dice 5 own (0.01, 30.0, 30.0, 0.999, 0.95, 10.0) | old at first 0.676 | new at first k 0.70 r 0.70 | 17 s
+   44s k span   8 | adam:8e-05 0.724 | turn:8e-05 0.711 | turn:2e-04 0.720 | turnnow:4e-04 0.736 | steadiness 0.005 0.004 0.003 0.072
+   65s k span  16 | adam:8e-05 0.741 | turn:8e-05 0.724 | turn:2e-04 0.747 | turnnow:4e-04 0.772 | steadiness 0.005 0.005 0.003 0.073
+  133s k span  32 | adam:8e-05 0.767 | turn:8e-05 0.754 | turn:2e-04 0.818 | turnnow:4e-04 0.819 | steadiness 0.004 0.004 0.003 0.050
+  267s k span  64 | adam:8e-05 0.809 | turn:8e-05 0.818 | turn:2e-04 0.860 | turnnow:4e-04 0.864 | steadiness 0.002 0.003 0.002 0.015
+ 275s 1. k (at first 0.701) after spans [8, 16, 32, 64]
+     adam  0.724 0.741 0.767 0.809 | old -0.014 | steadiness by quarters of the time 0.0053 0.0042 0.0030 0.0023
+     turn  0.716 0.736 0.786 0.839 | old -0.005 | steadiness by quarters of the time 0.0037 0.0036 0.0035 0.0027
+     turnnow 0.736 0.772 0.819 0.864 | old -0.007 | steadiness by quarters of the time 0.0702 0.0588 0.0331 0.0182
+  300s r span   8 | adam:8e-05 0.782 | turn:8e-05 0.802 | turn:2e-04 0.816 | turnnow:4e-04 0.815 | steadiness 0.002 0.002 0.001 0.020
+  325s r span  16 | adam:8e-05 0.804 | turn:8e-05 0.823 | turn:2e-04 0.839 | turnnow:4e-04 0.834 | steadiness 0.002 0.002 0.001 0.027
+  362s r span  32 | adam:8e-05 0.834 | turn:8e-05 0.845 | turn:2e-04 0.861 | turnnow:4e-04 0.854 | steadiness 0.003 0.002 0.001 0.019
+  448s r span  64 | adam:8e-05 0.856 | turn:8e-05 0.862 | turn:2e-04 0.868 | turnnow:4e-04 0.866 | steadiness 0.003 0.001 0.001 0.005
+ 455s 2. r (at first 0.704) after spans [8, 16, 32, 64]
+     adam  0.782 0.804 0.834 0.856 | old -0.023 | steadiness by quarters of the time 0.0019 0.0031 0.0032 0.0031
+     turn  0.809 0.831 0.853 0.865 | old -0.006 | steadiness by quarters of the time 0.0018 0.0018 0.0014 0.0011
+     turnnow 0.815 0.834 0.854 0.866 | old -0.007 | steadiness by quarters of the time 0.0216 0.0218 0.0129 0.0076
+left at the end: | adam k 0.771 r 0.856 | turn k 0.785 r 0.865 | turnnow k 0.786 r 0.866
+460 s, card 1.56 GB
+04:18:38

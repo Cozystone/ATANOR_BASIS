@@ -1,0 +1,53 @@
+2026-12-30 04:12:33 ['night/live/f5/d8.pt'] copies {'at first': 1, '2e-5/turn': 2, '2e-5/turn*3': 2, '2e-5/turn*5+grow': 2} lives 300 dice 901 lived kprw rooms BTMV()<>Xxoih0134567cdefjnqstvUO@+&
+B at first 0.478 (memory wiped 0.43): memory did not help here, left out
+T at first 0.705 (memory wiped 0.31) | -0.045 | -0.018 | -0.019 | 16 s
+M at first 0.516 (memory wiped 0.30) | -0.000 | +0.000 | +0.001 | 21 s
+V at first 0.743 (memory wiped 0.46) | +0.021 | +0.027 | -0.011 | 24 s
+( at first 0.612 (memory wiped 0.31) | -0.015 | -0.014 | -0.021 | 35 s
+) at first 0.678 (memory wiped 0.23) | -0.007 | -0.003 | +0.005 | 45 s
+< at first 0.672 (memory wiped 0.31) | +0.013 | -0.009 | -0.005 | 56 s
+> at first 0.683 (memory wiped 0.29) | +0.002 | +0.016 | +0.008 | 67 s
+X at first 0.510 (memory wiped 0.35) | +0.011 | +0.037 | +0.029 | 77 s
+x at first 0.302 (memory wiped 0.24): memory did not help here, left out
+o at first 0.448 (memory wiped 0.24) | -0.005 | +0.019 | +0.008 | 91 s
+i at first 0.756 (memory wiped 0.43) | -0.028 | -0.023 | -0.003 | 97 s
+h at first 0.577 (memory wiped 0.27) | -0.003 | +0.011 | +0.050 | 105 s
+0 at first 1.000 (memory wiped 0.36) | +0.000 | +0.000 | +0.000 | 112 s
+1 at first 0.966 (memory wiped 0.29) | +0.001 | +0.020 | +0.024 | 120 s
+3 at first 0.862 (memory wiped 0.29) | +0.024 | +0.053 | +0.058 | 127 s
+4 at first 0.888 (memory wiped 0.38) | +0.005 | +0.009 | +0.010 | 135 s
+5 at first 0.750 (memory wiped 0.29) | +0.029 | +0.074 | +0.082 | 143 s
+6 at first 0.999 (memory wiped 0.35) | -0.000 | -0.000 | -0.000 | 150 s
+7 at first 0.946 (memory wiped 0.23) | +0.010 | +0.015 | +0.016 | 155 s
+c at first 0.841 (memory wiped 0.35) | +0.002 | +0.009 | +0.001 | 162 s
+d at first 0.858 (memory wiped 0.35) | -0.023 | -0.041 | -0.017 | 171 s
+e at first 0.966 (memory wiped 0.36) | -0.001 | -0.028 | -0.041 | 177 s
+f at first 0.309 (memory wiped 0.22) | +0.001 | +0.002 | +0.005 | 183 s
+j at first 0.845 (memory wiped 0.37) | -0.001 | -0.015 | -0.017 | 189 s
+n at first 0.766 (memory wiped 0.37) | +0.001 | +0.005 | +0.003 | 195 s
+q at first 0.831 (memory wiped 0.40) | +0.009 | -0.001 | +0.003 | 200 s
+s at first 0.787 (memory wiped 0.40) | +0.000 | +0.004 | +0.006 | 206 s
+t at first 0.760 (memory wiped 0.29) | +0.056 | +0.024 | -0.012 | 221 s
+v at first 0.726 (memory wiped 0.40) | +0.005 | +0.013 | +0.016 | 226 s
+U at first 0.794 (memory wiped 0.29) | -0.003 | +0.015 | +0.014 | 231 s
+O at first 0.794 (memory wiped 0.29) | -0.003 | +0.015 | +0.014 | 236 s
+@ at first 0.813 (memory wiped 0.55) | +0.022 | +0.025 | +0.032 | 241 s
++ at first 0.514 (memory wiped 0.17) | +0.034 | +0.081 | +0.131 | 248 s
+& at first 0.668 (memory wiped 0.32) | +0.002 | +0.005 | +0.004 | 262 s
+Traceback (most recent call last):
+  File "WORK\memory_seat\far.py", line 21, in <module>
+    D = torch.stack(D); torch.save(dict(D=D, names=names, arm=arm), f'../memory_seat/{OUT}.pt'); print(f'mean over {len(names)} rooms {"".join(names)} (~ over copies); worst rooms')
+                        ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\serialization.py", line 1003, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\serialization.py", line 865, in _open_zipfile_writer
+    return container(name_or_buffer)  # type: ignore[arg-type]
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\serialization.py", line 829, in __init__
+    torch._C.PyTorchFileWriter(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.name, get_crc32_options(), _get_storage_alignment()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: Parent directory ../memory_seat/WORK/memory_seat does not exist.

@@ -1,0 +1,12 @@
+04:03:10 START ['3', '270', '5', 'h1', 'hand:SC+SP+SL+SN+CP+CL+CN+PL+PN,shuf:SC+SP+SL+SN+CP+CL+CN+PL+PN,hand:SN+SP+CP,hand:child,none:SC+SP+SL+SN+CP+CL+CN+PL+PN', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] sheets 16 patches ['L', 'P', 'LL', 'LP', 'LA', 'LS', 'PA', 'PS', 'LE', 'PE'] eta 0.5 mix 0.8 | order: hand:SC+SP+SL+SN+CP+CL+CN+PL+PN shuf:SC+SP+SL+SN+CP+CL+CN+PL+PN hand:SN+SP+CP hand:child none:SC+SP+SL+SN+CP+CL+CN+PL+PN
+  before  nine pairs, if it had to take one | looks 4-8 0.42 0.44 0.44 0.44 0.44 | 8-16 0.57 0.60 0.59 0.59 0.58 | 16-32 0.83 0.86 0.85 0.85 0.85 | last half 0.92 0.93 0.95 0.94 0.94 || by the hand 8-16 0.52 0.54 0.54 0.55 0.52 | last half 0.82 0.82 0.83 0.84 0.81
+  before  childhood 0.76 0.75 0.77 0.75 0.75
+  before  never lived 0.77 0.77 0.78 0.78 0.79
+04:05:09 day 1 | if it had to take one 8-16 0.57 0.57 0.48 0.64 0.58 | 16-32 0.86 0.83 0.82 0.64 0.83 | last half 0.94 0.94 0.94 0.66 0.93 | belief in the old self as one voice 0.34 0.34 0.32 0.56 0.36 | believed most old 0.34 LP 0.09 LA 0.08 LS 0.07 / old 0.34 LP 0.10 LA 0.08 LS 0.06 / old 0.32 LP 0.26 LS 0.08 13 0.06 / old 0.56 13 0.04 7 0.03 8 0.03
+04:05:48 day 2 | if it had to take one 8-16 0.67 0.56 0.69 0.63 0.58 | 16-32 0.89 0.87 0.89 0.64 0.84 | last half 0.95 0.95 0.95 0.66 0.95 | belief in the old self as one voice 0.22 0.20 0.20 0.61 0.28 | believed most old 0.22 LP 0.14 LA 0.13 LS 0.11 / old 0.20 LP 0.14 LA 0.12 LS 0.09 / LP 0.43 old 0.20 LS 0.15 13 0.05 / old 0.61 13 0.03 7 0.03 5 0.02
+04:07:13 day 3 | if it had to take one 8-16 0.71 0.63 0.71 0.63 0.59 | 16-32 0.90 0.87 0.91 0.66 0.86 | last half 0.95 0.95 0.97 0.65 0.95 | belief in the old self as one voice 0.15 0.13 0.13 0.64 0.22 | believed most LP 0.17 LA 0.16 old 0.15 LS 0.14 / LP 0.16 LA 0.13 LS 0.13 old 0.13 / LP 0.53 LS 0.19 old 0.13 13 0.04 / old 0.64 13 0.03 7 0.03 5 0.02
+  after   nine pairs, if it had to take one | looks 4-8 0.44 0.41 0.44 0.43 0.44 | 8-16 0.69 0.56 0.62 0.57 0.58 | 16-32 0.90 0.84 0.86 0.83 0.85 | last half 0.95 0.94 0.95 0.93 0.94 || by the hand 8-16 0.62 0.51 0.57 0.52 0.52 | last half 0.83 0.81 0.84 0.83 0.81
+  after   childhood 0.75 0.74 0.74 0.75 0.75
+  after   never lived 0.78 0.76 0.75 0.78 0.79
+  worst rooms of all copies (after - before) 'G'/1 -0.14 't'/1 -0.09 'I'/1 -0.09 '9'/2 -0.08 't'/2 -0.08 'd'/0 -0.08 'I'/2 -0.06 'A'/0 -0.06
+END 04:08:44

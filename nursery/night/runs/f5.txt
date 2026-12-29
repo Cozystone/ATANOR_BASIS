@@ -1,2 +1,44 @@
 turned rule: axes of 1 kind(s) of brain or room, from [1152] lives of 64 looks; kept for one brain 1938720 numbers beside 281682 links; 84 s
 2026-12-30 03:57 START ['f5', '16', '21', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] PER 8 PART 6144 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515020 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']
+12-30 03:59 f5 part 0  | broken 0
+   wrpk/0/2e-5/turn                   childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   pkwr/0/2e-5/turn                   childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   wrpk/0/2e-5/turn*3                 childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   pkwr/0/2e-5/turn*3                 childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   wrpk/0/2e-5/turn*5+grow            childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   pkwr/0/2e-5/turn*5+grow            childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+12-30 04:03 f5 part 2 | while living, right in the new 0.38 0.51 0.57 0.52 0.60 0.69 in the old 0.00 0.00 0.00 0.00 0.00 0.00 | belly empty 0.33 0.17 0.08 0.11 0.05 0.04 | 65 s, learning 58 s, dreaming 0 s | broken 0
+   wrpk/0/2e-5/turn                   childhood 0.748 (-0.000) worst H-0.00 2-0.00 A-0.00 | k 0.680 p 0.605 r 0.712 w 0.607
+   pkwr/0/2e-5/turn                   childhood 0.747 (-0.001) worst G-0.02 H-0.01 2-0.00 | k 0.694 p 0.617 r 0.718 w 0.613
+   wrpk/0/2e-5/turn*3                 childhood 0.748 (+0.000) worst H-0.01 2-0.01 A-0.00 | k 0.703 p 0.632 r 0.740 w 0.638
+   pkwr/0/2e-5/turn*3                 childhood 0.747 (-0.001) worst G-0.02 A-0.01 H-0.01 | k 0.715 p 0.635 r 0.715 w 0.620
+   wrpk/0/2e-5/turn*5+grow            childhood 0.745 (-0.003) worst H-0.02 G-0.02 2-0.01 | k 0.710 p 0.636 r 0.748 w 0.647
+   pkwr/0/2e-5/turn*5+grow            childhood 0.747 (-0.001) worst G-0.02 2-0.01 H-0.01 | k 0.751 p 0.669 r 0.756 w 0.657
+12-30 04:06 f5 part 4 | while living, right in the new 0.41 0.54 0.57 0.57 0.67 0.73 in the old 0.00 0.00 0.00 0.00 0.00 0.00 | belly empty 0.23 0.13 0.05 0.06 0.03 0.03 | 65 s, learning 41 s, dreaming 0 s | broken 0
+   wrpk/0/2e-5/turn                   childhood 0.747 (-0.001) worst G-0.02 2-0.00 H-0.00 | k 0.683 p 0.611 r 0.716 w 0.610
+   pkwr/0/2e-5/turn                   childhood 0.746 (-0.001) worst G-0.02 2-0.01 H-0.01 | k 0.700 p 0.621 r 0.722 w 0.618
+   wrpk/0/2e-5/turn*3                 childhood 0.745 (-0.003) worst G-0.02 H-0.01 2-0.01 | k 0.726 p 0.651 r 0.755 w 0.658
+   pkwr/0/2e-5/turn*3                 childhood 0.746 (-0.002) worst R-0.01 H-0.01 m-0.01 | k 0.736 p 0.654 r 0.728 w 0.635
+   wrpk/0/2e-5/turn*5+grow            childhood 0.745 (-0.003) worst H-0.02 G-0.02 2-0.01 | k 0.725 p 0.655 r 0.770 w 0.675
+   pkwr/0/2e-5/turn*5+grow            childhood 0.748 (-0.000) worst H-0.02 L-0.00 K-0.00 | k 0.783 p 0.695 r 0.771 w 0.679
+12-30 04:11 f5 part 8 | while living, right in the new 0.55 0.40 0.66 0.73 0.64 0.75 in the old 0.00 0.00 0.00 0.00 0.00 0.00 | belly empty 0.09 0.23 0.03 0.03 0.03 0.03 | 53 s, learning 45 s, dreaming 0 s | broken 0
+   wrpk/0/2e-5/turn                   childhood 0.746 (-0.002) worst G-0.02 2-0.01 H-0.01 | k 0.695 p 0.620 r 0.727 w 0.625
+   pkwr/0/2e-5/turn                   childhood 0.749 (+0.001) worst I-0.00 H-0.00 2-0.00 | k 0.709 p 0.627 r 0.718 w 0.619
+   wrpk/0/2e-5/turn*3                 childhood 0.747 (-0.001) worst G-0.02 H-0.01 P-0.01 | k 0.734 p 0.664 r 0.771 w 0.678
+   pkwr/0/2e-5/turn*3                 childhood 0.746 (-0.002) worst G-0.02 2-0.01 H-0.01 | k 0.765 p 0.681 r 0.742 w 0.658
+   wrpk/0/2e-5/turn*5+grow            childhood 0.745 (-0.003) worst H-0.03 G-0.02 P-0.01 | k 0.738 p 0.666 r 0.781 w 0.692
+   pkwr/0/2e-5/turn*5+grow            childhood 0.745 (-0.003) worst G-0.02 2-0.01 H-0.01 | k 0.810 p 0.718 r 0.781 w 0.691
+12-30 04:14 f5 part 10 | while living, right in the new 0.66 0.65 0.73 0.83 0.68 0.83 in the old 0.00 0.00 0.00 0.00 0.00 0.00 | belly empty 0.02 0.02 0.01 0.01 0.03 0.00 | 48 s, learning 42 s, dreaming 0 s | broken 0
+   wrpk/0/2e-5/turn                   childhood 0.746 (-0.002) worst G-0.02 H-0.01 2-0.01 | k 0.701 p 0.626 r 0.739 w 0.636
+   pkwr/0/2e-5/turn                   childhood 0.746 (-0.001) worst G-0.02 H-0.00 A-0.00 | k 0.715 p 0.635 r 0.724 w 0.623
+   wrpk/0/2e-5/turn*3                 childhood 0.747 (-0.000) worst G-0.02 H-0.02 P-0.01 | k 0.735 p 0.663 r 0.776 w 0.682
+   pkwr/0/2e-5/turn*3                 childhood 0.747 (-0.001) worst G-0.02 2-0.01 H-0.01 | k 0.767 p 0.682 r 0.747 w 0.658
+   wrpk/0/2e-5/turn*5+grow            childhood 0.746 (-0.002) worst H-0.02 P-0.02 K-0.01 | k 0.743 p 0.671 r 0.798 w 0.702
+   pkwr/0/2e-5/turn*5+grow            childhood 0.746 (-0.002) worst G-0.02 K-0.01 H-0.01 | k 0.815 p 0.721 r 0.787 w 0.694
+12-30 04:17 f5 part 12 | while living, right in the new 0.71 0.71 0.73 0.83 0.71 0.86 in the old 0.00 0.00 0.00 0.00 0.00 0.00 | belly empty 0.02 0.01 0.03 0.01 0.02 0.01 | 94 s, learning 33 s, dreaming 0 s | broken 0
+   wrpk/0/2e-5/turn                   childhood 0.747 (-0.001) worst G-0.02 H-0.01 2-0.01 | k 0.705 p 0.630 r 0.741 w 0.644
+   pkwr/0/2e-5/turn                   childhood 0.747 (-0.001) worst G-0.02 A-0.01 2-0.01 | k 0.718 p 0.642 r 0.722 w 0.625
+   wrpk/0/2e-5/turn*3                 childhood 0.747 (-0.000) worst G-0.02 H-0.01 P-0.01 | k 0.737 p 0.663 r 0.780 w 0.683
+   pkwr/0/2e-5/turn*3                 childhood 0.748 (-0.000) worst 2-0.01 H-0.01 K-0.00 | k 0.774 p 0.690 r 0.745 w 0.661
+   wrpk/0/2e-5/turn*5+grow            childhood 0.748 (-0.000) worst H-0.02 K-0.01 2-0.01 | k 0.746 p 0.677 r 0.800 w 0.706
+   pkwr/0/2e-5/turn*5+grow            childhood 0.749 (+0.001) worst K-0.01 H-0.01 L-0.01 | k 0.827 p 0.730 r 0.788 w 0.694

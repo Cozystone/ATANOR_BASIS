@@ -3,3 +3,11 @@ listening 100 71s two words guessed: error 2.072 | what feeds pictured: error 0.
 listening 200 96s two words guessed: error 1.176 | what feeds pictured: error 0.226 (size of a look 0.98 )
 listening 300 117s two words guessed: error 0.849 | what feeds pictured: error 0.216 (size of a look 0.98 )
 listening 400 138s two words guessed: error 0.782 | what feeds pictured: error 0.211 (size of a look 0.98 )
+listening 500 165s two words guessed: error 0.774 | what feeds pictured: error 0.2 (size of a look 0.98 )
+listening 600 195s two words guessed: error 0.75 | what feeds pictured: error 0.188 (size of a look 0.98 )
+listening 700 225s two words guessed: error 0.722 | what feeds pictured: error 0.19 (size of a look 0.98 )
+would say, never having spoken: new {'picture_likeness': 0.845, 'would_say': {'both': 0.423, 'one': 0.499, 'none': 0.078}}
+would say, never having spoken: old {'picture_likeness': 0.845, 'would_say': {'both': 0.707, 'one': 0.274, 'none': 0.019}}
+t new wires 26866
+1 14s words a look: listened 0.267 nobody 0.263 within reach 0.271 | words in a call 1.0 | understood 0.903 which one? 0.0 the food 0.48 | guess err 0.78 picture err 0.198 noise 0.25
+10 98s words a look: listened 0.073 nobody 0.076 within reach 0.065 | words in a call 1.0 | understood 0.907 which one? 0.0 the food 0.479 | guess err 0.791 picture err 0.193 noise 0.25

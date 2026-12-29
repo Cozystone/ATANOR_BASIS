@@ -1,0 +1,7 @@
+"""yest_sum.py (ga, 12-30) : different yesterdays, the same morning.   python yest_sum.py LOGFILE < S lines     last evening's rooms with the memory emptied (state 1): of its touches, how much goes to what fed it in its own yesterdays (lot .67), and does it leave out just the thing that hurt it (lot .33)"""
+import sys; sys.stdout.reconfigure(encoding='utf-8'); bad = [int(x) for x in next(l for l in open(sys.argv[1], encoding='utf-8') if l.startswith('bad in')).split(':')[1].split()]; R = [tuple(map(int, l.split()[1:])) for l in sys.stdin if l.startswith('S ')]; L = max(r[3] for r in R)
+for s, nm in ((1, 'memory emptied'), (0, 'as it is')):
+    G, O, T, w = [], [], [], {}
+    for r in R:
+        if r[3] == L and r[4] == s: a = [x / 1e5 for x in r[6:9]]; b = bad[r[1]]; t = sum(a); g = 1 - a[b] / t; G.append(g); O.append(a[b] == min(a)); T.append(t); w.setdefault(b, []).append([x / t for x in a]); w.setdefault(('w', r[1]), []).append(g)
+    W = {k[1]: sum(v) / len(v) for k, v in w.items() if isinstance(k, tuple)}; print(f'  {nm}: touches at the first look {sum(T) / len(T):.2f} | of them on what fed it yesterday {sum(G) / len(G):.3f} (lot .67) | the thing it goes to least is the one that hurt it {sum(O) / len(O):.2f} (lot .33) | worlds with .90 and more {sum(v >= .9 for v in W.values())} of {len(W)} | by what was bad: ' + ' ; '.join(f'{["red", "blue", "yellow"][b]} bad: ' + ' '.join('%.2f' % (sum(x[k] for x in w[b]) / len(w[b])) for k in range(3)) for b in sorted(k for k in w if not isinstance(k, tuple))))

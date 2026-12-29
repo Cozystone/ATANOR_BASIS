@@ -1,0 +1,3 @@
+2026-12-30 04:20:59 ['night/live/f2/d8.pt#0,1,2,3'] copies {'at first': 1, '2e-5/plain': 2, '2e-5/dreamR*1': 2} lives 300 dice 901 lived kprw rooms BTMV()<>Xxoih0134567cdefjnqstvUO@+&
+B at first 0.478 (memory wiped 0.43): memory did not help here, left out
+T at first 0.705 (memory wiped 0.31) | -0.063 | -0.023 | 8 s

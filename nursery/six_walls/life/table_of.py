@@ -8,7 +8,7 @@ for l in L:
     for x in q:
         m = re.match(r'(.*?) ((?:-?\d+\.\d+ ?)+)(\(of.*)?$', x)
         if m: G.setdefault(m[1], []).append([float(v) for v in m[2].split()])
-for k, name in (('rest', 'rest'), ('harm', 'on what harms'), ('belly', 'belly'), ('first', 'when food has run out, first other thing is the food'), ('food', 'on what feeds')):
-    if k in want:
+for k, name in (('rest', 'rest'), ('harm', 'on what harms'), ('belly', 'belly'), ('first', 'when food has run out, first other thing is the food'), ('food', 'on what feeds'), ('restfull', 'rests when a meal would run over'), ('restlow', 'rests when below half'), ('low', 'share of looks below half'), ('know', 'made to point it points at the food')):
+    if k in want and name in G:
         print(name + ', parts 1 to', len(G[name]))
         for m in range(len(G[name][0])): print(f"   {arms[m] if arms else m!s:28s} " + ' '.join('%.3f' % r[m] if k == 'belly' else '%.2f' % r[m] for r in G[name]))

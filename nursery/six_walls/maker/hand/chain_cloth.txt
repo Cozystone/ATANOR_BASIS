@@ -1,0 +1,3 @@
+2026-12-30 04:03:36 lives 48 a brain, dice 131 | brain 0 one5_yIL892ADGHKNPRJm_4283_u300 brain 1 one5_yIL892ADGHKNPRJm_4284_u300 brain 2 one5_yIL892ADGHKNPRJm_4285_u300 brain 3 one5_yIL892ADGHKNPRJm_4286_u300
+eye_t31.pt+hand_1.pt+ear:ear_1.pt+cloth+find:find_2.pt | room 9: brain 0 meets the right one 0.531 (wished right 0.516, hand lands where wished 0.915, asked 275) brain 1 meets the right one 0.460 (wished right 0.453, hand lands where wished 0.905, asked 278) brain 2 meets the right one 0.533 (wished right 0.523, hand lands where wished 0.911, asked 287) brain 3 meets the right one 0.565 (wished right 0.558, hand lands where wished 0.915, asked 294) | of the things there it finds 0.906, of what it takes for things 0.871 are | 215 s
+04:08:52
