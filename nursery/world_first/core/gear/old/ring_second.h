@@ -1,0 +1,57 @@
+/* The ring.  The loop that lived a year (loop5.h, its law untouched), with its short cut taken out.
+   Before : what it foretold went straight back in, so it could go round by itself without the world (idling).
+   Now    : while awake the only way from one thought to the next leads through hand, world and ear.
+       1  f = what the inside foretells to be heard next                               (as before)
+       2  the hand makes f : a = D+ f + a small fidget, never beyond its strength      (D = the learnt teeth: which movement makes which sound)
+       3  the world answers : s = B a + whatever others make                           (the being is never told B)
+       4  q = s - D a = what is not its own.  While that is more than a whisper it is somebody else's turn: the hand rests, the inside listens and learns.
+          In its own turn the same leftover q cuts the teeth.
+       5  the escapement : a tooth passes only if something came back (h = what was heard less its own twitch : more than a whisper, or as quiet as it was foretold to be); otherwise the inside stands still where it is
+       6  if it passes, the inside takes what was HEARD, never what it foretold
+   No part has a motor or a clock of its own.  The only power is the old level keeper, and it works only when a tooth passes.
+   Asleep (lids shut) the short cut is joined again: the old loop, unchanged. */
+#include <stdio.h>
+#include <stdlib.h>
+#ifndef M
+#define M 4
+#endif
+#include "../loop5.h"
+#ifndef L
+#define L 6
+#endif
+#define TAU 6.283185307179586
+typedef struct { Loop l; double D[M][L],Q[L][L],nz,O; int mine; uint64_t r[4]; } Being;
+typedef struct { double tremble,theta,ridge,wear,strong; int sign; } Hand;
+static const Hand HAND={ .03,.1,1e-3,1e-4,2.,1 };
+enum { OK=0, HELD=1, MEMORY=2, TEETH=4, WORLD=8, EAR=16, SHORTCUT=32 };                         /* the cuts ; SHORTCUT = the old loop */
+static void solveM(double A[M][M+1]){ for(int i=0;i<M;i++){ int p=i; for(int j=i+1;j<M;j++) if(fabs(A[j][i])>fabs(A[p][i])) p=j; for(int k=0;k<=M;k++){ double t=A[i][k]; A[i][k]=A[p][k]; A[p][k]=t; } double d=1/A[i][i]; for(int k=i;k<=M;k++) A[i][k]*=d; for(int j=0;j<M;j++) if(j!=i){ double z=A[j][i]; for(int k=i;k<=M;k++) A[j][k]-=z*A[i][k]; } } }
+static void ring_born(Being*b,uint64_t seed,const Law*k){ memset(b,0,sizeof*b); born(&b->l,seed,k); seedr(b->r,seed^0xBE11); for(int i=0;i<L;i++) b->Q[i][i]=1e2; b->nz=1e-3; b->mine=1; }
+/* one look. B = what the world really does with each limb; others = what others sing now or 0. heard, own, fore, move : for the onlooker only. returns 1 if the tooth passed */
+static int look(Being*b,const Law*k,const Hand*w,double B[M][L],const double*others,int cut,int learn,double*heard,double*own,double*fore,double*move)
+{
+    if(cut&MEMORY) memset(b->l.W,0,sizeof b->l.W);
+    double p[N],n,g=foresee(&b->l,k,p,&n),f[M],ff=0; for(int m=0;m<M;m++){ f[m]=dot(b->l.C[m],p); ff+=f[m]*f[m]; if(fore) fore[m]=f[m]; }
+    if(cut&SHORTCUT){ take(&b->l,k,p,g,n,0,0,0); return 1; }
+    /* the hand */
+    double A[M][M+1],a[L],xi[L],s[M],aa=0; for(int i=0;i<M;i++){ for(int j=0;j<M;j++){ double t=0; for(int l=0;l<L;l++) t+=b->D[i][l]*b->D[j][l]; A[i][j]=t+(i==j)*w->ridge; } A[i][M]=b->mine?f[i]:0; } solveM(A);
+    for(int l=0;l<L;l++){ double t=0; for(int i=0;i<M;i++) t+=b->D[i][l]*A[i][M]; a[l]=(cut&TEETH)?0:t*w->sign; aa+=a[l]*a[l]; } double u=aa>w->strong*w->strong?w->strong/sqrt(aa):1;
+    for(int l=0;l<L;l++){ xi[l]=w->tremble*normal(b->r); a[l]=a[l]*u+xi[l]; if(cut&HELD) a[l]=xi[l]=0; if(move) move[l]=a[l]; }
+    /* the world */
+    for(int m=0;m<M;m++){ double t=0; if(!(cut&WORLD)) for(int l=0;l<L;l++) t+=B[m][l]*a[l]; if(own) own[m]=t; s[m]=t+(others?others[m]:0); if(cut&EAR) s[m]=0; if(heard) heard[m]=s[m]; }
+    /* mine or not mine */
+    double q[M],h[M],oo=0,hh=0,ss=0; for(int m=0;m<M;m++){ double t=0,v=0; for(int l=0;l<L;l++){ t+=b->D[m][l]*a[l]; v+=b->D[m][l]*xi[l]; } q[m]=s[m]-t; h[m]=s[m]-v; oo+=q[m]*q[m]; hh+=h[m]*h[m]; ss+=s[m]*s[m]; }
+    int mine=b->mine; if(mine&&learn){ double z[L],d=0; for(int i=0;i<L;i++){ z[i]=0; for(int j=0;j<L;j++) z[i]+=b->Q[i][j]*a[j]; d+=z[i]*a[i]; } double y=1/(b->nz+oo/M+d); for(int m=0;m<M;m++) for(int l=0;l<L;l++) b->D[m][l]+=q[m]*z[l]*y;
+        for(int i=0;i<L;i++) for(int j=0;j<L;j++) b->Q[i][j]-=z[i]*z[j]*y; for(int i=0;i<L;i++) if(b->Q[i][i]<1e2) b->Q[i][i]+=w->wear; b->nz+=.02*(oo/M+1e-6-b->nz); }
+    b->O+=.3*(oo-b->O); b->mine=b->O<w->theta*M*k->e;
+    /* the escapement */
+    if((ss<hh?ss:hh)<w->theta*(ff<M*k->e?ff:M*k->e)) return 0;
+    take(&b->l,k,p,g,n,h,(1u<<M)-1,learn&&!mine); return 1;
+}
+/* tunes of three tones, as in the year */
+typedef struct { double f[3],c[3][M],s[3][M]; } Tune;
+static Tune fresh(uint64_t*r){ Tune q; double p=0; for(int j=0;j<3;j++){ q.f[j]=TAU*exp(log(1/24.)+uni(r)*(log(1/5.)-log(1/24.))); for(int m=0;m<M;m++){ q.c[j][m]=normal(r); q.s[j][m]=normal(r); p+=q.c[j][m]*q.c[j][m]+q.s[j][m]*q.s[j][m]; } }
+    p=.5/sqrt(p/(2*M)); for(int j=0;j<3;j++) for(int m=0;m<M;m++){ q.c[j][m]*=p; q.s[j][m]*=p; } return q; }
+static void sing(const Tune*q,double t,double*s){ for(int m=0;m<M;m++) s[m]=0; for(int j=0;j<3;j++){ double a=cos(q->f[j]*t),b=sin(q->f[j]*t); for(int m=0;m<M;m++) s[m]+=q->c[j][m]*a+q->s[j][m]*b; } }
+/* the toys: four limbs hang on bells, each with its own chord, some light and some heavy; the other limbs hang on nothing */
+static void bells(double B[M][L],uint64_t*r){ double q[M][M]; for(int i=0;i<M;i++){ for(int j=0;j<M;j++) q[i][j]=normal(r); for(int o=0;o<i;o++){ double t=0; for(int j=0;j<M;j++) t+=q[i][j]*q[o][j]; for(int j=0;j<M;j++) q[i][j]-=t*q[o][j]; } double t=0; for(int j=0;j<M;j++) t+=q[i][j]*q[i][j]; t=1/sqrt(t); for(int j=0;j<M;j++) q[i][j]*=t; }
+    int to[L]; for(int l=0;l<L;l++) to[l]=l; for(int l=L-1;l>0;l--){ int o=(int)(uni(r)*(l+1)); int t=to[l]; to[l]=to[o]; to[o]=t; } for(int m=0;m<M;m++) for(int l=0;l<L;l++) B[m][l]=0; for(int i=0;i<M;i++){ double w=.6+uni(r); for(int m=0;m<M;m++) B[m][to[i]]=w*q[i][m]; } }

@@ -1,0 +1,12 @@
+mode 1 seed 2016 day 0.6 | familiar fancy 0.624 hand 0.392 | new fancy 0.978 hand 0.656 | never fancy 0.111 hand 0.043 | level 0.07 0.37 | quiet passed 1.000 loud 0.84 | fancysame 0.573 0.976
+mode 1 seed 2013 day 0.6 | familiar fancy 0.740 hand 0.328 | new fancy 0.977 hand 0.458 | never fancy 0.123 hand 0.015 | level 0.10 0.35 | quiet passed 1.000 loud 1.03 | fancysame 0.698 0.974
+mode 1 seed 2014 day 0.6 | familiar fancy 0.917 hand 0.758 | new fancy 0.948 hand 0.702 | never fancy -0.015 hand -0.074 | level 0.10 0.38 | quiet passed 1.000 loud 1.01 | fancysame 0.903 0.941
+mode 1 seed 2017 day 0.6 | familiar fancy 0.819 hand 0.400 | new fancy 0.947 hand 0.601 | never fancy 0.091 hand 0.066 | level 0.08 0.39 | quiet passed 1.000 loud 0.96 | fancysame 0.783 0.940
+mode 1 seed 2018 day 0.6 | familiar fancy 0.918 hand 0.772 | new fancy 0.897 hand 0.448 | never fancy 0.094 hand -0.044 | level 0.10 0.37 | quiet passed 1.000 loud 0.95 | fancysame 0.905 0.888
+mode 1 seed 2015 day 0.6 | familiar fancy 0.877 hand 0.391 | new fancy 0.932 hand 0.331 | never fancy 0.119 hand 0.127 | level 0.09 0.44 | quiet passed 1.000 loud 0.97 | fancysame 0.846 0.923
+mode 1 seed 2016 day 1 | familiar fancy 0.854 hand 0.725 | new fancy 0.978 hand 0.618 | never fancy 0.215 hand 0.109 | level 0.06 0.34 | quiet passed 1.000 loud 0.88 | fancysame 0.827 0.975
+mode 1 seed 2014 day 1 | familiar fancy 0.968 hand 0.959 | new fancy 0.912 hand 0.513 | never fancy 0.242 hand 0.249 | level 0.21 0.33 | quiet passed 1.000 loud 0.97 | fancysame 0.966 0.903
+mode 1 seed 2015 day 1 | familiar fancy 0.926 hand 0.391 | new fancy 0.957 hand 0.126 | never fancy 0.169 hand 0.014 | level 0.10 0.27 | quiet passed 1.000 loud 1.04 | fancysame 0.919 0.953
+mode 1 seed 2013 day 1 | familiar fancy 0.899 hand 0.650 | new fancy 0.955 hand 0.350 | never fancy 0.109 hand 0.010 | level 0.08 0.31 | quiet passed 1.000 loud 1.06 | fancysame 0.879 0.953
+mode 1 seed 2018 day 1 | familiar fancy 0.875 hand 0.806 | new fancy 0.974 hand 0.702 | never fancy 0.219 hand 0.120 | level 0.10 0.37 | quiet passed 1.000 loud 0.99 | fancysame 0.856 0.969
+mode 1 seed 2017 day 1 | familiar fancy 0.896 hand 0.766 | new fancy 0.936 hand 0.448 | never fancy 0.213 hand 0.131 | level 0.10 0.40 | quiet passed 1.000 loud 1.02 | fancysame 0.880 0.929

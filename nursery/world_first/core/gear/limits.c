@@ -1,0 +1,21 @@
+/* limits SEED : what the breakers found, on the final form.  one birth a line */
+#ifndef RING
+#define RING "ring.h"
+#endif
+#include RING
+static Law k; static Hand w; static World W0,V0; static double s[M],h[M],o[M],f[M],a[L];
+static double like(double X,double Y,double Z){ return X/sqrt(Y*Z+1e-300); }
+static double teeth(const Being*b){ double z=0,y=0; for(int m=0;m<M;m++) for(int l=0;l<L;l++){ double u=0; for(int i=0;i<LAGS;i++) u+=b->D[m][i*L+l]; double d=u-W0.B[m][l]; z+=d*d; y+=W0.B[m][l]*W0.B[m][l]; } return sqrt(z/y); }
+static double twin(Being*e,Being*g){ double X=0,Y=0,Z=0; for(int t=0;t<76;t++){ double u[M]; int n=0; while(!look(g,&k,&w,&W0,0,OK,0,h,o,f,a)&&n<2000) n++; memcpy(u,h,sizeof u); n=0; while(!look(e,&k,&w,&W0,0,OK,0,h,o,f,a)&&n<2000) n++; if(n>=2000) return 0; for(int m=0;m<M;m++){ X+=u[m]*h[m]; Y+=u[m]*u[m]; Z+=h[m]*h[m]; } } return like(X,Y,Z); }
+static double path(Being*e,int n,int cut,const Tune*q,double loud,double t0){ double p=0,x0[N]; for(int t=0;t<n;t++){ memcpy(x0,e->l.x,sizeof x0); if(q){ sing(q,t0+t,s); for(int m=0;m<M;m++) s[m]*=loud; } look(e,&k,&w,&W0,q?s:0,cut,1,h,o,f,a); double d=0; for(int j=0;j<N;j++) d+=(e->l.x[j]-x0[j])*(e->l.x[j]-x0[j]); p+=sqrt(d); } return p; }
+int main(int c,char**v)
+{   uint64_t seed=strtoull(v[1],0,10); k=LAW; w=HAND; static Being b,e,g,z; uint64_t r[4]; seedr(r,seed^0xABC); ring_born(&b,seed,&k); static Being born0; born0=b; bells(&W0,r); V0=W0; for(int t=0;t<910;t++) look(&b,&k,&w,&W0,0,OK,1,h,o,f,a); Tune q=fresh(r),q2=fresh(r); double t0=1e3*uni(r); for(int t=0;t<1400;t++){ sing(&q,t0+t,s); look(&b,&k,&w,&W0,s,OK,1,h,o,f,a); } path(&b,150,OK,0,0,0); World K=W0; double run; e=b; run=path(&e,455,OK,0,0,0); printf("%llu",(unsigned long long)seed);
+    { double hi[]={.03,.1}; const char*n[]={"3","10"}; for(int i=0;i<2;i++) for(int j=0;j<2;j++){ e=b; W0=K; W0.hiss=hi[i]; path(&e,150,OK,0,0,0); g=e; path(&e,j?27273:4545,HELD,0,0,0); W0.hiss=0; printf(" hold%s_hiss%s %.3f",j?"1h":"10min",n[i],twin(&e,&g)); } }
+    e=b; g=b; W0=K; for(int t=0;t<455;t++){ double u=0; for(int m=0;m<M;m++){ s[m]=normal(r); u+=s[m]*s[m]; } for(int m=0;m<M;m++) s[m]/=sqrt(u); look(&e,&k,&w,&W0,t==200?s:0,HELD,1,h,o,f,a); } printf(" knock_in_hold %.3f",twin(&e,&g));
+    e=b; g=b; W0=K; W0.hiss=.03; path(&e,4545,DUMB,0,0,0); W0.hiss=0; printf(" toyaway_hiss_teeth %.3f",teeth(&e)); printf(" toyaway_hiss_place %.3f",twin(&e,&g));
+    { double x[]={.1,.05}; const char*n[]={"half_whisper","quarter"}; for(int i=0;i<2;i++){ e=b; W0=K; double loud=sqrt(x[i]*M*k.e/(M*.125)); (void)loud; path(&e,455,HELD,&q2,sqrt(x[i]*.5),0); printf(" softsong_%s_held %.3f",n[i],path(&e,455,HELD,&q2,sqrt(x[i]*.5),455)/run); } }
+    { double x[]={5,10,20}; for(int i=0;i<3;i++){ e=b; W0=K; for(int m=0;m<M;m++) for(int l=0;l<L;l++) W0.B[m][l]*=x[i]; int t; for(t=0;t<27273;t++){ look(&e,&k,&w,&W0,0,OK,1,h,o,f,a); if(teeth(&e)<.05&&e.mine) break; } printf(" louder%g_recut_min %.1f",x[i],t*.132/60); e=born0; for(t=0;t<27273;t++){ look(&e,&k,&w,&W0,0,OK,1,h,o,f,a); if(t>200&&teeth(&e)<.05&&e.mine) break; } printf(" born_louder%g_min %.1f",x[i],t*.132/60); } }
+    { w.tremble=0; e=born0; W0=V0; long p=0; for(int t=0;t<4545;t++) p+=look(&e,&k,&w,&W0,0,OK,1,h,o,f,a); printf(" nofidget_pass %.3f",p/4545.); w=HAND; }
+    { e=b; W0=K; static Loop L0; L0=e.l; path(&e,27273,OK,0,0,0); printf(" hour_alone_wires_same %d",!memcmp(L0.W,e.l.W,sizeof L0.W)&&!memcmp(L0.S,e.l.S,sizeof L0.S)&&!memcmp(L0.P,e.l.P,sizeof L0.P)); double lou=0; for(int t=0;t<455;t++){ look(&e,&k,&w,&W0,0,OK,1,h,o,f,a); for(int m=0;m<M;m++) lou+=o[m]*o[m]; } printf(" hour_alone_loud %.3f",sqrt(lou/455)); }
+    { uint64_t y[4]; seedr(y,(seed+24)^0xABC); static World A1,A2; A1=K; A1.uneven=0; bells(&A2,y); ring_born(&g,seed+24,&k); for(int t=0;t<910;t++) look(&g,&k,&w,&A2,0,OK,1,h,o,f,a); e=b; double oa[M]={0},ob[M]={0},m1=0,m2=0; long ch=0; int was=-1; for(int t=0;t<9000;t++){ double na[M],nb[M]; look(&e,&k,&w,&A1,ob,OK,1,h,na,f,a); look(&g,&k,&w,&A2,oa,OK,1,h,nb,f,a); memcpy(oa,na,sizeof oa); memcpy(ob,nb,sizeof ob); double x=0,yv=0; for(int m=0;m<M;m++){ x+=na[m]*na[m]; yv+=nb[m]*nb[m]; } if(t>=4500){ m1+=x>.1; m2+=yv>.1; int now=x>yv; if(was>=0&&now!=was) ch++; was=now; } } printf(" two_first %.3f two_second %.3f two_changes %ld",m1/4500,m2/4500,ch); }
+    printf("\n"); (void)z; return 0; }

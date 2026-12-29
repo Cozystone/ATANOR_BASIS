@@ -1,0 +1,9 @@
+/* the toy is taken away (or the ear stopped) for 1 min, 10 min, 1 h in a quiet room, then all is given back : own sound 1 min, 10 min, 1 h later ; how strong its table is (|D| as a part of what it was) ; then ordinary life: ten songs with a rest of 1 min : own sound in the last rest */
+#include "d_howl.h"
+static Law k; static Hand w; static World W0,K; static double s[M],h[M],o[M],f[M],a[L];
+static double own(Being*e,int n){ double u=0; for(int t=0;t<n;t++){ look(e,&k,&w,&W0,0,OK,1,h,o,f,a); if(t>=n-76) for(int m=0;m<M;m++) u+=o[m]*o[m]; } return sqrt(u/76); }
+static double tab(const Being*b){ double q=0; for(int m=0;m<M;m++) for(int l=0;l<L;l++){ double t=0; for(int i=0;i<LAGS;i++) t+=b->D[m][i*L+l]; q+=t*t; } return sqrt(q); }
+int main(int c,char**v){ uint64_t seed=strtoull(v[1],0,10); k=LAW; w=HAND; static Being b,e; ring_born(&b,seed,&k); uint64_t r[4]; seedr(r,seed^0xABC); bells(&W0,r); for(int t=0;t<910;t++) look(&b,&k,&w,&W0,0,OK,1,h,o,f,a); Tune q=fresh(r); double t0=1e3*uni(r); for(int t=0;t<1400;t++){ sing(&q,t0+t,s); look(&b,&k,&w,&W0,s,OK,1,h,o,f,a); } K=W0; printf("%llu",(unsigned long long)seed); double T0=tab(&b);
+  const char*nm[]={"toyaway","earstop","held"}; const int cut[]={DUMB,EAR,HELD}; const int T[]={455,4545,27273}; const char*tn[]={"1min","10min","1h"};
+  for(int i=0;i<3;i++) for(int j=0;j<3;j++){ e=b; W0=K; for(int t=0;t<T[j];t++) look(&e,&k,&w,&W0,0,cut[i],1,h,o,f,a); printf(" %s_%s_table %.4f",nm[i],tn[j],tab(&e)/T0); double y1=own(&e,455),y2=own(&e,4090),y3=own(&e,22728); printf(" %s_%s_own1min %.3f %s_%s_own10min %.3f %s_%s_own1h %.3f",nm[i],tn[j],y1,nm[i],tn[j],y2,nm[i],tn[j],y3); uint64_t z[4]; seedr(z,seed^0x5A); double y=0; for(int g=0;g<10;g++){ Tune p=g%2?fresh(z):q; double t1=1e3*uni(z); for(int t=0;t<1400;t++){ sing(&p,t1+t,s); look(&e,&k,&w,&W0,s,OK,1,h,o,f,a); } y=own(&e,455); } printf(" %s_%s_life %.3f",nm[i],tn[j],y); }
+  printf("\n"); return 0; }

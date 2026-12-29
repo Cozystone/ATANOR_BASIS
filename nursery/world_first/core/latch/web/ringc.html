@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제 소리로 가는 고리</title>
+<meta name="claude:search" content="작은 고리 하나가 제 손으로 방울을 치고, 그 소리가 제 귀로 돌아올 때만 속이 한 칸 넘어가는 모습을 직접 만져 보는 실험 화면. 손을 붙들거나 귀를 막거나 방울을 떼면 그 자리에서 서고, 풀면 이어 간다. 쉭쉭 소리를 켜도 손을 붙들면 선다. 놋쇠 톱니바퀴와 붉은 걸쇠가 있는 시계 속 그림.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@700&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#19181b);--ink:light-dark(#1b2440,#ece7dc);--soft:light-dark(#5a6278,#aba69c);--brass:light-dark(#b1852a,#d3a647);--pale:light-dark(#f1e6cb,#3a3324);--steel:light-dark(#2f4f9e,#8eabea);--ruby:light-dark(#c4153f,#ff5b7e);--line:light-dark(#d9d4c6,#3d3a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+main{max-width:1080px;margin:0 auto;padding:20px 18px 56px}
+h1{font:700 34px/1.1 Hahmlet,"Nanum Myeongjo",Batang,serif;margin:0 0 4px}
+h2{font:700 21px/1.3 Hahmlet,"Nanum Myeongjo",Batang,serif;margin:0 0 6px}
+p{margin:0;max-width:66ch}
+canvas{display:block;width:100%}
+#works{aspect-ratio:1/1.08}
+#strip{height:148px;margin-top:10px}
+#old{aspect-ratio:1/1;max-width:190px}
+#say{font-size:20px;font-weight:600;line-height:1.4;min-height:2.8em;margin-top:6px;text-wrap:balance}
+.soft{color:var(--soft);font-size:14.5px;line-height:1.55}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+button{font:inherit;font-weight:600;line-height:1.3;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:999px;min-height:50px;padding:8px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ruby);border-color:var(--ruby);color:light-dark(#fff,#19181b)}
+.quiet button{border-color:var(--line);min-height:46px}.quiet button[aria-pressed=true]{background:var(--steel);border-color:var(--steel);color:light-dark(#fff,#19181b)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:3px solid var(--steel);outline-offset:3px}
+section{margin-top:34px}
+.two{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:18px;align-items:center;margin-top:10px}
+.count{font:700 30px/1.15 Hahmlet,serif;font-variant-numeric:tabular-nums}
+.tally{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px;margin-top:14px;line-height:1.35}.tally .soft{grid-column:1/-1}
+.foot{background:var(--pale);margin-top:40px}.foot div{max-width:1080px;margin:0 auto;padding:26px 18px 34px;display:grid;gap:12px}
+@media(min-width:860px){main{display:grid;grid-template-columns:minmax(0,540px) minmax(0,1fr);gap:0 56px;padding-top:36px}h1{font-size:46px}main>div:first-child{position:sticky;top:20px;align-self:start}.side section:first-child{margin-top:4px}}
+</style>
+</head>
+<body>
+<main>
+<div>
+  <h1>제 소리로 가는 고리</h1>
+  <canvas id="works" role="img" aria-label="톱니바퀴가 손을 움직이고, 손이 방울을 치고, 귀가 그 소리를 듣고, 들은 만큼 걸쇠가 톱니 하나를 넘겨 주는 그림"></canvas>
+  <p id="say" aria-live="polite">태어나는 중입니다.</p>
+</div>
+<div class="side">
+  <section>
+    <h2>하나만 막아 보세요</h2>
+    <p class="soft">제 손으로 치는 동안에는 어느 것을 막아도 속이 바로 섭니다. 풀면 섰던 자리에서 이어 갑니다. 방에 쉭쉭 소리를 켜 두어도 손을 붙들면 섭니다.</p>
+    <div class="keys" id="cuts">
+      <button data-c="hand" aria-pressed="false" disabled>손 붙들기</button>
+      <button data-c="toy" aria-pressed="false" disabled>방울 떼기</button>
+      <button data-c="ear" aria-pressed="false" disabled>귀 막기</button>
+      <button data-c="teeth" aria-pressed="false" disabled>배운 손재주 빼기</button>
+    </div>
+    <div class="keys quiet"><button id="hiss" style="grid-column:1/-1" aria-pressed="false" disabled>방에 쉭쉭 소리 켜기</button></div>
+  </section>
+  <section>
+    <h2>제 손으로 치는 소리</h2>
+    <canvas id="strip" role="img" aria-label="방울 네 가지 소리가 지나온 길. 속이 서면 이 그림도 멈춘다"></canvas>
+    <div class="keys quiet">
+      <button id="teach" disabled>새 가락 들려주기</button>
+      <button id="change" disabled>방울 바꿔 달기</button>
+      <button id="sound" aria-pressed="false">소리</button>
+      <button id="fast" aria-pressed="false">20배 빠르게</button>
+    </div>
+    <p class="soft" id="note" aria-live="polite" style="margin-top:10px;min-height:3.1em">가락을 3분 들려주면 배워서 제 손으로 이어 칩니다. 기다리지 않으시게 9초로 줄여 들려줍니다.</p>
+  </section>
+  <section>
+    <h2>예전 고리는 이랬습니다</h2>
+    <div class="two">
+      <canvas id="old" role="img" aria-label="지름길이 남아 있어 손을 붙들어도 혼자 도는 예전 톱니바퀴"></canvas>
+      <div>
+        <p class="soft">똑같은 고리인데, 내다본 것이 속으로 바로 되돌아가는 지름길이 남아 있습니다. 그래서 무엇을 막아도 혼자 헛돕니다.</p>
+      </div>
+    </div>
+    <div class="tally">
+      <p><span class="count" id="cNew">0</span><br>이 고리</p>
+      <p><span class="count" id="cOld">0</span><br>예전 고리</p>
+      <p class="soft">무언가를 막거나 푼 뒤로 속이 넘어간 걸음 수입니다.</p>
+    </div>
+  </section>
+</div>
+</main>
+<div class="foot"><div>
+  <p>이 화면은 녹화가 아닙니다. 칸 64개짜리 고리가 이 기기 안에서 지금 태어나 돌고 있습니다. 새로 열 때마다 다른 고리가 태어납니다.</p>
+  <p>이렇게 이은 것은 만든 쪽이고, 고리가 스스로 찾아낸 것이 아닙니다. 남이 소리를 내면 쉬고 그치면 치는 것도 써 넣은 규칙입니다. 배선 대신 녹음기를 넣어도 똑같이 섭니다. 고리가 스스로 배우는 것은 들은 가락과, 어느 움직임이 어떤 소리를 내는가입니다.</p>
+  <p>아직 다 물린 것은 아닙니다. 새 가락은 남의 노래를 들을 때만 배우고, 무엇을 칠지 고르지도 못합니다. 방이 노래의 3분의 1보다 시끄러우면 그 소리를 남의 노래로 듣고, 손을 붙들어도 속이 갑니다. 똑딱거리는 소리가 1분쯤 나면 배운 노래를 까먹었다가, 하던 대로 한 시간쯤 지내면 돌아옵니다. 잘 때는 손 없이 속만 도는데, 이 화면에는 잠이 없습니다. 이것은 의식이 아니며, 연습용 기계입니다.</p>
+</div></div>
+<script>
+/*ENGINE*/
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),TAU=2*Math.PI,cut={},calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let R,O,hiss=false,tune=null,at=0,teach=0,fast=false,ready=false,turn=0,turnOld=0,lift=0,acc=0,prev=0,fresh=false,score=null,line=[],glow=new Float64Array(6),swing=new Float64Array(6),wave=0,base=[0,0];
+const color={};const paint=()=>{for(const k of['bg','ink','soft','brass','pale','steel','ruby','line']){const d=document.createElement('i');d.style.color=`var(--${k})`;document.body.append(d);color[k]=getComputedStyle(d).color;d.remove()}};
+const fit=c=>{const d=Math.min(2.5,devicePixelRatio||1),r=c.getBoundingClientRect(),w=Math.round(r.width*d),h=Math.round(r.height*d);if(c.width!==w||c.height!==h){c.width=w;c.height=h}const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,r.width,r.height);g.lineCap=g.lineJoin='round';return[g,r.width,r.height]};
+/* ---- sound: four small bells ---- */
+let ac=null,gain=null,last=[[0,0],[0,0],[0,0],[0,0]];const pitch=[523.25,587.33,783.99,880];
+function strike(m,v){const t=ac.currentTime;[[1,1],[2.76,.35],[5.4,.12]].forEach(([k,a])=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=pitch[m]*k;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v*a*.16,t+.006);g.gain.exponentialRampToValueAtTime(1e-4,t+1.5/k**.5);o.connect(g).connect(gain);o.start(t);o.stop(t+1.7)})}
+function hear(s){for(let m=0;m<4;m++){const[a,b]=last[m];if(ac&&!fast&&!teach&&b>a&&b>=s[m]&&b>.22)strike(m,Math.min(1,b));last[m]=[b,s[m]]}}
+/* ---- one look of both loops ---- */
+const o4=new Float64Array(4);let game=null;
+function step(){ let sing=null; if(teach>0){sing=tune.at(at++,o4);teach--;if(!teach){score={X:0,Y:0,Z:0,g:0};fresh=false}}
+  const own=R.mine,went=R.look(sing,hiss?{...cut,hiss:.08}:cut); O.look(null,{old:true}); turnOld++; if(went)turn++; lift=went?1:0;
+  for(let l=0;l<6;l++){let e=0;for(let m=0;m<4;m++)e+=R.B[m*6+l]**2;swing[l]=R.move[l];glow[l]=Math.max(glow[l]*.8,cut.toy?0:Math.sqrt(e)*Math.abs(R.move[l]))} let e=0;for(let m=0;m<4;m++)e+=R.s[m]**2;wave=Math.max(wave*.7,Math.sqrt(e));
+  hear(R.s); if(went||sing){line.push(Float64Array.from(R.s));if(line.length>150)line.shift()}
+  if(score&&went&&!sing){tune.at(at+score.g,o4);if(own)for(let m=0;m<4;m++){score.X+=R.s[m]*o4[m];score.Y+=R.s[m]**2;score.Z+=o4[m]**2}if(++score.g===76){const z=score.X/Math.sqrt(score.Y*score.Z);$('note').textContent=`들려준 가락을 제 손으로 10초 이어 쳤습니다. 진짜 가락과 닮은 정도는 ${z.toFixed(2)}입니다 (1이면 똑같음, 0이면 상관없음).`;score=null}}
+}
+/* ---- pictures ---- */
+function wheel(g,x,y,r,a,cells,on){ const n=64;g.save();g.translate(x,y);g.rotate(a);g.beginPath();for(let i=0;i<n;i++){const p=i/n*TAU,q=TAU/n;g.lineTo(Math.cos(p)*r*.9,Math.sin(p)*r*.9);g.lineTo(Math.cos(p+q*.62)*r,Math.sin(p+q*.62)*r);g.lineTo(Math.cos(p+q*.7)*r*.9,Math.sin(p+q*.7)*r*.9)}g.closePath();g.moveTo(r*.78,0);g.arc(0,0,r*.78,0,TAU,true);g.fillStyle=color.brass;g.fill();
+  g.strokeStyle=color.brass;g.lineWidth=r*.045;for(let i=0;i<5;i++){const p=i/5*TAU;g.beginPath();g.moveTo(Math.cos(p)*r*.62,Math.sin(p)*r*.62);g.lineTo(Math.cos(p)*r*.8,Math.sin(p)*r*.8);g.stroke()}
+  g.lineWidth=Math.max(1.4,r*.026);for(let i=0;i<n;i++){const p=i/n*TAU,v=Math.max(-1.6,Math.min(1.6,cells[i])),c=r*.4;g.strokeStyle=on?color.steel:color.soft;g.beginPath();g.moveTo(Math.cos(p)*c,Math.sin(p)*c);g.lineTo(Math.cos(p)*(c+v*r*.13),Math.sin(p)*(c+v*r*.13));g.stroke()}g.restore() }
+function bell(g,x,y,s,a,k){ g.save();g.translate(x,y);g.rotate(a);g.beginPath();g.moveTo(-s*.5,s*.8);g.quadraticCurveTo(-s*.36,s*.6,-s*.34,s*.25);g.quadraticCurveTo(-s*.3,-s*.12,0,-s*.12);g.quadraticCurveTo(s*.3,-s*.12,s*.34,s*.25);g.quadraticCurveTo(s*.36,s*.6,s*.5,s*.8);g.closePath();g.fillStyle=color.brass;g.fill();g.beginPath();g.arc(0,s*.9,s*.12,0,TAU);g.fillStyle=color.ink;g.fill();g.restore();
+  if(k>.12){g.strokeStyle=color.steel;g.globalAlpha=Math.min(1,k);g.lineWidth=2;for(const d of[-1,1]){g.beginPath();g.arc(x,y+s*.5,s*.78,d<0?Math.PI-.45:-.45,d<0?Math.PI+.45:.45);g.stroke()}g.globalAlpha=1} }
+function text(g,t,x,y,c,al='center',z=15){g.fillStyle=c;g.font=`600 ${z}px "IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif`;g.textAlign=al;g.textBaseline='middle';g.fillText(t,x,y)}
+let shown=0,shownOld=0,ph=0;
+function draw(dt){ const go=lift>0;ph=(ph+dt*(go?1:0)*(fast?3:1))%1; shown+=calm||fast?turn-shown:(turn-shown)*Math.min(1,dt*22); shownOld+=calm||fast?turnOld-shownOld:(turnOld-shownOld)*Math.min(1,dt*22);
+  { const[g,w,h]=fit($('works')),u=w/100,cx=50*u,cy=35*u,r=27*u,lx=11*u,rx=89*u,bar=76*u; const stop=Object.values(cut).some(Boolean)&&!teach;
+    if(hiss){g.fillStyle=color.soft;for(let i=0;i<46;i++){const X=(4+92*((i*.618+ph*.7*(calm?0:1))%1))*u,Y=(63+40*((i*.381+(i%7)*.13)%1))*u;g.globalAlpha=.16+.3*((i*.37)%1);g.beginPath();g.arc(X,Y,.55*u,0,TAU);g.fill()}g.globalAlpha=1}
+    /* the road: inside, hand, bells, ear, catch, inside */
+    g.lineWidth=2.4*u;g.strokeStyle=color.pale;g.beginPath();g.moveTo(cx+r,cy);g.lineTo(rx,cy);g.lineTo(rx,bar);g.lineTo(26*u,bar);g.stroke();g.beginPath();g.moveTo(24*u,96*u);g.lineTo(lx,96*u);g.lineTo(lx,cy);g.lineTo(cx-r,cy);g.stroke();
+    if(!stop||go){const run=(pts,k)=>{let L=0,seg=[];for(let i=1;i<pts.length;i++){const d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);seg.push(d);L+=d}for(let q=0;q<4;q++){let d=((ph+q/4)%1)*L,i=0;while(d>seg[i]){d-=seg[i];i++}const f=d/seg[i],X=pts[i][0]+(pts[i+1][0]-pts[i][0])*f,Y=pts[i][1]+(pts[i+1][1]-pts[i][1])*f;g.beginPath();g.arc(X,Y,1.15*u,0,TAU);g.fillStyle=color.steel;g.fill()}};if(R&&R.mine)run([[cx+r,cy],[rx,cy],[rx,bar],[26*u,bar]]);run([[24*u,96*u],[lx,96*u],[lx,cy],[cx-r,cy]])}
+    if(R)wheel(g,cx,cy,r,shown/64*TAU,R.x,go);
+    /* the catch: a ruby that lifts for one tooth */
+    const up=go?1:0,kx=cx-r;g.save();g.translate(kx-1.5*u,cy);g.rotate(-.5*up);g.beginPath();g.moveTo(-7*u,-2.2*u);g.lineTo(1.6*u,-1.5*u);g.lineTo(3.4*u,0);g.lineTo(1.6*u,1.5*u);g.lineTo(-7*u,2.2*u);g.closePath();g.fillStyle=color.ruby;g.fill();g.restore();
+    if(cut.teeth){g.fillStyle=color.bg;g.fillRect(rx-3*u,50*u,6*u,9*u);g.strokeStyle=color.ruby;g.lineWidth=1.1*u;for(const y of[50,59]){g.beginPath();g.moveTo(rx-3.4*u,y*u);g.lineTo(rx+3.4*u,(y-1.5)*u);g.stroke()}}
+    /* the hand: six fingers, four of them hang on a bell */
+    const xs=i=>(29+i*11)*u;for(let l=0;l<6;l++){let e=0;if(R)for(let m=0;m<4;m++)e+=R.B[m*6+l]**2;const d=Math.max(-3.4,Math.min(3.4,(swing[l]||0)*4))*u,y=bar+7*u+d;g.strokeStyle=cut.hand?color.soft:color.ink;g.lineWidth=1.7*u;g.beginPath();g.moveTo(xs(l),bar);g.lineTo(xs(l),y);g.stroke();g.beginPath();g.arc(xs(l),y,1.9*u,0,TAU);g.fillStyle=cut.hand?color.soft:color.ink;g.fill();
+      if(e>0&&!cut.toy){g.strokeStyle=color.line;g.lineWidth=.6*u;g.beginPath();g.moveTo(xs(l),y+1.9*u);g.lineTo(xs(l),92*u);g.stroke();bell(g,xs(l),92*u,8.6*u,(swing[l]||0)*.3,glow[l]||0)}}
+    g.strokeStyle=color.ink;g.lineWidth=2*u;g.beginPath();g.moveTo(26*u,bar);g.lineTo(rx,bar);g.stroke();
+    if(cut.hand){g.fillStyle=color.ruby;g.beginPath();g.roundRect(52*u,bar-3.6*u,11*u,7.2*u,2*u);g.fill()}
+    /* the ear */
+    g.save();g.translate(lx,80*u);g.strokeStyle=cut.ear?color.soft:color.steel;g.lineWidth=1.8*u;g.fillStyle=color.bg;g.beginPath();g.moveTo(-3*u,8*u);g.bezierCurveTo(-9*u,2*u,-8*u,-9*u,0,-9*u);g.bezierCurveTo(8*u,-9*u,8*u,0,3.6*u,3*u);g.bezierCurveTo(1*u,5*u,2*u,9*u,-3*u,8*u);g.fill();g.stroke();g.beginPath();g.arc(0,-2.6*u,3*u,Math.PI*.9,Math.PI*2.2);g.stroke();if(cut.ear){g.fillStyle=color.ruby;g.beginPath();g.arc(.4*u,-1*u,3.6*u,0,TAU);g.fill()}g.restore();
+    text(g,'손',30*u,bar-6*u,cut.hand?color.ruby:color.ink);{let k=[0,1,2,3,4,5].filter(l=>{let e=0;if(R)for(let m=0;m<4;m++)e+=R.B[m*6+l]**2;return!e});text(g,'방울',(k.length===2&&k[1]===k[0]+1?(xs(k[0])+xs(k[1]))/2:xs(k.length?k[0]:2)),(cut.toy?97:98.5)*u,cut.toy?color.ruby:color.ink)}text(g,'귀',lx+7*u,67*u,cut.ear?color.ruby:color.ink,'left');text(g,'걸쇠',kx-5*u,cy-7*u,color.ruby);text(g,'속',cx,cy,color.ink,'center',19);
+    if(teach){text(g,'남이 부르는 노래',cx+7*u,68*u,color.steel)} }
+  { const[g,w,h]=fit($('strip')),n=150,q=h/4;for(let m=0;m<4;m++){const y=q*(m+.5);g.strokeStyle=color.line;g.lineWidth=1;g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke();g.strokeStyle=teach?color.soft:color.steel;g.lineWidth=2;g.beginPath();line.forEach((s,i)=>{const X=w*(n-line.length+i)/(n-1),Y=y-Math.max(-1,Math.min(1,s[m]/1.3))*q*.46;i?g.lineTo(X,Y):g.moveTo(X,Y)});g.stroke()} }
+  { const[g,w]=fit($('old')),c=w/2,r=w*.36;if(O)wheel(g,c,c,r,shownOld/64*TAU,O.x,true);g.strokeStyle=color.ruby;g.lineWidth=w*.022;g.beginPath();g.arc(c,c,r*1.22,-.9,Math.PI*1.25);g.stroke();const a=Math.PI*1.25,X=c+Math.cos(a)*r*1.22,Y=c+Math.sin(a)*r*1.22;g.fillStyle=color.ruby;g.beginPath();g.moveTo(X+w*.055,Y-w*.02);g.lineTo(X-w*.03,Y-w*.035);g.lineTo(X-w*.012,Y+w*.055);g.closePath();g.fill() }
+  $('cNew').textContent=(turn-base[0]).toLocaleString('ko-KR');$('cOld').textContent=(turnOld-base[1]).toLocaleString('ko-KR');
+}
+function words(){ const k=Object.keys(cut).filter(c=>cut[c]);if(!ready)return'태어나서 손재주를 익히는 중입니다.';if(teach)return cut.ear?'귀를 막아서 노래가 들리지 않습니다. 속이 섰습니다.':'남의 노래를 듣고 있습니다. 손은 쉬고, 이때만 속이 새로 배웁니다.';if(k.length>1)return'여러 곳을 막았습니다. 속이 섰습니다.';if(k[0])return{hand:hiss?'손을 붙들었습니다. 쉭쉭 소리는 들리지만 제가 낸 소리가 아니라서 속이 섰습니다.':'손을 붙들었습니다. 속이 그 자리에 섰습니다.',toy:'방울을 떼었습니다. 돌아오는 제 소리가 없어 속이 섰습니다.',ear:'귀를 막았습니다. 제 소리가 안 들리니 속이 섰습니다.',teeth:'배운 손재주를 뺐습니다. 무엇을 쳐야 할지 모르니 섰습니다.'}[k[0]];if(fresh)return R.wrong()>.1?'방울이 바뀌었습니다. 손재주를 다시 익히고 있습니다.':(fresh=false,'새 방울을 다 익혔습니다.');return'제 손으로 친 소리가 제 귀로 돌아올 때만 속이 한 칸 넘어갑니다.' }
+function frame(now){ const dt=Math.min(.1,(now-prev)/1000);prev=now; if(ready){acc+=dt*7.576*(teach?20:fast?20:1);let k=0;while(acc>=1&&k<60){step();acc--;k++}if(k===60)acc=0} const t=words();if($('say').textContent!==t)$('say').textContent=t; draw(dt);requestAnimationFrame(frame) }
+$('cuts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;cut[c]=!cut[c];b.setAttribute('aria-pressed',cut[c]);base=[turn,turnOld]});
+$('hiss').addEventListener('click',e=>{hiss=!hiss;e.currentTarget.setAttribute('aria-pressed',hiss);e.currentTarget.textContent=hiss?'쉭쉭 소리 끄기':'방에 쉭쉭 소리 켜기';base=[turn,turnOld]});
+$('fast').addEventListener('click',e=>{fast=!fast;e.currentTarget.setAttribute('aria-pressed',fast)});
+$('sound').addEventListener('click',e=>{if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();gain=ac.createGain();gain.connect(ac.destination);gain.gain.value=1}else{gain.gain.value=gain.gain.value?0:1}ac.resume();e.currentTarget.setAttribute('aria-pressed',gain.gain.value>0)});
+$('teach').addEventListener('click',()=>{for(const b of $('cuts').children){cut[b.dataset.c]=false;b.setAttribute('aria-pressed',false)}tune=Tune(R.uni,R.nor);at=0;teach=1400;score=null;$('note').textContent='3분짜리 노래를 9초로 줄여 들려주는 중입니다. 끝나면 제 손으로 이어 칩니다.'});
+$('change').addEventListener('click',()=>{R.bells();fresh=true;score=null;$('note').textContent='방울마다 나는 소리를 바꿨습니다. 다시 익히는 데 보통 4분, 길면 10분쯤 걸립니다. 20배로 돌리면 15초쯤이면 보입니다.'});
+paint();matchMedia('(prefers-color-scheme:dark)').addEventListener('change',paint);new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+requestAnimationFrame(t=>{prev=t;requestAnimationFrame(frame)});
+setTimeout(()=>{ const seed=(Date.now()%1e9)|0;R=Ring(seed);O=Ring(seed);let i=0;const crib=()=>{const z=performance.now();while(i<2450&&performance.now()-z<24){if(i<900)R.look(null);else if(i>=2300){if(R.look(null)){line.push(Float64Array.from(R.s));if(line.length>150)line.shift()}}else{if(!tune){tune=Tune(R.uni,R.nor);at=0}R.look(tune.at(at++,o4))}i++}if(i<2450)setTimeout(crib,0);else{O.load(R.save());ready=true;turn=turnOld=0;shown=shownOld=0;for(const b of document.querySelectorAll('button'))b.disabled=false}};crib() },60);
+window.__ring=()=>({R,O,turn,turnOld,ready,teach,hiss,cut:{...cut}});
+}
+</script>
+</body>
+</html>

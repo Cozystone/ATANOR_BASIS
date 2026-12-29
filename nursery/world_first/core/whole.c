@@ -1,3 +1,4 @@
+/* NOTE 2026-12-29: the way back below (push_i = BACK * felt * wire) is a HAND-WRITTEN PUSH, kept for comparison only.  Voted out by a debate of eight agents: turned round (BACK -2) it passes the same limb exam (100 % on births 7001-7012).  BACK is 0 in everything grown from now on. */
 /* One loop, one life, everything at once: it hears tunes, it has a body with a mobile now and then, it sleeps.  Nothing is switched between the two but the lids of the senses.
    Senses: 0-3 the tune ; 4-9 the six limb cells (felt all day) ; 10 the swing of the mobile (seen only while it hangs there).
    Day: 16 h awake, 8 h asleep (all lids shut, body limp).  Awake, in turns of 2000 looks (4.4 min): a tune for 1400, then quiet.  Half of the tunes are five familiar ones, half brand new.

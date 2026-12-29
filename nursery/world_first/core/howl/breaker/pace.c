@@ -1,0 +1,8 @@
+/* the hand is held after a song: how fast does the inside still walk, measured against its own size (step over size, each second), beside the same being with a free hand ; and asleep in the dark, the hand still: size and pace.  One birth a line */
+#include "d_howl.h"
+static Law k; static Hand w; static World W0,K; static double s[M],h[M],o[M],f[M],a[L];
+static double nx(const Being*b){ double q=0; for(int j=0;j<N;j++) q+=b->l.x[j]*b->l.x[j]; return sqrt(q); }
+int main(int c,char**v){ uint64_t seed=strtoull(v[1],0,10); k=LAW; w=HAND; static Being b,e; ring_born(&b,seed,&k); uint64_t r[4]; seedr(r,seed^0xABC); bells(&W0,r); for(int t=0;t<910;t++) look(&b,&k,&w,&W0,0,OK,1,h,o,f,a); Tune q=fresh(r); double t0=1e3*uni(r); for(int t=0;t<1400;t++){ sing(&q,t0+t,s); look(&b,&k,&w,&W0,s,OK,1,h,o,f,a); } K=W0; printf("%llu",(unsigned long long)seed); double n0=nx(&b);
+  for(int i=0;i<2;i++){ e=b; W0=K; double p=0; for(int t=0;t<152;t++){ double x0[N],y=nx(&e); memcpy(x0,e.l.x,sizeof x0); look(&e,&k,&w,&W0,0,i?HELD:OK,1,h,o,f,a); double d=0,g=nx(&e); for(int j=0;j<N;j++){ double z=e.l.x[j]/g-x0[j]/y; d+=z*z; } p+=sqrt(d); if(t==75){ printf(" %s_pace0to10s %.4f",i?"held":"free",p/76); p=0; } if(t==151) printf(" %s_pace10to20s %.4f",i?"held":"free",p/76); } }
+  e=b; { double p=0,z=0; for(int t=0;t<27273;t++){ double x0[N],y=nx(&e); memcpy(x0,e.l.x,sizeof x0); { double p1[N],n1,g1=foresee(&e.l,&k,p1,&n1); take(&e.l,&k,p1,g1,n1,0,0,1); } double d=0,g=nx(&e); for(int j=0;j<N;j++){ double u=e.l.x[j]/g-x0[j]/y; d+=u*u; } if(t>=27273-455){ p+=sqrt(d)/455; z+=g/455; } } printf(" asleep1h_size %.3f asleep1h_pace %.4f",z/n0,p); }
+  printf("\n"); return 0; }

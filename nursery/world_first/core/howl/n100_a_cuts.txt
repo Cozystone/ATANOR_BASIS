@@ -1,0 +1,12 @@
+cuts seed 2001 day 100 free 1247.205889 455 held 6.117299 0 strikeout 33.100310 346 toyaway 6.117299 0 earstop 6.117299 0
+cuts seed 2002 day 100 free 1116.610018 455 held 6.312124 0 strikeout 25.813547 346 toyaway 6.312124 0 earstop 6.312124 0
+cuts seed 2003 day 100 free 527.920815 455 held 6.622717 0 strikeout 28.277221 345 toyaway 6.622717 0 earstop 6.622717 0
+cuts seed 2004 day 100 free 692.233829 455 held 6.280087 0 strikeout 22.217928 352 toyaway 6.280087 0 earstop 6.280087 0
+cuts seed 2005 day 100 free 1093.441817 455 held 5.671340 0 strikeout 38.292366 397 toyaway 5.671340 0 earstop 5.671340 0
+cuts seed 2006 day 100 free 1249.864416 455 held 6.061073 0 strikeout 29.625937 359 toyaway 6.061073 0 earstop 6.061073 0
+cuts seed 2007 day 100 free 1472.696717 455 held 6.215109 0 strikeout 25.517055 346 toyaway 6.215109 0 earstop 6.215109 0
+cuts seed 2008 day 100 free 687.453061 455 held 6.606265 0 strikeout 26.330751 345 toyaway 6.606265 0 earstop 6.606265 0
+cuts seed 2009 day 100 free 1470.810968 455 held 5.743263 0 strikeout 18.791675 319 toyaway 5.743263 0 earstop 5.743263 0
+cuts seed 2010 day 100 free 648.196214 455 held 5.898194 0 strikeout 25.000636 344 toyaway 5.898194 0 earstop 5.898194 0
+cuts seed 2011 day 100 free 590.045057 455 held 6.184812 0 strikeout 21.254833 318 toyaway 6.184812 0 earstop 6.184812 0
+cuts seed 2012 day 100 free 751.666257 455 held 6.176379 0 strikeout 36.869355 371 toyaway 6.176379 0 earstop 6.176379 0

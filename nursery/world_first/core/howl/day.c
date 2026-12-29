@@ -1,0 +1,9 @@
+/* day SEED SONGS : song after song; what goes wrong first? */
+#include "howl.h"
+static Law k; static Hand w; static World W0; static double s[M],h[M],o[M],f[M],a[L];
+static double teeth(const Being*b){ double z=0,y=0; for(int m=0;m<M;m++) for(int l=0;l<L;l++){ double u=0; for(int i=0;i<LAGS;i++){ double t=b->D[m][i*L+l]-(i?0:W0.B[m][l]); z+=t*t; } (void)u; y+=W0.B[m][l]*W0.B[m][l]; } return sqrt(z/y); }
+int main(int c,char**v){ uint64_t seed=strtoull(v[1],0,10); int S=atoi(v[2]); k=LAW; w=HAND; static Being b; ring_born(&b,seed,&k); uint64_t r[4]; seedr(r,seed^0xABCDEF); uint64_t y[4]; seedr(y,seed^0xABC); bells(&W0,y); for(int t=0;t<910;t++) look(&b,&k,&w,&W0,0,OK,1,h,o,f,a); printf("crib teeth %.3f level %.3f\n",teeth(&b),level(&b.l)); Tune known[5]; for(int i=0;i<5;i++) known[i]=fresh(r); int n=0;
+    for(int g=0;g<S;g++){ int j=n<5?n:(int)(uni(r)*10); n++; Tune q=j<5?known[j]:fresh(r); double t0=1e4*uni(r),X=0,Y=0,Z=0,U=0,lk=0,X2=0,Y2=0,Z2=0,U2=0,te=0,q0=0; for(int t=0;t<1400;t++){ sing(&q,t0+t,s); look(&b,&k,&w,&W0,s,OK,1,h,o,f,a); if(t==100) te=teeth(&b); if(t>=1000) for(int m=0;m<M;m++){ X+=f[m]*s[m]; Y+=f[m]*f[m]; Z+=s[m]*s[m]; U+=o[m]*o[m]; } if(t>=1000) lk+=b.qf/400; } double t2=teeth(&b); for(int i=0;i<LT;i++) q0+=b.Q[i][i]/LT; double nw=0; for(int i=0;i<N*N;i++) nw+=b.l.W[0][i]*b.l.W[0][i];
+        for(int t=0;t<400;t++){ look(&b,&k,&w,&W0,0,OK,1,h,o,f,a); if(t<46){ sing(&q,t0+1400+t,s); for(int m=0;m<M;m++){ X2+=h[m]*s[m]; Y2+=h[m]*h[m]; Z2+=s[m]*s[m]; } } if(t>=300) for(int m=0;m<M;m++) U2+=o[m]*o[m]; }
+        if(g<12||g%20==0) printf("song %4d (%s) at 100 looks teeth %.3f, end %.3f Q %.1e | in the song: like %.3f, foretold %.2f, own %.2f, others' share %.2f | after: like %.3f loud %.2f, at the end of the quiet %.2f teeth %.3f level %.3f |W| %.1f\n",g,j<5?"known":"new",te,t2,q0,X/sqrt(Y*Z),sqrt(Y/400),sqrt(U/400),lk,X2/sqrt(Y2*Z2+1e-300),sqrt(Y2/46),sqrt(U2/100),teeth(&b),level(&b.l),sqrt(nw)); }
+    return 0; }

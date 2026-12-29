@@ -1,0 +1,12 @@
+2001 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0279 wires 0.0615 slow 0.0000 changing 1.00 goeson 0.000 knowA 0.403 knowB -0.180 knowC 0.340 knowD 0.193 third 0 0 0 0 fourth 0 0 0 0 never 0.439 last -
+2002 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0342 wires 0.0498 slow 0.0000 changing 1.00 goeson 0.000 knowA 0.031 knowB 0.048 knowC -0.013 knowD -0.024 third 0 0 0 0 fourth 0 0 0 0 never -0.020 last -
+2003 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0314 wires 0.0504 slow 0.0000 changing 1.00 goeson 0.000 knowA -0.183 knowB -0.087 knowC -0.060 knowD -0.042 third 0 0 0 0 fourth 0 0 0 0 never 0.059 last -
+2004 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0438 wires 0.0447 slow 0.0000 changing 1.00 goeson 0.000 knowA 0.165 knowB 0.244 knowC 0.387 knowD 0.098 third 0 0 0 0 fourth 0 0 0 0 never -0.038 last -
+2005 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0398 wires 0.0276 slow 0.0000 changing 1.00 goeson 0.000 knowA -0.079 knowB -0.062 knowC 0.132 knowD -0.022 third 0 0 0 0 fourth 0 0 0 0 never 0.121 last -
+2007 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0310 wires 0.0521 slow 0.0000 changing 1.00 goeson 0.000 knowA 0.518 knowB -0.400 knowC 0.155 knowD -0.096 third 0 0 0 0 fourth 0 0 0 0 never -0.245 last -
+2006 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0414 wires 0.0436 slow 0.0000 changing 1.00 goeson 0.000 knowA -0.221 knowB -0.052 knowC 0.241 knowD 0.063 third 0 0 0 0 fourth 0 0 0 0 never 0.237 last -
+2008 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0284 wires 0.0489 slow 0.0000 changing 1.00 goeson 0.000 knowA -0.065 knowB -0.036 knowC 0.048 knowD 0.590 third 0 0 0 0 fourth 0 0 0 0 never 0.013 last -
+2009 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0350 wires 0.0333 slow 0.0000 changing 1.00 goeson 0.000 knowA -0.197 knowB 0.045 knowC 0.043 knowD 0.160 third 0 0 0 0 fourth 0 0 0 0 never -0.014 last -
+2010 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0353 wires 0.0569 slow 0.0000 changing 1.00 goeson 0.000 knowA -0.061 knowB 0.161 knowC -0.018 knowD 0.038 third 0 0 0 0 fourth 0 0 0 0 never -0.053 last -
+2011 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0319 wires 0.0296 slow 0.0000 changing 1.00 goeson 0.000 knowA -0.199 knowB 0.332 knowC -0.067 knowD -0.010 third 0 0 0 0 fourth 0 0 0 0 never -0.194 last -
+2012 plays 0 A 0 B 0 C 0 D 0 same 0.00 own 1.000 inside 0.0335 wires 0.0458 slow 0.0000 changing 1.00 goeson 0.000 knowA -0.184 knowB -0.053 knowC 0.039 knowD -0.046 third 0 0 0 0 fourth 0 0 0 0 never 0.418 last -

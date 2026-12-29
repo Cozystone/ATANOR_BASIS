@@ -1,0 +1,132 @@
+mode 1 seed 2001 day 0.6 | familiar fancy 0.848 hand 0.830 | new fancy 0.843 hand 0.848 | never fancy 0.118 hand 0.122 | level 0.20 0.43 | quiet passed 1.000 loud 1.05 | fancysame 0.848 0.843
+mode 1 seed 2001 day 1 | familiar fancy 0.851 hand 0.837 | new fancy 0.982 hand 0.858 | never fancy 0.161 hand 0.141 | level 0.23 0.44 | quiet passed 1.000 loud 0.98 | fancysame 0.851 0.982
+mode 1 seed 2001 day 2.6 | familiar fancy 0.836 hand 0.819 | new fancy 0.985 hand 0.947 | never fancy 0.073 hand 0.072 | level 0.14 0.29 | quiet passed 1.000 loud 0.97 | fancysame 0.836 0.985
+mode 1 seed 2001 day 3 | familiar fancy 0.915 hand 0.868 | new fancy 0.960 hand 0.929 | never fancy 0.276 hand 0.219 | level 0.19 0.29 | quiet passed 1.000 loud 0.99 | fancysame 0.915 0.960
+mode 1 seed 2001 day 9.6 | familiar fancy 0.787 hand 0.769 | new fancy 0.987 hand 0.944 | never fancy 0.027 hand 0.001 | level 0.01 0.33 | quiet passed 1.000 loud 0.96 | fancysame 0.787 0.987
+mode 1 seed 2001 day 10 | familiar fancy 0.909 hand 0.878 | new fancy 0.986 hand 0.957 | never fancy 0.304 hand 0.264 | level 0.18 0.27 | quiet passed 1.000 loud 0.97 | fancysame 0.909 0.986
+mode 1 seed 2001 day 29.6 | familiar fancy 0.852 hand 0.836 | new fancy 0.984 hand 0.949 | never fancy 0.111 hand 0.066 | level 0.05 0.32 | quiet passed 1.000 loud 0.96 | fancysame 0.852 0.984
+mode 1 seed 2001 day 30 | familiar fancy 0.897 hand 0.871 | new fancy 0.969 hand 0.841 | never fancy 0.153 hand 0.145 | level 0.20 0.30 | quiet passed 1.000 loud 0.99 | fancysame 0.897 0.969
+mode 1 seed 2001 day 99.6 | familiar fancy 0.800 hand 0.789 | new fancy 0.991 hand 0.951 | never fancy 0.249 hand 0.224 | level 0.00 0.35 | quiet passed 1.000 loud 0.96 | fancysame 0.800 0.991
+mode 1 seed 2001 day 100 | familiar fancy 0.906 hand 0.865 | new fancy 0.982 hand 0.959 | never fancy 0.172 hand 0.152 | level 0.18 0.28 | quiet passed 1.000 loud 0.95 | fancysame 0.906 0.982
+cuts seed 2001 day 100 free 1181.270890 455 held 128.696059 455 strikeout 132.177854 455 toyaway 130.930229 455 earstop 130.930229 455
+mode 1 seed 2002 day 0.6 | familiar fancy 0.857 hand 0.837 | new fancy 0.971 hand 0.931 | never fancy 0.083 hand 0.062 | level 0.17 0.38 | quiet passed 1.000 loud 1.03 | fancysame 0.857 0.971
+mode 1 seed 2002 day 1 | familiar fancy 0.894 hand 0.889 | new fancy 0.981 hand 0.943 | never fancy 0.208 hand 0.190 | level 0.24 0.35 | quiet passed 1.000 loud 1.02 | fancysame 0.894 0.981
+mode 1 seed 2002 day 2.6 | familiar fancy 0.788 hand 0.775 | new fancy 0.965 hand 0.903 | never fancy 0.195 hand 0.172 | level 0.00 0.31 | quiet passed 1.000 loud 0.99 | fancysame 0.788 0.965
+mode 1 seed 2002 day 3 | familiar fancy 0.894 hand 0.879 | new fancy 0.961 hand 0.917 | never fancy 0.147 hand 0.116 | level 0.18 0.29 | quiet passed 1.000 loud 1.02 | fancysame 0.894 0.961
+mode 1 seed 2002 day 9.6 | familiar fancy 0.653 hand 0.635 | new fancy 0.981 hand 0.910 | never fancy 0.092 hand 0.083 | level 0.08 0.33 | quiet passed 1.000 loud 1.02 | fancysame 0.653 0.981
+mode 1 seed 2002 day 10 | familiar fancy 0.817 hand 0.804 | new fancy 0.984 hand 0.899 | never fancy 0.171 hand 0.143 | level 0.17 0.29 | quiet passed 1.000 loud 1.02 | fancysame 0.817 0.984
+mode 1 seed 2002 day 29.6 | familiar fancy 0.789 hand 0.780 | new fancy 0.967 hand 0.940 | never fancy 0.161 hand 0.196 | level 0.03 0.33 | quiet passed 1.000 loud 1.02 | fancysame 0.789 0.967
+mode 1 seed 2002 day 30 | familiar fancy 0.849 hand 0.816 | new fancy 0.968 hand 0.895 | never fancy 0.126 hand 0.088 | level 0.16 0.30 | quiet passed 1.000 loud 1.01 | fancysame 0.849 0.968
+mode 1 seed 2002 day 99.6 | familiar fancy 0.739 hand 0.720 | new fancy 0.986 hand 0.948 | never fancy 0.025 hand 0.015 | level 0.00 0.34 | quiet passed 1.000 loud 1.01 | fancysame 0.739 0.986
+mode 1 seed 2002 day 100 | familiar fancy 0.880 hand 0.854 | new fancy 0.989 hand 0.883 | never fancy 0.213 hand 0.181 | level 0.20 0.28 | quiet passed 1.000 loud 1.00 | fancysame 0.880 0.989
+cuts seed 2002 day 100 free 1126.116553 455 held 133.485936 455 strikeout 134.726583 455 toyaway 148.079598 455 earstop 148.079598 455
+mode 1 seed 2003 day 0.6 | familiar fancy 0.833 hand 0.786 | new fancy 0.986 hand 0.944 | never fancy 0.310 hand 0.292 | level 0.12 0.42 | quiet passed 1.000 loud 1.05 | fancysame 0.833 0.986
+mode 1 seed 2003 day 1 | familiar fancy 0.938 hand 0.914 | new fancy 0.938 hand 0.916 | never fancy 0.093 hand 0.071 | level 0.24 0.40 | quiet passed 1.000 loud 1.06 | fancysame 0.938 0.938
+mode 1 seed 2003 day 2.6 | familiar fancy 0.813 hand 0.775 | new fancy 0.987 hand 0.887 | never fancy 0.084 hand 0.068 | level 0.15 0.32 | quiet passed 1.000 loud 1.01 | fancysame 0.813 0.987
+mode 1 seed 2003 day 3 | familiar fancy 0.895 hand 0.859 | new fancy 0.991 hand 0.956 | never fancy 0.223 hand 0.284 | level 0.13 0.27 | quiet passed 1.000 loud 1.01 | fancysame 0.895 0.991
+mode 1 seed 2003 day 9.6 | familiar fancy 0.769 hand 0.736 | new fancy 0.991 hand 0.962 | never fancy 0.105 hand 0.071 | level 0.08 0.31 | quiet passed 1.000 loud 1.01 | fancysame 0.769 0.991
+mode 1 seed 2003 day 10 | familiar fancy 0.864 hand 0.836 | new fancy 0.974 hand 0.926 | never fancy 0.236 hand 0.198 | level 0.16 0.27 | quiet passed 1.000 loud 0.98 | fancysame 0.864 0.974
+mode 1 seed 2003 day 29.6 | familiar fancy 0.743 hand 0.728 | new fancy 0.951 hand 0.898 | never fancy 0.065 hand 0.034 | level 0.06 0.34 | quiet passed 1.000 loud 1.01 | fancysame 0.743 0.951
+mode 1 seed 2003 day 30 | familiar fancy 0.843 hand 0.721 | new fancy 0.965 hand 0.941 | never fancy 0.234 hand 0.204 | level 0.15 0.27 | quiet passed 1.000 loud 0.94 | fancysame 0.843 0.965
+mode 1 seed 2003 day 99.6 | familiar fancy 0.854 hand 0.825 | new fancy 0.967 hand 0.931 | never fancy 0.034 hand 0.023 | level 0.00 0.34 | quiet passed 1.000 loud 1.01 | fancysame 0.854 0.967
+mode 1 seed 2003 day 100 | familiar fancy 0.895 hand 0.862 | new fancy 0.985 hand 0.846 | never fancy 0.031 hand -0.004 | level 0.18 0.30 | quiet passed 1.000 loud 1.02 | fancysame 0.895 0.985
+cuts seed 2003 day 100 free 527.758095 455 held 67.598547 455 strikeout 67.768421 455 toyaway 75.224222 455 earstop 75.224222 455
+mode 1 seed 2004 day 0.6 | familiar fancy 0.695 hand 0.664 | new fancy 0.982 hand 0.940 | never fancy 0.033 hand 0.000 | level 0.22 0.48 | quiet passed 1.000 loud 1.03 | fancysame 0.695 0.982
+mode 1 seed 2004 day 1 | familiar fancy 0.894 hand 0.866 | new fancy 0.986 hand 0.943 | never fancy 0.289 hand 0.300 | level 0.24 0.42 | quiet passed 1.000 loud 1.01 | fancysame 0.894 0.986
+mode 1 seed 2004 day 2.6 | familiar fancy 0.795 hand 0.778 | new fancy 0.971 hand 0.949 | never fancy -0.020 hand -0.063 | level 0.04 0.34 | quiet passed 1.000 loud 0.97 | fancysame 0.795 0.971
+mode 1 seed 2004 day 3 | familiar fancy 0.825 hand 0.828 | new fancy 0.950 hand 0.860 | never fancy 0.318 hand 0.299 | level 0.18 0.27 | quiet passed 1.000 loud 0.92 | fancysame 0.825 0.950
+mode 1 seed 2004 day 9.6 | familiar fancy 0.910 hand 0.886 | new fancy 0.989 hand 0.951 | never fancy 0.048 hand 0.039 | level 0.08 0.35 | quiet passed 1.000 loud 0.97 | fancysame 0.910 0.989
+mode 1 seed 2004 day 10 | familiar fancy 0.896 hand 0.868 | new fancy 0.950 hand 0.855 | never fancy 0.304 hand 0.289 | level 0.17 0.27 | quiet passed 1.000 loud 1.02 | fancysame 0.896 0.950
+mode 1 seed 2004 day 29.6 | familiar fancy 0.546 hand 0.513 | new fancy 0.987 hand 0.934 | never fancy 0.158 hand 0.125 | level 0.05 0.32 | quiet passed 1.000 loud 0.97 | fancysame 0.546 0.987
+mode 1 seed 2004 day 30 | familiar fancy 0.900 hand 0.867 | new fancy 0.981 hand 0.922 | never fancy 0.345 hand 0.294 | level 0.15 0.26 | quiet passed 1.000 loud 1.01 | fancysame 0.900 0.981
+mode 1 seed 2004 day 99.6 | familiar fancy 0.696 hand 0.683 | new fancy 0.951 hand 0.904 | never fancy 0.134 hand 0.110 | level 0.01 0.36 | quiet passed 1.000 loud 0.97 | fancysame 0.696 0.951
+mode 1 seed 2004 day 100 | familiar fancy 0.886 hand 0.884 | new fancy 0.976 hand 0.903 | never fancy 0.183 hand 0.148 | level 0.19 0.27 | quiet passed 1.000 loud 0.92 | fancysame 0.886 0.976
+cuts seed 2004 day 100 free 1248.704114 455 held 154.152202 455 strikeout 161.172310 455 toyaway 169.587846 455 earstop 169.587846 455
+mode 1 seed 2005 day 0.6 | familiar fancy 0.735 hand 0.701 | new fancy 0.965 hand 0.940 | never fancy 0.124 hand 0.107 | level 0.14 0.44 | quiet passed 1.000 loud 1.03 | fancysame 0.735 0.965
+mode 1 seed 2005 day 1 | familiar fancy 0.845 hand 0.824 | new fancy 0.983 hand 0.969 | never fancy 0.211 hand 0.172 | level 0.19 0.40 | quiet passed 1.000 loud 0.95 | fancysame 0.845 0.983
+mode 1 seed 2005 day 2.6 | familiar fancy 0.567 hand 0.549 | new fancy 0.979 hand 0.951 | never fancy 0.044 hand 0.022 | level 0.09 0.30 | quiet passed 1.000 loud 0.96 | fancysame 0.567 0.979
+mode 1 seed 2005 day 3 | familiar fancy 0.769 hand 0.718 | new fancy 0.977 hand 0.955 | never fancy 0.132 hand 0.111 | level 0.19 0.29 | quiet passed 1.000 loud 0.96 | fancysame 0.769 0.977
+mode 1 seed 2005 day 9.6 | familiar fancy 0.865 hand 0.836 | new fancy 0.975 hand 0.945 | never fancy 0.253 hand 0.235 | level 0.09 0.32 | quiet passed 1.000 loud 0.97 | fancysame 0.865 0.975
+mode 1 seed 2005 day 10 | familiar fancy 0.853 hand 0.805 | new fancy 0.969 hand 0.949 | never fancy 0.062 hand 0.026 | level 0.18 0.28 | quiet passed 1.000 loud 1.04 | fancysame 0.853 0.969
+mode 1 seed 2005 day 29.6 | familiar fancy 0.494 hand 0.476 | new fancy 0.975 hand 0.946 | never fancy 0.268 hand 0.221 | level 0.00 0.33 | quiet passed 1.000 loud 0.97 | fancysame 0.494 0.975
+mode 1 seed 2005 day 30 | familiar fancy 0.788 hand 0.763 | new fancy 0.975 hand 0.955 | never fancy 0.284 hand 0.262 | level 0.14 0.30 | quiet passed 1.000 loud 0.94 | fancysame 0.788 0.975
+mode 1 seed 2005 day 99.6 | familiar fancy 0.485 hand 0.480 | new fancy 0.971 hand 0.941 | never fancy 0.114 hand 0.091 | level 0.03 0.41 | quiet passed 1.000 loud 0.96 | fancysame 0.485 0.971
+mode 1 seed 2005 day 100 | familiar fancy 0.788 hand 0.739 | new fancy 0.952 hand 0.922 | never fancy 0.271 hand 0.247 | level 0.18 0.28 | quiet passed 1.000 loud 0.98 | fancysame 0.788 0.952
+cuts seed 2005 day 100 free 1060.950080 455 held 130.992691 455 strikeout 131.781376 455 toyaway 131.405391 455 earstop 131.405391 455
+mode 1 seed 2006 day 0.6 | familiar fancy 0.770 hand 0.776 | new fancy 0.984 hand 0.957 | never fancy 0.170 hand 0.148 | level 0.17 0.42 | quiet passed 1.000 loud 1.00 | fancysame 0.770 0.984
+mode 1 seed 2006 day 1 | familiar fancy 0.938 hand 0.923 | new fancy 0.982 hand 0.966 | never fancy 0.105 hand 0.064 | level 0.21 0.37 | quiet passed 1.000 loud 0.97 | fancysame 0.938 0.982
+mode 1 seed 2006 day 2.6 | familiar fancy 0.834 hand 0.802 | new fancy 0.988 hand 0.970 | never fancy 0.088 hand 0.067 | level 0.00 0.30 | quiet passed 1.000 loud 0.97 | fancysame 0.834 0.988
+mode 1 seed 2006 day 3 | familiar fancy 0.888 hand 0.836 | new fancy 0.975 hand 0.947 | never fancy 0.070 hand 0.060 | level 0.16 0.26 | quiet passed 1.000 loud 0.97 | fancysame 0.888 0.975
+mode 1 seed 2006 day 9.6 | familiar fancy 0.842 hand 0.832 | new fancy 0.972 hand 0.943 | never fancy 0.107 hand 0.071 | level 0.01 0.33 | quiet passed 1.000 loud 0.96 | fancysame 0.842 0.972
+mode 1 seed 2006 day 10 | familiar fancy 0.890 hand 0.873 | new fancy 0.967 hand 0.949 | never fancy 0.147 hand 0.103 | level 0.16 0.28 | quiet passed 1.000 loud 0.98 | fancysame 0.890 0.967
+mode 1 seed 2006 day 29.6 | familiar fancy 0.710 hand 0.678 | new fancy 0.979 hand 0.957 | never fancy 0.282 hand 0.241 | level 0.00 0.33 | quiet passed 1.000 loud 0.96 | fancysame 0.710 0.979
+mode 1 seed 2006 day 30 | familiar fancy 0.887 hand 0.821 | new fancy 0.978 hand 0.959 | never fancy 0.138 hand 0.104 | level 0.18 0.27 | quiet passed 1.000 loud 0.97 | fancysame 0.887 0.978
+mode 1 seed 2006 day 99.6 | familiar fancy 0.812 hand 0.805 | new fancy 0.972 hand 0.958 | never fancy 0.060 hand 0.044 | level 0.00 0.35 | quiet passed 1.000 loud 0.96 | fancysame 0.812 0.972
+mode 1 seed 2006 day 100 | familiar fancy 0.896 hand 0.849 | new fancy 0.988 hand 0.969 | never fancy 0.176 hand 0.151 | level 0.17 0.27 | quiet passed 1.000 loud 0.95 | fancysame 0.896 0.988
+cuts seed 2006 day 100 free 985.310226 455 held 31.640534 455 strikeout 32.747152 455 toyaway 32.348563 455 earstop 32.348563 455
+mode 1 seed 2007 day 0.6 | familiar fancy 0.619 hand 0.602 | new fancy 0.920 hand 0.848 | never fancy 0.112 hand 0.091 | level 0.19 0.38 | quiet passed 1.000 loud 1.03 | fancysame 0.619 0.920
+mode 1 seed 2007 day 1 | familiar fancy 0.832 hand 0.761 | new fancy 0.984 hand 0.954 | never fancy 0.061 hand 0.029 | level 0.17 0.34 | quiet passed 1.000 loud 0.98 | fancysame 0.832 0.984
+mode 1 seed 2007 day 2.6 | familiar fancy 0.612 hand 0.598 | new fancy 0.972 hand 0.835 | never fancy 0.086 hand 0.085 | level 0.11 0.30 | quiet passed 1.000 loud 0.99 | fancysame 0.612 0.972
+mode 1 seed 2007 day 3 | familiar fancy 0.813 hand 0.778 | new fancy 0.983 hand 0.956 | never fancy 0.201 hand 0.217 | level 0.18 0.26 | quiet passed 1.000 loud 0.98 | fancysame 0.813 0.983
+mode 1 seed 2007 day 9.6 | familiar fancy 0.700 hand 0.673 | new fancy 0.979 hand 0.947 | never fancy 0.071 hand 0.053 | level 0.11 0.30 | quiet passed 1.000 loud 0.97 | fancysame 0.700 0.979
+mode 1 seed 2007 day 10 | familiar fancy 0.784 hand 0.741 | new fancy 0.984 hand 0.894 | never fancy 0.218 hand 0.156 | level 0.05 0.27 | quiet passed 1.000 loud 0.97 | fancysame 0.784 0.984
+mode 1 seed 2007 day 29.6 | familiar fancy 0.611 hand 0.599 | new fancy 0.979 hand 0.924 | never fancy 0.135 hand 0.119 | level 0.06 0.33 | quiet passed 1.000 loud 0.98 | fancysame 0.611 0.979
+mode 1 seed 2007 day 30 | familiar fancy 0.705 hand 0.675 | new fancy 0.988 hand 0.926 | never fancy 0.134 hand 0.104 | level 0.15 0.27 | quiet passed 1.000 loud 0.94 | fancysame 0.705 0.988
+mode 1 seed 2007 day 99.6 | familiar fancy 0.652 hand 0.622 | new fancy 0.985 hand 0.901 | never fancy 0.113 hand 0.097 | level 0.00 0.34 | quiet passed 1.000 loud 0.97 | fancysame 0.652 0.985
+mode 1 seed 2007 day 100 | familiar fancy 0.725 hand 0.689 | new fancy 0.896 hand 0.861 | never fancy 0.185 hand 0.207 | level 0.18 0.26 | quiet passed 1.000 loud 0.97 | fancysame 0.725 0.896
+cuts seed 2007 day 100 free 1468.864073 455 held 178.604919 455 strikeout 180.733595 455 toyaway 199.360456 455 earstop 199.360456 455
+mode 1 seed 2008 day 0.6 | familiar fancy 0.731 hand 0.711 | new fancy 0.976 hand 0.954 | never fancy 0.115 hand 0.094 | level 0.12 0.42 | quiet passed 1.000 loud 1.03 | fancysame 0.731 0.976
+mode 1 seed 2008 day 1 | familiar fancy 0.780 hand 0.759 | new fancy 0.972 hand 0.937 | never fancy 0.169 hand 0.145 | level 0.18 0.41 | quiet passed 1.000 loud 0.99 | fancysame 0.780 0.972
+mode 1 seed 2008 day 2.6 | familiar fancy 0.431 hand 0.426 | new fancy 0.966 hand 0.923 | never fancy 0.128 hand 0.105 | level 0.02 0.34 | quiet passed 1.000 loud 0.91 | fancysame 0.431 0.966
+mode 1 seed 2008 day 3 | familiar fancy 0.681 hand 0.612 | new fancy 0.977 hand 0.946 | never fancy 0.187 hand 0.163 | level 0.11 0.29 | quiet passed 1.000 loud 0.86 | fancysame 0.681 0.977
+mode 1 seed 2008 day 9.6 | familiar fancy 0.562 hand 0.485 | new fancy 0.961 hand 0.929 | never fancy 0.123 hand 0.106 | level 0.04 0.35 | quiet passed 1.000 loud 0.92 | fancysame 0.562 0.961
+mode 1 seed 2008 day 10 | familiar fancy 0.851 hand 0.830 | new fancy 0.974 hand 0.948 | never fancy 0.239 hand 0.184 | level 0.12 0.28 | quiet passed 1.000 loud 0.94 | fancysame 0.851 0.974
+mode 1 seed 2008 day 29.6 | familiar fancy 0.797 hand 0.787 | new fancy 0.980 hand 0.948 | never fancy 0.262 hand 0.233 | level 0.00 0.36 | quiet passed 1.000 loud 0.92 | fancysame 0.797 0.980
+mode 1 seed 2008 day 30 | familiar fancy 0.779 hand 0.759 | new fancy 0.983 hand 0.961 | never fancy 0.056 hand 0.023 | level 0.15 0.30 | quiet passed 1.000 loud 0.90 | fancysame 0.779 0.983
+mode 1 seed 2008 day 99.6 | familiar fancy 0.613 hand 0.565 | new fancy 0.939 hand 0.922 | never fancy 0.072 hand 0.057 | level 0.00 0.36 | quiet passed 1.000 loud 0.92 | fancysame 0.613 0.939
+mode 1 seed 2008 day 100 | familiar fancy 0.847 hand 0.793 | new fancy 0.965 hand 0.934 | never fancy 0.270 hand 0.234 | level 0.12 0.29 | quiet passed 1.000 loud 0.90 | fancysame 0.847 0.965
+cuts seed 2008 day 100 free 587.357595 455 held 82.447600 455 strikeout 83.093077 455 toyaway 85.486500 455 earstop 85.486500 455
+mode 1 seed 2009 day 0.6 | familiar fancy 0.885 hand 0.867 | new fancy 0.931 hand 0.845 | never fancy 0.038 hand 0.018 | level 0.08 0.40 | quiet passed 1.000 loud 0.99 | fancysame 0.885 0.931
+mode 1 seed 2009 day 1 | familiar fancy 0.949 hand 0.927 | new fancy 0.975 hand 0.855 | never fancy 0.175 hand 0.142 | level 0.10 0.41 | quiet passed 1.000 loud 1.01 | fancysame 0.949 0.975
+mode 1 seed 2009 day 2.6 | familiar fancy 0.775 hand 0.758 | new fancy 0.990 hand 0.956 | never fancy 0.101 hand 0.079 | level 0.01 0.30 | quiet passed 1.000 loud 0.90 | fancysame 0.775 0.990
+mode 1 seed 2009 day 3 | familiar fancy 0.900 hand 0.889 | new fancy 0.981 hand 0.942 | never fancy 0.131 hand 0.106 | level 0.09 0.27 | quiet passed 1.000 loud 0.90 | fancysame 0.900 0.981
+mode 1 seed 2009 day 9.6 | familiar fancy 0.788 hand 0.781 | new fancy 0.966 hand 0.907 | never fancy -0.010 hand -0.026 | level 0.00 0.30 | quiet passed 1.000 loud 0.90 | fancysame 0.788 0.966
+mode 1 seed 2009 day 10 | familiar fancy 0.871 hand 0.838 | new fancy 0.945 hand 0.869 | never fancy 0.193 hand 0.154 | level 0.01 0.29 | quiet passed 1.000 loud 0.88 | fancysame 0.871 0.945
+mode 1 seed 2009 day 29.6 | familiar fancy 0.780 hand 0.779 | new fancy 0.986 hand 0.943 | never fancy 0.106 hand 0.083 | level 0.00 0.32 | quiet passed 1.000 loud 0.91 | fancysame 0.780 0.986
+mode 1 seed 2009 day 30 | familiar fancy 0.916 hand 0.894 | new fancy 0.990 hand 0.964 | never fancy 0.266 hand 0.251 | level 0.02 0.27 | quiet passed 1.000 loud 0.94 | fancysame 0.916 0.990
+mode 1 seed 2009 day 99.6 | familiar fancy 0.885 hand 0.873 | new fancy 0.973 hand 0.940 | never fancy 0.170 hand 0.148 | level 0.00 0.32 | quiet passed 1.000 loud 0.90 | fancysame 0.885 0.973
+mode 1 seed 2009 day 100 | familiar fancy 0.907 hand 0.884 | new fancy 0.932 hand 0.886 | never fancy 0.267 hand 0.248 | level 0.08 0.27 | quiet passed 1.000 loud 0.92 | fancysame 0.907 0.932
+cuts seed 2009 day 100 free 1452.684126 455 held 167.144174 455 strikeout 167.804489 455 toyaway 169.939355 455 earstop 169.939355 455
+mode 1 seed 2010 day 0.6 | familiar fancy 0.614 hand 0.599 | new fancy 0.929 hand 0.854 | never fancy 0.119 hand 0.124 | level 0.13 0.38 | quiet passed 1.000 loud 0.96 | fancysame 0.614 0.929
+mode 1 seed 2010 day 1 | familiar fancy 0.925 hand 0.902 | new fancy 0.974 hand 0.849 | never fancy 0.154 hand 0.105 | level 0.17 0.38 | quiet passed 1.000 loud 1.04 | fancysame 0.925 0.974
+mode 1 seed 2010 day 2.6 | familiar fancy 0.601 hand 0.580 | new fancy 0.981 hand 0.485 | never fancy 0.140 hand 0.213 | level 0.08 0.30 | quiet passed 1.000 loud 0.96 | fancysame 0.601 0.981
+mode 1 seed 2010 day 3 | familiar fancy 0.886 hand 0.885 | new fancy 0.975 hand 0.917 | never fancy 0.203 hand 0.137 | level 0.13 0.28 | quiet passed 1.000 loud 0.93 | fancysame 0.886 0.975
+mode 1 seed 2010 day 9.6 | familiar fancy 0.784 hand 0.768 | new fancy 0.981 hand 0.932 | never fancy 0.159 hand 0.141 | level 0.05 0.30 | quiet passed 1.000 loud 0.98 | fancysame 0.784 0.981
+mode 1 seed 2010 day 10 | familiar fancy 0.817 hand 0.799 | new fancy 0.953 hand 0.713 | never fancy 0.234 hand 0.172 | level 0.15 0.27 | quiet passed 1.000 loud 0.96 | fancysame 0.817 0.953
+mode 1 seed 2010 day 29.6 | familiar fancy 0.891 hand 0.861 | new fancy 0.949 hand 0.807 | never fancy 0.174 hand 0.164 | level 0.00 0.31 | quiet passed 1.000 loud 0.98 | fancysame 0.891 0.949
+mode 1 seed 2010 day 30 | familiar fancy 0.885 hand 0.882 | new fancy 0.883 hand 0.809 | never fancy 0.115 hand 0.112 | level 0.10 0.29 | quiet passed 1.000 loud 0.95 | fancysame 0.885 0.883
+mode 1 seed 2010 day 99.6 | familiar fancy 0.779 hand 0.763 | new fancy 0.947 hand 0.728 | never fancy 0.133 hand 0.128 | level 0.00 0.32 | quiet passed 1.000 loud 0.98 | fancysame 0.779 0.947
+mode 1 seed 2010 day 100 | familiar fancy 0.890 hand 0.852 | new fancy 0.895 hand 0.688 | never fancy 0.231 hand 0.231 | level 0.14 0.26 | quiet passed 1.000 loud 0.96 | fancysame 0.890 0.895
+cuts seed 2010 day 100 free 611.264308 455 held 59.869395 455 strikeout 59.981126 455 toyaway 60.783029 455 earstop 60.783029 455
+mode 1 seed 2011 day 0.6 | familiar fancy 0.868 hand 0.820 | new fancy 0.972 hand 0.910 | never fancy 0.119 hand 0.109 | level 0.22 0.41 | quiet passed 1.000 loud 0.98 | fancysame 0.868 0.972
+mode 1 seed 2011 day 1 | familiar fancy 0.940 hand 0.914 | new fancy 0.979 hand 0.873 | never fancy 0.098 hand 0.082 | level 0.20 0.37 | quiet passed 1.000 loud 0.99 | fancysame 0.940 0.979
+mode 1 seed 2011 day 2.6 | familiar fancy 0.805 hand 0.789 | new fancy 0.991 hand 0.746 | never fancy 0.120 hand 0.113 | level 0.12 0.30 | quiet passed 1.000 loud 0.95 | fancysame 0.805 0.991
+mode 1 seed 2011 day 3 | familiar fancy 0.895 hand 0.860 | new fancy 0.977 hand 0.677 | never fancy 0.246 hand 0.227 | level 0.14 0.29 | quiet passed 1.000 loud 0.96 | fancysame 0.895 0.977
+mode 1 seed 2011 day 9.6 | familiar fancy 0.706 hand 0.682 | new fancy 0.987 hand 0.753 | never fancy 0.154 hand 0.134 | level 0.09 0.33 | quiet passed 1.000 loud 0.95 | fancysame 0.706 0.987
+mode 1 seed 2011 day 10 | familiar fancy 0.902 hand 0.864 | new fancy 0.977 hand 0.804 | never fancy 0.318 hand 0.278 | level 0.20 0.29 | quiet passed 1.000 loud 0.97 | fancysame 0.902 0.977
+mode 1 seed 2011 day 29.6 | familiar fancy 0.587 hand 0.583 | new fancy 0.983 hand 0.803 | never fancy 0.182 hand 0.194 | level 0.08 0.33 | quiet passed 1.000 loud 0.95 | fancysame 0.587 0.983
+mode 1 seed 2011 day 30 | familiar fancy 0.823 hand 0.796 | new fancy 0.963 hand 0.794 | never fancy 0.283 hand 0.242 | level 0.17 0.27 | quiet passed 1.000 loud 0.96 | fancysame 0.823 0.963
+mode 1 seed 2011 day 99.6 | familiar fancy 0.664 hand 0.633 | new fancy 0.820 hand 0.669 | never fancy 0.120 hand 0.160 | level 0.00 0.35 | quiet passed 1.000 loud 0.95 | fancysame 0.664 0.820
+mode 1 seed 2011 day 100 | familiar fancy 0.827 hand 0.784 | new fancy 0.947 hand 0.804 | never fancy 0.186 hand 0.187 | level 0.18 0.27 | quiet passed 1.000 loud 1.00 | fancysame 0.827 0.947
+cuts seed 2011 day 100 free 595.557949 455 held 69.618650 455 strikeout 69.190507 455 toyaway 72.069184 455 earstop 72.069184 455
+mode 1 seed 2012 day 0.6 | familiar fancy 0.682 hand 0.708 | new fancy 0.960 hand 0.934 | never fancy 0.009 hand -0.004 | level 0.16 0.41 | quiet passed 1.000 loud 1.02 | fancysame 0.682 0.960
+mode 1 seed 2012 day 1 | familiar fancy 0.830 hand 0.799 | new fancy 0.978 hand 0.949 | never fancy 0.243 hand 0.221 | level 0.21 0.35 | quiet passed 1.000 loud 0.97 | fancysame 0.830 0.978
+mode 1 seed 2012 day 2.6 | familiar fancy 0.564 hand 0.593 | new fancy 0.984 hand 0.963 | never fancy 0.070 hand 0.051 | level 0.12 0.36 | quiet passed 1.000 loud 0.99 | fancysame 0.564 0.984
+mode 1 seed 2012 day 3 | familiar fancy 0.830 hand 0.830 | new fancy 0.968 hand 0.929 | never fancy 0.288 hand 0.248 | level 0.18 0.30 | quiet passed 1.000 loud 1.05 | fancysame 0.830 0.968
+mode 1 seed 2012 day 9.6 | familiar fancy 0.704 hand 0.722 | new fancy 0.971 hand 0.940 | never fancy 0.146 hand 0.150 | level 0.04 0.35 | quiet passed 1.000 loud 0.98 | fancysame 0.704 0.971
+mode 1 seed 2012 day 10 | familiar fancy 0.817 hand 0.772 | new fancy 0.932 hand 0.913 | never fancy 0.220 hand 0.182 | level 0.17 0.31 | quiet passed 1.000 loud 0.99 | fancysame 0.817 0.932
+mode 1 seed 2012 day 29.6 | familiar fancy 0.509 hand 0.500 | new fancy 0.975 hand 0.952 | never fancy 0.190 hand 0.167 | level 0.07 0.34 | quiet passed 1.000 loud 0.98 | fancysame 0.509 0.975
+mode 1 seed 2012 day 30 | familiar fancy 0.776 hand 0.755 | new fancy 0.975 hand 0.951 | never fancy 0.205 hand 0.191 | level 0.21 0.29 | quiet passed 1.000 loud 1.02 | fancysame 0.776 0.975
+mode 1 seed 2012 day 99.6 | familiar fancy 0.677 hand 0.628 | new fancy 0.982 hand 0.958 | never fancy 0.096 hand 0.068 | level 0.05 0.35 | quiet passed 1.000 loud 0.98 | fancysame 0.677 0.982
+mode 1 seed 2012 day 100 | familiar fancy 0.707 hand 0.663 | new fancy 0.966 hand 0.924 | never fancy 0.243 hand 0.202 | level 0.15 0.30 | quiet passed 1.000 loud 0.98 | fancysame 0.707 0.966
+cuts seed 2012 day 100 free 758.326911 455 held 96.147399 455 strikeout 98.274319 455 toyaway 98.646268 455 earstop 98.646268 455

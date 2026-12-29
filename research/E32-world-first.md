@@ -1028,3 +1028,337 @@ Sheet `designs/CORE-KALMAN.md`.  Lines and births were fixed at 12:06 (stamp 6f7
 - Reason, as far as it is understood: the ears are open all the time and wash the inside out, and the law of learning looks one step ahead only, so nothing tells the wires that something not felt now will matter later.
 - Two births and one setting.  No line was set; nothing is claimed.  This is the next wall.
 
+### 12:44 The founder: do not find out by experiment whether the gears mesh, draw a design in which they cannot but mesh
+
+«그건 에이전트들과 토론해서 정해봐. 그리고 기어가 맞물리는건 실험으로 되고 안되고가 판명나는게 아니라 너가 맞물릴수밖에 없는 설계를 짜야지»
+
+Two orders: settle the pushing line by a debate among agents, and stop measuring *whether* it meshes.  At 12:50 they asked how the reactor could be shown not to blow up when nothing meshed yet.  The honest answer, given at 12:52: because it was an engine out of gear.  What had been shown was that an *unloaded* reactor does not blow up, and it does not because a governor written by hand brings the loudness back to a set size.  **Steadiness was never evidence of meshing.**
+
+Diagnosis (12:57): every gear turned separately because each was geared to a clock motor that I had attached.  The loop's foretelling went straight back into the loop, the body had its own rhythm, the learning its own beat.
+
+### 12:55 to 13:12 The pushing line (`push = 2 x felt x wire`): debated by eight agents, and taken out
+
+Three advocates (keep, take out, other), each reading and answering the other two, then two judges (founder's rules; science).  Last votes: "take out" stayed; "other" moved to take out; "keep" moved to "the old line goes out now, a two-way gear in its place".  Both judges: take it out.  I agree.  **Its strength is 0 in everything grown from now on; it stays on the bench under the name "hand-written push, for comparison only".  The loop that lives on the PC has no limbs and never had this line.**
+
+What settled it: **the line turned round scores as well as the line itself.**  So the 93 to 98 % told earlier today never showed "moves more what changes the world".  The debaters found this on practice births.  Repeated once on twelve births nobody had seen (7001 to 7012, three days, 13:34):
+
+| strength of the line | the tied limb moved most in the last minute | how much the toy swings |
+|---|---|---|
+| +2 (as it was) | 94 % | .85 |
+| 0 (taken out) | 37 % (chance 33) | .24 |
+| -.2 (turned round, weak) | 100 % | .19 |
+| -2 (turned round) | 100 % | .36 |
+
+The exam asked *which* limb, not *more*; pushing against the swing singles out the same limb.  A program with no loop does it too.  **The number is withdrawn as evidence for wanting anything.**  Newborn evidence for "do again what brought something about" is moderate and mixed, for this formula there is none, and moving only the tied arm comes at about four months.  What is lost by taking the line out: the only way from what was learnt to what is done.  Something must take its place by design; that is the next heading.
+
+### 12:57 to 13:09 First tries at a geared loop (practice, failed with two toys)
+
+`gear/proto1.py`, `scan1.py`, `scan2.py`, `shaft1.py`, `props.py`: the inside turns only by felt movement, the wires' error runs back to the limb ("two-way teeth").  With one toy the loop catches in 96 to 98 % (48 births).  With two toys the teeth are not learnt; three ways of pouring the sound only into the limb that turned did not mend it.  It lived only through a doubled governor and a spark of noise, and it could not foretell anything while still.  Set aside.
+
+### 13:11 to 13:43 The ring with an escapement (`gear/ring.h`; practice births 2001 to 2048)
+
+A clock's escapement: the spring lets one tooth go only when the pendulum has swung, the pendulum keeps swinging only because the spring pushes it.  Neither goes without the other and it cannot race.  The change is one wire **taken away**: while awake what the loop foretells no longer goes straight back into the loop.  The only way from one thought to the next leads through hand, world and ear.
+
+1. f, what the inside foretells to be heard next.  2. The hand strikes f with the teeth D it has learnt (which movement makes which sound, and how much later), plus a fidget.  3. The world answers.  4. q = what was heard less what its own movement explains.  More than a whisper of q: somebody else's turn, the hand rests and the inside listens and learns.  In its own turn the same q cuts the teeth.  5. A tooth passes only if something came back; otherwise the inside stays exactly where it is.  6. If it passes, the inside takes what was **heard**, never what it foretold.  Asleep the short cut is joined again and the old loop runs unchanged.
+
+What went wrong on the way, in order:
+
+- `play.c` (13:12): the hand played two to three times too loud over the singer, teeth spoiled in the crib.
+- 13:21: "how much sound is lacking" as a smooth share let the hand play over others.  Turn-taking became yes or no, from what is not its own.
+- 13:23: birth 2004 took its own foretelling for somebody singing and rested for ever.
+- 13:24: the fidget's own noise let teeth pass; its own unheard twitch counted as an answer when deaf.  A tooth now passes only if what was heard, and what was heard less its twitch, are both loud enough.
+- 13:28: its own loud playing hid the radio in some births, familiar tunes lost.  "Whose turn" is now judged against the set loudness, not against its own.
+- 13:29: when the inside was loud it no longer let quiet singing through (ten days: lowest births fell to .00).  The catch now asks for a tenth of the smaller of the two.
+- 13:32: an answer one look late cannot be learnt at all by teeth that know only "now".  The teeth now know eight looks, and the next strike waits for the last.
+- 13:36: waiting "while the sound still gets nearer", four forms tried, made it worse in the plain world and did not cure heavy arms.  **Taken out again.**
+- 13:37: letting the inside learn from its own playing ruins the tune (30 s: .99 to .41).  It does not learn from its own echo.
+- 13:37: after ten minutes of deafness the place was lost, because the teeth learnt "my movement brings nothing".  Nothing heard at all, nothing learnt: place kept.
+- 13:41: the teeth loosened too fast (1e-4), a brand-new tune was played worse by the hand than in fancy (.85 against .96).  1e-5: .95 against .96, and re-cutting after a change of bells takes 6 minutes instead of 3.
+
+The form frozen at 13:43, 48 practice births, medians (lowest):
+
+| | |
+|---|---|
+| looks that pass when it plays alone | 97 % (94) |
+| hand held, teeth out, toy taken away, ears stopped: how far the inside travels | **0, in all 48** (the old loop with its hand held: as far as ever) |
+| held for 10 s, 1 min, 10 min, 1 hour, or deaf for 10 min, then let go: likeness with a twin never held | .996 (.98) |
+| its own sound while others sing | .07 of theirs |
+| takes its turn after they stop | 7 looks, under a second |
+| goes on with the tune by its own hand, first 10 s, next 20, next 30 | .99 (.80), .96 (-.03), .90 (-.19) |
+| bells changed: teeth re-cut | 6.4 min (slowest 15), then plays on |
+| bells changed and learning cut | fades to a whisper (.13 of its loudness) |
+| hand turned round (makes the opposite) | -.01: this exam does tell the sign |
+| toy obeys somebody else's hand | its turn never comes, it listens |
+| ten days of the year's life, 24 births: familiar by hand / in fancy | .89 / .90, new .95 / .96 |
+
+- **The strongest mindless answer: a tape recorder with a catch on its microphone** (a plain delay line in place of the learnt wires, `-DTAPE`, 24 births) meshes, holds its place, yields and takes its turn just as well.  The meshing lies in how it is wired, and I wired it.
+- Everything here is on the bench and on practice births.  Nothing has been read by the watchers yet.
+- What it cannot do: an answer d looks late makes the tune d+1 times slower; with heavy arms some births lose their place; its own playing teaches the inside nothing; awake it cannot run through a tune in its head with its hand still.
+
+### 12:59 Holding a light in mind, the larger sweep (practice, `mesh/sweep1.txt`, 768 lines)
+
+Eight births at 256 cells, four at 512.  No gap: joined cells 97 to 100 %, the same without inner wires 89 to 97 %.  5 to 11 s: 62 to 74 % against 50 to 59 %.  13 to 26 s: 50 to 59 %.  40 to 53 s: chance.  More cells do not solve it.  The ring's standing still is a different thing: it keeps its place because nothing moves, not because it remembers.
+
+### 13:58 to 14:28 Six agents try to break the ring (each a different side, each its own program, practice births)
+
+Asked to break the form of 13:43, not to admire it.  All six did.
+
+| Who | What broke |
+|---|---|
+| maths | the catch only asked "was something heard": in a hiss, with the hand held, the ring idled at 90 to 95 % of its speed.  One lost bell and it stood still for ever (11 of 24).  After 2.8 to 3.0 million listening looks without a night the table of sureness lost its symmetry and the wires blew up |
+| other worlds | a fan at -9 dB, two rings face to face (one plays for ever), soft foreign sounds cut into the teeth, ringing rooms, bells 10 to 20 times louder, rests inside a known song |
+| the strongest rival | a tape of 1,024 looks with one IF passes the whole exam unchanged.  An hour of its own playing changed the wires by exactly 0.  By the clock, in a late world, waiting is worse than not waiting (.30 against .77) |
+| prior art | a closed-loop response chain (James 1890) around a next-step predictor, played through a learnt inverse table, stepping only when an answer is back: event-based control (Sun and Xi 2005), phase stopping, stop-and-wait.  Nothing new in any single part |
+| people | people do not have this catch: late-deafened adults speak on, pianists play on a dumb piano.  What comes back is needed to learn a movement, not to take the next step |
+| what it could do before | with long quiets between songs the familiar tunes were .06 to .08 lower all day than in the old loop (11 or 12 of 12 births).  Voices of half loudness were talked over and spoilt the teeth.  Alone it hums one tone after ten minutes |
+
+Letting the inside learn from its own playing was tried twice more, by me (14:13: a tune after six others, .75 to .22) and by the last agent (three days alone, .85 to .39).  It must not.
+
+### 14:05 to 14:42 Six forms of the ring, all of them
+
+1. 13:43.  "Something was heard."  Broken as above.
+2. 14:05.  "What was heard is like what was foretold."  Still slipped and locked in a hiss.
+3. 14:09.  "What was heard is mostly explained by my movements."  Passed on tiny leaks when the answer came late.
+4. 14:13, frozen at 14:22 with the hand learning only in its own turn (somebody else's first second of singing had been cut into the teeth, .018, now .001).  **"What was heard is, for the greater part, the sound of the stroke I have just made": |r|2 > 2|r - e|2.**  With the hand held e is 0 and the line cannot be true, whatever the noise: this is the first form in which the stop is an identity and not a threshold.
+   Opened again at 14:31 because of the long quiets: in its own turn the wires were frozen, so the last strange tune was never cleared away.
+5. 14:34.  Its own turn does everything the old quiet did.  Good over five days.  **Over a hundred days six of twelve births fell apart within three days (14:40).**  Trace (14:41): a hand at the end of its strength brings back less than was foretold (3.5 foretold, 1.8 heard), the keeper of the set level turns all wires up a little, and so on without end: a true runaway, the first one seen since the crib trap.  My five-day test had not shown it.
+6. 14:42.  Only the settling (the quick part toward the slow part, tooth by tooth), not the turning up.  **This is the form in `gear/ring.h`.**
+
+No part was added on the way.  What changed is what the catch asks, which conditions stand before learning, and when the teeth learn.  Also tried and left out: a whisper line of .05 (hears half-loud voices, but takes a hiss of .1 for somebody).
+
+### 14:42 to 14:55 The sixth form on practice births
+
+- 48 births: the four cuts 0.000 in all 48, also with the hand held in a hiss (at most .006).  Place after an hour .996 (.985).  One bell lost: goes on in all 48 (first form: stood still in some).  Rests of 1, 3, 5 looks in a known song bridged.  Answers 1, 2, 3 looks later than learnt: 1/2, 1/3, 1/4 of the speed, tune still known (.98).  New bells 274 s (177 to 444).
+- A hundred days, 12 births, familiar tunes in fancy, evening of day 99.6: old loop .62, old loop that must first notice somebody else at the seam .71, ring .78 (by hand .71), **the same ring with a tape inside .57 (by hand .49)**.  Morning of day 100: .84, .86, .89 (.87), .75 (.69).  New tunes the same everywhere.  About half of the gain over the old loop is "first notice, then learn" (the first look of a new song is otherwise learnt with a state that still belongs to the last one).  The rest is not explained.
+- Alone after two days of life: the newest tune .97 to .29 within an hour, the familiar ones .84 to .88, as in the old loop's quiet.
+- Month-long lives in a hiss of .03 and with voices of half loudness: nothing falls apart.  By hand it plays worse in the hiss (.63 against .83 in fancy).
+- **The room of musical boxes** (`room.c`: nobody ever sings, a hard swing sets a 20 s tune going; two hours, 24 births, threshold .6): hand held or teeth out: no box ever, wires 0.  Free: 325 boxes in the median, and it knows the tunes of the boxes it has set going at .60.  Here what is learnt does hang on its hand.  The other way round it does not: with learning cut it still sets 318 going.  A tape recorder: 326 and .70.
+- Known limits, measured on this form: half-loud voices, 63 songs of 192 lost; a third as loud, 191; a steady hum of a third of a voice silences the hand as long as it lasts; answers late by the toss of a coin, .12; bells suddenly 5 times louder take 25 min to learn, 10 times more than an hour; 4 of 10 births cannot go on with a known tune right after a whole day without quiet.
+
+### 14:54 to 15:06 Two watchers and two judges read the ring
+
+- Sheet `CORE-RING.md` (stamp 29c48fec74d9).  Watcher A (the forbidden list): PASS for one reading on the bench, "this PASS does not open the child's door".  Watcher B (the doubter): **STOP**, on the words.
+- What the doubter found: **the ring still idles.**  The catch asks whose stroke it was and never how hard it was struck.  Left alone in a quiet room, the median stroke sinks from 1.01 to .16 within an hour, weaker than the hand's own fidget in 14 of 48 births after ten minutes and in 23 of 48 after an hour, while the inside runs at its full pace.  Also: random strokes pass R1 and R3 to R7; a tape passes R1 to R7.
+- Judge 1: "an interlock, not meshing": like a washing machine that stops when the lid is opened.  No more hand-written when-then lines; a mend takes one out or changes the world.  Judge 2: yes in a narrow sense; choosing is absent.
+- Tied hand (every quiet minute of a hundred days, 12 births): the ring keeps familiar tunes at .759 with the hand tied against .780 free (evening), .879 against .889 (morning).  Its own playing adds .006 to .017.  **Playing hardly matters for keeping.**
+- Months in other worlds (30 days, 12 births each: hiss .03, half-loud voices, answers a look late, heavy arm, long quiets): none fell apart.
+
+Decision: the ring is closed as an answer.  It is a stop, not a drive.
+
+### 15:09 to 15:55 The howl: the inside has no power of its own
+
+A microphone and a loudspeaker howl only through the room, because the power is in the loudspeaker alone.  The same is written into the loop: what no sound renews may only fade.
+
+    x' = c (p - G C'f) + G C's ,   |c (p - G C'f)| <= .98 |x|     so, whatever the wires,   |x'|2 <= .96 |x|2 + 3.32 |s|2
+
+Hence the inside can never be larger than 9.2 times the loudest it goes on hearing, and in a quiet room that is the sound of its own hand.  **What keeps it from blowing up and what ties it to its hand are now the same line.**
+
+Every drawing on the way (practice births 2001 to 2048; the clock labels of some old files are wrong, these are the true times):
+
+1. 15:09.  The whole inside fades a little every look.  Costs memory: familiar tunes .48 to .68 on day 3.
+2. 15:15 to 15:21.  Only what no sound renews fades.  Memory back.
+3. 15:22 to 15:25.  Over days the hand's table learnt other people's songs as its own and playing by hand went to nothing.  Four tries: teeth from the fidget only, blame by loudness, sureness wearing with use, hand held back by the loudness of others.
+4. 15:28 to 15:30.  Striking its own tremble out of what enters: worse, removed.
+5. 15:37 to 15:41.  **One number instead of four lines:** u = how much of what is heard is not explained by its own strokes.  The hand plays by (1-u)2, its table learns by 1-u, the inside learns by u.
+6. 15:44 clean file; 15:45 whisper .1 to .2.  A hundred days with each: none broke.
+7. 15:52.  After a minute's hold the loop stayed dead (own sound .027).  The measure of "is there anything to hear" became relative to what was foretold (KAPPA .04): now it rises again from the tremble in all 48 (.92 or louder within a minute).  The line that took off the tail of older strokes went out: it was a small loop of its own (with the toy taken away the hand went on moving in 19 of 48 births, the inside did not).
+8. 15:54.  The inside learns by u2.  Frozen 15:55 (`core/howl/howl.h`).  Nothing in the law or its numbers was changed after that.
+
+When-then lines: seven in the ring, one here (which lag counts as the first answer), and three ceilings.
+
+### 15:55 to 16:05 The howl on practice births (48; tape and long lives fewer)
+
+- The bound was never exceeded in 72,202 looks of each birth, a rough hour included.
+- Thirty seconds after a cut in a quiet room the inside is at .014 of its size (hand, toy, ear; largest .017), .028 with the strike taken out.  Also with wires made ten times stronger or thrown about at random.
+- Left alone: own sound 1.00 after 10 s, .89 after ten minutes, .81 after an hour.  The inside is always 2.3 to 5.7 times as large as its own sound.  **Hand still while the inside runs: 0 of 48** (ring 23 of 48).  Two births of 48 are nearly silent after an hour, and there the inside is nearly silent too.
+- Others sing: own sound .026 (largest .090); takes over at the next look.  New bells 169 s (longest 521 s).  Hand turned round: likeness -.03.
+- By hand after a new song: .976 for 10 s, .931 for the next 20 s, .763 for the next 30 s.  Tape .953, .716, .425.
+- A hundred days, 12 births, none broke.  Familiar tunes in fancy / by hand, evening of day 99.6: **.716 / .702**, tape with the same hand .551 / .522, old loop that notices others first .712.  Morning of day 100: .881 / .839, .667 / .617, .860.  So the wires keep better than a tape (.17 and .21, 12 of 12), and **no better than the old loop**: the keeping comes from the old law, not from the howl.
+- Room of musical boxes, threshold .6 as for the ring: hand held 0 boxes in all 24, free 336 (ring 325), tape 336, learning off 345.  (I first compared runs with different thresholds, 1 against .6, and corrected it before the watchers had answered.)
+- **Worse than the ring:** hiss (with the hand held in a hiss of .06 the inside runs at half its pace, at .10 at full pace: the hiss feeds it), uneven answers (.29 against .95), sudden lateness (.19 against .94), and it does not go back to its place after a hold.
+- **Everything about being tied together a tape does the same.**  The tie is my wiring.
+
+### 16:08 The old regulator taken out altogether (24 practice births, first hours)
+
+The founder asked how it could be steady when nothing was meshed.  Until today the answer was: because of a regulator I had written (T, which turns the inside down when it is large).  In the howl the regulator is still there.  To see what it does now, a copy of the drawing without it (T = 1) was run through the same exam: 24 births, 72,202 looks each, a rough hour, wires ten times too strong.  **It never went beyond the bound and none blew up**; cuts, rising again and the first minute of playing by hand are the same (.970, .939, .810).  What is lost: left alone it grows quiet (own sound .27 after ten minutes, .09 after an hour, against .89 and .81), and strange bells take longer (275 s against 169 s).  So the regulator now keeps the loudness, and the tie to the hand keeps it safe.
+
+### 16:13 and 16:17 The watchers read the howl (sheet 9d2100025ac7)
+
+- Watcher A (the forbidden list): PASS for one reading on the bench, with two mends to the programs (the exam held the hand for 34 s where the sheet said a minute, and read again after 18 to 26 s where it said a minute later; the tape was to live its hundred days in 24 births where the sheet said 12).  And one false picture: **"the inside has no power of its own" is not true.**  With the hand held and the line that trims the inside left out, the inside is at 1.01 of its size after 30 s.  The inside has its own power; a line I wrote cuts it at every look (in 82 % of the looks when alone).  Asleep there is no such line and it runs by itself.
+- Watcher B (the doubter): **STOP**, on the words; the formula and the code are right.  (1) "Let go and it rises again, by the formula" is false: with the wires at .8 of their strength 48 of 48 stay silent; newborn wires, 3 of 48.  With the ear stopped for ten minutes the hand's table is wiped out, and after a minute the song just learnt is blurred (.98 to .72).  (2) Same as A.  (3) **Only the size was tied, not the pace:** with the hand held the inside goes on at the same pace (.637 against .623) through the same tune while it shrinks.  (4) A hand that strikes at random passes H1 to H4, H7, H8.
+- My own error in the same text: I had told the founder "no power inside" at about 14:00.  Put right in the page at 16:16 and to them at 16:15.
+
+### 16:17 to 16:33 "Time goes on only as far as something is heard"
+
+Not the words alone were mended; the law was changed, because the doubter's third point is what the founder asked about.  All on practice births 2001 to 2024, then 2048.
+
+1. 16:18 to 16:21.  G, how loud what is heard is against what was foretold, multiplies the whole step: x' = (1-G) .98 x + G walk.  With the hand held the walk stops (.114 to .007 of free).  By hand it seemed to lose the tune (.98 to .77); seven softnesses of G did not help.  Reason: at the first look after somebody stops there is no sound yet, the inside stands for one look, and the exam counted by the wall clock.  By its own steps (the measure the ring had) .98.  Fourth power with .04 chosen (answers one in twenty late: .70 to .96).
+2. 16:24.  It also learns by G.  Ear stopped for an hour: the hand's table 1.000 (was 0), the song .93.  Cost: one in twenty late .96 to .92, one in five .71 to .48.
+3. 16:26.  Frozen, a hundred days started: "where nothing is heard it stands and fades".
+4. **16:30.  The fading taken out too: where nothing is heard, x' = x.**  A shorter law.  After an hour's hold it goes on from the very place (.998; with the fading .83 after 10 s and nothing after a minute).  The lives of the fading form were stopped at 16:31 (19 runs, mine).  Frozen 16:31, `core/howl/howl.h` 1279e096ef4f.
+5. 16:40.  Is the trimming line still needed?  Taken out: after an hour the hand has all but stopped in 18 of 48 births and in 11 of them the inside runs on.  With it: 0 of 48.  So each of the two lines closes one of the two holes the doubter found: the ring lacked the second, the first howl lacked the first.
+
+    G = |s|4 / (|s|4 + (.04 |f|2)2) ,   walk = c (p - C'f) + C's  with  |c (p - C'f)| <= .98 |x| ,   x' = x + G (walk - x)
+    whatever the wires:   |x'|2 <= (1-G) |x|2 + G (.96 |x|2 + |s|2)   ;   nothing heard: x' = x
+
+Family: gates read as lived time (Tallec & Ollivier 2018); there the gate is learnt, here I wrote it.  When-then lines: still one; ceilings three.
+
+### 16:33 to 16:47 Practice (48 births; tape 24)
+
+- Cuts in a quiet room (hand, toy, ear): the inside goes .000 of its way, largest .000.  Strike left out: .001 (largest .073).  Bound: 0 breaches in 4.1 million looks.
+- Goes on from the very place: .998 after a minute (lowest .974), .998 after an hour (.965), .980 after ten minutes with the ear stopped (.819).  Own sound a minute after giving back, lowest .69.  Wires at .9: .65 (.26); **at .8 all 48 stay silent.**
+- Alone: 1.01, .91 (.67), .82 (.10), after eight hours .83 (.09).
+- Others sing: .026 (.09).  New bells 194 s (841 s).  By hand .98, .92, .76 ; by the wall clock .80.  Uneven answers .92, .63, .45 ; suddenly late .17.  Hiss from birth .92, .63, .17.  After ten minutes in a room where one answer in twenty is late the tune it knew is at .34 (15:55 form: better).
+- **A hundred days, 12 births, none broke:** familiar in fancy / by hand, evening of day 99.6 .735 / .734, morning of day 100 .879 / .847 ; new by hand .954, .927.  Tape .552 / .549, .685 / .667.  Old loop .712, .860.  Tied hand: +.016 (error .009), +.003 (.002).  Seven of twelve pass all four numbers alone.  **The very beings that had lived a hundred days, cut on the spot: 0 of their way in all twelve.**
+- Room of musical boxes: 331 (held 0, learning off 342, tape 337).
+- **A new weakness, found by myself (`rest.c`):** songs with silences in them (1.3 s on, .7 s off).  It strikes into the silences (.93 as loud as the song) and then plays such a song at .20 ; the ring .77.  It cannot tell a rest from its own turn, and while nothing is heard no time goes by for it.
+- The tape twin passes H1 to H11.  A hand striking at random passes seven of the thirteen lines.
+- Rehearsal of the strict run on three practice births: one file name was wrong, mended.
+
+New sheet `CORE-HOWL.md`, stamp 12a83bd69e59, given to both watchers at 16:48.  Page "울림 고리" changed to the new law at 16:48 (engine checked against C: bound 0 breaches, same place .998).
+
+### 16:50 to 16:55 While the watchers read: does what it has learnt decide what its hand does?  (practice, `core/habit/`)
+
+The howl alone in the room of musical boxes, not changed by one letter.  Nobody sings.  Whatever bell it strikes hard first sets that bell's box going for 20 s ; after a pause of 2 s the next hard stroke sets the next one going.  No box is forced to rest (in the earlier room each box had to, which hid the question).  At half time all boxes get new tunes.  For every box the tune itself says which bell would come next if the hand simply went on with it: `follow` = part of the turns that go that way ; `luck` = the same against another birth's tunes.  45 of 48 births play.
+
+| two hours, second half | follow | luck | boxes the inside knows, of 4 | after eight hours |
+|---|---|---|---|---|
+| the howl | **.64** | .32 | 1.7 | 2.0 |
+| its learning off | .28 | .40 | .0 | .0 |
+| a tape with the same hand | .68 | .32 | 1.9 | 2.0 |
+| the same inside, a hand that strikes at random | .33 | .35 | 1.9 | **2.6** |
+
+(pause of 5 s: .64 / .31, 1.6 and 1.8 ; random hand 2.0 and 2.4.)
+
+- **The circle closes with no new line:** what its hand does decides what it hears and so what it learns, and what it has learnt decides which box its hand sets going next.  With learning off the hand comes to do something else (the cut the judge asked for).  Again a tape does the same: the circle is my wiring and the world, not something the wires found.
+- **And it closes on itself.**  It goes back to the same few boxes (the same box again in 43 % of the turns).  The same inside with a hand that strikes at random learns more of the room.  By the measure of hill 1 ("it learns more in a life it chose") this is a MISS: a habit, not a choice.
+- Family: habits as patterns that keep themselves going through body and world, Egbert & Barandiaran 2014 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4126554) and 2022.
+
+So the next gear has a clear measure: with nothing paid and no liking written in, does its own hand teach it more than a random hand in the same time?
+
+### 16:57 to 17:02 The first watcher lets the reading start, and asks for a list that was not complete.  Written before any unseen birth is run
+
+`verdicts/12a83bd69e59_ga.md`: PASS, for one reading on 5001 to 5024 and nothing else.  The sheet stays as it is (another letter would be another stamp).  What the sheet did not say, or said by half, is said here, and goes to the head of the result.
+
+**1. The ruler was changed, and the thresholds were not.**  The howl of 15:55 was counted by the wall clock.  The present form is counted by its own steps (looks in which it went on by a half or more), as the ring was.  When a singer stops, there is one look (.13 s) in which nobody sounds: the howl stands still for that look and from then on is one look late, always.  By the wall clock, practice births:
+
+| | its own steps | wall clock | line |
+|---|---|---|---|
+| H8, first 10 s by hand | .98 | **.79** (lowest .21) | .90 |
+| H11, one answer in twenty comes late, first 10 s | .92 | **.02** | .75 |
+| H12, ten practice births, ten days (the watcher's own run): familiar evening, morning, new | .78, .85, .95 | **.55, .61, .76** | .60, .72, .85 |
+
+So by the wall clock H8, H11 and all numbers of H12 are under their lines.  The tune is not lost, it runs late ; in the room with late answers every late answer costs one more look, so against a clock it drifts away from the song altogether.
+
+**2. Lines that were loosened or left out, all of them** (the sheet named only four):
+- H4 is a loosened R2, not a new line.  R2: the lowest birth .95 or more after an hour held and after ten minutes deaf.  H4: median .95 and lowest .80 ; deaf, median .90 only.  Practice, lowest after ten minutes deaf: .82.  The old line would be missed.
+- R1, second half (hand held in a hiss of .1, .02 or less): left out.  The ring stood there (.006 at most).  The howl goes on at .98.
+- The strike cut out (first howl H2): left out.  Practice, largest .073, so it would miss .001.
+- The wires tenfold or thrown about, then the hand held (first howl H2, size .05 or less half a minute later): left out.  The present form stands still, so its size stays what it was.
+- R3 (one bell lost): left out.  Practice .99, would pass.
+- R5 rests at .05 or less, now .15.  Practice, largest .092.
+- R8, the end ("not more than .05 under the old loop"): left out, and the morning line went from .75 to .72.
+All of them will be read on the same unseen births and printed under the counted lines (`read_howl.py`, added before the run ; also a hundred days of the old loop as it is, and the wall clock for every life ; the counted lines and the law are not touched ; that the wall-clock reading changes nothing else was checked on eight practice lives, equal to the last digit).
+
+**3. Said by half.**  "No more when-then lines than before" is right as a count, but G does more than it did: in the first howl it was the share in which the heard replaces the foretold (squared) ; now, sharpened to the fourth power, it decides whether the inside goes on, whether it learns, whether the table changes and whether anything sinks.  c is called a ceiling but works in two looks of three: it is a hand that always holds.  Every 64 looks of lived time are kept in one number until the sinking is done.  Of sixteen waking hours about three and a half are spent going by its own hand ; the rest is somebody singing.
+
+**4. It is close to an old idea with a new name.**  G asks only how loud it was, as the ring's FIRST catch did ("was anything heard at all?"), which was thrown away because it idled in a hiss with the hand held.  The same trouble is back (.98).  The sheet's sentence "no turns, no catch, no waiting" must not be said to the founder: the catch has been made smooth, and with nothing to be heard it stands and waits.
+
+**5. Told to the founder at 16:58:** the answer will come by 04:30 New York (18:30 Korea), or that it could not be read ; and that awake, with nothing to be heard, this loop stands still.
+
+### 16:56 to 17:01 What choosing is worth in the room of musical boxes, and a habit that needs no learning (practice, `core/habit/`)
+
+- **Price of a perfect chooser** (`price.c`, hand held, the experimenter sets the boxes going, 24 births).  Four boxes, 2 h: by lot 3.96 of 4 known, in turn 3.83, always the least known 3.71.  Twelve boxes, 8 h: by lot 6.5, in turn 6.3, always the least known 5.4, always the best known not yet known 4.5.  **In this room no way of choosing is worth more than choosing by lot.**  So the choosing gear cannot be measured here ; the next room has to come first, one in which what is done now decides what can be heard later.
+- **Two boxes that can be known, two that play something new every time** (`knowable.c`, 45 births, 8 h).  Its own hand ends up at the knowable ones in .72 of the turns, by lot .50.  That looks like a liking.  It is not: **with learning off it is .66**, and a tape .73.  Whatever answers the same way to the same sound is caught by what repeats ; what never repeats cannot hold it.  Without the control this would have been told as "it prefers what it can know".
+
+### 17:01 to 17:15 The second watcher: the ring needed one line, not a new drawing
+
+`verdicts/12a83bd69e59_na.md`: STOP.  The law and the formulas are right, both holes of the first howl are closed, but the sheet leaves out one comparison, one weakness and one clock.
+
+1. **The closed ring plus the howl's one cutting line** (`core/doubt/howl/new/rc_ring.h`): idle births after an hour 0 of 48 (the ring alone 18), and none of the howl's troubles: hand held in a hiss of .10 the inside goes at 0 (howl .98) ; songs with rests .78 (.20) ; one answer suddenly late .93 (.17).
+2. **One look of a loud noise wipes the song just learnt out of the howl**: .98 before, .54 after three times the song's loudness, .03 after ten times (.67 an hour later).  The ring with the cut: .99.
+3. H8 and H11 were counted by a clock that stops when the loop stops ; by the wall clock H11 is .02.
+
+**So the howl is closed without having been read, and 5001 to 5024 are still untouched.**  The afternoon from 15:06 to 17:01 was a detour: one line of it was needed.
+
+What was done with it (practice births, all of it seen while choosing): the line was put in three places (at every step ; only when a sound came ; only in its own turn), 24 births each.  They differ in one thing only: a new song sung at half the usual loudness is known .82, .82, **.98**.  The third was taken, because then the old law is untouched while it listens.  Frozen as `core/gear/ringc.h` (19ef0e7c2ee2) at 17:10.  First hours, 48 births: all twelve lines, each the stricter of the two closed sheets (`core/latch/read_ringc.py`).  A hundred days, 12 births: none broke, level .05 to .46 ; the familiar by hand .69 evening, .85 morning, new .94, .90 ; in fancy evening .757 against .619 for the old loop as it is, .712 for the old loop that notices others first, .735 for the howl.
+
+What it costs, told in the sheet: seven when-then lines (the howl had one) ; in a room whose answers are always one, two, three looks late it slows to a half, a third, a quarter ; a second of silence before its hand takes over ; a noise of half a song's loudness undoes the meshing (it takes it for a singer) ; a voice of .3 of the usual loudness is drowned by its own sound ; weak bells (.5, .3) and it cannot go on by hand (.48, .09).
+
+### 17:18 to 17:26 The first watcher's PASS on `CORE-RINGC.md` (8242140f7d59), and what the sheet left out.  Before anything is read
+
+`verdicts/8242140f7d59_ga.md`: PASS for one reading of 5001 to 5024, not for the child, and no word on whether it will hold.  The sheet is not edited (its stamp would change).  Written here at 17:26, before the reading, to be repeated at the head of the result:
+
+1. **"So by the formula" reaches too far in section 10.**  The formula holds *while it is its own turn*.  Whether it stays its own turn in a hiss is chance, and measured.  Hand held for an hour (the watcher's own copy, 24 practice births): hiss .06 no step ; **.10: 20 of 24 take one to five steps ; a third of a song by the sheet's own count (.117): all 24, median 298 steps (1 %)** ; .13: 7 %.  The sheet's "0" is for one minute.
+2. "None of the howl's new holes" (section 0) is too strong: the hiss hole is not closed, it is pushed out to louder rooms (.15: .32, .20: .92).
+3. **The judge's rule was broken** ("a mend takes a hand-written line out, or changes the world"): this mend adds one.  And the same judge called the ring "not meshing but a lock, like a washing machine that stops when the lid is opened".  The founder's word is meshing, so both have to be told together.
+4. **The when-then lines are eight, not seven**: the cut works only in its own turn (`mine&&`), and that fork is mine, not the howl's.
+5. One line of the closed ring sheet has left the pass lines and is only shown beside: R4, the pace with answers always one, two, three looks late (1/2, 1/3, 1/4 within .02).  In practice it is met exactly.
+
+Also from the watcher: **this was the last line that may be added** ; another one after a miss or a new hole gets a STOP under rule 9.  In L6 "all but stopped" means under .1 and "goes on" over .5.  In L13 "the old loop" is the weaker of the two (.62) ; the one that notices others first (.71) is to be told with it.  Alone for an hour the cut works in 94 % of the steps by its count, 73 % by mine (medians, 24 and 48 births).
+
+### 17:18 to 17:37 The second watcher: STOP, for the words of the sheet, not for the law.  Written before anything is read
+
+`verdicts/8242140f7d59_na.md`.  "The cutting line does its work in its own turn, and the practice numbers came out again to the letter."  But four sentences of the sheet are untrue as they stand, and the largest weakness is missing.  "With the list of corrected words I would read it as a pass ; no law and no line has to change."  The law is not changed.  These corrections go to the head of the result:
+
+1. **The largest weakness: something that ticks.**  Three days old, eight births, a room in which nobody sings, one minute of a tick as loud as a song every half second: the five familiar tunes fall from .89 to **.32** (hand free), **.12** (hand held), and with the hand held the inside goes on in .998 of the looks, in **.75 of them with no sound at all**.  Why: the unexplained sound lifts the running mean above a whisper, so it is somebody else's turn ; in somebody else's turn the inside goes on through silence, and it learns the ticks as a song.  Three times as loud, once in 1.2 s: .28 / .24 ; ten times as loud, once in 2.1 s: .01 / .02.  The first ring does the same (.90 to .21 / .14).  The howl goes only when there is a sound (young births ; not tried at three days).  Kinder: it differs from birth to birth (−.01 to .81), it comes back when songs go on, and a minute of ticks once or sixteen times a day leaves the evening and the morning of the tenth day as they are (.83 / .82 against .83 ; .91 / .90 against .89).
+2. **One look of a noise ten times as loud in the middle of somebody's song** wipes out a being a few minutes old: that song .98 to .19, the one before .95 to .22, by hand .97 to .12 (howl .26, first ring .18).  The sheet's ".99 / .03 / .99" is only for a noise in its own turn.  Beings three days old or older bear it (.87 to .87 ; the new song .97 to .92 ; thirty times as loud .82, .54).
+3. I4 and L2: the end holds up to the spark (.001 on every cell at every step).  Counted without that allowance the end is passed in 21 % of the steps of its own turn, by .04 at most where |x|² is about 20.  `prove.c` takes the allowance off before it reads ; the sheet did not say so.
+4. **"Below about a third of a song it stands in a hiss, and that is by the formula" is wrong twice.**  By the formula is only "while it is its own turn" ; the rest is measured.  And a song is .5 at each ear by the ruler the hiss is measured with, not .35: what was measured to stand is .10, **a fifth of a song** (at .12, 1.7 % of the steps ; at .15, 32 %).
+5. I2: after a song stops the inside goes on alone for 4 to 9 looks at the usual loudness ; after a voice five times as loud 13 to 18 (2.4 s).
+6. **It comes in on the beat because of those silent steps, not because of its hand.**  Take them out and by the wall clock the first ten seconds fall from .94 to −.33, and a song with rests from .77 to .00.  The wall-clock half of L8 is owed to an exception to "only when its own sound comes back".
+7. The sheet promised every weakness beside the howl on the same births ; the reader does not print it.  Done now by a second small program (`latch/beside_howl.py`), the checked reader left as it is.
+8. Answers later than the table reaches (8 looks): it takes its own sound for somebody's song in 36 % of the looks and unlearns (.99 to .64 in ten minutes).
+
+**None of the fourteen lines sees 1 or 2.**  If all fourteen are met, one ticking thing in the room still makes it lose its songs for a while.
+
+Beside numbers added before the reading, no pass line: 1 and 2 on the same unseen births, and how long it takes until the familiar tunes are back (`latch/ticks.c`).
+
+Tried by the watcher and not simpler: leaving out the silent steps (price: point 6) ; an end for what is heard (3), which closes 2 and changes almost nothing else in the first hours, but is one more line, not lived through a hundred days, and no help against 1.  Not taken.
+
+### 17:37 to 17:41 The one reading started (17:37:13).  Beside it, practice births: is what a ticking room takes away gone, or covered over?
+
+`latch/ticks.c`: eight beings three days old, one minute in a room in which something ticks, then nothing but quiet (hand free), or an hour of the usual life.  What it knows of its five familiar tunes, in fancy, median of eight:
+
+| one minute of | right after | 10 min of quiet | 30 min | 60 min | an hour of its usual life |
+|---|---|---|---|---|---|
+| nothing | .90 | .89 | .89 | .88 | .82 |
+| ticks as loud as a song, every half second | **.39** (lowest .04) | .72 | .80 | .86 | .83 |
+| three times as loud, once in 1.2 s | .17 | .44 | .83 | .85 | .83 |
+| ten times as loud, once in 2.1 s | .01 | .02 | .11 | .59 | .83 |
+
+**Ticks: covered over, not gone.**  The quick part takes the ticks for a song and writes over the tunes ; the slow part has kept them, and in the quiet the quick part settles back onto it (half of the way in 22 minutes, by the old law).  An hour later nothing is left of the minute.  With the hand held in that minute it is the same (.45, .73, .77, .84).  This is the old two-speed law at work, not the meshing.  What stays true of the watcher's point: for that hour it does not know its tunes, and with the hand held it goes on through silence.
+
+The side by side with the howl that the sheet promised (`latch/beside_howl.py`, 24 practice births): the ring with the cut is better in a hiss with the hand held (0 against .98 at .10), with one answer suddenly late (.92, .17), in songs with silences (.77, .20), after a noise in its own turn (.99, .05) ; the howl is better where answers are always late (pace 1.00 against .50, .33, .25) and in going only when something is heard (ticks, hand held: moves in .25 of the looks, never in silence, against .98 and .74).  Both lose a new song when a noise ten times as loud falls into the middle of it (.15, .23).
+
+### 17:37 to 17:56 The one reading of `CORE-RINGC.md` on births 5001 to 5024: all fourteen lines met
+
+`core/latch/strict_reading.txt` ; nothing was changed after the start.  Cut in a quiet room 0 in all 24, hand held in a hiss up to .10: 0 in a minute ; the end never passed in 2,055,864 looks (after the spark's allowance) ; inside emptied .067 of the hand left (largest .109) ; place kept .994 after a minute, an hour, ten minutes deaf ; alone for an hour 23 of 24 still sound, **no birth idles** ; plays 7 looks after others stop (longest 9), never while they sing ; goes on by hand .984 by its own steps, .994 by the wall clock from the third second ; strange bells 295 s (longest 660) ; one answer in twenty late .990 by its own steps, .17 by the wall clock.  A hundred days, 24 births: none broke, level .04 to .49 ; by hand the familiar .778 in the evening, .809 in the morning, new .948 and .931.  Against a tape with the same hand and catch +.227 (.025) and +.182 (.027), 12 of 12.  A tape meets L1 to L12.  **All four tune numbers alone: 15 of 24 births.**
+
+Ticks on the same births, three days old: .86 to **.12** after one minute of ticks as loud as a song ; .36 after ten minutes of quiet, .76 after thirty, .84 after an hour ; .81 after an hour of the usual life (.83 without ticks).
+
+### 17:56 to 18:04 Found while reading: the rival had been measured too weak
+
+On the unseen births the old loop kept its familiar tunes as well as the ring (.82 and .83 in the evening of day 99.6).  In practice I had written .62 against .76 to .78.  Not the births: **the .62 (`gear/ry100.txt`, 13:54) was the old loop hearing its songs through the FIRST form of the ring's `look()`**, and I went on putting it beside every later form without running it again.  The old loop by itself, no hand, no turn, no catch (`core/latch/year_bare.c`, mode 5: every look of a song goes straight into `loop5.h`), a hundred days:
+
+| familiar tunes in fancy, median of 12 | evening, practice births | morning | evening, unseen births | morning |
+|---|---|---|---|---|
+| what I had written for the old loop | .619 | .839 | | |
+| the old loop by itself | **.752** | .893 | **.814** | .857 |
+| the ring with the cut | .757 | .897 | .829 | .874 |
+| pairwise, ring minus old loop | +.014 (.010) | −.000 (.004) | +.014 (.008) | +.007 (.005) |
+| pairwise, howl minus old loop | | | **−.045 (.010), 0 of 12** | −.023 (.012) |
+
+**Taken back, wherever it stands above and in the three sheets:** "the ring forgets the familiar less than the old loop", "half of that comes from noticing first that somebody else sings", "the rest from having no level keeper in the quiet".  There was no gain to explain.  What is true: tying it to its hand cost it none of its keeping ; the howl's way of tying cost some.  The founder was told the wrong comparison twice in the night (.77 against .62 ; "forgets less") and has to be told so.
+
+How it slipped through: the baseline came from a file, not from the program under test.  From now on every rival is run again with the same build as the thing it stands beside, on the same births, in the same hour.
+
+### 18:05 to 18:14 Both watchers read the result
+
+- **Watcher A: PASS** ("the result passes ; the words for the founder pass only with six places changed").  Thirty-five files have the same fingerprints as at the start, the reader run again gives the same letters.  It let the old loop live again by itself with the frozen program: .81 on the evening of day 30, my practice file said .68.
+- **Watcher B: STOP**, for five sentences written for the founder ; "with my replacements it reads as a pass, no second round".  The numbers agree with the files, the "can it fail" column is right, taking back "forgets less" is right.
+- **Both found the same wrong number of mine:** births that meet all fourteen lines by themselves are **13 of 24**, not 15 (15 is L13 alone ; 5006 falls at its own sound after an hour, 5024 at going on by hand).  Counted again: 13.
+- "It waits in the quiet" was the wrong way round: in the quiet it plays ; it stands when its own sound does not come back.
+- Ticks: covered, not erased.  Practice births 2001 to 2032 (watcher B): more than .1 behind right after one minute of ticks 26 of 32, after an hour of quiet 6, two hours 1, four hours 0 ; also after a full hour of ticks 32, 3, 1, 0.  Unseen births: 8 of 24 still behind after an hour of quiet, none after an hour of the usual life with songs.
+- `year_bare.c` is the loop of the year sheet (`loop3.h`, how 7), and the year sheet had already said .77 / .85 for day 100: **my .62 contradicted my own sheet the whole day.**  Watcher B withdraws the matching point of its first verdict too: with the level keeper switched off in the quiet the old loop is not better (−.010, error .005, day 30).
+- 5001 to 5024 are used up as unseen births.

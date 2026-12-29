@@ -1,0 +1,41 @@
+"""The page of the first ring (gear/web) -> the page of the ring with the cut (gear/ringc.h).   python port.py   then   python build.py"""
+s=open('../../gear/web/ring_engine.js',encoding='utf-8').read()
+def r(a,b,n=1):
+    global s
+    assert s.count(a)==n,(s.count(a),a[:110]); s=s.replace(a,b)
+r("/* The ring, for a browser.  The same law as loop5.h and ring.h: 64 cells, 4 voices, 6 limbs, teeth that know the last 8 looks. */","/* The ring with the cut, for a browser.  The same law as loop5.h and ringc.h (12-29 17:07): 64 cells, 4 voices, 6 limbs, teeth that know the last 8 looks. */")
+r("STRONG=2,TAU=2*Math.PI;","STRONG=2,RHO=.98,TAU=2*Math.PI;")
+r("passed=false,looks=0,teeth=0;","passed=false,looks=0,teeth=0,size=0;")
+r("s[m]=cut.ear?0:t+(others?others[m]:0);","s[m]=cut.ear?0:t+(others?others[m]:0)+(cut.hiss?cut.hiss*nor():0);")
+r("if(back&&world)take(g,h,true); else { take(g,back?h:null,false);","/* the cut: in its own turn, what no sound has renewed may be at most .98 as large as the inside was */\n    let y0=0,z0=0;const walk=F(N);for(let j=0;j<N;j++){y0+=x[j]*x[j];let t=p[j];if(back)for(let m=0;m<M;m++)t-=C[m*N+j]*f[m];walk[j]=t;z0+=t*t}const cc=me&&z0>RHO*RHO*y0?RHO*Math.sqrt(y0/z0):1;\n    if(back&&world)take(g,h,true); else { take(g,back?h:null,false);")
+r("if(back)wait=-1; teeth++; return passed=true }","if(cc<1)for(let j=0;j<N;j++)x[j]+=(cc-1)*walk[j]; size=0;for(let j=0;j<N;j++)size+=x[j]*x[j];size=Math.sqrt(size);\n    if(back)wait=-1; teeth++; return passed=true }")
+r("get looks(){return looks},","get looks(){return looks},get size(){return size},")
+open('ringc_engine.js','w',encoding='utf-8',newline='\n').write(s)
+c=open('../../gear/web/check.js',encoding='utf-8').read()
+def t(a,b,n=1):
+    global c
+    assert c.count(a)==n,(c.count(a),a[:110]); c=c.replace(a,b)
+t("./ring_engine.js","./ringc_engine.js"); t("for(const c of['hand','teeth','toy','ear','old']){b.load(T);put('cut '+c,travel({[c]:1},455)/run)}","for(const c of['hand','teeth','toy','ear','old']){b.load(T);put('cut '+c,travel({[c]:1},455)/run)}for(const z of[.06,.08,.1]){b.load(T);travel({hiss:z},300);put('hand held in a hiss of '+z,travel({hand:1,hiss:z},455)/run);b.load(T);travel({hiss:z},300);const n=b.teeth;travel({hiss:z},455);put('steps in a hiss of '+z,(b.teeth-n)/455)}\n  { b.load(S);let e=0,d=0;for(let i=0;i<27273;i++){const y=Float64Array.from(b.x);b.look(null);looks++;if(i>=27273-455){for(let m=0;m<4;m++)e+=b.own[m]**2;let u=0;for(let j=0;j<64;j++)u+=(b.x[j]-y[j])**2;d+=Math.sqrt(u)}}put('own sound after an hour',Math.sqrt(e/455));put('travel after an hour',d/run) }")
+open('check.js','w',encoding='utf-8',newline='\n').write(c)
+h=open('../../gear/web/ring.html',encoding='utf-8').read()
+def u(a,b,n=1):
+    global h
+    assert h.count(a)==n,(h.count(a),a[:110]); h=h.replace(a,b)
+u('<title>맞물린 고리</title>','<title>제 소리로 가는 고리</title>'); u('<h1>맞물린 고리</h1>','<h1>제 소리로 가는 고리</h1>'); u('<br>맞물린 고리</p>','<br>이 고리</p>')
+u('content="작은 고리 하나가 제 손으로 방울을 치고, 제 귀로 들은 만큼만 속이 넘어가는 모습을 직접 만져 보는 실험 화면. 손을 붙들거나 귀를 막거나 장난감을 떼면 그 자리에서 서고, 놓으면 이어 간다. 새 가락을 들려주면 이어 친다. 흰 바탕에 놋쇠 톱니바퀴와 푸른 강철, 붉은 보석 걸쇠가 있는 시계 속 그림."','content="작은 고리 하나가 제 손으로 방울을 치고, 그 소리가 제 귀로 돌아올 때만 속이 한 칸 넘어가는 모습을 직접 만져 보는 실험 화면. 손을 붙들거나 귀를 막거나 방울을 떼면 그 자리에서 서고, 풀면 이어 간다. 쉭쉭 소리를 켜도 손을 붙들면 선다. 놋쇠 톱니바퀴와 붉은 걸쇠가 있는 시계 속 그림."')
+u('<p class="soft">제 손으로 치는 동안에는 어느 것을 막아도 속이 바로 섭니다. 풀면 섰던 자리에서 이어 갑니다.</p>','<p class="soft">제 손으로 치는 동안에는 어느 것을 막아도 속이 바로 섭니다. 풀면 섰던 자리에서 이어 갑니다. 방에 쉭쉭 소리를 켜 두어도 손을 붙들면 섭니다.</p>')
+u('<button data-c="teeth" aria-pressed="false" disabled>배운 손재주 빼기</button>\n    </div>','<button data-c="teeth" aria-pressed="false" disabled>배운 손재주 빼기</button>\n    </div>\n    <div class="keys quiet"><button id="hiss" style="grid-column:1/-1" aria-pressed="false" disabled>방에 쉭쉭 소리 켜기</button></div>')
+u('<p>맞물리게 이은 것은 만든 쪽이고, 고리가 스스로 찾아낸 것이 아닙니다. 걸쇠를 단 녹음기도 이렇게는 맞물립니다. 고리가 스스로 배우는 것은 들은 가락과, 어느 움직임이 어떤 소리를 내는가입니다.</p>','<p>이렇게 이은 것은 만든 쪽이고, 고리가 스스로 찾아낸 것이 아닙니다. 남이 소리를 내면 쉬고 그치면 치는 것도 써 넣은 규칙입니다. 배선 대신 녹음기를 넣어도 똑같이 섭니다. 고리가 스스로 배우는 것은 들은 가락과, 어느 움직임이 어떤 소리를 내는가입니다.</p>')
+u('<p>아직 다 물린 것은 아닙니다. 새로 배우는 것은 남의 노래를 들을 때뿐이고, 제 손으로 칠 때는 갓 들은 것이 조금씩 가라앉기만 합니다. 무엇을 칠지 고르지도 못합니다. 이것은 의식이 아니며, 연습용 기계입니다.</p>','<p>아직 다 물린 것은 아닙니다. 새 가락은 남의 노래를 들을 때만 배우고, 무엇을 칠지 고르지도 못합니다. 방이 노래의 3분의 1보다 시끄러우면 그 소리를 남의 노래로 듣고, 손을 붙들어도 속이 갑니다. 똑딱거리는 소리가 1분쯤 나면 배운 노래를 까먹었다가, 하던 대로 한 시간쯤 지내면 돌아옵니다. 잘 때는 손 없이 속만 도는데, 이 화면에는 잠이 없습니다. 이것은 의식이 아니며, 연습용 기계입니다.</p>')
+u('<p class="soft">무언가를 막거나 푼 뒤로 넘어간 톱니 수입니다.</p>','<p class="soft">무언가를 막거나 푼 뒤로 속이 넘어간 걸음 수입니다.</p>')
+u("R=Ring(seed);O=Ring(seed);","R=Ring(seed);O=Ring(seed);")
+u("went=R.look(sing,cut);","went=R.look(sing,hiss?{...cut,hiss:.08}:cut);")
+u("let R,O,tune=null,","let R,O,hiss=false,tune=null,")
+u("const stop=Object.values(cut).some(Boolean)&&!teach;","const stop=Object.values(cut).some(Boolean)&&!teach;\n    if(hiss){g.fillStyle=color.soft;for(let i=0;i<46;i++){const X=(4+92*((i*.618+ph*.7*(calm?0:1))%1))*u,Y=(63+40*((i*.381+(i%7)*.13)%1))*u;g.globalAlpha=.16+.3*((i*.37)%1);g.beginPath();g.arc(X,Y,.55*u,0,TAU);g.fill()}g.globalAlpha=1}")
+u("$('fast').addEventListener('click',","$('hiss').addEventListener('click',e=>{hiss=!hiss;e.currentTarget.setAttribute('aria-pressed',hiss);e.currentTarget.textContent=hiss?'쉭쉭 소리 끄기':'방에 쉭쉭 소리 켜기';base=[turn,turnOld]});\n$('fast').addEventListener('click',")
+u("hand:'손을 붙들었습니다. 속이 그 자리에 섰습니다.'","hand:hiss?'손을 붙들었습니다. 쉭쉭 소리는 들리지만 제가 낸 소리가 아니라서 속이 섰습니다.':'손을 붙들었습니다. 속이 그 자리에 섰습니다.'")
+u("toy:'방울을 떼었습니다. 대답이 없으니 속이 섰습니다.'","toy:'방울을 떼었습니다. 돌아오는 제 소리가 없어 속이 섰습니다.'")
+u("(fresh=false,'새 방울에 다시 맞물렸습니다.')","(fresh=false,'새 방울을 다 익혔습니다.')")
+u("window.__ring=()=>({R,O,turn,turnOld,ready,teach,cut:{...cut}});","window.__ring=()=>({R,O,turn,turnOld,ready,teach,hiss,cut:{...cut}});")
+u("text(g,'남이 부르는 노래',cx,68*u,color.steel)","text(g,'남이 부르는 노래',cx+7*u,68*u,color.steel)")
+open('ringc.html','w',encoding='utf-8',newline='\n').write(h)

@@ -1,0 +1,480 @@
+mode 1 seed 5001 day 0.6 | familiar fancy 0.772 hand 0.712 | new fancy 0.985 hand 0.977 | never fancy 0.004 hand -0.103 | level 0.23 0.40 | quiet passed 1.000 loud 1.08 | fancysame 0.741 0.984
+wall seed 5001 day 0.6 familiar 0.657 new 0.904
+mode 1 seed 5001 day 1 | familiar fancy 0.917 hand 0.889 | new fancy 0.951 hand 0.939 | never fancy 0.259 hand 0.141 | level 0.21 0.37 | quiet passed 1.000 loud 1.06 | fancysame 0.908 0.949
+wall seed 5001 day 1 familiar 0.834 new 0.877
+mode 1 seed 5001 day 2.6 | familiar fancy 0.802 hand 0.762 | new fancy 0.969 hand 0.950 | never fancy 0.113 hand 0.041 | level 0.14 0.32 | quiet passed 1.000 loud 0.98 | fancysame 0.778 0.964
+wall seed 5001 day 2.6 familiar 0.709 new 0.860
+mode 1 seed 5001 day 3 | familiar fancy 0.843 hand 0.804 | new fancy 0.965 hand 0.945 | never fancy 0.139 hand 0.054 | level 0.16 0.28 | quiet passed 1.000 loud 0.92 | fancysame 0.817 0.960
+wall seed 5001 day 3 familiar 0.729 new 0.875
+mode 1 seed 5001 day 9.6 | familiar fancy 0.886 hand 0.857 | new fancy 0.941 hand 0.931 | never fancy 0.064 hand -0.051 | level 0.10 0.30 | quiet passed 1.000 loud 0.95 | fancysame 0.865 0.935
+wall seed 5001 day 9.6 familiar 0.785 new 0.875
+mode 1 seed 5001 day 10 | familiar fancy 0.896 hand 0.888 | new fancy 0.953 hand 0.945 | never fancy 0.133 hand 0.004 | level 0.13 0.27 | quiet passed 1.000 loud 0.89 | fancysame 0.886 0.948
+wall seed 5001 day 10 familiar 0.838 new 0.876
+mode 1 seed 5001 day 29.6 | familiar fancy 0.889 hand 0.877 | new fancy 0.913 hand 0.902 | never fancy 0.092 hand 0.022 | level 0.09 0.34 | quiet passed 1.000 loud 0.95 | fancysame 0.871 0.904
+wall seed 5001 day 29.6 familiar 0.792 new 0.822
+mode 1 seed 5001 day 30 | familiar fancy 0.925 hand 0.897 | new fancy 0.950 hand 0.936 | never fancy 0.110 hand 0.081 | level 0.15 0.28 | quiet passed 1.000 loud 0.93 | fancysame 0.910 0.944
+wall seed 5001 day 30 familiar 0.812 new 0.865
+mode 1 seed 5001 day 99.6 | familiar fancy 0.894 hand 0.873 | new fancy 0.963 hand 0.957 | never fancy 0.115 hand 0.018 | level 0.09 0.32 | quiet passed 1.000 loud 0.95 | fancysame 0.872 0.960
+wall seed 5001 day 99.6 familiar 0.801 new 0.878
+mode 1 seed 5001 day 100 | familiar fancy 0.875 hand 0.833 | new fancy 0.938 hand 0.921 | never fancy 0.144 hand 0.014 | level 0.17 0.27 | quiet passed 1.000 loud 0.93 | fancysame 0.857 0.933
+wall seed 5001 day 100 familiar 0.764 new 0.836
+mode 1 seed 5002 day 0.6 | familiar fancy 0.937 hand 0.914 | new fancy 0.886 hand 0.885 | never fancy 0.028 hand -0.038 | level 0.24 0.40 | quiet passed 1.000 loud 1.08 | fancysame 0.930 0.875
+wall seed 5002 day 0.6 familiar 0.859 new 0.815
+mode 1 seed 5002 day 1 | familiar fancy 0.955 hand 0.927 | new fancy 0.972 hand 0.929 | never fancy 0.206 hand 0.103 | level 0.24 0.38 | quiet passed 1.000 loud 1.11 | fancysame 0.946 0.969
+wall seed 5002 day 1 familiar 0.832 new 0.849
+mode 1 seed 5002 day 2.6 | familiar fancy 0.864 hand 0.842 | new fancy 0.978 hand 0.968 | never fancy 0.124 hand 0.026 | level 0.15 0.31 | quiet passed 1.000 loud 1.01 | fancysame 0.841 0.974
+wall seed 5002 day 2.6 familiar 0.763 new 0.894
+mode 1 seed 5002 day 3 | familiar fancy 0.890 hand 0.876 | new fancy 0.952 hand 0.920 | never fancy 0.221 hand 0.076 | level 0.20 0.27 | quiet passed 1.000 loud 1.01 | fancysame 0.877 0.944
+wall seed 5002 day 3 familiar 0.816 new 0.847
+mode 1 seed 5002 day 9.6 | familiar fancy 0.873 hand 0.848 | new fancy 0.973 hand 0.849 | never fancy 0.142 hand 0.044 | level 0.10 0.32 | quiet passed 1.000 loud 1.00 | fancysame 0.855 0.971
+wall seed 5002 day 9.6 familiar 0.794 new 0.802
+mode 1 seed 5002 day 10 | familiar fancy 0.906 hand 0.869 | new fancy 0.969 hand 0.957 | never fancy 0.047 hand -0.058 | level 0.20 0.29 | quiet passed 1.000 loud 0.98 | fancysame 0.890 0.965
+wall seed 5002 day 10 familiar 0.803 new 0.884
+mode 1 seed 5002 day 29.6 | familiar fancy 0.895 hand 0.874 | new fancy 0.956 hand 0.916 | never fancy 0.096 hand 0.007 | level 0.10 0.34 | quiet passed 1.000 loud 1.00 | fancysame 0.875 0.950
+wall seed 5002 day 29.6 familiar 0.809 new 0.836
+mode 1 seed 5002 day 30 | familiar fancy 0.899 hand 0.885 | new fancy 0.946 hand 0.920 | never fancy 0.243 hand 0.181 | level 0.19 0.31 | quiet passed 1.000 loud 1.03 | fancysame 0.887 0.941
+wall seed 5002 day 30 familiar 0.805 new 0.863
+mode 1 seed 5002 day 99.6 | familiar fancy 0.935 hand 0.916 | new fancy 0.973 hand 0.945 | never fancy 0.196 hand 0.108 | level 0.08 0.34 | quiet passed 1.000 loud 1.01 | fancysame 0.926 0.970
+wall seed 5002 day 99.6 familiar 0.848 new 0.884
+mode 1 seed 5002 day 100 | familiar fancy 0.881 hand 0.865 | new fancy 0.969 hand 0.961 | never fancy 0.151 hand 0.066 | level 0.19 0.29 | quiet passed 1.000 loud 1.01 | fancysame 0.864 0.967
+wall seed 5002 day 100 familiar 0.795 new 0.897
+mode 1 seed 5003 day 0.6 | familiar fancy 0.964 hand 0.917 | new fancy 0.911 hand 0.875 | never fancy 0.174 hand 0.124 | level 0.26 0.46 | quiet passed 1.000 loud 1.19 | fancysame 0.958 0.900
+wall seed 5003 day 0.6 familiar 0.842 new 0.818
+mode 1 seed 5003 day 1 | familiar fancy 0.927 hand 0.904 | new fancy 0.978 hand 0.961 | never fancy 0.113 hand 0.087 | level 0.24 0.42 | quiet passed 1.000 loud 1.16 | fancysame 0.910 0.976
+wall seed 5003 day 1 familiar 0.831 new 0.885
+mode 1 seed 5003 day 2.6 | familiar fancy 0.716 hand 0.635 | new fancy 0.980 hand 0.965 | never fancy 0.242 hand 0.184 | level 0.10 0.32 | quiet passed 1.000 loud 1.01 | fancysame 0.676 0.978
+wall seed 5003 day 2.6 familiar 0.567 new 0.897
+mode 1 seed 5003 day 3 | familiar fancy 0.864 hand 0.805 | new fancy 0.965 hand 0.950 | never fancy 0.145 hand 0.024 | level 0.19 0.31 | quiet passed 1.000 loud 0.98 | fancysame 0.833 0.961
+wall seed 5003 day 3 familiar 0.737 new 0.865
+mode 1 seed 5003 day 9.6 | familiar fancy 0.727 hand 0.748 | new fancy 0.961 hand 0.950 | never fancy 0.187 hand 0.154 | level 0.09 0.31 | quiet passed 1.000 loud 1.01 | fancysame 0.702 0.957
+wall seed 5003 day 9.6 familiar 0.705 new 0.878
+mode 1 seed 5003 day 10 | familiar fancy 0.894 hand 0.839 | new fancy 0.966 hand 0.961 | never fancy 0.147 hand -0.019 | level 0.19 0.28 | quiet passed 1.000 loud 1.02 | fancysame 0.872 0.963
+wall seed 5003 day 10 familiar 0.760 new 0.892
+mode 1 seed 5003 day 29.6 | familiar fancy 0.836 hand 0.774 | new fancy 0.967 hand 0.960 | never fancy 0.126 hand 0.059 | level 0.10 0.35 | quiet passed 1.000 loud 1.01 | fancysame 0.814 0.964
+wall seed 5003 day 29.6 familiar 0.716 new 0.879
+mode 1 seed 5003 day 30 | familiar fancy 0.934 hand 0.918 | new fancy 0.975 hand 0.969 | never fancy 0.138 hand 0.011 | level 0.14 0.27 | quiet passed 1.000 loud 0.97 | fancysame 0.918 0.973
+wall seed 5003 day 30 familiar 0.816 new 0.905
+mode 1 seed 5003 day 99.6 | familiar fancy 0.868 hand 0.847 | new fancy 0.951 hand 0.938 | never fancy 0.149 hand 0.091 | level 0.09 0.36 | quiet passed 1.000 loud 1.01 | fancysame 0.851 0.942
+wall seed 5003 day 99.6 familiar 0.776 new 0.832
+mode 1 seed 5003 day 100 | familiar fancy 0.883 hand 0.797 | new fancy 0.966 hand 0.955 | never fancy 0.217 hand 0.111 | level 0.20 0.32 | quiet passed 1.000 loud 0.99 | fancysame 0.871 0.961
+wall seed 5003 day 100 familiar 0.724 new 0.885
+mode 1 seed 5004 day 0.6 | familiar fancy 0.813 hand 0.711 | new fancy 0.924 hand 0.895 | never fancy 0.112 hand 0.028 | level 0.23 0.38 | quiet passed 1.000 loud 1.09 | fancysame 0.787 0.918
+wall seed 5004 day 0.6 familiar 0.656 new 0.840
+mode 1 seed 5004 day 1 | familiar fancy 0.830 hand 0.812 | new fancy 0.981 hand 0.973 | never fancy 0.037 hand -0.037 | level 0.22 0.39 | quiet passed 1.000 loud 1.06 | fancysame 0.820 0.979
+wall seed 5004 day 1 familiar 0.753 new 0.898
+mode 1 seed 5004 day 2.6 | familiar fancy 0.782 hand 0.746 | new fancy 0.965 hand 0.954 | never fancy 0.150 hand 0.045 | level 0.14 0.29 | quiet passed 1.000 loud 1.02 | fancysame 0.760 0.959
+wall seed 5004 day 2.6 familiar 0.702 new 0.861
+mode 1 seed 5004 day 3 | familiar fancy 0.873 hand 0.861 | new fancy 0.964 hand 0.935 | never fancy 0.052 hand -0.062 | level 0.18 0.27 | quiet passed 1.000 loud 1.04 | fancysame 0.864 0.959
+wall seed 5004 day 3 familiar 0.814 new 0.861
+mode 1 seed 5004 day 9.6 | familiar fancy 0.752 hand 0.691 | new fancy 0.945 hand 0.942 | never fancy 0.173 hand 0.013 | level 0.11 0.33 | quiet passed 1.000 loud 1.02 | fancysame 0.699 0.941
+wall seed 5004 day 9.6 familiar 0.636 new 0.875
+mode 1 seed 5004 day 10 | familiar fancy 0.840 hand 0.822 | new fancy 0.970 hand 0.942 | never fancy 0.116 hand 0.000 | level 0.18 0.29 | quiet passed 1.000 loud 1.00 | fancysame 0.829 0.967
+wall seed 5004 day 10 familiar 0.777 new 0.855
+mode 1 seed 5004 day 29.6 | familiar fancy 0.884 hand 0.865 | new fancy 0.952 hand 0.940 | never fancy 0.134 hand -0.004 | level 0.09 0.31 | quiet passed 1.000 loud 1.02 | fancysame 0.865 0.946
+wall seed 5004 day 29.6 familiar 0.802 new 0.867
+mode 1 seed 5004 day 30 | familiar fancy 0.822 hand 0.766 | new fancy 0.971 hand 0.966 | never fancy 0.274 hand 0.142 | level 0.18 0.27 | quiet passed 1.000 loud 1.04 | fancysame 0.786 0.968
+wall seed 5004 day 30 familiar 0.704 new 0.889
+mode 1 seed 5004 day 99.6 | familiar fancy 0.724 hand 0.649 | new fancy 0.968 hand 0.879 | never fancy 0.141 hand 0.030 | level 0.10 0.32 | quiet passed 1.000 loud 1.02 | fancysame 0.663 0.966
+wall seed 5004 day 99.6 familiar 0.586 new 0.808
+mode 1 seed 5004 day 100 | familiar fancy 0.792 hand 0.751 | new fancy 0.916 hand 0.899 | never fancy 0.145 hand 0.049 | level 0.17 0.27 | quiet passed 1.000 loud 0.97 | fancysame 0.749 0.906
+wall seed 5004 day 100 familiar 0.682 new 0.836
+mode 1 seed 5005 day 0.6 | familiar fancy 0.808 hand 0.786 | new fancy 0.962 hand 0.939 | never fancy 0.084 hand 0.001 | level 0.21 0.47 | quiet passed 1.000 loud 1.26 | fancysame 0.789 0.957
+wall seed 5005 day 0.6 familiar 0.726 new 0.876
+mode 1 seed 5005 day 1 | familiar fancy 0.817 hand 0.764 | new fancy 0.971 hand 0.957 | never fancy 0.223 hand 0.107 | level 0.23 0.45 | quiet passed 1.000 loud 1.26 | fancysame 0.779 0.968
+wall seed 5005 day 1 familiar 0.720 new 0.886
+mode 1 seed 5005 day 2.6 | familiar fancy 0.775 hand 0.722 | new fancy 0.969 hand 0.957 | never fancy 0.182 hand 0.084 | level 0.14 0.30 | quiet passed 1.000 loud 1.02 | fancysame 0.729 0.966
+wall seed 5005 day 2.6 familiar 0.657 new 0.886
+mode 1 seed 5005 day 3 | familiar fancy 0.917 hand 0.909 | new fancy 0.940 hand 0.896 | never fancy 0.316 hand 0.216 | level 0.20 0.27 | quiet passed 1.000 loud 0.94 | fancysame 0.909 0.927
+wall seed 5005 day 3 familiar 0.835 new 0.822
+mode 1 seed 5005 day 9.6 | familiar fancy 0.789 hand 0.736 | new fancy 0.963 hand 0.946 | never fancy 0.185 hand 0.130 | level 0.13 0.32 | quiet passed 1.000 loud 1.03 | fancysame 0.745 0.959
+wall seed 5005 day 9.6 familiar 0.675 new 0.873
+mode 1 seed 5005 day 10 | familiar fancy 0.868 hand 0.845 | new fancy 0.956 hand 0.931 | never fancy 0.274 hand 0.167 | level 0.18 0.27 | quiet passed 1.000 loud 0.99 | fancysame 0.852 0.951
+wall seed 5005 day 10 familiar 0.794 new 0.850
+mode 1 seed 5005 day 29.6 | familiar fancy 0.754 hand 0.706 | new fancy 0.974 hand 0.957 | never fancy 0.214 hand 0.087 | level 0.13 0.33 | quiet passed 1.000 loud 1.02 | fancysame 0.715 0.971
+wall seed 5005 day 29.6 familiar 0.653 new 0.875
+mode 1 seed 5005 day 30 | familiar fancy 0.883 hand 0.842 | new fancy 0.912 hand 0.889 | never fancy 0.119 hand -0.021 | level 0.14 0.27 | quiet passed 1.000 loud 1.02 | fancysame 0.866 0.902
+wall seed 5005 day 30 familiar 0.773 new 0.821
+mode 1 seed 5005 day 99.6 | familiar fancy 0.797 hand 0.729 | new fancy 0.902 hand 0.848 | never fancy 0.086 hand -0.071 | level 0.10 0.33 | quiet passed 1.000 loud 1.02 | fancysame 0.761 0.892
+wall seed 5005 day 99.6 familiar 0.676 new 0.773
+mode 1 seed 5005 day 100 | familiar fancy 0.801 hand 0.778 | new fancy 0.964 hand 0.907 | never fancy 0.151 hand -0.002 | level 0.18 0.29 | quiet passed 1.000 loud 1.00 | fancysame 0.772 0.960
+wall seed 5005 day 100 familiar 0.718 new 0.831
+mode 1 seed 5006 day 0.6 | familiar fancy 0.882 hand 0.775 | new fancy 0.975 hand 0.805 | never fancy 0.113 hand 0.057 | level 0.12 0.47 | quiet passed 1.000 loud 1.22 | fancysame 0.862 0.972
+wall seed 5006 day 0.6 familiar 0.718 new 0.740
+mode 1 seed 5006 day 1 | familiar fancy 0.978 hand 0.961 | new fancy 0.899 hand 0.844 | never fancy 0.094 hand -0.002 | level 0.12 0.46 | quiet passed 1.000 loud 1.24 | fancysame 0.976 0.889
+wall seed 5006 day 1 familiar 0.875 new 0.787
+mode 1 seed 5006 day 2.6 | familiar fancy 0.966 hand 0.958 | new fancy 0.974 hand 0.964 | never fancy 0.041 hand -0.049 | level 0.07 0.31 | quiet passed 1.000 loud 1.10 | fancysame 0.963 0.970
+wall seed 5006 day 2.6 familiar 0.895 new 0.873
+mode 1 seed 5006 day 3 | familiar fancy 0.951 hand 0.935 | new fancy 0.937 hand 0.840 | never fancy 0.208 hand 0.079 | level 0.17 0.28 | quiet passed 1.000 loud 1.00 | fancysame 0.943 0.929
+wall seed 5006 day 3 familiar 0.853 new 0.760
+mode 1 seed 5006 day 9.6 | familiar fancy 0.916 hand 0.872 | new fancy 0.969 hand 0.914 | never fancy 0.067 hand 0.007 | level 0.07 0.32 | quiet passed 1.000 loud 1.12 | fancysame 0.906 0.964
+wall seed 5006 day 9.6 familiar 0.817 new 0.839
+mode 1 seed 5006 day 10 | familiar fancy 0.892 hand 0.809 | new fancy 0.970 hand 0.873 | never fancy 0.369 hand 0.227 | level 0.15 0.30 | quiet passed 1.000 loud 1.05 | fancysame 0.871 0.967
+wall seed 5006 day 10 familiar 0.740 new 0.793
+mode 1 seed 5006 day 29.6 | familiar fancy 0.663 hand 0.587 | new fancy 0.955 hand 0.875 | never fancy 0.329 hand 0.212 | level 0.06 0.31 | quiet passed 1.000 loud 1.12 | fancysame 0.613 0.947
+wall seed 5006 day 29.6 familiar 0.545 new 0.796
+mode 1 seed 5006 day 30 | familiar fancy 0.859 hand 0.830 | new fancy 0.956 hand 0.818 | never fancy 0.171 hand 0.042 | level 0.11 0.28 | quiet passed 1.000 loud 1.21 | fancysame 0.830 0.952
+wall seed 5006 day 30 familiar 0.774 new 0.753
+mode 1 seed 5006 day 99.6 | familiar fancy 0.822 hand 0.764 | new fancy 0.965 hand 0.949 | never fancy 0.097 hand 0.023 | level 0.06 0.32 | quiet passed 1.000 loud 1.11 | fancysame 0.795 0.960
+wall seed 5006 day 99.6 familiar 0.711 new 0.855
+mode 1 seed 5006 day 100 | familiar fancy 0.929 hand 0.901 | new fancy 0.951 hand 0.929 | never fancy 0.215 hand 0.035 | level 0.16 0.28 | quiet passed 1.000 loud 1.10 | fancysame 0.919 0.947
+wall seed 5006 day 100 familiar 0.841 new 0.861
+mode 1 seed 5007 day 0.6 | familiar fancy 0.834 hand 0.772 | new fancy 0.949 hand 0.929 | never fancy 0.095 hand 0.004 | level 0.15 0.40 | quiet passed 1.000 loud 1.10 | fancysame 0.791 0.946
+wall seed 5007 day 0.6 familiar 0.694 new 0.861
+mode 1 seed 5007 day 1 | familiar fancy 0.919 hand 0.904 | new fancy 0.955 hand 0.916 | never fancy 0.271 hand 0.149 | level 0.18 0.36 | quiet passed 1.000 loud 1.23 | fancysame 0.908 0.949
+wall seed 5007 day 1 familiar 0.840 new 0.823
+mode 1 seed 5007 day 2.6 | familiar fancy 0.627 hand 0.544 | new fancy 0.954 hand 0.915 | never fancy 0.190 hand 0.126 | level 0.14 0.36 | quiet passed 1.000 loud 1.15 | fancysame 0.549 0.950
+wall seed 5007 day 2.6 familiar 0.488 new 0.856
+mode 1 seed 5007 day 3 | familiar fancy 0.883 hand 0.857 | new fancy 0.901 hand 0.793 | never fancy 0.267 hand 0.082 | level 0.14 0.31 | quiet passed 1.000 loud 1.29 | fancysame 0.869 0.881
+wall seed 5007 day 3 familiar 0.797 new 0.716
+mode 1 seed 5007 day 9.6 | familiar fancy 0.798 hand 0.756 | new fancy 0.927 hand 0.898 | never fancy 0.092 hand 0.023 | level 0.12 0.39 | quiet passed 1.000 loud 1.19 | fancysame 0.773 0.918
+wall seed 5007 day 9.6 familiar 0.717 new 0.821
+mode 1 seed 5007 day 10 | familiar fancy 0.905 hand 0.880 | new fancy 0.957 hand 0.809 | never fancy 0.363 hand 0.285 | level 0.18 0.31 | quiet passed 1.000 loud 1.24 | fancysame 0.896 0.952
+wall seed 5007 day 10 familiar 0.820 new 0.746
+mode 1 seed 5007 day 29.6 | familiar fancy 0.643 hand 0.599 | new fancy 0.920 hand 0.698 | never fancy 0.120 hand -0.052 | level 0.09 0.36 | quiet passed 1.000 loud 1.20 | fancysame 0.605 0.914
+wall seed 5007 day 29.6 familiar 0.570 new 0.654
+mode 1 seed 5007 day 30 | familiar fancy 0.836 hand 0.815 | new fancy 0.952 hand 0.836 | never fancy 0.341 hand 0.277 | level 0.15 0.31 | quiet passed 1.000 loud 1.15 | fancysame 0.827 0.946
+wall seed 5007 day 30 familiar 0.776 new 0.773
+mode 1 seed 5007 day 99.6 | familiar fancy 0.835 hand 0.825 | new fancy 0.946 hand 0.930 | never fancy 0.170 hand 0.115 | level 0.09 0.40 | quiet passed 1.000 loud 1.20 | fancysame 0.819 0.938
+wall seed 5007 day 99.6 familiar 0.779 new 0.857
+mode 1 seed 5007 day 100 | familiar fancy 0.864 hand 0.824 | new fancy 0.883 hand 0.519 | never fancy 0.063 hand -0.008 | level 0.14 0.28 | quiet passed 1.000 loud 1.16 | fancysame 0.843 0.870
+wall seed 5007 day 100 familiar 0.748 new 0.482
+mode 1 seed 5008 day 0.6 | familiar fancy 0.713 hand 0.572 | new fancy 0.921 hand 0.889 | never fancy 0.203 hand 0.104 | level 0.09 0.44 | quiet passed 1.000 loud 1.15 | fancysame 0.679 0.914
+wall seed 5008 day 0.6 familiar 0.528 new 0.821
+mode 1 seed 5008 day 1 | familiar fancy 0.831 hand 0.783 | new fancy 0.976 hand 0.949 | never fancy 0.223 hand 0.090 | level 0.15 0.40 | quiet passed 1.000 loud 1.19 | fancysame 0.797 0.974
+wall seed 5008 day 1 familiar 0.713 new 0.879
+mode 1 seed 5008 day 2.6 | familiar fancy 0.773 hand 0.734 | new fancy 0.961 hand 0.896 | never fancy 0.142 hand 0.098 | level 0.10 0.33 | quiet passed 1.000 loud 1.15 | fancysame 0.749 0.958
+wall seed 5008 day 2.6 familiar 0.678 new 0.817
+mode 1 seed 5008 day 3 | familiar fancy 0.831 hand 0.769 | new fancy 0.958 hand 0.844 | never fancy 0.224 hand 0.084 | level 0.14 0.32 | quiet passed 1.000 loud 1.19 | fancysame 0.805 0.955
+wall seed 5008 day 3 familiar 0.706 new 0.776
+mode 1 seed 5008 day 9.6 | familiar fancy 0.684 hand 0.599 | new fancy 0.966 hand 0.875 | never fancy 0.078 hand -0.060 | level 0.07 0.34 | quiet passed 1.000 loud 1.21 | fancysame 0.617 0.962
+wall seed 5008 day 9.6 familiar 0.544 new 0.795
+mode 1 seed 5008 day 10 | familiar fancy 0.826 hand 0.785 | new fancy 0.924 hand 0.898 | never fancy 0.150 hand 0.018 | level 0.18 0.33 | quiet passed 1.000 loud 1.26 | fancysame 0.805 0.910
+wall seed 5008 day 10 familiar 0.733 new 0.818
+mode 1 seed 5008 day 29.6 | familiar fancy 0.692 hand 0.666 | new fancy 0.971 hand 0.959 | never fancy 0.001 hand -0.082 | level 0.07 0.33 | quiet passed 1.000 loud 1.17 | fancysame 0.660 0.967
+wall seed 5008 day 29.6 familiar 0.611 new 0.869
+mode 1 seed 5008 day 30 | familiar fancy 0.831 hand 0.746 | new fancy 0.957 hand 0.941 | never fancy 0.209 hand 0.049 | level 0.17 0.32 | quiet passed 1.000 loud 0.97 | fancysame 0.800 0.952
+wall seed 5008 day 30 familiar 0.687 new 0.869
+mode 1 seed 5008 day 99.6 | familiar fancy 0.705 hand 0.618 | new fancy 0.911 hand 0.849 | never fancy 0.263 hand 0.157 | level 0.06 0.35 | quiet passed 1.000 loud 1.18 | fancysame 0.652 0.907
+wall seed 5008 day 99.6 familiar 0.557 new 0.784
+mode 1 seed 5008 day 100 | familiar fancy 0.845 hand 0.756 | new fancy 0.954 hand 0.924 | never fancy 0.154 hand 0.038 | level 0.16 0.33 | quiet passed 1.000 loud 1.18 | fancysame 0.809 0.951
+wall seed 5008 day 100 familiar 0.687 new 0.855
+mode 1 seed 5009 day 0.6 | familiar fancy 0.881 hand 0.854 | new fancy 0.919 hand 0.902 | never fancy 0.196 hand 0.158 | level 0.10 0.36 | quiet passed 1.000 loud 1.03 | fancysame 0.857 0.908
+wall seed 5009 day 0.6 familiar 0.795 new 0.836
+mode 1 seed 5009 day 1 | familiar fancy 0.949 hand 0.940 | new fancy 0.948 hand 0.923 | never fancy 0.080 hand 0.003 | level 0.22 0.36 | quiet passed 1.000 loud 1.01 | fancysame 0.944 0.940
+wall seed 5009 day 1 familiar 0.856 new 0.852
+mode 1 seed 5009 day 2.6 | familiar fancy 0.694 hand 0.649 | new fancy 0.940 hand 0.922 | never fancy 0.240 hand 0.126 | level 0.14 0.30 | quiet passed 1.000 loud 0.95 | fancysame 0.654 0.926
+wall seed 5009 day 2.6 familiar 0.602 new 0.839
+mode 1 seed 5009 day 3 | familiar fancy 0.940 hand 0.932 | new fancy 0.905 hand 0.894 | never fancy 0.076 hand -0.057 | level 0.16 0.27 | quiet passed 1.000 loud 1.01 | fancysame 0.934 0.892
+wall seed 5009 day 3 familiar 0.873 new 0.820
+mode 1 seed 5009 day 9.6 | familiar fancy 0.691 hand 0.637 | new fancy 0.958 hand 0.947 | never fancy 0.124 hand 0.038 | level 0.13 0.29 | quiet passed 1.000 loud 0.95 | fancysame 0.642 0.953
+wall seed 5009 day 9.6 familiar 0.590 new 0.881
+mode 1 seed 5009 day 10 | familiar fancy 0.900 hand 0.882 | new fancy 0.969 hand 0.956 | never fancy 0.249 hand 0.146 | level 0.20 0.26 | quiet passed 1.000 loud 0.96 | fancysame 0.886 0.967
+wall seed 5009 day 10 familiar 0.818 new 0.900
+mode 1 seed 5009 day 29.6 | familiar fancy 0.777 hand 0.710 | new fancy 0.954 hand 0.944 | never fancy 0.104 hand 0.020 | level 0.09 0.33 | quiet passed 1.000 loud 0.96 | fancysame 0.738 0.949
+wall seed 5009 day 29.6 familiar 0.655 new 0.872
+mode 1 seed 5009 day 30 | familiar fancy 0.920 hand 0.894 | new fancy 0.955 hand 0.946 | never fancy 0.222 hand 0.101 | level 0.18 0.27 | quiet passed 1.000 loud 0.93 | fancysame 0.905 0.951
+wall seed 5009 day 30 familiar 0.806 new 0.878
+mode 1 seed 5009 day 99.6 | familiar fancy 0.816 hand 0.793 | new fancy 0.970 hand 0.960 | never fancy 0.083 hand 0.001 | level 0.09 0.33 | quiet passed 1.000 loud 0.95 | fancysame 0.796 0.965
+wall seed 5009 day 99.6 familiar 0.721 new 0.870
+mode 1 seed 5009 day 100 | familiar fancy 0.897 hand 0.873 | new fancy 0.962 hand 0.947 | never fancy 0.192 hand 0.105 | level 0.18 0.27 | quiet passed 1.000 loud 0.96 | fancysame 0.876 0.959
+wall seed 5009 day 100 familiar 0.781 new 0.883
+mode 1 seed 5010 day 0.6 | familiar fancy 0.857 hand 0.768 | new fancy 0.977 hand 0.962 | never fancy 0.123 hand 0.021 | level 0.13 0.43 | quiet passed 1.000 loud 1.13 | fancysame 0.829 0.973
+wall seed 5010 day 0.6 familiar 0.690 new 0.885
+mode 1 seed 5010 day 1 | familiar fancy 0.914 hand 0.881 | new fancy 0.973 hand 0.964 | never fancy 0.221 hand 0.102 | level 0.24 0.40 | quiet passed 1.000 loud 1.10 | fancysame 0.900 0.967
+wall seed 5010 day 1 familiar 0.823 new 0.870
+mode 1 seed 5010 day 2.6 | familiar fancy 0.876 hand 0.852 | new fancy 0.952 hand 0.947 | never fancy 0.319 hand 0.256 | level 0.17 0.29 | quiet passed 1.000 loud 0.97 | fancysame 0.853 0.949
+wall seed 5010 day 2.6 familiar 0.777 new 0.883
+mode 1 seed 5010 day 3 | familiar fancy 0.929 hand 0.911 | new fancy 0.937 hand 0.930 | never fancy 0.104 hand -0.012 | level 0.19 0.28 | quiet passed 1.000 loud 1.00 | fancysame 0.917 0.930
+wall seed 5010 day 3 familiar 0.837 new 0.857
+mode 1 seed 5010 day 9.6 | familiar fancy 0.766 hand 0.730 | new fancy 0.972 hand 0.958 | never fancy 0.210 hand 0.120 | level 0.07 0.31 | quiet passed 1.000 loud 0.98 | fancysame 0.733 0.966
+wall seed 5010 day 9.6 familiar 0.676 new 0.877
+mode 1 seed 5010 day 10 | familiar fancy 0.845 hand 0.795 | new fancy 0.966 hand 0.949 | never fancy 0.136 hand 0.020 | level 0.19 0.28 | quiet passed 1.000 loud 0.98 | fancysame 0.817 0.963
+wall seed 5010 day 10 familiar 0.744 new 0.885
+mode 1 seed 5010 day 29.6 | familiar fancy 0.753 hand 0.705 | new fancy 0.930 hand 0.920 | never fancy 0.164 hand 0.101 | level 0.08 0.36 | quiet passed 1.000 loud 0.98 | fancysame 0.707 0.921
+wall seed 5010 day 29.6 familiar 0.638 new 0.858
+mode 1 seed 5010 day 30 | familiar fancy 0.881 hand 0.843 | new fancy 0.962 hand 0.950 | never fancy 0.141 hand 0.001 | level 0.21 0.27 | quiet passed 1.000 loud 1.03 | fancysame 0.864 0.957
+wall seed 5010 day 30 familiar 0.771 new 0.883
+mode 1 seed 5010 day 99.6 | familiar fancy 0.875 hand 0.852 | new fancy 0.980 hand 0.974 | never fancy 0.288 hand 0.182 | level 0.09 0.33 | quiet passed 1.000 loud 0.98 | fancysame 0.853 0.978
+wall seed 5010 day 99.6 familiar 0.779 new 0.902
+mode 1 seed 5010 day 100 | familiar fancy 0.889 hand 0.867 | new fancy 0.973 hand 0.964 | never fancy 0.116 hand -0.020 | level 0.21 0.28 | quiet passed 1.000 loud 1.00 | fancysame 0.879 0.970
+wall seed 5010 day 100 familiar 0.816 new 0.878
+mode 1 seed 5011 day 0.6 | familiar fancy 0.796 hand 0.766 | new fancy 0.914 hand 0.884 | never fancy 0.111 hand 0.047 | level 0.19 0.42 | quiet passed 1.000 loud 1.14 | fancysame 0.770 0.905
+wall seed 5011 day 0.6 familiar 0.714 new 0.811
+mode 1 seed 5011 day 1 | familiar fancy 0.871 hand 0.854 | new fancy 0.941 hand 0.915 | never fancy 0.185 hand 0.100 | level 0.24 0.39 | quiet passed 1.000 loud 1.13 | fancysame 0.859 0.936
+wall seed 5011 day 1 familiar 0.775 new 0.835
+mode 1 seed 5011 day 2.6 | familiar fancy 0.863 hand 0.834 | new fancy 0.949 hand 0.933 | never fancy 0.126 hand 0.021 | level 0.14 0.31 | quiet passed 1.000 loud 0.99 | fancysame 0.840 0.944
+wall seed 5011 day 2.6 familiar 0.775 new 0.868
+mode 1 seed 5011 day 3 | familiar fancy 0.839 hand 0.808 | new fancy 0.969 hand 0.962 | never fancy 0.265 hand 0.197 | level 0.18 0.26 | quiet passed 1.000 loud 0.92 | fancysame 0.812 0.965
+wall seed 5011 day 3 familiar 0.754 new 0.879
+mode 1 seed 5011 day 9.6 | familiar fancy 0.771 hand 0.701 | new fancy 0.954 hand 0.932 | never fancy 0.110 hand -0.017 | level 0.10 0.30 | quiet passed 1.000 loud 0.97 | fancysame 0.711 0.946
+wall seed 5011 day 9.6 familiar 0.646 new 0.848
+mode 1 seed 5011 day 10 | familiar fancy 0.800 hand 0.782 | new fancy 0.940 hand 0.926 | never fancy 0.240 hand 0.141 | level 0.15 0.27 | quiet passed 1.000 loud 0.96 | fancysame 0.786 0.935
+wall seed 5011 day 10 familiar 0.728 new 0.856
+mode 1 seed 5011 day 29.6 | familiar fancy 0.768 hand 0.755 | new fancy 0.965 hand 0.957 | never fancy 0.110 hand 0.006 | level 0.10 0.33 | quiet passed 1.000 loud 0.98 | fancysame 0.735 0.963
+wall seed 5011 day 29.6 familiar 0.702 new 0.895
+mode 1 seed 5011 day 30 | familiar fancy 0.768 hand 0.724 | new fancy 0.865 hand 0.847 | never fancy 0.136 hand 0.001 | level 0.18 0.27 | quiet passed 1.000 loud 1.00 | fancysame 0.729 0.855
+wall seed 5011 day 30 familiar 0.668 new 0.792
+mode 1 seed 5011 day 99.6 | familiar fancy 0.728 hand 0.718 | new fancy 0.953 hand 0.946 | never fancy 0.181 hand 0.095 | level 0.10 0.33 | quiet passed 1.000 loud 0.98 | fancysame 0.708 0.949
+wall seed 5011 day 99.6 familiar 0.680 new 0.875
+mode 1 seed 5011 day 100 | familiar fancy 0.727 hand 0.685 | new fancy 0.928 hand 0.909 | never fancy 0.212 hand 0.111 | level 0.19 0.28 | quiet passed 1.000 loud 0.99 | fancysame 0.682 0.919
+wall seed 5011 day 100 familiar 0.625 new 0.838
+mode 1 seed 5012 day 0.6 | familiar fancy 0.813 hand 0.749 | new fancy 0.947 hand 0.937 | never fancy 0.221 hand 0.163 | level 0.15 0.41 | quiet passed 1.000 loud 1.07 | fancysame 0.792 0.944
+wall seed 5012 day 0.6 familiar 0.690 new 0.872
+mode 1 seed 5012 day 1 | familiar fancy 0.858 hand 0.832 | new fancy 0.935 hand 0.922 | never fancy 0.173 hand 0.059 | level 0.22 0.37 | quiet passed 1.000 loud 1.06 | fancysame 0.834 0.928
+wall seed 5012 day 1 familiar 0.771 new 0.852
+mode 1 seed 5012 day 2.6 | familiar fancy 0.652 hand 0.607 | new fancy 0.925 hand 0.910 | never fancy 0.253 hand 0.160 | level 0.12 0.33 | quiet passed 1.000 loud 0.96 | fancysame 0.607 0.914
+wall seed 5012 day 2.6 familiar 0.555 new 0.853
+mode 1 seed 5012 day 3 | familiar fancy 0.819 hand 0.758 | new fancy 0.970 hand 0.960 | never fancy 0.124 hand 0.007 | level 0.17 0.30 | quiet passed 1.000 loud 0.94 | fancysame 0.795 0.966
+wall seed 5012 day 3 familiar 0.693 new 0.885
+mode 1 seed 5012 day 9.6 | familiar fancy 0.547 hand 0.502 | new fancy 0.955 hand 0.945 | never fancy 0.142 hand -0.023 | level 0.11 0.33 | quiet passed 1.000 loud 0.98 | fancysame 0.489 0.952
+wall seed 5012 day 9.6 familiar 0.466 new 0.876
+mode 1 seed 5012 day 10 | familiar fancy 0.844 hand 0.815 | new fancy 0.909 hand 0.898 | never fancy 0.205 hand 0.102 | level 0.15 0.30 | quiet passed 1.000 loud 1.02 | fancysame 0.813 0.901
+wall seed 5012 day 10 familiar 0.752 new 0.822
+mode 1 seed 5012 day 29.6 | familiar fancy 0.856 hand 0.819 | new fancy 0.923 hand 0.910 | never fancy 0.112 hand 0.034 | level 0.08 0.34 | quiet passed 1.000 loud 0.97 | fancysame 0.827 0.914
+wall seed 5012 day 29.6 familiar 0.740 new 0.823
+mode 1 seed 5012 day 30 | familiar fancy 0.863 hand 0.839 | new fancy 0.940 hand 0.932 | never fancy 0.197 hand 0.081 | level 0.15 0.30 | quiet passed 1.000 loud 0.98 | fancysame 0.853 0.936
+wall seed 5012 day 30 familiar 0.799 new 0.864
+mode 1 seed 5012 day 99.6 | familiar fancy 0.916 hand 0.894 | new fancy 0.971 hand 0.960 | never fancy 0.211 hand 0.133 | level 0.09 0.39 | quiet passed 1.000 loud 0.97 | fancysame 0.907 0.968
+wall seed 5012 day 99.6 familiar 0.840 new 0.877
+mode 1 seed 5012 day 100 | familiar fancy 0.873 hand 0.848 | new fancy 0.950 hand 0.944 | never fancy 0.151 hand 0.033 | level 0.12 0.30 | quiet passed 1.000 loud 0.96 | fancysame 0.859 0.949
+wall seed 5012 day 100 familiar 0.776 new 0.886
+mode 1 seed 5013 day 0.6 | familiar fancy 0.880 hand 0.728 | new fancy 0.941 hand 0.875 | never fancy 0.076 hand 0.030 | level 0.15 0.44 | quiet passed 1.000 loud 1.25 | fancysame 0.855 0.935
+wall seed 5013 day 0.6 familiar 0.662 new 0.810
+mode 1 seed 5013 day 1 | familiar fancy 0.942 hand 0.899 | new fancy 0.946 hand 0.920 | never fancy 0.094 hand 0.002 | level 0.17 0.44 | quiet passed 1.000 loud 1.40 | fancysame 0.931 0.939
+wall seed 5013 day 1 familiar 0.811 new 0.843
+mode 1 seed 5013 day 2.6 | familiar fancy 0.739 hand 0.692 | new fancy 0.966 hand 0.941 | never fancy 0.081 hand -0.003 | level 0.11 0.39 | quiet passed 1.000 loud 1.21 | fancysame 0.708 0.961
+wall seed 5013 day 2.6 familiar 0.638 new 0.850
+mode 1 seed 5013 day 3 | familiar fancy 0.903 hand 0.858 | new fancy 0.971 hand 0.950 | never fancy 0.309 hand 0.167 | level 0.15 0.39 | quiet passed 1.000 loud 1.14 | fancysame 0.885 0.967
+wall seed 5013 day 3 familiar 0.773 new 0.852
+mode 1 seed 5013 day 9.6 | familiar fancy 0.865 hand 0.683 | new fancy 0.904 hand 0.885 | never fancy 0.103 hand -0.011 | level 0.08 0.41 | quiet passed 1.000 loud 1.25 | fancysame 0.847 0.889
+wall seed 5013 day 9.6 familiar 0.616 new 0.805
+mode 1 seed 5013 day 10 | familiar fancy 0.904 hand 0.882 | new fancy 0.955 hand 0.926 | never fancy 0.108 hand 0.036 | level 0.17 0.33 | quiet passed 1.000 loud 1.43 | fancysame 0.892 0.950
+wall seed 5013 day 10 familiar 0.814 new 0.869
+mode 1 seed 5013 day 29.6 | familiar fancy 0.830 hand 0.799 | new fancy 0.970 hand 0.960 | never fancy 0.122 hand 0.051 | level 0.08 0.39 | quiet passed 1.000 loud 1.25 | fancysame 0.801 0.967
+wall seed 5013 day 29.6 familiar 0.733 new 0.895
+mode 1 seed 5013 day 30 | familiar fancy 0.889 hand 0.821 | new fancy 0.960 hand 0.951 | never fancy 0.179 hand 0.042 | level 0.18 0.29 | quiet passed 1.000 loud 1.10 | fancysame 0.873 0.956
+wall seed 5013 day 30 familiar 0.748 new 0.883
+mode 1 seed 5013 day 99.6 | familiar fancy 0.905 hand 0.880 | new fancy 0.980 hand 0.967 | never fancy 0.238 hand 0.151 | level 0.07 0.41 | quiet passed 1.000 loud 1.26 | fancysame 0.891 0.979
+wall seed 5013 day 99.6 familiar 0.816 new 0.907
+mode 1 seed 5013 day 100 | familiar fancy 0.926 hand 0.741 | new fancy 0.800 hand 0.709 | never fancy 0.214 hand 0.077 | level 0.19 0.40 | quiet passed 1.000 loud 1.30 | fancysame 0.915 0.779
+wall seed 5013 day 100 familiar 0.669 new 0.660
+mode 1 seed 5014 day 0.6 | familiar fancy 0.809 hand 0.694 | new fancy 0.945 hand 0.915 | never fancy 0.083 hand -0.060 | level 0.19 0.43 | quiet passed 1.000 loud 1.24 | fancysame 0.785 0.939
+wall seed 5014 day 0.6 familiar 0.630 new 0.855
+mode 1 seed 5014 day 1 | familiar fancy 0.876 hand 0.848 | new fancy 0.903 hand 0.888 | never fancy 0.340 hand 0.226 | level 0.12 0.41 | quiet passed 1.000 loud 1.27 | fancysame 0.856 0.895
+wall seed 5014 day 1 familiar 0.787 new 0.835
+mode 1 seed 5014 day 2.6 | familiar fancy 0.710 hand 0.652 | new fancy 0.908 hand 0.890 | never fancy 0.031 hand -0.101 | level 0.15 0.31 | quiet passed 1.000 loud 1.03 | fancysame 0.658 0.895
+wall seed 5014 day 2.6 familiar 0.606 new 0.832
+mode 1 seed 5014 day 3 | familiar fancy 0.757 hand 0.729 | new fancy 0.929 hand 0.900 | never fancy 0.149 hand 0.042 | level 0.20 0.30 | quiet passed 1.000 loud 1.07 | fancysame 0.732 0.918
+wall seed 5014 day 3 familiar 0.673 new 0.830
+mode 1 seed 5014 day 9.6 | familiar fancy 0.685 hand 0.612 | new fancy 0.898 hand 0.876 | never fancy 0.280 hand 0.178 | level 0.10 0.34 | quiet passed 1.000 loud 1.03 | fancysame 0.628 0.890
+wall seed 5014 day 9.6 familiar 0.552 new 0.803
+mode 1 seed 5014 day 10 | familiar fancy 0.842 hand 0.756 | new fancy 0.964 hand 0.952 | never fancy 0.195 hand 0.053 | level 0.18 0.30 | quiet passed 1.000 loud 0.93 | fancysame 0.819 0.961
+wall seed 5014 day 10 familiar 0.696 new 0.885
+mode 1 seed 5014 day 29.6 | familiar fancy 0.736 hand 0.627 | new fancy 0.929 hand 0.900 | never fancy 0.013 hand -0.047 | level 0.09 0.33 | quiet passed 1.000 loud 1.02 | fancysame 0.653 0.920
+wall seed 5014 day 29.6 familiar 0.579 new 0.829
+mode 1 seed 5014 day 30 | familiar fancy 0.805 hand 0.625 | new fancy 0.953 hand 0.891 | never fancy 0.054 hand -0.043 | level 0.20 0.28 | quiet passed 1.000 loud 0.93 | fancysame 0.776 0.945
+wall seed 5014 day 30 familiar 0.581 new 0.814
+mode 1 seed 5014 day 99.6 | familiar fancy 0.497 hand 0.405 | new fancy 0.956 hand 0.946 | never fancy 0.072 hand -0.035 | level 0.08 0.35 | quiet passed 1.000 loud 1.01 | fancysame 0.398 0.950
+wall seed 5014 day 99.6 familiar 0.374 new 0.868
+mode 1 seed 5014 day 100 | familiar fancy 0.856 hand 0.832 | new fancy 0.952 hand 0.938 | never fancy 0.163 hand 0.017 | level 0.21 0.32 | quiet passed 1.000 loud 1.00 | fancysame 0.832 0.947
+wall seed 5014 day 100 familiar 0.770 new 0.882
+mode 1 seed 5015 day 0.6 | familiar fancy 0.869 hand 0.793 | new fancy 0.956 hand 0.932 | never fancy 0.130 hand 0.017 | level 0.24 0.43 | quiet passed 1.000 loud 1.14 | fancysame 0.854 0.952
+wall seed 5015 day 0.6 familiar 0.737 new 0.874
+mode 1 seed 5015 day 1 | familiar fancy 0.937 hand 0.914 | new fancy 0.955 hand 0.944 | never fancy 0.218 hand 0.108 | level 0.22 0.39 | quiet passed 1.000 loud 1.15 | fancysame 0.925 0.951
+wall seed 5015 day 1 familiar 0.828 new 0.855
+mode 1 seed 5015 day 2.6 | familiar fancy 0.833 hand 0.797 | new fancy 0.977 hand 0.970 | never fancy 0.059 hand -0.036 | level 0.15 0.34 | quiet passed 1.000 loud 1.03 | fancysame 0.804 0.974
+wall seed 5015 day 2.6 familiar 0.728 new 0.881
+mode 1 seed 5015 day 3 | familiar fancy 0.849 hand 0.826 | new fancy 0.983 hand 0.978 | never fancy 0.105 hand 0.032 | level 0.20 0.30 | quiet passed 1.000 loud 1.03 | fancysame 0.830 0.983
+wall seed 5015 day 3 familiar 0.761 new 0.908
+mode 1 seed 5015 day 9.6 | familiar fancy 0.816 hand 0.790 | new fancy 0.960 hand 0.955 | never fancy 0.166 hand 0.065 | level 0.14 0.33 | quiet passed 1.000 loud 1.01 | fancysame 0.795 0.958
+wall seed 5015 day 9.6 familiar 0.729 new 0.884
+mode 1 seed 5015 day 10 | familiar fancy 0.862 hand 0.846 | new fancy 0.972 hand 0.966 | never fancy 0.075 hand -0.032 | level 0.19 0.29 | quiet passed 1.000 loud 0.99 | fancysame 0.849 0.970
+wall seed 5015 day 10 familiar 0.775 new 0.898
+mode 1 seed 5015 day 29.6 | familiar fancy 0.808 hand 0.763 | new fancy 0.970 hand 0.963 | never fancy 0.099 hand 0.005 | level 0.11 0.34 | quiet passed 1.000 loud 1.01 | fancysame 0.792 0.968
+wall seed 5015 day 29.6 familiar 0.706 new 0.909
+mode 1 seed 5015 day 30 | familiar fancy 0.937 hand 0.924 | new fancy 0.955 hand 0.939 | never fancy 0.228 hand 0.162 | level 0.18 0.31 | quiet passed 1.000 loud 0.97 | fancysame 0.930 0.951
+wall seed 5015 day 30 familiar 0.870 new 0.865
+mode 1 seed 5015 day 99.6 | familiar fancy 0.717 hand 0.695 | new fancy 0.975 hand 0.968 | never fancy 0.014 hand -0.083 | level 0.09 0.36 | quiet passed 1.000 loud 1.01 | fancysame 0.699 0.974
+wall seed 5015 day 99.6 familiar 0.647 new 0.892
+mode 1 seed 5015 day 100 | familiar fancy 0.803 hand 0.783 | new fancy 0.916 hand 0.892 | never fancy 0.288 hand 0.194 | level 0.19 0.29 | quiet passed 1.000 loud 1.01 | fancysame 0.784 0.907
+wall seed 5015 day 100 familiar 0.726 new 0.832
+mode 1 seed 5016 day 0.6 | familiar fancy 0.717 hand 0.536 | new fancy 0.955 hand 0.881 | never fancy 0.373 hand 0.323 | level 0.16 0.49 | quiet passed 1.000 loud 1.38 | fancysame 0.673 0.951
+wall seed 5016 day 0.6 familiar 0.497 new 0.804
+mode 1 seed 5016 day 1 | familiar fancy 0.901 hand 0.839 | new fancy 0.959 hand 0.939 | never fancy 0.044 hand -0.061 | level 0.16 0.47 | quiet passed 1.000 loud 1.47 | fancysame 0.890 0.954
+wall seed 5016 day 1 familiar 0.774 new 0.874
+mode 1 seed 5016 day 2.6 | familiar fancy 0.866 hand 0.840 | new fancy 0.822 hand 0.788 | never fancy 0.089 hand 0.024 | level 0.09 0.31 | quiet passed 1.000 loud 1.25 | fancysame 0.845 0.800
+wall seed 5016 day 2.6 familiar 0.761 new 0.724
+mode 1 seed 5016 day 3 | familiar fancy 0.854 hand 0.737 | new fancy 0.953 hand 0.943 | never fancy 0.236 hand 0.086 | level 0.15 0.29 | quiet passed 1.000 loud 1.15 | fancysame 0.827 0.948
+wall seed 5016 day 3 familiar 0.675 new 0.878
+mode 1 seed 5016 day 9.6 | familiar fancy 0.717 hand 0.585 | new fancy 0.967 hand 0.960 | never fancy 0.089 hand -0.023 | level 0.09 0.33 | quiet passed 1.000 loud 1.20 | fancysame 0.667 0.964
+wall seed 5016 day 9.6 familiar 0.536 new 0.873
+mode 1 seed 5016 day 10 | familiar fancy 0.836 hand 0.771 | new fancy 0.951 hand 0.928 | never fancy 0.344 hand 0.210 | level 0.15 0.29 | quiet passed 1.000 loud 1.33 | fancysame 0.809 0.945
+wall seed 5016 day 10 familiar 0.715 new 0.848
+mode 1 seed 5016 day 29.6 | familiar fancy 0.774 hand 0.724 | new fancy 0.926 hand 0.783 | never fancy 0.068 hand -0.047 | level 0.10 0.33 | quiet passed 1.000 loud 1.20 | fancysame 0.730 0.919
+wall seed 5016 day 29.6 familiar 0.664 new 0.736
+mode 1 seed 5016 day 30 | familiar fancy 0.804 hand 0.728 | new fancy 0.939 hand 0.924 | never fancy 0.387 hand 0.271 | level 0.14 0.27 | quiet passed 1.000 loud 1.20 | fancysame 0.766 0.931
+wall seed 5016 day 30 familiar 0.665 new 0.855
+mode 1 seed 5016 day 99.6 | familiar fancy 0.732 hand 0.666 | new fancy 0.912 hand 0.898 | never fancy 0.174 hand 0.044 | level 0.08 0.34 | quiet passed 1.000 loud 1.22 | fancysame 0.676 0.905
+wall seed 5016 day 99.6 familiar 0.614 new 0.831
+mode 1 seed 5016 day 100 | familiar fancy 0.857 hand 0.776 | new fancy 0.926 hand 0.907 | never fancy 0.309 hand 0.176 | level 0.13 0.31 | quiet passed 1.000 loud 1.27 | fancysame 0.838 0.918
+wall seed 5016 day 100 familiar 0.728 new 0.825
+mode 1 seed 5017 day 0.6 | familiar fancy 0.907 hand 0.856 | new fancy 0.951 hand 0.864 | never fancy 0.053 hand 0.002 | level 0.14 0.39 | quiet passed 1.000 loud 1.08 | fancysame 0.897 0.944
+wall seed 5017 day 0.6 familiar 0.799 new 0.791
+mode 1 seed 5017 day 1 | familiar fancy 0.973 hand 0.952 | new fancy 0.951 hand 0.916 | never fancy 0.196 hand 0.086 | level 0.18 0.38 | quiet passed 1.000 loud 1.13 | fancysame 0.970 0.945
+wall seed 5017 day 1 familiar 0.883 new 0.850
+mode 1 seed 5017 day 2.6 | familiar fancy 0.915 hand 0.849 | new fancy 0.957 hand 0.935 | never fancy 0.167 hand 0.084 | level 0.16 0.31 | quiet passed 1.000 loud 1.07 | fancysame 0.905 0.951
+wall seed 5017 day 2.6 familiar 0.779 new 0.860
+mode 1 seed 5017 day 3 | familiar fancy 0.968 hand 0.947 | new fancy 0.950 hand 0.811 | never fancy 0.366 hand 0.278 | level 0.17 0.30 | quiet passed 1.000 loud 1.06 | fancysame 0.964 0.947
+wall seed 5017 day 3 familiar 0.869 new 0.767
+mode 1 seed 5017 day 9.6 | familiar fancy 0.860 hand 0.836 | new fancy 0.960 hand 0.936 | never fancy 0.039 hand -0.075 | level 0.12 0.31 | quiet passed 1.000 loud 1.10 | fancysame 0.842 0.952
+wall seed 5017 day 9.6 familiar 0.764 new 0.858
+mode 1 seed 5017 day 10 | familiar fancy 0.956 hand 0.923 | new fancy 0.954 hand 0.937 | never fancy 0.100 hand -0.009 | level 0.16 0.30 | quiet passed 1.000 loud 1.08 | fancysame 0.951 0.951
+wall seed 5017 day 10 familiar 0.847 new 0.874
+mode 1 seed 5017 day 29.6 | familiar fancy 0.854 hand 0.839 | new fancy 0.974 hand 0.964 | never fancy 0.135 hand 0.014 | level 0.13 0.34 | quiet passed 1.000 loud 1.09 | fancysame 0.834 0.972
+wall seed 5017 day 29.6 familiar 0.775 new 0.892
+mode 1 seed 5017 day 30 | familiar fancy 0.962 hand 0.954 | new fancy 0.953 hand 0.927 | never fancy 0.111 hand -0.002 | level 0.21 0.27 | quiet passed 1.000 loud 1.01 | fancysame 0.959 0.947
+wall seed 5017 day 30 familiar 0.894 new 0.858
+mode 1 seed 5017 day 99.6 | familiar fancy 0.907 hand 0.863 | new fancy 0.962 hand 0.913 | never fancy 0.163 hand 0.129 | level 0.10 0.33 | quiet passed 1.000 loud 1.09 | fancysame 0.897 0.957
+wall seed 5017 day 99.6 familiar 0.813 new 0.837
+mode 1 seed 5017 day 100 | familiar fancy 0.963 hand 0.933 | new fancy 0.972 hand 0.932 | never fancy 0.236 hand 0.098 | level 0.17 0.26 | quiet passed 1.000 loud 1.05 | fancysame 0.959 0.970
+wall seed 5017 day 100 familiar 0.847 new 0.868
+mode 1 seed 5018 day 0.6 | familiar fancy 0.848 hand 0.820 | new fancy 0.868 hand 0.855 | never fancy -0.015 hand -0.105 | level 0.26 0.40 | quiet passed 1.000 loud 1.08 | fancysame 0.826 0.860
+wall seed 5018 day 0.6 familiar 0.754 new 0.796
+mode 1 seed 5018 day 1 | familiar fancy 0.945 hand 0.915 | new fancy 0.978 hand 0.971 | never fancy 0.167 hand 0.072 | level 0.24 0.38 | quiet passed 1.000 loud 1.09 | fancysame 0.938 0.975
+wall seed 5018 day 1 familiar 0.850 new 0.890
+mode 1 seed 5018 day 2.6 | familiar fancy 0.898 hand 0.873 | new fancy 0.922 hand 0.869 | never fancy 0.093 hand 0.052 | level 0.16 0.31 | quiet passed 1.000 loud 0.98 | fancysame 0.885 0.917
+wall seed 5018 day 2.6 familiar 0.810 new 0.813
+mode 1 seed 5018 day 3 | familiar fancy 0.945 hand 0.890 | new fancy 0.953 hand 0.931 | never fancy 0.195 hand 0.094 | level 0.18 0.28 | quiet passed 1.000 loud 0.99 | fancysame 0.936 0.949
+wall seed 5018 day 3 familiar 0.828 new 0.855
+mode 1 seed 5018 day 9.6 | familiar fancy 0.809 hand 0.777 | new fancy 0.979 hand 0.973 | never fancy 0.054 hand -0.006 | level 0.15 0.32 | quiet passed 1.000 loud 0.98 | fancysame 0.782 0.977
+wall seed 5018 day 9.6 familiar 0.713 new 0.892
+mode 1 seed 5018 day 10 | familiar fancy 0.880 hand 0.820 | new fancy 0.983 hand 0.979 | never fancy 0.250 hand 0.158 | level 0.21 0.28 | quiet passed 1.000 loud 0.99 | fancysame 0.859 0.982
+wall seed 5018 day 10 familiar 0.742 new 0.894
+mode 1 seed 5018 day 29.6 | familiar fancy 0.817 hand 0.769 | new fancy 0.972 hand 0.961 | never fancy 0.147 hand 0.103 | level 0.12 0.41 | quiet passed 1.000 loud 0.99 | fancysame 0.781 0.968
+wall seed 5018 day 29.6 familiar 0.706 new 0.886
+mode 1 seed 5018 day 30 | familiar fancy 0.899 hand 0.854 | new fancy 0.971 hand 0.951 | never fancy 0.156 hand 0.072 | level 0.17 0.32 | quiet passed 1.000 loud 0.99 | fancysame 0.886 0.968
+wall seed 5018 day 30 familiar 0.804 new 0.867
+mode 1 seed 5018 day 99.6 | familiar fancy 0.918 hand 0.867 | new fancy 0.984 hand 0.978 | never fancy 0.073 hand 0.006 | level 0.13 0.35 | quiet passed 1.000 loud 0.99 | fancysame 0.906 0.982
+wall seed 5018 day 99.6 familiar 0.805 new 0.899
+mode 1 seed 5018 day 100 | familiar fancy 0.897 hand 0.850 | new fancy 0.977 hand 0.968 | never fancy 0.091 hand -0.080 | level 0.20 0.27 | quiet passed 1.000 loud 0.99 | fancysame 0.884 0.976
+wall seed 5018 day 100 familiar 0.786 new 0.886
+mode 1 seed 5019 day 0.6 | familiar fancy 0.799 hand 0.778 | new fancy 0.919 hand 0.769 | never fancy -0.010 hand -0.065 | level 0.23 0.47 | quiet passed 1.000 loud 1.13 | fancysame 0.791 0.909
+wall seed 5019 day 0.6 familiar 0.705 new 0.723
+mode 1 seed 5019 day 1 | familiar fancy 0.901 hand 0.884 | new fancy 0.984 hand 0.963 | never fancy 0.049 hand -0.036 | level 0.24 0.42 | quiet passed 1.000 loud 1.10 | fancysame 0.887 0.983
+wall seed 5019 day 1 familiar 0.828 new 0.897
+mode 1 seed 5019 day 2.6 | familiar fancy 0.872 hand 0.839 | new fancy 0.966 hand 0.957 | never fancy 0.193 hand 0.097 | level 0.09 0.33 | quiet passed 1.000 loud 1.00 | fancysame 0.850 0.962
+wall seed 5019 day 2.6 familiar 0.757 new 0.869
+mode 1 seed 5019 day 3 | familiar fancy 0.922 hand 0.899 | new fancy 0.974 hand 0.966 | never fancy 0.274 hand 0.166 | level 0.18 0.27 | quiet passed 1.000 loud 0.96 | fancysame 0.908 0.971
+wall seed 5019 day 3 familiar 0.818 new 0.898
+mode 1 seed 5019 day 9.6 | familiar fancy 0.797 hand 0.746 | new fancy 0.971 hand 0.896 | never fancy 0.125 hand 0.119 | level 0.08 0.33 | quiet passed 1.000 loud 1.02 | fancysame 0.767 0.966
+wall seed 5019 day 9.6 familiar 0.701 new 0.828
+mode 1 seed 5019 day 10 | familiar fancy 0.893 hand 0.867 | new fancy 0.956 hand 0.875 | never fancy 0.063 hand -0.035 | level 0.20 0.29 | quiet passed 1.000 loud 1.01 | fancysame 0.879 0.951
+wall seed 5019 day 10 familiar 0.802 new 0.810
+mode 1 seed 5019 day 29.6 | familiar fancy 0.829 hand 0.743 | new fancy 0.980 hand 0.935 | never fancy 0.218 hand 0.134 | level 0.07 0.36 | quiet passed 1.000 loud 1.01 | fancysame 0.778 0.980
+wall seed 5019 day 29.6 familiar 0.681 new 0.880
+mode 1 seed 5019 day 30 | familiar fancy 0.866 hand 0.842 | new fancy 0.963 hand 0.952 | never fancy 0.198 hand 0.005 | level 0.16 0.28 | quiet passed 1.000 loud 0.94 | fancysame 0.844 0.959
+wall seed 5019 day 30 familiar 0.776 new 0.860
+mode 1 seed 5019 day 99.6 | familiar fancy 0.601 hand 0.498 | new fancy 0.954 hand 0.947 | never fancy 0.039 hand -0.118 | level 0.07 0.35 | quiet passed 1.000 loud 1.01 | fancysame 0.507 0.953
+wall seed 5019 day 99.6 familiar 0.453 new 0.872
+mode 1 seed 5019 day 100 | familiar fancy 0.838 hand 0.786 | new fancy 0.975 hand 0.903 | never fancy 0.295 hand 0.179 | level 0.19 0.28 | quiet passed 1.000 loud 0.97 | fancysame 0.819 0.973
+wall seed 5019 day 100 familiar 0.731 new 0.837
+mode 1 seed 5020 day 0.6 | familiar fancy 0.945 hand 0.932 | new fancy 0.886 hand 0.849 | never fancy 0.001 hand -0.085 | level 0.29 0.43 | quiet passed 1.000 loud 1.12 | fancysame 0.940 0.868
+wall seed 5020 day 0.6 familiar 0.877 new 0.767
+mode 1 seed 5020 day 1 | familiar fancy 0.983 hand 0.976 | new fancy 0.957 hand 0.943 | never fancy 0.166 hand 0.068 | level 0.23 0.40 | quiet passed 1.000 loud 1.15 | fancysame 0.980 0.950
+wall seed 5020 day 1 familiar 0.863 new 0.870
+mode 1 seed 5020 day 2.6 | familiar fancy 0.882 hand 0.872 | new fancy 0.968 hand 0.954 | never fancy -0.013 hand -0.095 | level 0.17 0.32 | quiet passed 1.000 loud 1.00 | fancysame 0.872 0.963
+wall seed 5020 day 2.6 familiar 0.820 new 0.860
+mode 1 seed 5020 day 3 | familiar fancy 0.820 hand 0.809 | new fancy 0.960 hand 0.949 | never fancy 0.124 hand 0.055 | level 0.18 0.29 | quiet passed 1.000 loud 1.02 | fancysame 0.810 0.954
+wall seed 5020 day 3 familiar 0.750 new 0.891
+mode 1 seed 5020 day 9.6 | familiar fancy 0.898 hand 0.879 | new fancy 0.980 hand 0.971 | never fancy 0.200 hand 0.097 | level 0.15 0.32 | quiet passed 1.000 loud 1.01 | fancysame 0.881 0.978
+wall seed 5020 day 9.6 familiar 0.792 new 0.908
+mode 1 seed 5020 day 10 | familiar fancy 0.840 hand 0.824 | new fancy 0.909 hand 0.894 | never fancy 0.088 hand -0.046 | level 0.20 0.28 | quiet passed 1.000 loud 1.04 | fancysame 0.824 0.901
+wall seed 5020 day 10 familiar 0.742 new 0.828
+mode 1 seed 5020 day 29.6 | familiar fancy 0.928 hand 0.914 | new fancy 0.911 hand 0.897 | never fancy 0.143 hand 0.053 | level 0.13 0.34 | quiet passed 1.000 loud 1.01 | fancysame 0.920 0.899
+wall seed 5020 day 29.6 familiar 0.852 new 0.819
+mode 1 seed 5020 day 30 | familiar fancy 0.844 hand 0.833 | new fancy 0.962 hand 0.951 | never fancy 0.193 hand 0.126 | level 0.18 0.29 | quiet passed 1.000 loud 1.02 | fancysame 0.837 0.957
+wall seed 5020 day 30 familiar 0.784 new 0.886
+mode 1 seed 5020 day 99.6 | familiar fancy 0.970 hand 0.960 | new fancy 0.972 hand 0.963 | never fancy 0.115 hand 0.021 | level 0.13 0.37 | quiet passed 1.000 loud 1.01 | fancysame 0.967 0.967
+wall seed 5020 day 99.6 familiar 0.895 new 0.861
+mode 1 seed 5020 day 100 | familiar fancy 0.829 hand 0.816 | new fancy 0.958 hand 0.946 | never fancy 0.186 hand 0.103 | level 0.18 0.30 | quiet passed 1.000 loud 1.01 | fancysame 0.817 0.952
+wall seed 5020 day 100 familiar 0.741 new 0.855
+mode 1 seed 5021 day 0.6 | familiar fancy 0.658 hand 0.651 | new fancy 0.985 hand 0.937 | never fancy -0.015 hand -0.087 | level 0.10 0.45 | quiet passed 1.000 loud 1.06 | fancysame 0.664 0.985
+wall seed 5021 day 0.6 familiar 0.598 new 0.869
+mode 1 seed 5021 day 1 | familiar fancy 0.738 hand 0.672 | new fancy 0.956 hand 0.951 | never fancy 0.190 hand 0.076 | level 0.14 0.38 | quiet passed 1.000 loud 1.04 | fancysame 0.676 0.953
+wall seed 5021 day 1 familiar 0.623 new 0.891
+mode 1 seed 5021 day 2.6 | familiar fancy 0.736 hand 0.708 | new fancy 0.972 hand 0.967 | never fancy 0.159 hand 0.054 | level 0.05 0.38 | quiet passed 1.000 loud 0.98 | fancysame 0.703 0.971
+wall seed 5021 day 2.6 familiar 0.660 new 0.893
+mode 1 seed 5021 day 3 | familiar fancy 0.895 hand 0.885 | new fancy 0.976 hand 0.960 | never fancy 0.087 hand -0.062 | level 0.07 0.34 | quiet passed 1.000 loud 0.92 | fancysame 0.897 0.975
+wall seed 5021 day 3 familiar 0.837 new 0.905
+mode 1 seed 5021 day 9.6 | familiar fancy 0.692 hand 0.608 | new fancy 0.963 hand 0.931 | never fancy 0.109 hand 0.004 | level 0.04 0.39 | quiet passed 1.000 loud 1.00 | fancysame 0.619 0.952
+wall seed 5021 day 9.6 familiar 0.543 new 0.838
+mode 1 seed 5021 day 10 | familiar fancy 0.875 hand 0.836 | new fancy 0.978 hand 0.963 | never fancy 0.298 hand 0.245 | level 0.09 0.29 | quiet passed 1.000 loud 0.93 | fancysame 0.858 0.977
+wall seed 5021 day 10 familiar 0.752 new 0.896
+mode 1 seed 5021 day 29.6 | familiar fancy 0.610 hand 0.582 | new fancy 0.951 hand 0.939 | never fancy 0.067 hand -0.025 | level 0.04 0.39 | quiet passed 1.000 loud 1.00 | fancysame 0.578 0.947
+wall seed 5021 day 29.6 familiar 0.527 new 0.880
+mode 1 seed 5021 day 30 | familiar fancy 0.816 hand 0.792 | new fancy 0.971 hand 0.961 | never fancy 0.097 hand 0.001 | level 0.07 0.30 | quiet passed 1.000 loud 1.03 | fancysame 0.814 0.967
+wall seed 5021 day 30 familiar 0.733 new 0.882
+mode 1 seed 5021 day 99.6 | familiar fancy 0.799 hand 0.752 | new fancy 0.982 hand 0.971 | never fancy 0.170 hand 0.076 | level 0.04 0.39 | quiet passed 1.000 loud 1.00 | fancysame 0.786 0.981
+wall seed 5021 day 99.6 familiar 0.695 new 0.908
+mode 1 seed 5021 day 100 | familiar fancy 0.832 hand 0.802 | new fancy 0.973 hand 0.959 | never fancy 0.124 hand 0.048 | level 0.09 0.32 | quiet passed 1.000 loud 1.02 | fancysame 0.814 0.970
+wall seed 5021 day 100 familiar 0.711 new 0.879
+mode 1 seed 5022 day 0.6 | familiar fancy 0.802 hand 0.687 | new fancy 0.975 hand 0.950 | never fancy 0.159 hand 0.037 | level 0.27 0.44 | quiet passed 1.000 loud 1.08 | fancysame 0.747 0.973
+wall seed 5022 day 0.6 familiar 0.624 new 0.870
+mode 1 seed 5022 day 1 | familiar fancy 0.850 hand 0.767 | new fancy 0.980 hand 0.972 | never fancy 0.169 hand 0.055 | level 0.24 0.43 | quiet passed 1.000 loud 1.08 | fancysame 0.836 0.978
+wall seed 5022 day 1 familiar 0.717 new 0.891
+mode 1 seed 5022 day 2.6 | familiar fancy 0.833 hand 0.776 | new fancy 0.909 hand 0.894 | never fancy 0.191 hand 0.114 | level 0.13 0.34 | quiet passed 1.000 loud 0.97 | fancysame 0.804 0.903
+wall seed 5022 day 2.6 familiar 0.686 new 0.828
+mode 1 seed 5022 day 3 | familiar fancy 0.890 hand 0.857 | new fancy 0.970 hand 0.964 | never fancy 0.264 hand 0.128 | level 0.20 0.29 | quiet passed 1.000 loud 0.97 | fancysame 0.868 0.966
+wall seed 5022 day 3 familiar 0.782 new 0.890
+mode 1 seed 5022 day 9.6 | familiar fancy 0.744 hand 0.664 | new fancy 0.969 hand 0.963 | never fancy 0.130 hand 0.004 | level 0.14 0.34 | quiet passed 1.000 loud 0.98 | fancysame 0.695 0.966
+wall seed 5022 day 9.6 familiar 0.600 new 0.900
+mode 1 seed 5022 day 10 | familiar fancy 0.880 hand 0.839 | new fancy 0.945 hand 0.923 | never fancy 0.233 hand 0.128 | level 0.17 0.30 | quiet passed 1.000 loud 0.98 | fancysame 0.852 0.940
+wall seed 5022 day 10 familiar 0.760 new 0.854
+mode 1 seed 5022 day 29.6 | familiar fancy 0.831 hand 0.793 | new fancy 0.975 hand 0.968 | never fancy 0.194 hand 0.111 | level 0.12 0.34 | quiet passed 1.000 loud 0.98 | fancysame 0.796 0.972
+wall seed 5022 day 29.6 familiar 0.731 new 0.877
+mode 1 seed 5022 day 30 | familiar fancy 0.831 hand 0.745 | new fancy 0.953 hand 0.930 | never fancy 0.310 hand 0.176 | level 0.19 0.30 | quiet passed 1.000 loud 0.95 | fancysame 0.799 0.950
+wall seed 5022 day 30 familiar 0.680 new 0.859
+mode 1 seed 5022 day 99.6 | familiar fancy 0.738 hand 0.700 | new fancy 0.964 hand 0.952 | never fancy 0.253 hand 0.172 | level 0.10 0.35 | quiet passed 1.000 loud 0.98 | fancysame 0.701 0.959
+wall seed 5022 day 99.6 familiar 0.643 new 0.875
+mode 1 seed 5022 day 100 | familiar fancy 0.814 hand 0.718 | new fancy 0.949 hand 0.930 | never fancy 0.091 hand 0.002 | level 0.20 0.29 | quiet passed 1.000 loud 0.94 | fancysame 0.759 0.942
+wall seed 5022 day 100 familiar 0.646 new 0.856
+mode 1 seed 5023 day 0.6 | familiar fancy 0.943 hand 0.922 | new fancy 0.963 hand 0.930 | never fancy 0.169 hand 0.124 | level 0.25 0.41 | quiet passed 1.000 loud 1.10 | fancysame 0.934 0.958
+wall seed 5023 day 0.6 familiar 0.838 new 0.849
+mode 1 seed 5023 day 1 | familiar fancy 0.952 hand 0.940 | new fancy 0.931 hand 0.913 | never fancy 0.242 hand 0.210 | level 0.23 0.38 | quiet passed 1.000 loud 1.07 | fancysame 0.945 0.922
+wall seed 5023 day 1 familiar 0.871 new 0.834
+mode 1 seed 5023 day 2.6 | familiar fancy 0.917 hand 0.909 | new fancy 0.968 hand 0.959 | never fancy 0.025 hand 0.004 | level 0.16 0.30 | quiet passed 1.000 loud 1.00 | fancysame 0.903 0.964
+wall seed 5023 day 2.6 familiar 0.826 new 0.883
+mode 1 seed 5023 day 3 | familiar fancy 0.798 hand 0.591 | new fancy 0.915 hand 0.886 | never fancy 0.100 hand 0.025 | level 0.15 0.29 | quiet passed 1.000 loud 0.97 | fancysame 0.791 0.903
+wall seed 5023 day 3 familiar 0.550 new 0.817
+mode 1 seed 5023 day 9.6 | familiar fancy 0.893 hand 0.866 | new fancy 0.919 hand 0.891 | never fancy 0.022 hand -0.027 | level 0.15 0.31 | quiet passed 1.000 loud 1.01 | fancysame 0.879 0.908
+wall seed 5023 day 9.6 familiar 0.793 new 0.827
+mode 1 seed 5023 day 10 | familiar fancy 0.841 hand 0.705 | new fancy 0.975 hand 0.967 | never fancy 0.143 hand 0.083 | level 0.20 0.29 | quiet passed 1.000 loud 0.97 | fancysame 0.841 0.972
+wall seed 5023 day 10 familiar 0.655 new 0.894
+mode 1 seed 5023 day 29.6 | familiar fancy 0.881 hand 0.830 | new fancy 0.946 hand 0.924 | never fancy 0.264 hand 0.160 | level 0.14 0.32 | quiet passed 1.000 loud 1.01 | fancysame 0.866 0.939
+wall seed 5023 day 29.6 familiar 0.784 new 0.860
+mode 1 seed 5023 day 30 | familiar fancy 0.804 hand 0.626 | new fancy 0.973 hand 0.939 | never fancy 0.133 hand 0.011 | level 0.17 0.29 | quiet passed 1.000 loud 0.98 | fancysame 0.784 0.971
+wall seed 5023 day 30 familiar 0.564 new 0.876
+mode 1 seed 5023 day 99.6 | familiar fancy 0.885 hand 0.865 | new fancy 0.955 hand 0.937 | never fancy 0.076 hand -0.012 | level 0.11 0.35 | quiet passed 1.000 loud 1.01 | fancysame 0.875 0.949
+wall seed 5023 day 99.6 familiar 0.793 new 0.871
+mode 1 seed 5023 day 100 | familiar fancy 0.814 hand 0.540 | new fancy 0.953 hand 0.944 | never fancy 0.091 hand 0.001 | level 0.20 0.29 | quiet passed 1.000 loud 0.98 | fancysame 0.808 0.947
+wall seed 5023 day 100 familiar 0.505 new 0.864
+mode 1 seed 5024 day 0.6 | familiar fancy 0.757 hand 0.667 | new fancy 0.944 hand 0.914 | never fancy 0.010 hand -0.068 | level 0.20 0.43 | quiet passed 0.999 loud 1.13 | fancysame 0.729 0.941
+wall seed 5024 day 0.6 familiar 0.621 new 0.854
+mode 1 seed 5024 day 1 | familiar fancy 0.867 hand 0.797 | new fancy 0.950 hand 0.939 | never fancy 0.122 hand -0.011 | level 0.23 0.42 | quiet passed 1.000 loud 1.16 | fancysame 0.849 0.945
+wall seed 5024 day 1 familiar 0.729 new 0.865
+mode 1 seed 5024 day 2.6 | familiar fancy 0.825 hand 0.789 | new fancy 0.900 hand 0.887 | never fancy 0.185 hand 0.146 | level 0.15 0.31 | quiet passed 1.000 loud 1.00 | fancysame 0.790 0.892
+wall seed 5024 day 2.6 familiar 0.724 new 0.813
+mode 1 seed 5024 day 3 | familiar fancy 0.908 hand 0.872 | new fancy 0.956 hand 0.951 | never fancy 0.244 hand 0.095 | level 0.20 0.27 | quiet passed 1.000 loud 1.02 | fancysame 0.898 0.952
+wall seed 5024 day 3 familiar 0.792 new 0.877
+mode 1 seed 5024 day 9.6 | familiar fancy 0.774 hand 0.728 | new fancy 0.972 hand 0.959 | never fancy 0.178 hand 0.041 | level 0.12 0.33 | quiet passed 1.000 loud 1.02 | fancysame 0.751 0.970
+wall seed 5024 day 9.6 familiar 0.684 new 0.890
+mode 1 seed 5024 day 10 | familiar fancy 0.835 hand 0.775 | new fancy 0.971 hand 0.966 | never fancy 0.304 hand 0.233 | level 0.21 0.30 | quiet passed 1.000 loud 1.00 | fancysame 0.813 0.967
+wall seed 5024 day 10 familiar 0.720 new 0.882
+mode 1 seed 5024 day 29.6 | familiar fancy 0.752 hand 0.709 | new fancy 0.973 hand 0.965 | never fancy 0.175 hand 0.103 | level 0.13 0.33 | quiet passed 1.000 loud 1.01 | fancysame 0.711 0.972
+wall seed 5024 day 29.6 familiar 0.638 new 0.887
+mode 1 seed 5024 day 30 | familiar fancy 0.853 hand 0.792 | new fancy 0.961 hand 0.945 | never fancy 0.267 hand 0.186 | level 0.18 0.29 | quiet passed 1.000 loud 0.96 | fancysame 0.823 0.956
+wall seed 5024 day 30 familiar 0.723 new 0.871
+mode 1 seed 5024 day 99.6 | familiar fancy 0.795 hand 0.755 | new fancy 0.981 hand 0.975 | never fancy 0.156 hand 0.072 | level 0.09 0.34 | quiet passed 1.000 loud 1.01 | fancysame 0.760 0.978
+wall seed 5024 day 99.6 familiar 0.689 new 0.903
+mode 1 seed 5024 day 100 | familiar fancy 0.858 hand 0.822 | new fancy 0.962 hand 0.955 | never fancy 0.169 hand 0.055 | level 0.19 0.27 | quiet passed 1.000 loud 0.98 | fancysame 0.829 0.957
+wall seed 5024 day 100 familiar 0.740 new 0.855
