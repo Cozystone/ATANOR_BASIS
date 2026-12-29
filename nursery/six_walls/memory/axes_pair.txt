@@ -1,0 +1,2 @@
+brain out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt numbers 281714 gift pair_learn | rooms a copy 128 | voices heard are written (16, 64, 128, 26) | right in the rooms, all looks 0.230
+axes from 2048 rooms, 33 s | the push adds up the same along both sets of axes: 1.0000 | card at most 2.67 GB

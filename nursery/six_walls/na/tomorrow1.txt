@@ -1,1 +1,17 @@
 04:36:37 START ['3', '270', '21', '60', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt', 'out/snap/one5_yIL892ADGHKNPRJm_4284_u300.pt', 'out/snap/sib1_yIL892ADGHKNPRJm_4286_u24.pt'] eta 0.5 mix 0.8
+believed most after 3 days (first brain): SP+CP: LP 0.80 old 0.10 8 0.01 13 0.01 / SN+CN: LS 0.63 old 0.17 13 0.09 7 0.03 / SL+CL: LA 0.76 old 0.12 0 0.01 9 0.01 / PN: PS 0.75 old 0.13 4 0.03 8 0.01 / PL: PA 0.53 old 0.28 14 0.09 P 0.01 / SC: LL 0.69 old 0.17 2 0.02 5 0.01 / SC+SP+SL+SN+: old 0.22 LP 0.15 LA 0.13 LS 0.10 / SC+SP+SL+SN+: LP 0.18 LA 0.17 old 0.15 LS 0.14 / child: old 0.65 13 0.03 7 0.03 14 0.02
+Traceback (most recent call last):
+  File "WORK\na_check\tomorrow.py", line 24, in <module>
+    table('tomorrow'); a_day([(REST('+'.join(r)).split('+') if len(r) < 9 else r) for _, r, _ in ALLARM], DICE * 1000 + 99); table('after one day of the other kinds'); print('END', time.strftime('%H:%M:%S'))
+    ~~~~~^^^^^^^^^^^^
+  File "WORK\na_check\tomorrow.py", line 7, in table
+    x = exam2(NINE.split('+')); old = {k: Y.lives(p, [(k, XN)], OP, 515002, True, floors=(.2,))[k][0] for k in list(CHILD) + list(NEVER)}; seen.clear(); take.clear()
+                                          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK\nursery\fast9\anyroom.py", line 18, in lives
+    lg, v, _, st = J.beat(p, V(look), V(store), V(lamp), V(sound), V(felt), st, op); lp = lg.reshape(N, A).log_softmax(1); a = torch.multinomial(lp.exp(), 1, generator=g)[:, 0] if act else lp.argmax(1)
+                   ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 11, in beat
+  File "WORK\nursery\fast9\plain_5.py", line 72, in beat
+    o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', h))).view(M, n, A, 2) + t; w = o[..., 0]; w = w - w.mean(2, keepdim=True)
+                                                                                                             ^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 86.00 MiB. GPU 0 has a total capacity of 15.92 GiB of which 11.76 GiB is free. 2.80 GiB allowed; Of the allocated memory 2.64 GiB is allocated by PyTorch, and 109.15 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

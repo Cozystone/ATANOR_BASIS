@@ -1,0 +1,11 @@
+"""(seat 기억) the walker alone, no card: a home that stays, the chances and the belief written down"""
+import os, sys, subprocess, numpy as np, time; os.chdir('WORK/nursery'); os.environ.update(CPU='1', CUDA_VISIBLE_DEVICES='-1', FOOD='1', GIFTDIR='pair_learn', PAIRS='1', SHEETS='16', ROOMFILES='roomLot,roomTie', CHANCES='1', HAND='1'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live', '../na_check']; sys.argv = ['x', '-']
+import gift, torch, plain_5 as J, infant2 as I, roomTie; from multiprocessing.connection import Listener
+torch.set_num_threads(3); M = 3; p = J.load(['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] * M); pipe = rf'\\.\pipe\try_{os.getpid()}'; h = Listener(pipe, family='AF_PIPE'); q = subprocess.Popen([sys.executable, 'night/live/flock.py', pipe, str(M), '5', '3']); C = h.accept(); assert C.recv() == 'up'
+brain = {k: v.contiguous().numpy() for k, v in p.items() if k != 'eye' and torch.is_tensor(v)}; t0 = time.time(); H = '\u2302'
+for r, vis in enumerate((['www', H * 3, 'kkk', H * 3], [H * 3] * 4, [H * 3] * 4)):
+    if r == 2: C.send(('shift', 1)); roomTie.SHIFT[0] = 1; print('another one hurts')
+    C.send((brain, vis)); L, y, b = C.recv(); hm = L[0, :, 55].astype(int) == ord(H); a = L[:, hm, 51].astype(int); ok = L[:, hm, 56]; print('L', L.shape, 'voices', J.GV, 'width', 59 + J.GV + 4, '| chances add up', float(np.abs(L[..., -4:].sum(-1) - 1).max()), '| belief adds up', b.sum(1), '| at home fed', ok.mean(1).round(2), 'rests', (a == 3).mean(1).round(2), 'hurt', (1 - ok.mean(1) - (a == 3).mean(1)).round(3), 'hurt in the first 16 looks there', ((a < 3) & (ok == 0))[:, :16].sum(1), '| belly', L[:, hm, 32].mean(1).round(2))
+    print('   savour at home on what feeds / hurts:', sorted({round(float(v), 2) for v in L[:, hm, 53][ok > 0]})[:3], sorted({round(float(v), 2) for v in L[:, hm, 53][(ok == 0) & (a < 3)]})[:3], '| sound heard at', float((np.abs(L[:, hm, 24:32]).sum(2) > 0).mean().round(2)))
+with torch.no_grad(): print('empty mind at home: red blue yellow rest', roomTie.asked(J, gift.OP, p).numpy().round(3).tolist(), '| hurts at each', roomTie.bad_of(torch.arange(M)).tolist())
+C.send(None); q.wait(); print('%.0f s' % (time.time() - t0))

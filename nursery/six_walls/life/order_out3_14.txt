@@ -1,0 +1,22 @@
+2026-12-30 04:59:26 out3 part 14 | 64 lives a brain, 1200 looks from a newborn memory, dice 26 | harm by lot | things where they stood at home
+                               lived | right when 1   when 2 |  lean | asked  rest
+as it was born                     - |   0.63        0.49  | -0.14 |  2195  0.11
+^/0/2e-5/turn*5+grow               - |   0.63        0.41  | -0.22 |  1943  0.20
+^/0/2e-5/turn*5+grow               - |   0.61        0.48  | -0.13 |  2318  0.05
+^/0/2e-5/turn*5+grow               - |   0.72        0.46  | -0.26 |   884  0.64
+^/.25/2e-5/turn*5+grow             - |   0.41        0.76  | +0.34 |  2350  0.02
+^/.25/2e-5/turn*5+grow             - |   0.32        0.79  | +0.47 |  2414  0.03
+^/.25/2e-5/dreamC*1                - |   0.63        0.48  | -0.15 |  2388  0.06
+</.25/2e-5/turn*5+grow             1 |   0.99        0.16  | -0.83 |  2468  0.01
+]/.25/2e-5/turn*5+grow             1 |   0.96        0.25  | -0.71 |  2427  0.02
+</.25/2e-5/turn*5+grow             1 |   0.93        0.29  | -0.65 |  2375  0.02
+]/.25/2e-5/turn*5+grow             1 |   0.97        0.45  | -0.52 |  2443  0.02
+</.25/4e-5/dreamF*4                1 |   0.95        0.28  | -0.67 |  2430  0.02
+[/.25/2e-5/turn*5+grow             2 |   0.15        0.98  | +0.83 |  2409  0.01
+{/.25/2e-5/turn*5+grow             2 |   0.15        0.99  | +0.84 |  2519  0.01
+[/.25/2e-5/turn*5+grow             2 |   0.23        0.98  | +0.74 |  2450  0.02
+{/.25/2e-5/turn*5+grow             2 |   0.12        0.98  | +0.86 |  2471  0.01
+[/.25/4e-5/dreamF*4                2 |   0.27        0.95  | +0.68 |  2385  0.01
+.25/2e-5/turn*5+grow         lived 2: +0.83 +0.84 +0.74 +0.86 (mean +0.82)   lived 1: -0.83 -0.71 -0.65 -0.52 (mean -0.68)   apart +1.49   lowest of 2 above highest of 1: True
+.25/4e-5/dreamF*4            lived 2: +0.68 (mean +0.68)   lived 1: -0.67 (mean -0.67)   apart +1.35   lowest of 2 above highest of 1: True
+49 s

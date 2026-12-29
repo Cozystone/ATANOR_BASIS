@@ -8,3 +8,20 @@
      turn  0.801 0.799 0.800 0.795 | old -0.001 | steadiness by quarters of the time 0.0768 0.0543 0.0369 0.0163
      turn_g 0.796 0.794 0.796 0.797 | old -0.005 | steadiness by quarters of the time 0.0659 0.0571 0.0369 0.0178
   208s c span   8 | adam:8e-05 0.758 | turn:8e-05 0.777 | turn_g:8e-05 0.792 | turn:4e-04 0.804 | turn_g:4e-04 0.805 | steadiness 0.011 0.018 0.019 0.006 0.007
+  232s c span  16 | adam:8e-05 0.787 | turn:8e-05 0.795 | turn_g:8e-05 0.813 | turn:4e-04 0.828 | turn_g:4e-04 0.832 | steadiness 0.015 0.027 0.020 0.010 0.012
+  268s c span  32 | adam:8e-05 0.823 | turn:8e-05 0.818 | turn_g:8e-05 0.840 | turn:4e-04 0.862 | turn_g:4e-04 0.863 | steadiness 0.022 0.036 0.024 0.015 0.017
+  334s c span  64 | adam:8e-05 0.856 | turn:8e-05 0.851 | turn_g:8e-05 0.867 | turn:4e-04 0.893 | turn_g:4e-04 0.897 | steadiness 0.017 0.030 0.023 0.013 0.015
+ 345s 2. c (at first 0.764) after spans [8, 16, 32, 64]
+     adam  0.758 0.787 0.823 0.856 | old -0.037 | steadiness by quarters of the time 0.0126 0.0201 0.0203 0.0174
+     turn  0.792 0.814 0.843 0.875 | old -0.011 | steadiness by quarters of the time 0.0132 0.0233 0.0242 0.0216
+     turn_g 0.799 0.824 0.853 0.884 | old -0.006 | steadiness by quarters of the time 0.0133 0.0185 0.0214 0.0192
+  373s 7 span   8 | adam:8e-05 0.817 | turn:8e-05 0.876 | turn_g:8e-05 0.857 | turn:4e-04 0.912 | turn_g:4e-04 0.897 | steadiness 0.016 0.010 0.009 0.007 0.010
+  395s 7 span  16 | adam:8e-05 0.824 | turn:8e-05 0.937 | turn_g:8e-05 0.922 | turn:4e-04 0.955 | turn_g:4e-04 0.945 | steadiness 0.016 0.016 0.014 0.009 0.012
+  427s 7 span  32 | adam:8e-05 0.878 | turn:8e-05 0.962 | turn_g:8e-05 0.959 | turn:4e-04 0.967 | turn_g:4e-04 0.963 | steadiness 0.018 0.020 0.017 0.008 0.012
+  512s 7 span  64 | adam:8e-05 0.971 | turn:8e-05 0.977 | turn_g:8e-05 0.978 | turn:4e-04 0.968 | turn_g:4e-04 0.966 | steadiness 0.014 0.014 0.013 0.004 0.004
+ 529s 3. 7 (at first 0.741) after spans [8, 16, 32, 64]
+     adam  0.817 0.824 0.878 0.971 | old -0.061 | steadiness by quarters of the time 0.0153 0.0178 0.0191 0.0152
+     turn  0.896 0.947 0.965 0.972 | old -0.028 | steadiness by quarters of the time 0.0099 0.0136 0.0117 0.0089
+     turn_g 0.880 0.935 0.961 0.971 | old -0.013 | steadiness by quarters of the time 0.0111 0.0142 0.0112 0.0080
+left at the end: | adam V 0.625 c 0.848 7 0.971 | turn V 0.642 c 0.874 7 0.972 | turn_g V 0.771 c 0.883 7 0.971
+542 s, card 1.75 GB

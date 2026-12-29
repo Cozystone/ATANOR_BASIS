@@ -1,0 +1,11 @@
+room: waiting, place 10 of 10 (100 of 118 GB committed, card 9.8 GB)
+room: waiting, place 2 of 8 (107 of 118 GB committed, card 9.8 GB)
+room: in (92 of 116 GB committed, card 6.6 GB, need 3/2)
+new kinds read, 15 s
+old rooms yIL8 read, 23 s
+old rooms 92AD read, 29 s
+old rooms GHKN read, 35 s
+old rooms PRJm read, 41 s
+kept in smoke_last.pt; now: judge
+{'birth': {'c': 0.8299999833106995, '7': 0.9200000166893005, 'y': 0.9800000190734863, 'I': 0.9300000071525574}, 'wiped birth': {'c': 0.3400000035762787, '7': 0.25999999046325684}, 'half': {'c': (24, 0.85, 22), '7': (24, 0.93, 22)}, 'wiped half': {'c': (24, 0.34, 22), '7': (24, 0.25, 22)}, 'end': {'c': (24, 0.85, 22), '7': (24, 0.93, 22), 'y': (24, 0.98, 22), 'I': (24, 0.93, 22)}}
+REHEARSAL RAN THROUGH

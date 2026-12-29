@@ -1,0 +1,33 @@
+l law C wires learnt in the mouth 2996 core 176
+1 11s Two words a look: listened 0.455 nobody 0.458 reach 0.428 | words in a call 1.34 | the food 0.478 another 0.141 which one? 0.324 nothing 0.057 | looks in arms at which her hand would rest 0.021
+9 39s Two words a look: listened 0.603 nobody 0.787 reach 0.234 | words in a call 1.43 | the food 0.486 another 0.154 which one? 0.302 nothing 0.058 | looks in arms at which her hand would rest 0.021
+10 42s One words a look: listened 0.534 nobody 0.718 reach 0.149 | words in a call 1.44 | the food 0.339 another 0.341 which one? 0.0 nothing 0.32 | looks in arms at which her hand would rest 0.025
+18 63s One words a look: listened 0.492 nobody 0.727 reach 0.096 | words in a call 1.52 | the food 0.369 another 0.381 which one? 0.0 nothing 0.249 | looks in arms at which her hand would rest 0.025
+19 67s Two words a look: listened 0.598 nobody 0.879 reach 0.138 | words in a call 1.58 | the food 0.569 another 0.159 which one? 0.221 nothing 0.051 | looks in arms at which her hand would rest 0.021
+    seen {'new_food': 0.707, 'old_food': 0.072, 'third': 0.049, 'not_understood': 0.171, 'called': 1.0, 'words': 1.48, 'calls_by_six': [0.15, 0.3, 0.31, 0.32]}
+    hand {'new_food': 0.696, 'old_food': 0.069, 'third': 0.047, 'not_understood': 0.188, 'called': 1.0, 'words': 1.43, 'calls_by_six': [0.16, 0.29, 0.31, 0.32]}
+    nobody {'new_food': 0.707, 'old_food': 0.072, 'third': 0.049, 'not_understood': 0.171, 'called': 1.0, 'words': 1.48, 'calls_by_six': [0.21, 0.74, 0.68, 0.53, 0.3, 0.27, 0.26, 0.26]}
+    new {'food': 0.526, 'both': 0.526, 'words': 1.569, 'within12': 0.979, 'after': 1.007, 'then': 1.679, 'brings': 0.631}
+    old {'food': 0.573, 'both': 0.573, 'words': 1.609, 'within12': 0.987, 'after': 1.007, 'then': 1.736, 'brings': 0.705}
+27 109s Two words a look: listened 0.594 nobody 0.871 reach 0.141 | words in a call 1.64 | the food 0.58 another 0.177 which one? 0.192 nothing 0.051 | looks in arms at which her hand would rest 0.022
+28 112s One words a look: listened 0.468 nobody 0.635 reach 0.08 | words in a call 1.57 | the food 0.425 another 0.413 which one? 0.0 nothing 0.162 | looks in arms at which her hand would rest 0.024
+36 157s One words a look: listened 0.367 nobody 0.419 reach 0.057 | words in a call 1.53 | the food 0.409 another 0.446 which one? 0.0 nothing 0.144 | looks in arms at which her hand would rest 0.024
+37 167s Two words a look: listened 0.473 nobody 0.596 reach 0.1 | words in a call 1.62 | the food 0.555 another 0.19 which one? 0.205 nothing 0.049 | looks in arms at which her hand would rest 0.022
+45 235s Two words a look: listened 0.392 nobody 0.461 reach 0.081 | words in a call 1.63 | the food 0.561 another 0.2 which one? 0.193 nothing 0.046 | looks in arms at which her hand would rest 0.022
+46 238s One words a look: listened 0.241 nobody 0.257 reach 0.039 | words in a call 1.47 | the food 0.442 another 0.439 which one? 0.0 nothing 0.119 | looks in arms at which her hand would rest 0.024
+    seen {'new_food': 0.826, 'old_food': 0.069, 'third': 0.045, 'not_understood': 0.059, 'called': 1.0, 'words': 1.35, 'calls_by_six': [0.03, 0.21, 0.23, 0.22]}
+    hand {'new_food': 0.809, 'old_food': 0.065, 'third': 0.041, 'not_understood': 0.083, 'called': 0.999, 'words': 1.33, 'calls_by_six': [0.03, 0.17, 0.24, 0.23]}
+    nobody {'new_food': 0.826, 'old_food': 0.069, 'third': 0.045, 'not_understood': 0.06, 'called': 1.0, 'words': 1.35, 'calls_by_six': [0.03, 0.41, 0.29, 0.24, 0.09, 0.07, 0.07, 0.06]}
+    new {'food': 0.464, 'both': 0.464, 'words': 1.51, 'within12': 0.873, 'after': 1.006, 'then': 1.634, 'brings': 0.593}
+    old {'food': 0.559, 'both': 0.559, 'words': 1.59, 'within12': 0.964, 'after': 1.006, 'then': 1.674, 'brings': 0.65}
+54 306s One words a look: listened 0.209 nobody 0.2 reach 0.03 | words in a call 1.42 | the food 0.45 another 0.458 which one? 0.0 nothing 0.093 | looks in arms at which her hand would rest 0.025
+55 311s Two words a look: listened 0.345 nobody 0.377 reach 0.065 | words in a call 1.63 | the food 0.562 another 0.216 which one? 0.192 nothing 0.03 | looks in arms at which her hand would rest 0.02
+63 351s Two words a look: listened 0.333 nobody 0.346 reach 0.05 | words in a call 1.56 | the food 0.545 another 0.195 which one? 0.236 nothing 0.024 | looks in arms at which her hand would rest 0.022
+64 354s One words a look: listened 0.171 nobody 0.157 reach 0.023 | words in a call 1.34 | the food 0.483 another 0.457 which one? 0.0 nothing 0.061 | looks in arms at which her hand would rest 0.026
+72 395s One words a look: listened 0.172 nobody 0.15 reach 0.02 | words in a call 1.32 | the food 0.485 another 0.45 which one? 0.0 nothing 0.065 | looks in arms at which her hand would rest 0.025
+73 402s Two words a look: listened 0.334 nobody 0.356 reach 0.049 | words in a call 1.53 | the food 0.539 another 0.189 which one? 0.247 nothing 0.025 | looks in arms at which her hand would rest 0.021
+    seen {'new_food': 0.852, 'old_food': 0.071, 'third': 0.043, 'not_understood': 0.032, 'called': 0.999, 'words': 1.19, 'calls_by_six': [0.01, 0.18, 0.23, 0.21]}
+    hand {'new_food': 0.827, 'old_food': 0.067, 'third': 0.043, 'not_understood': 0.06, 'called': 0.997, 'words': 1.2, 'calls_by_six': [0.01, 0.13, 0.22, 0.24]}
+    nobody {'new_food': 0.852, 'old_food': 0.071, 'third': 0.044, 'not_understood': 0.032, 'called': 1.0, 'words': 1.19, 'calls_by_six': [0.01, 0.31, 0.18, 0.19, 0.05, 0.03, 0.02, 0.02]}
+    new {'food': 0.276, 'both': 0.276, 'words': 1.315, 'within12': 0.725, 'after': 1.003, 'then': 1.54, 'brings': 0.507}
+    old {'food': 0.335, 'both': 0.335, 'words': 1.35, 'within12': 0.926, 'after': 1.001, 'then': 1.632, 'brings': 0.613}

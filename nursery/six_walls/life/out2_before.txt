@@ -1,0 +1,18 @@
+out2, 12-30 03:31, written before it runs (seat life; a first start at 03:26 was stopped by me in its first minute to put the two homes with calls in).  Sixteen copies, two days each (28 parts of 6,144 looks), another dice (64).  Learning by the lead's flock_life.py (92943c74), only the days differ.
+Why the homes with calls: called_out1_6.txt, written 03:25: after ten hours in which nobody ever called, copies that go out still eat and still get up, but one in two of the quarter went to a call at once only .66 of the time (as it is: .89), and three others .17-.35: when called they rest.
+The recipe that goes to the child, if it holds:  '('/.25/2e-5/dreamR*1  = home with food that moves, some fifty true calls a day, a quarter of the day in rooms of childhood, a minute here and there, step 2e-5, a dream heard with weight 1.
+Lines to hold (the lead's list, 03:19):
+ 1  rest in the last four parts of the second day not above .20, in every copy of the recipe (out1: .08 .10 at part 6; at home only .43 .48)
+ 2  called, by the strongest leaning: right at once within .05 of the child as it is (.89), hungry within .05 of .95; and the polite way (lives by the die, called by the strongest) not below .84
+ 3  childhood rooms after two days: mean not below -.03, the worst room not below -.05
+ 4  rest does not climb again from the first day to the second (parts 8-14 against 22-28: not more than +.05)
+What I expect:
+   ^ quarter, no calls (4)     1 3 4 hold; 2 fails in at least two of four.
+   ( quarter, 50 calls a day   all hold, 2 narrowly.
+   ) quarter, a bell           all hold, calls .93 or more.
+   by the hour                 the same as by the minute.
+   once a day in one go        rest climbs during the long stretch at home to .3-.6 and falls after the outing.
+   half of it a new kind       the new kind (c) rises by .05 or more, rest .15 or less.
+   an eighth                   rest .10-.20.
+   '=' at 4e-5, dreamF*4       first other thing right .60-.75, rest below .15, calls lost.
+   no dream (plain)            rest low too; childhood -.01 to -.03: the outings alone keep the old.

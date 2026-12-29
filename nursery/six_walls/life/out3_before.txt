@@ -1,0 +1,16 @@
+out3, 12-30, written 04:22 before it is started (seat life).  Sixteen copies of the child, one life each, 28 parts of 6144 looks = two days, dice 65, learning = the trainer 93d19389 (home_life5.py).
+The rule: turn*5+grow at 2e-5, chosen by the lead (04:18): pushes seen along the axes on which childhood pushes, divided by how hard it pushes there, turned back; every evening (14 parts) the axes of the day are added.  No dream.
+Homes (rooms/home_ways.py): '<' food goes round way 1 (red yellow blue) both days, '[' way 2 (red blue yellow) both days, ']' 1 then 2, '{' 2 then 1 (HOMEDAY 64512 looks at home).  In all four, which of the other two harms is drawn anew at every move of food, so that shunning what harmed leans to neither way (ga's finding).  '^' food by lot.
+  1-8    < [ ] { twice    a quarter outside, turn*5+grow
+  9 10   < [              a quarter outside, 4e-5 dreamF*4 (what the first copy had that knew the order .96/.18): does the old way still learn it when harm falls by lot?
+  11-13  ^                AT HOME ONLY, turn*5+grow: does it lie down?
+  14 15  ^                a quarter outside, turn*5+grow
+  16     ^                a quarter outside, 2e-5 dreamC*1 (half of the dream is a home of nobody where one is named to and called): only if the rule does not keep the calls
+Asked, and the lines:
+ 1 Is the day lived in the links?  order.py (LOT) at part 14, memory newborn: LEAN = right when 2 - right when 1.  All copies have one birth, whose lean is known (-.14).  Of 1-8, four lived 2 ('[' '{'), four lived 1 ('<' ']').  Line: every one of the four of 2 stands above every one of the four of 1 (by chance 1 in 70), and the two groups are .30 apart or more.   I expect: apart by .4 or more.
+ 2 Does it stay?  '<' '[' at part 28: at least as far apart as at part 14.
+ 3 Is the second day's new order learnt faster than the first day's?  From the walker, part by part: first other thing right, ']' '{' from part 15 on against 1-8 from part 1 on.  Fast = parts until .60 is reached.   I expect slower: what was learnt yesterday must first be unlearnt.  Faster would be the growing we look for.
+ 4 Calls with nobody calling by day: called2.py, polite, from the second call on.  As it is .88.  Line: not lower than .83 at part 14 and at part 28.   I expect it to hold (6 in 10).
+ 5 Lying down.  Two numbers: all rest, and rest while below half (resting when a meal would run over is no illness).  A quarter outside: all rest at most .10 from the third part on.  At home only: if copies lie down because the old wears off, this rule alone must keep them up (at most .15 at part 14); if they lie down because a full belly has nothing to lose, they lie down all the same (above .25).   I expect the second (7 in 10), and hardly any rest below half in either.
+ 6 Childhood: mean not below -.03, worst room not below -.05, also at home only.
+A pass here is still "in practice", by one pair of hands; ga breaks it.

@@ -1,0 +1,23 @@
+room: waiting, place 9 of 9 (102 of 118 GB committed, card 0.0 GB)
+room: waiting, place 1 of 7 (92 of 116 GB committed, card 0.0 GB)
+room: in (93 of 116 GB committed, card 0.0 GB, need 2/0)
+body made in 4.0 s; numbers in its nets a life: 107601
+Traceback (most recent call last):
+  File "WORK\maker\hand\body_try.py", line 9, in <module>
+    w = I.WORLDS[k](n, g, False); w.floor, w.harm, w.room, w.wide, w.store = .2, 1., k, 1, store.clone(); t = time.time()
+  File "WORK\nursery\infant2.py", line 23, in __init__
+    s.lamp = torch.zeros(n, device=DEV); s.sound = torch.zeros(n, W, device=DEV); s.start()
+                                                                                  ~~~~~~~^^
+  File "WORK/maker/hand\body.py", line 105, in start
+    super().start(); r, n = B.r, s.n; assert n == B.n, f'this body is made for {B.n} lives side by side, not {n}'; h = bool(s.hid); s.F, L, good = B.film[h]; f = good[r.integers(len(good), size=(n, 3))]; s.one = r.random(n) < .5; s.f3 = np.where(s.one[:, None], f[:, :1], f); s.end = np.minimum(L[s.f3, np.arange(3)], s.F.shape[2] - 1); s.near_by = 4 if h else 2; s.fr = (r.random((n, 3)) * (s.end + 1)).astype(int); s.lap = [Fd.printed(r, c, s.F[:len(L)], FAR)[0] if r.random() < .6 else c for c in (Fd.cloth(r, s.F[:len(L)]) for _ in range(n))]; s.count = {q: np.zeros(n) for q in KEYS}; s.before, s.look_no = {}, 0; s.stay = torch.zeros_like(s.stay); B.visits += 1; s.visit = B.visits
+    ~~~~~~~~~~~~~^^
+  File "WORK\nursery\roomN.py", line 10, in start
+    super().start(); s.names = 1.4 * F.normalize(torch.randn(s.n, 3, W, generator=s.g, device=DEV), dim=-1); s.told = torch.zeros(s.n, 3, dtype=torch.bool, device=DEV); s.met = torch.full((s.n,), -1, device=DEV); s.call = torch.zeros(s.n, dtype=torch.bool, device=DEV); s.mute = s.r(s.n) < (0. if s.hid else .15); s.liar = s.r(s.n) < (0. if s.hid else .1); s.miss = 0. if s.hid else .1; s.haz = s.haz if s.hid else torch.where(s.r(s.n) < .7, .5, s.haz); s.chat = 0. if s.hid else .15; s.wait = torch.zeros(s.n, dtype=torch.long, device=DEV); s.rough = .25 * s.r(s.n) if not s.hid else torch.full((s.n,), .15, device=DEV)      # no two sayings of a name sound alike (12-26 00:45)
+    ~~~~~~~~~~~~~^^
+  File "WORK\nursery\room8n.py", line 6, in start
+    s.drain = (.02 + .08 * s.r(s.n)) if not s.hid else torch.full((s.n,), .07, device=DEV); c = s.r(s.n, 3, 3); s.base = eye8.look(c / c.amax(2, keepdim=True).clamp(min=1e-3)); s.role = s.r(s.n, 3).argsort(1); s.haz = 1 / (4 + 12 * s.r(s.n)) if not s.hid else torch.full((s.n,), 1 / 8., device=DEV); s.know = torch.zeros(s.n, 3, device=DEV); s.know[s.i, s.ri(3, s.n)] = 1.; s.stay = s.r(s.n) < .7; s.o = s.order(); s.slip = .3 * s.r(s.n)
+                                                                                                                                                                                                                                                                                                                                                                                                                    ~~~~~~~^^
+  File "WORK/maker/hand\body.py", line 109, in order
+    n = s.n; s.look_no += 1; s.P = B.arms.places(n); there = s.know.cpu().numpy() > 0; s.Q = s.P.copy(); s.Q[~there] = np.nan; S = Hd.spot(s.P); s.X = np.stack([(B.arms.lay(s.lap[i]), B.arms.picture(s.Q[i], s.skins(i)))[1] for i in range(n)]); xy, v = B.look(s.X); s.nb = np.zeros(n, int); s.XY = np.zeros((n, 3, 2)); s.C = np.zeros((n, 3, 24, 24, 3), np.uint8); s.near = np.full((n, 3), -1); out = np.zeros((n, 3), int)
+             ^^^^^^^^^
+AttributeError: 'Table' object has no attribute 'look_no'

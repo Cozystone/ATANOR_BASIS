@@ -1,0 +1,5 @@
+own measure for 12 copies: 0 s
+before, chance of the wanted thing (held / not held): 0.18 / 0.18 0.12 / 0.14 0.16 / 0.16
+night 1: miss 2.75 -> 0.42, 17 s, holding 12 s | wanted thing of night 1, 2, 3 (held / not held): 0.64 / 0.65 0.33 / 0.37 0.24 / 0.23 | way gone 1.87 / 1.91
+night 2: miss 1.33 -> 0.14, 7 s, holding 7 s | wanted thing of night 1, 2, 3 (held / not held): 0.72 / 0.71 0.84 / 0.83 0.32 / 0.32 | way gone 2.75 / 2.76
+night 3: miss 1.29 -> 0.19, 8 s, holding 8 s | wanted thing of night 1, 2, 3 (held / not held): 0.71 / 0.73 0.77 / 0.75 0.80 / 0.80 | way gone 3.28 / 3.28

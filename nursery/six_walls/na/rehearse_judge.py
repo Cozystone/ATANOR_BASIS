@@ -1,0 +1,6 @@
+# seat na, 12-30 04:55: does the last reading of the frozen judge run through?  The lead's practice brains, practice rooms c and 7, a practice sheet, forty lives, two copies.  The reserved sheet and the strict run's files are not touched.   (from nursery, on the card)
+import torch
+s = open('../na_check/judge_s1.py', encoding='utf-8').read(); i = s.index("    assert 'END s1' in"); j = s.index("    sys.path[:0] = ['fast9'"); s = s[:i] + s[j:]
+for a, b in (("sys.argv[1]; HERE = os.path.dirname(os.path.abspath(__file__))", "'read'; HERE = '../na_check'"), ("N, SH, t0 = 1901858568, 2000, 610002", "N, SH, t0 = 1901858568, 40, 515777"), ("f'{S}/s1/d64.pt'", "'night/strict/plumb/d2.pt'"), ("f'{S}/s1/d128.pt'", "'night/strict/plumb/d2.pt'"), ("'zl')", "'c7')"), ("'zl',", "'c7',"), ("one(D, 'c7')}", "one(D, 'c7', only=[0, 1])}"), ("BOTH = who['zl'] + who['lz']", "BOTH = [0, 1]"), ("s1_last.pt", "smoke_last.pt")):
+    assert a in s, a; s = s.replace(a, b)
+assert '610002, time' not in s and '= 1901858568, 2000' not in s; exec(compile(s, 'rehearsal', 'exec'), {'__name__': 'rehearsal'}); o = torch.load('../na_check/smoke_last.pt'); print({k: {a: v.numpy().round(2).tolist() if v.dim() == 0 else (len(v), round(float(v[0]), 2), int(v.isnan().sum())) for a, v in list(x.items())[:4]} for k, x in o.items()}); print('REHEARSAL RAN THROUGH')

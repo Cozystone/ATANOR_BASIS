@@ -1,0 +1,10 @@
+12-30 03:01, seat life, written before out1 was started.  Sixteen copies of the child, one life each, 36,864 looks (ten hours) at home, links changing.
+Expected, share of looks lying down at home in part 4 (it was .26 to .49 in only1 for '^'):
+  ^/0      as before (dream*1): .25 or more
+  ^/.5     half of the visits outside, in rooms of childhood: .18 or less; called and there at once .85 or more; childhood no worse than -.01
+  ^/.25    between the two
+  @out     links learn only outside: .14 or less (as on the first day)
+  *        liking its own doing, weight 1: .10 or less, but more touches of what harms (.06 or more)
+  :        the same, a tenth: .15 or less, what harms .04 or less
+  >        the hungry home: .20 or less, and rising
+Would be wrong if: outings do not halve the lying of ^/0, or if the calls fall with them all the same.

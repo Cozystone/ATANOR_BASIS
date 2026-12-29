@@ -1,34 +1,25 @@
-"""Can the name be read backwards out of the child's HEARING brain?  (12-30, speech)   Copies only, processor only.
-The thing she wants is in view.  We look for the sound which, if she heard it as a call, would make her go to that thing -- and ask whether that sound is the thing's name.
-Nothing is learnt; the brain is not changed.      python backwards.py LIFE_COPY OUT.json"""
-import os, sys, json, time
-os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; sys.dont_write_bytecode = True
-LIFE, OUT = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
-NURSERY = 'WORK/nursery'; os.chdir(NURSERY); sys.path[:0] = ['fast9', '.', 'body']; sys.argv = ['x', '-']
-import torch, glob, re, numpy as np, plain_5 as J, eye8, ear as Ea
-from torch.nn import functional as F
-torch.set_num_threads(8); assert str(J.DEV) == 'cpu', J.DEV
-D = [(int(re.search(r'_w(\d+)_', f)[1]), Ea.shape(Ea.load(f))) for f in sorted(glob.glob('body/ear/v2_w*_p*.wav'))]; V = torch.tensor(np.stack([np.stack([x for w, x in D if w == k]) @ Ea.MIX[:, :8] for k in range(12)]), dtype=torch.float32)
-OP = 1901858568; COL = ['red', 'blue', 'yellow']; WORD_OF = [0, 1, 3]; Z = torch.load(LIFE, map_location='cpu', weights_only=False); P = J.load([Z['brain']]); M0 = torch.load('body/ear/mean0.pt', map_location='cpu')
-BASE = eye8.look(torch.tensor([[1., .1, .1], [.1, .2, 1.], [1., .9, .1]])); mean = Z['mean']; off = (20 * M0 + 60 * mean.mean(0)) / 80
-E = 1.4 * F.normalize(V - off, dim=2)      # 12 words x 9 recordings as she hears them now
-names = 1.4 * F.normalize(E[WORD_OF].mean(1), dim=1); allw = 1.4 * F.normalize(E.mean(1), dim=1)
-cos = lambda a, b: F.normalize(a, dim=-1) @ F.normalize(b, dim=-1).T
-print('names against each other (cos)', [[round(float(x), 2) for x in r] for r in cos(names, names)], '| one recording against its own name', round(float((F.normalize(E[WORD_OF], dim=2) * F.normalize(names, dim=1)[:, None]).sum(2).mean()), 2))
-R, COPIES = 24, 6; n = 3 * R * COPIES; want = torch.arange(3).repeat_interleave(R * COPIES); g = torch.Generator().manual_seed(1); order = torch.stack([torch.randperm(3, generator=g) for _ in range(COPIES)])[torch.arange(R * COPIES) % COPIES].repeat(3, 1)
-st = tuple(x.expand(x.shape[0], n, *x.shape[2:]) for x in Z['st']); felt = Z['felt'].expand(n, 17); see = BASE[order]; store = Z['store'].expand(n); u = lambda x: x[None].float(); at = (order == want[:, None]).long().argmax(1)
-def lean(s, flag=1.): lg = J.beat(P, u(see), u(store), u(torch.full((n,), flag)), u(s), u(felt), st, OP)[0][0]; return lg.log_softmax(1)[torch.arange(n), at]
-with torch.no_grad():
-    base = lean(torch.zeros(n, 8)).exp(); true = lean(names[want]).exp(); print('goes to the wanted thing | silent-called', [round(float(base[want == k].mean()), 2) for k in range(3)], '| its true name', [round(float(true[want == k].mean()), 2) for k in range(3)])
-s = F.normalize(torch.randn(n, 8, generator=g), dim=1).requires_grad_(); opt = torch.optim.Adam([s], .08); t0 = time.time(); res = {}
-def report(tag):
-    with torch.no_grad():
-        x = 1.4 * F.normalize(s, dim=1); p = lean(x).exp(); c3 = cos(x, names); c12 = cos(x, allw); near = c3.argmax(1) == want; own = c3[torch.arange(n), want]; best = []
-        for k in range(3):
-            for c in range(COPIES): m = ((want == k) & (torch.arange(n) % COPIES == c)).nonzero()[:, 0]; best.append(int(m[p[m].argmax()]))
-        best = torch.tensor(best); res[tag] = dict(goes=round(float(p.mean()), 3), nearest_of_three=round(float(near.float().mean()), 3), cos_own=round(float(own.mean()), 3), by_name=[round(float(own[want == k].mean()), 3) for k in range(3)], near_by_name=[round(float(near[want == k].float().mean()), 3) for k in range(3)], understood_06=round(float((near & (own > .6)).float().mean()), 3), nearest_of_twelve=round(float((c12.argmax(1) == torch.tensor(WORD_OF)[want]).float().mean()), 3), best_goes=round(float(p[best].mean()), 3), best_nearest=round(float(near[best].float().mean()), 3), best_cos=round(float(own[best].mean()), 3)); print(f'{tag:>5}', res[tag], round(time.time() - t0), 's', flush=True)
-report('0')
-for i in range(1, 121):
-    loss = -lean(1.4 * F.normalize(s, dim=1)).sum(); opt.zero_grad(); loss.backward(); opt.step()
-    if i in (10, 30, 60, 120): report(str(i))
-json.dump(res, open(OUT, 'w'), indent=1)
+"""Can the board that links the senses two by two (seat na, pair_gift) give a name when its patch 'look x sound' is read backwards?  If so the mouth needs no sheet of its own.   python backwards.py [COPIES]
+The same recorded life (copies of the home child, 300 looks; newborn lives, 40 looks) is lived through by the brain with the board; nothing of na's files is changed.
+   as it is:      a touch is laid together with the sound that was heard when the hand chose
+   with the touch: one word changed: a touch is laid together with the sound heard WITH it (the name comes with the touch)
+Reading backwards, for a look: which sound, put together with this look, gives the thought she has of this look (what the patch L answers)?  The answer is eight numbers, the sound itself: no list of names."""
+import os, sys, math, types; os.environ.update(CUDA_VISIBLE_DEVICES='-1', PAIRS='1', SHEETS='16', CPU='1'); HERE = os.path.dirname(os.path.abspath(__file__)); N = int(sys.argv[1]) if len(sys.argv) > 1 else 64; sys.argv = ['x', 'c', str(N)]; sys.path.insert(0, HERE)
+import home_mouth as H, torch; from torch.nn import functional as F; M = H.M; torch.set_grad_enabled(False); torch.set_num_threads(4); NA = 'WORK/na_check/pair_gift/'; ON = 1901858568 - (1 << 31)
+def board(change):
+    t = open(NA + 'plain_5.py', encoding='utf-8').read().replace("(HERE / 'bank.cu').read_text()", f"Path(r'{NA}bank.cu').read_text()").replace("(HERE / 'joint.cu').read_text()", f"Path(r'{NA}joint.cu').read_text()")
+    for a, b in change: assert t.count(a) == 1, a; t = t.replace(a, b)
+    m = types.ModuleType('plain_pair'); m.__file__ = os.path.abspath('fast9/plain_5.py'); exec(compile(t, 'plain_pair', 'exec'), m.__dict__); return m
+def record(room, T, seed): g = torch.Generator().manual_seed(seed); w = room(N, g, plan='exam'); out = []; [(w.sense(), out.append([x.clone() for x in (w.look, w.store, w.snd, w.felt)]), w.step(torch.zeros(N), torch.zeros(N, 8))) for _ in range(T)]; return w, out
+def judge(said, names): c = torch.einsum('nks,njs->nkj', F.normalize(said, dim=2), F.normalize(names, dim=2)); I3 = torch.arange(3); return round(float(((c.argmax(2) == I3) & (c.amax(2) > .6)).float().mean()), 3), round(float((c.argmax(2) == I3).float().mean()), 3), round(float(c[:, I3, I3].mean()), 2)
+u = lambda x: M.u1(x)
+for title, room, T in (('home, 300 looks', H.Home, 300), ('newborn, 40 looks', M.Room, 40)):
+    w, life = record(room, T, 7); names = w.meant; look = w.base; S = torch.zeros(N, 8, 8)
+    for lk, sto, snd, felt in life: k = M.nrm(felt[:, :8]) * (felt[:, :8].abs().sum(1) > 0).float()[:, None]; on = (snd.abs().sum(1) > 0).float(); S = S * .994 + ((snd - (S @ k[..., None])[..., 0]) * (.5 * on)[:, None])[..., None] * k[:, None]
+    print(title, '| looks alike (cos between two things)', round(float(torch.einsum('nki,nji->nkj', M.nrm(look), M.nrm(look))[:, 0, 1].mean()), 2)); print('   my sheet with the bare look as key: understood, nearest, likeness', judge(torch.einsum('nsp,nkp->nks', S, M.nrm(look)), names), flush=True)
+    for way, ch in (('as it is', []), ('with the touch', [('tp_ = patches(felt[..., :D], e_, rested, lampw, tonew, ech_)', 'tp_ = patches(felt[..., :D], e_, rested, lampw, sound, ech_)')])):
+        J = board(ch); p = J.load([M.BR]); p['bank.trust'][:, 0].fill_(math.log(.3)); st = J.fresh(1, N, opts=ON)
+        for lk, sto, snd, felt in life: st = J.beat(p, u(lk), u(sto), u(torch.zeros(N)), u(snd), u(felt), st, ON)[3]
+        Sp = st[5][0][:, J.O1 + J.GV + J.W:].float().view(N, J.Q, J.CUT[-1]); v = J.PAT.index('LS'); LS = Sp[..., J.CUT[v]:J.CUT[v + 1]].reshape(N, J.Q, 9, 8); q = J.PAT.index('L'); L = Sp[..., J.CUT[q]:J.CUT[q + 1]]; unit = lambda x: x / (x.square().sum(-1, keepdim=True) + .01).sqrt(); L9 = torch.cat([unit(look), torch.zeros(N, 3, 1)], 2); th = torch.einsum('nqc,nkc->nkq', L, L9)      # what she thinks of each thing
+        back = torch.einsum('nqls,nkl,nkq->nks', LS, L9, F.normalize(th, dim=2)); mean = torch.einsum('nqls,nkl,nq->nks', LS, L9, F.normalize(th.mean(1), dim=1)); print('   the board', f'{way:15s}', 'read by what she thinks of the thing', judge(back, names), '| by what she thinks of things at large', judge(mean, names), '| size of the answer', round(float(back.norm(dim=2).mean()), 3), 'how fast it fades: keep', [round(x, 3) for x in p['pair.pace'][0, 1, [q, v]].tolist()] if 'pair.pace' in p else '', flush=True)
+        # what is needed besides: take off what other looks leave in the answer (the three things at once: as error correction would)
+        G = torch.einsum('nki,nji->nkj', L9, L9) + .02 * torch.eye(3); fix = torch.linalg.solve(G, back); print('       the same with the likeness of the three looks taken out', judge(fix, names), flush=True)

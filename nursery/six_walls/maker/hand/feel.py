@@ -1,0 +1,13 @@
+"""seat maker, 12-30 05:00: does the arm feel only THINGS because we told it so?  arms.py has a touch sensor between arm and things alone.  Here the same arms (no picture, no net, no card) also feel the table and the other arm.  They repeat stretches that once met something (postures out of touch_1.npz, pressed on by .15), once at a table with the thing lying there, once at the empty table."""
+import numpy as np, mujoco, arms as A; from mujoco import rollout
+c0 = mujoco.MjSpec.compile
+def plus(s, *a, **k):
+    for arm, other in (('left', 'right'), ('right', 'left')):
+        q = s.add_sensor(name=f'{arm}T', type=mujoco.mjtSensor.mjSENS_CONTACT, objtype=mujoco.mjtObj.mjOBJ_XBODY, objname=f'{arm}/base_link', reftype=mujoco.mjtObj.mjOBJ_GEOM, refname='table'); q.intprm = [1, 0, 1]
+    q = s.add_sensor(name='armarm', type=mujoco.mjtSensor.mjSENS_CONTACT, objtype=mujoco.mjtObj.mjOBJ_XBODY, objname='left/base_link', reftype=mujoco.mjtObj.mjOBJ_XBODY, refname='right/base_link'); q.intprm = [1, 0, 1]; return c0(s, *a, **k)
+mujoco.MjSpec.compile = plus; mujoco.Renderer = lambda *a, **k: None; A.Arms.picture = lambda s, *a, **k: np.zeros((1, 1, 1)); a = A.Arms(8, 1, threads=6); m = a.m; print('sensors', m.nsensor, 'numbers', m.nsensordata, '| lowest point of the fingers at rest etc. not shown')
+Z = np.load('ch_lot_touch_1.npz'); r = np.random.default_rng(3); i = r.permutation(len(Z['arm']))[:512]; arm, told = Z['arm'][i], Z['told'][i]; goal = np.clip(A.REST + 1.15 * (told - A.REST), A.LO - .5, A.HI + .5)
+def go(p):
+    n = len(p); z = np.stack([a.state(x) for x in p]); c = np.repeat(a.c0[None], n, 0); c[np.arange(n)[:, None], a.U[arm]] = goal; w = np.minimum(1, np.arange(1, A.SUB + A.STAY + 1) / A.SUB)[None, :, None]; st, on = a.pool.rollout(m, a.d, z, a.c0 + (c - a.c0)[:, None] * w); return on.reshape(n, A.SUB + A.STAY, -1) > 0
+on = go(np.full((512, 3, 3), np.nan)); T = on[..., 6:8][np.arange(512), :, arm]; print(f'empty table: the reaching arm meets the table in {T.any(1).mean():.3f} of 512 stretches (first at step {np.median(T.argmax(1)[T.any(1)]) if T.any() else -1:.0f} of {A.SUB + A.STAY}), the other arm in {on[..., 8].any(1).mean():.3f}, a thing in {on[..., :6].any((1, 2)).mean():.3f}')
+P = a.places(512); on = go(P); H = on[..., :6].reshape(512, A.SUB + A.STAY, 3, 2)[np.arange(512), :, :, arm].any(2); T = on[..., 6:8][np.arange(512), :, arm]; both = H.any(1) & T.any(1); print(f'three things at random places: meets a thing {H.any(1).mean():.3f}, the table {T.any(1).mean():.3f}; where both, the table first in {(T.argmax(1) < H.argmax(1))[both].mean() if both.any() else 0:.3f}')

@@ -1,0 +1,9 @@
+out5, 12-30, written 04:56 before it is started (seat life).  Twelve copies, dice 67, half a day (7 parts), a quarter outside, trainer home_life7.py.  Stopped for it: out4 at part 8, for it had answered (polite, from the second call on, as it is .88): turn*5+grow+called .34 .81 .21 | +dreamS*1 .37 .35 .25 | +dreamS*.25 .25 .26 | turn*5+grow .36 | dreamC*1 .68 .85 | turn*5+grow with calls at one move in five .65.  Line was .83: only one copy of twelve above it.
+Why does coming-when-called wear out at home, and what stops it?
+  1-3    }  turn*5+grow          a home in which touching says no name (the lead's twin).  If it keeps, the name at every touch is the cause
+  4-6    ^  turn*1+grow          the small step (the lead's): a fifth of the way.  Slower wear is not yet no wear: to be read beside 7-9
+  7-9    ^  turn*5+grow+now      the rate goes with how well the pushes of the last hours agree with one another (seat of memory): still when there is nothing to learn, and at home there is nothing
+  10 11  ^  turn*5+grow+now+called
+  12     }  turn*1+grow
+Line: polite .83, hungry .90 in every copy of the arm (called2.py, 64 lives).
+I expect: } kept better than ^ but not whole (.5-.8); turn*1 .6-.85; +now the best (.8 and more, 6 in 10).

@@ -1,0 +1,15 @@
+turned rule: axes of 2 kind(s) of brain or room, from [1728, 576] lives of 64 looks; kept for one brain 1938720 numbers beside 281682 links; 67 s
+2026-12-30 04:41 START ['out4', '14', '66', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] PER 100 PART 6144 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515012 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']
+12-30 04:42 out4 part 0  | broken 0
+   ^/.25/2e-5/turn*5+grow+called      childhood 0.737  | ) 0.742 ^ 0.752
+   ^/.25/2e-5/turn*5+grow+called      childhood 0.737  | ) 0.742 ^ 0.752
+   ^/.25/2e-5/turn*5+grow+called      childhood 0.737  | ) 0.742 ^ 0.752
+   ^/.25/2e-5/turn*5+grow+dreamS*1    childhood 0.737  | ) 0.742 ^ 0.752
+   ^/.25/2e-5/turn*5+grow+dreamS*1    childhood 0.737  | ) 0.742 ^ 0.752
+   ^/.25/2e-5/turn*5+grow+dreamS*1    childhood 0.737  | ) 0.742 ^ 0.752
+   ^/.25/2e-5/turn*5+grow+dreamS*.25  childhood 0.737  | ) 0.742 ^ 0.752
+   ^/.25/2e-5/turn*5+grow+dreamS*.25  childhood 0.737  | ) 0.742 ^ 0.752
+   ^/.25/2e-5/turn*5+grow             childhood 0.737  | ) 0.742 ^ 0.752
+   ^/.25/2e-5/dreamC*1                childhood 0.737  | ) 0.742 ^ 0.752
+   ^/.25/2e-5/dreamC*1                childhood 0.737  | ) 0.742 ^ 0.752
+   )/.25/2e-5/turn*5+grow             childhood 0.737  | ) 0.742 ^ 0.752

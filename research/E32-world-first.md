@@ -1701,9 +1701,55 @@ Two things of equal worth.  All day one comes only when the child itself reaches
 
 ### The separate sheet of sounds can go (speech, alone so far)
 
-na's inborn board, read backwards, gives names if one foot is added: the sound heard *together with* a touch (as it stood the sheet tied a thing to the sound heard before the hand chose: .47, .56).  Nothing learnt.  In copies of the home child the first name called is that of what its hand wants .95 to 1.00 ; in 400 new lives .85 to .89, as much as the mouth that had been reared for it (.91, .85).  What is out of sight it still cannot call well (.60 ; .27 after another thing was put in its hand).  So the piece hung on from outside, the one breach of "one net, no separate organ", may be taken off again.  na is asked to break this.
+na's inborn board, read backwards, gives names if one foot is added: the sound heard *together with* a touch (as it stood the sheet tied a thing to the sound heard before the hand chose: .47, .56).  Nothing learnt.  In copies of the home child the first name called is that of what its hand wants .95 to 1.00 ; in 400 new lives .85 to .89, as much as the mouth that had been reared for it (.91, .85).  What is out of sight it still cannot call well (.60 ; .27 after another thing was put in its hand).  So the piece hung on from outside, the one breach of "one net, no separate organ", may be taken off again.  na is asked to break this.  *(05:00, na has broken half of it: with three names the board gives .94 to .99, with eight .58 to .75, with twelve .38 to .59, where a plain list of what looked most alike keeps .94 to 1.00.  The sheet of sounds stays for now.)*
 
 ### A hole in the chosen rule: at home it forgets to come when called (life)
 
 `turn*5+grow` keeps the sixteen rooms (−.003) and the unmeasured ones, but thirteen copies that lived half a day at home with nobody calling come at once .04 to .72 of the time (.88 before), and asked to pick, .24 to .82.  At home the name of a thing sounds every time it is touched, so "name = go there" may be unlearnt as useless ; not measured yet.  Two mends race now: measuring the axes also in never-lived homes where somebody calls, or dreaming of such homes.  Until one holds, this rule does not go to the home child.  "The old is not lost" only ever means "what we measured is not lost".
+
+## 2026-12-30 04:50 to 05:10 (Korean time): a lived day is in the links, and one root under two troubles
+
+### A day at home stays in the links: eight of eight (life ; read again by ga)
+
+Copies of the home child, one brain, the rule `turn*5+grow`, a quarter of the day outside, line written before the start ([`out3_before.txt`](../nursery/six_walls/life/out3_before.txt)).  In a home where food always goes round one way, half of the copies lived way 1, half way 2.  After the day everybody is given a *newborn memory* and asked: when food has run out, is the first other thing the hand tries the right one?
+
+| lived | right when it goes way 1 | right when it goes way 2 | leans |
+|---|---|---|---|
+| (as it was born) | .63 | .49 | −.14 |
+| way 1, four copies | .93 to .99 | .16 to .45 | −.83 −.71 −.65 −.52 |
+| way 2, four copies | .12 to .23 | .98 to .99 | +.83 +.84 +.74 +.86 |
+
+Apart by 1.49 ; the line was "no overlap, .30 apart".  ga: all eight on their side with other dice and on the very first fall.  Childhood −.002 to +.004.  Two names.  Practice, one brain ; a table "after red comes yellow" would pass too.  What we gave is the way of learning, not the order.
+
+**What it cost.**  Coming when called: .03 to .68 in thirteen copies (as it is .88).  And something nobody had seen: in four of eight copies, on the rare looks at which the belly is under half, it rests .4 to .8 of the time.  Resting when full is no illness.  This is one.
+
+### One root: the rule makes small surprises as big as large ones (lead)
+
+The learning rule divides the surprise of the last minutes by its own spread, and the step by the size of the last pushes.  Raw spread, one brain that does not learn, living side by side ([`how_surprised.py`](../nursery/night/live/how_surprised.py)): at home **.051**, in the rooms of its childhood .96, in new ones 1.17.  So a quiet day at home pushes the brain as hard as a day with twenty times the news.  That is how the order of the home got into the links, and also how the call got out.  Tried now, lines before the start ([`before.txt`](../nursery/night/calm/before.txt)):
+
+- `+news`: neither is ever divided by less than what was measured in the brain's own childhood.  No number is added.  Known elsewhere: DreamerV3 scales large returns down and never small ones up (arXiv 2301.04104) ; in continual fine-tuning the spread shrinks near the end of a task and blows the pushes up (arXiv 2605.09640).
+- `+calls`: life had put homes where somebody calls among what is to be kept, and lost the call all the same (.34 .81 .21).  Those pushes carry the surprise in them, so in the squares that home weighed one four-hundredth.  What is to be kept is how it *acts*, so there the surprise is put to plus or minus one (the Fisher information EWC means).
+
+memory's caution before any result: in copies that go out, the outing sets the spread, so `+news` can only show in those that stay at home.
+
+### The same signal at its other end: letting go when far too wrong (na)
+
+An uncut life loses much at every doorstep: nine pair rooms, if it must pick one, .59 .84 .93 (looks 8 to 16, 16 to 32, second half) for a new life, .44 .56 .82 when it comes from another room.  Emptying the board and the beliefs at the door gives it back, but nobody rings a bell at a door.  "If far more wrong than lately, let go of the board and the beliefs", nobody telling it where the door is, new dice:
+
+| brain | 8 to 16 | 16 to 32 | second half | (told where the door is) |
+|---|---|---|---|---|
+| the home child's | .41 → .50 | .59 → .76 | .83 → .90 | .91 |
+| 4284 | .41 → .54 | .54 → .80 | .79 → .91 | .94 |
+| an earlier sibling | .48 → .54 | .63 → .80 | .87 → .92 | .96 |
+
+First visits and childhood unharmed.  The strength and the threshold were picked among eight pairs on the first brain only ; the other two were seen once.  Being replaced by a form measured in the brain's own childhood, so that no picked number is left.  Family: a large surprise resets the network (Bouret and Sara 2005), Bayesian change points.  One name so far.
+
+### Also
+
+- The old gates with na's board: nothing new opens (4 6 7 9 pass in four brains of four, 10 and 12 in three, 3 in one, 11 in none, with and without it).  It solves rooms in which two things must be joined, and only those.  Handing beliefs over the night does nothing in a life that goes on uncut: they go on by themselves.  Taken out.
+- A room in which three things must be joined was not learnt in a whole day (.31 to .27, .29): neither one nor two of them say anything, so there is no slope to climb.  Set aside.
+- `grow` has its reason after all (memory): in the order known to hurt (V, c, 7), five times the step without it loses .29 of V, with it .05.  When the rule for the strict test was chosen this was not known.
+- The night's law, moments kept, filtered by `turn`: read by ga with other seeds, 12 of 12 worlds, childhood +.001.  Two names (memory, ga).
+- maker takes back half of a claim that stood on our board only ("its own reaches teach it what a thing is", .94): the arm in the simulation could feel things but not the table, though it touched the table 512 times of 512.  A body whose touch tells nothing, and which only sees what is gone from the picture afterwards, is being tried.
+- The judge of the strict test was written and frozen by na before any score was seen by its writer ([`3_line.md`](walls-1230/growth_line.md)).
 

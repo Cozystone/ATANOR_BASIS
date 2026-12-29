@@ -1,0 +1,36 @@
+Traceback (most recent call last):
+  File "WORK\nursery\night\live\flock.py", line 20, in <module>
+    for k in sorted(set(ks)): ix = torch.tensor([i for i, x in enumerate(ks) if x == k]); w = I.WORLDS[k](len(ix), g, False); w.floor = .2; w.harm = 1.; w.room = k; w.wide = 1; w.store = store[ix].clone(); hasattr(w, 'came') and w.came(ix); ws.append((ix, w))
+                                                                                              ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "WORK\nursery\infant2.py", line 23, in __init__
+    s.lamp = torch.zeros(n, device=DEV); s.sound = torch.zeros(n, W, device=DEV); s.start()
+                                                                                  ~~~~~~~^^
+  File "WORK\nursery\night/live\roomTie.py", line 13, in start
+    def start(s): super().start(); s.haz[:] = 0.; s.bad = s.ri(3, s.n); s.deal = s.order()
+                  ~~~~~~~~~~~~~^^
+  File "WORK\nursery\home_room.py", line 21, in start
+    old = list(sys.path); sys.path.insert(0, 'body'); import talk; sys.path[:] = old; Home.V, Home.M0 = talk.voices()[1].to(DEV)[WID], torch.load('body/ear/mean0.pt', map_location=DEV)
+                                                      ^^^^^^^^^^^
+  File "WORK\nursery\body\talk.py", line 5, in <module>
+    import torch, numpy as np, glob, re, legs as Lg, ear as Ea
+  File "WORK\nursery\body\legs.py", line 10, in <module>
+    import avatar_world as _W, eye8; RAY = _W.O.COLS.to(DEV); YAW = _W.YAW_MAX      # where each of the 64 columns looks
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'avatar_world'
+Traceback (most recent call last):
+  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 328, in _recv_bytes
+    nread, err = ov.GetOverlappedResult(True)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+BrokenPipeError: [WinError 109] 파이프가 끝났습니다
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "WORK\memory_seat\try_flock.py", line 8, in <module>
+    C.send((brain, vis)); L, y, b = C.recv(); hm = L[0, :, 55].astype(int) == ord(H); a = L[:, hm, 51].astype(int); ok = L[:, hm, 56]; print('L', L.shape, 'voices', J.GV, 'width', 59 + J.GV + 4, '| chances add up', float(np.abs(L[..., -4:].sum(-1) - 1).max()), '| belief adds up', b.sum(1), '| at home fed', ok.mean(1).round(2), 'rests', (a == 3).mean(1).round(2), 'hurt', (1 - ok.mean(1) - (a == 3).mean(1)).round(3), 'hurt in the first 16 looks there', ((a < 3) & (ok == 0))[:, :16].sum(1), '| belly', L[:, hm, 32].mean(1).round(2))
+                                    ~~~~~~^^
+  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 250, in recv
+    buf = self._recv_bytes()
+  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 337, in _recv_bytes
+    raise EOFError
+EOFError

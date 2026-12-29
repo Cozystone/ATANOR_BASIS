@@ -59,11 +59,11 @@ def beat(p, look, store, lamp, sound, felt, st, opts, el=None):
         was_ = l_.sum(2); lampw, tonew = la_[..., :1], la_[..., 1:]; touch_ = joined(felt[..., :D], was_ - (l_ * e_[..., None]).sum(2), e_, lampw, tonew, fe_, st[0]); still_ = joined(None, was_, None, lampw, tonew, fe_, st[0]); pb = touch_ * on[..., None] + still_ * rested[..., None]
         raw_ = post[:, :, None] - torch.einsum('mngqc,mngc->mngq', Sb, pb); up_ = raw_[..., None] * pb[..., None, :]; ex = lambda x_: x_[..., None, None]
         stay_ = Sb * ex(lk_.sigmoid() ** one_[..., None]) + ex(2 * (1 - (-lw_).sigmoid() ** one_[..., None])) * up_; o1_ = one_.clamp(min=1)[..., None]; seen_ = Sb * ex(lk_.sigmoid() ** o1_) + ex(2 * (1 - (-lw_).sigmoid() ** o1_)) * up_ if gl else stay_
-        leave_ = let_go(p, Fe_, Pd_, felt, did) if VP and food_ and LETGO else None
+        leave_, late_ = let_go(p, Fe_, Pd_, felt, did, all5_[..., -2:]) if VP and food_ and (LETGO or 'pair.let' in p) else (None, all5_[..., -2:])
         Lr = (LAMB ** one_[..., None] * Lr + did * (mended(1 - 2 * (1 - (-lw_).sigmoid() ** one_[..., None]), one_[..., None]) if opts & MEND else one_.clamp(max=1)[..., None]) * (raw_ ** 2).mean(3)).detach(); Fe_ = (LAMB ** one_[..., None] * Fe_ + did * one_.clamp(max=1)[..., None] * ((Pd_ * felt[..., None, D + A:D + 2 * A]).sum(3) - felt[..., 16:17]) ** 2).detach() if food_ else Fe_; Fe_ = Fe_ * leave_ if leave_ is not None else Fe_; tr_, own_ = as_one(p, Lr, Fe_) if food_ and WHOLE else ((-p['bank.trust'][:, None, :1].exp() * (Fe_ if food_ else Lr) + p['bank.trust'][:, None, 1:]).softmax(2), None); eye_ = torch.eye(K, device=DEV, dtype=look.dtype)
         askb = [joined(look[:, :, k_], look.sum(2) - look[:, :, k_], eye_[k_].expand(M, n, K), lampl, sound, ctx_, h) for k_ in range(K)] + ([joined(None, look.sum(2), None, lampl, sound, ctx_, h)] if opts & 1024 else [])
         if VP:
-            assert food_; ech_, Sp_ = all5_[..., O1 + GV:O1 + GV + W], all5_[..., O1 + GV + W:].view(M, n, Q, CUT[-1]); tp_ = patches(felt[..., :D], e_, rested, lampw, tonew, ech_); lp_ = lambda j_, x_: (x_[..., None] + p['pair.pace'][:, None, j_]).repeat_interleave(torch.tensor(PC, device=x_.device), 2)[:, :, None]; ow_ = one_[..., None, None]
+            assert food_; ech_, Sp_ = all5_[..., O1 + GV:O1 + GV + W], all5_[..., O1 + GV + W:-2].view(M, n, Q, CUT[-1]); tp_ = patches(felt[..., :D], e_, rested, lampw, tonew, ech_); lp_ = lambda j_, x_: (x_[..., None] + p['pair.pace'][:, None, j_]).repeat_interleave(torch.tensor(PC, device=x_.device), 2)[:, :, None]; ow_ = one_[..., None, None]
             Sp_ = Sp_ * leave_[..., None] if leave_ is not None else Sp_
             sur_ = (post[:, :, None] - each(Sp_, tp_)).repeat_interleave(torch.tensor(PC, device=look.device), 2).transpose(2, 3); Sp_ = Sp_ * lp_(1, lg_[..., 1]).sigmoid() ** ow_ + 2 * (1 - (-lp_(0, lg_[..., 0])).sigmoid() ** ow_) * sur_ * tp_[:, :, None]
             zero_ = torch.zeros_like(rested); aq_ = torch.stack([patches(look[:, :, k_], eye_[k_].expand(M, n, K), zero_, lampl, sound, tonew) for k_ in range(K)] + [patches(torch.zeros_like(look[:, :, 0]), torch.zeros(M, n, K, device=DEV, dtype=look.dtype), zero_ + 1, lampl, sound, tonew)], 2); qp_ = each(Sp_, aq_) * 3 ** .5 * LOUDP
@@ -79,7 +79,7 @@ def beat(p, look, store, lamp, sound, felt, st, opts, el=None):
         assert not opts & 1; L0 = p['hand.prior'].view(M, 1, A, A); L0 = L0.softmax(3) if opts & 8 else L0; dv = st[-1] * (p['hand.pace'][:, 1].sigmoid()[:, None] ** (torch.ones_like(store) if not timed else el))[..., None, None]; act_, end_ = felt[..., D + A:D + 2 * A, None], felt[..., None, D:D + A]
         dv = dv + p['hand.pace'][:, 0].sigmoid().view(M, 1, 1, 1) * act_ * (end_ - L0 - dv); lead_ = (dv,); t = torch.einsum('mnae,mneo->mnao', L0 + dv, t)
     o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', h))).view(M, n, A, 2)
-    if opts & BANK and food_: alone_ = torch.einsum('mnae,mnge->mnga', L0 + dv, alone_) if opts & LEAD else alone_; bank_[1] = torch.cat([bank_[1], Fe_, (alone_ + o[:, :, None, :, 1]).flatten(2), *((tr_,) if GV > 16 else ()), *((tonew, Sp_.flatten(2)) if VP else ())], 2)
+    if opts & BANK and food_: alone_ = torch.einsum('mnae,mnge->mnga', L0 + dv, alone_) if opts & LEAD else alone_; bank_[1] = torch.cat([bank_[1], Fe_, (alone_ + o[:, :, None, :, 1]).flatten(2), *((tr_,) if GV > 16 else ()), *((tonew, Sp_.flatten(2), late_) if VP else ())], 2)
     o = o + t; w = o[..., 0]; w = w - w.mean(2, keepdim=True)
     if FIRM: w = w / (1 + (w * w).sum(2, keepdim=True) / FIRM ** 2).sqrt()
     return w, lin(p, 'val', h)[..., 0], o[..., 1], (hm, torch.cat([Sm, S2m if opts & 256 else S2], 2), torch.cat([look.flatten(2), lampl, sound, felt.to(look.dtype)], 2), led, *(bank_ if opts & BANK else ()), *lead_)
@@ -112,11 +112,13 @@ import math
 SHUT = -30.      # the dial of a foot that is not there
 PAT = os.environ.get('PATCHES', 'L P LL LP LA LS PA PS LE PE').split() if os.environ.get('PAIRS', '0') != '0' else []; VP = len(PAT); NUM = dict(L=D + 1, P=A, A=2, S=W, E=W)
 WHOLE = (GB > 16 or VP > 0) and os.environ.get('WHOLE', '1') != '0'; HEAD = float(os.environ.get('HEAD', 0)); GV = GB + VP; G1 = GV + WHOLE; PACE0, PACE1, LOUDP = (float(os.environ.get(k, v)) for k, v in (('PACE0', .5), ('PACE1', 3), ('LOUDP', 1)))
-PC = [math.prod(NUM[c] for c in x) for x in PAT]; CUT = [sum(PC[:i]) for i in range(VP + 1)]; O1 = GB + G1 + G1 * A; WIDTH5 = O1 + (GV + (W + Q * CUT[-1] if VP else 0) if GV > 16 else 0)      # st[5]: old reckoning | food reckoning | foretellings | how much each voice was heard | the sound before | what lies on the patches
-LETGO, SURELY = float(os.environ.get('LETGO', 0)), float(os.environ.get('SURELY', 1))
+PC = [math.prod(NUM[c] for c in x) for x in PAT]; CUT = [sum(PC[:i]) for i in range(VP + 1)]; O1 = GB + G1 + G1 * A; WIDTH5 = O1 + (GV + (W + Q * CUT[-1] + 2 if VP else 0) if GV > 16 else 0)      # st[5]: old reckoning | food reckoning | foretellings | how much each voice was heard | the sound before | what lies on the patches
+LETGO, DOOR = float(os.environ.get('LETGO', 0)), float(os.environ.get('DOOR', 3))
 def belief(p, Fe):      # how much every voice is believed: sheets, patches, the old self as one
     ln = torch.cat([p['bank.trust'][:, None, 1:], p['pair.trust'][:, None]], 2); s = p['bank.trust'][:, None, :1].exp(); return torch.cat([ln - s * Fe[..., :GV], ln.logsumexp(2, keepdim=True) + p['bank.old'][:, None, 1:] - s * Fe[..., GV:]], 2).softmax(2)
-def let_go(p, Fe, Pd, felt, did): sure = ((belief(p, Fe)[..., None] * Pd).sum(2) * felt[..., D + A:D + 2 * A]).sum(2, keepdim=True); return (-LETGO * ((sure - SURELY) / .5).clamp(min=0, max=1) * (felt[..., 16:17] < 0) * did).exp().detach()
+def let_go(p, Fe, Pd, felt, did, late):      # -> what is left of the board and of the reckoning (M n 1), and how it has been missing lately
+    k, a = (p['pair.let'][:, None, :1], p['pair.let'][:, None, 1:]) if 'pair.let' in p else (LETGO, DOOR); E = ((belief(p, Fe)[..., None] * Pd).sum(2) * felt[..., D + A:D + 2 * A]).sum(2, keepdim=True); m = (E - felt[..., 16:17]) ** 2 * did; R_, n_ = late[..., :1], late[..., 1:]; far = m / ((R_ + 4) / (n_ + 2) + .3) * (E > felt[..., 16:17]); u = ((far - a) / 2 + .5).clamp(min=0, max=1); g_ = (-k * u).exp()
+    return g_.detach(), torch.cat([.95 ** did * R_ + m, .95 ** did * n_ + did], -1).detach()
 def patches(thing, place, rest, lamp, tone, before):
     """what every patch hears of one choice: thing (None: rest), place one-hot over three, rest 0/1 (M n 1), lamp (M n 1), the sound now, the sound before -> (M n cells)"""
     unit = lambda x: x / (x.square().sum(-1, keepdim=True) + .01).sqrt(); f = dict(L=torch.cat([unit(thing), rest], -1), P=torch.cat([place, rest], -1), A=torch.cat([lamp, 1 - lamp], -1), S=unit(tone), E=unit(before)); out = []

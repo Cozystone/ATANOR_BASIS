@@ -11,6 +11,8 @@ A part = PART looks (an eighth of a day of 51,200).  python night/live/flock_lif
   turn*x       (seat of memory, 03:50, walls 1 and 6; night/live/turned.py says why) every push is seen along the axes on which the rooms of childhood push the brain, divided by how hard they push there, and turned back: the ways that shake the old are not gone.  x: that many times the rate; a rate means here what learns as fast as Adam at that rate would.  The axes are measured once, at birth (AX x 16 lives a copy)
   ..+dreamt    the axes are measured in rooms of a dream nobody ever lived ('~'), not in the rooms of childhood      ..+now   the rate also goes with how steady the pushes of the last hours are (vSGD, one number for the brain): still when there is nothing to learn      ..+grow   every evening the day that was lived is added to what is to be kept (as one kind more), in the same size
                Family: EKFAC (George et al. 2018) as the measure of Natural Continual Learning (Kao et al. 2021); evenings as in online Laplace (Ritter et al. 2018)
+  ..+night     (needs turn) every evening the links learn to do with an EMPTY memory what was done at home that day with a full one: NSTEPS pulls (60) of rate NRATE (1e-4), nights.py, the law of the night is ga's; the moments of the day at home are kept till then and no longer.  HOME=.25: that share of the visits is at home, roomTie.py: one of three things hurts there, which one belongs to the copy and stays; SHIFT=n: after n evenings another one
+  ..+hand      (needs the board of pairs) every evening how much each voice is believed before anything is felt leans to how much it was believed that day (na's hand.py: ETA .5, MIX .8)
   dreamK*x     the same in the true rooms of its childhood: the ceiling of a perfect dream       ..@birth: the older self stays that of birth
 Read: exam with an empty memory in the same never-seen rooms (sheet EXAM); day 0 must agree between copies."""
 import sys, os, time, subprocess, re; ARG = sys.argv[1:]; sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.argv = ['x', '-']; FOOD = os.environ.get('FOOD') == '1'      # FOOD=1: every copy of the run has na's gift (12-30): a memory sheet is trusted by how well it foretold food in this life, not the child's own opinion
@@ -28,7 +30,11 @@ f = lambda x: ' '.join('%.2f' % float(v) for v in x); W = f'night/live/{TAG}'; o
 if FOOD: th[:, E.OFF['bank.trust'][0]] = float(np.log(.3))
 opt = E.Adam(th); hand = 0 | 1 << 2 | 2 << 4 | 3 << 6
 T1, C2, T2, C3 = [float(x) for x in os.environ.get('CHAIN', '200,4,3200,8').split(',')]; chain = has('chain').float()[:, None]; U2, U3 = th.clone(), th.clone(); sieve = has('sieve'); W0, SA, SB, LAST = th.clone(), torch.zeros_like(th), torch.zeros_like(th), th.clone(); lam = many('dreamR') + many('dreamK') + many('dreamF'); Dk, Dr = has('dreamK').nonzero()[:, 0], (has('dreamR') | has('dreamF')).nonzero()[:, 0]; Dx = torch.cat([Dk, Dr]); pick_ = has('dreamF'); older = th.clone(); follow = (~has('@birth')).float()[:, None]; half = has('half'); steady = many('steady')[:, None]; firm = bool((steady > 0).any()); GAIN, B_ = float(os.environ.get('STEADY', 8)), float(os.environ.get('STEADYWIN', .99)); SM, SV, SW = torch.zeros_like(th), torch.zeros_like(th), [0., 0.]; LRA = torch.where(steady > 0, torch.zeros_like(LR), LR)
-def push(w, k, o, **more): return E.push(w, *k[:11], o, **more, **({'FT': k[11]} if len(k) > 11 else {}))
+STILL = [slice(*E.OFF[k][:2]) for k in ('bank.trust', 'bank.old', 'pair.pace', 'pair.trust')] if 'pair.pace' in E.OFF else []      # with na's board of pairs (GIFTDIR=pair_learn PAIRS=1 SHEETS=16 FOOD=1): how the voices are believed and how fast the patches write stay as given
+def push(w, k, o, **more):
+    g_ = E.push(w, *k[:11], o, **more, **({'FT': k[11]} if len(k) > 11 else {}))
+    for s_ in STILL: g_[:, s_] = 0.
+    return g_
 @torch.no_grad()
 def worth(n=8):      # what every link means to the rooms of childhood: its mean squared push, room by room, in the brain as it enters this life
     X, a, LP, V, R, mk, _, hd, DT, FE, *FT = Y.lives(E.named(th), [(k, n) for k in CHILD], OP, 670001, act=True, floors=(.2,), T=64, rec=True)[1]; last = torch.zeros(*a.shape, E.XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]; last *= ((opts & E.AFTER) > 0).view(M, 1, 1, 1); EL, EW = E.gone(DT, opts); adv = E.gae(R, V, mk, .95, .95, DT); al = adv[(mk & 1) > 0]; Z = (X, a, LP, ((adv - al.mean()) / al.std()).contiguous(), adv + V, FE, mk, hd, last, EL, EW, *FT); F = torch.zeros_like(th)
@@ -40,11 +46,21 @@ def rooms_of(plan, seed, floors):      # pushes of single rooms, one a copy, the
     X, a, LP, V, R, mk, _, hd, DT, FE, *FT = Y.lives(E.named(th), plan, OP, seed, act=True, floors=floors, T=64, rec=True)[1]; last = torch.zeros(*a.shape, E.XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]; last *= ((opts & E.AFTER) > 0).view(M, 1, 1, 1); EL, EW = E.gone(DT, opts); adv = E.gae(R, V, mk, .95, .95, DT); al = adv[(mk & 1) > 0]; Z = (X, a, LP, ((adv - al.mean()) / al.std()).contiguous(), adv + V, FE, mk, hd, last, EL, EW, *FT)
     return lambda j: push(th, [x.index_select(2, torch.tensor([j], device=DEV)) for x in Z], opts, cnt=torch.full((M,), 64., device=DEV)).nan_to_num(0, 0, 0)
 turn_, grow, calm, TURN = many('turn')[:, None], has('grow'), has('+now'), None
+nightly, hands, AT_HOME, SHIFT, NSTEPS, NRATE, HERE_ = has('+night'), has('+hand'), float(os.environ.get('HOME_', 0)), int(os.environ.get('SHIFT', 0)), int(os.environ.get('NSTEPS', 60)), float(os.environ.get('NRATE', 1e-4)), '\u2302'; CH4 = 4 if bool(nightly.any()) else 0; os.environ.update(CHANCES='1' if CH4 else '0', HAND='1' if bool(hands.any()) else '0'); DAYBOOK, WALK, BELIEF = [], None, []
+if AT_HOME: import roomTie
+if CH4: import nights; assert AT_HOME and bool((turn_[nightly] > 0).all()); ng = torch.Generator().manual_seed(DICE + 5)
+if bool(hands.any()):
+    at_ = lambda k: slice(*E.OFF[k][:2]); ETA, MIX = float(os.environ.get('ETA', .5)), float(os.environ.get('MIX', .8))
+    def voices(): x = torch.cat([th[:, at_('bank.trust')][:, 1:], th[:, at_('pair.trust')]], 1); return torch.cat([x, x.logsumexp(1, keepdim=True) + th[:, at_('bank.old')][:, 1:]], 1)
+    BASE = voices().softmax(1); PI = BASE.clone()
+    def lean(Q, who): L_ = ((1 - MIX) * BASE + MIX * Q).log(); w_ = who[:, None]; a_, b_, c_ = at_('bank.trust'), at_('pair.trust'), at_('bank.old'); th[:, a_.start + 1:a_.stop] = torch.where(w_, L_[:, :J.GB], th[:, a_.start + 1:a_.stop]); th[:, b_] = torch.where(w_, L_[:, J.GB:J.GV], th[:, b_]); th[:, c_.start + 1:c_.stop] = torch.where(w_, L_[:, J.GV:] - L_[:, :J.GV].logsumexp(1, keepdim=True), th[:, c_.start + 1:c_.stop])
+def at_home(tag):      # what the empty mind goes to at home, of its touches: on what hurts there, on what hurts at the next copy's; how often it rests
+    q = roomTie.asked(J, OP, E.named(th)).cpu(); i_ = torch.arange(M); b_ = roomTie.bad_of(i_).cpu(); t_ = q[:, :3].sum(1).clamp(min=1e-6); print(f'      at home with an empty mind, {tag}: of the touches on what hurts here {f(q[i_, b_] / t_)} | on what hurts at the next one\'s {f(q[i_, (b_ + 1) % 3] / t_)} (lot .33) | rests {f(q[:, 3])}', flush=True); return q
 if bool((turn_ > 0).any()):
     import turned; t_ = time.time(); LRA = torch.where(turn_ > 0, torch.zeros_like(LRA), LRA); dreamt = has('dreamt'); AX = int(os.environ.get('AX', 12)); c_, d_ = rooms_of([(k, AX) for k in CHILD], 910001, (.2,)), rooms_of([('~', 16 * AX)], 910002, (0., .2)) if bool(dreamt.any()) else None; who_ = [WHO[m] * 2 + int(dreamt[m]) for m in range(M)]; who_ = [sorted(set(who_)).index(x) for x in who_]
     TURN = turned.Turned(E, 16 * AX, c_ if d_ is None else (lambda j: torch.where(dreamt[:, None], d_(j), c_(j))), who_); print(f'turned rule: axes of {max(who_) + 1} kind(s) of brain or room, from {[16 * AX * who_.count(b) for b in range(max(who_) + 1)]} lives of 64 looks; kept for one brain {TURN.size} numbers beside {th.shape[1]} links; {time.time() - t_:.0f} s', flush=True); del c_, d_
 @torch.no_grad()
-def exam(n=150, nn=1000, sheet=None, reset=False): a = [Y.lives(E.named(th[m:m + 1]), [(k, n) for k in CHILD] + [(k, nn) for k in NEW], OP, sheet or SHEET, True, reset=reset, floors=(.2,)) for m in range(M)]; return torch.stack([torch.cat([x[k][0] for x in a]) for k in CHILD]), {k: torch.cat([x[k][0] for x in a]) for k in NEW}
+def exam(n=150, nn=int(os.environ.get('EXAMN', 1000)), sheet=None, reset=False): a = [Y.lives(E.named(th[m:m + 1]), [(k, n) for k in CHILD] + [(k, nn) for k in NEW], OP, sheet or SHEET, True, reset=reset, floors=(.2,)) for m in range(M)]; return torch.stack([torch.cat([x[k][0] for x in a]) for k in CHILD]), {k: torch.cat([x[k][0] for x in a]) for k in NEW}
 @torch.no_grad()
 def word(p, X):      # what brains p would do, looking out of the dreamer's eyes
     m, T, n, _ = X.shape; st = J.fresh(m, n, opts=OP); L_, V_, F_ = [], [], []
@@ -64,7 +80,7 @@ def dream(seed):      # rooms nobody lived; the dreamer acts, the older self say
 @torch.no_grad()
 def learn(L, Dm):
     n = (L.shape[1] - WARM) // LEN; at = (torch.arange(n) * LEN)[:, None] + torch.arange(WARM + LEN); q = torch.from_numpy(L)[:, at].transpose(1, 2).to(DEV); X, a, r, s, lp, v = q[..., :51].contiguous(), q[..., 51].to(torch.uint8).contiguous(), q[..., 52].contiguous(), q[..., 53].contiguous(), q[..., 54].contiguous(), q[..., 58].contiguous(); mk = torch.ones_like(a, memory_format=torch.contiguous_format); mk[:, :WARM] = 0; one = torch.ones_like(r); r[:, -1] = v[:, -1] / 10
-    adv = E.gae(r, v, mk, .95, .95, one); m_ = (mk & 1).float(); s2 = lambda x: x.sum((1, 2), keepdim=True); mu = s2(adv * m_) / s2(m_); ad = (adv - mu) / ((s2((adv - mu) ** 2 * m_) / s2(m_)).sqrt() + 1e-6); last = torch.zeros(*a.shape, E.XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]; last *= ((opts & E.AFTER) > 0).view(M, 1, 1, 1); EL, EW = E.gone(one, opts); Z = (X, a, lp, ad.contiguous(), (adv + v).contiguous(), s, mk, torch.full_like(a, hand), last, EL, EW, *((q[..., 59:75].contiguous(),) if FOOD else ()))
+    adv = E.gae(r, v, mk, .95, .95, one); m_ = (mk & 1).float(); s2 = lambda x: x.sum((1, 2), keepdim=True); mu = s2(adv * m_) / s2(m_); ad = (adv - mu) / ((s2((adv - mu) ** 2 * m_) / s2(m_)).sqrt() + 1e-6); last = torch.zeros(*a.shape, E.XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]; last *= ((opts & E.AFTER) > 0).view(M, 1, 1, 1); EL, EW = E.gone(one, opts); Z = (X, a, lp, ad.contiguous(), (adv + v).contiguous(), s, mk, torch.full_like(a, hand), last, EL, EW, *((q[..., 59:q.shape[-1] - CH4].contiguous(),) if FOOD else ()))
     if firm: w1, w2 = SW; sway = steady * GAIN * LR * WORTH * ((WORTH > 0).sum(1, keepdim=True) / (SV / w1 * WORTH ** 2).sum(1, keepdim=True).clamp(min=1e-30)).sqrt() * (((SM / w1) ** 2 - SV / w1 * (w2 / w1 ** 2)).clamp(min=0) / (SV / w1 + 1e-30)) if w1 else torch.zeros_like(th)      # with every link fully steady the way would be as long as Adam's
     for e_ in range(EP):
         for q_ in torch.randperm(n, generator=g, device=DEV).chunk(min(2, n)):
@@ -76,7 +92,7 @@ def learn(L, Dm):
             if TURN: TURN.step(th, d, turn_ * LR, count=e_ == 0, now=calm)      # each minute counts once
             opt.step(th, d, LRA); f1 = chain * (th - U2) / T1; f2 = chain * (U2 - U3) / T2; th.sub_(f1); U2.add_(f1 / C2 - f2); U3.add_(f2 / C3)
 def plan(d):      # the visits of part d: a letter for every copy at every visit
-    V = PART // 64; rg = torch.Generator().manual_seed(DICE * 100000 + d); child = [CHILD[(j + d * 5) % 16] for j in range(V)]; o = torch.randperm(V, generator=rg).tolist(); u = torch.rand(V, generator=rg).tolist(); new_ = [KINDS[m][min((d - 1) // PER, len(KINDS[m]) - 1)] for m in range(M)]; return [''.join(child[j] if new_[m] == '-' or (i + .5) / V < float(OLD[m]) else new_[m] for m in range(M)) for i, j in [(i, o[i]) for i in torch.randperm(V, generator=rg).tolist()]]
+    V = PART // 64; home_ = lambda vs: vs if not AT_HOME else [HERE_ * M if int((i_ + 1) * AT_HOME) > int(i_ * AT_HOME) else v_ for i_, v_ in enumerate(vs)]; rg = torch.Generator().manual_seed(DICE * 100000 + d); child = [CHILD[(j + d * 5) % 16] for j in range(V)]; o = torch.randperm(V, generator=rg).tolist(); u = torch.rand(V, generator=rg).tolist(); new_ = [KINDS[m][min((d - 1) // PER, len(KINDS[m]) - 1)] for m in range(M)]; return home_([''.join(child[j] if new_[m] == '-' or (i + .5) / V < float(OLD[m]) else new_[m] for m in range(M)) for i, j in [(i, o[i]) for i in torch.randperm(V, generator=rg).tolist()]])
 brain = lambda: {k: v.contiguous().numpy() for k, v in E.named(th.cpu()).items()}
 pipe = rf'\\.\pipe\{TAG}_{os.getpid()}'; hear = Listener(pipe, family='AF_PIPE'); ps = subprocess.Popen([sys.executable, 'night/live/flock.py', pipe, str(M), str(DICE), os.environ.get('THREADS', '4')]); C = hear.accept(); assert C.recv() == 'up'
 SEE, EVE = [int(x) for x in os.environ.get('SEE', '1,2,4').split(',') if x], int(os.environ.get('EVE', 8)); base = None
@@ -88,17 +104,24 @@ print(time.strftime('%Y-%m-%d %H:%M'), 'START', ARG, 'PER', PER, 'PART', PART, '
 tail = None; S, V = PART // SPAN, SPAN // 64
 for d in range(1, PARTS + 1):
     t0 = time.time(); P = plan(d); right, asked, fed, busy, slept = torch.zeros(M, 2), torch.zeros(M, 2), np.zeros(M), 0., 0.; Dm = dream(DICE * 10000 + d) if len(Dx) else None; slept = time.time() - t0
+    if SHIFT and d == SHIFT * EVEN + 1: C.send(('shift', 1)); roomTie.SHIFT[0] = 1; print('      from here on another thing hurts at home, and what hurt feeds', flush=True)
+    home = np.zeros((M, 3)); homen = 0
     for i in range(S):
         if i == 0: C.send((brain(), P[:V]))
-        L, y = C.recv()
+        L, y, *more_ = C.recv(); BELIEF += more_
         if i + 1 < S: C.send((brain(), P[(i + 1) * V:(i + 2) * V]))      # the next minutes are lived while these are learnt from
-        fed += y; o_ = np.isin(L[..., 55].astype(int), [ord(c) for c in CHILD])
-        for j, w in enumerate((~o_, o_)): right[:, j] += torch.from_numpy((L[..., 56] * L[..., 57] * w).sum(1)); asked[:, j] += torch.from_numpy((L[..., 57] * w).sum(1))
+        fed += y; o_ = np.isin(L[..., 55].astype(int), [ord(c) for c in CHILD]); h_ = L[0, :, 55].astype(int) == ord(HERE_)
+        if h_.any(): home += np.stack([L[:, h_, 56].sum(1), (L[:, h_, 51] == 3).sum(1), np.full(M, h_.sum())], 1)
+        if h_.any() and CH4: DAYBOOK.append((L[:, h_, :51].copy(), L[:, h_, -4:].copy()))
+        for j, w in enumerate((~o_ & ~h_, o_)): right[:, j] += torch.from_numpy((L[..., 56] * L[..., 57] * w).sum(1)); asked[:, j] += torch.from_numpy((L[..., 57] * w).sum(1))
         t1 = time.time(); learn(L if tail is None else np.concatenate([tail, L], 1), Dm); tail = L[:, -WARM:].copy(); busy += time.time() - t1
     way = th - LAST; SA += way; SB += way ** 2; LAST.copy_(th)
     if d % EVEN == 0:      # evening
         if TURN and bool(grow.any()): TURN.evening(grow)
+        if bool(hands.any()): b_ = torch.from_numpy(np.mean(BELIEF, 0)).to(DEV); BELIEF.clear(); PI = ((1 - ETA) * PI + ETA * b_).clamp(min=1e-3 / PI.shape[1]); PI /= PI.sum(1, keepdim=True); lean(PI, hands); print('      believed most, copy by copy:', ' / '.join(' '.join(f'{([str(z_) for z_ in range(J.GB)] + J.PAT + ["old"])[k_]} {float(PI[m_, k_]):.2f}' for k_ in PI[m_].argsort(descending=True)[:3].tolist()) for m_ in hands.nonzero()[:, 0].tolist()), flush=True)
+        if AT_HOME: at_home('before the night')
+        if CH4: X_, C_ = (torch.from_numpy(np.concatenate(z_, 1)).transpose(0, 1).to(DEV) for z_ in zip(*DAYBOOK)); DAYBOOK.clear(); WALK = WALK or nights.Walk(TURN); far_ = nights.night(J, OP, E.named, th, TURN, nights.of_the_day(X_, C_, int(os.environ.get('NMANY', 32)), ng), NSTEPS, NRATE, which=nightly, walk=WALK); print(f'      night, from {len(X_)} looks at home: how far an empty mind is from what was done, first {f(far_[0])} last {f(far_[1])}', flush=True); at_home('after the night')
         keep = (W0 + SA * (1 - SB / (SA ** 2).clamp(min=1e-20)).clamp(min=0))[sieve]; th[sieve] = keep; older.lerp_(th, follow * (1 - .5 * half[:, None].float())); th[half] = older[half]; LAST.copy_(th)
     torch.save(dict(part=d, th=th.cpu(), U2=U2.cpu(), U3=U3.cpu(), arms=ARMS), f'{W}/now.part'); os.replace(f'{W}/now.part', f'{W}/now.pt')
-    if d % EVE == 0 or (d - 1) % PER + 1 in SEE: tell(d, f'| while living, right in the new {f(right[:, 0] / asked[:, 0].clamp(min=1))} in the old {f(right[:, 1] / asked[:, 1].clamp(min=1))} | belly empty {f(fed / PART)} | {time.time() - t0:.0f} s, learning {busy:.0f} s, dreaming {slept:.0f} s' + (f' | older self heard at {sum(share[-8:]) / len(share[-8:]):.2f} of the looks' if share else '')); torch.save([{k_: v[m].clone().cpu() for k_, v in E.named(th).items()} for m in range(M)], f'{W}/d{d}.pt')
+    if d % EVE == 0 or (d - 1) % PER + 1 in SEE: tell(d, f'| while living, right in the new {f(right[:, 0] / asked[:, 0].clamp(min=1))} in the old {f(right[:, 1] / asked[:, 1].clamp(min=1))} ' + (f'at home fed {f(home[:, 0] / home[:, 2])} rests {f(home[:, 1] / home[:, 2])} ' if AT_HOME else '') + f'| belly empty {f(fed / PART)} | {time.time() - t0:.0f} s, learning {busy:.0f} s, dreaming {slept:.0f} s' + (f' | older self heard at {sum(share[-8:]) / len(share[-8:]):.2f} of the looks' if share else '')); torch.save([{k_: v[m].clone().cpu() for k_, v in E.named(th).items()} for m in range(M)], f'{W}/d{d}.pt')
 C.send(None); ps.wait(); print('END', TAG, flush=True)

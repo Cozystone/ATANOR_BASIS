@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "WORK\life_home\home_life7.py", line 22, in <module>
+    for x in os.environ.get('ROOMFILES', '').split(','): x and __import__(x)
+                                                               ~~~~~~~~~~^^^
+  File "WORK\life_home\rooms\home_ways.py", line 26, in <module>
+    for k_, c_ in (('<', Way), ('[', Two), (']', OneTwo), ('{', TwoOne), ('$', Nobody), ('&', Quiet)): assert k_ not in I.WORLDS, k_; I.WORLDS[k_] = c_; I.FLOOR[k_] = .5
+                                                                                                              ^^^^^^^^^^^^^^^^^^
+AssertionError: &

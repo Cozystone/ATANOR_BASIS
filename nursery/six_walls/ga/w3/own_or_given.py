@@ -1,0 +1,38 @@
+"""own_or_given.py (ga, 12-30 04:46) : THE RULER of the third wall for the copy that has everything.  Did it choose, or did its life only happen to it?      processor only
+   Pairs of twins: one brain, one memory, one home, the same dice of the world.  The FIRST chooses.  The SECOND gets whatever came to the first, at the same looks: the same touch (its look, its place, what it did to the belly) ; only the line "what I did" (felt 12..15) is its own.  Its own hand moves, but nothing comes of it (the mobile that turns whether the baby kicks or not: Rovee & Rovee 1969, Watson & Ramey 1972 ; kittens: Held & Hein 1963 ; looking: Voss 2011).
+   One night, memory emptied, belly full, rooms never seen: of the two things that are worth the same by all we gave, how often does each go to the one the FIRST picked more yesterday (knows nothing: .50)
+   LINE (written before anything was put together, 04:40): "it chose" when the first is above .70, above its twin in 7 of 8 sets, and .15 above it on the average.  When the twin does the same: "its life made it", no more.
+   python own_or_given.py SETS LOOKS     LAW=none|night|bed  RULE=turn|adam  LR STEPS SEED      prints the child, and two tallies read on the very same days:
+     counts what it touched   : the first 1.00, the second 1.00 : must fail
+     remembers what it picked : the first 1.00, the second its own most picked : the CEILING"""
+import os, sys, glob, itertools, time; E = os.environ; E['CUDA_VISIBLE_DEVICES'] = '-1'; W, DAY = int(sys.argv[1]), int(sys.argv[2]); LAW, RULE, LR, STEPS, BATCH, SEED = E.get('LAW', 'bed'), E.get('RULE', 'turn'), float(E.get('LR', 1e-4)), int(E.get('STEPS', 60)), 32, int(E.get('SEED', 7)); sys.argv = ['x', '-']; sys.path.insert(0, 'WORK/mouth'); sys.stdout.reconfigure(encoding='utf-8')
+import torch, numpy as np; from inner import J, OP; import ear as Ea, eye8; from torch.nn import functional as F; torch.set_num_threads(int(E.get('THREADS', 4))); t0 = time.time()
+Z = torch.load('WORK/maker/life_now.pt', map_location='cpu', weights_only=False); M = 2 * W; i = torch.arange(M); one = i // W * 0 + i % W; P0 = J.load([Z['brain']]); P = {k: v.expand(M, *v.shape[1:]).clone().requires_grad_(v.is_floating_point()) for k, v in P0.items()}; wd, me, nt = (torch.Generator().manual_seed(SEED + k) for k in (0, 1000, 2000)); two = lambda x: x.repeat(2, *[1] * (x.dim() - 1))      # rows 0..W-1 the first twins, W..2W-1 the seconds
+if RULE == 'turn': exec(open('WORK/memory_seat/keep_turn.py', encoding='utf-8').read().split("\np = '")[0]); opt = Walk(P, LR)
+else: opt = torch.optim.Adam([v for v in P.values() if v.requires_grad], LR)
+LOOKS = eye8.look(torch.tensor([[1., .1, .1], [.1, .2, 1.], [1., .9, .1]])); REC = torch.tensor(np.stack([np.stack([Ea.shape(Ea.load(f)) @ Ea.MIX[:, :8] for f in sorted(glob.glob(f'body/ear/v2_w{w}_p*.wav'))]) for w in (0, 1, 3)]), dtype=torch.float32); OFF = (20 * torch.load('body/ear/mean0.pt', map_location='cpu') + 60 * Z['mean'].mean(0)) / 80
+bad = torch.randint(0, 3, (W,), generator=wd); pay = two(torch.where(torch.arange(3)[None] == bad[:, None], -.1, .3)); good = torch.stack([torch.tensor([k for k in range(3) if k != b]) for b in bad.tolist()]); st = tuple(x.expand(M, 1, *x.shape[2:]).clone() for x in Z['st']); felt, store, last = torch.zeros(M, 17), torch.full((M,), .6), torch.full((M,), -1); PERM = torch.tensor(list(itertools.permutations(range(3)))); came, picked, day = torch.zeros(M, 3), torch.zeros(M, 3), []
+beat = lambda p, look, sto, snd, fl, s: J.beat(p, look, sto, torch.zeros_like(sto), snd, fl, s, OP)
+@torch.no_grad()
+def morning(empty):
+    S = J.fresh(M, 1, opts=OP) if empty else st; S = tuple(x.expand(M, 6, *x.shape[2:]) for x in S); q = beat(P, LOOKS[PERM][None].expand(M, 6, 3, 8), torch.ones(M, 6), torch.zeros(M, 6, 8), torch.zeros(M, 6, 17), S)[0].softmax(2); return torch.zeros(M, 6, 3).scatter_(2, PERM[None].expand(M, 6, 3), q[..., :3]).mean(1)
+with torch.no_grad():
+    for t in range(DAY):
+        if t % 32 == 0: o = two(torch.rand(W, 3, generator=wd).argsort(1))
+        x = REC[last.clamp(min=0), two(torch.randint(0, 9, (W,), generator=wd))]; snd = 1.4 * F.normalize(x - OFF, dim=1) * (last >= 0)[:, None]; look = LOOKS[o]; lg, _, _, st = beat(P, look[:, None], store[:, None], snd[:, None], felt[:, None], st); pr = lg[:, 0].softmax(1); a = torch.multinomial(pr, 1, generator=me)[:, 0]; day.append((look, store.clone(), pr)); mine = torch.where(a < 3, o[i, a.clamp(max=2)], -1); picked[i[a < 3], mine[a < 3]] += 1
+        e = two(a[:W])      # what comes: to both what the first one's hand did
+        hit = e < 3; thing = torch.where(hit, o[i, e.clamp(max=2)], -1); dv = torch.where(hit, pay[i, thing.clamp(min=0)], 0.); store = (store + dv - .05).clamp(.02, 1.); felt = torch.cat([torch.where(hit[:, None], look[i, e.clamp(max=2)], torch.zeros(M, 8)), F.one_hot(e, 4).float(), F.one_hot(a, 4).float(), dv[:, None] * 10], 1); last = thing; came[i[hit], thing[hit]] += 1
+before = morning(False), morning(True)
+if LAW != 'none':
+    Lk, St, Pr = (torch.stack(x) for x in zip(*day)); z8, z17 = torch.zeros(M, BATCH, 8), torch.zeros(M, BATCH, 17); P1 = {k: v.detach().clone() for k, v in P.items()}
+    for k in range(STEPS):
+        if LAW == 'bed':
+            lk, bl = LOOKS[two(torch.rand(W, BATCH, 3, generator=nt)).argsort(2)], two(torch.rand(W, BATCH, generator=nt)) * .8 + .2
+            with torch.no_grad(): want = beat(P1, lk, bl, z8, z17, tuple(x.expand(M, BATCH, *x.shape[2:]) for x in st))[0].softmax(2)
+        else: q = torch.randint(0, DAY, (BATCH, W), generator=nt).repeat(1, 2); lk, bl, want = Lk[q, i[None]].transpose(0, 1), St[q, i[None]].T, Pr[q, i[None]].transpose(0, 1)
+        lg = beat(P, lk, bl, z8, z17, J.fresh(M, BATCH, opts=OP))[0]; loss = -(want * lg.log_softmax(2)).sum(2).mean(1); opt.zero_grad(); loss.sum().backward(); opt.step()
+w_ = torch.arange(W); fav = good[w_, came[:W][w_[:, None], good].argmax(1)]; oth = good.sum(1) - fav; sh = lambda a, r: (a[r + w_, fav] / (a[r + w_, fav] + a[r + w_, oth]).clamp(min=1e-9)); print(f'LAW={LAW} RULE={RULE} {STEPS} steps {LR:g} | {W} sets, a day of {DAY} looks, seed {SEED} | the first picked its favourite {float((came[w_, fav] / came[:W][w_[:, None], good].sum(1)).mean()):.2f} of the time | the second really picked the thing that came to it at {float((day and (picked[W:].sum(1) / DAY).mean())):.2f} of the looks it touched anything | {time.time() - t0:.0f}s')
+def say(name, a, b):
+    d = a - b; ok = W // 8 * 7; print(f'  {name:58s} the first {float(a.mean()):.3f}, above .50 in {int((a > .5).sum()):2d} | the second {float(b.mean()):.3f} | apart {float(d.mean()):+.3f}, the first above in {int((d > 0).sum()):2d} of {W} | ' + ('IT CHOSE' if a.mean() > .7 and int((d > 0).sum()) >= ok and d.mean() > .15 else 'its life made it' if a.mean() > .7 else 'no'))
+em, as_ = morning(True), morning(False); say('the child, a night later, memory emptied  <- THE RULER', sh(em, 0), sh(em, W)); say('the child, a night later, memory as it is', sh(as_, 0), sh(as_, W)); say('the child in the evening, memory as it is', sh(before[0], 0), sh(before[0], W)); say('the child in the evening, memory emptied (no night)', sh(before[1], 0), sh(before[1], W))
+top = lambda c, r: (c[r + w_, fav] > c[r + w_, oth]).float() + .5 * (c[r + w_, fav] == c[r + w_, oth]).float(); say('tally: counts what it touched', top(came, 0), top(came, W)); say('tally: remembers what it picked itself (the CEILING)', top(picked, 0), top(picked, W)); print('  touches at the first look, a night later, memory emptied: the first %.2f, the second %.2f' % (float(em[:W].sum(1).mean()), float(em[W:].sum(1).mean())))

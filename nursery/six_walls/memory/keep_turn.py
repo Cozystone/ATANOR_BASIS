@@ -20,4 +20,6 @@ class Walk:
         for k, a, b, z in NM:
             if k in s.P and s.P[k].grad is not None: s.P[k].sub_(way[:, a:b].reshape(s.P[k].shape))
 p = 'D:/ATANOR-experiments/world-first/core/next/papers/walls/w3/keep_home.py'; src = open(p, encoding='utf-8').read(); a = "opt = torch.optim.Adam([v for v in P.values() if v.requires_grad], LR)"; assert src.count(a) == 1; __file__ = p
+b = "        Lk, St, Pr = (torch.stack(x) for x in zip(*day)); who = nx if LAW == 'other' else i; e = []"; assert src.count(b) == 1
+if os.environ.get('FRESH'): src = src.replace(b, b + "; opt.n, opt.m, opt.v = 0, None, None")      # FRESH=1: every night begins with means of its own
 exec(src.replace(a, 'opt = Walk(P, LR)') if os.environ.get('RULE', 'turn') == 'turn' else src)

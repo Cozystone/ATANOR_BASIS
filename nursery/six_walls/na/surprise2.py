@@ -1,0 +1,13 @@
+# seat na, 12-30: the inner sign of a doorway:  how badly the act just taken missed what was foretold, against how badly it has been missing lately (with a little prior).  For pair rooms and for the rooms of childhood: how soon it speaks behind a door, how often falsely.     python surprise2.py STRANDS VISITS DICE ROOMS BRAIN
+import sys, os, math; ARG = sys.argv[1:]; src = open('../na_check/door.py', encoding='utf-8').read(); sys.argv = ['door.py', ARG[0], ARG[1], ARG[2], '-', ARG[3], ARG[4]]; pre, post = src.split("for v in range(VIS):\n", 1); post = "for v in range(VIS):\n" + post.split("q = lambda x, a, b")[0]
+post = post.replace("felt = J.felt_of(x['look']", "SURE.append(((J.belief(p, st[5][..., GB:GB + G1])[..., None] * st[5][..., GB + G1:GB + G1 + G1 * 4].view(M, S, G1, 4)).sum(2).reshape(Q, 4).gather(1, a[:, None])[:, 0], s_.clone() * 10, a.clone(), torch.tensor([ks.index(k) if False else NAMES.index(k) for k in ks]))); felt = J.felt_of(x['look']")
+SURE = []; exec(pre + post); import torch
+E, F, AA, RM = (torch.stack([z[i] for z in SURE]) for i in range(4)); T_ = VIS * 64; w = torch.arange(T_) % 64; v = torch.arange(T_) // 64; did = torch.ones_like(E); f = lambda x: '%.2f' % float(x)
+print('foretold and felt | rest: middle foretold', f(E[AA == 3].median()), 'felt', f(F[AA == 3].median()), '| takings that came good', f(F[(AA < 3) & (F > 0)].median()), 'bad', f(F[(AA < 3) & (F < 0)].median()), '| squared missing: first visit looks 0-8', f(((E - F) ** 2)[:8].mean()), 'last half', f(((E - F) ** 2)[32:64].mean()), 'later visits looks 0-4', f(((E - F) ** 2)[(v >= 1) & (w < 4)].mean()))
+for dec in (.95, .9):
+    R = torch.zeros(Q); n_ = torch.zeros(Q); X = []
+    for t in range(T_): m = (E[t] - F[t]) ** 2; X.append(torch.where(E[t] > F[t], m / ((R + 4) / (n_ + 2) + .3), torch.zeros(Q))); R = dec * R + m; n_ = dec * n_ + 1
+    X = torch.stack(X).view(VIS, 64, Q)
+    for th in (1.5, 2, 3, 4, 6, 8): h = X > th; first = h[1:]; print(f'decay {dec} line {th}: behind a door it has spoken by look 2 {f(first[:, :2].any(1).float().mean())} 4 {f(first[:, :4].any(1).float().mean())} 8 {f(first[:, :8].any(1).float().mean())} 16 {f(first[:, :16].any(1).float().mean())} | falsely: in the first visit {f(h[0].any(0).float().mean())}, in the last half of a visit {f(h[:, 32:].any(1).float().mean())}, times a visit after look 16 {f(h[:, 16:].float().sum(1).mean())}')
+if len(NAMES) > 9:
+    print('falsely by room, times a visit after look 16, line 3:', ' '.join(f'{ascii(k)} {f((X[:, 16:] > 3).float().sum(1)[(RM.view(VIS, 64, Q)[:, 0] == i)].mean())}' for i, k in enumerate(NAMES)))

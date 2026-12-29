@@ -1,1 +1,177 @@
 turned rule: axes of 1 kind(s) of brain or room, from [4608] lives of 64 looks; kept for one brain 1938720 numbers beside 281682 links; 41 s
+2026-12-30 04:36 START ['s1', '128', '1230419', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] PER 64 PART 1536 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 610001 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']
+12-30 04:39 s1 part 0  | broken 0
+   zl/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   lz/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   zl/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   lz/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   zl/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   lz/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   zl/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   lz/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   zl/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   lz/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   zl/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   lz/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   zl/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   lz/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   zl/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   lz/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   -z/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   -l/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   -z/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   -l/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   -z/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   -l/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   -z/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+   -l/0/2e-5/turn*5+grow              childhood 0.751  | l 0.681 z 0.704
+12-30 04:41 s1 part 1 | while living, right in the new 0.48 0.48 0.49 0.47 0.44 0.49 0.43 0.47 0.49 0.46 0.44 0.51 0.45 0.50 0.47 0.50 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.47 0.51 0.44 0.44 0.43 0.48 0.45 0.42 | belly empty 0.43 0.12 0.40 0.11 0.46 0.10 0.51 0.12 0.42 0.13 0.50 0.08 0.48 0.07 0.45 0.10 0.13 0.19 0.21 0.25 0.18 0.16 0.17 0.23 | 16 s, learning 8 s, dreaming 0 s | broken 0
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.702
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.684 z 0.706
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.679 z 0.697
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.690 z 0.706
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.701
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.695 z 0.707
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.679 z 0.705
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.691 z 0.707
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.679 z 0.701
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.695 z 0.706
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.699
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.701 z 0.706
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.698
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.696 z 0.704
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.680 z 0.702
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.700 z 0.706
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.679 z 0.707
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.686 z 0.706
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.682 z 0.705
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.682 z 0.707
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.680 z 0.705
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.687 z 0.706
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.681 z 0.704
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.682 z 0.707
+12-30 04:42 s1 part 2 | while living, right in the new 0.40 0.52 0.46 0.50 0.41 0.51 0.47 0.48 0.39 0.46 0.45 0.48 0.44 0.50 0.42 0.49 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.53 0.44 0.41 0.43 0.45 0.47 0.40 0.48 | belly empty 0.52 0.04 0.45 0.05 0.52 0.05 0.43 0.06 0.52 0.10 0.47 0.08 0.46 0.05 0.48 0.08 0.17 0.16 0.24 0.24 0.21 0.19 0.24 0.20 | 22 s, learning 12 s, dreaming 0 s | broken 0
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.700
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.698 z 0.702
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.700
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.688 z 0.707
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.677 z 0.698
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.696 z 0.703
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.705
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.690 z 0.706
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.697
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.691 z 0.707
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.677 z 0.700
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.716 z 0.705
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.697
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.699 z 0.702
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.700
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.695 z 0.706
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.685 z 0.709
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.689 z 0.708
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.684 z 0.704
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.683 z 0.704
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.688 z 0.705
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.687 z 0.705
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.685 z 0.706
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.687 z 0.707
+12-30 04:44 s1 part 4 | while living, right in the new 0.43 0.48 0.40 0.50 0.40 0.51 0.42 0.50 0.42 0.47 0.42 0.51 0.35 0.50 0.41 0.46 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.40 0.49 0.46 0.53 0.48 0.46 0.49 0.55 | belly empty 0.50 0.06 0.51 0.03 0.51 0.05 0.49 0.07 0.48 0.05 0.48 0.08 0.54 0.04 0.48 0.05 0.19 0.23 0.17 0.16 0.22 0.17 0.19 0.14 | 50 s, learning 10 s, dreaming 0 s | broken 0
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.686
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.714 z 0.701
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.679 z 0.699
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.696 z 0.701
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.686
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.672 z 0.703
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.677 z 0.699
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.702 z 0.701
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.694
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.693 z 0.704
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.691
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.693 z 0.703
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.677 z 0.693
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.696 z 0.696
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.679 z 0.695
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.681 z 0.698
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.685 z 0.712
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.687 z 0.711
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.681 z 0.704
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.687 z 0.705
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.688 z 0.707
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.693 z 0.708
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.685 z 0.711
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.687 z 0.707
+12-30 04:47 s1 part 8 | while living, right in the new 0.32 0.54 0.24 0.49 0.29 0.45 0.35 0.47 0.32 0.48 0.37 0.48 0.34 0.45 0.39 0.47 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.44 0.47 0.40 0.49 0.45 0.49 0.40 0.45 | belly empty 0.60 0.01 0.72 0.01 0.64 0.02 0.55 0.04 0.60 0.03 0.53 0.02 0.59 0.03 0.51 0.03 0.19 0.15 0.25 0.16 0.22 0.21 0.23 0.24 | 19 s, learning 9 s, dreaming 0 s | broken 0
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.676 z 0.687
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.675 z 0.695
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.681 z 0.691
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.652 z 0.692
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.686
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.602 z 0.696
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.679 z 0.692
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.626 z 0.699
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.681 z 0.689
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.614 z 0.696
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.681 z 0.690
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.598 z 0.691
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.676 z 0.696
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.620 z 0.695
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.680 z 0.693
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.603 z 0.692
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.688 z 0.713
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.691 z 0.710
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.674 z 0.708
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.695 z 0.702
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.689 z 0.705
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.693 z 0.708
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.689 z 0.714
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.684 z 0.705
+12-30 04:51 s1 part 16 | while living, right in the new 0.25 0.41 0.31 0.58 0.23 0.36 0.23 0.37 0.11 0.38 0.26 0.59 0.35 0.41 0.40 0.51 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.49 0.47 0.39 0.42 0.47 0.47 0.51 0.57 | belly empty 0.69 0.02 0.65 0.00 0.73 0.02 0.75 0.09 0.86 0.02 0.71 0.00 0.61 0.01 0.53 0.00 0.17 0.17 0.25 0.20 0.21 0.16 0.19 0.16 | 16 s, learning 12 s, dreaming 0 s | broken 0
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.675 z 0.679
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.608 z 0.689
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.680 z 0.684
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.709 z 0.688
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.678 z 0.672
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.524 z 0.695
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.672 z 0.686
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.488 z 0.699
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.679 z 0.675
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.515 z 0.692
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.680 z 0.680
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.632 z 0.688
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.674 z 0.689
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.546 z 0.692
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.675 z 0.685
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.621 z 0.684
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.680 z 0.711
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.680 z 0.709
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.664 z 0.706
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.686 z 0.703
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.682 z 0.712
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.680 z 0.716
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.698 z 0.714
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.692 z 0.708
+12-30 04:56 s1 part 32 | while living, right in the new 0.18 0.52 0.06 0.83 0.14 0.60 0.04 0.42 0.08 0.61 0.25 0.90 0.32 0.60 0.20 0.54 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.47 0.42 0.18 0.49 0.42 0.47 0.44 0.48 | belly empty 0.80 0.00 0.93 0.00 0.84 0.00 0.96 0.08 0.90 0.00 0.73 0.00 0.68 0.00 0.77 0.00 0.16 0.21 0.69 0.22 0.17 0.20 0.16 0.14 | 29 s, learning 9 s, dreaming 0 s | broken 0
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.673 z 0.667
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.648 z 0.687
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.673 z 0.665
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.770 z 0.690
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.674 z 0.664
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.580 z 0.687
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.670 z 0.686
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.454 z 0.690
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.673 z 0.664
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.602 z 0.685
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.675 z 0.683
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.794 z 0.688
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.667 z 0.693
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.617 z 0.683
+   zl/0/2e-5/turn*5+grow              childhood not read  | l 0.673 z 0.673
+   lz/0/2e-5/turn*5+grow              childhood not read  | l 0.690 z 0.677
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.672 z 0.702
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.634 z 0.700
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.629 z 0.689
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.670 z 0.700
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.650 z 0.704
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.670 z 0.705
+   -z/0/2e-5/turn*5+grow              childhood not read  | l 0.664 z 0.716
+   -l/0/2e-5/turn*5+grow              childhood not read  | l 0.682 z 0.707

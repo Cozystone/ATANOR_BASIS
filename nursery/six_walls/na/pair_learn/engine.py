@@ -58,11 +58,13 @@ import math
 SHUT = -30.      # the dial of a foot that is not there
 PAT = os.environ.get('PATCHES', 'L P LL LP LA LS PA PS LE PE').split() if os.environ.get('PAIRS', '0') != '0' else []; VP = len(PAT); NUM = dict(L=D + 1, P=A, A=2, S=W, E=W)
 WHOLE = (GB > 16 or VP > 0) and os.environ.get('WHOLE', '1') != '0'; HEAD = float(os.environ.get('HEAD', 0)); GV = GB + VP; G1 = GV + WHOLE; PACE0, PACE1, LOUDP = (float(os.environ.get(k, v)) for k, v in (('PACE0', .5), ('PACE1', 3), ('LOUDP', 1)))
-PC = [math.prod(NUM[c] for c in x) for x in PAT]; CUT = [sum(PC[:i]) for i in range(VP + 1)]; O1 = GB + G1 + G1 * A; WIDTH5 = O1 + (GV + (W + Q * CUT[-1] if VP else 0) if GV > 16 else 0)      # st[5]: old reckoning | food reckoning | foretellings | how much each voice was heard | the sound before | what lies on the patches
-LETGO, SURELY = float(os.environ.get('LETGO', 0)), float(os.environ.get('SURELY', 1))
+PC = [math.prod(NUM[c] for c in x) for x in PAT]; CUT = [sum(PC[:i]) for i in range(VP + 1)]; O1 = GB + G1 + G1 * A; WIDTH5 = O1 + (GV + (W + Q * CUT[-1] + 2 if VP else 0) if GV > 16 else 0)      # st[5]: old reckoning | food reckoning | foretellings | how much each voice was heard | the sound before | what lies on the patches
+LETGO, DOOR = float(os.environ.get('LETGO', 0)), float(os.environ.get('DOOR', 3))
 def belief(p, Fe):      # how much every voice is believed: sheets, patches, the old self as one
     ln = torch.cat([p['bank.trust'][:, None, 1:], p['pair.trust'][:, None]], 2); s = p['bank.trust'][:, None, :1].exp(); return torch.cat([ln - s * Fe[..., :GV], ln.logsumexp(2, keepdim=True) + p['bank.old'][:, None, 1:] - s * Fe[..., GV:]], 2).softmax(2)
-def let_go(p, Fe, Pd, felt, did): sure = ((belief(p, Fe)[..., None] * Pd).sum(2) * felt[..., D + A:D + 2 * A]).sum(2, keepdim=True); return (-LETGO * ((sure - SURELY) / .5).clamp(min=0, max=1) * (felt[..., 16:17] < 0) * did).exp().detach()
+def let_go(p, Fe, Pd, felt, did, late):      # -> what is left of the board and of the reckoning (M n 1), and how it has been missing lately
+    k, a = (p['pair.let'][:, None, :1], p['pair.let'][:, None, 1:]) if 'pair.let' in p else (LETGO, DOOR); E = ((belief(p, Fe)[..., None] * Pd).sum(2) * felt[..., D + A:D + 2 * A]).sum(2, keepdim=True); m = (E - felt[..., 16:17]) ** 2 * did; R_, n_ = late[..., :1], late[..., 1:]; far = m / ((R_ + 4) / (n_ + 2) + .3) * (E > felt[..., 16:17]); u = ((far - a) / 2 + .5).clamp(min=0, max=1); g_ = (-k * u).exp()
+    return g_.detach(), torch.cat([.95 ** did * R_ + m, .95 ** did * n_ + did], -1).detach()
 def newborn_sheets(n, dice, feet=None, loud=None):
     """n sheets as thrown at birth, with few feet: 2 or 3 to a sheet, each landing by lot on one of the five senses, with return (twice on the look: two sets of wires, multiplied)"""
     feet = [int(c) for c in (feet or os.environ.get('FEET', '23'))]; loud = float(loud or os.environ.get('LOUD', 2)); q = torch.Generator().manual_seed(960000 + int(dice)); c = n * CB; u = lambda *z_: (torch.rand(*z_, generator=q) * 2 - 1) * 3; ear = torch.zeros(5, n); two = torch.full((n,), SHUT)

@@ -1,0 +1,29 @@
+c1, 12-30, written 05:03 before it is started (lead).  Twelve copies of the home child's brain, dice 71, one day (8 parts), unseen sheet 515101.
+Seen before this: the raw surprise at home is .051 against .96 in childhood's rooms and 1.17 in k p r w (how_surprised.py, no learning).
+  1-3   home '^', a quarter outside     turn*5+grow+news
+  4 5   home alone                      turn*5+grow+news
+  6     home alone                      turn*5+grow              (as it was chosen)
+  7     home, a quarter outside         turn*5+grow+now          (memory's own way: quick only when the pushes agree)
+  8 9   k p r w, two parts each         turn*5+grow+news
+  10    the same                        turn*5+grow
+  11    the same                        plain+news (1e-4)
+  12    the same                        plain (1e-4)
+Lines: (a) home: coming when called (called2.py, polite, from the second call on) not lower than .83 in every one of 1-5 at part 8 (as it is .88); childhood within .01.
+       (b) new rooms: 8 9 learn as fast as 10: mean over k p r w of the last exam not more than .02 below; childhood within .01 of it.
+I expect: (a) holds (8 in 10) for 1-3, 4 5 (7 in 10), 6 falls to .1-.6, 7 falls too (6 in 10: at home the pushes agree, they are only small).
+          (b) holds (7 in 10).  11 forgets less than 12 but more than 8 (6 in 10).
+Said beforehand: with +news a day at home teaches the links next to nothing by itself; what a home day leaves there must come from the night (ga's law).
+
+c2, written 05:12 before it is started, c1 not read yet (lead).  Twelve copies, dice 72, the same sheet and length.
+Why: life's out4: with the home of nobody among what is to be kept (+called) coming when called is lost all the same (.34 .81 .21).  Its pushes carry the surprise in them, which at a full belly is twenty times smaller: in the squares that are kept, four hundred times.  What is to be kept is how it acts, not what it was once surprised by.
+  1-3    ^ a quarter outside     turn*5+grow+calls
+  4 5    ^ a quarter outside     +calls+hands
+  6      ^ home alone            +calls+news
+  7      ^ a quarter outside     +calls+now
+  8 9    < and [ (homes in which food goes round one way or the other)   +calls
+  10     [                       +calls+news
+  11 12  k p r w                 +calls ; +calls+hands
+Lines: (a) coming when called at part 8, polite, from the second call on: not lower than .83 in 1-5 (as it is .88 ; without it .04-.72).
+       (b) order.py at part 8: 8 (lived way 1) below -.30 and 9 (lived way 2) above +.30 (born lean -.14): it still learns the order of its home.
+       (c) k p r w: the mean of 11 not more than .03 below c1's arm 10 (turn*5+grow).
+I expect: (a) holds (6 in 10), (b) holds (6 in 10), (c) holds (8 in 10).

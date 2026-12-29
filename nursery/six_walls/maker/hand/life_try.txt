@@ -1,29 +1,11 @@
-2026-12-30 04:34:48 lives 16 brains ['one5_yIL892ADGHKNPRJm_4283_u300', 'one5_yIL892ADGHKNPRJm_4284_u300', 'one5_yIL892ADGHKNPRJm_4285_u300', 'one5_yIL892ADGHKNPRJm_4286_u300'] eye eye_2.pt ear ear_1.pt dice 1  
-Traceback (most recent call last):
-  File "WORK\maker\hand\one_life.py", line 122, in <module>
-    few.append(day(k)); BODY.learn()
-               ~~~^^^
-  File "WORK\maker\hand\one_life.py", line 114, in day
-    else: Y.lives(p, [('9', n)], OP, DICE * 10000 + k, True, reset=wiped, floors=(.2,))
-          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "WORK\nursery\fast9\anyroom.py", line 20, in lives
-    r, e, ok, pr, _ = [torch.cat(x)[back] for x in zip(*[w.step(x) for w, x in zip(ws, a[order].split(cut))])]; sense = c('savour') if op & J.TASTE else r
-                                                         ~~~~~~^^^
-  File "WORK\nursery\roomN.py", line 16, in step
-    old = s.role.clone(); o = s.o; out = super().step(a); e = out[1]; t = e < K; k = o[s.i, e.clamp(max=K - 1)]; s.met = torch.where(t & (s.know[s.i, k] > 0), k, s.met); s.seen[s.i[t], k[t]] = True
-                                         ~~~~~~~~~~~~^^^
-  File "WORK\nursery\room8n.py", line 10, in step
-    def step(s, a): out = super().step(a); turn = (s.r(s.n) < s.haz) & (out[1] < K); s.role = torch.where(turn[:, None], (s.role + 1 + s.ri(2, s.n)[:, None]) % 3, s.role); return out
-                          ~~~~~~~~~~~~^^^
-  File "WORK\nursery\infant2.py", line 31, in step
-    e = s.eff(a); dv = s.gain(a, e); dv = torch.where(dv < 0, dv * s.harm, dv); s.savour = dv * s.alive; right = e == s.best; w0 = whole(s.store)
-  File "WORK\maker\hand\one_life.py", line 100, in eff
-    if hit[k] >= 0: TABLE.lay(s.lap[k]); xy, _ = Ch.gone(s.X[k], TABLE.picture(None, [FILM[s.f3[k, j], j, s.at[k, j]] for j in range(3)], end[k]))
-                                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "WORK/maker/hand\changed.py", line 11, in gone
-    return np.array([x, y], float), float(d[int(y), int(x)])
-                                            ~~~^^^
-ValueError: cannot convert float NaN to integer
+2026-12-30 04:38:10 lives 16 brains ['one5_yIL892ADGHKNPRJm_4283_u300', 'one5_yIL892ADGHKNPRJm_4284_u300', 'one5_yIL892ADGHKNPRJm_4285_u300', 'one5_yIL892ADGHKNPRJm_4286_u300'] eye eye_2.pt ear ear_1.pt dice 1  
+04:39:07    5 minutes old | called, meets the right one first 0.000 (of 14; births 0.00 0.00 0.00 0.00; wished the right one 0.071) | reaches at 0.24 of the looks, touches something 0.059; its arms move by themselves at 0.75 (touch 0.039); goes to a real thing 0.584 and meets that one first 0.041 | of the things there it sees 0.221, of what it takes for things 0.548 are | touches so far a life 9 (least 2) | 57 s
+04:40:29   11 minutes old | called, meets the right one first 0.065 (of 62; births 0.00 0.10 0.04 0.09; wished the right one 0.194) | reaches at 0.58 of the looks, touches something 0.270; its arms move by themselves at 0.29 (touch 0.046); goes to a real thing 0.791 and meets that one first 0.251 | of the things there it sees 0.533, of what it takes for things 0.726 are | touches so far a life 47 (least 11) | 140 s
+04:42:15   16 minutes old | called, meets the right one first 0.157 (of 121; births 0.08 0.04 0.23 0.26; wished the right one 0.248) | reaches at 0.71 of the looks, touches something 0.444; its arms move by themselves at 0.14 (touch 0.042); goes to a real thing 0.777 and meets that one first 0.450 | of the things there it sees 0.497, of what it takes for things 0.738 are | touches so far a life 121 (least 56) | 246 s
+04:44:14   21 minutes old | called, meets the right one first 0.167 (of 174; births 0.07 0.25 0.19 0.14; wished the right one 0.253) | reaches at 0.73 of the looks, touches something 0.548; its arms move by themselves at 0.12 (touch 0.041); goes to a real thing 0.830 and meets that one first 0.568 | of the things there it sees 0.502, of what it takes for things 0.793 are | touches so far a life 217 (least 113) | 364 s
+04:44:29 grown, nothing more learnt | called, meets the right one first 0.322 (of 59; births 0.47 0.17 0.50 0.17; wished the right one 0.254) | reaches at 0.79 of the looks, touches something 0.781; its arms move by themselves at 0.00 (touch 0.000); goes to a real thing 0.819 and meets that one first 0.841 | of the things there it sees 0.500, of what it takes for things 0.759 are | touches so far a life 217 (least 113) | 379 s
+04:44:43 the same, memory wiped at every look | called, meets the right one first 0.235 (of 51; births 0.13 0.29 0.00 0.62; wished the right one 0.275) | reaches at 0.74 of the looks, touches something 0.763; its arms move by themselves at 0.00 (touch 0.000); goes to a real thing 0.766 and meets that one first 0.882 | of the things there it sees 0.493, of what it takes for things 0.755 are | touches so far a life 217 (least 113) | 394 s
+04:45:01 the same, told by lot where to reach | called, meets the right one first 0.250 (of 60; births 0.17 0.21 0.27 0.32; wished the right one 0.150) | reaches at 0.91 of the looks, touches something 0.787; its arms move by themselves at 0.00 (touch 0.000); goes to a real thing 0.802 and meets that one first 0.881 | of the things there it sees 0.497, of what it takes for things 0.754 are | touches so far a life 217 (least 113) | 411 s
 Traceback (most recent call last):
 Traceback (most recent call last):
-04:35:46
+04:45:03
