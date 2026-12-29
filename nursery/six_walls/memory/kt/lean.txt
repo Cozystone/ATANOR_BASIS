@@ -1,0 +1,27 @@
+the child now and the brain the copies were born with: apart 0.0
+calls 192, chance of the called thing 0.76, rest 0.04, sure of itself 0.88 | 11 s
+16 s for the leanings
+how loosely the turned rule holds what an act leans on (g W g, mean; beside plain g g): at a call 4.87e+06 404 | in the rooms of childhood 1.02e+06 278
+change told to the first order, mean over calls of the log-chance of the called thing | half the mean square for her own acts at calls | the same in the rooms of childhood
+  ^/.25/2e-5/turn*5+grow+news    -0.0191 | 0.0135 | 0.000746
+  ^/.25/2e-5/turn*5+grow+news    0.0148 | 0.00821 | 0.000804
+  ^/.25/2e-5/turn*5+grow+news    -0.0173 | 0.0046 | 0.00047
+  ^/0/2e-5/turn*5+grow+news      -0.012 | 0.0192 | 0.000286
+  ^/0/2e-5/turn*5+grow+news      0.0277 | 0.0502 | 0.000675
+  ^/0/2e-5/turn*5+grow           -0.109 | 0.0437 | 0.000978
+  ^/.25/2e-5/turn*5+grow+now     -0.000129 | 0.00291 | 0.000141
+  kprw/0/2e-5/turn*5+grow+news   0.00953 | 0.00428 | 0.00243
+  kprw/0/2e-5/turn*5+grow+news   0.00694 | 0.00508 | 0.00149
+  kprw/0/2e-5/turn*5+grow        0.00289 | 0.0042 | 0.000497
+  kprw/0/1e-4/plain+news         0.12 | 0.321 | 0.232
+  kprw/0/1e-4/plain              0.285 | 0.755 | 0.396
+where the change at calls comes from, share of each matrix (mean over the copies that lost most) | how loose
+  ctx.weight           (128, 184) -0.0224
+  act.0.weight         (128, 176) -0.00663
+  gate.weight          (2, 176) -0.00556
+  read2.weight         (128, 12) -0.00473
+  read.weight          (128, 12) -0.00424
+  pre.weight           (24, 227) -0.00316
+  cell.weight_ih_l0    (528, 51) -0.00251
+  bank.near            (192, 8) -0.00233
+  see.weight           (128, 8) -0.0019

@@ -1,0 +1,3 @@
+eight main lines (the one ear)   heard 1x 0.694  heard 2x 0.729  heard 4x 0.781  heard 8x 0.808  heard 16x 0.843
+all its 128 numbers              heard 1x 0.708  heard 2x 0.759  heard 4x 0.821  heard 8x 0.849  heard 16x 0.877
+the whole new picture, 960       heard 1x 0.691  heard 2x 0.743  heard 4x 0.801  heard 8x 0.841  heard 16x 0.870

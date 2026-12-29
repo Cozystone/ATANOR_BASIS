@@ -1,0 +1,11 @@
+five hours of reading heard: 1500 sayings | 20 s
+single words heard: 5401 | 23 s
+the whole picture, 960 numbers: 0.693 | 24 s
+pieces cut | 26 s
+measured | 26 s
+main lines of the new picture                                      8 lines 0.645  16 lines 0.690  32 lines 0.689 | living words, 8: 0.593 | 27 s
+most different in measures of another mouth (small 0.05)           8 lines 0.680  16 lines 0.706  32 lines 0.716 | living words, 8: 0.658 | 29 s
+most different in measures of another mouth (small 0.5)            8 lines 0.688  16 lines 0.707  32 lines 0.719 | living words, 8: 0.655 | 31 s
+and in measures of real people saying a living word, half and half (0.05) 8 lines 0.609  16 lines 0.633  32 lines 0.650 | living words, 8: 0.660 | 33 s
+and in measures of real people saying a living word, half and half (0.5) 8 lines 0.638  16 lines 0.668  32 lines 0.679 | living words, 8: 0.620 | 35 s
+only real people saying a living word                              8 lines 0.408  16 lines 0.445  32 lines 0.508 | living words, 8: 0.426 | 37 s

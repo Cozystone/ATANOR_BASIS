@@ -1,0 +1,13 @@
+ 1200   14s | in arms and hungry heard 0.16 yoked 0.14 nobody 0.12 still 0.10 | all of arms heard 0.078 yoked 0.064 nobody 0.069 still 0.096 | full 0.06, in reach 0.07, pairs 32 of 40 | a call names the food 0.85, what her hand wants 0.93
+        sheet 0.94 (0.97 0.93 0.93) | mirror 0.87 (0.90 0.82 0.88) | comes 0.65 (0.82 0.58 0.56) | sounds she knows 3.0
+ 2400   28s | in arms and hungry heard 0.17 yoked 0.15 nobody 0.13 still 0.10 | all of arms heard 0.063 yoked 0.043 nobody 0.051 still 0.097 | full 0.03, in reach 0.03, pairs 30 of 40 | a call names the food 0.91, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.80 (0.90 0.75 0.75) | comes 0.66 (0.85 0.61 0.52) | sounds she knows 3.0
+ 3600   42s | in arms and hungry heard 0.21 yoked 0.14 nobody 0.12 still 0.09 | all of arms heard 0.066 yoked 0.037 nobody 0.040 still 0.093 | full 0.02, in reach 0.04, pairs 34 of 40 | a call names the food 0.88, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.86 (0.93 0.88 0.78) | comes 0.69 (0.90 0.67 0.51) | sounds she knows 3.0
+ 4800   56s | in arms and hungry heard 0.25 yoked 0.11 nobody 0.08 still 0.10 | all of arms heard 0.073 yoked 0.028 nobody 0.029 still 0.092 | full 0.02, in reach 0.03, pairs 38 of 40 | a call names the food 0.87, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.85 (0.88 0.88 0.80) | comes 0.65 (0.80 0.60 0.54) | sounds she knows 3.0
+ 6000   72s | in arms and hungry heard 0.27 yoked 0.09 nobody 0.08 still 0.10 | all of arms heard 0.074 yoked 0.023 nobody 0.027 still 0.092 | full 0.02, in reach 0.04, pairs 34 of 40 | a call names the food 0.87, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.78 (0.88 0.80 0.68) | comes 0.61 (0.74 0.63 0.46) | sounds she knows 3.0
+ 7200   85s | in arms and hungry heard 0.30 yoked 0.08 nobody 0.07 still 0.10 | all of arms heard 0.079 yoked 0.020 nobody 0.025 still 0.091 | full 0.02, in reach 0.04, pairs 36 of 40 | a call names the food 0.88, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.78 (0.95 0.72 0.68) | comes 0.61 (0.85 0.55 0.43) | sounds she knows 3.0
+the numbers of when {'heard': [-2.01, -1.76], 'yoked': [-3.95, -1.0], 'nobody': [-4.21, -0.79], 'still': [-2.2, 0.0]}

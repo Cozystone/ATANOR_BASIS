@@ -1,7 +1,7 @@
-"""The home with a mouth (12-30, speech): made from parent/home.py at start, which stays as it is; for COPIES of the life only.   python home_talk.py LIFE_COPY PORT     env: FAST=1 no waiting, STOP=N looks and out
+"""The home with a mouth (12-30, speech): made from parent/home.py at start, which stays as it is; for COPIES of the life only.   python home_talk.py LIFE_COPY PORT     env: BEAT=.05 seconds a look (1 = real time), STOP=N looks and out
 New:  her mouth beside her brain (12-30 05:25: speech_mouth.py, loaded by its full path, the least mouth: what = what her hand wants most, its name = what she heard with the touch, when = six numbers that go on changing by her own belly; SIX='...' where they start; not one old link changes) | what is handed to her is written down as 'kept still', and she hears herself (without the lamp, if nothing else sounds) | hold: she is taken in somebody's arms, sees the three things and cannot reach them | give: a thing is put into her hand | GET /voice?i=K one call of hers as sound.
 Whoever holds her hears only her voice.  What the page writes beside it is what an ear like hers makes of the sound; nothing is handed over by the program itself unless somebody asked for that (act 'answer' on: a listener who hands over what the sound comes near to)."""
-import sys, os, io, wave; HERE = os.path.dirname(os.path.abspath(__file__)); NUR = 'WORK/nursery'; LIFE_ = os.path.abspath(sys.argv[1]).replace('\\', '/'); PORT_ = int(sys.argv[2]); assert os.path.basename(LIFE_) != 'life.pt' and PORT_ != 8786, 'copies only'; FAST, STOP = int(os.environ.get('FAST', 0)), int(os.environ.get('STOP', 0))
+import sys, os, io, wave; HERE = os.path.dirname(os.path.abspath(__file__)); NUR = 'WORK/nursery'; LIFE_ = os.path.abspath(sys.argv[1]).replace('\\', '/'); PORT_ = int(sys.argv[2]); assert os.path.basename(LIFE_) != 'life.pt' and PORT_ != 8786, 'copies only'; BEAT, STOP = float(os.environ.get('BEAT', 1)), int(os.environ.get('STOP', 0))
 src = open(NUR + '/parent/home.py', encoding='utf-8').read()
 def r(a, b, k=1):
     global src; assert src.count(a) == k, (a[:90], src.count(a)); src = src.replace(a, b)
@@ -32,7 +32,7 @@ r("        lg, v, _, st = J.beat(", "        own = said is None and mine is not 
 r("        if call: note('call'", "        if sound is not None: note('says', word=WORD[word] if word is not None else '?', thing=COL[word] if word is not None else None, held=held, belly=round(float(w.store), 2), voice=MOUTH['n'])\n        if given is not None: note('give', who=given[1], thing=COL[given[0]], fed=given[0] == feeds)\n        if call: note('call'")
 r("call=call, alive=", "call=call, held=held, answer=answer, cover=COL[cover] if cover is not None else None, pictured=bool(getattr(organ, 'pictured', False)) if sound is not None else False, voices=MOUTH.get('n', 0), six=[round(float(x), 2) for x in organ.v.th[0]], calls=(WORD[word] if word is not None else '?') if sound is not None else '', alive=")
 r("o=w.o, store=w.store), LIFE", "o=w.o, store=w.store, mouth=organ.sleep()), LIFE")
-r("        time.sleep(max(0, 1 - (time.time() - t0)))", f"        if {STOP} and looks >= {STOP}: os._exit(0)\n        time.sleep(0 if {FAST} else max(0, 1 - (time.time() - t0)))")
+r("        time.sleep(max(0, 1 - (time.time() - t0)))", f"        if {STOP} and looks >= {STOP}: os._exit(0)\n        time.sleep(max(0, {BEAT} - (time.time() - t0)))")
 r("        s.out(open(os.path.join(HERE, 'home.html'), 'rb').read(), 'text/html')", """        if u.path == '/voice':
             i = int(parse_qs(u.query).get('i', ['0'])[0])
             with LOCK: k = len(VOICE) - (MOUTH.get('n', 0) - i); x = VOICE[k] if 0 <= k < len(VOICE) else None

@@ -6,11 +6,13 @@
     B.ready                         for every life: do its reaches end where they were meant to, more often than not?  Until then the brain's links had better not learn at the table: nothing it wishes for comes true, and that is the hand's fault
     z = B.keep(); B.back(z)         what goes from day to day, 1.5 MB a life; keep(pictures=True) also what it is still practising
     B.frozen = True                 nothing learnt, no straying (exams)
-How it learns: my arm went and came back, and in the picture something is gone from ONE place that was there before (changed.py) -> there was a thing, and this arm, told so, gets there.  A hand that is sure of its way went there and nothing changed -> there was none (a picture printed on the cloth).  How my own reaches ended -> how sure I am.  What stands where something stood a moment ago is the same thing, what I see at the same moment somewhere else is another -> the eye.
+How it learns: my arm went and came back, and in the picture something is gone from ONE place that was there before (changed.py) -> there was a thing, and this arm, told so, gets there.  How my own reaches ended -> how sure I am.
+THE CLOTH (06:00): what my push uncovered is bare cloth, and so is what stood open where the thing has gone to: of the table I sit at I keep one picture, how it looks with nothing on it, blank where I do not know yet; a new table, a new blank.  Where a hand that is sure of its way twice met nothing, that is cloth too (a picture printed on it).  And what I pushed stands where it came to rest, until that place looks different.  So (1) where I know the cloth, and where I left something, I see at once whether something stands there, (2) and every picture I kept of this table is told afterwards where something stood and where nothing did: from that the finder learns what a thing looks like on a cloth I do not know yet.  What stands where something stood a moment ago is the same thing, what I see at the same moment somewhere else is another -> the eye.
 Of its touch it is told nothing (05:00; a true arm that presses on meets the table every time, feel.py), and nobody tells it which thing is which (05:35).
 The table (05:35, after the reader): things STAY where they are.  Only its own arm pushes them, out and on the way back, and now and then somebody moves one (up to one look in five, drawn anew for every visit), or lays a fallen or lost one back.  body_v1.py: before, they lay anew at every look.
-A room tells its home two things more:  w.took  seconds this look lasts (give them to J.beat as el),  w.unsure  for every life: its hands do not yet get where they mean to (then the brain should not learn from what it did at this look; its memory and belly go on).
-GIVEN by us: the arms and their three free joints, a stretch of .6 s there and .6 s back (one look at the table is 1.24 s of its life), at most three places, that the arms of one who is not sure move by themselves while it rests, who lays the things there and says their names.  The eye comes from before: films, nobody's brain.  The ear: one_ear.py, nothing learnt; the voices are 160 people who each said each word once (Google Speech Commands v2), nobody cut them."""
+Any part of the lives may sit at the table at one time: w.bodies(ix) right after the room is made says whose bodies these are (without it: all of them, in their order); so a flock of copies can use one body file for all.
+A room tells its home two things more:  w.took  seconds this look lasts (give them to J.beat as el),  w.unsure  for every life: its hands do not yet get where they mean to (then the brain should not learn from what it did at this look; its memory and belly go on): step() says so too, right = -1 and nothing asked at such a look.
+GIVEN by us: the arms and their three free joints, a stretch of .6 s there and .6 s back (one look at the table is 1.24 s of its life), at most three places, that the arms of one who is not sure move by themselves while it rests, who lays the things there and says their names.  The eye comes from before: films, nobody's brain; it does not go on learning at the table (06:05: what it learnt there was worth nothing, .97 .92 .84 .73 against .97 .93 .86 .70 after 1, 4, 16, 40 looks, and a memory full of what it saw does not like an eye that drifts; eye_grows=True to try again).  The ear: one_ear.py, nothing learnt; the voices are 160 people who each said each word once (Google Speech Commands v2), nobody cut them."""
 import os, sys, copy, importlib, numpy as np, torch, torch.nn as nn, cv2, infant2 as I; from torch.nn import functional as F
 HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/') + '/'; NAMES = ('arms', 'hand', 'find', 'changed', 'eye')
 def mine():      # my own five files, whatever else is called so in the program that borrows the body (there is another eye.py on the home's road); the names are left as they were found
@@ -18,7 +20,8 @@ def mine():      # my own five files, whatever else is called so in the program 
     try: return [importlib.import_module(k) for k in NAMES]
     finally: del sys.path[:2]; [sys.modules.pop(k, None) for k in NAMES]; sys.modules.update(old)
 A, Hd, Fd, Ch, Ey = mine()
-LOOKS = 64; TOOK = (A.SUB + A.STAY) * 2 * .002; NEAR = 24.; PRESS = (.85, .9, .95, 1., 1.05, 1.1, 1.15); SURE_AT = 15.; TOUCHES = 2000; FAR = np.full((1, 2), 9.); KEYS = ('asked', 'right', 'wished', 'reached', 'touched', 'real', 'landed', 'there', 'found', 'taken', 'twitched', 'by_twitch', 'met', 'noticed', 'fancied', 'shifted')
+LOOKS = 64; TOOK = (A.SUB + A.STAY) * 2 * .002; NEAR = 24.; EACH = 10; CELL = (12, 14); PRESS = (.85, .9, .95, 1., 1.05, 1.1, 1.15); SURE_AT = 15.; TOUCHES = 2000; FAR = np.full((1, 2), 9.); KEYS = ('asked', 'right', 'wished', 'reached', 'touched', 'real', 'landed', 'there', 'found', 'taken', 'twitched', 'by_twitch', 'met', 'noticed', 'fancied', 'shifted', 'known')
+GY, GX = np.mgrid[0:100, 0:160].astype(np.float32)
 class Lin(nn.Module):      # n separate layers side by side
     def __init__(s, n, i, o): super().__init__(); s.w, s.b = nn.Parameter((torch.rand(n, i, o) * 2 - 1) / i ** .5), nn.Parameter((torch.rand(n, 1, o) * 2 - 1) / i ** .5)
     def forward(s, x): return x @ s.w + s.b
@@ -47,19 +50,19 @@ def act(a, z, arm, goal):      # n tables as they stand (states of the physics),
     for q in a.q: end[i, 1 + q:8 + q] = st.reshape(len(i), len(t) * 2, -1)[:, -1, 1 + q:8 + q]
     return hit, end
 class Body:
-    def __init__(s, n=1, seed=0, eye='eye_2.pt', ear=True, grown=None, who=None, cap=200, pairs=400, dev=None, live='l2_', exam='e2_', threads=4):
-        s.n, s.dev, s.cap, s.pairs, s.r = n, dev or I.DEV, cap, pairs, np.random.default_rng(seed); s.arms = A.Arms(n, seed, threads=min(8, max(1, n)), cloth=True); torch.manual_seed(seed); d = s.dev; s.find, s.hand, s.eye = finder(n).to(d), Hands(n).to(d), Eyes(n, torch.load(Ey.HERE + eye, weights_only=True, map_location='cpu')).to(d); s.eye.eval(); s.cf, s.ch = copy.deepcopy(s.find).requires_grad_(False), copy.deepcopy(s.hand).requires_grad_(False)
+    def __init__(s, n=1, seed=0, eye='eye_2.pt', ear=True, grown=None, who=None, cap=200, pairs=400, dev=None, live='l2_', exam='e2_', threads=4, eye_grows=False):
+        s.n, s.dev, s.cap, s.pairs, s.r, s.eye_grows = n, dev or I.DEV, cap, pairs if eye_grows else 1, np.random.default_rng(seed), eye_grows; s.arms = A.Arms(n, seed, threads=min(8, max(1, n)), cloth=True); torch.manual_seed(seed); d = s.dev; s.find, s.hand, s.eye = finder(n).to(d), Hands(n).to(d), Eyes(n, torch.load(Ey.HERE + eye, weights_only=True, map_location='cpu')).to(d); s.eye.eval(); s.cf, s.ch = copy.deepcopy(s.find).requires_grad_(False), copy.deepcopy(s.hand).requires_grad_(False)
         s.nx, s.ne, s.tried, s.visits, s.frozen, s.lot, s.calm = np.zeros(n, int), np.zeros(n, int), [[] for _ in range(n)], 0, False, False, False      # lot: the arm goes to a place by lot, not to the one wished for (a twin); calm: the arms never move by themselves (a twin); either may be told for every life apart
-        s.X = torch.zeros(n, cap, 3, 100, 160, dtype=torch.uint8, device=d); s.at = torch.zeros(n, cap, 2, device=d); s.yes = torch.zeros(n, cap, device=d); s.nt = np.zeros(n, int); s.T = torch.zeros(n, TOUCHES, 6, device=d); s.E = torch.zeros(n, pairs, 2, 24, 24, 3, dtype=torch.uint8, device=d); s.whose = torch.zeros(n, pairs, 2, dtype=torch.long, device=d)
-        s.ix = torch.arange(n, device=d)[:, None]; s.mid, s.wid = Hd.MID.to(d), Hd.WID.to(d); gy, gx = torch.meshgrid(torch.arange(A.H // 4, device=d) * 4 + 1.5, torch.arange(A.W // 4, device=d) * 4 + 1.5, indexing='ij'); s.grid = torch.stack([gx, gy], 2).view(-1, 2); s.out = (s.grid[:, 1] < Fd.TOP) | (s.grid[:, 1] > Fd.BOT) | (s.grid[:, 0] < Fd.LEFT) | (s.grid[:, 0] > Fd.RIGHT); s.cell = torch.stack([torch.arange(40, device=d).repeat(25) * 8 + 3.5, torch.arange(25, device=d).repeat_interleave(40) * 8 + 3.5], 1)
+        s.X = torch.zeros(n, cap, 3, 100, 160, dtype=torch.uint8, device=d); s.lab = torch.full((n, cap, 25, 40), -1, dtype=torch.int8, device=d); s.cl = np.zeros((n, 100, 160, 3), np.int16); s.kn = np.zeros((n, 100, 160), np.float32); s.at_table = np.full(n, -1); s.stand = [[] for _ in range(n)]; s.nt = np.zeros(n, int); s.T = torch.zeros(n, TOUCHES, 6, device=d); s.E = torch.zeros(n, pairs, 2, 24, 24, 3, dtype=torch.uint8, device=d); s.whose = torch.zeros(n, pairs, 2, dtype=torch.long, device=d)
+        s.ix = torch.arange(n, device=d)[:, None]; s.mid, s.wid = Hd.MID.to(d), Hd.WID.to(d); gy, gx = torch.meshgrid(torch.arange(A.H // 4, device=d) * 4 + 1.5, torch.arange(A.W // 4, device=d) * 4 + 1.5, indexing='ij'); s.grid = torch.stack([gx, gy], 2).view(-1, 2); s.out = (s.grid[:, 1] < Fd.TOP) | (s.grid[:, 1] > Fd.BOT) | (s.grid[:, 0] < Fd.LEFT) | (s.grid[:, 0] > Fd.RIGHT); s.seen_ = ((torch.arange(25, device=d)[:, None] * 8 + 3.5 > Fd.TOP - 6) & (torch.arange(25, device=d)[:, None] * 8 + 3.5 < Fd.BOT + 6) & (torch.arange(40, device=d)[None] * 8 + 3.5 > Fd.LEFT - 6) & (torch.arange(40, device=d)[None] * 8 + 3.5 < Fd.RIGHT + 6)).float(); s.cell = torch.stack([torch.arange(40, device=d).repeat(25) * 8 + 3.5, torch.arange(25, device=d).repeat_interleave(40) * 8 + 3.5], 1)
         s.least = np.tile([[2], [64]], n)      # how many pictures, how many followed pairs one must have lived before its finder and its eye practise
-        s.film = {False: films(live, 6), True: films(exam, 12)}; s.talk = {h: sayings(h, I.DEV) for h in (False, True)} if ear else None; s.clock, s.track = 0, [(0, [])] * n; s.workers()
+        s.film = {False: films(live, 6), True: films(exam, 12)}; s.talk = {h: sayings(h, I.DEV) for h in (False, True)} if ear else None; s.clock, s.track, s.lately = 0, [(0, [])] * n, [[0, []] for _ in range(n)]; s.workers()
         if grown: z = torch.load(grown if os.path.sep in grown or '/' in grown else HERE + grown, map_location='cpu', weights_only=False); s.back(z, who)
     def workers(s): s.of, s.oh, s.oe = (torch.optim.AdamW(m.parameters(), r, weight_decay=1e-3) for m, r in ((s.find, 2e-3), (s.hand, 2e-3), (s.eye, 7e-4)))
     # ---- what goes from day to day
     def keep(s, pictures=False):
         c = lambda m: {k: v.detach().cpu().clone() for k, v in m.state_dict().items()}; z = dict(n=s.n, find=c(s.cf), hand=c(s.ch), eye=c(s.eye), quick=(c(s.find), c(s.hand)), workers=[copy.deepcopy(o.state_dict()) for o in (s.of, s.oh, s.oe)], nx=s.nx.copy(), ne=s.ne.copy(), nt=s.nt.copy(), T=s.T[:, :max(1, min(TOUCHES, int(s.nt.max())))].cpu().clone(), tried=[t[-600:] for t in s.tried], visits=s.visits, dice=s.r.bit_generator.state)
-        if pictures: z['practice'] = {k: getattr(s, k).cpu().clone() for k in ('X', 'at', 'yes', 'E', 'whose')}
+        if pictures: z['practice'] = {k: getattr(s, k).cpu().clone() for k in ('X', 'lab', 'E', 'whose')}
         return z
     def back(s, z, who=None):      # who: which of the lives written down together these are (none: all, in their order)
         m = len(z['log'][0][1][0]['asked']) if 'n' not in z or 'log' in z else z['n']; who = list(range(m)) if who is None else [who] * s.n if isinstance(who, int) else list(who); assert len(who) == s.n, (len(who), s.n); same = who == list(range(m)); q = z.get('quick', (z['find'], z['hand']))
@@ -68,49 +71,84 @@ class Body:
         if 'T' in z: s.nt = np.array([z['nt'][i] for i in who]); s.T.zero_(); s.T[:, :z['T'].shape[1]] = z['T'][who].to(s.dev)
         s.workers()
         if same and 'workers' in z: [o.load_state_dict(w) for o, w in zip((s.of, s.oh, s.oe), z['workers'])]; s.r.bit_generator.state = z['dice']
-        if 'practice' in z and z['practice']['X'].shape[1] == s.cap and z['practice']['E'].shape[1] == s.pairs: [getattr(s, k).copy_(v[who]) for k, v in z['practice'].items()]
-        else: s.nx[:] = 0; s.ne[:] = 0; s.least[:] = [[s.cap * 3 // 5], [s.pairs * 3 // 5]]      # the old pictures are gone: were it to practise at once, one tablecloth would push out all the others (asked by the reader, finder_wakes.py); so it only lives for some visits first
+        if 'practice' in z and 'lab' in z['practice'] and z['practice']['X'].shape[1] == s.cap and z['practice']['E'].shape[1] == s.pairs and z['practice']['whose'].dim() == 3: [getattr(s, k).copy_(v[who]) for k, v in z['practice'].items()]
+        else: s.nx[:] = 0; s.ne[:] = 0; s.least[:] = [[s.cap * 3 // 10], [s.pairs * 3 // 5]]      # the old pictures are gone: were it to practise at once, one tablecloth would push out all the others (asked by the reader, finder_wakes.py); so it only lives for some visits first
     ready = property(lambda s: np.array([len(t) >= 40 and np.mean([x[6] for x in t[-60:]]) > .5 for t in s.tried]))
     young = property(lambda s: (s.nt < 12) & (np.array([len(t) for t in s.tried]) < 40))      # has hardly touched anything yet
     # ---- seeing and reaching
     where = lambda s, xy: Hd.where(Fd.box(xy.reshape(-1, 2).cpu().numpy())).view(*xy.shape[:-1], 4).to(s.dev)
     half = lambda s, X: F.avg_pool2d(torch.from_numpy(X).to(s.dev).permute(0, 3, 1, 2).float(), 2)      # n x 3 x 100 x 160
+    def full(s, x, me):      # what a part of the lives has -> as if all were there, blanks for those who are not
+        if me is None or len(me) == s.n and (np.asarray(me) == np.arange(s.n)).all(): return x
+        y = np.zeros((s.n, *x.shape[1:]), x.dtype); y[me] = x; return y
+    mine = staticmethod(lambda x, me: x if me is None else x[me])
     @torch.no_grad()
-    def look(s, X):      # pictures -> the three places where it most expects its hand to meet something, each moved to the middle of what is likely around it; how likely (below nought: rather not)
-        m = s.cf(s.half(X).div(255).sub(.45).mul(3).reshape(1, s.n * 3, 100, 160))[0]; q = F.interpolate(m[:, None], (A.H // 4, A.W // 4), mode='bilinear', align_corners=False).flatten(1).masked_fill(s.out, -1e9); left, pk, v = q.clone(), [], []; g = s.grid[None]
+    def look(s, X, me=None, by=None):      # pictures -> the three places where it most expects its hand to meet something, each moved to the middle of what is likely around it; how likely (below nought: rather not).  by: where the cloth is known, what stands out from it (n x 50 x 80, nan: not known)
+        X = s.full(X, me); m = s.cf(s.half(X).div(255).sub(.45).mul(3).reshape(1, s.n * 3, 100, 160))[0]; q = F.interpolate(m[:, None], (A.H // 4, A.W // 4), mode='bilinear', align_corners=False).flatten(1); b = None if by is None else torch.from_numpy(s.full(by, me)).to(s.dev).flatten(1).float(); q = (q if b is None else torch.where(b.isnan(), q, b)).masked_fill(s.out, -1e9); left, pk, v = q.clone(), [], []; g = s.grid[None]
         for _ in range(3): h, i = left.max(1); c = s.grid[i]; pk.append(c); v.append(h); left = left.masked_fill((g - c[:, None]).norm(dim=2) < 28, -1e9)
-        pk, v = torch.stack(pk, 1), torch.stack(v, 1); d = (g[:, None] - pk[:, :, None]).norm(dim=3); w = q.sigmoid()[:, None] * (d < 22) * (d.argmin(1, keepdim=True) == torch.arange(3, device=s.dev)[None, :, None]); return ((w[..., None] * g[:, None]).sum(2) / w.sum(2, keepdim=True).clamp(min=1e-6)).cpu().numpy(), v.cpu().numpy()
+        pk, v = torch.stack(pk, 1), torch.stack(v, 1); d = (g[:, None] - pk[:, :, None]).norm(dim=3); w = q.sigmoid()[:, None] * (d < 22) * (d.argmin(1, keepdim=True) == torch.arange(3, device=s.dev)[None, :, None]); return s.mine(((w[..., None] * g[:, None]).sum(2) / w.sum(2, keepdim=True).clamp(min=1e-6)).cpu().numpy(), me), s.mine(v.cpu().numpy(), me)
     @torch.no_grad()
-    def reach(s, xy):      # n x m places -> for either arm what to tell it, how sure, how far to press on (n x m x 2 ..)
-        x = s.where(torch.as_tensor(xy)); g = s.ch.post(x) * s.wid + s.mid; q = torch.stack([s.ch.how(x, torch.full(x.shape[:2], y, device=s.dev)) for y in PRESS], 3).sigmoid(); v, k = q.max(3); y = torch.tensor(PRESS, device=s.dev)[k]; return g.cpu().numpy(), v.cpu().numpy(), y.cpu().numpy()
+    def reach(s, xy, me=None):      # n x m places -> for either arm what to tell it, how sure, how far to press on (n x m x 2 ..)
+        x = s.where(torch.as_tensor(s.full(xy, me))); g = s.ch.post(x) * s.wid + s.mid; q = torch.stack([s.ch.how(x, torch.full(x.shape[:2], y, device=s.dev)) for y in PRESS], 3).sigmoid(); v, k = q.max(3); y = torch.tensor(PRESS, device=s.dev)[k]; return tuple(s.mine(q.cpu().numpy(), me) for q in (g, v, y))
     @torch.no_grad()
-    def codes(s, C): return s.eye(((torch.from_numpy(C).to(s.dev).float() / 255 - .45) * 3).permute(0, 1, 4, 2, 3))      # n x 3 x 24 x 24 x 3 -> n x 3 x 8
-    def saw(s, i, pic, xy, yes):      # in this picture, at this place: something was there (or a sure hand met nothing).  Things stay, so one visit's pictures are much alike: once it has sixty it keeps every other one
-        if s.nx[i] > 60 and s.r.random() < .5: return
-        j = s.nx[i] % s.cap; s.X[i, j] = s.half(pic[None])[0].round().byte(); s.at[i, j] = torch.tensor(xy, device=s.dev).float(); s.yes[i, j] = float(yes); s.nx[i] += 1
-    def touched(s, i, pic, xy, told, arm): s.saw(i, pic, xy, 1); s.T[i, s.nt[i] % TOUCHES] = torch.tensor([*xy, *told, float(arm)], device=s.dev).float(); s.nt[i] += 1
+    def codes(s, C, me=None): z = s.eye(((torch.from_numpy(s.full(C, me)).to(s.dev).float() / 255 - .45) * 3).permute(0, 1, 4, 2, 3)); return z if me is None else z[torch.as_tensor(me, device=s.dev)]      # n x 3 x 24 x 24 x 3 -> n x 3 x 8
+    small = staticmethod(lambda x: cv2.resize(x, (160, 100), interpolation=cv2.INTER_AREA))
+    disc = staticmethod(lambda p, r: (GX - p[0] / 2 + .25) ** 2 + (GY - p[1] / 2 + .25) ** 2 < r * r)      # the dots of the half picture around a place
+    def sit(s, i, visit):      # a new table: nothing known of its cloth, nothing pushed yet
+        if s.at_table[i] != visit: s.at_table[i] = visit; s.kn[i] = 0; s.lately[i] = [0, []]; s.stand[i] = []
+    def still(s, i, h):      # what I left standing: does its place still look so?
+        for e in s.stand[i]: m = s.disc(e[0], 8); x = h[m]; e[2] += 9 * int((np.abs(x.astype(np.int16) - e[1]).max(1) > 30).mean() > .5); e[1] = x.astype(np.int16)
+        s.stand[i] = [e for e in s.stand[i] if e[2] < 2]
+    def known(s, i, h):      # before any guess: how likely something stands here, by the cloth I know and by what I left; nan where I know nothing (50 x 80)
+        k = (s.kn[i] >= 1).astype(np.float32); on = (np.abs(h.astype(np.int16) - s.cl[i]).max(2) > 20) * k; k_ = cv2.blur(k, CELL); c = np.where(k_ > .7, cv2.blur(on.astype(np.float32), CELL) / np.maximum(k_, 1e-6), np.nan); q = c[::2, ::2] * 12 - 5
+        for e in s.stand[i]: d = ((GX[::2, ::2] - e[0][0] / 2 + .25) ** 2 + (GY[::2, ::2] - e[0][1] / 2 + .25) ** 2) ** .5; q = np.where(d < 7, np.fmax(q, 5 - (d / 7) ** 2 * 4), q)
+        return c, q
+    def told(s, i, e):      # a kept picture e = [where kept, picture, where something stood]: something stood here (1), nothing (0), I do not know (-1)
+        j, h, stood = e; c = s.known(i, h)[0][2::4, 2::4]; l = np.where(c > .5, 1, np.where(c < .08, 0, -1))
+        for p in stood: l[(GX[2::4, 2::4] - p[0] / 2 + .25) ** 2 + (GY[2::4, 2::4] - p[1] / 2 + .25) ** 2 < 4.5 ** 2] = 1
+        s.lab[i, j] = torch.from_numpy(l.astype(np.int8)).to(s.dev)
+    def keeps(s, i, h):      # of every table ten pictures are kept, any ten: the two hundred it practises from hold twenty tables
+        v = s.lately[i]; v[0] += 1; stood = [e[0] for e in s.stand[i]]
+        if len(v[1]) < EACH: j = s.nx[i] % s.cap; s.nx[i] += 1; e = [j, h, stood]; v[1].append(e)
+        elif s.r.random() < EACH / v[0]: a = s.r.integers(EACH); e = v[1][a] = [v[1][a][0], h, stood]
+        else: return
+        s.X[i, e[0]] = torch.from_numpy(h).to(s.dev).permute(2, 0, 1); s.told(i, e)
+    def uncovered(s, i, h0, h1, p0, p1):      # my arm is back: something stood at p0 and is at p1 now (none: it is gone altogether).  What is open now where it stood, and what was open where it stands, is cloth; and in every picture of this table where p0 looks as it did before my push, it stood there too
+        d0, d1 = (s.disc(p, 10) if p is not None else np.zeros((100, 160), bool) for p in (p0, p1)); a, b = d0 & ~d1, d1 & ~d0; s.cl[i][a], s.cl[i][b] = h1[a], h0[b]; s.kn[i][a | b] = 1; far = [np.hypot(*(e[0] - p0)) for e in s.stand[i]]; s.stand[i] = [e for e, f in zip(s.stand[i], far) if not (f == min(far) and f < 18)]
+        if p1 is not None: s.stand[i] = [e for e in s.stand[i] if np.hypot(*(e[0] - p1)) > 12] + [[np.asarray(p1, float), h1[s.disc(p1, 8)].astype(np.int16), 0]]
+        if not s.frozen:
+            m = s.disc(p0, 8); was = h0[m].astype(np.int16)
+            for e in s.lately[i][1]: e[2] = e[2] + ([np.asarray(p0, float)] if (np.abs(e[1][m] - was).max(1) > 30).mean() < .35 else []); s.told(i, e)
+    def nothing(s, i, h, p):      # a hand that is sure of its way went there, and nothing changed.  Twice: then that is how the cloth looks there, and nothing I left stands there
+        d = s.disc(p, 9); s.kn[i][d] = np.where(s.kn[i][d] >= 1, .5, s.kn[i][d] + .5); s.cl[i][d] = h[d]; near = [e for e in s.stand[i] if np.hypot(*(e[0] - p)) < 14]      # and where it held something to stand on a cloth it knew, it knows it no more
+        for e in near: e[2] += 1
+        if not s.frozen: [s.told(i, e) for e in s.lately[i][1]]
+    def touched(s, i, xy, told, arm): s.T[i, s.nt[i] % TOUCHES] = torch.tensor([*xy, *told, float(arm)], device=s.dev).float(); s.nt[i] += 1
     def follow(s, i, visit, XY, C):      # what stands where something stood a moment ago (each the other's nearest, nearer than NEAR dots) is the same thing
-        old = s.track[i][1] if s.track[i][0] == visit else []; new = [[XY[j], [C[j].copy()], s.clock] for j in range(len(XY))]; told = set(); store = not s.frozen and s.r.random() < .35
+        old = s.track[i][1] if s.track[i][0] == visit else []; new = [[XY[j], [C[j].copy()], s.clock] for j in range(len(XY))]; told = set(); store = s.eye_grows and not s.frozen and s.r.random() < .35
         if old and new:
             d = np.linalg.norm(np.array([t[0] for t in old])[:, None] - np.array(XY)[None], axis=2)
             for a, b in zip(*np.where((d < NEAR) & (d <= d.min(0)[None]) & (d <= d.min(1)[:, None]))):
                 was = old[a][1]; told.add(a); new[b][1] = (was + new[b][1])[-8:]
                 if store: j = s.ne[i] % s.pairs; s.E[i, j, 0], s.E[i, j, 1] = torch.from_numpy(was[s.r.integers(len(was))]).to(s.dev), torch.from_numpy(C[b].copy()).to(s.dev); s.whose[i, j, 0], s.whose[i, j, 1] = s.clock, visit; s.ne[i] += 1
         s.track[i] = (visit, new + [t for a, t in enumerate(old) if a not in told and s.clock - t[2] <= 2])
+    def went(s, i, visit, a, b):      # I pushed it from a to b: it is still the same thing
+        if s.track[i][0] == visit and s.track[i][1]:
+            d = [np.linalg.norm(t[0] - a) for t in s.track[i][1]]; t = s.track[i][1][int(np.argmin(d))]
+            if min(d) < SURE_AT and b is not None: t[0] = np.asarray(b, float)
     def learn(s, steps=60):
         if s.frozen or s.nt.max() < 2: return False
         n, d, ix = s.n, s.dev, s.ix; nx, ne, nt = (torch.tensor(np.minimum(x, c), device=d)[:, None] for x, c in ((s.nx, s.cap), (s.ne, s.pairs), (s.nt, TOUCHES))); s.tried = [t[-600:] for t in s.tried]; many = torch.tensor([len(t) for t in s.tried], device=d)[:, None]; T = torch.zeros(n, max(1, int(many.max())), 7, device=d); [T[i, :len(t)].copy_(torch.tensor(np.array(t), device=d)) for i, t in enumerate(s.tried) if t]; lx, le = torch.tensor(s.least, device=d); has, tried, sees, seen = ((x[:, 0] >= q).float() for x, q in ((nt, 2), (many, 9), (ne, le), (nx, lx)))      # who has lived enough for which lesson
         pick = lambda k, top: (torch.rand(n, k, device=d) * top).long(); slow = lambda c, m, r: [a.data.lerp_(b.data, r) for a, b in zip(c.parameters(), m.parameters())]
         with torch.enable_grad():
-            for u in range(steps if (seen * has).any() else 0):      # would my hand meet something there?  One place of every picture was tried; anywhere else most likely not
-                k = pick(20, nx); x = s.X[ix, k].float() / 255; at, yes = s.at[ix, k].clone(), s.yes[ix, k]; m = torch.rand(n, 20, device=d) < .5; x[m] = x[m].flip(3); at[m] = torch.stack([A.W - 1 - at[m][:, 0], at[m][:, 1]], 1); x = ((x * (.75 + .5 * torch.rand(n, 20, 3, 1, 1, device=d))).clamp(0, 1) - .45) * 3
-                any_ = torch.rand(n, 20, 24, 2, device=d) * torch.tensor([Fd.RIGHT - Fd.LEFT, Fd.BOT - Fd.TOP], device=d) + torch.tensor([Fd.LEFT, Fd.TOP], device=d); far = ((any_ - at[:, :, None]).norm(dim=3) > 20).float(); pts = torch.cat([at[:, :, None] + torch.randn(n, 20, 4, 2, device=d) * 4, any_], 2); q = s.find(x.transpose(0, 1).reshape(20, n * 3, 100, 160)).transpose(0, 1).reshape(n * 20, 1, 25, 40); q = F.grid_sample(q, ((pts + .5) / torch.tensor([A.W, A.H], device=d) * 2 - 1).view(n * 20, 1, 28, 2), align_corners=False).view(n, 20, 28)
-                loss = ((F.binary_cross_entropy_with_logits(q[..., :4], yes[..., None].expand(-1, -1, 4), reduction='none').mean((1, 2)) + 4 * (F.softplus(q[..., 4:]) * far).sum((1, 2)) / far.sum((1, 2))) * has * seen).sum(); s.of.zero_grad(); loss.backward(); s.of.step(); slow(s.cf, s.find, .02)
+            for u in range(steps if (seen * has).any() else 0):      # would my hand meet something there?  Told by what my own pushes uncovered; where I never saw the cloth: most likely not
+                k = pick(20, nx); x, l = s.X[ix, k].float() / 255, s.lab[ix, k].float(); m = torch.rand(n, 20, device=d) < .5; x[m], l[m] = x[m].flip(3), l[m].flip(2); x = ((x * (.75 + .5 * torch.rand(n, 20, 3, 1, 1, device=d))).clamp(0, 1) - .45) * 3; q = s.find(x.transpose(0, 1).reshape(20, n * 3, 100, 160)).transpose(0, 1); on, off = (l > .5).float(), (l > -.5).float() * (l < .5) * s.seen_; near_ = F.max_pool2d(on.view(n * 20, 1, 25, 40), 7, 1, 3).view(n, 20, 25, 40); dark = (l < -.5).float() * (1 - near_) * s.seen_; mean = lambda e, w: (e * w).sum((1, 2, 3)) / w.sum((1, 2, 3)).clamp(min=1)
+                loss = ((mean(F.softplus(-q), on) + 2 * mean(F.softplus(q), off) + 1.5 * mean(F.softplus(q), dark)) * has * seen).sum(); s.of.zero_grad(); loss.backward(); s.of.step(); slow(s.cf, s.find, .02)
             for u in range(steps * 3):      # this arm, told so, met what was there
                 t_ = s.T[ix, pick(96, nt)]; g = s.hand.post(s.where(t_[..., :2]))[ix, torch.arange(96, device=d)[None], t_[..., 5].long()]; loss = (F.smooth_l1_loss(g, (t_[..., 2:5] - s.mid) / s.wid, reduction='none').mean((1, 2)) * has).sum()
                 if tried.any(): z = T[ix, pick(96, many)]; loss = loss + .1 * (F.binary_cross_entropy_with_logits(s.hand.how(z[..., :4], z[..., 4]).gather(2, z[..., 5:6].long())[..., 0], z[..., 6], reduction='none').mean(1) * tried).sum()
                 s.oh.zero_grad(); loss.backward(); s.oh.step(); slow(s.ch, s.hand, .01)
-            if sees.any():
+            if s.eye_grows and sees.any():
                 s.eye.train(); q8 = [x.clone() for x in (s.eye.even.running_mean, s.eye.even.running_var)]
                 for u in range(steps):      # what I followed is the same thing, and not the others
                     k = pick(24, ne); k = torch.cat([k, (k + 1) % ne.clamp(min=1)], 1); x = s.E[ix, k]; g = Ey.wander(((x.flatten(0, 2).float() / 255 - .45) * 3).permute(0, 3, 1, 2).to(Ey.DEV), None).to(d).view(n, 48, 2, 3, 24, 24); z = s.eye(torch.cat([g[:, :, 0], g[:, :, 1]], 1)); a, b = z[:, :48], z[:, 48:]; w = a @ b.transpose(1, 2) / .15; (when, vis) = s.whose[ix, k].unbind(2); same = ~((when[:, :, None] == when[:, None]) | (vis[:, :, None] != vis[:, None])) | (k[:, :, None] == k[:, None]); same = same & ~torch.eye(48, dtype=torch.bool, device=d); w = w.masked_fill(same, -1e9); y = torch.arange(48, device=d).repeat(n); loss = ((F.cross_entropy(w.reshape(-1, 48), y, reduction='none') + F.cross_entropy(w.transpose(1, 2).reshape(-1, 48), y, reduction='none')).view(n, 48).mean(1) / 2 * sees).sum(); s.oe.zero_grad(); loss.backward(); s.oe.step()
@@ -121,9 +159,10 @@ class Body:
         class Table(I.WORLDS[k]):
             body = B
             def start(s):
-                r, n = B.r, s.n; assert n == B.n, f'this body is made for {B.n} lives side by side, not {n}'; h = bool(s.hid); s.F, L, good = B.film[h]; f = good[r.integers(len(good), size=(n, 3))]; s.one = r.random(n) < .5; s.f3 = np.where(s.one[:, None], f[:, :1], f); s.end = np.minimum(L[s.f3, np.arange(3)], s.F.shape[2] - 1); s.near_by = 4 if h else 2; s.fr = (r.random((n, 3)) * (s.end + 1)).astype(int); s.lap = [Fd.printed(r, c, s.F[:len(L)], FAR)[0] if r.random() < .6 else c for c in (Fd.cloth(r, s.F[:len(L)]) for _ in range(n))]; s.count = {q: np.zeros(n) for q in KEYS}
+                r, n = B.r, s.n; s.me = np.arange(n) if n <= B.n else None; assert s.me is not None, f'this body is made for {B.n} lives side by side, not {n}'; s.here, s.X = False, None; h = bool(s.hid); s.F, L, good = B.film[h]; f = good[r.integers(len(good), size=(n, 3))]; s.one = r.random(n) < .5; s.f3 = np.where(s.one[:, None], f[:, :1], f); s.end = np.minimum(L[s.f3, np.arange(3)], s.F.shape[2] - 1); s.near_by = 4 if h else 2; s.fr = (r.random((n, 3)) * (s.end + 1)).astype(int); s.lap = [Fd.printed(r, c, s.F[:len(L)], FAR)[0] if r.random() < .6 else c for c in (Fd.cloth(r, s.F[:len(L)]) for _ in range(n))]; s.count = {q: np.zeros(n) for q in KEYS}
                 s.z, s.on, s.moves = np.repeat(B.arms.z0[None], n, 0), np.zeros((n, 3), bool), np.full(n, .1) if h else .2 * r.random(n); B.visits += 1; s.visit = B.visits; super().start(); s.stay = torch.zeros_like(s.stay)      # the room looks at its table while it is being made: cloth and things come first
                 if B.talk and k == '9': s.C8, s.nC = B.talk[h]; s.word = torch.rand(n, len(s.nC), generator=s.g, device=I.DEV).argsort(1)[:, :3]
+            def bodies(s, ix): s.me = np.asarray(ix).copy(); assert len(s.me) == s.n and s.me.max() < B.n and s.X is None, 'say who is at the table before the first look'
             def lay(s, i, t):      # somebody lays this thing where nothing is
                 q, near = B.arms.q, [s.z[i, 1 + B.arms.q[u]:3 + B.arms.q[u]] for u in range(3) if u != t and s.on[i, u]]
                 for _ in range(200):
@@ -132,9 +171,10 @@ class Body:
                 a = B.r.uniform(-.5, .5); s.z[i, 1 + q[t]:8 + q[t]] = [*p, A.HALF, np.cos(a / 2), 0, 0, np.sin(a / 2)]; s.on[i, t] = True
             skins = lambda s, i: [s.F[s.f3[i, j], j, s.fr[i, j]] for j in range(3)]
             def order(s):      # a new look at the table -> which thing is in which of the places it takes for things, left to right
+                if not s.here: s.here = True; return torch.arange(3, device=I.DEV).expand(s.n, 3).contiguous()      # the room is only being made: nobody sits there yet
                 n, r, q = s.n, B.r, B.arms.q; B.clock += 1; there = s.know.cpu().numpy() > 0; [s.lay(i, t) for i, t in zip(*np.where(there & ~s.on))]
                 for i in np.where(r.random(n) < s.moves)[0]: s.lay(i, r.choice(np.where(s.on[i])[0])); s.count['shifted'][i] += 1
-                S = Hd.spot(np.stack([s.z[:, 1 + a:3 + a] for a in q], 1)); s.X = np.stack([(B.arms.lay(s.lap[i]), B.arms.picture(None, s.skins(i), s.z[i]))[1] for i in range(n)]); xy, v = B.look(s.X); s.nb = np.zeros(n, int); s.XY = np.zeros((n, 3, 2)); s.C = np.zeros((n, 3, 24, 24, 3), np.uint8); s.near = np.full((n, 3), -1); out = np.zeros((n, 3), int)
+                S = Hd.spot(np.stack([s.z[:, 1 + a:3 + a] for a in q], 1)); s.X = np.stack([(B.arms.lay(s.lap[i]), B.arms.picture(None, s.skins(i), s.z[i]))[1] for i in range(n)]); s.half = [B.small(x) for x in s.X]; [B.sit(m, s.visit) for m in s.me]; [B.still(m, h) for m, h in zip(s.me, s.half)]; by = np.stack([B.known(m, h)[1] for m, h in zip(s.me, s.half)]); s.count['known'] += np.isfinite(by).mean((1, 2)); xy, v = B.look(s.X, s.me, by); [B.keeps(m, h) for m, h in zip(s.me, s.half) if not B.frozen]; s.nb = np.zeros(n, int); s.XY = np.zeros((n, 3, 2)); s.C = np.zeros((n, 3, 24, 24, 3), np.uint8); s.near = np.full((n, 3), -1); out = np.zeros((n, 3), int)
                 for i in range(n):
                     q = xy[i][v[i] >= min(0., v[i].max())]; q = q[np.argsort(q[:, 0])]; b = Fd.box(q); s.nb[i] = len(q); left = [0, 1, 2]
                     for j in range(len(q)):
@@ -143,27 +183,32 @@ class Body:
                     left.sort(key=lambda t: -int(there[i, t]))
                     for j in range(3):
                         if s.near[i, j] < 0: out[i, j] = left.pop()
-                    B.follow(i, s.visit, s.XY[i, :s.nb[i]], s.C[i, :s.nb[i]])
+                    B.follow(s.me[i], s.visit, s.XY[i, :s.nb[i]], s.C[i, :s.nb[i]])
                 s.count['there'] += there.sum(1); s.count['found'] += (s.near >= 0).sum(1); s.count['taken'] += s.nb; return torch.tensor(out, device=I.DEV)
             def sense(s):
-                s.took, s.unsure = TOOK, torch.tensor(~B.ready, device=I.DEV); x = np.abs(s.fr + B.r.integers(-s.near_by, s.near_by + 1, (s.n, 3))); s.fr = np.maximum(np.where(x > s.end, 2 * s.end - x, x), 0); met = s.met.clone() if k == '9' else None; super().sense(); on = torch.tensor(np.arange(3)[None] < s.nb[:, None], device=I.DEV).float()[..., None]; s.look = B.codes(s.C).to(I.DEV) * on
+                s.took, s.unsure = TOOK, torch.tensor(~B.ready[s.me], device=I.DEV); x = np.abs(s.fr + B.r.integers(-s.near_by, s.near_by + 1, (s.n, 3))); s.fr = np.maximum(np.where(x > s.end, 2 * s.end - x, x), 0); met = s.met.clone() if k == '9' else None; super().sense(); on = torch.tensor(np.arange(3)[None] < s.nb[:, None], device=I.DEV).float()[..., None]; s.look = B.codes(s.C, s.me).to(I.DEV) * on
                 if B.talk and k == '9': on = (s.sound.abs().sum(1) > 0).float(); said = torch.where(s.lamp > 0, (s.role == 0).float().argmax(1), met).clamp(min=0); w = s.word[s.i, said]; s.sound = 1.4 * s.C8[w, (s.r(s.n) * s.nC[w]).long()] * on[:, None]
             def eff(s, a):      # the arm goes; what it met first is what happened, whatever was wished for
                 r, n = B.r, s.n; i = np.arange(n); a_ = a.cpu().numpy().copy(); wish = a_.copy()
-                a_ = np.where((a_ < 3) & B.lot, (r.random(n) * s.nb).astype(int), a_)
-                go = (a_ < 3) & (a_ < s.nb); G, V, Y = B.reach(s.XY); sees = np.arange(3)[None] < s.nb[:, None]; can = (V.max(2) * sees).sum(1) / np.maximum(s.nb, 1); new = B.young; free = not B.frozen; twitch = ~go & free & ~np.broadcast_to(B.calm, n) & (new | (r.random(n) > can)); j = np.minimum(a_, 2); g, sure, y = G[i, j], V[i, j], Y[i, j]
+                a_ = np.where((a_ < 3) & np.broadcast_to(B.lot, B.n)[s.me], (r.random(n) * s.nb).astype(int), a_)
+                go = (a_ < 3) & (a_ < s.nb); G, V, Y = B.reach(s.XY, s.me); sees = np.arange(3)[None] < s.nb[:, None]; can = (V.max(2) * sees).sum(1) / np.maximum(s.nb, 1); new = B.young[s.me]; free = not B.frozen; twitch = ~go & free & ~np.broadcast_to(B.calm, B.n)[s.me] & (new | (r.random(n) > can)); j = np.minimum(a_, 2); g, sure, y = G[i, j], V[i, j], Y[i, j]
                 arm = np.where((r.random(n) < .15 * free) | new & free, r.integers(0, 2, n), sure.argmax(1)); sr = np.where(new, 0., sure[i, arm]); flail = ((r.random(n) < (1 - sr) * .5) | new) & free | twitch; arm = np.where(twitch, r.integers(0, 2, n), arm); y = np.where((r.random(n) < .3) & free, r.uniform(PRESS[0], PRESS[-1], n), y[i, arm]); w = s.XY[i, j]
-                goal = np.where(flail[:, None], A.LO + r.random((n, 3)) * (A.HI - A.LO), A.REST + y[:, None] * (g[i, arm] - A.REST) + free * r.normal(size=(n, 3)) * (.03 + .2 * (1 - sr))[:, None]); goal = np.clip(goal, A.LO - .5, A.HI + .5); hit, s.z = act(B.arms, s.z, np.where(go | twitch, arm, -1), goal); o = s.o.cpu().numpy(); e = np.where(hit >= 0, (o == hit[:, None]).argmax(1), 3)
+                goal = np.where(flail[:, None], A.LO + r.random((n, 3)) * (A.HI - A.LO), A.REST + y[:, None] * (g[i, arm] - A.REST) + free * r.normal(size=(n, 3)) * (.03 + .2 * (1 - sr))[:, None]); 
+                for m in np.where(flail)[0]:      # what made something happen once is done again, not quite the same (06:10; an infant does so from its second month on, Piaget 1936); three times in ten anything at all
+                    k = min(int(B.nt[s.me[m]]), TOUCHES)
+                    if k and r.random() < .7: t_ = B.T[s.me[m], r.integers(k)].cpu().numpy(); goal[m] = t_[2:5] + r.normal(size=3) * .2; arm[m] = int(t_[5])
+                goal = np.clip(goal, A.LO - .5, A.HI + .5); hit, s.z = act(B.arms, s.z, np.where(go | twitch, arm, -1), goal); o = s.o.cpu().numpy(); e = np.where(hit >= 0, (o == hit[:, None]).argmax(1), 3)
                 s.met_at = np.full(n, 3); saw = np.zeros(n, bool)      # which of the places it had seen is the one that changed: all it is told of what it met
                 for m in np.where(go | twitch)[0]:      # the arm is back; is something gone from a place where it was before?  (of its touch it is told nothing: an arm that presses on always meets the table too, feel.py)
-                    B.arms.lay(s.lap[m]); xy, _ = Ch.gone(s.X[m], B.arms.picture(None, s.skins(m), s.z[m]))
+                    B.arms.lay(s.lap[m]); X1 = B.arms.picture(None, s.skins(m), s.z[m]); xy, _ = Ch.gone(s.X[m], X1); b = s.me[m]
+                    if xy is not None: to, _ = Ch.gone(X1, s.X[m]); B.uncovered(b, s.half[m], B.small(X1), xy, to); B.went(b, s.visit, xy, to)
+                    elif not flail[m] and go[m] and sr[m] > .7: B.nothing(b, s.half[m], w[m])
                     if xy is not None: d = np.linalg.norm(s.XY[m, :s.nb[m]] - xy, axis=1); s.met_at[m] = d.argmin() if d.min() < SURE_AT + 5 else 3; saw[m] = True
-                    if free and xy is not None: B.touched(m, s.X[m], xy, goal[m], arm[m])
-                    elif free and not flail[m] and sr[m] > .6: B.saw(m, s.X[m], w[m], 0)
-                    if free and not flail[m]: B.tried[m].append([*B.where(torch.tensor(w[m])[None])[0].tolist(), y[m], arm[m], float(xy is not None and np.linalg.norm(xy - w[m]) < SURE_AT)])
-                for t, q in enumerate(B.arms.q): p = s.z[:, 1 + q:4 + q]; s.on[:, t] &= (np.abs(p[:, 0]) < .29) & (np.abs(p[:, 1]) < .22) & (p[:, 2] > .012)      # what fell off or slid out of reach somebody lays back at the next look
+                    if free and xy is not None: B.touched(b, xy, goal[m], arm[m])
+                    if free and not flail[m]: B.tried[s.me[m]].append([*B.where(torch.tensor(w[m])[None])[0].tolist(), y[m], arm[m], float(xy is not None and np.linalg.norm(xy - w[m]) < SURE_AT)])
+                for t, q in enumerate(B.arms.q): p = s.z[:, 1 + q:4 + q]; c_ = Hd.spot(p[:, None, :2])[:, 0]; s.on[:, t] &= (c_[:, 0] > Fd.LEFT - 2) & (c_[:, 0] < Fd.RIGHT + 2) & (c_[:, 1] > Fd.TOP) & (c_[:, 1] < Fd.BOT + 2) & (p[:, 2] > .012)      # what fell off or slid out of reach somebody lays back at the next look
                 near = np.where(go, s.near[i, j], -1); ask, best = s.probe.cpu().numpy(), s.best.cpu().numpy(); c = s.count; jw = np.minimum(wish, 2); c['asked'] += ask; c['right'] += ask & (e == best); c['wished'] += ask & (wish < s.nb) & (s.near[i, jw] >= 0) & (o[i, jw] == o[i, np.minimum(best, 2)]); c['reached'] += go; c['touched'] += go & (hit >= 0); c['real'] += near >= 0; c['landed'] += (near >= 0) & (hit == near); c['twitched'] += twitch; c['by_twitch'] += twitch & (hit >= 0); c['met'] += hit >= 0; c['noticed'] += saw & (hit >= 0); c['fancied'] += saw & (hit < 0); return torch.tensor(e, device=I.DEV)
-            def step(s, a): out = super().step(a); return (out[0], torch.tensor(s.met_at, device=I.DEV), *out[2:])      # what feeds or harms is what the arm truly met; what it FEELS it met is what its eye saw change
+            def step(s, a): out = super().step(a); return (out[0], torch.tensor(s.met_at, device=I.DEV), torch.where(s.unsure, -1., out[2].float()), out[3] & ~s.unsure, *out[4:])      # what feeds or harms is what the arm truly met; what it FEELS it met is what its eye saw change
         return Table
 def tale(counts, n):      # counts of many visits -> one line
-    s = {k: sum(c[k].sum() for c in counts) for k in KEYS}; d = lambda a, b: s[a] / max(1, s[b]); L = LOOKS * n * len(counts); return f"called, meets the right one first {d('right', 'asked'):.3f} (of {int(s['asked'])}; wished right {d('wished', 'asked'):.3f}) | reaches at {s['reached'] / L:.2f} of the looks, touches something {d('touched', 'reached'):.3f}, goes to a real thing {d('real', 'reached'):.3f} and meets that one first {d('landed', 'real'):.3f} | arms move by themselves {s['twitched'] / L:.2f} | of the things there it sees {d('found', 'there'):.3f}, of what it takes for things {d('found', 'taken'):.3f} are | of what its arms met it saw {d('noticed', 'met'):.3f} change, and fancied {int(s['fancied'])} more"
+    s = {k: sum(c[k].sum() for c in counts) for k in KEYS}; d = lambda a, b: s[a] / max(1, s[b]); L = LOOKS * n * len(counts); return f"called, meets the right one first {d('right', 'asked'):.3f} (of {int(s['asked'])}; wished right {d('wished', 'asked'):.3f}) | reaches at {s['reached'] / L:.2f} of the looks, touches something {d('touched', 'reached'):.3f}, goes to a real thing {d('real', 'reached'):.3f} and meets that one first {d('landed', 'real'):.3f} | arms move by themselves {s['twitched'] / L:.2f} | of the things there it sees {d('found', 'there'):.3f}, of what it takes for things {d('found', 'taken'):.3f} are, knows {s['known'] / L:.2f} of the cloth | of what its arms met it saw {d('noticed', 'met'):.3f} change, and fancied {int(s['fancied'])} more"

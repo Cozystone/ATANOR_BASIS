@@ -1,0 +1,1 @@
+room: waiting, place 4 of 4 (87 of 116 GB committed, card 5.1 GB)

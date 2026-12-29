@@ -1,0 +1,7 @@
+2026-12-30 05:41:36 keep_out4 part 7 | 48 lives a brain, 300 looks at home first | all with the memory of the child | the belly empties by 0.05 a look
+                             | living: belly on-food rest | polite: 1st call, later, rests, made to point | hungry: the same | fetched from outside: 1st call (rooms 8 G y N) | always by the die: later rests | a home never seen, names never heard, newborn memory: right at once
+as it is                     | 0.997 0.85 0.08 | 0.69 0.87 0.05 0.88 | 0.75 0.94 0.00 0.94 | 0.43 (0.62 0.29 0.27 0.54) | 0.82 0.07 | 0.82
+^/.25/2e-5/turn*5+grow|kept  | 0.998 0.88 0.06 | 0.29 0.20 0.34 0.40 | 0.33 0.56 0.00 0.56 | 0.37 (0.31 0.48 0.31 0.38) | 0.30 0.21 | 0.73
+^/.25/2e-5/turn*5+grow+called|kept | 0.998 0.88 0.05 | 0.38 0.31 0.06 0.33 | 0.38 0.43 0.00 0.43 | 0.34 (0.46 0.31 0.38 0.23) | 0.30 0.08 | 0.78
+^/.25/2e-5/turn*5+grow+dreamS*1|kept | 0.997 0.87 0.06 | 0.40 0.46 0.11 0.50 | 0.42 0.56 0.00 0.56 | 0.30 (0.35 0.31 0.23 0.31) | 0.41 0.11 | 0.87
+147 s

@@ -43,3 +43,35 @@ If 7-10 are as low as 11 12 the guess is dead.  If 7-10 are high and 1-3 as low 
 Not told apart by this: the lie outside and the short memory of the lesson (the replay begins empty 256 looks before) ; both are gone in 7-10.  life measures that by itself.
 I expect: 7-10 high (6 in 10), 11 12 low (8 in 10), 1-3 above 4-6 (6 in 10).
 This is a way to find the cause, not yet a mend: here a program decides which memory is used where.
+
+c4 (lead, written 05:45, before it starts ; kept_life.py, dice 75, 8 parts = one day, exam sheet 515101)
+Why: split.txt (nothing learnt, 6,144 looks of home): with +news the whole push is 1.99 long, 1.98 of it is the lesson 'what does a touch feel like' and .81 goes the same way every minute ; surprise .12, worth .14.  No act listens to that foresight.  And every minute is relived from an empty memory (rehearsal: home only .01 to .04 of the looks look a fifth more or less likely with links unmoved, with outings .26 ; from the memory it had .00 everywhere).
+Arms: 1-2 home only as c1 (+news) | 3-5 @nofeel | 6-8 @kept | 9-11 @kept@nofeel | 12-14 a quarter outside, @kept@nofeel
+Read: called2.py, the child's own memory in its hand, belly as it is / hungry / a home it never saw, 64 lives, after part 8 (part 4 on the way).  Birth .88 .93 .82 ; c1 home only .59 .79 | .71 .87 | .85 .79
+The guess 'the lesson of feeling wears the call off' holds if all six of 3-5 and 9-11 come at .80 or more and 1-2 stay under them ; it is dead if they are no better than 1-2.
+The guess 'reliving from nothing does it' holds if 6-8 are above 1-2 by .10 or more on the mean, all three above the lower of the two.
+Price that would make @nofeel worthless: home score under .76 (birth .751, +news .78 to .80), or childhood under -.005.
+12-14: worth going on with outings only if all three come at .70 or more.
+My forecasts: first guess 6 in 10 ; second 2 in 10 ; 12-14 4 in 10.
+
+c3, read 06:00 (called2.py, 64 lives, 300 looks at home first, the child's memory in every hand ; polite, from the second call on ; as it is .87)
+  1-3 outings without sound .39 .32 .23 | 4-6 with sounds .42 .17 .76 | 7-10 out with an empty memory, home's memory back .17 .80 .74 .91 | 11-12 as c1 .19 .23
+  LOST as written: 7-10 were to be all at least .59, one of four is .17 ; 1-3 were to be above 4-6, they are not (.31 against .45).  11-12 held (under .40).
+  What it does say: with the memory carried through the door none of eight copies but one kept the call (c1 .16 .24 .35, here .19 .23 .39 .32 .23 .42 .17 .76) ; without, three of four.  The door is most of it, not all of it, and the words out there are not the cause.
+c4 half way (05:58), exam only: @nofeel alone lies down at home (rest .25 .67 .55, home .68 .65 .58): worthless by itself.  @kept@nofeel: childhood +.000 +.001 +.000, with outings -.000 +.000 +.000, home .76 .76 .76 / .75 .76 .77 (birth .75, +news .80 .77).  @kept alone: home .79 .80 .79, childhood -.004 -.006 -.006 (G -.06 -.08 -.08).
+
+c4, read 06:06 (polite, from the second call on ; as it is .86 | hungry ; as it is .94)
+  1-2 home only .91 .75 | .93 .79     3-5 @nofeel .87 .88 .85 | .92 .94 .88 (but they lie down: rest .26 .21 .35)     6-8 @kept .80 .81 .78 | .89 .90 .88     9-11 @kept@nofeel .92 .88 .93 | .95 .93 .96     12-14 the same with a quarter outside .95 .55 .67 | .96 .78 .82
+  First guess: all six without the lesson of feeling at .80 or more (.85 to .93): yes ; 'and 1-2 stay under them': no, one of the two plain ones is .91.  So half of the line ; with c1 the four plain ones are .59 .79 .91 .75, the six without the lesson .85 to .93.
+  Second guess (reliving from nothing does it): dead, .80 against .83.
+  Price: @nofeel alone lies down, worthless ; together with @kept home .77 .77 .76, childhood +.000 -.001 +.001: no price.
+  12-14: not all at .70: outings still cost the call.
+  memory had said before it saw this: 9-11 lose nothing, 6-8 no better than 1-2, 12-14 lose some.  All three came so.
+  For the home alone the hole is closed in practice, by taking away: home only, +news, @kept, @nofeel: three of three.
+
+c5 (lead, written 06:12, before it starts ; kept_life.py, dice 76, 8 parts, sheet 515101)
+Why: memory lived the same looks over with the links of c1's worst copies: with only the core's own links (cell.*) put back to birth the call is back (.31 .28 .36 -> .73 .74 .74, birth .74) ; no other group does it.  If so, a core that stands still while living keeps the call even with outings ; the question is what it can still learn.
+Arms: k p r w lived, no old room: 1-2 as c1 | 3-4 @kept@nofeel | 5-6 @still | 7-8 @kept@nofeel@still     home and a quarter outside: 9-11 @still | 12-14 @kept@nofeel@still
+Lines: A the call (called2.py as always): 9-14 all six at .80 or more.  B learning: the mean rise of k p r w over birth in 5-6, and in 7-8, at least eight tenths of that in 1-2.  C @kept@nofeel does not cost learning: 3-4 at least nine tenths of 1-2.  D childhood: no copy under -.005.
+If A and B hold: the core stands still while living, and that goes into the joined child.  If A holds and B does not: the core is kept more tightly, not still.  If A fails: memory's place is not the whole of it.
+I expect A 7 in 10, B 5 in 10, C 6 in 10, D 8 in 10.

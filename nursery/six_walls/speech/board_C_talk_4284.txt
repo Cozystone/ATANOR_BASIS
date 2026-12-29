@@ -1,0 +1,6 @@
+birth 4284, memory empty | 20 lives a way, 1200 looks in 6 parts, dice 8, when from five, trace 0.9 x 0.8 | 48 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+mirror                 | 0.67 0.67 0.71 0.71 0.71 0.74 | 0.10 0.13 0.12 0.15 0.16 0.18 | 0.30 0.26 | 0.16 | 0.46 | 0.24 | 0.99
+mirror other           | 0.67 0.65 0.67 0.66 0.68 0.66 | 0.08 0.09 0.08 0.07 0.06 0.06 | 0.31 0.26 | 0.11 | 0.36 | 0.22 | 0.99
+sheet                  | 0.69 0.69 0.70 0.70 0.67 0.68 | 0.11 0.12 0.12 0.12 0.13 0.14 | 0.57 0.46 | 0.12 | 0.39 | 0.11 | 0.97
+the numbers of when {'mirror': [-1.6, -1.09, 0.53, -0.15, 0.0], 'mirror other': [-2.89, -0.02, 0.22, 0.12, -0.14], 'sheet': [-1.94, -0.64, 0.35, -0.38, 0.08]}

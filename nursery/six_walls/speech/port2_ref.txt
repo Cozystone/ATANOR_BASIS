@@ -1,0 +1,1 @@
+written (14, 2, 4, 4) torch.Size([2, 4, 4557])

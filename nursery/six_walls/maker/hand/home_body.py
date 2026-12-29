@@ -1,9 +1,10 @@
-"""seat maker for seat life, 12-30: the body, ready to be worn by the home (life_home/home3.py).  Five places in live(); nothing else changes.  Env TABLE = share of the outings that go to the table (0: no body at all, nothing is loaded).
+"""seat maker for seat life, 12-30: the body, ready to be worn by the home (life_home/home3.py).  Five places in live(), and two numbers of the room to hand on (05:35); nothing else changes.  Env TABLE = share of the outings that go to the table (0: no body at all, nothing is loaded).
   1  in the thread that lives, before the life file is read      hands = home_body.Hands(I, SEED)
   2  after the life file was read                                hands.wake(z.get('body'))
   3  where an outing is chosen                                   k_ = hands.out(bag[-1]); k_ == bag[-1] and bag.pop()
   4  when it comes home (or is fetched)                          say = hands.back(place)      practises what it lived, 3 to 5 s; -> one line for the diary, or None
-  5  in put(dict(...))                                           body=hands.keep()            1.5 MB; in the evening keep(True), 11 MB, holds the pictures it practises from too
+  5  in put(dict(...))                                           body=hands.keep()            1.7 MB; in the evening keep(True), 13 MB, holds the pictures it practises from too
+  and  at every look, after w.sense():  el = getattr(w, 'took', 1.)  is how many seconds this look lasts: J.beat(..., el=torch.full((1, 1), el)), and an outing pays its debt in seconds;  getattr(w, 'unsure', None)  is true while the hands do not yet get where they mean to: step() then gives right = -1 (the flock's column 56) and nothing asked, so that no act is learnt from it
 The table is an outing like the others: 64 looks, names said by the voices the exam never uses, the same belly, the same memory."""
 import os, sys, random; HERE = os.path.dirname(os.path.abspath(__file__)); LETTER = '탁'
 class Hands:

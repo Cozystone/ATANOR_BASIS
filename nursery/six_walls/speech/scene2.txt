@@ -1,0 +1,4 @@
+one copy, in arms and hungry, calls a look by ten minutes: [0.037, 0.036, 0.182, 0.13, 0.417, 0.0, 0.0, 0.109, 0.24, 0.667, 0.429, 0.424] | its calls in arms are the food 0.8916083916083916 | six [-2.02, -1.35, 1.9, 0.35, -1.47, -0.7] 55 s
+first minute looks in arms 25 calls [(15, 'blue', '', ''), (18, 'red', 'food', ''), (34, 'red', 'food', ''), (38, 'red', 'food', ''), (49, 'red', 'food', 'got it'), (51, 'red', 'food', 'got it'), (54, 'red', 'food', 'got it'), (55, 'red', 'food', 'got it')]
+last minute looks in arms 35 calls [(7159, 'red', 'food', 'got it'), (7164, 'red', 'food', 'got it'), (7166, 'red', 'food', 'got it'), (7173, 'red', 'food', ''), (7190, 'red', 'food', 'got it'), (7192, 'red', 'food', 'got it')]
+page WORK\mouth\scene2.html 2.77 MB

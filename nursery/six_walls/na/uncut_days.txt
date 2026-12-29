@@ -1,3 +1,44 @@
 room: waiting, place 8 of 8 (116 of 124 GB committed, card 0.0 GB)
 room: waiting, place 8 of 13 (108 of 124 GB committed, card 0.0 GB)
 room: waiting, place 4 of 15 (105 of 124 GB committed, card 0.0 GB)
+room: in (103 of 124 GB committed, card 0.0 GB, need 2/0)
+05:33:39 brains 9 missing links taken from birth: []
+05:34:38 uncut, childhood
+  birth                              goes on                first visit last half 0.69 | later visits 4-8 0.42 8-16 0.44 16-32 0.48 last half 0.53 | by the hand 0.83 -> 0.54
+  birth                              core blank at the door first visit last half 0.68 | later visits 4-8 0.40 8-16 0.48 16-32 0.55 last half 0.60 | by the hand 0.83 -> 0.65
+  f4/d8 wrpk/0/2e-5/turn*5           goes on                first visit last half 0.71 | later visits 4-8 0.42 8-16 0.44 16-32 0.47 last half 0.54 | by the hand 0.83 -> 0.56
+  f4/d8 wrpk/0/2e-5/turn*5           core blank at the door first visit last half 0.68 | later visits 4-8 0.39 8-16 0.45 16-32 0.52 last half 0.58 | by the hand 0.81 -> 0.64
+  f4/d8 pkwr/0/2e-5/turn*5           goes on                first visit last half 0.67 | later visits 4-8 0.41 8-16 0.43 16-32 0.48 last half 0.54 | by the hand 0.80 -> 0.56
+  f4/d8 pkwr/0/2e-5/turn*5           core blank at the door first visit last half 0.69 | later visits 4-8 0.37 8-16 0.43 16-32 0.51 last half 0.58 | by the hand 0.83 -> 0.64
+  f4/d8 wrpk/0/2e-5/turn*5+grow      goes on                first visit last half 0.70 | later visits 4-8 0.41 8-16 0.42 16-32 0.47 last half 0.52 | by the hand 0.82 -> 0.55
+  f4/d8 wrpk/0/2e-5/turn*5+grow      core blank at the door first visit last half 0.71 | later visits 4-8 0.38 8-16 0.47 16-32 0.53 last half 0.58 | by the hand 0.83 -> 0.65
+  f4/d8 pkwr/0/2e-5/turn*5+grow      goes on                first visit last half 0.68 | later visits 4-8 0.42 8-16 0.44 16-32 0.47 last half 0.54 | by the hand 0.82 -> 0.57
+  f4/d8 pkwr/0/2e-5/turn*5+grow      core blank at the door first visit last half 0.70 | later visits 4-8 0.39 8-16 0.44 16-32 0.50 last half 0.57 | by the hand 0.83 -> 0.62
+  f4/d16 wrpk/0/2e-5/turn*5          goes on                first visit last half 0.67 | later visits 4-8 0.42 8-16 0.41 16-32 0.47 last half 0.53 | by the hand 0.82 -> 0.57
+  f4/d16 wrpk/0/2e-5/turn*5          core blank at the door first visit last half 0.66 | later visits 4-8 0.38 8-16 0.45 16-32 0.51 last half 0.57 | by the hand 0.79 -> 0.63
+  f4/d16 pkwr/0/2e-5/turn*5          goes on                first visit last half 0.67 | later visits 4-8 0.42 8-16 0.41 16-32 0.48 last half 0.54 | by the hand 0.81 -> 0.58
+  f4/d16 pkwr/0/2e-5/turn*5          core blank at the door first visit last half 0.67 | later visits 4-8 0.42 8-16 0.47 16-32 0.53 last half 0.57 | by the hand 0.81 -> 0.63
+  f4/d16 wrpk/0/2e-5/turn*5+grow     goes on                first visit last half 0.68 | later visits 4-8 0.43 8-16 0.44 16-32 0.48 last half 0.54 | by the hand 0.82 -> 0.57
+  f4/d16 wrpk/0/2e-5/turn*5+grow     core blank at the door first visit last half 0.67 | later visits 4-8 0.39 8-16 0.45 16-32 0.52 last half 0.58 | by the hand 0.80 -> 0.65
+  f4/d16 pkwr/0/2e-5/turn*5+grow     goes on                first visit last half 0.69 | later visits 4-8 0.42 8-16 0.41 16-32 0.46 last half 0.52 | by the hand 0.83 -> 0.56
+  f4/d16 pkwr/0/2e-5/turn*5+grow     core blank at the door first visit last half 0.69 | later visits 4-8 0.41 8-16 0.46 16-32 0.53 last half 0.58 | by the hand 0.82 -> 0.64
+05:34:58 uncut, never lived, k p r w
+  birth                              goes on                first visit last half 0.41 | later visits 4-8 0.38 8-16 0.40 16-32 0.39 last half 0.39 | by the hand 0.62 -> 0.54
+  birth                              core blank at the door first visit last half 0.39 | later visits 4-8 0.41 8-16 0.39 16-32 0.41 last half 0.40 | by the hand 0.67 -> 0.63
+  f4/d8 wrpk/0/2e-5/turn*5           goes on                first visit last half 0.43 | later visits 4-8 0.42 8-16 0.43 16-32 0.43 last half 0.43 | by the hand 0.72 -> 0.71
+  f4/d8 wrpk/0/2e-5/turn*5           core blank at the door first visit last half 0.40 | later visits 4-8 0.39 8-16 0.43 16-32 0.42 last half 0.43 | by the hand 0.73 -> 0.71
+  f4/d8 pkwr/0/2e-5/turn*5           goes on                first visit last half 0.43 | later visits 4-8 0.42 8-16 0.44 16-32 0.44 last half 0.44 | by the hand 0.76 -> 0.70
+  f4/d8 pkwr/0/2e-5/turn*5           core blank at the door first visit last half 0.39 | later visits 4-8 0.40 8-16 0.41 16-32 0.40 last half 0.40 | by the hand 0.77 -> 0.71
+  f4/d8 wrpk/0/2e-5/turn*5+grow      goes on                first visit last half 0.37 | later visits 4-8 0.43 8-16 0.42 16-32 0.43 last half 0.42 | by the hand 0.74 -> 0.68
+  f4/d8 wrpk/0/2e-5/turn*5+grow      core blank at the door first visit last half 0.37 | later visits 4-8 0.39 8-16 0.41 16-32 0.40 last half 0.41 | by the hand 0.76 -> 0.70
+  f4/d8 pkwr/0/2e-5/turn*5+grow      goes on                first visit last half 0.38 | later visits 4-8 0.47 8-16 0.43 16-32 0.44 last half 0.43 | by the hand 0.78 -> 0.71
+  f4/d8 pkwr/0/2e-5/turn*5+grow      core blank at the door first visit last half 0.37 | later visits 4-8 0.37 8-16 0.40 16-32 0.39 last half 0.39 | by the hand 0.74 -> 0.71
+  f4/d16 wrpk/0/2e-5/turn*5          goes on                first visit last half 0.41 | later visits 4-8 0.44 8-16 0.40 16-32 0.42 last half 0.42 | by the hand 0.79 -> 0.72
+  f4/d16 wrpk/0/2e-5/turn*5          core blank at the door first visit last half 0.41 | later visits 4-8 0.40 8-16 0.43 16-32 0.42 last half 0.41 | by the hand 0.76 -> 0.71
+  f4/d16 pkwr/0/2e-5/turn*5          goes on                first visit last half 0.39 | later visits 4-8 0.42 8-16 0.43 16-32 0.42 last half 0.43 | by the hand 0.76 -> 0.73
+  f4/d16 pkwr/0/2e-5/turn*5          core blank at the door first visit last half 0.42 | later visits 4-8 0.36 8-16 0.39 16-32 0.39 last half 0.40 | by the hand 0.76 -> 0.71
+  f4/d16 wrpk/0/2e-5/turn*5+grow     goes on                first visit last half 0.38 | later visits 4-8 0.42 8-16 0.42 16-32 0.43 last half 0.44 | by the hand 0.77 -> 0.74
+  f4/d16 wrpk/0/2e-5/turn*5+grow     core blank at the door first visit last half 0.42 | later visits 4-8 0.37 8-16 0.43 16-32 0.41 last half 0.42 | by the hand 0.76 -> 0.71
+  f4/d16 pkwr/0/2e-5/turn*5+grow     goes on                first visit last half 0.36 | later visits 4-8 0.43 8-16 0.42 16-32 0.41 last half 0.42 | by the hand 0.78 -> 0.73
+  f4/d16 pkwr/0/2e-5/turn*5+grow     core blank at the door first visit last half 0.39 | later visits 4-8 0.36 8-16 0.40 16-32 0.40 last half 0.39 | by the hand 0.76 -> 0.72
+05:34:58 END 80 s

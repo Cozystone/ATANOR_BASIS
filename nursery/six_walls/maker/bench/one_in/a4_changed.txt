@@ -1,0 +1,9 @@
+2026-12-30 05:58:32 begins
+touched 396 of 400 4.3 s
+a touched thing moved by (dots of the picture): median 5.2 | less than 1 dot 0.08 | less than 3 0.38 | more than 12 0.34
+a change is noticed from 0.120 of a thing-wide patch: 0.985 of the touches, place off by median 2.9, within 12 dots 0.982, within 20 0.985 | noticed though nothing was touched 0 of 4
+a change is noticed from 0.080 of a thing-wide patch: 0.992 of the touches, place off by median 2.9, within 12 dots 0.980, within 20 0.982 | noticed though nothing was touched 0 of 4
+a change is noticed from 0.050 of a thing-wide patch: 0.995 of the touches, place off by median 3.0, within 12 dots 0.982, within 20 0.985 | noticed though nothing was touched 1 of 4
+a change is noticed from 0.030 of a thing-wide patch: 1.000 of the touches, place off by median 3.0, within 12 dots 0.982, within 20 0.985 | noticed though nothing was touched 4 of 4
+a change is noticed from 0.015 of a thing-wide patch: 1.000 of the touches, place off by median 3.0, within 12 dots 0.982, within 20 0.985 | noticed though nothing was touched 4 of 4
+2026-12-30 05:59:09 ends after 37 s

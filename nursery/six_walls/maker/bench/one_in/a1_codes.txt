@@ -1,0 +1,21 @@
+2026-12-30 05:42:13 begins
+exam words 17 sayings a word [58, 60, 59, 60, 60, 60, 54, 60, 60, 60, 60, 60, 60, 60, 25, 60, 60]
+right of three on these exam words and people: one ear 0.683 | home now (8 by lot) 0.556 | all 128 0.715
+OLD voices (words my scissors cut), ear_1: as the reader had it    | goes to what feeds 0.654 0.589 0.667 0.632  mean 0.635 | goes to the one NAMED 0.635 | asked 1760 | this very recording heard before in the life 0.52
+2 s for one line
+uncut words, the one ear                                           | goes to what feeds 0.492 0.495 0.466 0.414  mean 0.467 | goes to the one NAMED 0.467 | asked 1913 | this very recording heard before in the life 0.17
+   things stay where they are                                      | goes to what feeds 0.490 0.504 0.455 0.398  mean 0.462 | goes to the one NAMED 0.462 | asked 1903 | this very recording heard before in the life 0.17
+uncut words, the home ear of now (8 numbers by lot)                | goes to what feeds 0.473 0.424 0.441 0.373  mean 0.428 | goes to the one NAMED 0.428 | asked 1886 | this very recording heard before in the life 0.16
+   one ear: a WRONG name at the call                               | goes to what feeds 0.333 0.283 0.294 0.275  mean 0.296 | goes to the one NAMED 0.377 | asked 1843 | this very recording heard before in the life 0.18
+   one ear: the lamp without a name                                | goes to what feeds 0.336 0.301 0.358 0.256  mean 0.313 | goes to the one NAMED 0.313 | asked 1887 | this very recording heard before in the life 0.17
+   deaf (lamp stays)                                               | goes to what feeds 0.220 0.271 0.285 0.310  mean 0.271 | goes to the one NAMED 0.271 | asked 1914 | this very recording heard before in the life 0.18
+   the name without the lamp                                       | goes to what feeds 0.206 0.180 0.181 0.212  mean 0.195 | goes to the one NAMED 0.195 | asked 1899 | this very recording heard before in the life 0.18
+uncut words, one ear, seconds 1.24                                 | goes to what feeds 0.478 0.492 0.466 0.420  mean 0.464 | goes to the one NAMED 0.464 | asked 1913 | this very recording heard before in the life 0.17
+a perfect ear (every saying of a word the same 8 numbers)          | goes to what feeds 0.731 0.683 0.728 0.729  mean 0.718 | goes to the one NAMED 0.718 | asked 1894 | this very recording heard before in the life 0.17
+memory and belly go on             things move | visits 1..6: 0.467 0.362 0.340 0.346 0.372 0.355 | first half of each visit 0.458 0.359 0.331 0.338 0.353 0.339 | later visits by birth 0.421 0.340 0.326 0.333
+memory and belly go on             things stay | visits 1..6: 0.462 0.368 0.331 0.342 0.346 0.345 | first half of each visit 0.457 0.353 0.306 0.324 0.356 0.318 | later visits by birth 0.432 0.318 0.294 0.342
+memory emptied at every doorway    things move | visits 1..6: 0.467 0.461 0.459 0.457 0.466 0.461 | first half of each visit 0.458 0.453 0.442 0.449 0.479 0.453 | later visits by birth 0.498 0.476 0.462 0.406
+memory emptied at every doorway    things stay | visits 1..6: 0.462 0.472 0.465 0.458 0.478 0.472 | first half of each visit 0.457 0.465 0.474 0.442 0.500 0.475 | later visits by birth 0.511 0.498 0.452 0.415
+only the joined bank emptied       things move | visits 1..6: 0.467 0.438 0.416 0.442 0.444 0.445 | first half of each visit 0.458 0.426 0.369 0.406 0.442 0.398 | later visits by birth 0.499 0.434 0.455 0.359
+only the joined bank emptied       things stay | visits 1..6: 0.462 0.449 0.444 0.437 0.432 0.449 | first half of each visit 0.457 0.431 0.427 0.429 0.417 0.420 | later visits by birth 0.526 0.466 0.447 0.329
+2026-12-30 05:43:51 ends after 98 s

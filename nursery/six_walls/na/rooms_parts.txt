@@ -1,0 +1,4 @@
+room: waiting, place 6 of 6 (109 of 124 GB committed, card 0.0 GB)
+room: waiting, place 4 of 8 (102 of 124 GB committed, card 0.0 GB)
+room: in (111 of 124 GB committed, card 0.0 GB, need 2.5/0)
+05:46:22 START lives 16 orders 2 sheet 99441 kinds R9A8P2 12 days of 128 keeps [3.0] patches ['L', 'P', 'LL', 'LP', 'LA', 'LS', 'PA', 'PS', 'LE', 'PE'] food on cpu

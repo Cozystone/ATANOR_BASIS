@@ -1,0 +1,115 @@
+=== called_lean2_.py {} 05:49:21
+4 s
+11 s for the leaning through 64 looks
+62 s for what the acts of whole rooms lean on
+squares of the leaning: $ 6.45, ㅎ 3.79, childhood 6.81, her own home, called 5.16 | childhood as the rule knows it 54.6
+chance of the called thing, the same life gone through with its own links: first call, later calls, rests later | only the look of the call its own: later calls | foretold through 64 looks: log-chance at the fifth call, mean and mean square
+  as it is                       0.62 0.74 0.05 | 0.74 | 
+  ^/.25/2e-5/turn*5+grow+news    0.37 0.31 0.23 | 0.73 | +0.00 0.72 | at the first call, through all sixty looks since her own memory: +0.37 1.46
+  ^/.25/2e-5/turn*5+grow+news    0.39 0.28 0.14 | 0.74 | +0.09 0.63 | at the first call, through all sixty looks since her own memory: +0.39 1.90
+  ^/.25/2e-5/turn*5+grow+news    0.33 0.36 0.18 | 0.74 | +0.01 0.52 | at the first call, through all sixty looks since her own memory: +0.28 1.05
+  ^/0/2e-5/turn*5+grow+news      0.53 0.58 0.05 | 0.73 | +0.00 2.19 | at the first call, through all sixty looks since her own memory: -0.21 2.74
+  ^/0/2e-5/turn*5+grow+news      0.58 0.73 0.08 | 0.74 | +0.17 5.89 | at the first call, through all sixty looks since her own memory: -0.53 5.44
+  ^/0/2e-5/turn*5+grow           0.41 0.51 0.20 | 0.69 | -0.44 2.10 | at the first call, through all sixty looks since her own memory: -0.55 2.83
+  ^/.25/2e-5/turn*5+grow+now     0.60 0.72 0.04 | 0.74 | +0.06 0.13 | at the first call, through all sixty looks since her own memory: +0.23 0.75
+  kprw/0/2e-5/turn*5+grow+news   0.60 0.74 0.05 | 0.75 | +0.00 0.01 | at the first call, through all sixty looks since her own memory: -0.05 0.01
+  kprw/0/2e-5/turn*5+grow+news   0.60 0.75 0.05 | 0.75 | +0.02 0.02 | at the first call, through all sixty looks since her own memory: -0.07 0.02
+  kprw/0/2e-5/turn*5+grow        0.60 0.74 0.05 | 0.75 | +0.00 0.01 | at the first call, through all sixty looks since her own memory: -0.04 0.01
+  kprw/0/1e-4/plain+news         0.39 0.60 0.27 | 0.66 | -0.21 1.63 | at the first call, through all sixty looks since her own memory: -0.38 2.58
+  kprw/0/1e-4/plain              0.33 0.55 0.32 | 0.64 | -0.34 2.38 | at the first call, through all sixty looks since her own memory: -0.14 1.99
+how loosely held (g W g): the act at a call through 64 looks 9.01e+06 | acts of childhood 1.4e+08
+  kept beside childhood: $                        as  4 kinds | held 6.38e+06 | what the same lessons would have changed at the calls, mean square, copy by copy: nan nan nan nan nan nan nan nan nan nan nan nan
+  kept beside childhood: $ ㅎ                      as  4 kinds | held 6.62e+06 | what the same lessons would have changed at the calls, mean square, copy by copy: nan nan nan nan nan nan nan nan nan nan nan nan
+  kept beside childhood: ㅎ                        as  4 kinds | held 7.19e+06 | what the same lessons would have changed at the calls, mean square, copy by copy: nan nan nan nan nan nan nan nan nan nan nan nan
+  kept beside childhood: ㅎ                        as 16 kinds | held 5.55e+06 | what the same lessons would have changed at the calls, mean square, copy by copy: nan nan nan nan nan nan nan nan nan nan nan nan
+  kept beside childhood: her own home, called     as  4 kinds | held 4.14e+06 | what the same lessons would have changed at the calls, mean square, copy by copy: nan nan nan nan nan nan nan nan nan nan nan nan
+  kept beside childhood: her own home, called     as 16 kinds | held 2.33e+06 | what the same lessons would have changed at the calls, mean square, copy by copy: nan nan nan nan nan nan nan nan nan nan nan nan
+72 s
+=== turned_check.py {} 05:50:38
+all links pushed by childhood: old rule against the mended one, one day (no evening yet): 0.0e+00 | after three evenings: differs because single rows are now added in the evening: 1.8e-01 ; free or not makes no difference here: 0.0e+00
+links childhood never pushed (a row, a bias, one of a single row): way in a day under the old rule 1.4e-01 , mended 1.4e-01 ; not free = the old rule to 0.0e+00
+   the other links: way old 3.34e-03 mended 3.04e-03
+put off and on again: the two days after it differ by 0.0e+00
+measured by sixteen and dealt out against measured by the four: way of a day 4.0e-07
+=== called_lean3.py {} 05:50:38
+ways really gone in c1: 3.80 3.63 3.74 3.04 2.70 3.14 1.50 4.53 4.68 4.79 1.77 2.65
+home   from an empty memory     surprise unscaled 0.048 , looks whose act is a fifth more or less likely when gone through again 0.03 | length of the mean push: surprise 0.04 worth 0.22 feeling 1.72 | of that one way: 0.38 0.84 0.38 | length of the way each would make (all three together = 1): 0.04 0.05 0.98 | 59 s
+home   from the memory of then  surprise unscaled 0.048 , looks whose act is a fifth more or less likely when gone through again 0.00 | length of the mean push: surprise 0.06 worth 0.31 feeling 1.69 | of that one way: 0.36 0.90 0.46 | length of the way each would make (all three together = 1): 0.07 0.06 1.00 | 121 s
+mixed  from an empty memory     surprise unscaled 0.322 , looks whose act is a fifth more or less likely when gone through again 0.09 | length of the mean push: surprise 0.57 worth 0.86 feeling 1.55 | of that one way: 0.41 0.70 0.28 | length of the way each would make (all three together = 1): 0.39 0.21 0.91 | 180 s
+mixed  from the memory of then  surprise unscaled 0.322 , looks whose act is a fifth more or less likely when gone through again 0.00 | length of the mean push: surprise 0.35 worth 0.69 feeling 2.09 | of that one way: 0.25 0.64 0.43 | length of the way each would make (all three together = 1): 0.36 0.20 0.92 | 573 s
+new    from an empty memory     surprise unscaled 1.090 , looks whose act is a fifth more or less likely when gone through again 0.25 | length of the mean push: surprise 1.94 worth 3.66 feeling 5.02 | of that one way: 0.41 0.85 0.63 | length of the way each would make (all three together = 1): 0.57 0.31 0.57 | 706 s
+new    from the memory of then  surprise unscaled 1.090 , looks whose act is a fifth more or less likely when gone through again 0.00 | length of the mean push: surprise 1.03 worth 4.68 feeling 5.20 | of that one way: 0.34 0.88 0.71 | length of the way each would make (all three together = 1): 0.36 0.58 0.59 | 776 s
+foretold change of the leaning on the called thing, log-chance (mean at the first call, at the fifth | mean square at both), the way as long as the ways really gone in c1; without feeling: the same number of looks, so that much shorter
+  home   empty    all three -0.13 -0.15 | 7.68   surprise -0.04 -0.03 | 0.01   worth -0.01 +0.00 | 0.01   feeling -0.09 -0.12 | 7.42   WITHOUT feeling -0.05 -0.02 | 0.01
+  home   of then  all three +0.02 -0.27 | 4.51   surprise +0.06 -0.04 | 0.13   worth -0.01 +0.01 | 0.01   feeling -0.02 -0.24 | 5.27   WITHOUT feeling +0.05 -0.03 | 0.12
+  mixed  empty    all three +0.48 +0.19 | 3.10   surprise -0.55 +0.04 | 1.58   worth +0.14 +0.00 | 0.19   feeling +0.89 +0.15 | 4.50   WITHOUT feeling -0.41 +0.04 | 1.08
+  mixed  of then  all three +1.46 +0.14 | 13.07   surprise +0.09 -0.05 | 0.44   worth +0.14 -0.00 | 0.17   feeling +1.23 +0.19 | 10.71   WITHOUT feeling +0.23 -0.05 | 0.50
+  new    empty    all three +0.05 +0.02 | 0.04   surprise +0.05 +0.02 | 0.02   worth -0.00 -0.00 | 0.00   feeling +0.00 +0.00 | 0.00   WITHOUT feeling +0.05 +0.02 | 0.02
+  new    of then  all three -0.06 -0.02 | 0.02   surprise -0.03 -0.01 | 0.00   worth -0.01 -0.00 | 0.01   feeling -0.02 -0.00 | 0.01   WITHOUT feeling -0.04 -0.01 | 0.01
+the same day under other guards, the same gain to the first order as under childhood alone (mean square at the first and the fifth call): all three lessons / without feeling
+  childhood alone                                                    home/empty 7.68/0.01   home/then 4.51/0.12   mixed/empty 3.10/1.08   mixed/then 13.07/0.50   new/empty 0.04/0.02   new/then 0.02/0.01
+  and how her acts lean at her own home, as 4 kinds                  home/empty 2.86/0.00   home/then 2.08/0.02   mixed/empty 1.70/0.38   mixed/then 7.76/0.11   new/empty 0.01/0.01   new/then 0.01/0.00
+  .. as 16 kinds                                                     home/empty 1.59/0.00   home/then 1.28/0.01   mixed/empty 0.87/0.17   mixed/then 4.51/0.04   new/empty 0.01/0.00   new/then 0.00/0.00
+  and at the homes of nobody ($ and the one where food stays), as 4  home/empty 5.51/0.01   home/then 4.11/0.09   mixed/empty 2.74/0.92   mixed/then 11.97/0.37   new/empty 0.02/0.01   new/then 0.01/0.01
+  .. as 16                                                           home/empty 4.50/0.01   home/then 3.66/0.07   mixed/empty 2.53/0.79   mixed/then 10.80/0.27   new/empty 0.02/0.01   new/then 0.01/0.00
+do the ways really gone look like these (cosine in the measure of the rule): rows the copies of c1, columns home/empty home/then mixed/empty mixed/then new/empty new/then
+  ^/.25/2e-5/turn*5+grow+news    +0.05 +0.02 +0.18 +0.11 +0.04 +0.05 | feeling alone +0.05 +0.02 +0.17 +0.09 +0.03 +0.03
+  ^/.25/2e-5/turn*5+grow+news    +0.06 +0.03 +0.18 +0.14 +0.03 +0.04 | feeling alone +0.06 +0.03 +0.17 +0.11 +0.02 +0.03
+  ^/.25/2e-5/turn*5+grow+news    +0.04 +0.02 +0.14 +0.12 +0.04 +0.03 | feeling alone +0.04 +0.02 +0.14 +0.10 +0.02 +0.02
+  ^/0/2e-5/turn*5+grow+news      +0.24 +0.22 +0.10 +0.03 -0.00 -0.01 | feeling alone +0.23 +0.21 +0.10 +0.04 -0.00 +0.00
+  ^/0/2e-5/turn*5+grow+news      +0.29 +0.30 +0.03 +0.07 -0.00 -0.01 | feeling alone +0.28 +0.30 +0.05 +0.09 -0.00 +0.00
+  ^/0/2e-5/turn*5+grow           +0.12 +0.13 +0.09 -0.06 +0.00 +0.01 | feeling alone +0.11 +0.12 +0.08 -0.05 +0.01 +0.01
+  ^/.25/2e-5/turn*5+grow+now     +0.09 +0.05 +0.29 +0.22 +0.04 +0.08 | feeling alone +0.09 +0.05 +0.27 +0.18 +0.03 +0.03
+  kprw/0/2e-5/turn*5+grow+news   -0.00 +0.00 +0.01 +0.01 +0.17 +0.18 | feeling alone +0.00 +0.01 +0.01 +0.01 +0.17 +0.18
+  kprw/0/2e-5/turn*5+grow+news   -0.00 +0.00 +0.01 +0.01 +0.17 +0.17 | feeling alone +0.00 +0.01 +0.01 +0.01 +0.16 +0.18
+  kprw/0/2e-5/turn*5+grow        -0.00 +0.00 +0.01 +0.01 +0.15 +0.14 | feeling alone -0.00 +0.00 +0.01 +0.01 +0.12 +0.15
+  kprw/0/1e-4/plain+news         +0.01 +0.01 +0.01 +0.01 +0.03 +0.03 | feeling alone +0.01 +0.01 +0.00 +0.00 +0.02 +0.02
+  kprw/0/1e-4/plain              +0.00 +0.00 +0.01 +0.00 +0.02 +0.02 | feeling alone +0.00 +0.01 +0.00 +0.00 +0.01 +0.02
+784 s
+=== kept_check2.py {'LR': '3e-4', 'AGAIN': '3'} 06:03:42
+=== called_where.py 32 06:03:42
+copies of c1 (first call/later): birth 0.62/0.74 | 0.37/0.31 0.39/0.28 0.33/0.36 0.53/0.58 0.41/0.51 0.39/0.60 | 5 s
+A copy 1 ^/.25/2e-5/turn*5+grow+news: its whole change 0.37/0.31 ; one group alone, worst first: cell 0.43/0.38, pre 0.62/0.74, ctx 0.61/0.74, act 0.61/0.74, read 0.62/0.74, read2 0.61/0.74 ; all but one group, best first: cell 0.61/0.73, ctx 0.39/0.35, act 0.42/0.35, gate 0.36/0.31, pre 0.37/0.31, post 0.38/0.31 | 21 s
+A copy 2 ^/.25/2e-5/turn*5+grow+news: its whole change 0.39/0.28 ; one group alone, worst first: cell 0.41/0.34, gate 0.61/0.74, post 0.61/0.74, act 0.61/0.74, read 0.62/0.74, eye2 0.61/0.74 ; all but one group, best first: cell 0.60/0.74, ctx 0.39/0.31, post 0.41/0.31, act 0.39/0.29, pre 0.39/0.29, bank 0.38/0.28 | 38 s
+A copy 3 ^/.25/2e-5/turn*5+grow+news: its whole change 0.33/0.36 ; one group alone, worst first: cell 0.35/0.40, act 0.61/0.74, ctx 0.61/0.74, read2 0.61/0.74, pre 0.62/0.74, see 0.62/0.74 ; all but one group, best first: cell 0.60/0.74, ctx 0.35/0.39, post 0.34/0.38, act 0.34/0.37, pre 0.33/0.37, bank 0.34/0.36 | 57 s
+A copy 4 ^/0/2e-5/turn*5+grow+news: its whole change 0.53/0.58 ; one group alone, worst first: cell 0.57/0.63, gate 0.61/0.74, ctx 0.60/0.74, read 0.61/0.74, act 0.61/0.74, read2 0.62/0.74 ; all but one group, best first: cell 0.58/0.72, gate 0.53/0.61, ctx 0.53/0.59, post 0.55/0.59, bank 0.54/0.59, pre 0.52/0.59 | 92 s
+A copy 6 ^/0/2e-5/turn*5+grow: its whole change 0.41/0.51 ; one group alone, worst first: cell 0.50/0.62, pre 0.62/0.72, act 0.61/0.73, ctx 0.60/0.73, read 0.61/0.74, post 0.60/0.74 ; all but one group, best first: cell 0.59/0.68, ctx 0.45/0.54, pre 0.42/0.53, post 0.42/0.53, act 0.43/0.53, bank 0.42/0.51 | 135 s
+A copy 11 kprw/0/1e-4/plain+news: its whole change 0.39/0.60 ; one group alone, worst first: act 0.53/0.66, cell 0.61/0.72, gate 0.60/0.72, bank 0.61/0.74, wide 0.61/0.74, where 0.61/0.74 ; all but one group, best first: act 0.64/0.72, cell 0.44/0.66, gate 0.45/0.65, ctx 0.43/0.61, read2 0.41/0.60, bank 0.40/0.60 | 150 s
+B columns: copies [1, 2, 3, 4, 6, 11]
+  its links, its memory         0.37/0.31 0.39/0.28 0.33/0.36 0.53/0.58 0.41/0.51 0.39/0.60
+  its links, birth memory       0.60/0.73 0.61/0.74 0.61/0.74 0.59/0.73 0.57/0.69 0.50/0.66
+  birth links, its memory       0.45/0.38 0.37/0.33 0.38/0.41 0.54/0.61 0.49/0.59 0.57/0.71
+  its links, its memory but core h             of birth 0.60/0.51 0.64/0.48 0.63/0.54 0.54/0.59 0.47/0.58 0.41/0.62 | birth links and memory but core h             its own 0.43/0.55 0.43/0.50 0.42/0.58 0.64/0.75 0.56/0.69 0.59/0.72
+  its links, its memory but quick sheets S S2  of birth 0.38/0.26 0.40/0.24 0.36/0.36 0.55/0.58 0.41/0.50 0.42/0.60 | birth links and memory but quick sheets S S2  its own 0.58/0.57 0.64/0.56 0.61/0.59 0.60/0.65 0.58/0.69 0.62/0.72
+  its links, its memory but last scene         of birth 0.37/0.31 0.39/0.28 0.33/0.36 0.53/0.58 0.41/0.51 0.39/0.60 | birth links and memory but last scene         its own 0.62/0.74 0.62/0.74 0.62/0.74 0.62/0.74 0.62/0.74 0.62/0.74
+  its links, its memory but led                of birth 0.37/0.31 0.39/0.28 0.33/0.36 0.53/0.58 0.41/0.51 0.39/0.60 | birth links and memory but led                its own 0.62/0.74 0.62/0.74 0.62/0.74 0.62/0.74 0.62/0.74 0.62/0.74
+  its links, its memory but sixteen sheets     of birth 0.34/0.45 0.44/0.45 0.36/0.50 0.61/0.66 0.48/0.57 0.41/0.62 | birth links and memory but sixteen sheets     its own 0.50/0.46 0.49/0.40 0.52/0.48 0.47/0.60 0.55/0.63 0.58/0.72
+  its links, its memory but belief             of birth 0.35/0.31 0.39/0.30 0.32/0.37 0.53/0.58 0.41/0.51 0.38/0.59 | birth links and memory but belief             its own 0.62/0.76 0.62/0.76 0.62/0.76 0.63/0.75 0.62/0.75 0.62/0.75
+  its links, its memory but scene              of birth 0.37/0.31 0.39/0.28 0.33/0.36 0.53/0.58 0.41/0.51 0.39/0.59 | birth links and memory but scene              its own 0.62/0.74 0.62/0.74 0.62/0.74 0.62/0.74 0.62/0.74 0.62/0.74
+C the way of a day in one step (as far as in c1): all three lessons, surprise alone, worth alone, feeling alone, all but feeling
+  home   from an empty memory   0.63/0.79 0.60/0.74 0.62/0.75 0.62/0.77 0.61/0.74 | half as far 0.63/0.79 0.61/0.74 0.62/0.75 0.63/0.79 0.61/0.74 | 159 s
+  home   from the memory of then 0.56/0.65 0.62/0.73 0.62/0.75 0.57/0.64 0.62/0.74 | half as far 0.61/0.71 0.62/0.74 0.62/0.75 0.61/0.70 0.63/0.74 | 163 s
+  mixed  from an empty memory   0.46/0.45 0.59/0.71 0.62/0.73 0.37/0.33 0.58/0.70 | half as far 0.56/0.65 0.61/0.71 0.62/0.73 0.55/0.61 0.61/0.71 | 167 s
+  mixed  from the memory of then 0.50/0.56 0.65/0.78 0.61/0.73 0.63/0.62 0.68/0.78 | half as far 0.60/0.65 0.65/0.75 0.62/0.74 0.62/0.67 0.65/0.75 | 170 s
+  new    from an empty memory   0.62/0.75 0.62/0.74 0.62/0.74 0.61/0.75 0.62/0.74 | half as far 0.62/0.75 0.62/0.74 0.62/0.74 0.61/0.75 0.62/0.74 | 174 s
+  new    from the memory of then 0.61/0.75 0.61/0.74 0.62/0.74 0.61/0.75 0.62/0.74 | half as far 0.61/0.75 0.61/0.74 0.62/0.74 0.61/0.75 0.61/0.74 | 178 s
+=== kept_check2_.py 8 3 06:06:40
+eight steps: links apart at most 2.384185791015625e-07 | moved 0.07865545153617859
+before: of the touches, to the called one (held / not held; lot .33): 0.39 / 0.38 0.29 / 0.30 0.35 / 0.32
+night 1: 15 s, holding 0 s | names of night 1, 2, 3: 0.89 / 0.89 0.29 / 0.31 0.26 / 0.27
+night 2: 14 s, holding 0 s | names of night 1, 2, 3: 0.78 / 0.71 0.87 / 0.88 0.36 / 0.36
+night 3: 11 s, holding 0 s | names of night 1, 2, 3: 0.74 / 0.54 0.85 / 0.78 0.94 / 0.93
+=== kept_check2.py {'LR': '3e-4', 'AGAIN': '1'} 06:07:22
+=== kept_check2_.py 8 1 06:07:22
+eight steps: links apart at most 2.384185791015625e-07 | moved 0.07865545153617859
+before: of the touches, to the called one (held / not held; lot .33): 0.39 / 0.38 0.29 / 0.30 0.35 / 0.32
+night 1: 16 s, holding 0 s | names of night 1, 2, 3: 0.89 / 0.89 0.29 / 0.31 0.26 / 0.27
+night 2: 14 s, holding 0 s | names of night 1, 2, 3: 0.73 / 0.71 0.87 / 0.88 0.37 / 0.36
+night 3: 13 s, holding 0 s | names of night 1, 2, 3: 0.62 / 0.54 0.83 / 0.78 0.94 / 0.93
+=== kept_check2.py {'LR': '3e-4', 'AGAIN': '8'} 06:08:07
+=== kept_check2_.py 8 8 06:08:07
+eight steps: links apart at most 2.384185791015625e-07 | moved 0.07865545153617859
+before: of the touches, to the called one (held / not held; lot .33): 0.39 / 0.38 0.29 / 0.30 0.35 / 0.32
+night 1: 18 s, holding 0 s | names of night 1, 2, 3: 0.89 / 0.89 0.29 / 0.31 0.26 / 0.27
+night 2: 20 s, holding 0 s | names of night 1, 2, 3: 0.87 / 0.71 0.86 / 0.88 0.34 / 0.36
+night 3: 17 s, holding 0 s | names of night 1, 2, 3: 0.86 / 0.54 0.88 / 0.78 0.93 / 0.93

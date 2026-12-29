@@ -1,0 +1,14 @@
+2026-12-30 05:58:32 begins
+ready 0 s | eight straight lines 0.683 | 128 numbers 0.715
+Traceback (most recent call last):
+  File "WORK\maker\bench\bench.py", line 21, in <module>
+    try: exec(compile(src, done, 'exec'), {'__name__': '__job__', '__file__': done})
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK/maker/bench/one_in/a3_ear.done", line 3, in <module>
+    q = np.load(S0 + 'maker/ear/voices_one.npz'); Wd = Ve.words(); D = q['shape']; say('ready', round(time.time() - t0), 's | eight straight lines', round(Ve.three(q['z'], Wd[3], Wd[4], Wd[6]), 3), '| 128 numbers', round(Ve.three(D - D[q['ok']].mean(0), Wd[3], Wd[4], Wd[6]), 3)); X = Ve.sample(Wd[0], Wd[1], Wd[2]).flatten(1).numpy(); say('the whole new picture (24 x 40)', round(Ve.three(X, Wd[3], Wd[4], Wd[6]), 3))
+                                                                                                                                                                                                                                                                                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "WORK/maker/ear\voice_ear.py", line 21, in sample
+    j = h.long(); g = (h - j)[:, None]; x = x.gather(2, j[:, None].expand(-1, PARTS, -1)) * (1 - g) + x.gather(2, (j + 1)[:, None].expand(-1, PARTS, -1)) * g
+                                                                                                      ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: index 40 is out of bounds for dimension 2 with size 40
+2026-12-30 05:58:32 ends after 1 s

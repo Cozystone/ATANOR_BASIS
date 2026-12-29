@@ -39,7 +39,7 @@ def leans(rec, acts, seed=3):      # -> samples x links: the gradient of the log
     return torch.cat(G)
 C, O = calls(), olds(); pr = torch.cat([c[3] for c in C]); to = torch.cat([c[2] for c in C]); print('calls %d, chance of the called thing %.2f, rest %.2f, sure of itself %.2f | %.0f s' % (len(to), float(pr.gather(1, to[:, None]).mean()), float(pr[:, 3].mean()), float(pr.max(1)[0].mean()), time.time() - t0), flush=True)
 Gc, Go, Oo = leans(C, 'the called'), leans(C, 'own'), leans(O, 'own'); print('%.0f s for the leanings' % (time.time() - t0), flush=True); torch.save(dict(Gc=Gc, Go=Go, Oo=Oo, D=D, arms=arms, NM=NM, TAG=TAG, PART=PART), ME + 'kt/called_lean.pt')
-T = nights.own(ME + 'axes_one5.pt', NM, 1); W = T.W[0]; free = lambda G: torch.cat([(T.turn(g[None]) ** 2 * T.W).sum(1) for g in G]); q = lambda x: '%.3g' % float(x)
+T = nights.own(ME + 'axes_one5.pt', NM, 1, free=False); W = T.W[0]; free = lambda G: torch.cat([(T.turn(g[None]) ** 2 * T.W).sum(1) for g in G]); q = lambda x: '%.3g' % float(x)
 print('how loosely the turned rule holds what an act leans on (g W g, mean; beside plain g g): at a call', q(free(Go).mean()), q(Go.square().sum(1).mean()), '| in the rooms of childhood', q(free(Oo).mean()), q(Oo.square().sum(1).mean()))
 print('change told to the first order, mean over calls of the log-chance of the called thing | half the mean square for her own acts at calls | the same in the rooms of childhood')
 for a, d in zip(arms, D): print(f'  {a:30s} {q((Gc @ d).mean())} | {q((Go @ d).square().mean() / 2)} | {q((Oo @ d).square().mean() / 2)}')

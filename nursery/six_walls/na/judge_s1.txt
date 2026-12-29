@@ -1,0 +1,20 @@
+room: in (97 of 118 GB committed, card 7.0 GB, need 3/3)
+new kinds read, 104 s
+old rooms yIL8 read, 126 s
+old rooms 92AD read, 156 s
+old rooms GHKN read, 180 s
+old rooms PRJm read, 205 s
+kept in s1_last.pt; now: judge
+ONE. Does it change?  (last sheet, eight copies that met the kind first, after two days, against birth)
+  z: at birth 0.704 -> 0.671, gain -0.033 (copies -0.046 -0.036 -0.041 -0.015 -0.036 -0.021 -0.030 -0.040), 0 of 8 by .05 | with memory wiped at every look gain +0.001 | night sheet 0.704 -> 0.673 | does not stand
+     beside: the eight that met z second, after their two days -0.074; what the first eight still have of it on the fourth night -0.034
+  l: at birth 0.683 -> 0.695, gain +0.012 (copies 0.115 -0.024 0.059 -0.069 -0.040 0.100 -0.053 0.006), 3 of 8 by .05 | with memory wiped at every look gain +0.002 | night sheet 0.681 -> 0.699 | does not stand
+     beside: the eight that met l second, after their two days -0.016; what the first eight still have of it on the fourth night +0.008
+  old rooms on the fourth night: mean loss +0.006 (copies 0.003 0.006 0.001 0.000 0.005 0.003 0.002 0.003 0.008 0.007 0.001 0.011 0.012 0.003 0.016 0.016), copies that lose nowhere more than .15: 16 of 16, worst of each N-0.01 R-0.02 G-0.01 K-0.01 m-0.02 N-0.02 N-0.03 m-0.02 y-0.03 y-0.06 y-0.01 y-0.09 y-0.07 y-0.03 y-0.07 y-0.10 | kept
+  ONE: NO   (z does not stand, so l is not looked at for a pass)
+TWO. Is the second kind learnt faster?  (night sheet, seven points)
+  z: first 0.701 0.700 0.693 0.690 0.681 0.675 0.673 | second 0.683 0.678 0.673 0.661 0.648 0.639 0.636 | twins 0.702 0.699 0.696 0.687 0.685 0.658 0.642 | one step -0.0046, lead -0.0277 = +5.99 steps, pairs 0 of 64 | head start before living it -0.0188 | against the twins -0.0215, pairs 5 of 32 | nothing learnt
+  l: first 0.694 0.697 0.693 0.624 0.580 0.644 0.699 | second 0.660 0.641 0.601 0.566 0.578 0.645 0.670 | twins 0.684 0.699 0.707 0.716 0.713 0.757 0.802 | one step +0.0008, lead -0.0387 = -47.99 steps, pairs 10 of 64 | head start before living it -0.0123 | against the twins -0.1027, pairs 3 of 32 | nothing learnt
+  pairs together 10 of 128 (line 104)
+  TWO: NOT KNOWN (nothing learnt to be faster at)
+beside: minds without a mind: z, always the odd one out .69; l, a table of eight cells 1.00.  Four copies reared 5000 pushes on that room alone: z .84, l .97 (12-27).  l was opened once before in another brain (sib1, maker, 03:46), and z and l were in my own table of frozen brains on their first day.

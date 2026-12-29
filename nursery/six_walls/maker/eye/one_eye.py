@@ -1,0 +1,8 @@
+"""seat maker, 12-30 05:45: ONE eye without a learnt part, as the ear became: of a patch of 24 x 24 x 3 dots the eight main straight lines along which patches of films differ (20,000 patches cut from the learning films, l2_; no label, no lesson of following), each evened, the whole of length one.  By the rule of 05:19 (what is learnt must be .05 better than straight lines, else the straight lines stay) the learnt eye has to earn its place too.
+make() writes one_eye.npz (mean 1728, lines 1728 x 8);  see(C) -> n .. x 8"""
+import os, numpy as np; HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/') + '/'
+def make():
+    import torch; P, L = np.load(HERE + 'l2_pic.npy', mmap_mode='r'), np.load(HERE + 'l2_len.npy').astype(int); r = np.random.default_rng(1); f = r.integers(len(P), size=20000); j = r.integers(3, size=20000); t = (r.random(20000) * np.minimum(L[f, j], P.shape[2])).astype(int); o = np.argsort(f); Y = torch.from_numpy(np.stack([P[a, b, c] for a, b, c in zip(f[o], j[o], t[o])]).reshape(20000, 1728).astype(np.float32) / 255); mu = Y.mean(0); torch.manual_seed(1); U, S, V = torch.pca_lowrank(Y - mu, 8, center=False); np.savez(HERE + 'one_eye.npz', mean=mu.numpy(), lines=(V / S * len(Y) ** .5).numpy()); return float((S ** 2).sum() / (Y - mu).square().sum())
+def see(C, keep={}):
+    if not keep: q = np.load(HERE + 'one_eye.npz'); keep['m'], keep['b'] = q['mean'].astype(np.float32), q['lines'].astype(np.float32)
+    z = (C.reshape(-1, 1728).astype(np.float32) / 255 - keep['m']) @ keep['b']; return (z / np.maximum(np.linalg.norm(z, axis=1, keepdims=True), 1e-9)).reshape(*C.shape[:-3], 8)

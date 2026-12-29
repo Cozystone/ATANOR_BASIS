@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "WORK\memory_seat\cell_back.py", line 13, in <module>
+    for i in ([int(c) for c in w.split(',')] if w else range(len(x))): t = E.one(E.widened(x[i])).to(DEV)[None]; rows += [t, torch.where(PUT, birth, t), torch.where(PUT, t, birth)]; names += [f'{os.path.basename(os.path.dirname(p))}/{os.path.basename(p)}#{i} whole', f'   {",".join(G)} as at birth', f'   only {",".join(G)} changed']
+                                                                                 ^^^^^^^^^
+AttributeError: module 'engine' has no attribute 'widened'

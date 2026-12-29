@@ -1,2 +1,66 @@
 room: waiting, place 13 of 13 (109 of 124 GB committed, card 0.0 GB)
 room: waiting, place 11 of 14 (108 of 124 GB committed, card 0.0 GB)
+room: waiting, place 4 of 9 (103 of 124 GB committed, card 0.0 GB)
+room: in (106 of 124 GB committed, card 0.0 GB, need 2/0)
+05:36:41 new lives in childhood, mean square of the miss by looks 1-4 / 4-8 / 8-16 / 16-32 / 32-64: one5 4286 1.16 0.90 0.86 0.64 0.50 | one5 4284 1.31 0.99 0.87 0.76 0.55 | sib1 4286 1.28 0.93 0.82 0.71 0.55
+05:36:51 measured, Gauss's law one5 4286 | a new life misses by 1.04 (square), as sure as 0.3 looks | "lately" is 6 acts | rooms change once in 64 looks
+05:36:51 measured, Gauss's law one5 4284 | a new life misses by 1.41 (square), as sure as 0.2 looks | "lately" is 8 acts | rooms change once in 64 looks
+05:36:51 measured, Gauss's law sib1 4286 | a new life misses by 1.32 (square), as sure as 0.3 looks | "lately" is 7 acts | rooms change once in 64 looks
+05:37:01 measured, Student's law one5 4286 | a new life misses by 0.01 (square), as sure as 0.9 looks | "lately" is 2 acts | rooms change once in 64 looks
+05:37:01 measured, Student's law one5 4284 | a new life misses by 0.01 (square), as sure as 0.8 looks | "lately" is 2 acts | rooms change once in 64 looks
+05:37:01 measured, Student's law sib1 4286 | a new life misses by 0.00 (square), as sure as 0.3 looks | "lately" is 1 acts | rooms change once in 64 looks
+05:39:18 uncut, rooms SC+SP+SL+SN+CP+CL+CN+PL+PN
+  one5 4286 -       first visit 8-16 0.60 last half 0.92 | later visits 4-8 0.37 8-16 0.44 16-32 0.56 last half 0.82 | by the hand last half 0.69
+  one5 4286 6/6     first visit 8-16 0.53 last half 0.92 | later visits 4-8 0.37 8-16 0.51 16-32 0.77 last half 0.91 | by the hand last half 0.76
+  one5 4286 worse   first visit 8-16 0.59 last half 0.92 | later visits 4-8 0.41 8-16 0.53 16-32 0.79 last half 0.88 | by the hand last half 0.75
+  one5 4286 t       first visit 8-16 0.59 last half 0.86 | later visits 4-8 0.41 8-16 0.48 16-32 0.72 last half 0.84 | by the hand last half 0.70
+  one5 4286 t-worse first visit 8-16 0.57 last half 0.90 | later visits 4-8 0.37 8-16 0.47 16-32 0.74 last half 0.88 | by the hand last half 0.75
+  one5 4286 FB      first visit 8-16 0.61 last half 0.93 | later visits 4-8 0.39 8-16 0.50 16-32 0.80 last half 0.93 | by the hand last half 0.81
+  one5 4284 -       first visit 8-16 0.67 last half 0.97 | later visits 4-8 0.38 8-16 0.42 16-32 0.52 last half 0.77 | by the hand last half 0.71
+  one5 4284 6/6     first visit 8-16 0.64 last half 0.97 | later visits 4-8 0.41 8-16 0.51 16-32 0.79 last half 0.91 | by the hand last half 0.83
+  one5 4284 worse   first visit 8-16 0.69 last half 0.95 | later visits 4-8 0.41 8-16 0.54 16-32 0.83 last half 0.89 | by the hand last half 0.85
+  one5 4284 t       first visit 8-16 0.66 last half 0.95 | later visits 4-8 0.37 8-16 0.48 16-32 0.73 last half 0.92 | by the hand last half 0.87
+  one5 4284 t-worse first visit 8-16 0.66 last half 0.97 | later visits 4-8 0.41 8-16 0.49 16-32 0.70 last half 0.92 | by the hand last half 0.87
+  one5 4284 FB      first visit 8-16 0.66 last half 0.93 | later visits 4-8 0.37 8-16 0.50 16-32 0.81 last half 0.93 | by the hand last half 0.85
+  sib1 4286 -       first visit 8-16 0.62 last half 0.95 | later visits 4-8 0.40 8-16 0.47 16-32 0.62 last half 0.85 | by the hand last half 0.79
+  sib1 4286 6/6     first visit 8-16 0.59 last half 0.95 | later visits 4-8 0.41 8-16 0.55 16-32 0.80 last half 0.92 | by the hand last half 0.86
+  sib1 4286 worse   first visit 8-16 0.60 last half 0.94 | later visits 4-8 0.40 8-16 0.56 16-32 0.82 last half 0.91 | by the hand last half 0.87
+  sib1 4286 t       first visit 8-16 0.60 last half 0.96 | later visits 4-8 0.41 8-16 0.52 16-32 0.76 last half 0.91 | by the hand last half 0.87
+  sib1 4286 t-worse first visit 8-16 0.57 last half 0.97 | later visits 4-8 0.41 8-16 0.50 16-32 0.75 last half 0.91 | by the hand last half 0.88
+  sib1 4286 FB      first visit 8-16 0.60 last half 0.97 | later visits 4-8 0.44 8-16 0.60 16-32 0.86 last half 0.95 | by the hand last half 0.90
+05:39:57 new lives, the rule turns at look 48, rooms SC+SP+SL+SN+CP+CL+CN+PL+PN
+  one5 4286 -       40-48 0.90 | turned: next eight 0.24 8-16 0.42 16-32 0.56 32-64 0.70
+  one5 4286 6/6     40-48 0.91 | turned: next eight 0.31 8-16 0.55 16-32 0.81 32-64 0.88
+  one5 4286 worse   40-48 0.93 | turned: next eight 0.28 8-16 0.51 16-32 0.81 32-64 0.86
+  one5 4286 t       40-48 0.85 | turned: next eight 0.26 8-16 0.49 16-32 0.73 32-64 0.82
+  one5 4286 t-worse 40-48 0.89 | turned: next eight 0.26 8-16 0.51 16-32 0.68 32-64 0.79
+  one5 4284 -       40-48 0.97 | turned: next eight 0.24 8-16 0.47 16-32 0.64 32-64 0.78
+  one5 4284 6/6     40-48 0.98 | turned: next eight 0.30 8-16 0.60 16-32 0.87 32-64 0.92
+  one5 4284 worse   40-48 0.96 | turned: next eight 0.33 8-16 0.61 16-32 0.90 32-64 0.91
+  one5 4284 t       40-48 0.95 | turned: next eight 0.28 8-16 0.57 16-32 0.79 32-64 0.86
+  one5 4284 t-worse 40-48 0.97 | turned: next eight 0.28 8-16 0.58 16-32 0.78 32-64 0.87
+  sib1 4286 -       40-48 0.95 | turned: next eight 0.24 8-16 0.47 16-32 0.64 32-64 0.77
+  sib1 4286 6/6     40-48 0.97 | turned: next eight 0.29 8-16 0.60 16-32 0.88 32-64 0.94
+  sib1 4286 worse   40-48 0.94 | turned: next eight 0.34 8-16 0.58 16-32 0.86 32-64 0.90
+  sib1 4286 t       40-48 0.95 | turned: next eight 0.24 8-16 0.51 16-32 0.71 32-64 0.84
+  sib1 4286 t-worse 40-48 0.97 | turned: next eight 0.25 8-16 0.49 16-32 0.69 32-64 0.84
+05:42:09 uncut, rooms child
+  one5 4286 -       first visit 8-16 0.62 last half 0.63 | later visits 4-8 0.42 8-16 0.43 16-32 0.49 last half 0.53 | by the hand last half 0.55
+  one5 4286 6/6     first visit 8-16 0.60 last half 0.64 | later visits 4-8 0.45 8-16 0.45 16-32 0.49 last half 0.53 | by the hand last half 0.56
+  one5 4286 worse   first visit 8-16 0.62 last half 0.66 | later visits 4-8 0.44 8-16 0.46 16-32 0.49 last half 0.54 | by the hand last half 0.55
+  one5 4286 t       first visit 8-16 0.57 last half 0.64 | later visits 4-8 0.42 8-16 0.46 16-32 0.49 last half 0.54 | by the hand last half 0.56
+  one5 4286 t-worse first visit 8-16 0.62 last half 0.65 | later visits 4-8 0.45 8-16 0.44 16-32 0.49 last half 0.53 | by the hand last half 0.55
+  one5 4286 FB      first visit 8-16 0.60 last half 0.63 | later visits 4-8 0.45 8-16 0.48 16-32 0.51 last half 0.55 | by the hand last half 0.57
+  one5 4284 -       first visit 8-16 0.61 last half 0.65 | later visits 4-8 0.44 8-16 0.46 16-32 0.51 last half 0.55 | by the hand last half 0.60
+  one5 4284 6/6     first visit 8-16 0.63 last half 0.66 | later visits 4-8 0.43 8-16 0.46 16-32 0.50 last half 0.55 | by the hand last half 0.60
+  one5 4284 worse   first visit 8-16 0.61 last half 0.64 | later visits 4-8 0.45 8-16 0.48 16-32 0.52 last half 0.55 | by the hand last half 0.60
+  one5 4284 t       first visit 8-16 0.62 last half 0.65 | later visits 4-8 0.42 8-16 0.46 16-32 0.51 last half 0.55 | by the hand last half 0.59
+  one5 4284 t-worse first visit 8-16 0.64 last half 0.66 | later visits 4-8 0.44 8-16 0.46 16-32 0.51 last half 0.55 | by the hand last half 0.60
+  one5 4284 FB      first visit 8-16 0.63 last half 0.64 | later visits 4-8 0.44 8-16 0.45 16-32 0.51 last half 0.55 | by the hand last half 0.61
+  sib1 4286 -       first visit 8-16 0.62 last half 0.65 | later visits 4-8 0.54 8-16 0.61 16-32 0.64 last half 0.65 | by the hand last half 0.81
+  sib1 4286 6/6     first visit 8-16 0.63 last half 0.67 | later visits 4-8 0.53 8-16 0.59 16-32 0.63 last half 0.66 | by the hand last half 0.81
+  sib1 4286 worse   first visit 8-16 0.61 last half 0.65 | later visits 4-8 0.53 8-16 0.60 16-32 0.64 last half 0.66 | by the hand last half 0.81
+  sib1 4286 t       first visit 8-16 0.63 last half 0.66 | later visits 4-8 0.54 8-16 0.60 16-32 0.63 last half 0.65 | by the hand last half 0.80
+  sib1 4286 t-worse first visit 8-16 0.64 last half 0.66 | later visits 4-8 0.53 8-16 0.60 16-32 0.63 last half 0.65 | by the hand last half 0.81
+  sib1 4286 FB      first visit 8-16 0.60 last half 0.64 | later visits 4-8 0.53 8-16 0.61 16-32 0.64 last half 0.66 | by the hand last half 0.82
+05:42:09 END 340 s

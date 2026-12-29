@@ -1,0 +1,6 @@
+birth 4284, memory empty | 40 lives a way, 2400 looks in 6 parts, dice 4, when from core, trace 0.9 x 0.8 | 95 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+mirror                 | 0.83 0.93 0.96 0.96 0.97 0.97 | 0.16 0.18 0.20 0.20 0.18 0.18 | 0.95 1.00 | 0.50 | 0.81 | 0.97 | 1.00
+mirror twin            | 0.79 0.86 0.91 0.90 0.93 0.93 | 0.08 0.07 0.06 0.05 0.04 0.04 | 0.89 1.00 | 0.59 | 0.75 | 0.97 | 1.00
+mirror mute            | 0.60 0.56 0.59 0.57 0.61 0.58 | 0.00 0.00 0.00 0.00 0.00 0.00 |   -    -  |   -  | 0.26 |   -  | 0.00
+babble                 | 0.86 0.94 0.96 0.97 0.97 0.96 | 0.16 0.20 0.21 0.20 0.19 0.19 | 0.95 0.90 | 0.43 | 0.80 | 0.97 | 1.00

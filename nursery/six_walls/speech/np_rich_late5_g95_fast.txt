@@ -1,0 +1,22 @@
+<string>:5: RuntimeWarning: overflow encountered in exp
+HOME\AppData\Roaming\Python\Python313\site-packages\numpy\_core\_methods.py:49: RuntimeWarning: overflow encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+HOME\AppData\Roaming\Python\Python313\site-packages\numpy\_core\_methods.py:49: RuntimeWarning: invalid value encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+WORK\mouth\life_np3.py:53: RuntimeWarning: invalid value encountered in subtract
+  V = (fv * ph).sum(1); d = (10 * (gain - .02 * words) + GAM * V - V0) * ready; ph += RV * d[:, None] * ec / (NB if CLOCK else 6); th += RP * d[:, None] * ea * learns[:, None]; p = sg((f * th).sum(1)) * can; v = (rs.rand(n) < p).astype(float); ec = GAM * LAM * ec + fv; since = np.where(v > 0, 0, since + 1); ea = GAM * LAM * ea + ((v - p) * can)[:, None] * f; V0, ready = V, np.ones(n)
+WORK\mouth\life_np3.py:53: RuntimeWarning: overflow encountered in multiply
+  V = (fv * ph).sum(1); d = (10 * (gain - .02 * words) + GAM * V - V0) * ready; ph += RV * d[:, None] * ec / (NB if CLOCK else 6); th += RP * d[:, None] * ea * learns[:, None]; p = sg((f * th).sum(1)) * can; v = (rs.rand(n) < p).astype(float); ec = GAM * LAM * ec + fv; since = np.where(v > 0, 0, since + 1); ea = GAM * LAM * ea + ((v - p) * can)[:, None] * f; V0, ready = V, np.ones(n)
+ 3600   47s | in arms and hungry heard 0.46 yoked 0.47 nobody 0.59 | all of arms heard 0.373 yoked 0.385 nobody 0.561 | full 0.34, in reach 0.48, pairs 11 of 30 | a call names the food 0.91, what her hand wants 0.98
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.73 (0.83 0.73 0.63) | comes 0.66 (0.82 0.65 0.50) | sounds she knows 3.0
+ 7200   84s | in arms and hungry heard 0.01 yoked 0.14 nobody 0.63 | all of arms heard 0.027 yoked 0.094 nobody 0.625 | full 0.04, in reach 0.03, pairs 6 of 30 | a call names the food 0.95, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.83 (0.87 0.87 0.77) | comes 0.63 (0.83 0.63 0.42) | sounds she knows 3.0
+10800  119s | in arms and hungry heard 0.00 yoked 0.04 nobody 0.63 | all of arms heard 0.000 yoked 0.011 nobody 0.625 | full 0.00, in reach 0.00, pairs 0 of 30 | a call names the food 0.00, what her hand wants 0.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.88 (0.87 0.93 0.83) | comes 0.65 (0.76 0.70 0.48) | sounds she knows 3.0
+14400  149s | in arms and hungry heard 0.00 yoked 0.03 nobody 0.63 | all of arms heard 0.000 yoked 0.010 nobody 0.630 | full 0.00, in reach 0.00, pairs 0 of 30 | a call names the food 0.00, what her hand wants 0.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.80 (0.90 0.77 0.73) | comes 0.63 (0.79 0.49 0.62) | sounds she knows 3.0
+18000  220s | in arms and hungry heard 0.00 yoked 0.01 nobody 0.63 | all of arms heard 0.000 yoked 0.003 nobody 0.624 | full 0.00, in reach 0.00, pairs 0 of 30 | a call names the food 0.00, what her hand wants 0.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.84 (0.93 0.83 0.77) | comes 0.68 (0.89 0.69 0.45) | sounds she knows 3.0
+21600  295s | in arms and hungry heard 0.00 yoked 0.00 nobody 0.62 | all of arms heard 0.000 yoked 0.000 nobody 0.623 | full 0.00, in reach 0.00, pairs 0 of 30 | a call names the food 0.00, what her hand wants 0.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.72 (0.83 0.70 0.63) | comes 0.60 (0.78 0.60 0.42) | sounds she knows 3.0
+the numbers of when {'heard': [nan, nan], 'yoked': [nan, nan], 'nobody': [2.210333352079207e+43, 2.6523996009074388e+43]}

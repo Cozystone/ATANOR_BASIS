@@ -1,0 +1,6 @@
+The mirror under thirteen sets of links: the child's own (4286) and the twelve copies that have lived a day (nursery/night/calm/c1/d8.pt), frozen, memory of the child.   Written 12-30 05:57, before any of these runs.
+Home: load_np.py (hunger .10, food moves, glass, somebody comes when understood).   BY = told where the food is: there at once (hearing).   SAY = its word is the right name (speaking).   WH = wholeness, last sixth.
+LINE  1  over the thirteen, mirror: r(BY, SAY) >= .70
+      2  every copy whose BY is .25 or more under the mother's has SAY .25 or more under hers, and WH .05 or more under hers
+      3  the hung sheet's SAY stays within .15 of the mother's in all, whatever happened to BY (two memories: one stands while the other falls)
+What would speak against meshing: a copy that hears badly and still says the right names by the mirror, or the other way round.

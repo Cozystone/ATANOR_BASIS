@@ -1,2 +1,20 @@
 room: waiting, place 11 of 11 (107 of 124 GB committed, card 0.0 GB)
 room: waiting, place 11 of 15 (106 of 124 GB committed, card 0.0 GB)
+room: waiting, place 4 of 9 (102 of 124 GB committed, card 0.0 GB)
+room: in (106 of 124 GB committed, card 0.0 GB, need 2.5/0)
+2026-12-30 05:36:14 hearing part - | 160 lives a brain, 300 looks at home first | all with the memory of the child | the belly empties by 0.05 a look
+                             | living: belly on-food rest | polite: 1st call, later, rests, made to point | hungry: the same | fetched from outside: 1st call (rooms y N 8 G ① ③ ⑤ Ⓐ; the last four are pair rooms) | always by the die: later rests | a home never seen, names never heard, newborn memory: right at once
+the old self alone           | 0.997 0.85 0.08 | 0.71 0.89 0.03 0.90 | 0.71 0.94 0.00 0.94 | 0.41 (0.29 0.52 0.66 0.44 0.32 0.40 0.37 0.32) | 0.84 0.06 | 0.86
+30 s
+2026-12-30 05:37:55 hearing part - | 160 lives a brain, 300 looks at home first | all with the memory of the child | the belly empties by 0.05 a look
+                             | living: belly on-food rest | polite: 1st call, later, rests, made to point | hungry: the same | fetched from outside: 1st call (rooms y N 8 G ① ③ ⑤ Ⓐ; the last four are pair rooms) | always by the die: later rests | a home never seen, names never heard, newborn memory: right at once
+with the board               | 0.996 0.86 0.07 | 0.66 0.88 0.05 0.91 | 0.69 0.94 0.00 0.94 | 0.36 (0.32 0.48 0.65 0.44 0.21 0.24 0.26 0.28) | 0.82 0.07 | 0.86
+board, lets go 6/6           | 0.997 0.86 0.07 | 0.70 0.88 0.04 0.90 | 0.76 0.93 0.00 0.93 | 0.37 (0.36 0.43 0.59 0.48 0.28 0.28 0.24 0.31) | 0.80 0.07 | 0.83
+96 s
+2026-12-30 05:41:01 hearing part - | 160 lives a brain, 300 looks at home first | all with the memory of the child | the belly empties by 0.05 a look
+                             | living: belly on-food rest | polite: 1st call, later, rests, made to point | hungry: the same | fetched from outside: 1st call (rooms y N 8 G ① ③ ⑤ Ⓐ; the last four are pair rooms) | always by the die: later rests | a home never seen, names never heard, newborn memory: right at once
+board, lets go, own          | 0.997 0.86 0.07 | 0.61 0.87 0.04 0.89 | 0.67 0.92 0.00 0.92 | 0.38 (0.31 0.56 0.61 0.44 0.22 0.35 0.29 0.28) | 0.81 0.06 | 0.83
+board, lets go, own+         | 0.997 0.86 0.07 | 0.68 0.86 0.04 0.88 | 0.69 0.92 0.00 0.92 | 0.41 (0.31 0.57 0.64 0.47 0.35 0.32 0.33 0.32) | 0.80 0.07 | 0.83
+board, lets go, worse        | 0.997 0.86 0.07 | 0.62 0.86 0.04 0.88 | 0.66 0.92 0.00 0.92 | 0.37 (0.34 0.46 0.59 0.48 0.26 0.32 0.27 0.24) | 0.81 0.06 | 0.87
+board, lets go, worse+       | 0.997 0.86 0.07 | 0.70 0.85 0.05 0.88 | 0.76 0.92 0.00 0.92 | 0.42 (0.36 0.57 0.68 0.51 0.34 0.31 0.32 0.29) | 0.80 0.07 | 0.84
+186 s

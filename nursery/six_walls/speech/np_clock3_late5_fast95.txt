@@ -1,0 +1,22 @@
+<string>:5: RuntimeWarning: overflow encountered in exp
+ 1200   13s | in arms and hungry heard 0.43 yoked 0.40 nobody 0.58 | all of arms heard 0.215 yoked 0.382 nobody 0.436 | full 0.17, in reach 0.19, pairs 15 of 40 | a call names the food 0.84, what her hand wants 0.92
+        sheet 0.97 (0.97 0.95 1.00) | mirror 0.77 (0.93 0.62 0.75) | comes 0.64 (0.83 0.53 0.57) | sounds she knows 3.0
+ 2400   26s | in arms and hungry heard 0.43 yoked 0.37 nobody 0.68 | all of arms heard 0.172 yoked 0.411 nobody 0.470 | full 0.12, in reach 0.14, pairs 14 of 40 | a call names the food 0.89, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.78 (0.90 0.72 0.72) | comes 0.63 (0.82 0.62 0.46) | sounds she knows 3.0
+ 3600   39s | in arms and hungry heard 0.46 yoked 0.39 nobody 0.60 | all of arms heard 0.171 yoked 0.395 nobody 0.438 | full 0.10, in reach 0.13, pairs 14 of 40 | a call names the food 0.90, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.79 (0.80 0.80 0.78) | comes 0.61 (0.78 0.56 0.50) | sounds she knows 3.0
+HOME\AppData\Roaming\Python\Python313\site-packages\numpy\_core\_methods.py:49: RuntimeWarning: overflow encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+HOME\AppData\Roaming\Python\Python313\site-packages\numpy\_core\_methods.py:49: RuntimeWarning: invalid value encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+WORK\mouth\life_np3.py:51: RuntimeWarning: invalid value encountered in multiply
+  f = feels(st[0], tch, loud); fv = np.concatenate([f[:, :NB], (since[:, None] == np.arange(NC)).astype(float)], 1) if CLOCK else f; V = (fv * ph).sum(1); d = (10 * (gain - .02 * words) + GAM * V - V0) * ready; ph += RV * d[:, None] * ec / (NB if CLOCK else 6); th += RP * d[:, None] * ea * learns[:, None]; p = sg((f * th).sum(1)) * can; v = (rs.rand(n) < p).astype(float); ec = GAM * LAM * ec + fv; since = np.where(v > 0, 0, since + 1); ea = GAM * LAM * ea + ((v - p) * can)[:, None] * f; V0, ready = V, np.ones(n)
+ 4800   52s | in arms and hungry heard 0.44 yoked 0.34 nobody 0.56 | all of arms heard 0.165 yoked 0.374 nobody 0.448 | full 0.10, in reach 0.13, pairs 11 of 40 | a call names the food 0.89, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.73 (0.93 0.70 0.57) | comes 0.63 (0.87 0.58 0.45) | sounds she knows 3.0
+ 6000   64s | in arms and hungry heard 0.41 yoked 0.39 nobody 0.56 | all of arms heard 0.141 yoked 0.368 nobody 0.435 | full 0.07, in reach 0.11, pairs 13 of 40 | a call names the food 0.89, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.82 (0.85 0.78 0.82) | comes 0.62 (0.74 0.54 0.58) | sounds she knows 3.0
+WORK\mouth\life_np3.py:51: RuntimeWarning: overflow encountered in multiply
+  f = feels(st[0], tch, loud); fv = np.concatenate([f[:, :NB], (since[:, None] == np.arange(NC)).astype(float)], 1) if CLOCK else f; V = (fv * ph).sum(1); d = (10 * (gain - .02 * words) + GAM * V - V0) * ready; ph += RV * d[:, None] * ec / (NB if CLOCK else 6); th += RP * d[:, None] * ea * learns[:, None]; p = sg((f * th).sum(1)) * can; v = (rs.rand(n) < p).astype(float); ec = GAM * LAM * ec + fv; since = np.where(v > 0, 0, since + 1); ea = GAM * LAM * ea + ((v - p) * can)[:, None] * f; V0, ready = V, np.ones(n)
+ 7200   76s | in arms and hungry heard 0.39 yoked 0.38 nobody 0.53 | all of arms heard 0.118 yoked 0.358 nobody 0.418 | full 0.03, in reach 0.09, pairs 11 of 40 | a call names the food 0.90, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.76 (0.82 0.68 0.78) | comes 0.61 (0.78 0.63 0.42) | sounds she knows 3.0
+the numbers of when {'heard': [nan, nan, nan], 'yoked': [nan, nan, nan], 'nobody': [-1.7672179891073825e+27, 1.7459463286085694e+27, 1.7672187989359612e+27]}

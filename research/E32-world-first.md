@@ -1847,3 +1847,136 @@ After a night in which new names went into the links, memory emptied, the child 
 - Fetched: Speech Commands v0.02 (2.4 GB, checksum right), 5,401 single words of 160 people kept (120 MB), the archive deleted.
 - The home child itself: links unchanged, moved food found again 212 of 212 since the keeper stands at its door.
 - What the machine holds: 104 to 116 of 124 GB of promised memory, D: 14 GB free.  Runs wait in one line ; since 05:31 those that need no card may walk past those that wait for it.
+
+
+## 12-30, 06:04 (Korean time ; 12-29 16:04 New York): the strict test of growth.  First question: **NO**.  Second question: **NOT KNOWN**
+
+The question was: does the home child's brain, whose links now change while it lives, learn a *kind of room it has never lived in*, in two days, without losing the old ; and is the next kind learnt faster?  Twenty-four copies, two closed kinds (z and l), no room of childhood in between.  The line was written by na before the run (`research/walls-1230/growth_line.md`), the judging program was frozen at 04:54, the last sheet (610002, 2,000 lives a room) was opened once, by na, after the run had ended.
+
+**In plain words.**  In z all eight copies went slightly *down* after two days (.704 → .671).  In l three of eight went up and five did not (.683 → .695 on the mean ; asked was +.10, seven of eight by .05).  So a truly new ability was not learnt while living.  **What did stand, under strict conditions: nothing old was lost.**  Four days of changing links, mean loss .006, and none of sixteen copies lost more than .15 anywhere.  The second question cannot be asked where nothing was learnt.
+
+What the program printed, untouched:
+
+```
+ONE. Does it change?  (last sheet, eight copies that met the kind first, after two days, against birth)
+  z: at birth 0.704 -> 0.671, gain -0.033 (copies -0.046 -0.036 -0.041 -0.015 -0.036 -0.021 -0.030 -0.040), 0 of 8 by .05 | with memory wiped at every look gain +0.001 | night sheet 0.704 -> 0.673 | does not stand
+     beside: the eight that met z second, after their two days -0.074; what the first eight still have of it on the fourth night -0.034
+  l: at birth 0.683 -> 0.695, gain +0.012 (copies 0.115 -0.024 0.059 -0.069 -0.040 0.100 -0.053 0.006), 3 of 8 by .05 | with memory wiped at every look gain +0.002 | night sheet 0.681 -> 0.699 | does not stand
+     beside: the eight that met l second, after their two days -0.016; what the first eight still have of it on the fourth night +0.008
+  old rooms on the fourth night: mean loss +0.006 (copies 0.003 0.006 0.001 0.000 0.005 0.003 0.002 0.003 0.008 0.007 0.001 0.011 0.012 0.003 0.016 0.016), copies that lose nowhere more than .15: 16 of 16, worst of each N-0.01 R-0.02 G-0.01 K-0.01 m-0.02 N-0.02 N-0.03 m-0.02 y-0.03 y-0.06 y-0.01 y-0.09 y-0.07 y-0.03 y-0.07 y-0.10 | kept
+  ONE: NO   (z does not stand, so l is not looked at for a pass)
+TWO. Is the second kind learnt faster?  (night sheet, seven points)
+  z: first 0.701 0.700 0.693 0.690 0.681 0.675 0.673 | second 0.683 0.678 0.673 0.661 0.648 0.639 0.636 | twins 0.702 0.699 0.696 0.687 0.685 0.658 0.642 | one step -0.0046, lead -0.0277 = +5.99 steps, pairs 0 of 64 | head start before living it -0.0188 | against the twins -0.0215, pairs 5 of 32 | nothing learnt
+  l: first 0.694 0.697 0.693 0.624 0.580 0.644 0.699 | second 0.660 0.641 0.601 0.566 0.578 0.645 0.670 | twins 0.684 0.699 0.707 0.716 0.713 0.757 0.802 | one step +0.0008, lead -0.0387 = -47.99 steps, pairs 10 of 64 | head start before living it -0.0123 | against the twins -0.1027, pairs 3 of 32 | nothing learnt
+  pairs together 10 of 128 (line 104)
+  TWO: NOT KNOWN (nothing learnt to be faster at)
+beside: minds without a mind: z, always the odd one out .69; l, a table of eight cells 1.00.  Four copies reared 5000 pushes on that room alone: z .84, l .97 (12-27).  l was opened once before in another brain (sib1, maker, 03:46), and z and l were in my own table of frozen brains on their first day.
+```
+
+**What stands beside it, none of which turns the verdict** (written down by na before judging, as asked by a reader): two days were 1,536 visits, not the 800 the line spoke of, so it had 1.9 times as long as promised and still did not learn ; in z a child must be right three times in four to eat at all, this brain is right seven times in ten at its best, so for half of the time its belly stood at the floor (in l a tenth of the time) and in z this test cannot tell "the rule is too weak" from "it was too hungry to learn" ; the lead, na and the reader had seen scores from the middle of the run (in a reader's report), after the judging program had been frozen ; at 05:54 the lead raised the right of way of the two programs on a full processor, which changes no sum.  Four twins that met l alone, never z, stood at .80 on the fourth day (birth .68).  That is four copies and not a result ; it says where to look next.
+
+**What I think it means.**  On the kinds we practised on, a day gave +.07 to +.11.  Those were kinds in which the brain already had most of what is needed ; what we saw grow was an ability being sharpened, not a new one.  A room that needs a new way of putting things together takes this brain some thousands of steps (12-27: 5,000 steps on that room alone, z .84, l .97), and one life of two days does not give that many clean ones.  People do not learn such things by many small pushes either: what happened once is kept at once, and sleep hands it on.  Our quick memory has one place and writes over it.  So the next road to growth is not a stronger push.  It is a quick memory in which every scene has an address of its own, and the night, which already works, to carry what it holds into the links.
+
+
+## 12-30, 05:40 to 06:10 (Korean time): one minute outside rubs the names of home out of the quick memory ; a quiet home pushes the brain almost only by a lesson no act listens to
+
+*All of this is practice on copies unless it says otherwise.  The home child's own links are unchanged.*
+
+### The door, measured without any learning (life, one brain, 48 lives, links never change)
+
+It is at home, or one minute in four in some other room, then somebody at home calls the food's name.  How likely it goes there at once:
+
+| | just back | 1 min | 3 min | 10 min |
+|---|---|---|---|---|
+| only at home | .75 | .71 | .73 | .75 |
+| a quarter outside | **.30** | .43 | .53 | .65 |
+
+The links are the same in both rows.  So the loss is in the quick memory: it has one place for what sounds mean, and three new words in a strange room are written over the three of home.  (My first reading, "the same word means something else out there", was wrong ; life corrected it: the words outside are new ones.  It is room, not a lie.)
+
+### The same place found from the other end (na): what a perfect return would be worth
+
+Twelve rooms, one a day, then back to each.  How far the first eight looks are ahead of a room never seen (the old gate 11 asks for .15).  Here a program knows which room it is and hands the memory back, so this is a **ceiling, not an ability**:
+
+| handed back | home child's brain | 4284 |
+|---|---|---|
+| nothing (as it lives today) | -.03 | -.01 |
+| the board and what is believed | .07 | .04 |
+| all of the quick memory | **.20** | **.25** |
+| the quick memory and the thought | **.44** | **.43** |
+
+It does not fail to know a place again because it learnt nothing there, but because everything is written in one place.  Being built now: no slots and nobody to tell it where it is ; what the things in view look like becomes the address, and everything lies over one another in one sheet of fixed size.
+
+### Minutes were being relived from an empty memory (a blind reader and life, each by themselves)
+
+What was lived is learnt from by living it over again, starting from an empty memory 256 looks earlier.  With links that have not moved at all, the share of looks where what was done already looks a fifth more or less likely than it was: at home only .01 to .04, with a quarter outside **.26**, in rooms of childhood .42 to .44.  Half of those are then thrown away on one side.  Mended (`kept_engine.py`): the lesson starts from the memory the child had at that look ; then the share is .00 in all (the card's push against torch's own differentiation: 4 in a hundred apart, one missing write at the first look).  The push of the empty beginning against the true one: cosine .48 in one stretch.  (Family: stored state and burn-in, R2D2, Kapturowski and others 2019, from memory.)
+
+### What pushes the brain on a quiet day at home (lead, nothing learnt, 12,288 looks)
+
+Length of the whole push, and of its three parts ; in brackets how much goes the same way minute after minute:
+
+| | whole | surprise of an act | how good life is | **what a touch will feel like** |
+|---|---|---|---|---|
+| home, as it learns now | 1.99 (1.00) | .12 (.02) | .11 (.06) | **1.98 (.99)** |
+| rooms of childhood | 7.74 (4.69) | 3.37 (.67) | 5.75 (4.05) | 5.73 (3.42) |
+
+No act listens to the last one: it is a scaffold from the rearing, a foretelling that helps the net find its words.  At a quiet home it is nearly all there is, and it leans the same way all day.  memory found, by another road, that the call is not lost at the look of the call but in the tens of looks before it, in what the changed links write down.  The two fit.  What came of it is told below.
+
+### Why the call wears off at home, and how it stopped (practice ; read with life's `called2.py`, 64 lives, everybody with the child's own memory in its hand)
+
+Two lines were lost before one half held, so all of it is told.
+
+*c3, the door.*  My guess: she goes out with the thick memory of home, is misled there and learns not to listen.  Line: four copies that go out with an empty memory and find their home's again must *all* come at .59 or more.  They came at .17 .80 .74 .91: **lost**.  Of eight that carried their memory through the door only one kept the call (.39 .32 .23 .42 .17 **.76** .19 .23).  So the door is most of it, not all of it.  Words out there are not to blame: rooms without any sound did the same.
+
+*c4, taking away.*  One day at home, `+news`, nobody calls all day.  How often it goes there when called, from the second call on (birth .86, hungry .94):
+
+| | called | hungry | rests | home | childhood |
+|---|---|---|---|---|---|
+| as before | .91 .75 (last time .59 .79) | .93 .79 | .05 | .81 .79 | -.000 -.004 |
+| without the lesson of feeling | .87 .88 .85 | .92 .94 .88 | **.26 .21 .35** | .61 .61 .55 | -.004 |
+| relived from the memory it had | .80 .81 .78 | .89 .90 .88 | .05 | .81 .80 .81 | -.006 |
+| **both** | **.92 .88 .93** | **.95 .93 .96** | .06 | .77 .77 .76 | **±.001** |
+| both, a quarter of the day outside | .95 .55 .67 | .96 .78 .82 | .05 | .77 .76 .76 | ±.001 |
+
+Line: all six without the lesson at .80 or more (yes) and the two plain ones below them (no: one is .91).  Half a line, then.  My other guess, that the false reliving does it, is dead.  For a child that stays at home the hole is closed by taking two things away, in three copies of three ; with outings it is still open.
+
+*memory had said all of it beforehand.*  It moved the brain by one day's push and let it live the same looks again, before hearing any number: both together lose nothing, the reliving alone no better, outings somewhat.  And it found the place: **only the core's own links.**  In the three copies of c1 that had lost most, everything the day had changed was kept and only `cell.*` was put back to birth: .31 .28 .36 → .73 .74 .74 (birth .74).  None of a dozen other groups does that.  A day in which the core stands still and all the rest learns is running (c5), lines written before.
+
+### Gears without a load (the second of three designers asked to draw the joined child)
+
+With the home child's brain held still and speech's real mouth, cutting mouth, names or ear costs *nothing* in today's home (wholeness .996 to .998).  It has no reason to speak: whatever it wants lies open before it.  In a home where food moves more often and half the time stands under a glass that only somebody who understands its name lifts, whole is .96, mute .61, nobody comes .59, its twin is answered instead .74, deaf .89, touching by lot .50.  A rule of four lines without any mind lives there at .999, so none of this shows a mind ; only the cuts say something.  life built it as a room, ga broke it with other dice and another birth: whole .90 and .85, mute .62 and .62, nobody comes .62 and .61.  **The load is real** (.28 and .23 against .002 in today's home, twenty pairs of twenty).  But three things the design promised are not so: its .96 did not come ; three quarters of the gain comes when *anybody* comes, whatever name was said (.83 .81) ; and where the glass lifts by itself it lives as well or better (.92 .91).  So this home can teach a mouth, and cannot yet tell an own reason from luck.
+
+### Corrections from readers who had not built the thing
+
+- *Four new kinds a day* is wrong.  A copy lives **one** new kind a day (768 visits) ; the three others rose by carry-over.
+- `turn` against plain learning *at equal learning* instead of equal time: -.02 against -.00.  It keeps the old, and it learns more slowly on the way ; after half a day both know the new equally (.088).
+- `grow` was chosen by reasoning, before any number spoke for it.  We had written it as if measured.
+- Links that childhood never pushed get no weight in `turn` and stay shut for ever ; mended for the next version, not in the strict run.
+- The old self beside the board of pairs: we quoted "right" for one and "forced to pick" for the other.  Both forced: .61 .62 .77 .57 .58 against .86 .96 .95 .94 .97 ; both by "right": .47 .56 .77 .39 .56 against .79 .90 .89 .82 .94.
+- Handing yesterday's belief to the morning: a constant does .79 to .95 of it.  Taken out.
+- *It learns ever faster*: not shown.  Parts needed to reach .80 of a turned order, day one 11 7 13 6, day two 8 6 3 and more than 14.
+
+### Speech without a sheet of names (speech, practice, no second name yet)
+
+- It turns its own hearing round: of the sounds it has heard, which one would make *me* go to that thing?  No name sheet, no list, no picked feelings: *when* to call is learnt from its own thought alone (wholeness .98).  In the home with a load, frozen brains of all four births: .96 .95 .94 .94 with the right name .99 to 1.00 ; mute .56 to .61 ; somebody answers a *neighbour* instead .71 to .73.  (A first control, its twin on the same dice, was too kind: .83 to .87.)
+- **It breaks where hearing breaks.**  With one word in ten that means nothing, the home child's right names fall to .34.  Its quick hearing holds three names: right .78 to .97 with three, .32 to .50 with six, **.10 with twelve** (lot .08).  A separate sheet of 81 numbers holds twelve at 1.00.  I had decided "no sheet" on the first numbers and took it back an hour later: the sheet belongs into the ear, where coming when called uses it too, not into the mouth.
+- **Calling and coming when called do fall together.**  Twelve brains after a day of change and their mother, frozen: the two go together with a correlation of .95.  The two that lost the call most (.80 → .28 .36) also call wrongly (.93 → .46 .50) and live worse (.94 → .84).  Two of the lines written before were missed (two of five fell by less than the .25 asked ; the separate sheet fell too in two).
+- After a night and with an emptied memory, hungry and held, its first word is yesterday's new name for what fed it .59 of the time among twelve words (.06 without the night, .82 the same evening).  Three of four lines ; missed: both twins right in half the pairs, it was 7 of 24.
+- An answer five looks late is still not learnt from.
+
+### Withdrawn: "seeing, hearing and reaching are joined" (maker)
+
+With words nobody had cut and the one ear, one of four births stayed under the line of .45 (.49 .50 .47 **.41**).  A perfect ear would give .72, deaf .27.  Later visits are worse than the first (.34 to .37), and not when the memory is emptied at the door (.46 to .48): the same door again.  The largest loss is not the ear: from the very sounds that child heard, averaging them name by name and taking the nearest gives .83 ; the child gets .47.  In its childhood a name always sounded exactly alike, so it never had to learn that many voices are one word.  A younger sibling is being reared in rooms with true voices, beside a twin whose names stay as they were.  With real pictures and real arms: .28, deaf .25.  Not joined yet: it finds only half of the things.
+
+### The first joined copy has lived its four days: five lines of five (memory, practice, one set of dice)
+
+na's board, the day by `turn*5+grow`, ga's night, in one copy ; belly, memory and day never cut ; no old room, no dream.  Six copies with everything, three without the night.  On the third morning something else begins to hurt at home.
+
+| line written before | came out |
+|---|---|
+| childhood within .01 | **+.002 to +.009**, all nine |
+| new kinds as when learnt alone | k .75 → .82 to .86, p .66 → .73 to .76, r .75 → .80, w .63 → .69 to .71 |
+| 2nd night, memory emptied: of its touches at home at most .10 on what hurts, five of six | **.02 .01 .00 .05 .01 .00** |
+| without the night about .33 | .27 .39 .34, all four days |
+| two nights after the change at most .10 again, four of six | **.04 .01 .06 .08 .02 .04** (first day after it .35 to .62) |
+
+Living, learning, keeping the old, a day that stays in the links and a habit that is put right do not get in one another's way in one body.  Beside it: switched off and on again with an empty memory, the ones without a night *lie down* (.97 .98 of the looks) ; with it they get up and know their home (.07 to .13 after the fourth night).  What is not there: three clues together are not learnt, nobody calls in that home, one set of dice, one name.  A run that tries to break it lives now: four births, other dice, other rooms, lines written before (`one4.sh`).

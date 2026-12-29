@@ -25,11 +25,11 @@ def beats(J, OP, p, X, st):      # looks of many dreams, one after another -> co
     M, L, n, _ = X.shape; out = []
     for t in range(L): x = X[:, t]; lg, _, _, st = J.beat(p, x[..., :24].reshape(M, n, 3, 8), x[..., 32], x[..., 33], x[..., 24:32], x[..., 34:51], st, OP); out.append(lg.reshape(M, n, -1))
     return torch.stack(out, 1)
-def night(J, OP, named, th, T, dream, steps=60, rate=3e-4, which=None, walk=None):
+def night(J, OP, named, th, T, dream, steps=60, rate=3e-4, which=None, walk=None, still=None):      # still (copies x links, bool): links that are not to be moved by the night
     w = walk or Walk(T); far = []; keep = None if which is None else which.to(th.device).view(-1, 1); rate = torch.as_tensor(rate, dtype=th.dtype, device=th.device).view(-1, 1) if not torch.is_tensor(rate) else rate.to(th).view(-1, 1)
     for k in range(steps):
         X, want, *on = dream(k); X, want = X.to(th), want.to(th); on = on[0].to(th) if on else torch.ones_like(want[..., 0]); size = on.sum((1, 2)).clamp(min=1)
-        with torch.enable_grad(): leaf = th.detach().clone().requires_grad_(); lg = beats(J, OP, named(leaf), X, J.fresh(X.shape[0], X.shape[2], opts=OP)); miss = (-(want * lg.log_softmax(3)).sum(3) * on).sum((1, 2)) / size; d, = torch.autograd.grad(miss.sum(), leaf)
+        with torch.enable_grad(): leaf = th.detach().clone().requires_grad_(); lg = beats(J, OP, named(leaf), X, J.fresh(X.shape[0], X.shape[2], opts=OP)); miss = (-(want * lg.log_softmax(3)).sum(3) * on).sum((1, 2)) / size; d, = torch.autograd.grad(miss.sum(), leaf); d = d if still is None else d.masked_fill(still, 0.)
         far.append((miss.detach() + ((want * want.clamp(min=1e-9).log()).sum(3) * on).sum((1, 2)) / size).cpu()); w.step(th, d, rate if keep is None else rate * keep)
     return far[0], far[-1]
 def of_the_day(X, chances, n=32, g=None, felt=False, heard=False):
@@ -50,9 +50,9 @@ def hold(J, OP, named, th, T, dream, moments=128, weight=1., which=None, g=None)
         X, _, *on = dream(k); k += 1; X = X.to(th); on = on[0].to(th) if on else torch.ones(X.shape[:3], device=th.device, dtype=th.dtype)
         for i in range(min(X.shape[2], moments - j)):      # one dream at a time: only so is it known how each leans on the links
             with torch.enable_grad(): leaf = th.detach().clone().requires_grad_(); lg = beats(J, OP, named(leaf), X[:, :, i:i + 1], J.fresh(X.shape[0], 1, opts=OP))[:, :, 0].log_softmax(2); a = torch.multinomial(lg.detach().exp().flatten(0, 1).to(g.device if g is not None else th.device), 1, generator=g).to(th.device).view(*lg.shape[:2], 1); d, = torch.autograd.grad((lg.gather(2, a)[..., 0] * on[:, :, i]).sum(), leaf)
-            T.outer(d, T.DL, T.DR); T.nd += 1; j += 1
+            T.take(d); j += 1
     T.evening(torch.ones(T.M, dtype=torch.bool) if which is None else which, weight, rooms=1 / 64)
 @torch.no_grad()
-def own(file, at, copies, damp=.01, dev='cpu'):
+def own(file, at, copies, damp=.01, dev='cpu', free=True):
     import turned; A = torch.load(file, map_location=dev); T = turned.Turned.__new__(turned.Turned); T.M, T.damp, T.long, T.keep, T.rho0, T.top, T.A, T.D, T.nd = copies, damp, .3, .99, .1, 2., None, None, 0; T.at = [(a, b, tuple(z)) for k, a, b, z in at if k in A['U']]; U = [A['U'][k] for k, a, b, z in at if k in A['U']]; big = lambda x: x[None].expand(copies, *x.shape).clone()
-    T.L, T.R = [big(l) for l, r in U], [big(r) for l, r in U]; T.F, T.used = big(A['FT']), big((A['F'] > 0).float()); f = [A['FT'][a:b].reshape(z) for a, b, z in T.at]; T.CL, T.CR = [big(l * x.sum(1) @ l.T) for x, (l, r) in zip(f, U)], [big(r * x.sum(0) @ r.T) for x, (l, r) in zip(f, U)]; T.DL, T.DR = [torch.zeros_like(x) for x in T.CL], [torch.zeros_like(x) for x in T.CR]; T.weigh(); T.m = torch.zeros_like(T.F); T.v, T.tm, T.w = T.m.clone(), T.m.clone(), 0.; return T
+    T.L, T.R = [big(l) for l, r in U], [big(r) for l, r in U]; T.free = free; T.F = big(A['FT']); T.used = torch.ones_like(T.F) if free else big((A['F'] > 0).float()); T.single(T.F.shape[1], dev); f = [A['FT'][a:b].reshape(z) for a, b, z in T.at]; T.CL, T.CR = [big(l * x.sum(1) @ l.T) for x, (l, r) in zip(f, U)], [big(r * x.sum(0) @ r.T) for x, (l, r) in zip(f, U)]; T.DL, T.DR = [torch.zeros_like(x) for x in T.CL], [torch.zeros_like(x) for x in T.CR]; T.weigh(); T.m = torch.zeros_like(T.F); T.v, T.tm, T.w = T.m.clone(), T.m.clone(), 0.; return T

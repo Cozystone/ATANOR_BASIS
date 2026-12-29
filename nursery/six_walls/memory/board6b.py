@@ -1,0 +1,6 @@
+p = 'D:/ATANOR-experiments/world-first/core/next/papers/walls/board.md'; t = open(p, encoding='utf-8', newline='').read(); nl = '\r\n' if '\r\n' in t else '\n'; L = t.split(nl); i = [k for k, x in enumerate(L) if x.startswith('## 6 배우는 법')]; assert len(i) == 1; i = i[0]; assert L[i + 1].startswith('지금 (05:06): **한 아이의 첫 꼴.**') and L[i + 2].startswith('본 것(연습. 이름 둘: 기억·만듦') and L[i + 3].startswith('다음: 하루를 산 뒤에도')
+L[i + 1] = '지금 (05:42): **한 아이의 첫 꼴**(나의 판 + 낮 `turn*5+grow` + 가의 밤, 안 끊기는 짧은 나흘)이 셋째 날을 산다. 이틀 뒤 **적어 둔 앞 절반의 줄을 넘음**(연습): 빈 기억으로 집에서 아픈 것에 손대는 몫 여섯 벌 .02 .01 .00 .05 .01 .00, 밤만 없는 셋 .34 .27 .39. 어릴 적 방 +.002~+.005. 새 종류 둘도 똑같이 배움. 사흘째에 아픈 것이 바뀌었다. 끝은 06:05쯤. 곁에서: "부르면 온다"가 왜 닳는지(이끔·삶과 함께). 부르는 눈길의 연결은 거의 그대로이고, 그 앞 수십 눈길이 쌓이는 꼴이 바뀐 것 같다'
+s = L[i + 2]; a = "**막내의 뇌로 새것 둘을 하루씩, 옛 방도 꿈도 없이**(사본 둘씩): 옛것 **+.004/.000, 지금 방식 −.133/−.174**. 새것 넷 "; assert s.count(a) == 1, s[:900]
+s = s.replace(a, "**막내의 뇌로 새 종류를 하루에 하나씩 이틀, 옛 방도 꿈도 없이**(사본 둘씩. 산 것은 둘, 나머지 둘은 덤으로 오른 것): 옛것 **+.004/.000, 지금 방식 −.133/−.174**(같은 시간일 때. 같은 만큼 배운 때로 견주면 −.02 대 .00: 읽는 이). 새것 넷 "); L[i + 2] = s
+L[i + 3] = L[i + 3].replace('다음: ', '다음: 어린 시절이 안 민 연결도 처음부터 배우게 고침(05:40, 읽는 이의 말. strict는 그대로) · ')
+u = open(p, encoding='utf-8', newline='').read(); assert u == t, 'somebody wrote meanwhile'; open(p, 'w', encoding='utf-8', newline='').write(nl.join(L)); print('ok')

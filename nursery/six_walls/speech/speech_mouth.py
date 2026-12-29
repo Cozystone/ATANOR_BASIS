@@ -8,12 +8,15 @@
     m.links(p)           after her links have changed (a night, a learning step)
     m.sleep() / m.wake(saved)      44 KB, never more; the make of the mouth and its dice go along, and another make's state is refused
   what is HANDED to her: felt says what is in her hand, but her own act is 'kept still' (the fourth of the second four).
-Whose is what   WHAT she calls: hers, the thing her own hand wants most.   ITS NAME: what she heard with her own touches, kept on a sheet WE hung beside her brain, by the law of her own two gates (it does not fade by the clock).   WHEN: six numbers that change as she lives, by nothing but the change of her own belly less .02 a word; what they weigh (always 1, belly, nothing in hand, how loud the name, called lately, touched lately) was chosen by us.   THE VOICE: written by us."""
+Whose is what   WHAT she calls: hers, the thing her own hand wants most.   ITS NAME: what she heard with her own touches, kept on a sheet WE hung beside her brain, by the law of her own two gates (it does not fade by the clock), each hearing a fifth, so that names add up and talk that belongs to nothing cancels out.   WHEN: six numbers that change as she lives, by nothing but the change of her own belly less .02 a word; what they weigh (always 1, belly, nothing in hand, how loud the name, called lately, touched lately) was chosen by us.   THE VOICE: written by us."""
 import os, importlib.util as U, numpy as np, torch; from torch.nn import functional as F
 HERE = os.path.dirname(os.path.abspath(__file__)); EAR = os.environ.get('SPEECH_EAR', 'WORK/nursery/body/ear.py')
 def _by_path(name, f): q = U.spec_from_file_location(name, f); m = U.module_from_spec(q); q.loader.exec_module(m); return m
-Ear, V6 = _by_path('speech_ear', EAR), _by_path('speech_voice6', os.path.join(HERE, 'voice6.py')); MIX8 = torch.tensor(Ear.MIX[:, :8], dtype=torch.float32); KIND = 'speech_mouth: voice6, look x look with the cell of rest, 8 + 128 numbers, 1'; GROWN = '-1.9 -1.6 1.4 .4 -.9 -.7'
+Ear, V6 = _by_path('speech_ear', EAR), _by_path('speech_voice6', os.path.join(HERE, 'voice6.py')); MIX8 = torch.tensor(Ear.MIX[:, :8], dtype=torch.float32); KIND = 'speech_mouth: voice6, look x look with the cell of rest, 8 + 128 numbers, written softly (a fifth), 2'; GROWN = '-1.9 -1.6 1.4 .4 -.9 -.7'
 _u = np.load(os.path.join(HERE, 'speech_usual.npz')) if os.path.exists(os.path.join(HERE, 'speech_usual.npz')) else None      # the usual colour and size of a word in the voice she grew up with (made by make_usual)
+SOFT = .2      # 12-30 05:45: each hearing moves the sheet a fifth of what her gate says.  With voice6's whole step the name was nearly the LAST sound heard at a touch: where one other look in three has a word that belongs to nothing, only .78 of the names were right and she was understood .52 of her calls; with a fifth .97 and .95 (life_np.py).  One hearing is still enough to say it, since the voice takes only its direction
+class Voice(V6.Voice):
+    def lay(s, h, W, b, felt, snd, on): g = torch.einsum('nqh,nh->nq', W.expand(s.n, -1, -1), h) + b; u = s.cells(felt[:, :8]); keep = (g[:, 1] + V6.PACE[1]).sigmoid(); firm = SOFT * 2 * (g[:, 0] + V6.PACE[0]).sigmoid() * (snd.abs().sum(1) > 0) * (felt[:, :8].abs().sum(1) > 0); S = s.S * keep[:, None, None] + ((snd - (s.S @ u[..., None])[..., 0]) * firm[:, None])[..., None] * u[:, None]; s.S = torch.where(on[:, None, None], S, s.S)
 class Throat:      # an ear turned round: a buzz at a child's pitch and some breath, shaped second by second by the 16 bands.  No recording is played
     def __init__(s, usual, size, pitch=200., frames=45, seed=0): s.usual, s.size, s.pitch, s.frames, s.rng = usual, size, pitch, frames, np.random.default_rng(seed)
     def sing(s, y):      # y: 8 parts x 16 bands, length one
@@ -27,14 +30,14 @@ def make_usual(files):      # once: python -c "...; Sp.make_usual(sorted(glob.gl
     np.savez(os.path.join(HERE, 'speech_usual.npz'), size=np.mean([r[0] for r in R]), usual=np.mean([r[1] for r in R], 0))
 class Mouth:
     def __init__(s, p, seed=0, rate=.05, six=None):
-        assert _u is not None, 'speech_usual.npz is missing (make_usual)'; s.links(p); s.v = V6.Voice(1, 1, 'cpu', rate); s.L = torch.zeros(1, 128, 81); s.g = torch.Generator().manual_seed(seed); s.th = Throat(_u['usual'], float(_u['size']), seed=seed); s.last, s.own = None, None
+        assert _u is not None, 'speech_usual.npz is missing (make_usual)'; s.links(p); s.v = Voice(1, 1, 'cpu', rate); s.L = torch.zeros(1, 128, 81); s.g = torch.Generator().manual_seed(seed); s.th = Throat(_u['usual'], float(_u['size']), seed=seed); s.last, s.own = None, None
         if six is not None: s.v.th[0] = torch.tensor([float(x) for x in six.split()])
     def links(s, p): s.W, s.b = (p[k][:1, :2].detach().float().cpu() for k in ('gate.weight', 'gate.bias'))
     @torch.no_grad()
     def look(s, core, wish, look, felt, belly, heard, full, gain, own=False, hush=False):      # own: what sounds is her own voice coming back   hush: she may not speak now
         t = lambda x, *k: torch.as_tensor(x.detach().cpu() if torch.is_tensor(x) else np.asarray(x), dtype=torch.float32).reshape(1, *k); h, lg, look, felt, snd, full = t(core, 176), t(wish, 4), t(look, 3, 8), t(felt, 17), t(heard, 8), t(full, 128); snd = snd * (not own); told = bool(snd.abs().sum() > 0); s.last = s.own = None
         if told and not bool(full.abs().sum() > 0): raise ValueError('speech_mouth: a word was heard (8 numbers) but its 128 numbers are noughts.  Hand over ear.shape() of the same recording')
-        g = torch.einsum('nqh,nh->nq', s.W, h) + s.b; u = s.v.cells(felt[:, :8]); firm = 2 * (g[:, 0] + V6.PACE[0]).sigmoid() * float(told) * (felt[:, :8].abs().sum(1) > 0); s.L = s.L * (g[:, 1] + V6.PACE[1]).sigmoid()[:, None, None] + ((full - (s.L @ u[..., None])[..., 0]) * firm[:, None])[..., None] * u[:, None]
+        g = torch.einsum('nqh,nh->nq', s.W, h) + s.b; u = s.v.cells(felt[:, :8]); firm = SOFT * 2 * (g[:, 0] + V6.PACE[0]).sigmoid() * float(told) * (felt[:, :8].abs().sum(1) > 0); s.L = s.L * (g[:, 1] + V6.PACE[1]).sigmoid()[:, None, None] + ((full - (s.L @ u[..., None])[..., 0]) * firm[:, None])[..., None] * u[:, None]
         v, _ = s.v.look(h, s.W, s.b, lg, look, felt, snd, torch.tensor([float(belly)]), torch.tensor([float(gain)]), s.g, mute=torch.tensor([bool(hush)]))
         if not bool(v[0, 0]): return None
         s.last = int(lg[0, :3].argmax()); m = (s.L[0] @ s.v.cells(look[0, s.last])).numpy().astype(float); z = np.linalg.norm(m)

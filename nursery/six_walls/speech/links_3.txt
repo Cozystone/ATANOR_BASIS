@@ -1,0 +1,8 @@
+the child of the home with her memory and the links d8.pt#3 | 24 lives a way, 1800 looks in 6 parts, dice 6, when from five, trace 0.9 x 0.8 | 57 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+mirror                 | 0.79 0.82 0.86 0.88 0.91 0.89 | 0.10 0.14 0.15 0.15 0.14 0.18 | 0.73 0.60 | 0.32 | 0.61 | 0.52 | 1.00
+mirror other           | 0.70 0.70 0.72 0.73 0.73 0.72 | 0.09 0.09 0.07 0.06 0.05 0.04 | 0.70 0.67 | 0.48 | 0.39 | 0.46 | 1.00
+mirror mute            | 0.60 0.61 0.60 0.59 0.61 0.58 | 0.00 0.00 0.00 0.00 0.00 0.00 |   -    -  |   -  | 0.22 |   -  | 0.00
+sheet                  | 0.72 0.79 0.83 0.87 0.92 0.92 | 0.11 0.12 0.12 0.13 0.11 0.13 | 0.71 0.85 | 0.54 | 0.65 | 0.51 | 1.00
+sheet other            | 0.69 0.68 0.70 0.71 0.70 0.72 | 0.09 0.08 0.06 0.05 0.05 0.05 | 0.76 0.90 | 0.57 | 0.40 | 0.42 | 1.00
+the numbers of when {'mirror': [-0.56, -1.45, 1.05, -0.27, 0.28], 'mirror other': [-3.14, -0.21, -0.05, 0.18, -0.08], 'mirror mute': [-2.2, 0.0, 0.0, 0.0, 0.0], 'sheet': [-0.66, -1.47, 0.67, -0.51, 0.39], 'sheet other': [-3.28, -0.1, 0.13, 0.26, -0.05]}

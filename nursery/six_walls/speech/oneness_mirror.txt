@@ -1,0 +1,20 @@
+  600   14s | in arms and hungry heard 0.15 yoked 0.10 | all of arms heard 0.111 yoked 0.067 | full 0.10, in reach 0.08, pairs 53 of 60 | a call names the food 0.82, what her hand wants 0.88
+        sheet 0.86 (0.97 0.80 0.82) | mirror 0.76 (0.83 0.70 0.75) | comes 0.64 (0.76 0.61 0.56) | sounds she knows 3.0
+ 1200   27s | in arms and hungry heard 0.27 yoked 0.09 | all of arms heard 0.139 yoked 0.037 | full 0.10, in reach 0.06, pairs 57 of 60 | a call names the food 0.83, what her hand wants 0.88
+        sheet 0.96 (0.97 0.97 0.95) | mirror 0.80 (0.90 0.77 0.73) | comes 0.66 (0.85 0.63 0.51) | sounds she knows 3.0
+ 1800   39s | in arms and hungry heard 0.36 yoked 0.10 | all of arms heard 0.158 yoked 0.029 | full 0.10, in reach 0.05, pairs 58 of 60 | a call names the food 0.83, what her hand wants 0.90
+        sheet 0.99 (1.00 1.00 0.98) | mirror 0.84 (0.93 0.78 0.82) | comes 0.68 (0.85 0.61 0.57) | sounds she knows 3.0
+ 2400   52s | in arms and hungry heard 0.44 yoked 0.09 | all of arms heard 0.179 yoked 0.025 | full 0.10, in reach 0.05, pairs 59 of 60 | a call names the food 0.81, what her hand wants 0.88
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.82 (0.90 0.78 0.78) | comes 0.68 (0.87 0.66 0.51) | sounds she knows 3.0
+ 3000   64s | in arms and hungry heard 0.48 yoked 0.09 | all of arms heard 0.186 yoked 0.020 | full 0.11, in reach 0.05, pairs 59 of 60 | a call names the food 0.82, what her hand wants 0.89
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.87 (0.92 0.88 0.82) | comes 0.66 (0.85 0.65 0.49) | sounds she knows 3.0
+ 3600   76s | in arms and hungry heard 0.52 yoked 0.09 | all of arms heard 0.193 yoked 0.016 | full 0.11, in reach 0.05, pairs 60 of 60 | a call names the food 0.79, what her hand wants 0.87
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.79 (0.88 0.77 0.72) | comes 0.61 (0.80 0.60 0.43) | sounds she knows 3.0
+the numbers of when {'heard': [-1.63, -1.2, 1.2, -0.49, -0.63], 'yoked': [-3.26, -0.91, -0.24, 0.51, 0.16]}
+
+mirror her memory times 1.0 | says its name 0.40 | goes to the called one, of her leaning to the three 0.67 (lot .33), comes at all 0.62 | names she can say: goes there 0.87, names she cannot say: 0.53 | together (r) 0.48
+mirror her memory times 0.7 | says its name 0.50 | goes to the called one, of her leaning to the three 0.72 (lot .33), comes at all 0.61 | names she can say: goes there 0.85, names she cannot say: 0.59 | together (r) 0.41
+mirror her memory times 0.5 | says its name 0.58 | goes to the called one, of her leaning to the three 0.72 (lot .33), comes at all 0.44 | names she can say: goes there 0.84, names she cannot say: 0.56 | together (r) 0.48
+mirror her memory times 0.3 | says its name 0.51 | goes to the called one, of her leaning to the three 0.55 (lot .33), comes at all 0.05 | names she can say: goes there 0.63, names she cannot say: 0.47 | together (r) 0.34
+mirror her memory times 0.1 | says its name 0.23 | goes to the called one, of her leaning to the three 0.42 (lot .33), comes at all 0.02 | names she can say: goes there 0.65, names she cannot say: 0.36 | together (r) 0.55
+mirror her memory times 0.0 | says its name 0.00 | goes to the called one, of her leaning to the three 0.52 (lot .33), comes at all 0.04 | names she can say: goes there nan, names she cannot say: 0.52 | together (r) nan

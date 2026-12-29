@@ -1,0 +1,55 @@
+room: waiting, place 1 of 1 (99 of 118 GB committed, card 0.0 GB)
+room: in (90 of 116 GB committed, card 0.0 GB, need 3.5/0)
+while living the twelve, called back at most 0.004
+place 0 called back [0.96, 0.96, 0.96, 0.96, 0.96, 0.96] like what was held 1.0
+place 5 called back [0.89, 0.95, 0.93, 0.87, 0.95, 0.85] like what was held 0.999
+place 11 called back [0.72, 0.89, 0.87, 0.93, 0.94, 0.95] like what was held 0.997
+never seen: called back [0.0, 0.0, 0.0, 0.05, 0.0, 0.0] known [0.02, 0.07, 0.09, 0.47, 0.08, 0.13]
+06:02:44 START lives 8 orders 2 sheet 99431 kinds R9A8P2 12 days of 128 keeps [3.0] patches ['L', 'P', 'LL', 'LP', 'LA', 'LS', 'PA', 'PS', 'LE', 'PE'] food on cpu
+one table 2043663 numbers a child, for ever
+    06:02:51 look 100 of 1824
+    06:03:48 look 768 of 1824
+-   | back, looks 1-8: 0.322 (older half 0.319) never seen 0.350 | LEAD -0.029 older half -0.031 (line .15) || had to take one: back 0.446 never 0.462 lead -0.016 | looks 9-16 back 0.418 never 0.423 | end of a day 0.662 | first 24 looks of a day 0.416
+       R back 0.277 | never 0.281 | end of its days 0.856 | by look, had to take one 0.16 0.09 0.19 0.12 0.12 0.28 0.22 0.22 never 0.12 0.19 0.25 0.12 0.19 0.38 0.25 0.31
+       9 back 0.359 | never 0.453 | end of its days 0.635 | by look, had to take one 0.44 0.44 0.44 0.66 0.75 0.75 0.72 0.75 never 0.44 0.50 0.81 0.81 1.00 0.88 0.75 0.69
+       A back 0.352 | never 0.336 | end of its days 0.745 | by look, had to take one 0.31 0.34 0.44 0.53 0.44 0.41 0.50 0.47 never 0.31 0.31 0.25 0.69 0.38 0.38 0.50 0.62
+       8 back 0.328 | never 0.352 | end of its days 0.590 | by look, had to take one 0.47 0.66 0.44 0.69 0.69 0.81 0.81 0.81 never 0.50 0.44 0.69 0.62 0.50 0.62 0.75 0.62
+       P back 0.320 | never 0.398 | end of its days 0.705 | by look, had to take one 0.31 0.41 0.59 0.69 0.28 0.34 0.50 0.50 never 0.19 0.19 0.38 0.62 0.38 0.50 0.75 0.81
+       2 back 0.293 | never 0.281 | end of its days 0.441 | by look, had to take one 0.41 0.31 0.41 0.16 0.38 0.31 0.25 0.41 never 0.31 0.25 0.38 0.19 0.31 0.19 0.50 0.38
+told:M | back, looks 1-8: 0.493 (older half 0.503) never seen 0.326 | LEAD 0.168 older half 0.177 (line .15) || had to take one: back 0.622 never 0.454 lead 0.167 | looks 9-16 back 0.527 never 0.495 | end of a day 0.655 | first 24 looks of a day 0.386
+       R back 0.445 | never 0.203 | end of its days 0.847 | by look, had to take one 0.28 0.25 0.38 0.31 0.25 0.28 0.28 0.25 never 0.19 0.00 0.06 0.06 0.12 0.19 0.19 0.19
+       9 back 0.434 | never 0.359 | end of its days 0.625 | by look, had to take one 0.62 0.69 0.66 0.56 0.69 0.66 0.69 0.69 never 0.38 0.44 0.75 0.81 0.75 0.75 0.75 0.75
+       A back 0.738 | never 0.430 | end of its days 0.740 | by look, had to take one 0.88 0.78 0.91 0.78 0.84 0.84 0.94 0.88 never 0.25 0.25 0.38 0.56 0.56 0.69 0.69 0.62
+       8 back 0.383 | never 0.219 | end of its days 0.566 | by look, had to take one 0.56 0.62 0.50 0.53 0.69 0.66 0.62 0.72 never 0.31 0.25 0.38 0.50 0.50 0.56 0.69 0.75
+       P back 0.547 | never 0.516 | end of its days 0.716 | by look, had to take one 0.62 0.62 0.84 0.94 0.84 0.78 0.88 0.88 never 0.44 0.81 0.75 0.81 0.50 0.50 0.62 0.75
+       2 back 0.414 | never 0.227 | end of its days 0.436 | by look, had to take one 0.47 0.59 0.53 0.66 0.56 0.44 0.38 0.53 never 0.12 0.31 0.31 0.25 0.50 0.25 0.25 0.31
+sc:M | back, looks 1-8: 0.432 (older half 0.461) never seen 0.401 | LEAD 0.031 older half 0.060 (line .15) || had to take one: back 0.585 never 0.504 lead 0.081 | looks 9-16 back 0.504 never 0.493 | end of a day 0.659 | first 24 looks of a day 0.413
+       R back 0.434 | never 0.453 | end of its days 0.847 | by look, had to take one 0.28 0.22 0.31 0.25 0.22 0.38 0.34 0.28 never 0.12 0.19 0.31 0.31 0.31 0.56 0.50 0.62
+       9 back 0.398 | never 0.430 | end of its days 0.624 | by look, had to take one 0.59 0.69 0.66 0.72 0.72 0.78 0.81 0.91 never 0.38 0.56 0.69 0.75 0.88 0.88 0.81 0.75
+       A back 0.656 | never 0.391 | end of its days 0.734 | by look, had to take one 0.78 0.81 0.72 0.75 0.78 0.72 0.88 0.84 never 0.31 0.50 0.44 0.38 0.50 0.69 0.56 0.50
+       8 back 0.410 | never 0.445 | end of its days 0.604 | by look, had to take one 0.47 0.56 0.62 0.69 0.75 0.75 0.81 0.72 never 0.25 0.31 0.31 0.69 0.69 0.75 0.88 0.81
+       P back 0.336 | never 0.438 | end of its days 0.697 | by look, had to take one 0.44 0.47 0.66 0.72 0.34 0.41 0.59 0.78 never 0.19 0.50 0.69 0.75 0.31 0.62 0.69 0.75
+       2 back 0.355 | never 0.250 | end of its days 0.447 | by look, had to take one 0.41 0.66 0.38 0.41 0.59 0.50 0.47 0.44 never 0.38 0.38 0.38 0.19 0.19 0.25 0.50 0.25
+told:MH | back, looks 1-8: 0.665 (older half 0.674) never seen 0.339 | LEAD 0.326 older half 0.336 (line .15) || had to take one: back 0.712 never 0.464 lead 0.248 | looks 9-16 back 0.701 never 0.496 | end of a day 0.683 | first 24 looks of a day 0.380
+       R back 0.969 | never 0.438 | end of its days 0.990 | by look, had to take one 0.50 0.50 0.56 0.47 0.50 0.62 0.50 0.56 never 0.12 0.06 0.25 0.25 0.38 0.31 0.31 0.50
+       9 back 0.648 | never 0.320 | end of its days 0.654 | by look, had to take one 0.84 0.78 0.78 0.84 0.81 0.88 0.91 0.88 never 0.25 0.38 0.38 0.44 0.56 0.56 0.62 0.44
+       A back 0.910 | never 0.430 | end of its days 0.933 | by look, had to take one 0.91 0.97 0.97 0.94 0.97 0.84 0.91 0.91 never 0.62 0.62 0.62 0.62 0.69 0.50 0.75 0.56
+       8 back 0.277 | never 0.148 | end of its days 0.261 | by look, had to take one 0.41 0.56 0.72 0.62 0.62 0.69 0.62 0.75 never 0.06 0.44 0.50 0.56 0.62 0.50 0.38 0.50
+       P back 0.855 | never 0.352 | end of its days 0.847 | by look, had to take one 0.66 0.78 0.97 0.97 0.75 0.94 1.00 1.00 never 0.44 0.50 0.69 0.81 0.31 0.44 0.69 0.75
+       2 back 0.328 | never 0.344 | end of its days 0.414 | by look, had to take one 0.59 0.41 0.41 0.31 0.53 0.53 0.47 0.50 never 0.25 0.44 0.50 0.44 0.44 0.31 0.38 0.50
+sc:MH | back, looks 1-8: 0.513 (older half 0.589) never seen 0.393 | LEAD 0.120 older half 0.195 (line .15) || had to take one: back 0.601 never 0.480 lead 0.120 | looks 9-16 back 0.603 never 0.531 | end of a day 0.656 | first 24 looks of a day 0.415
+       R back 0.766 | never 0.422 | end of its days 0.821 | by look, had to take one 0.41 0.38 0.47 0.44 0.44 0.56 0.44 0.50 never 0.12 0.12 0.19 0.31 0.38 0.44 0.50 0.56
+       9 back 0.410 | never 0.523 | end of its days 0.625 | by look, had to take one 0.62 0.62 0.69 0.66 0.62 0.66 0.81 0.72 never 0.38 0.50 0.75 0.94 0.88 0.75 0.81 0.75
+       A back 0.672 | never 0.391 | end of its days 0.752 | by look, had to take one 0.66 0.69 0.78 0.84 0.78 0.84 0.84 0.81 never 0.19 0.31 0.50 0.50 0.56 0.56 0.56 0.44
+       8 back 0.477 | never 0.461 | end of its days 0.578 | by look, had to take one 0.62 0.59 0.59 0.59 0.66 0.78 0.88 0.75 never 0.25 0.38 0.38 0.62 0.81 0.75 0.94 0.81
+       P back 0.414 | never 0.359 | end of its days 0.711 | by look, had to take one 0.50 0.56 0.69 0.66 0.25 0.44 0.69 0.75 never 0.38 0.38 0.69 0.62 0.31 0.44 0.56 0.69
+       2 back 0.340 | never 0.203 | end of its days 0.447 | by look, had to take one 0.47 0.41 0.44 0.53 0.50 0.56 0.31 0.34 never 0.50 0.25 0.25 0.19 0.19 0.19 0.12 0.38
+mix:MH | back, looks 1-8: 0.489 (older half 0.482) never seen 0.530 | LEAD -0.041 older half -0.048 (line .15) || had to take one: back 0.540 never 0.560 lead -0.020 | looks 9-16 back 0.571 never 0.577 | end of a day 0.625 | first 24 looks of a day 0.508
+       R back 0.355 | never 0.508 | end of its days 0.745 | by look, had to take one 0.12 0.25 0.31 0.25 0.31 0.38 0.31 0.34 never 0.19 0.19 0.38 0.38 0.38 0.44 0.50 0.56
+       9 back 0.543 | never 0.633 | end of its days 0.640 | by look, had to take one 0.28 0.53 0.69 0.72 0.78 0.84 0.78 0.72 never 0.31 0.50 0.88 0.88 0.88 0.81 0.88 0.81
+       A back 0.617 | never 0.594 | end of its days 0.819 | by look, had to take one 0.56 0.53 0.66 0.69 0.66 0.69 0.72 0.72 never 0.38 0.50 0.62 0.50 0.44 0.88 0.81 0.75
+       8 back 0.543 | never 0.477 | end of its days 0.657 | by look, had to take one 0.44 0.47 0.53 0.59 0.69 0.75 0.81 0.75 never 0.44 0.50 0.56 0.62 0.75 0.69 0.69 0.62
+       P back 0.613 | never 0.719 | end of its days 0.553 | by look, had to take one 0.28 0.53 0.81 0.91 0.53 0.66 0.81 0.94 never 0.44 0.69 0.81 1.00 0.62 0.62 0.88 0.94
+       2 back 0.262 | never 0.250 | end of its days 0.339 | by look, had to take one 0.31 0.34 0.41 0.25 0.28 0.34 0.31 0.34 never 0.44 0.19 0.44 0.06 0.38 0.19 0.25 0.25
+called back, by look of a return: - known 0.50 0.00 0.00 0.00 0.01 0.00 never seen 0.04 0.00 0.00 0.00 | within a day (looks 20-100) R 0.00 9 0.00 A 0.00 8 0.00 P 0.00 2 0.00 | told:M known 0.50 0.00 0.00 0.00 0.01 0.00 never seen 0.04 0.00 0.00 0.00 | within a day (looks 20-100) R 0.00 9 0.00 A 0.00 8 0.00 P 0.00 2 0.00 | sc:M known 0.50 0.00 0.00 0.00 0.01 0.00 never seen 0.04 0.00 0.00 0.00 | within a day (looks 20-100) R 0.00 9 0.00 A 0.00 8 0.00 P 0.00 2 0.00 | told:MH known 0.50 0.00 0.00 0.00 0.01 0.00 never seen 0.04 0.00 0.00 0.00 | within a day (looks 20-100) R 0.00 9 0.00 A 0.00 8 0.00 P 0.00 2 0.00 | sc:MH known 0.50 0.00 0.00 0.00 0.01 0.00 never seen 0.04 0.00 0.00 0.00 | within a day (looks 20-100) R 0.00 9 0.00 A 0.00 8 0.00 P 0.00 2 0.00 | mix:MH known 0.35 0.35 0.36 0.35 0.36 0.36 never seen 0.38 0.37 0.36 0.36 | within a day (looks 20-100) R 0.13 9 0.15 A 0.19 8 0.23 P 0.27 2 0.29
+06:05:40 END 175 s

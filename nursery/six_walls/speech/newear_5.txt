@@ -1,0 +1,23 @@
+  100    2s | in arms and hungry heard 0.07 | all of arms heard 0.108 | full 0.11, in reach 0.10, pairs None of 64 | a call names the food 0.87, what her hand wants 0.87
+        sheet 0.59 (0.81 0.55 0.41) | mirror 0.58 (0.81 0.50 0.42) | comes 0.60 (0.87 0.51 0.42) | sounds she knows 2.3
+  200    2s | in arms and hungry heard 0.10 | all of arms heard 0.115 | full 0.12, in reach 0.09, pairs None of 64 | a call names the food 0.89, what her hand wants 0.93
+        sheet 0.66 (0.94 0.56 0.48) | mirror 0.70 (0.89 0.64 0.58) | comes 0.65 (0.86 0.58 0.51) | sounds she knows 2.8
+  300    3s | in arms and hungry heard 0.15 | all of arms heard 0.130 | full 0.12, in reach 0.08, pairs None of 64 | a call names the food 0.88, what her hand wants 0.90
+        sheet 0.69 (0.88 0.66 0.53) | mirror 0.69 (0.78 0.58 0.70) | comes 0.60 (0.78 0.56 0.46) | sounds she knows 2.8
+  400    4s | in arms and hungry heard 0.15 | all of arms heard 0.132 | full 0.12, in reach 0.08, pairs None of 64 | a call names the food 0.90, what her hand wants 0.93
+        sheet 0.76 (0.97 0.64 0.67) | mirror 0.77 (0.92 0.73 0.66) | comes 0.64 (0.84 0.60 0.49) | sounds she knows 3.0
+  500    5s | in arms and hungry heard 0.25 | all of arms heard 0.142 | full 0.12, in reach 0.07, pairs None of 64 | a call names the food 0.88, what her hand wants 0.94
+        sheet 0.80 (0.94 0.78 0.69) | mirror 0.77 (0.91 0.73 0.67) | comes 0.65 (0.88 0.51 0.54) | sounds she knows 3.0
+  600    6s | in arms and hungry heard 0.20 | all of arms heard 0.137 | full 0.11, in reach 0.06, pairs None of 64 | a call names the food 0.87, what her hand wants 0.92
+        sheet 0.82 (0.92 0.83 0.70) | mirror 0.85 (0.92 0.78 0.84) | comes 0.67 (0.82 0.66 0.52) | sounds she knows 3.0
+the numbers of when {'heard': [-2.22, -0.32, 0.41, 0.07, -0.09, -0.13]}
+
+old       likeness of two recordings of a word 0.97, of her three names to each other -0.41, of two words at most 0.80 | the same three words, old ear and this one 1.00
+new       likeness of two recordings of a word 0.99, of her three names to each other 0.04, of two words at most 0.72 | the same three words, old ear and this one -0.18
+new home  likeness of two recordings of a word 0.99, of her three names to each other -0.43, of two words at most 0.83 | the same three words, old ear and this one -0.32
+strange   likeness of two recordings of a word 0.97, of her three names to each other 0.36, of two words at most 0.80 | the same three words, old ear and this one -0.12
+64 copies after 600 looks with the old ear, called by recordings 6..8
+old       at once: goes to it 0.71, comes 0.91, says 0.49 | 1x: goes to it 0.71, comes 0.94, says 0.49 | 3x: goes to it 0.67, comes 0.97, says 0.43 | 10x: goes to it 0.60, comes 0.98, says 0.28 | 30x: goes to it 0.57, comes 0.98, says 0.20
+new       at once: goes to it 0.21, comes 0.85, says 0.02 | 1x: goes to it 0.26, comes 0.84, says 0.02 | 3x: goes to it 0.34, comes 0.90, says 0.10 | 10x: goes to it 0.49, comes 0.95, says 0.12 | 30x: goes to it 0.49, comes 0.97, says 0.15
+new home  at once: goes to it 0.36, comes 0.88, says 0.09 | 1x: goes to it 0.43, comes 0.89, says 0.16 | 3x: goes to it 0.50, comes 0.95, says 0.17 | 10x: goes to it 0.59, comes 0.96, says 0.28 | 30x: goes to it 0.57, comes 0.97, says 0.20
+strange   at once: goes to it 0.26, comes 0.90, says 0.02 | 1x: goes to it 0.30, comes 0.95, says 0.01 | 3x: goes to it 0.35, comes 0.97, says 0.03 | 10x: goes to it 0.32, comes 0.97, says 0.02 | 30x: goes to it 0.27, comes 0.97, says 0.02

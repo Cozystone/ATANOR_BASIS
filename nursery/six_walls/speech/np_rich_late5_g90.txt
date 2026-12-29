@@ -1,0 +1,13 @@
+ 3600   48s | in arms and hungry heard 0.13 yoked 0.12 nobody 0.09 | all of arms heard 0.070 yoked 0.050 nobody 0.049 | full 0.05, in reach 0.06, pairs 24 of 30 | a call names the food 0.89, what her hand wants 0.97
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.88 (0.97 0.87 0.80) | comes 0.63 (0.88 0.56 0.45) | sounds she knows 3.0
+ 7200   83s | in arms and hungry heard 0.10 yoked 0.10 nobody 0.06 | all of arms heard 0.054 yoked 0.028 nobody 0.022 | full 0.04, in reach 0.04, pairs 23 of 30 | a call names the food 0.91, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.72 (0.70 0.80 0.67) | comes 0.57 (0.69 0.53 0.49) | sounds she knows 3.0
+10800  119s | in arms and hungry heard 0.06 yoked 0.07 nobody 0.04 | all of arms heard 0.040 yoked 0.019 nobody 0.014 | full 0.03, in reach 0.03, pairs 24 of 30 | a call names the food 0.90, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.82 (0.87 0.83 0.77) | comes 0.64 (0.80 0.63 0.50) | sounds she knows 3.0
+14400  149s | in arms and hungry heard 0.05 yoked 0.03 nobody 0.03 | all of arms heard 0.030 yoked 0.010 nobody 0.010 | full 0.03, in reach 0.03, pairs 25 of 30 | a call names the food 0.91, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.79 (0.93 0.73 0.70) | comes 0.65 (0.87 0.51 0.56) | sounds she knows 3.0
+18000  223s | in arms and hungry heard 0.04 yoked 0.02 nobody 0.03 | all of arms heard 0.025 yoked 0.007 nobody 0.009 | full 0.02, in reach 0.02, pairs 29 of 30 | a call names the food 0.91, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.82 (0.90 0.80 0.77) | comes 0.63 (0.87 0.57 0.45) | sounds she knows 3.0
+21600  296s | in arms and hungry heard 0.04 yoked 0.02 nobody 0.02 | all of arms heard 0.023 yoked 0.007 nobody 0.007 | full 0.02, in reach 0.02, pairs 26 of 30 | a call names the food 0.90, what her hand wants 1.00
+        sheet 1.00 (1.00 1.00 1.00) | mirror 0.72 (0.87 0.73 0.57) | comes 0.59 (0.74 0.60 0.43) | sounds she knows 3.0
+the numbers of when {'heard': [-4.08, -0.11], 'yoked': [-5.18, -0.67], 'nobody': [-5.19, -0.6]}

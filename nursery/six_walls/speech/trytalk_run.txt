@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "WORK\mouth\trytalk.py", line 11, in <module>
+    C = dict(arms=0, said=0, reach=0, saidreach=0, low=0, saidlow=0, full=0, saidfull=0, food=0, other=0, unknown=0, given=0, fed=0, first=0, firstfood=0); s = state(); print('looks', s['looks'], 'belly', s['belly'], 'six', s.get('six')); COL = ['red', 'blue', 'yellow']; done = -1
+                                                                                                                                                                                        ~^^^^^^^^^
+KeyError: 'looks'
