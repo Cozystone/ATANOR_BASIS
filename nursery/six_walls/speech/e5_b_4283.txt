@@ -1,0 +1,7 @@
+birth 4283, memory empty | 24 lives a way, 2400 looks in 6 parts, dice 12, when from five, trace 0.9 x 0.8 | 21 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+recall ear             | 0.76 0.88 0.91 0.92 0.93 0.92 | 0.10 0.11 0.12 0.13 0.14 0.15 | 0.84 0.98 | 0.41 | 0.73 | 0.95 | 1.00
+recall ear other       | 0.68 0.71 0.71 0.72 0.72 0.73 | 0.09 0.06 0.04 0.04 0.04 0.03 | 0.86 0.99 | 0.52 | 0.48 | 0.94 | 1.00
+recall ear void        | 0.79 0.89 0.92 0.63 0.60 0.60 | 0.10 0.12 0.12 0.35 0.26 0.19 | 0.85 0.01 | 0.01 | 0.29 | 0.61 | 0.39
+how much she heeds what a sound means, one number {'recall ear': [1.98, 'lowest tenth', -0.7, 'highest', 8.1], 'recall ear other': [4.01, 'lowest tenth', -0.9, 'highest', 11.5], 'recall ear void': [1.92, 'lowest tenth', -2.8, 'highest', 7.2]}
+the numbers of when {'recall ear': [-0.15, -1.97, 0.5, -0.29, 0.77], 'recall ear other': [-3.32, 0.03, 0.14, 0.34, -0.33], 'recall ear void': [-2.11, -0.77, 0.55, -0.86, 0.13]}

@@ -1,0 +1,7 @@
+the child of the home with her memory and the links d32.pt#8 wearing the board of pairs [1] | foreign talk 0.1 | 20 lives a way, 2400 looks in 6 parts, dice 10, when from five, trace 0.9 x 0.8 | 81 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+mirror                 | 0.69 0.70 0.72 0.73 0.73 0.73 | 0.11 0.12 0.13 0.17 0.19 0.19 | 0.40 0.33 | 0.13 | 0.45 | 0.52 | 0.99
+mirror other           | 0.68 0.65 0.65 0.68 0.68 0.68 | 0.10 0.10 0.07 0.06 0.06 0.06 | 0.48 0.42 | 0.23 | 0.39 | 0.52 | 0.99
+mirror mute            | 0.60 0.59 0.56 0.59 0.56 0.58 | 0.00 0.00 0.00 0.00 0.00 0.00 |   -    -  |   -  | 0.26 |   -  | 0.00
+sheet                  | 0.75 0.87 0.89 0.92 0.92 0.93 | 0.12 0.14 0.15 0.14 0.15 0.15 | 0.79 0.99 | 0.47 | 0.71 | 0.65 | 1.00
+the numbers of when {'mirror': [-1.61, -0.95, 1.29, -0.4, -0.08], 'mirror other': [-3.09, -0.21, -0.03, 0.15, -0.13], 'mirror mute': [-2.2, 0.0, 0.0, 0.0, 0.0], 'sheet': [0.08, -1.71, 0.66, -0.23, 0.71]}

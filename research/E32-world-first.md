@@ -2004,3 +2004,26 @@ na's board, the day by `turn*5+grow`, ga's night, in one copy ; belly, memory an
 | two nights after the change at most .10 again, four of six | **.04 .01 .06 .08 .02 .04** (first day after it .35 to .62) |
 
 Living, learning, keeping the old, a day that stays in the links and a habit that is put right do not get in one another's way in one body.  Beside it: switched off and on again with an empty memory, the ones without a night *lie down* (.97 .98 of the looks) ; with it they get up and know their home (.07 to .13 after the fourth night).  What is not there: three clues together are not learnt, nobody calls in that home, one set of dice, one name.  A run that tries to break it lives now: four births, other dice, other rooms, lines written before (`one4.sh`).
+
+### The core stands still by day: outings cost no calls (c5, 06:26 ; practice, the home child's brain, one day of 64,512 looks, lines written before)
+
+The day before had named the place where the call wears off: the core's own links and nothing else.  So copies lived a day in which those links stand still while everything around them learns.
+
+| one day | rise of four new kinds | share | childhood |
+|---|---|---|---|
+| `+news`, everything moves | +.100 +.093 | 1 | -.001 -.003 |
+| lesson of feeling off, relived from the memory it had | +.045 +.046 | **.47** | -.001 .000 |
+| **core still, lesson of feeling on** | +.074 +.077 | **.78** | -.004 -.002 |
+| all of it | +.058 +.050 | .56 | .000 +.001 |
+
+| home, a quarter of the day outside | goes there when called (second call on ; birth .86) | hungry (birth .94) | rests at home |
+|---|---|---|---|
+| the day before, everything moves, lesson off | .95 .55 .67 | .96 .78 .82 | .05 |
+| **core still, lesson on** | **.87 .86 .89** | **.94 .94 .94** | .04 .05 .05 |
+| core still, lesson off | .87 .88 .90 | .96 .95 .94 | .06 .06 .07 |
+
+Lines: all six at .80 or more: **yes**.  The still core at .80 of the learning or more: missed by a hair (.78).  Without the lesson of feeling at .90 or more: **no, .47**.  No childhood under -.005: yes (worst single rooms -.04 and -.03 with the core still).
+
+So what I had written an hour earlier has to be turned round: taking the lesson of feeling away closes the hole for a child that stays at home, and takes half of its learning with it.  It is the teacher of new things and stays on.  memory's forecast was right for the calls and wrong for this ; the third designer had warned of it.  With the brain held still one can see what that lesson does at home all day: 85 of 100 touches feed and were foretold to feed (+2.9 against +3.0) ; the rest are touches on a thing the food has just left, which a lot decides.  It tries all day to learn a surprise that cannot be learnt, and no scale or shift of its last layer would lessen it.
+
+Not shown: a second set of dice for the calls, other births, many days, whether a truly new rule is learnt with the core still, whether the order of a home's day still stays in the links.  The first and second run in the joined child (`join1`: four births, na's board, the night, three forms of the core), the last two in `c6` and `c7` ; lines of all three are written.

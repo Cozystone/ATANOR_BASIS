@@ -1,0 +1,16 @@
+2026-12-30 06:26:29 begins
+1280 flails, touched 0.124, 17 ms for three pictures | 47 s
+height of the hand while out, tenths: [0.012 0.013 0.013 0.014 0.015 0.015 0.022 0.088 0.24  0.414 0.729] 
+how far the joints stayed behind, tenths: [0.018 0.041 0.054 0.071 0.1   0.137 0.173 0.222 0.266 0.343 0.412]
+stayed behind by more than 0.03: 0.97 of the flails, of them low 0.65; of the low ones 0.98
+stayed behind by more than 0.05: 0.83 of the flails, of them low 0.74; of the low ones 0.95
+stayed behind by more than 0.08: 0.65 of the flails, of them low 0.86; of the low ones 0.87
+stayed behind by more than 0.12: 0.56 of the flails, of them low 0.89; of the low ones 0.78
+stayed behind by more than 0.2: 0.34 of the flails, of them low 1.00; of the low ones 0.53
+where I see my hand and where it is, dots apart: median 17.0, no end found 0.12; offset left [-0.   7.5], right [-1.3 10.8]
+64 flails, 1 touches seen | 16 looks at the hand on something hard: 0.490, pressing on 0.518 (anything 0.60) | 60 s
+128 flails, 5 touches seen | from touches alone meets the wished one 0.275, pressing on 0.305 (anything 0.42) | 51 looks at the hand on something hard: 0.760, pressing on 0.832 (anything 0.87) | both: 0.702, pressing on 0.762 (anything 0.81) | 100 s
+256 flails, 16 touches seen | from touches alone meets the wished one 0.590, pressing on 0.603 (anything 0.66) | 121 looks at the hand on something hard: 0.645, pressing on 0.743 (anything 0.79) | both: 0.755, pressing on 0.805 (anything 0.86) | 140 s
+512 flails, 40 touches seen | from touches alone meets the wished one 0.732, pressing on 0.777 (anything 0.83) | 267 looks at the hand on something hard: 0.730, pressing on 0.805 (anything 0.83) | both: 0.757, pressing on 0.818 (anything 0.87) | 177 s
+1024 flails, 73 touches seen | from touches alone meets the wished one 0.743, pressing on 0.805 (anything 0.88) | 579 looks at the hand on something hard: 0.742, pressing on 0.787 (anything 0.81) | both: 0.883, pressing on 0.913 (anything 0.96) | 216 s
+2026-12-30 06:30:05 ends after 216 s

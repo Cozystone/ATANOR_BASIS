@@ -1,3 +1,4 @@
-room: waiting, place 4 of 4 (105 of 124 GB committed, card 0.0 GB)
-room: in (102 of 122 GB committed, card 0.0 GB, need 3/0)
+room: waiting, place 8 of 8 (96 of 116 GB committed, card 11.1 GB)
+room: in (99 of 116 GB committed, card 13.0 GB, need 3/0)
 48 lives, seed 7, links never changed; 48 minutes, then an outing | called at home: goes there (its chance), rests, goes there (polite), points at it
+   -        a quarter outside  at first 0.64 0.04 0.70 0.70 | just back 0.30 0.02 0.30 0.30 | 1 min on 0.41 0.08 0.46 0.48 | 3 min on 0.49 0.07 0.50 0.51 | 10 min on 0.63 0.07 0.72 0.72 | right in the rooms outside 0.516 | called back 0.010 a look | 56 s

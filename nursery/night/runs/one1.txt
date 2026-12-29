@@ -1,0 +1,66 @@
+turned rule: axes of 1 kind(s) of brain or room, from [1152] lives of 64 looks; kept for one brain 1938856 numbers beside 281714 links; 48 s
+2026-12-30 05:21 START ['one1', '32', '31', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] PER 8 PART 2048 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515020 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']
+12-30 05:21 one1 part 0  | broken 0
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.750  | k 0.748 p 0.659 r 0.750 w 0.627
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.750  | k 0.748 p 0.659 r 0.750 w 0.627
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.750  | k 0.748 p 0.659 r 0.750 w 0.627
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.750  | k 0.748 p 0.659 r 0.750 w 0.627
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.750  | k 0.748 p 0.659 r 0.750 w 0.627
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.750  | k 0.748 p 0.659 r 0.750 w 0.627
+   wrpk/0/2e-5/turn*5+grow            childhood 0.750  | k 0.748 p 0.659 r 0.750 w 0.627
+   wrpk/0/2e-5/turn*5+grow            childhood 0.750  | k 0.748 p 0.659 r 0.750 w 0.627
+   wrpk/0/2e-5/turn*5+grow            childhood 0.750  | k 0.748 p 0.659 r 0.750 w 0.627
+      at home with an empty mind, before the night: of the touches on what hurts here 0.34 0.27 0.39 0.34 0.27 0.39 0.34 0.27 0.39 | on what hurts at the next one's 0.27 0.40 0.34 0.26 0.39 0.34 0.27 0.39 0.34 (lot .33) | rests 0.98 0.98 0.98 0.98 0.98 0.98 0.98 0.98 0.98
+      night, from 4096 looks at home: how far an empty mind is from what was done, first 3.52 3.78 3.31 3.66 2.85 3.21 3.49 3.40 3.72 last 1.68 1.31 1.47 2.09 1.03 1.05 3.46 3.13 3.42
+      at home with an empty mind, after the night: of the touches on what hurts here 0.05 0.01 0.02 0.10 0.01 0.01 0.34 0.27 0.39 | on what hurts at the next one's 0.08 0.84 0.42 0.33 0.81 0.28 0.27 0.39 0.34 (lot .33) | rests 0.58 0.28 0.66 0.74 0.35 0.50 0.98 0.98 0.98
+12-30 05:30 one1 part 8 | while living, right in the new 0.65 0.66 0.65 0.65 0.66 0.68 0.64 0.66 0.67 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 at home fed 0.78 0.80 0.83 0.86 0.87 0.79 0.81 0.82 0.83 rests 0.20 0.18 0.15 0.12 0.12 0.19 0.18 0.16 0.15 | belly empty 0.02 0.02 0.02 0.01 0.03 0.03 0.05 0.03 0.06 | 44 s, learning 26 s, dreaming 0 s | broken 0
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.753 (+0.003) worst K-0.01 A-0.00 P-0.00 | k 0.804 p 0.711 r 0.790 w 0.677
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.751 (+0.001) worst G-0.02 K-0.01 y-0.01 | k 0.811 p 0.714 r 0.796 w 0.686
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.752 (+0.002) worst N-0.01 y-0.00 L-0.00 | k 0.793 p 0.701 r 0.784 w 0.676
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.750 (-0.000) worst G-0.02 K-0.01 9-0.01 | k 0.805 p 0.715 r 0.791 w 0.693
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.752 (+0.002) worst K-0.01 N-0.01 R-0.00 | k 0.803 p 0.719 r 0.783 w 0.685
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.750 (+0.000) worst G-0.02 N-0.01 K-0.01 | k 0.794 p 0.704 r 0.786 w 0.677
+   wrpk/0/2e-5/turn*5+grow            childhood 0.753 (+0.003) worst P-0.00 m-0.00 K-0.00 | k 0.796 p 0.705 r 0.778 w 0.670
+   wrpk/0/2e-5/turn*5+grow            childhood 0.752 (+0.002) worst R-0.00 A-0.00 L-0.00 | k 0.806 p 0.716 r 0.789 w 0.691
+   wrpk/0/2e-5/turn*5+grow            childhood 0.752 (+0.002) worst G-0.02 K-0.01 R-0.00 | k 0.806 p 0.711 r 0.798 w 0.691
+      at home with an empty mind, before the night: of the touches on what hurts here 0.05 0.01 0.02 0.10 0.01 0.01 0.34 0.27 0.39 | on what hurts at the next one's 0.08 0.85 0.43 0.33 0.80 0.29 0.27 0.39 0.34 (lot .33) | rests 0.56 0.26 0.65 0.75 0.33 0.49 0.97 0.98 0.98
+      night, from 4096 looks at home: how far an empty mind is from what was done, first 1.93 1.24 2.09 2.25 1.46 1.44 3.65 3.90 3.98 last 0.91 0.83 0.74 0.83 0.69 0.70 3.90 3.76 4.12
+      at home with an empty mind, after the night: of the touches on what hurts here 0.02 0.01 0.00 0.05 0.01 0.00 0.34 0.27 0.39 | on what hurts at the next one's 0.34 0.62 0.40 0.44 0.61 0.40 0.27 0.39 0.34 (lot .33) | rests 0.14 0.16 0.11 0.12 0.10 0.18 0.97 0.98 0.98
+12-30 05:37 one1 part 16 | while living, right in the new 0.74 0.78 0.72 0.72 0.71 0.68 0.72 0.72 0.77 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 at home fed 0.84 0.83 0.88 0.89 0.87 0.82 0.87 0.85 0.89 rests 0.13 0.15 0.11 0.09 0.11 0.17 0.12 0.13 0.09 | belly empty 0.01 0.01 0.01 0.01 0.02 0.01 0.00 0.01 0.01 | 72 s, learning 18 s, dreaming 0 s | broken 0
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.754 (+0.004) worst K-0.01 A-0.01 P-0.00 | k 0.812 p 0.713 r 0.803 w 0.697
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.752 (+0.002) worst K-0.01 y-0.01 N-0.00 | k 0.820 p 0.717 r 0.810 w 0.699
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.754 (+0.004) worst P-0.01 K-0.01 A-0.00 | k 0.802 p 0.704 r 0.800 w 0.695
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.755 (+0.005) worst K-0.01 R-0.01 P-0.00 | k 0.815 p 0.725 r 0.813 w 0.715
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.754 (+0.004) worst R-0.01 K-0.00 y-0.00 | k 0.818 p 0.722 r 0.804 w 0.706
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.753 (+0.003) worst R-0.01 H-0.00 y-0.00 | k 0.803 p 0.708 r 0.800 w 0.692
+   wrpk/0/2e-5/turn*5+grow            childhood 0.753 (+0.003) worst H-0.01 K-0.00 R-0.00 | k 0.813 p 0.714 r 0.800 w 0.689
+   wrpk/0/2e-5/turn*5+grow            childhood 0.754 (+0.004) worst R-0.01 K-0.00 L-0.00 | k 0.813 p 0.720 r 0.802 w 0.697
+   wrpk/0/2e-5/turn*5+grow            childhood 0.754 (+0.004) worst G-0.02 R-0.00 L-0.00 | k 0.816 p 0.721 r 0.814 w 0.705
+      from here on another thing hurts at home, and what hurt feeds
+      at home with an empty mind, before the night: of the touches on what hurts here 0.35 0.62 0.40 0.47 0.60 0.40 0.27 0.39 0.34 | on what hurts at the next one's 0.63 0.37 0.60 0.48 0.39 0.60 0.39 0.34 0.27 (lot .33) | rests 0.15 0.16 0.11 0.12 0.10 0.17 0.97 0.98 0.98
+      night, from 4096 looks at home: how far an empty mind is from what was done, first 2.31 2.85 2.83 1.88 2.34 3.02 3.62 3.85 4.15 last 0.91 0.66 1.05 0.79 0.62 1.73 3.94 4.09 4.00
+      at home with an empty mind, after the night: of the touches on what hurts here 0.14 0.02 0.19 0.12 0.02 0.22 0.27 0.39 0.34 | on what hurts at the next one's 0.50 0.39 0.28 0.57 0.48 0.55 0.39 0.34 0.27 (lot .33) | rests 0.14 0.11 0.08 0.13 0.08 0.19 0.97 0.98 0.98
+12-30 05:56 one1 part 24 | while living, right in the new 0.74 0.72 0.71 0.77 0.74 0.73 0.72 0.73 0.75 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 at home fed 0.87 0.88 0.88 0.90 0.88 0.84 0.88 0.91 0.88 rests 0.11 0.10 0.09 0.08 0.09 0.14 0.10 0.07 0.11 | belly empty 0.01 0.03 0.02 0.01 0.02 0.01 0.03 0.02 0.02 | 152 s, learning 29 s, dreaming 0 s | broken 0
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.754 (+0.004) worst K-0.02 8-0.00 L-0.00 | k 0.832 p 0.733 r 0.792 w 0.698
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.755 (+0.005) worst K-0.01 y-0.00 P-0.00 | k 0.844 p 0.745 r 0.796 w 0.701
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.756 (+0.006) worst R-0.00 K-0.00 y-0.00 | k 0.818 p 0.724 r 0.792 w 0.691
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.752 (+0.002) worst R-0.02 G-0.02 m-0.01 | k 0.835 p 0.739 r 0.803 w 0.705
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.751 (+0.001) worst G-0.02 8-0.01 R-0.01 | k 0.840 p 0.746 r 0.797 w 0.705
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.755 (+0.005) worst R-0.00 8-0.00 P-0.00 | k 0.821 p 0.721 r 0.793 w 0.692
+   wrpk/0/2e-5/turn*5+grow            childhood 0.754 (+0.004) worst R-0.00 L-0.00 K-0.00 | k 0.829 p 0.734 r 0.786 w 0.691
+   wrpk/0/2e-5/turn*5+grow            childhood 0.754 (+0.003) worst R-0.01 y-0.00 K-0.00 | k 0.829 p 0.730 r 0.797 w 0.692
+   wrpk/0/2e-5/turn*5+grow            childhood 0.756 (+0.006) worst R-0.00 K-0.00 J+0.00 | k 0.837 p 0.748 r 0.813 w 0.712
+      at home with an empty mind, before the night: of the touches on what hurts here 0.16 0.02 0.19 0.12 0.02 0.23 0.27 0.39 0.34 | on what hurts at the next one's 0.46 0.39 0.29 0.54 0.47 0.53 0.39 0.34 0.27 (lot .33) | rests 0.12 0.10 0.07 0.12 0.08 0.15 0.97 0.98 0.98
+      night, from 4096 looks at home: how far an empty mind is from what was done, first 0.84 0.82 0.86 1.05 0.94 1.25 3.89 4.03 4.33 last 0.69 0.44 0.69 0.77 0.61 0.74 3.96 4.27 4.39
+      at home with an empty mind, after the night: of the touches on what hurts here 0.04 0.01 0.06 0.08 0.02 0.04 0.27 0.39 0.34 | on what hurts at the next one's 0.52 0.32 0.39 0.44 0.46 0.49 0.39 0.34 0.27 (lot .33) | rests 0.09 0.09 0.07 0.07 0.08 0.13 0.97 0.98 0.98
+12-30 06:02 one1 part 32 | while living, right in the new 0.85 0.84 0.86 0.84 0.87 0.84 0.79 0.86 0.84 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 at home fed 0.93 0.91 0.90 0.92 0.92 0.91 0.91 0.93 0.92 rests 0.06 0.08 0.08 0.06 0.06 0.09 0.07 0.05 0.05 | belly empty 0.00 0.00 0.00 0.00 0.00 0.00 0.01 0.01 0.01 | 37 s, learning 19 s, dreaming 0 s | broken 0
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.754 (+0.004) worst K-0.03 P-0.00 y+0.00 | k 0.847 p 0.748 r 0.804 w 0.705
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.759 (+0.009) worst K-0.01 R-0.01 y-0.00 | k 0.852 p 0.754 r 0.798 w 0.704
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.757 (+0.006) worst K-0.01 R-0.00 y-0.00 | k 0.832 p 0.741 r 0.800 w 0.693
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.752 (+0.002) worst m-0.02 R-0.02 G-0.02 | k 0.849 p 0.755 r 0.804 w 0.708
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.753 (+0.003) worst m-0.02 R-0.01 A-0.01 | k 0.855 p 0.761 r 0.796 w 0.706
+   wrpk/0/2e-5/turn*5+grow+night      childhood 0.756 (+0.006) worst K-0.01 R-0.00 8-0.00 | k 0.822 p 0.726 r 0.797 w 0.693
+   wrpk/0/2e-5/turn*5+grow            childhood 0.753 (+0.003) worst K-0.01 L-0.01 y-0.00 | k 0.846 p 0.754 r 0.793 w 0.697
+   wrpk/0/2e-5/turn*5+grow            childhood 0.753 (+0.003) worst R-0.02 N-0.01 y-0.00 | k 0.843 p 0.749 r 0.799 w 0.698
+   wrpk/0/2e-5/turn*5+grow            childhood 0.759 (+0.009) worst y-0.00 K-0.00 R-0.00 | k 0.847 p 0.755 r 0.810 w 0.714
+END one1

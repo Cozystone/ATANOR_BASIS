@@ -1,0 +1,7 @@
+the child of the home with her memory wearing the board of pairs [1] | 20 lives a way, 2400 looks in 6 parts, dice 10, when from five, trace 0.9 x 0.8 | 57 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+mirror                 | 0.77 0.84 0.88 0.90 0.92 0.92 | 0.12 0.12 0.13 0.14 0.15 0.14 | 0.75 0.87 | 0.47 | 0.67 | 0.73 | 0.99
+mirror other           | 0.70 0.71 0.71 0.72 0.70 0.74 | 0.09 0.07 0.05 0.04 0.04 0.03 | 0.77 0.82 | 0.59 | 0.44 | 0.52 | 0.99
+mirror mute            | 0.58 0.58 0.59 0.58 0.58 0.60 | 0.00 0.00 0.00 0.00 0.00 0.00 |   -    -  |   -  | 0.26 |   -  | 0.00
+sheet                  | 0.75 0.85 0.90 0.92 0.93 0.94 | 0.11 0.12 0.12 0.13 0.14 0.13 | 0.82 1.00 | 0.50 | 0.71 | 0.80 | 0.99
+the numbers of when {'mirror': [-0.23, -1.47, 1.12, -0.35, 0.3], 'mirror other': [-3.36, -0.16, 0.14, 0.29, -0.25], 'mirror mute': [-2.2, 0.0, 0.0, 0.0, 0.0], 'sheet': [-0.29, -1.53, 0.92, -0.42, 0.42]}

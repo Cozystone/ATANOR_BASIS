@@ -1,0 +1,7 @@
+the child of the home with her memory | foreign talk 0.1 | 24 lives a way, 2400 looks in 6 parts, dice 12, when from five, trace 0.9 x 0.8 | 24 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+recall ear             | 0.79 0.91 0.93 0.94 0.93 0.95 | 0.11 0.11 0.11 0.12 0.14 0.13 | 0.86 0.96 | 0.54 | 0.74 | 0.89 | 1.00
+recall ear other       | 0.69 0.72 0.72 0.71 0.72 0.71 | 0.09 0.06 0.04 0.04 0.04 0.03 | 0.88 0.99 | 0.57 | 0.43 | 0.90 | 1.00
+recall ear void        | 0.81 0.91 0.92 0.61 0.59 0.61 | 0.11 0.12 0.14 0.36 0.26 0.19 | 0.86 0.01 | 0.01 | 0.29 | 0.51 | 0.36
+how much she heeds what a sound means, one number {'recall ear': [2.59, 'lowest tenth', 0.5, 'highest', 4.9], 'recall ear other': [8.54, 'lowest tenth', 0.8, 'highest', 12.6], 'recall ear void': [2.7, 'lowest tenth', -1.7, 'highest', 7.1]}
+the numbers of when {'recall ear': [0.01, -1.68, 0.97, -0.34, 0.55], 'recall ear other': [-3.43, -0.07, 0.19, 0.35, -0.27], 'recall ear void': [-2.22, -0.46, 0.71, -0.78, 0.25]}

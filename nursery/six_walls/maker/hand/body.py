@@ -8,6 +8,7 @@
     B.frozen = True                 nothing learnt, no straying (exams)
 How it learns: my arm went and came back, and in the picture something is gone from ONE place that was there before (changed.py) -> there was a thing, and this arm, told so, gets there.  How my own reaches ended -> how sure I am.
 THE CLOTH (06:00): what my push uncovered is bare cloth, and so is what stood open where the thing has gone to: of the table I sit at I keep one picture, how it looks with nothing on it, blank where I do not know yet; a new table, a new blank.  Where a hand that is sure of its way twice met nothing, that is cloth too (a picture printed on it).  And what I pushed stands where it came to rest, until that place looks different.  So (1) where I know the cloth, and where I left something, I see at once whether something stands there, (2) and every picture I kept of this table is told afterwards where something stood and where nothing did: from that the finder learns what a thing looks like on a cloth I do not know yet.  What stands where something stood a moment ago is the same thing, what I see at the same moment somewhere else is another -> the eye.
+MY OWN HAND (06:28): one flail in twenty meets a thing, so touching alone taught the hand slowly (95 to 375 lessons in 28 minutes).  An infant of two months looks at its hand while it is out.  So one more picture at the end of the stretch: the lowest end of what is new in it and as dark as my own arms is where my fingers are; and when my joints did not get as far as I told them, they are on something hard: then what I told them is the posture of that place (how the place where I see my fingers lies to the place where a touched thing was seen: a straight map from the few true touches).  What ended on something hard is done again, not quite the same.  Two visits, 51 such looks: the wished thing is met .76 to .83 of the time, by touching alone .28.
 Of its touch it is told nothing (05:00; a true arm that presses on meets the table every time, feel.py), and nobody tells it which thing is which (05:35).
 The table (05:35, after the reader): things STAY where they are.  Only its own arm pushes them, out and on the way back, and now and then somebody moves one (up to one look in five, drawn anew for every visit), or lays a fallen or lost one back.  body_v1.py: before, they lay anew at every look.
 Any part of the lives may sit at the table at one time: w.bodies(ix) right after the room is made says whose bodies these are (without it: all of them, in their order); so a flock of copies can use one body file for all.
@@ -20,7 +21,7 @@ def mine():      # my own five files, whatever else is called so in the program 
     try: return [importlib.import_module(k) for k in NAMES]
     finally: del sys.path[:2]; [sys.modules.pop(k, None) for k in NAMES]; sys.modules.update(old)
 A, Hd, Fd, Ch, Ey = mine()
-LOOKS = 64; TOOK = (A.SUB + A.STAY) * 2 * .002; NEAR = 24.; EACH = 10; CELL = (12, 14); PRESS = (.85, .9, .95, 1., 1.05, 1.1, 1.15); SURE_AT = 15.; TOUCHES = 2000; FAR = np.full((1, 2), 9.); KEYS = ('asked', 'right', 'wished', 'reached', 'touched', 'real', 'landed', 'there', 'found', 'taken', 'twitched', 'by_twitch', 'met', 'noticed', 'fancied', 'shifted', 'known')
+LOOKS = 64; TOOK = (A.SUB + A.STAY) * 2 * .002; NEAR = 24.; EACH = 10; CELL = (12, 14); PRESS = (.85, .9, .95, 1., 1.05, 1.1, 1.15); SURE_AT = 15.; TOUCHES = 2000; FAR = np.full((1, 2), 9.); HARD = .1; KEYS = ('asked', 'right', 'wished', 'reached', 'touched', 'real', 'landed', 'there', 'found', 'taken', 'twitched', 'by_twitch', 'met', 'noticed', 'fancied', 'shifted', 'known', 'watched')
 GY, GX = np.mgrid[0:100, 0:160].astype(np.float32)
 class Lin(nn.Module):      # n separate layers side by side
     def __init__(s, n, i, o): super().__init__(); s.w, s.b = nn.Parameter((torch.rand(n, i, o) * 2 - 1) / i ** .5), nn.Parameter((torch.rand(n, 1, o) * 2 - 1) / i ** .5)
@@ -43,17 +44,22 @@ def sayings(exam, dev):      # word x saying x 8: other words and other people f
     q = np.load(HERE + '../ear/voices_one.npz'); a, b = np.isin(q['word'], q['exam_words']), np.isin(q['who'], q['exam_people']); ok = q['ok'] & (a & b if exam else ~a & ~b); W = q['word']; rows = [np.where((W == w) & ok)[0] for w in np.unique(W[ok])]; C = np.zeros((len(rows), max(map(len, rows)), 8), np.float32)
     for i, r in enumerate(rows): C[i, :len(r)] = q['z'][r]
     return torch.from_numpy(C).to(dev), torch.tensor([len(r) for r in rows], device=dev)
-def act(a, z, arm, goal):      # n tables as they stand (states of the physics), arm n (0 left, 1 right, -1 none), goal n x 3 -> the thing first met (-1 none), and how everything stands when the arm is home again
-    n = len(z); hit, end = np.full(n, -1), z.copy(); i = np.where(arm >= 0)[0]
-    if not len(i): return hit, end
+def fingers(X0, X1):      # where are my fingers, now that my arm is out?  Of what is new in the picture and as dark and grey as my own arms, the lowest end: they hang down (GIVEN: how my arms look, and that)
+    d = np.abs(X0.astype(np.int16) - X1).max(2) > 26; hi, lo = X1.max(2).astype(np.int16), X1.min(2).astype(np.int16); on = (d & (hi < 78) & (hi - lo < 24)).astype(np.uint8); on = cv2.morphologyEx(cv2.morphologyEx(on, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8)), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)); c, lab, st, _ = cv2.connectedComponentsWithStats(on, connectivity=8); big = [q for q in range(1, c) if st[q, 4] >= 60]
+    if not big: return None
+    v, u = np.where(np.isin(lab, big)); far = v >= v.max() - 4; return np.array([np.median(u[far]), v[far].mean()])
+def act(a, z, arm, goal, out=False):      # (out: and how all stood while the arm was out) n tables as they stand (states of the physics), arm n (0 left, 1 right, -1 none), goal n x 3 -> the thing first met (-1 none), and how everything stands when the arm is home again
+    n = len(z); hit, end, far = np.full(n, -1), z.copy(), z.copy(); i = np.where(arm >= 0)[0]
+    if not len(i): return (hit, end, far) if out else (hit, end)
     go = np.repeat(a.c0[None], len(i), 0); go[np.arange(len(i))[:, None], a.U[arm[i]]] = goal[i]; t = np.arange(1, A.SUB + A.STAY + 1) / A.SUB; w = np.concatenate([np.minimum(1, t), np.maximum(0, 1 - t)])[None, :, None]; st, on = a.pool.rollout(a.m, a.d, z[i], a.c0 + (go - a.c0)[:, None] * w); on = on.reshape(len(i), len(t) * 2, 3, 2)[np.arange(len(i)), :, :, arm[i]] > 0; hit[i] = np.where(on.any((1, 2)), on[np.arange(len(i)), on.any(2).argmax(1)].argmax(1), -1)
-    for q in a.q: end[i, 1 + q:8 + q] = st.reshape(len(i), len(t) * 2, -1)[:, -1, 1 + q:8 + q]
-    return hit, end
+    st = st.reshape(len(i), len(t) * 2, -1); far[i] = st[:, len(t) - 1]
+    for q in a.q: end[i, 1 + q:8 + q] = st[:, -1, 1 + q:8 + q]
+    return (hit, end, far) if out else (hit, end)
 class Body:
     def __init__(s, n=1, seed=0, eye='eye_2.pt', ear=True, grown=None, who=None, cap=200, pairs=400, dev=None, live='l2_', exam='e2_', threads=4, eye_grows=False):
         s.n, s.dev, s.cap, s.pairs, s.r, s.eye_grows = n, dev or I.DEV, cap, pairs if eye_grows else 1, np.random.default_rng(seed), eye_grows; s.arms = A.Arms(n, seed, threads=min(8, max(1, n)), cloth=True); torch.manual_seed(seed); d = s.dev; s.find, s.hand, s.eye = finder(n).to(d), Hands(n).to(d), Eyes(n, torch.load(Ey.HERE + eye, weights_only=True, map_location='cpu')).to(d); s.eye.eval(); s.cf, s.ch = copy.deepcopy(s.find).requires_grad_(False), copy.deepcopy(s.hand).requires_grad_(False)
         s.nx, s.ne, s.tried, s.visits, s.frozen, s.lot, s.calm = np.zeros(n, int), np.zeros(n, int), [[] for _ in range(n)], 0, False, False, False      # lot: the arm goes to a place by lot, not to the one wished for (a twin); calm: the arms never move by themselves (a twin); either may be told for every life apart
-        s.X = torch.zeros(n, cap, 3, 100, 160, dtype=torch.uint8, device=d); s.lab = torch.full((n, cap, 25, 40), -1, dtype=torch.int8, device=d); s.cl = np.zeros((n, 100, 160, 3), np.int16); s.kn = np.zeros((n, 100, 160), np.float32); s.at_table = np.full(n, -1); s.stand = [[] for _ in range(n)]; s.nt = np.zeros(n, int); s.T = torch.zeros(n, TOUCHES, 6, device=d); s.E = torch.zeros(n, pairs, 2, 24, 24, 3, dtype=torch.uint8, device=d); s.whose = torch.zeros(n, pairs, 2, dtype=torch.long, device=d)
+        s.X = torch.zeros(n, cap, 3, 100, 160, dtype=torch.uint8, device=d); s.lab = torch.full((n, cap, 25, 40), -1, dtype=torch.int8, device=d); s.cl = np.zeros((n, 100, 160, 3), np.int16); s.kn = np.zeros((n, 100, 160), np.float32); s.at_table = np.full(n, -1); s.stand = [[] for _ in range(n)]; s.nt, s.nh = np.zeros(n, int), np.zeros(n, int); s.T, s.Hh = (torch.zeros(n, TOUCHES, 6, device=d) for _ in range(2)); s.pair = [[] for _ in range(n)]; s.E = torch.zeros(n, pairs, 2, 24, 24, 3, dtype=torch.uint8, device=d); s.whose = torch.zeros(n, pairs, 2, dtype=torch.long, device=d)
         s.ix = torch.arange(n, device=d)[:, None]; s.mid, s.wid = Hd.MID.to(d), Hd.WID.to(d); gy, gx = torch.meshgrid(torch.arange(A.H // 4, device=d) * 4 + 1.5, torch.arange(A.W // 4, device=d) * 4 + 1.5, indexing='ij'); s.grid = torch.stack([gx, gy], 2).view(-1, 2); s.out = (s.grid[:, 1] < Fd.TOP) | (s.grid[:, 1] > Fd.BOT) | (s.grid[:, 0] < Fd.LEFT) | (s.grid[:, 0] > Fd.RIGHT); s.seen_ = ((torch.arange(25, device=d)[:, None] * 8 + 3.5 > Fd.TOP - 6) & (torch.arange(25, device=d)[:, None] * 8 + 3.5 < Fd.BOT + 6) & (torch.arange(40, device=d)[None] * 8 + 3.5 > Fd.LEFT - 6) & (torch.arange(40, device=d)[None] * 8 + 3.5 < Fd.RIGHT + 6)).float(); s.cell = torch.stack([torch.arange(40, device=d).repeat(25) * 8 + 3.5, torch.arange(25, device=d).repeat_interleave(40) * 8 + 3.5], 1)
         s.least = np.tile([[2], [64]], n)      # how many pictures, how many followed pairs one must have lived before its finder and its eye practise
         s.film = {False: films(live, 6), True: films(exam, 12)}; s.talk = {h: sayings(h, I.DEV) for h in (False, True)} if ear else None; s.clock, s.track, s.lately = 0, [(0, [])] * n, [[0, []] for _ in range(n)]; s.workers()
@@ -61,7 +67,7 @@ class Body:
     def workers(s): s.of, s.oh, s.oe = (torch.optim.AdamW(m.parameters(), r, weight_decay=1e-3) for m, r in ((s.find, 2e-3), (s.hand, 2e-3), (s.eye, 7e-4)))
     # ---- what goes from day to day
     def keep(s, pictures=False):
-        c = lambda m: {k: v.detach().cpu().clone() for k, v in m.state_dict().items()}; z = dict(n=s.n, find=c(s.cf), hand=c(s.ch), eye=c(s.eye), quick=(c(s.find), c(s.hand)), workers=[copy.deepcopy(o.state_dict()) for o in (s.of, s.oh, s.oe)], nx=s.nx.copy(), ne=s.ne.copy(), nt=s.nt.copy(), T=s.T[:, :max(1, min(TOUCHES, int(s.nt.max())))].cpu().clone(), tried=[t[-600:] for t in s.tried], visits=s.visits, dice=s.r.bit_generator.state)
+        c = lambda m: {k: v.detach().cpu().clone() for k, v in m.state_dict().items()}; z = dict(n=s.n, find=c(s.cf), hand=c(s.ch), eye=c(s.eye), quick=(c(s.find), c(s.hand)), workers=[copy.deepcopy(o.state_dict()) for o in (s.of, s.oh, s.oe)], nx=s.nx.copy(), ne=s.ne.copy(), nt=s.nt.copy(), T=s.T[:, :max(1, min(TOUCHES, int(s.nt.max())))].cpu().clone(), nh=s.nh.copy(), Hh=s.Hh[:, :max(1, min(TOUCHES, int(s.nh.max())))].cpu().clone(), pair=copy.deepcopy(s.pair), tried=[t[-600:] for t in s.tried], visits=s.visits, dice=s.r.bit_generator.state)
         if pictures: z['practice'] = {k: getattr(s, k).cpu().clone() for k in ('X', 'lab', 'E', 'whose')}
         return z
     def back(s, z, who=None):      # who: which of the lives written down together these are (none: all, in their order)
@@ -69,12 +75,13 @@ class Body:
         for net, sd in ((s.cf, z['find']), (s.ch, z['hand']), (s.eye, z['eye']), (s.find, q[0]), (s.hand, q[1])): net.load_state_dict({k: v.to(s.dev) for k, v in take(sd, m, who).items()})
         if 'nx' in z: s.nx, s.ne, s.tried, s.visits = np.array([z['nx'][i] for i in who]), np.array([z['ne'][i] for i in who]), [list(z['tried'][i]) for i in who], z['visits']
         if 'T' in z: s.nt = np.array([z['nt'][i] for i in who]); s.T.zero_(); s.T[:, :z['T'].shape[1]] = z['T'][who].to(s.dev)
+        if 'Hh' in z: s.nh = np.array([z['nh'][i] for i in who]); s.Hh.zero_(); s.Hh[:, :z['Hh'].shape[1]] = z['Hh'][who].to(s.dev); s.pair = [list(z['pair'][i]) for i in who]
         s.workers()
         if same and 'workers' in z: [o.load_state_dict(w) for o, w in zip((s.of, s.oh, s.oe), z['workers'])]; s.r.bit_generator.state = z['dice']
         if 'practice' in z and 'lab' in z['practice'] and z['practice']['X'].shape[1] == s.cap and z['practice']['E'].shape[1] == s.pairs and z['practice']['whose'].dim() == 3: [getattr(s, k).copy_(v[who]) for k, v in z['practice'].items()]
         else: s.nx[:] = 0; s.ne[:] = 0; s.least[:] = [[s.cap * 3 // 10], [s.pairs * 3 // 5]]      # the old pictures are gone: were it to practise at once, one tablecloth would push out all the others (asked by the reader, finder_wakes.py); so it only lives for some visits first
     ready = property(lambda s: np.array([len(t) >= 40 and np.mean([x[6] for x in t[-60:]]) > .5 for t in s.tried]))
-    young = property(lambda s: (s.nt < 12) & (np.array([len(t) for t in s.tried]) < 40))      # has hardly touched anything yet
+    young = property(lambda s: s.nt + s.nh < 50)      # hardly knows yet where its hands go
     # ---- seeing and reaching
     where = lambda s, xy: Hd.where(Fd.box(xy.reshape(-1, 2).cpu().numpy())).view(*xy.shape[:-1], 4).to(s.dev)
     half = lambda s, X: F.avg_pool2d(torch.from_numpy(X).to(s.dev).permute(0, 3, 1, 2).float(), 2)      # n x 3 x 100 x 160
@@ -123,6 +130,14 @@ class Body:
         d = s.disc(p, 9); s.kn[i][d] = np.where(s.kn[i][d] >= 1, .5, s.kn[i][d] + .5); s.cl[i][d] = h[d]; near = [e for e in s.stand[i] if np.hypot(*(e[0] - p)) < 14]      # and where it held something to stand on a cloth it knew, it knows it no more
         for e in near: e[2] += 1
         if not s.frozen: [s.told(i, e) for e in s.lately[i][1]]
+    def regard(s, i, xy, told, arm): s.Hh[i, s.nh[i] % TOUCHES] = torch.tensor([*xy, *told, float(arm)], device=s.dev).float(); s.nh[i] += 1      # my fingers were seen there, on something hard, and I had told this arm so
+    def lies(s):      # n x 2 x 3 x 2: how the place where I see my fingers lies to the place where the thing was that I touched
+        M_ = np.zeros((s.n, 2, 3, 2), np.float32)
+        for i in range(s.n):
+            for a in (0, 1):
+                q = np.array([x for x in s.pair[i][-300:] if x[4] == a], float)
+                if len(q): Q = np.c_[q[:, :2] / 100, np.ones(len(q))]; M_[i, a] = np.linalg.solve(Q.T @ Q + np.diag([3., 3., .1]), Q.T @ (q[:, 2:4] - q[:, :2]))
+        return torch.from_numpy(M_).to(s.dev)
     def touched(s, i, xy, told, arm): s.T[i, s.nt[i] % TOUCHES] = torch.tensor([*xy, *told, float(arm)], device=s.dev).float(); s.nt[i] += 1
     def follow(s, i, visit, XY, C):      # what stands where something stood a moment ago (each the other's nearest, nearer than NEAR dots) is the same thing
         old = s.track[i][1] if s.track[i][0] == visit else []; new = [[XY[j], [C[j].copy()], s.clock] for j in range(len(XY))]; told = set(); store = s.eye_grows and not s.frozen and s.r.random() < .35
@@ -137,15 +152,16 @@ class Body:
             d = [np.linalg.norm(t[0] - a) for t in s.track[i][1]]; t = s.track[i][1][int(np.argmin(d))]
             if min(d) < SURE_AT and b is not None: t[0] = np.asarray(b, float)
     def learn(s, steps=60):
-        if s.frozen or s.nt.max() < 2: return False
-        n, d, ix = s.n, s.dev, s.ix; nx, ne, nt = (torch.tensor(np.minimum(x, c), device=d)[:, None] for x, c in ((s.nx, s.cap), (s.ne, s.pairs), (s.nt, TOUCHES))); s.tried = [t[-600:] for t in s.tried]; many = torch.tensor([len(t) for t in s.tried], device=d)[:, None]; T = torch.zeros(n, max(1, int(many.max())), 7, device=d); [T[i, :len(t)].copy_(torch.tensor(np.array(t), device=d)) for i, t in enumerate(s.tried) if t]; lx, le = torch.tensor(s.least, device=d); has, tried, sees, seen = ((x[:, 0] >= q).float() for x, q in ((nt, 2), (many, 9), (ne, le), (nx, lx)))      # who has lived enough for which lesson
+        if s.frozen or max(s.nt.max(), s.nh.max()) < 2: return False
+        n, d, ix = s.n, s.dev, s.ix; nx, ne, nt = (torch.tensor(np.minimum(x, c), device=d)[:, None] for x, c in ((s.nx, s.cap), (s.ne, s.pairs), (s.nt, TOUCHES))); s.tried = [t[-600:] for t in s.tried]; many = torch.tensor([len(t) for t in s.tried], device=d)[:, None]; T = torch.zeros(n, max(1, int(many.max())), 7, device=d); [T[i, :len(t)].copy_(torch.tensor(np.array(t), device=d)) for i, t in enumerate(s.tried) if t]; nh = torch.tensor(np.minimum(s.nh, TOUCHES), device=d)[:, None]; own = (nh[:, 0] >= 8).float(); fit = s.lies(); lx, le = torch.tensor(s.least, device=d); has, tried, sees, seen = ((x[:, 0] >= q).float() for x, q in ((nt, 2), (many, 9), (ne, le), (nx, lx)))      # who has lived enough for which lesson
         pick = lambda k, top: (torch.rand(n, k, device=d) * top).long(); slow = lambda c, m, r: [a.data.lerp_(b.data, r) for a, b in zip(c.parameters(), m.parameters())]
         with torch.enable_grad():
             for u in range(steps if (seen * has).any() else 0):      # would my hand meet something there?  Told by what my own pushes uncovered; where I never saw the cloth: most likely not
                 k = pick(20, nx); x, l = s.X[ix, k].float() / 255, s.lab[ix, k].float(); m = torch.rand(n, 20, device=d) < .5; x[m], l[m] = x[m].flip(3), l[m].flip(2); x = ((x * (.75 + .5 * torch.rand(n, 20, 3, 1, 1, device=d))).clamp(0, 1) - .45) * 3; q = s.find(x.transpose(0, 1).reshape(20, n * 3, 100, 160)).transpose(0, 1); on, off = (l > .5).float(), (l > -.5).float() * (l < .5) * s.seen_; near_ = F.max_pool2d(on.view(n * 20, 1, 25, 40), 7, 1, 3).view(n, 20, 25, 40); dark = (l < -.5).float() * (1 - near_) * s.seen_; mean = lambda e, w: (e * w).sum((1, 2, 3)) / w.sum((1, 2, 3)).clamp(min=1)
                 loss = ((mean(F.softplus(-q), on) + 2 * mean(F.softplus(q), off) + 1.5 * mean(F.softplus(q), dark)) * has * seen).sum(); s.of.zero_grad(); loss.backward(); s.of.step(); slow(s.cf, s.find, .02)
             for u in range(steps * 3):      # this arm, told so, met what was there
-                t_ = s.T[ix, pick(96, nt)]; g = s.hand.post(s.where(t_[..., :2]))[ix, torch.arange(96, device=d)[None], t_[..., 5].long()]; loss = (F.smooth_l1_loss(g, (t_[..., 2:5] - s.mid) / s.wid, reduction='none').mean((1, 2)) * has).sum()
+                t_ = s.T[ix, pick(96, nt)]; h_ = s.Hh[ix, pick(96, nh)]; to = torch.einsum('nbi,nbij->nbj', torch.cat([h_[..., :2] / 100, torch.ones_like(h_[..., :1])], 2), fit[ix, h_[..., 5].long()]); h_ = torch.cat([h_[..., :2] + to, h_[..., 2:]], 2); looked = (torch.rand(n, 96, device=d) < (own / (own + has).clamp(min=1))[:, None])[..., None]; t_ = torch.where(looked, h_, t_)      # half of the lessons from what it touched, half from watching its own hand
+                g = s.hand.post(s.where(t_[..., :2]))[ix, torch.arange(96, device=d)[None], t_[..., 5].long()]; loss = (F.smooth_l1_loss(g, (t_[..., 2:5] - s.mid) / s.wid, reduction='none').mean((1, 2)) * torch.maximum(has, own)).sum()
                 if tried.any(): z = T[ix, pick(96, many)]; loss = loss + .1 * (F.binary_cross_entropy_with_logits(s.hand.how(z[..., :4], z[..., 4]).gather(2, z[..., 5:6].long())[..., 0], z[..., 6], reduction='none').mean(1) * tried).sum()
                 s.oh.zero_grad(); loss.backward(); s.oh.step(); slow(s.ch, s.hand, .01)
             if s.eye_grows and sees.any():
@@ -195,15 +211,16 @@ class Body:
                 arm = np.where((r.random(n) < .15 * free) | new & free, r.integers(0, 2, n), sure.argmax(1)); sr = np.where(new, 0., sure[i, arm]); flail = ((r.random(n) < (1 - sr) * .5) | new) & free | twitch; arm = np.where(twitch, r.integers(0, 2, n), arm); y = np.where((r.random(n) < .3) & free, r.uniform(PRESS[0], PRESS[-1], n), y[i, arm]); w = s.XY[i, j]
                 goal = np.where(flail[:, None], A.LO + r.random((n, 3)) * (A.HI - A.LO), A.REST + y[:, None] * (g[i, arm] - A.REST) + free * r.normal(size=(n, 3)) * (.03 + .2 * (1 - sr))[:, None]); 
                 for m in np.where(flail)[0]:      # what made something happen once is done again, not quite the same (06:10; an infant does so from its second month on, Piaget 1936); three times in ten anything at all
-                    k = min(int(B.nt[s.me[m]]), TOUCHES)
-                    if k and r.random() < .7: t_ = B.T[s.me[m], r.integers(k)].cpu().numpy(); goal[m] = t_[2:5] + r.normal(size=3) * .2; arm[m] = int(t_[5])
-                goal = np.clip(goal, A.LO - .5, A.HI + .5); hit, s.z = act(B.arms, s.z, np.where(go | twitch, arm, -1), goal); o = s.o.cpu().numpy(); e = np.where(hit >= 0, (o == hit[:, None]).argmax(1), 3)
+                    b = s.me[m]; k, Q_ = (min(int(B.nh[b]), TOUCHES), B.Hh) if B.nh[b] > B.nt[b] else (min(int(B.nt[b]), TOUCHES), B.T)
+                    if k and r.random() < .7: t_ = Q_[b, r.integers(k)].cpu().numpy(); goal[m] = t_[2:5] + r.normal(size=3) * .25; arm[m] = int(t_[5])
+                goal = np.clip(goal, A.LO - .5, A.HI + .5); z0 = s.z; hit, s.z, far = act(B.arms, z0, np.where(go | twitch, arm, -1), goal, out=True); stuck = np.abs(far[i[:, None], 1 + B.arms.J[arm]] - goal).max(1) > HARD; o = s.o.cpu().numpy(); e = np.where(hit >= 0, (o == hit[:, None]).argmax(1), 3)
                 s.met_at = np.full(n, 3); saw = np.zeros(n, bool)      # which of the places it had seen is the one that changed: all it is told of what it met
                 for m in np.where(go | twitch)[0]:      # the arm is back; is something gone from a place where it was before?  (of its touch it is told nothing: an arm that presses on always meets the table too, feel.py)
-                    B.arms.lay(s.lap[m]); X1 = B.arms.picture(None, s.skins(m), s.z[m]); xy, _ = Ch.gone(s.X[m], X1); b = s.me[m]
+                    B.arms.lay(s.lap[m]); fg = fingers(s.X[m], B.arms.picture(None, s.skins(m), far[m])) if free and stuck[m] else None; X1 = B.arms.picture(None, s.skins(m), s.z[m]); xy, _ = Ch.gone(s.X[m], X1); b = s.me[m]
                     if xy is not None: to, _ = Ch.gone(X1, s.X[m]); B.uncovered(b, s.half[m], B.small(X1), xy, to); B.went(b, s.visit, xy, to)
                     elif not flail[m] and go[m] and sr[m] > .7: B.nothing(b, s.half[m], w[m])
                     if xy is not None: d = np.linalg.norm(s.XY[m, :s.nb[m]] - xy, axis=1); s.met_at[m] = d.argmin() if d.min() < SURE_AT + 5 else 3; saw[m] = True
+                    if fg is not None and Fd.LEFT - 25 < fg[0] < Fd.RIGHT + 25 and Fd.TOP - 25 < fg[1] < Fd.BOT + 25: B.regard(b, fg, goal[m], arm[m]); s.count['watched'][m] += 1; xy is not None and B.pair[b].append([*fg, *xy, int(arm[m])])
                     if free and xy is not None: B.touched(b, xy, goal[m], arm[m])
                     if free and not flail[m]: B.tried[s.me[m]].append([*B.where(torch.tensor(w[m])[None])[0].tolist(), y[m], arm[m], float(xy is not None and np.linalg.norm(xy - w[m]) < SURE_AT)])
                 for t, q in enumerate(B.arms.q): p = s.z[:, 1 + q:4 + q]; c_ = Hd.spot(p[:, None, :2])[:, 0]; s.on[:, t] &= (c_[:, 0] > Fd.LEFT - 2) & (c_[:, 0] < Fd.RIGHT + 2) & (c_[:, 1] > Fd.TOP) & (c_[:, 1] < Fd.BOT + 2) & (p[:, 2] > .012)      # what fell off or slid out of reach somebody lays back at the next look
@@ -211,4 +228,4 @@ class Body:
             def step(s, a): out = super().step(a); return (out[0], torch.tensor(s.met_at, device=I.DEV), torch.where(s.unsure, -1., out[2].float()), out[3] & ~s.unsure, *out[4:])      # what feeds or harms is what the arm truly met; what it FEELS it met is what its eye saw change
         return Table
 def tale(counts, n):      # counts of many visits -> one line
-    s = {k: sum(c[k].sum() for c in counts) for k in KEYS}; d = lambda a, b: s[a] / max(1, s[b]); L = LOOKS * n * len(counts); return f"called, meets the right one first {d('right', 'asked'):.3f} (of {int(s['asked'])}; wished right {d('wished', 'asked'):.3f}) | reaches at {s['reached'] / L:.2f} of the looks, touches something {d('touched', 'reached'):.3f}, goes to a real thing {d('real', 'reached'):.3f} and meets that one first {d('landed', 'real'):.3f} | arms move by themselves {s['twitched'] / L:.2f} | of the things there it sees {d('found', 'there'):.3f}, of what it takes for things {d('found', 'taken'):.3f} are, knows {s['known'] / L:.2f} of the cloth | of what its arms met it saw {d('noticed', 'met'):.3f} change, and fancied {int(s['fancied'])} more"
+    s = {k: sum(c[k].sum() for c in counts) for k in KEYS}; d = lambda a, b: s[a] / max(1, s[b]); L = LOOKS * n * len(counts); return f"called, meets the right one first {d('right', 'asked'):.3f} (of {int(s['asked'])}; wished right {d('wished', 'asked'):.3f}) | reaches at {s['reached'] / L:.2f} of the looks, touches something {d('touched', 'reached'):.3f}, goes to a real thing {d('real', 'reached'):.3f} and meets that one first {d('landed', 'real'):.3f} | arms move by themselves {s['twitched'] / L:.2f} | of the things there it sees {d('found', 'there'):.3f}, of what it takes for things {d('found', 'taken'):.3f} are, knows {s['known'] / L:.2f} of the cloth | saw its own fingers on something hard at {s['watched'] / L:.2f} of the looks | of what its arms met it saw {d('noticed', 'met'):.3f} change, and fancied {int(s['fancied'])} more"

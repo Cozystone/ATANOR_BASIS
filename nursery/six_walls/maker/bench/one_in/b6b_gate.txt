@@ -1,0 +1,21 @@
+2026-12-30 06:19:58 begins
+writes a name with 1.0 of its step in the sheets, 1.0 in the bank  | goes to what feeds 0.492 0.495 0.466 0.414  mean 0.467 | goes to the one NAMED 0.467 | asked 1913 | this very recording heard before in the life 0.17
+     2 s
+writes a name with 0.5 of its step in the sheets, 0.5 in the bank  | goes to what feeds 0.507 0.413 0.483 0.412  mean 0.454 | goes to the one NAMED 0.454 | asked 1724 | this very recording heard before in the life 0.16
+     3 s
+writes a name with 0.3 of its step in the sheets, 0.3 in the bank  | goes to what feeds 0.501 0.351 0.448 0.433  mean 0.433 | goes to the one NAMED 0.433 | asked 1570 | this very recording heard before in the life 0.15
+     5 s
+writes a name with 0.3 of its step in the sheets, 1.0 in the bank  | goes to what feeds 0.485 0.393 0.436 0.395  mean 0.427 | goes to the one NAMED 0.427 | asked 1773 | this very recording heard before in the life 0.18
+     7 s
+writes a name with 1.0 of its step in the sheets, 0.3 in the bank  | goes to what feeds 0.512 0.488 0.478 0.385  mean 0.466 | goes to the one NAMED 0.466 | asked 1771 | this very recording heard before in the life 0.16
+     9 s
+writes a name with 1.6 of its step in the sheets, 1.6 in the bank  | goes to what feeds 0.469 0.445 0.447 0.368  mean 0.432 | goes to the one NAMED 0.432 | asked 1907 | this very recording heard before in the life 0.18
+     11 s
+   the same, a perfect ear, (1.0, 1.0)                             | goes to what feeds 0.684 0.669 0.710 0.704  mean 0.692 | goes to the one NAMED 0.692 | asked 1908 | this very recording heard before in the life 0.18
+   the same, a perfect ear, (0.3, 0.3)                             | goes to what feeds 0.650 0.364 0.671 0.635  mean 0.580 | goes to the one NAMED 0.580 | asked 1626 | this very recording heard before in the life 0.16
+the usual sound taken off, (1.0, 1.0)                              | goes to what feeds 0.500 0.458 0.455 0.403  mean 0.454 | goes to the one NAMED 0.454 | asked 1893 | this very recording heard before in the life 0.16
+   and things stay, (1.0, 1.0)                                     | goes to what feeds 0.469 0.525 0.464 0.423  mean 0.470 | goes to the one NAMED 0.470 | asked 1886 | this very recording heard before in the life 0.17
+the usual sound taken off, (0.3, 0.3)                              | goes to what feeds 0.500 0.345 0.449 0.409  mean 0.426 | goes to the one NAMED 0.426 | asked 1607 | this very recording heard before in the life 0.16
+   and things stay, (0.3, 0.3)                                     | goes to what feeds 0.524 0.354 0.463 0.398  mean 0.435 | goes to the one NAMED 0.435 | asked 1623 | this very recording heard before in the life 0.15
+22 s
+2026-12-30 06:20:20 ends after 23 s

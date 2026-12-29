@@ -1,0 +1,12 @@
+birth 4283, memory empty | 16 lives a way, 2400 looks in 6 parts, dice 11, when from five, trace 0.9 x 0.8 | 78 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+recall ear             | 0.81 0.90 0.92 0.92 0.92 0.92 | 0.11 0.11 0.12 0.13 0.14 0.14 | 0.87 1.00 | 0.47 | 0.72 | 0.98 | 1.00
+mirror ear             | 0.87 0.90 0.91 0.92 0.94 0.94 | 0.10 0.12 0.12 0.13 0.12 0.12 | 0.97 1.00 | 0.53 | 0.75 | 0.98 | 1.00
+babble ear             | 0.83 0.88 0.93 0.93 0.94 0.94 | 0.10 0.11 0.12 0.12 0.13 0.13 | 0.93 0.98 | 0.53 | 0.75 | 0.99 | 1.00
+recall ear other       | 0.69 0.71 0.73 0.70 0.73 0.74 | 0.09 0.07 0.06 0.05 0.04 0.03 | 0.89 1.00 | 0.48 | 0.50 | 0.97 | 1.00
+recall ear mute        | 0.58 0.57 0.59 0.55 0.55 0.56 | 0.00 0.00 0.00 0.00 0.00 0.00 |   -    -  |   -  | 0.23 |   -  | 0.00
+recall ear void        | 0.75 0.88 0.89 0.60 0.58 0.58 | 0.09 0.10 0.12 0.35 0.24 0.16 | 0.86 0.01 | 0.01 | 0.27 | 0.75 | 0.25
+mirror ear void        | 0.84 0.91 0.93 0.93 0.94 0.95 | 0.10 0.11 0.12 0.13 0.13 0.14 | 0.96 1.00 | 0.56 | 0.76 | 0.92 | 1.00
+babble ear void        | 0.84 0.90 0.90 0.89 0.92 0.94 | 0.10 0.11 0.11 0.13 0.13 0.14 | 0.96 0.94 | 0.52 | 0.75 | 0.89 | 1.00
+how much she heeds what a sound means: lamp lit, not lit {'recall ear': [1.74, 0.32, 'lowest tenth', -0.1, -1.7, 'highest', 3.8, 1.7], 'mirror ear': [2.69, 1.8, 'lowest tenth', 1.1, -1.6, 'highest', 4.5, 5.4], 'babble ear': [1.99, 0.92, 'lowest tenth', 0.9, -1.1, 'highest', 2.7, 3.4], 'recall ear other': [4.66, 3.44, 'lowest tenth', 2.2, -2.0, 'highest', 6.8, 11.2], 'recall ear mute': [0.0, 1.06, 'lowest tenth', 0.0, -8.3, 'highest', 0.0, 11.4], 'recall ear void': [1.25, 3.0, 'lowest tenth', -1.6, -3.1, 'highest', 4.0, 9.2], 'mirror ear void': [0.7, 0.54, 'lowest tenth', -1.0, -2.1, 'highest', 2.0, 3.4], 'babble ear void': [1.27, 0.9, 'lowest tenth', -0.9, -1.6, 'highest', 5.4, 3.4]}
+the numbers of when {'recall ear': [-0.15, -1.88, 0.67, -0.4, 0.75], 'mirror ear': [-0.19, -1.97, 0.61, -0.32, 0.71], 'babble ear': [-0.11, -1.98, 0.59, -0.43, 0.8], 'recall ear other': [-3.33, -0.01, 0.36, 0.17, -0.42], 'recall ear mute': [-2.2, 0.0, 0.0, 0.0, 0.0], 'recall ear void': [-2.23, -0.53, 0.51, -0.86, 0.12], 'mirror ear void': [0.03, -2.07, 0.38, -0.25, 0.85], 'babble ear void': [-0.04, -1.87, 0.44, -0.37, 0.82]}

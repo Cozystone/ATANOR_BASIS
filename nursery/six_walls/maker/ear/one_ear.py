@@ -5,6 +5,12 @@ import os, sys, glob, time, numpy as np; HERE = os.path.dirname(os.path.abspath(
 def hear(y, f=HERE + 'one_ear.npz', keep={}):
     if f not in keep: q = np.load(f); keep[f] = q['mean'], q['lines']
     m, B = keep[f]; z = (np.asarray(y) - m) @ B; return z / np.maximum(np.linalg.norm(z, axis=-1, keepdims=True), 1e-9)
+class Living:      # the ear of ONE home (12-30 06:25, found by the seat of speech, mouth/newear.py: with one voice at home all names share what is usual in that voice; less that, ten hearings bring the old names back, .57-.60 against .46-.49).  The usual sound is a slow mean of what this ear has heard; nothing else is learnt.  Among sixty people it neither helps nor harms (.727/.785 against .729/.781).
+    def __init__(s, usual=None, many=0): s.usual, s.many = np.zeros(8) if usual is None else np.array(usual, float), int(many)      # both belong in the file of the day
+    def hear(s, y, learn=True):      # 128 numbers -> eight of length one
+        hear(y); m, B = hear.__defaults__[1][HERE + 'one_ear.npz']; z = (np.asarray(y) - m) @ B
+        if learn: s.many += 1; s.usual += (z - s.usual) / min(s.many + 20, 500)
+        z = z - s.usual; return z / max(np.linalg.norm(z), 1e-9)
 if __name__ == '__main__':
     import soundfile as sf; t0 = time.time(); r = np.random.default_rng(3); people = sorted(glob.glob('D:/atanor_data/LibriSpeech/dev-clean/*')); quiet = np.random.default_rng(4).permutation(np.unique(np.load(HERE + 'words.npz')['who']))[:14]; people = [p for p in people if int(os.path.basename(p)) not in set(int(x) for x in quiet)]; Y = []
     for p in people:

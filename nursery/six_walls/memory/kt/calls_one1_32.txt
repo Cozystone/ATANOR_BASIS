@@ -1,0 +1,2 @@
+room: waiting, place 7 of 7 (99 of 116 GB committed, card 13.0 GB)
+room: in (100 of 116 GB committed, card 13.2 GB, need 2.5/0)

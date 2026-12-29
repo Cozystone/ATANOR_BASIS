@@ -1,0 +1,3 @@
+had to take one, by looks 1-8 9-16 17-32 33-64 65-128 129-256 || by the hand, the last of these
+t128    SPN  0.32 0.36 0.43 0.65 0.79 0.80 || 0.66 | brain by brain, last 0.74 0.80 0.84 0.83 | 52 s
+t128    SCP  0.31 0.32 0.41 0.64 0.74 0.73 || 0.60 | brain by brain, last 0.65 0.77 0.76 0.73 | 51 s

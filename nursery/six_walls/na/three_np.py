@@ -1,0 +1,16 @@
+"""Rooms by lot (one, two or three clues count) lived by the brain itself, in numpy (12-30 06:45, seat na): does the board with voices of three, folded, know what the board of pairs cannot?   python three_np.py LIVES LOOKS DICE SEEDS ARMS RULES
+   ARMS  ten | ten+a (sleeping voices) | t64 | t64+a | t128 ..   RULES  SPN,SCP,..: the clues that count, N the sound now, A the lamp, E the sound before"""
+import sys, time, itertools, numpy as np, port3 as Q3; n, LK, DICE = (int(x) for x in sys.argv[1:4]); SEEDS, ARMS, RULES = (x.split(',') for x in sys.argv[4:7]); f32 = np.float32; E4 = np.eye(4, dtype=f32); PERM = np.array(list(itertools.permutations(range(3))))
+def live(port, rule, dice):
+    g = np.random.default_rng(dice); fr = lambda k, d: np.linalg.qr(g.normal(size=(n, d, k)))[0].transpose(0, 2, 1); sh, co, so = fr(3, 4) * .7, fr(3, 4) * .7, 1.2 * fr(3, 8); i = np.arange(n); tab = PERM[g.integers(0, 6, n)]; good, bad, drain = .16 + .1 * g.random(n), .06 + .08 * g.random(n), .03 + .02 * g.random(n); prev = g.integers(0, 3, n); st = port['fresh2'](n); store, felt = np.full(n, .5, f32), np.zeros((n, 17), f32); must, hand = np.zeros(LK), np.zeros(LK)
+    for t in range(LK):
+        lamp, snd = g.integers(0, 2, n), g.integers(0, 3, n); s_, c_ = (g.random((n, 14, 3)).argsort(-1) for _ in range(2)); b3 = lambda x: np.broadcast_to(x[:, None, None], (n, 14, 3)); val = dict(S=s_, C=c_, P=np.broadcast_to(np.arange(3), (n, 14, 3)), A=b3(lamp), N=b3(snd), E=b3(prev)); b = sum((val[c] for c in rule[1:]), np.zeros((n, 14, 3), int)) % 3; ok = val[rule[0]] == tab[i[:, None, None], b]; j = (ok.sum(2) == 1).argmax(1); ok, s_, c_ = ok[i, j], s_[i, j], c_[i, j]; any_ = ok.any(1)
+        look = np.concatenate([sh[i[:, None], s_], co[i[:, None], c_]], -1).astype(f32); port['LAMP'] = lamp[:, None].astype(f32); lg, st = port['beat2'](look, store, so[i, snd].astype(f32), felt, st); a, mu = lg.argmax(1), lg[:, :3].argmax(1); best = np.where(any_, ok.argmax(1), 3); must[t], hand[t] = (mu == best).mean(), (a == best).mean()
+        r = np.where(a < 3, np.where(ok[i, a.clip(max=2)], good, -bad), 0.); store = (store + r - drain).clip(.2, 1).astype(f32); felt = np.concatenate([np.where((a < 3)[:, None], look[i, a.clip(max=2)], 0), E4[a], E4[a], (r * 10)[:, None]], 1).astype(f32); prev = snd
+    return must, hand
+if __name__ == '__main__':
+    cuts = [c for c in ((0, 8), (8, 16), (16, 32), (32, 64), (64, 128), (128, 256)) if c[1] <= LK]; print('had to take one, by looks', ' '.join(f'{a + 1}-{b}' for a, b in cuts), '|| by the hand, the last of these', flush=True)
+    for arm in ARMS:
+        way, _, aw = arm.partition('+'); w = way.lstrip('t'); pats = Q3.TEN if way == 'ten' else Q3.TEN + ' ' + ' '.join(f'{x}~{w}' for x in Q3.THREES)
+        for r in RULES:
+            t0 = time.time(); out = [live(Q3.brain(s, pats, awake=int(aw == 'a')), r, DICE + sum(map(ord, r))) for s in SEEDS]; print(f'{arm:7s} {r:4s}', ' '.join('%.2f' % np.mean([m[a:b].mean() for m, _ in out]) for a, b in cuts), '|| %.2f' % np.mean([h[cuts[-1][0]:cuts[-1][1]].mean() for _, h in out]), '| brain by brain, last', ' '.join('%.2f' % m[cuts[-1][0]:cuts[-1][1]].mean() for m, _ in out), f'| {time.time() - t0:.0f} s', flush=True)

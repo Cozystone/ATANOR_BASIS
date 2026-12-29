@@ -2,3 +2,10 @@
 touched 145 of 3000; moved by, median 0.6 dots | 27 s
 touched 475 of 3000; moved by, median 0.9 dots | 54 s
 touched 550 of 3000; moved by, median 1.1 dots | 81 s
+touched 593 of 3000; moved by, median 0.9 dots | 108 s
+touched 584 of 3000; moved by, median 1.2 dots | 137 s
+touched 549 of 3000; moved by, median 1.5 dots | 166 s
+150 touches | p0: the arm of that side 0.797, pressing on a tenth 0.843, one of the four would 0.885 | p1: the arm of that side 0.787, pressing on a tenth 0.833, one of the four would 0.882 | before p1: the arm of that side 0.807, pressing on a tenth 0.857, one of the four would 0.903 | 241 s
+400 touches | p0: the arm of that side 0.810, pressing on a tenth 0.917, one of the four would 0.953 | p1: the arm of that side 0.770, pressing on a tenth 0.863, one of the four would 0.938 | before p1: the arm of that side 0.818, pressing on a tenth 0.903, one of the four would 0.955 | 317 s
+1200 touches | p0: the arm of that side 0.735, pressing on a tenth 0.893, one of the four would 0.917 | p1: the arm of that side 0.797, pressing on a tenth 0.912, one of the four would 0.958 | before p1: the arm of that side 0.787, pressing on a tenth 0.878, one of the four would 0.925 | 394 s
+2026-12-30 06:24:05 ends after 394 s

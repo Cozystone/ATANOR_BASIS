@@ -1,0 +1,17 @@
+"""(seat 기억, 12-30) Does the board that is learnt from say what the board of the life said, when it begins with something already written on it?  Processor, no engine: J.beat lives through random looks, its gates, thoughts and answers are written down, kept_board's board goes through the same."""
+import os, sys; os.chdir('WORK/nursery'); os.environ.update(CPU='1', CUDA_VISIBLE_DEVICES='-1'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.argv = ['x', '-']; sys.path.append('../na_check'); import gift, torch; torch.set_num_threads(2); torch.manual_seed(5)
+import plain_5 as J, kept_board as KB; OP = gift.OP; p = {k: v.double() for k, v in J.load(['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt', 'out/snap/one5_yIL892ADGHKNPRJm_4283_u300.pt']).items()}; M, n, T0, T = 2, 3, 37, 70; K, D, A, W = J.K, J.D, J.A, J.W
+def looks(L):      # things of four looks and no more, sounds that are often silent, a touch or a rest at every look
+    base = torch.randn(4, D).double() * .6; o = torch.stack([torch.randperm(4)[:3] for _ in range(M * n * L)]).view(M, n, L, 3); look = base[o]; snd = torch.randn(3, W).double()[torch.randint(0, 3, (M, n, L))] * (torch.rand(M, n, L, 1) < .5); lamp = (torch.rand(M, n, L) < .4).double(); e = torch.randint(0, 4, (M, n, L)); a = torch.where(torch.rand(M, n, L) < .2, torch.randint(0, 4, (M, n, L)), e); eye = torch.eye(4).double()
+    prev = torch.cat([torch.zeros(M, n, 1, 3, D).double(), look[:, :, :-1]], 2); th = torch.where((e < 3)[..., None], prev.gather(3, e.clamp(max=2)[..., None, None].expand(M, n, L, 1, D))[:, :, :, 0], torch.zeros(1).double()); return look, snd, lamp, torch.cat([th, eye[e], eye[a], (torch.randn(M, n, L, 1) * 2).double()], 3)
+rec = dict(gate=[], post=[], each=[], heard=[]); lin_, each_ = J.lin, J.each
+J.lin = lambda p_, k, x: (rec[k].append(lin_(p_, k, x)) or rec[k][-1]) if k in ('gate', 'post') else lin_(p_, k, x)
+J.each = lambda S, u: rec['each'].append(each_(S, u)) or rec['each'][-1]
+with torch.no_grad():
+    st = tuple(x.double() for x in J.fresh(M, n, opts=OP)); lk, sn, la, fe = looks(T0 + T); XS, FT = [], []
+    for t in range(T0 + T):
+        if t == T0: start = KB.pack(st, J); [v.clear() for v in rec.values()]
+        x = lk[:, :, t]; _, _, _, st = J.beat(p, x, torch.full((M, n), .6).double(), la[:, :, t], sn[:, :, t], fe[:, :, t], st, OP); FT.append(J.trusted(st)); XS.append(torch.cat([x.flatten(2), sn[:, :, t], torch.full((M, n, 1), .6).double(), la[:, :, t, None], fe[:, :, t]], 2))
+    X, FT = torch.stack(XS[T0:], 1), torch.stack(FT[T0:], 1); per = len(rec['gate']) // T; JL = torch.cat([torch.stack(rec['gate'][::per], 1), torch.stack(rec['post'], 1)], 3).reshape(M, T * n, -1); said = torch.stack([rec['each'][2 * t + 1] for t in range(T)], 1)      # M T n V choice Q: what every patch answered in the life
+    tau = FT[..., J.GB:J.GV]; life = (said * tau[..., None, None]).sum(3) * 3 ** .5 * J.LOUDP; B = KB.board_of(J); f = lambda s: B(s, JL.double(), X, tau, p['pair.pace'], torch.ones(M, T, n).double(), FT[..., J.GV]).view(M, T, n, K + 1, J.Q)
+    a, b = f(start), f(None); print('gates written down each look', per, '| let go: least that was left', '%.3f' % float(FT[..., J.GV].min())); print('largest answer of the life %.4f | gap from the memory of then %.2e | from an empty board %.2e' % (float(life.abs().max()), float((a - life).abs().max()), float((b - life).abs().max()))); print('gap look by look, from the memory of then:', ' '.join('%.1e' % float((a - life)[:, t].abs().max()) for t in (0, 1, 2, 5, 20, 69)))

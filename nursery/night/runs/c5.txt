@@ -1,0 +1,65 @@
+room: waiting, place 1 of 4 (92 of 116 GB committed, card 5.1 GB)
+room: in (92 of 116 GB committed, card 4.9 GB, need 5.8/2.9)
+childhood: spread of the surprise 0.542, length of a push 4.793 ; 18 s
+turned rule: axes of 1 kind(s) of brain or room, from [2688] lives of 64 looks; kept for one brain 1938720 numbers beside 281682 links; 38 s
+2026-12-30 06:09 START ['c5', '8', '76', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] PER 2 PART 6144 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515101 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']
+12-30 06:11 c5 part 0  | broken 0
+   kprw/0/2e-5/turn*5+grow+news       childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   kprw/0/2e-5/turn*5+grow+news       childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   kprw/0/2e-5/turn*5+grow+news@still childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   kprw/0/2e-5/turn*5+grow+news@still childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   ^/.25/2e-5/turn*5+grow+news@still  childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   ^/.25/2e-5/turn*5+grow+news@still  childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   ^/.25/2e-5/turn*5+grow+news@still  childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   ^/.25/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   ^/.25/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   ^/.25/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.752  | ^ 0.756 k 0.675 p 0.603 r 0.705 w 0.602
+   counted looks, home and all: [256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256]
+   brain unmoved: share of the looks where what was done already looks a fifth more or less likely | relived from empty 0.06 0.12 0.22 0.05 0.15 0.16 0.17 0.14 0.00 0.04 0.09 0.11 0.09 0.12 | from the memory it had 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | largest gap then 0.0397
+   the card's push from the memory it had against torch's own: apart by 0.0117 of its length ; most of it in cell.weight_hh_l0 0.008 of 0.626, gate.weight 0.004 of 0.157, cell.weight_ih_l0 0.004 of 0.302, ctx.weight 0.003 of 0.084
+   the card's push from an empty one against torch's own: apart by 0.0958 of its length ; most of it in cell.weight_hh_l0 0.067 of 0.552, cell.weight_ih_l0 0.039 of 0.314, gate.weight 0.026 of 0.357, ctx.weight 0.024 of 0.091
+   the push from empty against the true one from the memory it had: 1.052 of its length apart, cosine 0.371
+part 1 | spread of the surprise 0.894 0.885 1.078 1.029 1.093 1.051 1.126 1.081 0.387 0.398 0.315 0.367 0.383 0.384 | length of a push 4.15 4.50 3.55 3.77 4.04 3.93 3.27 3.01 4.60 3.63 4.52 1.57 1.49 1.54 | way the links went 1.758 1.970 1.629 1.409 2.232 2.177 1.151 1.117 0.670 1.408 0.897 0.493 0.680 0.668 | 147 s
+part 2 | spread of the surprise 0.473 0.476 0.778 0.714 1.041 0.865 1.034 1.085 0.409 0.431 0.494 0.415 0.438 0.415 | length of a push 2.74 3.02 2.72 2.17 4.19 3.17 2.07 2.22 3.86 3.66 4.14 1.50 1.63 1.71 | way the links went 1.390 1.367 1.162 1.123 1.274 1.905 1.261 1.378 1.040 1.039 1.210 0.543 0.805 0.717 | 79 s
+part 3 | spread of the surprise 0.657 0.616 0.839 0.800 1.080 0.990 1.077 1.107 0.549 0.549 0.558 0.587 0.498 0.552 | length of a push 3.35 3.33 3.12 3.05 7.34 3.23 2.18 2.32 4.64 4.03 4.11 2.36 1.92 2.11 | way the links went 1.550 1.342 1.294 1.184 1.787 1.591 1.408 1.344 1.480 1.554 1.482 0.877 0.937 0.925 | 69 s
+part 4 | spread of the surprise 0.566 0.627 0.772 0.687 0.673 1.061 0.969 1.002 0.414 0.525 0.556 0.495 0.513 0.532 | length of a push 2.98 3.64 2.93 2.89 8.05 3.63 1.99 1.85 3.96 3.81 4.50 1.77 1.77 2.15 | way the links went 1.205 1.312 0.901 0.873 1.656 1.615 1.313 1.245 1.128 1.672 1.534 0.933 1.027 0.961 | 43 s
+12-30 06:18 c5 part 4 | while living, right in the new 0.72 0.72 0.57 0.63 0.10 0.58 0.57 0.58 0.85 0.85 0.84 0.81 0.80 0.77 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.55 0.44 0.49 0.39 0.46 0.48 | belly empty 0.03 0.04 0.12 0.07 0.75 0.09 0.09 0.11 0.04 0.05 0.06 0.05 0.05 0.05 | 44 s, learning 27 s, dreaming 0 s | broken 0
+   kprw/0/2e-5/turn*5+grow+news       childhood 0.749 (-0.003) worst G-0.02 H-0.01 9-0.01 | ^ 0.769 k 0.786 p 0.703 r 0.749 w 0.668
+   kprw/0/2e-5/turn*5+grow+news       childhood 0.751 (-0.002) worst G-0.02 P-0.01 H-0.01 | ^ 0.766 k 0.777 p 0.677 r 0.749 w 0.666
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel childhood 0.751 (-0.001) worst G-0.02 9-0.01 A-0.00 | ^ 0.743 k 0.705 p 0.631 r 0.720 w 0.610
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel childhood 0.752 (-0.000) worst 9-0.01 P-0.01 y-0.00 | ^ 0.750 k 0.708 p 0.635 r 0.723 w 0.621
+   kprw/0/2e-5/turn*5+grow+news@still childhood 0.745 (-0.007) worst R-0.05 G-0.02 H-0.01 | ^ 0.736 k 0.733 p 0.646 r 0.697 w 0.603
+   kprw/0/2e-5/turn*5+grow+news@still childhood 0.745 (-0.007) worst G-0.05 H-0.01 R-0.01 | ^ 0.737 k 0.762 p 0.676 r 0.740 w 0.639
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.750 (-0.002) worst G-0.02 P-0.01 H-0.01 | ^ 0.767 k 0.709 p 0.641 r 0.724 w 0.626
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.753 (+0.001) worst P-0.00 H-0.00 y-0.00 | ^ 0.755 k 0.704 p 0.645 r 0.726 w 0.635
+   ^/.25/2e-5/turn*5+grow+news@still  childhood 0.752 (-0.001) worst P-0.01 A-0.00 K-0.00 | ^ 0.801 k 0.684 p 0.613 r 0.713 w 0.604
+   ^/.25/2e-5/turn*5+grow+news@still  childhood 0.753 (+0.000) worst P-0.01 9-0.01 H-0.00 | ^ 0.815 k 0.681 p 0.613 r 0.720 w 0.612
+   ^/.25/2e-5/turn*5+grow+news@still  childhood 0.751 (-0.001) worst P-0.01 A-0.01 H-0.01 | ^ 0.804 k 0.680 p 0.618 r 0.710 w 0.605
+   ^/.25/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.753 (+0.001) worst P-0.01 9-0.00 H-0.00 | ^ 0.761 k 0.677 p 0.605 r 0.709 w 0.601
+   ^/.25/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.751 (-0.001) worst G-0.02 y-0.00 N-0.00 | ^ 0.757 k 0.672 p 0.608 r 0.708 w 0.599
+   ^/.25/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.752 (-0.000) worst G-0.02 y-0.00 R-0.00 | ^ 0.760 k 0.673 p 0.605 r 0.705 w 0.600
+part 5 | spread of the surprise 0.499 0.471 0.683 0.572 0.985 0.907 0.794 0.865 0.608 0.599 0.521 0.528 0.518 0.552 | length of a push 3.86 3.82 2.82 2.42 4.72 3.54 1.96 1.91 4.53 4.53 4.01 2.10 2.04 2.45 | way the links went 1.564 1.348 0.881 0.837 2.001 1.935 1.161 1.055 1.372 1.463 1.361 1.167 1.022 0.940 | 60 s
+part 6 | spread of the surprise 0.488 0.470 0.632 0.477 0.938 0.945 0.738 0.776 0.582 0.539 0.582 0.555 0.581 0.551 | length of a push 2.80 3.15 2.27 2.11 4.41 3.13 1.70 1.84 4.18 5.04 5.08 2.42 2.03 2.14 | way the links went 0.863 0.865 0.770 0.599 1.597 1.539 0.935 1.033 1.508 1.151 1.221 0.920 0.869 0.834 | 73 s
+part 7 | spread of the surprise 0.572 0.673 0.636 0.577 0.991 1.027 0.760 0.838 0.586 0.577 0.560 0.568 0.574 0.604 | length of a push 3.65 3.75 2.30 2.05 3.63 3.97 1.73 1.84 4.13 3.72 4.15 2.39 2.30 2.37 | way the links went 0.987 0.959 0.780 0.654 1.338 1.214 0.972 1.001 1.331 1.093 0.919 0.950 0.923 0.852 | 68 s
+part 8 | spread of the surprise 0.535 0.633 0.651 0.578 0.997 1.020 0.747 0.801 0.393 0.466 0.454 0.516 0.515 0.499 | length of a push 2.91 3.65 2.94 1.91 3.55 2.99 1.80 1.98 3.63 4.10 4.77 1.84 1.82 1.80 | way the links went 0.732 0.844 0.747 0.618 1.271 1.228 0.957 1.038 1.318 1.049 0.826 0.887 0.879 0.906 | 72 s
+12-30 06:24 c5 part 8 | while living, right in the new 0.68 0.68 0.61 0.67 0.60 0.57 0.63 0.60 0.89 0.88 0.88 0.85 0.84 0.81 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.63 0.48 0.60 0.51 0.45 0.56 | belly empty 0.03 0.05 0.07 0.04 0.06 0.11 0.04 0.06 0.03 0.03 0.03 0.04 0.04 0.04 | 78 s, learning 29 s, dreaming 0 s | broken 0
+   kprw/0/2e-5/turn*5+grow+news       childhood 0.752 (-0.001) worst 2-0.01 H-0.01 R-0.01 | ^ 0.772 k 0.783 p 0.704 r 0.787 w 0.710
+   kprw/0/2e-5/turn*5+grow+news       childhood 0.750 (-0.003) worst G-0.02 N-0.01 H-0.01 | ^ 0.772 k 0.771 p 0.687 r 0.793 w 0.705
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel childhood 0.751 (-0.001) worst G-0.02 y-0.00 I-0.00 | ^ 0.738 k 0.725 p 0.647 r 0.744 w 0.648
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel childhood 0.752 (+0.000) worst P-0.01 9-0.01 y-0.00 | ^ 0.745 k 0.722 p 0.649 r 0.748 w 0.651
+   kprw/0/2e-5/turn*5+grow+news@still childhood 0.748 (-0.004) worst R-0.04 H-0.01 I-0.01 | ^ 0.718 k 0.766 p 0.676 r 0.767 w 0.673
+   kprw/0/2e-5/turn*5+grow+news@still childhood 0.750 (-0.002) worst I-0.03 9-0.02 H-0.02 | ^ 0.743 k 0.775 p 0.676 r 0.767 w 0.676
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.752 (-0.000) worst H-0.01 P-0.01 R-0.01 | ^ 0.777 k 0.733 p 0.660 r 0.761 w 0.662
+   kprw/0/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.753 (+0.001) worst H-0.01 P-0.01 m-0.01 | ^ 0.762 k 0.724 p 0.651 r 0.751 w 0.658
+   ^/.25/2e-5/turn*5+grow+news@still  childhood 0.749 (-0.003) worst G-0.05 P-0.02 A-0.01 | ^ 0.828 k 0.680 p 0.612 r 0.711 w 0.609
+   ^/.25/2e-5/turn*5+grow+news@still  childhood 0.754 (+0.002) worst 9-0.02 P-0.00 y-0.00 | ^ 0.826 k 0.684 p 0.618 r 0.720 w 0.617
+   ^/.25/2e-5/turn*5+grow+news@still  childhood 0.752 (-0.000) worst 9-0.01 P-0.01 A-0.01 | ^ 0.814 k 0.687 p 0.617 r 0.720 w 0.614
+   ^/.25/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.754 (+0.002) worst K-0.00 I-0.00 R-0.00 | ^ 0.767 k 0.676 p 0.606 r 0.712 w 0.599
+   ^/.25/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.752 (+0.000) worst 9-0.01 y-0.00 R-0.00 | ^ 0.784 k 0.676 p 0.608 r 0.708 w 0.599
+   ^/.25/2e-5/turn*5+grow+news@kept@nofeel@still childhood 0.750 (-0.002) worst G-0.02 P-0.01 2-0.01 | ^ 0.779 k 0.680 p 0.603 r 0.706 w 0.602
+END c5
+ 0.00 0.06 0.07 | share of looks below half 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.006 0.007 0.008 0.005 0.010 0.010 | made to point it points at the food 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.93 0.93 0.93 0.93 0.93 0.93

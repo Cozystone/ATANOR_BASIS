@@ -1,0 +1,15 @@
+2026-12-30 06:24:31 begins
+1280 flails, touched 0.048, 16 ms for three pictures | 42 s
+height of the hand while out, tenths: [0.013 0.015 0.015 0.048 0.089 0.153 0.22  0.31  0.414 0.561 0.723] 
+how far the joints stayed behind, tenths: [0.017 0.033 0.039 0.043 0.049 0.055 0.066 0.075 0.114 0.169 0.372]
+stayed behind by more than 0.03: 0.94 of the flails, of them low 0.29; of the low ones 0.94
+stayed behind by more than 0.05: 0.58 of the flails, of them low 0.42; of the low ones 0.84
+stayed behind by more than 0.08: 0.28 of the flails, of them low 0.71; of the low ones 0.68
+stayed behind by more than 0.12: 0.19 of the flails, of them low 0.84; of the low ones 0.54
+stayed behind by more than 0.2: 0.07 of the flails, of them low 1.00; of the low ones 0.24
+where I see my hand and where it is, dots apart: median 53.5, no end found 0.00; offset left [40.2 27.6], right [-41.1  24.3]
+128 flails, 2 touches seen | from touches alone meets the wished one 0.093, pressing on 0.117 (anything 0.13) | 28 looks at the hand on something hard: 0.297, pressing on 0.347 (anything 0.42) | both: 0.292, pressing on 0.342 (anything 0.43) | 81 s
+256 flails, 6 touches seen | from touches alone meets the wished one 0.207, pressing on 0.258 (anything 0.37) | 62 looks at the hand on something hard: 0.340, pressing on 0.400 (anything 0.46) | both: 0.358, pressing on 0.403 (anything 0.47) | 123 s
+512 flails, 11 touches seen | from touches alone meets the wished one 0.413, pressing on 0.425 (anything 0.48) | 105 looks at the hand on something hard: 0.317, pressing on 0.365 (anything 0.40) | both: 0.375, pressing on 0.407 (anything 0.44) | 165 s
+1280 flails, 37 touches seen | from touches alone meets the wished one 0.467, pressing on 0.497 (anything 0.57) | 341 looks at the hand on something hard: 0.390, pressing on 0.458 (anything 0.49) | both: 0.585, pressing on 0.648 (anything 0.67) | 206 s
+2026-12-30 06:27:57 ends after 206 s

@@ -1,0 +1,66 @@
+06:21:46 new lives in childhood, mean square of the miss by looks 1-4 / 4-8 / 8-16 / 16-32 / 32-64: one5 4286 1.25 0.90 0.72 0.53 0.40 | one5 4283 1.29 0.98 0.84 0.58 0.45 | one5 4285 1.22 0.99 0.81 0.64 0.53
+06:21:52 measured, Gauss's law one5 4286 | a new life misses by 1.31 (square), as sure as 0.3 looks | "lately" is 7 acts | rooms change once in 64 looks
+06:21:52 measured, Gauss's law one5 4283 | a new life misses by 1.46 (square), as sure as 0.2 looks | "lately" is 7 acts | rooms change once in 64 looks
+06:21:52 measured, Gauss's law one5 4285 | a new life misses by 1.30 (square), as sure as 0.3 looks | "lately" is 7 acts | rooms change once in 64 looks
+06:21:52 strands 128 dice 7301 | a share of rooms that change of one in 1e9 stands for nothing let go
+06:22:58 the nine pairs as they are
+  one5 4286 -     uncut, had to take one: first room last half 0.92 | later rooms 4-8 0.41 8-16 0.51 16-32 0.72 last half 0.87 by the hand 0.73 | long room 32-64 0.94 64-128 0.93 128-192 0.92 by the hand 0.87
+  one5 4286 own   uncut, had to take one: first room last half 0.91 | later rooms 4-8 0.41 8-16 0.50 16-32 0.79 last half 0.88 by the hand 0.76 | long room 32-64 0.88 64-128 0.88 128-192 0.85 by the hand 0.79
+  one5 4286 4286  uncut, had to take one: first room last half 0.89 | later rooms 4-8 0.38 8-16 0.53 16-32 0.77 last half 0.86 by the hand 0.74 | long room 32-64 0.89 64-128 0.88 128-192 0.85 by the hand 0.79
+  one5 4283 -     uncut, had to take one: first room last half 0.87 | later rooms 4-8 0.41 8-16 0.48 16-32 0.68 last half 0.84 by the hand 0.74 | long room 32-64 0.84 64-128 0.84 128-192 0.84 by the hand 0.79
+  one5 4283 own   uncut, had to take one: first room last half 0.87 | later rooms 4-8 0.38 8-16 0.51 16-32 0.76 last half 0.87 by the hand 0.79 | long room 32-64 0.85 64-128 0.83 128-192 0.83 by the hand 0.77
+  one5 4283 4286  uncut, had to take one: first room last half 0.88 | later rooms 4-8 0.42 8-16 0.50 16-32 0.75 last half 0.86 by the hand 0.74 | long room 32-64 0.88 64-128 0.87 128-192 0.85 by the hand 0.81
+  one5 4285 -     uncut, had to take one: first room last half 0.95 | later rooms 4-8 0.39 8-16 0.53 16-32 0.73 last half 0.91 by the hand 0.86 | long room 32-64 0.94 64-128 0.95 128-192 0.91 by the hand 0.89
+  one5 4285 own   uncut, had to take one: first room last half 0.95 | later rooms 4-8 0.45 8-16 0.59 16-32 0.84 last half 0.94 by the hand 0.91 | long room 32-64 0.94 64-128 0.92 128-192 0.91 by the hand 0.90
+  one5 4285 4286  uncut, had to take one: first room last half 0.93 | later rooms 4-8 0.44 8-16 0.58 16-32 0.83 last half 0.93 by the hand 0.89 | long room 32-64 0.95 64-128 0.92 128-192 0.92 by the hand 0.90
+06:23:59 D, the crossed hand
+  one5 4286 -     uncut, had to take one: first room last half 0.39 | later rooms 4-8 0.46 8-16 0.44 16-32 0.44 last half 0.45 by the hand 0.89 | long room 32-64 0.39 64-128 0.38 128-192 0.39 by the hand 0.99
+  one5 4286 own   uncut, had to take one: first room last half 0.36 | later rooms 4-8 0.44 8-16 0.45 16-32 0.45 last half 0.45 by the hand 0.89 | long room 32-64 0.39 64-128 0.40 128-192 0.41 by the hand 1.00
+  one5 4286 4286  uncut, had to take one: first room last half 0.39 | later rooms 4-8 0.43 8-16 0.46 16-32 0.46 last half 0.47 by the hand 0.85 | long room 32-64 0.35 64-128 0.36 128-192 0.35 by the hand 1.00
+  one5 4283 -     uncut, had to take one: first room last half 0.36 | later rooms 4-8 0.39 8-16 0.41 16-32 0.39 last half 0.40 by the hand 0.93 | long room 32-64 0.37 64-128 0.37 128-192 0.38 by the hand 1.00
+  one5 4283 own   uncut, had to take one: first room last half 0.33 | later rooms 4-8 0.41 8-16 0.40 16-32 0.40 last half 0.40 by the hand 0.94 | long room 32-64 0.32 64-128 0.33 128-192 0.34 by the hand 1.00
+  one5 4283 4286  uncut, had to take one: first room last half 0.34 | later rooms 4-8 0.39 8-16 0.38 16-32 0.39 last half 0.41 by the hand 0.93 | long room 32-64 0.36 64-128 0.37 128-192 0.37 by the hand 1.00
+  one5 4285 -     uncut, had to take one: first room last half 0.37 | later rooms 4-8 0.43 8-16 0.42 16-32 0.44 last half 0.45 by the hand 0.92 | long room 32-64 0.35 64-128 0.37 128-192 0.38 by the hand 1.00
+  one5 4285 own   uncut, had to take one: first room last half 0.40 | later rooms 4-8 0.47 8-16 0.45 16-32 0.46 last half 0.47 by the hand 0.90 | long room 32-64 0.41 64-128 0.42 128-192 0.41 by the hand 1.00
+  one5 4285 4286  uncut, had to take one: first room last half 0.36 | later rooms 4-8 0.43 8-16 0.39 16-32 0.42 last half 0.43 by the hand 0.89 | long room 32-64 0.38 64-128 0.37 128-192 0.38 by the hand 1.00
+06:25:10 slip .1
+  one5 4286 -     uncut, had to take one: first room last half 0.94 | later rooms 4-8 0.37 8-16 0.47 16-32 0.64 last half 0.84 by the hand 0.64 | long room 32-64 0.94 64-128 0.94 128-192 0.95 by the hand 0.83
+  one5 4286 own   uncut, had to take one: first room last half 0.92 | later rooms 4-8 0.40 8-16 0.49 16-32 0.74 last half 0.88 by the hand 0.69 | long room 32-64 0.90 64-128 0.90 128-192 0.90 by the hand 0.78
+  one5 4286 4286  uncut, had to take one: first room last half 0.91 | later rooms 4-8 0.39 8-16 0.50 16-32 0.74 last half 0.88 by the hand 0.68 | long room 32-64 0.90 64-128 0.88 128-192 0.88 by the hand 0.75
+  one5 4283 -     uncut, had to take one: first room last half 0.89 | later rooms 4-8 0.39 8-16 0.45 16-32 0.61 last half 0.81 by the hand 0.63 | long room 32-64 0.87 64-128 0.88 128-192 0.89 by the hand 0.80
+  one5 4283 own   uncut, had to take one: first room last half 0.88 | later rooms 4-8 0.42 8-16 0.49 16-32 0.73 last half 0.88 by the hand 0.70 | long room 32-64 0.88 64-128 0.90 128-192 0.90 by the hand 0.80
+  one5 4283 4286  uncut, had to take one: first room last half 0.90 | later rooms 4-8 0.41 8-16 0.49 16-32 0.72 last half 0.86 by the hand 0.69 | long room 32-64 0.88 64-128 0.90 128-192 0.90 by the hand 0.78
+  one5 4285 -     uncut, had to take one: first room last half 0.97 | later rooms 4-8 0.40 8-16 0.48 16-32 0.64 last half 0.84 by the hand 0.74 | long room 32-64 0.98 64-128 0.97 128-192 0.98 by the hand 0.89
+  one5 4285 own   uncut, had to take one: first room last half 0.96 | later rooms 4-8 0.41 8-16 0.54 16-32 0.82 last half 0.93 by the hand 0.83 | long room 32-64 0.95 64-128 0.95 128-192 0.95 by the hand 0.87
+  one5 4285 4286  uncut, had to take one: first room last half 0.94 | later rooms 4-8 0.41 8-16 0.56 16-32 0.81 last half 0.92 by the hand 0.82 | long room 32-64 0.96 64-128 0.95 128-192 0.95 by the hand 0.87
+06:26:04 slip .3
+  one5 4286 -     uncut, had to take one: first room last half 0.94 | later rooms 4-8 0.36 8-16 0.43 16-32 0.53 last half 0.76 by the hand 0.49 | long room 32-64 0.94 64-128 0.97 128-192 0.98 by the hand 0.72
+  one5 4286 own   uncut, had to take one: first room last half 0.93 | later rooms 4-8 0.38 8-16 0.46 16-32 0.66 last half 0.86 by the hand 0.55 | long room 32-64 0.93 64-128 0.93 128-192 0.92 by the hand 0.66
+  one5 4286 4286  uncut, had to take one: first room last half 0.92 | later rooms 4-8 0.38 8-16 0.46 16-32 0.63 last half 0.83 by the hand 0.51 | long room 32-64 0.92 64-128 0.90 128-192 0.90 by the hand 0.64
+  one5 4283 -     uncut, had to take one: first room last half 0.93 | later rooms 4-8 0.36 8-16 0.42 16-32 0.55 last half 0.78 by the hand 0.47 | long room 32-64 0.93 64-128 0.94 128-192 0.95 by the hand 0.68
+  one5 4283 own   uncut, had to take one: first room last half 0.90 | later rooms 4-8 0.39 8-16 0.44 16-32 0.67 last half 0.86 by the hand 0.50 | long room 32-64 0.94 64-128 0.95 128-192 0.94 by the hand 0.64
+  one5 4283 4286  uncut, had to take one: first room last half 0.93 | later rooms 4-8 0.40 8-16 0.45 16-32 0.66 last half 0.85 by the hand 0.48 | long room 32-64 0.93 64-128 0.93 128-192 0.93 by the hand 0.62
+  one5 4285 -     uncut, had to take one: first room last half 0.97 | later rooms 4-8 0.35 8-16 0.44 16-32 0.58 last half 0.79 by the hand 0.61 | long room 32-64 0.98 64-128 0.98 128-192 0.98 by the hand 0.77
+  one5 4285 own   uncut, had to take one: first room last half 0.95 | later rooms 4-8 0.37 8-16 0.48 16-32 0.73 last half 0.90 by the hand 0.68 | long room 32-64 0.95 64-128 0.96 128-192 0.97 by the hand 0.77
+  one5 4285 4286  uncut, had to take one: first room last half 0.96 | later rooms 4-8 0.40 8-16 0.51 16-32 0.73 last half 0.90 by the hand 0.70 | long room 32-64 0.96 64-128 0.96 128-192 0.97 by the hand 0.76
+06:27:11 noise .1
+  one5 4286 -     uncut, had to take one: first room last half 0.72 | later rooms 4-8 0.34 8-16 0.41 16-32 0.48 last half 0.58 by the hand 0.40 | long room 32-64 0.69 64-128 0.69 128-192 0.70 by the hand 0.50
+  one5 4286 own   uncut, had to take one: first room last half 0.65 | later rooms 4-8 0.35 8-16 0.42 16-32 0.53 last half 0.60 by the hand 0.41 | long room 32-64 0.67 64-128 0.66 128-192 0.64 by the hand 0.46
+  one5 4286 4286  uncut, had to take one: first room last half 0.70 | later rooms 4-8 0.35 8-16 0.43 16-32 0.53 last half 0.60 by the hand 0.43 | long room 32-64 0.65 64-128 0.62 128-192 0.62 by the hand 0.43
+  one5 4283 -     uncut, had to take one: first room last half 0.68 | later rooms 4-8 0.34 8-16 0.39 16-32 0.46 last half 0.57 by the hand 0.38 | long room 32-64 0.65 64-128 0.67 128-192 0.68 by the hand 0.44
+  one5 4283 own   uncut, had to take one: first room last half 0.66 | later rooms 4-8 0.38 8-16 0.40 16-32 0.48 last half 0.60 by the hand 0.39 | long room 32-64 0.65 64-128 0.66 128-192 0.65 by the hand 0.44
+  one5 4283 4286  uncut, had to take one: first room last half 0.65 | later rooms 4-8 0.38 8-16 0.41 16-32 0.51 last half 0.60 by the hand 0.42 | long room 32-64 0.62 64-128 0.66 128-192 0.65 by the hand 0.41
+  one5 4285 -     uncut, had to take one: first room last half 0.75 | later rooms 4-8 0.37 8-16 0.42 16-32 0.47 last half 0.59 by the hand 0.54 | long room 32-64 0.73 64-128 0.78 128-192 0.80 by the hand 0.75
+  one5 4285 own   uncut, had to take one: first room last half 0.73 | later rooms 4-8 0.37 8-16 0.41 16-32 0.50 last half 0.66 by the hand 0.60 | long room 32-64 0.74 64-128 0.77 128-192 0.79 by the hand 0.75
+  one5 4285 4286  uncut, had to take one: first room last half 0.73 | later rooms 4-8 0.38 8-16 0.43 16-32 0.53 last half 0.66 by the hand 0.60 | long room 32-64 0.73 64-128 0.77 128-192 0.78 by the hand 0.74
+06:28:03 room 8
+  one5 4286 -     uncut, had to take one: first room last half 0.85 | later rooms 4-8 0.59 8-16 0.81 16-32 0.84 last half 0.84 by the hand 0.74 | long room 32-64 0.87 64-128 0.87 128-192 0.86 by the hand 0.75
+  one5 4286 own   uncut, had to take one: first room last half 0.83 | later rooms 4-8 0.61 8-16 0.79 16-32 0.85 last half 0.83 by the hand 0.71 | long room 32-64 0.85 64-128 0.84 128-192 0.84 by the hand 0.72
+  one5 4286 4286  uncut, had to take one: first room last half 0.85 | later rooms 4-8 0.61 8-16 0.79 16-32 0.84 last half 0.83 by the hand 0.72 | long room 32-64 0.85 64-128 0.85 128-192 0.86 by the hand 0.75
+  one5 4283 -     uncut, had to take one: first room last half 0.85 | later rooms 4-8 0.73 8-16 0.84 16-32 0.84 last half 0.85 by the hand 0.77 | long room 32-64 0.85 64-128 0.85 128-192 0.85 by the hand 0.77
+  one5 4283 own   uncut, had to take one: first room last half 0.86 | later rooms 4-8 0.78 8-16 0.83 16-32 0.86 last half 0.85 by the hand 0.77 | long room 32-64 0.85 64-128 0.85 128-192 0.85 by the hand 0.77
+  one5 4283 4286  uncut, had to take one: first room last half 0.85 | later rooms 4-8 0.73 8-16 0.82 16-32 0.85 last half 0.86 by the hand 0.79 | long room 32-64 0.86 64-128 0.87 128-192 0.85 by the hand 0.78
+  one5 4285 -     uncut, had to take one: first room last half 0.84 | later rooms 4-8 0.72 8-16 0.83 16-32 0.85 last half 0.86 by the hand 0.79 | long room 32-64 0.88 64-128 0.87 128-192 0.86 by the hand 0.78
+  one5 4285 own   uncut, had to take one: first room last half 0.87 | later rooms 4-8 0.74 8-16 0.82 16-32 0.85 last half 0.86 by the hand 0.78 | long room 32-64 0.85 64-128 0.85 128-192 0.86 by the hand 0.78
+  one5 4285 4286  uncut, had to take one: first room last half 0.85 | later rooms 4-8 0.75 8-16 0.84 16-32 0.85 last half 0.85 by the hand 0.77 | long room 32-64 0.85 64-128 0.85 128-192 0.85 by the hand 0.77
+06:28:03 END 385 s

@@ -1,0 +1,13 @@
+the home of the life seat  | the child of the home with her memory | 16 lives a way, 2400 looks in 6 parts, dice 21, when from core, trace 0.9 x 0.8 | 31 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+recall ear             | 0.70 0.77 0.76 0.74 0.79 0.74 | 0.12 0.15 0.19 0.19 0.18 0.22 | 0.95 1.00 | 0.16 | 0.38 | 0.89 | 0.99
+recall ear mute        | 0.54 0.53 0.50 0.51 0.54 0.48 | 0.00 0.00 0.00 0.00 0.00 0.00 |   -    -  |   -  | 0.10 |   -  | 0.00
+recall ear nobody      | 0.54 0.52 0.52 0.50 0.52 0.50 | 0.08 0.06 0.05 0.05 0.04 0.03 | 0.92 1.00 | 0.21 | 0.12 |   -  | 0.00
+recall ear other       | 0.68 0.70 0.70 0.70 0.70 0.71 | 0.08 0.07 0.05 0.04 0.04 0.03 | 0.91 1.00 | 0.20 | 0.37 | 0.81 | 0.99
+recall ear void        | 0.74 0.81 0.83 0.58 0.55 0.51 | 0.14 0.17 0.22 0.31 0.17 0.13 | 0.90 0.01 | 0.01 | 0.14 | 0.38 | 0.23
+recall ear deaf        | 0.76 0.93 0.95 0.94 0.94 0.94 | 0.15 0.19 0.22 0.21 0.23 0.23 | 0.85 1.00 | 0.38 | 0.51 | 0.30 | 1.00
+recall ear noheed      | 0.76 0.86 0.90 0.95 0.95 0.94 | 0.15 0.20 0.21 0.23 0.23 0.22 | 0.90 1.00 | 0.36 | 0.55 | 0.84 | 1.00
+last ear               | 0.57 0.58 0.57 0.57 0.60 0.59 | 0.09 0.08 0.07 0.08 0.06 0.07 | 0.57 0.86 | 0.10 | 0.24 | 0.93 | 0.89
+often ear              | 0.64 0.65 0.64 0.65 0.70 0.67 | 0.12 0.13 0.13 0.12 0.13 0.17 | 0.41 0.52 | 0.14 | 0.33 | 0.82 | 1.00
+table ear              | 0.78 0.83 0.81 0.76 0.83 0.80 | 0.17 0.19 0.21 0.20 0.18 0.17 | 1.00 1.00 | 0.28 | 0.42 | 0.79 | 1.00
+how much she heeds what a sound means, one number {'recall ear': [7.36, 'lowest tenth', 0.5, 'highest', 13.3], 'recall ear mute': [3.2, 'lowest tenth', -4.0, 'highest', 10.7], 'recall ear nobody': [0.95, 'lowest tenth', -6.3, 'highest', 8.1], 'recall ear other': [6.82, 'lowest tenth', -3.5, 'highest', 12.7], 'recall ear void': [2.77, 'lowest tenth', -3.4, 'highest', 8.8], 'recall ear deaf': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'recall ear noheed': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'last ear': [7.36, 'lowest tenth', -1.3, 'highest', 11.9], 'often ear': [5.52, 'lowest tenth', -6.9, 'highest', 12.2], 'table ear': [4.77, 'lowest tenth', -2.1, 'highest', 12.0]}

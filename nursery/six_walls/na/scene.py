@@ -23,7 +23,7 @@ class Scene:
         c = s.code(look); M, n, w = c.shape
         if s.lot is not None: c = torch.where(s.lot, c[..., torch.randperm(w, generator=s.g).to(c.device)], c)      # the mindless twin: at every look another address, drawn by lot
         q = c.reshape(M * n, w); new = ((q * s.at).sum(1) < SAME) & (q.sum(1) > 0); s.go = torch.zeros(M * n, device=c.device); s.known = torch.ones(M * n, device=c.device); f = s.flat(st) if new.any() else None; seen_ = f.view(M * n, -1).clone() if f is not None else None
-        for ix in new.nonzero()[:, 0].split(32):
+        for ix in new.nonzero()[:, 0].split(32) if f is not None else ():
             T, P, old, qx = s.T[ix], s.P[ix], s.at[ix][:, :, None], q[ix][:, :, None]; had = (old.sum((1, 2), keepdim=True) > 0).float()
             Pc = torch.bmm(P, old); l = torch.bmm(old.mT, Pc).clamp(min=1e-6); T.baddbmm_(s.held[ix][:, :, None] - torch.bmm(T, old), (Pc / l * had).mT); P.baddbmm_(Pc * ((l - 1).clamp(min=0) / l ** 2) * had, Pc.mT, alpha=-1.); s.T[ix], s.P[ix] = T, P      # leave: afterwards this view is known (one part in P0 is left open, however often he has been here: no counting of visits)
             lev = torch.bmm(qx.mT, torch.bmm(P, qx))[:, 0, 0]; kn = (1 - lev / P0).clamp(0, 1); seen = torch.minimum(q[ix], 2 * s.just.view(M * n, w)[ix]).sum(-1) / q[ix].sum(-1); go = kn ** s.sharp * (1 - seen).clamp(0, 1); s.go[ix], s.known[ix] = go, kn
