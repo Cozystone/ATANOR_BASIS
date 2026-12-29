@@ -153,6 +153,13 @@ def plan(d):      # the visits of part d: a letter for every copy at every visit
             new_, s_ = KINDS[m][min((d - 1) // PER, len(KINDS[m]) - 1)], float(OLD[m]); off = (at % (EVEN * V)) >= (1 - s_) * EVEN * V if '@once' in RULE[m] else (at % 56) >= (1 - s_) * 56 if '@hour' in RULE[m] else (i + .5) / V < s_; row.append((NEWK[m] if NEWK[m] and o[i] % 2 else (mute if '@mute' in RULE[m] else said if '@said' in RULE[m] else child)[o[i]]) if off or new_ == '-' else new_)
         out.append(''.join(row))
     return out
+if os.environ.get('NIGHTOF'):
+    import nights; d_ = os.environ['NIGHTOF']; NF, RATE, ASKS, MANY = os.environ.get('NIGHT', 'n'), float(os.environ.get('RATE', 1e-4)), int(os.environ.get('ASKS', 60)), int(os.environ.get('MANY', 32)); born_, _ = exam(); Q_ = torch.load(f'{W}/{d_}.pt', map_location='cpu', weights_only=False); assert len(Q_) == M; y_ = E.named(th)
+    for m in range(M): [y_[k][m].copy_(v.to(DEV)) for k, v in Q_[m].items()]
+    assert all(float((y_[k][m] - v.to(DEV)).abs().max()) == 0 for m in range(M) for k, v in Q_[m].items()) and float((E.named(th)['cell.weight_hh_l0'][0] - Q_[0]['cell.weight_hh_l0'].to(DEV)).abs().max()) == 0; eve_, _ = exam(); Z_ = np.load(f"{W}/moments_{d_[1:]}.npz"); D_, B_ = torch.from_numpy(Z_['x']).to(DEV).transpose(0, 1), torch.from_numpy(Z_['before']).to(DEV).transpose(0, 1); own_ = (D_[..., 59:63].clamp(min=1e-9).log() - D_[..., 63:67]).softmax(2); gn = torch.Generator(device=DEV).manual_seed(DICE * 1000 + 7); dream = nights.two_looks(B_, D_[..., :51], own_, MANY, gn) if NF == '2' else nights.of_the_day(D_[..., :51], own_, MANY, gn)      # own_: what her brain alone leant to, without what her ear added
+    t_ = time.time(); a, b = nights.night(J, OP, E.named, th, TURN, dream, steps=ASKS, rate=torch.full((M,), RATE), still=FROZEN[:, None] & CORE[None]); aft_, _ = exam(); torch.save([{k_: v[m].clone().cpu() for k_, v in E.named(th).items()} for m in range(M)], f'{W}/{d_}{NF}.pt'); print(time.strftime('%m-%d %H:%M'), TAG, 'a night after', d_, '| form', NF, 'rate', RATE, 'asks', ASKS, 'many', MANY, f'| {time.time() - t_:.0f} s', flush=True)
+    for m in range(M): print(f'   {ARMS[m]:34s} empty mind from the day {float(a[m]):.2f} > {float(b[m]):.2f} | childhood at birth {born_[:, m].mean():.3f}, evening {(eve_ - born_)[:, m].mean():+.3f}, after the night {(aft_ - born_)[:, m].mean():+.3f}, worst ' + ' '.join('%s%+.2f' % (CHILD[i], (aft_ - born_)[i, m]) for i in (aft_ - born_)[:, m].argsort()[:3]), flush=True)
+    sys.exit()
 brain = lambda: {k: v.contiguous().numpy() for k, v in E.named(th.cpu()).items()}
 pipe = rf'\\.\pipe\{TAG}_{os.getpid()}'; hear = Listener(pipe, family='AF_PIPE'); ps = subprocess.Popen([sys.executable, os.environ.get('FLOCK', 'WORK/life_home/home_flock5.py'), pipe, str(M), str(DICE), os.environ.get('THREADS', '4')]); C = hear.accept(); assert C.recv() == 'up'
 SEE, EVE = [int(x) for x in os.environ.get('SEE', '1,2,4').split(',') if x], int(os.environ.get('EVE', 8)); base = None
@@ -168,7 +175,7 @@ for d in range(1, PARTS + 1):
         if i == 0: C.send((brain(), P[:V]))
         L, y, st_ = C.recv(); st_ = [kept_engine.pack([torch.from_numpy(z_) for z_ in s_]) for s_ in st_]; begin = [st_[0]] if HELD[0] is None else [HELD[0], *st_[:-1]]; HELD[0] = st_[-1]      # the memories at the looks from which the stretches begin: the last quarter-hour of the span before, then this one's
         if i + 1 < S: C.send((brain(), P[(i + 1) * V:(i + 2) * V]))      # the next minutes are lived while these are learnt from
-        MOM.append(L[:, 7::24].astype(np.float32)); fed += y; o_ = np.isin(L[..., 55].astype(int), [ord(c) for c in CHILD])
+        MOM.append((L[:, 7::24].astype(np.float32), L[:, 6::24, :51].astype(np.float32))); fed += y; o_ = np.isin(L[..., 55].astype(int), [ord(c) for c in CHILD])
         for j, w in enumerate((~o_, o_)): right[:, j] += torch.from_numpy((L[..., 56] * L[..., 57] * w).sum(1)); asked[:, j] += torch.from_numpy((L[..., 57] * w).sum(1))
         t1 = time.time(); learn(L if tail is None else np.concatenate([tail, L], 1), Dm, begin); tail = L[:, -WARM:].copy(); busy += time.time() - t1
     assert not bool(FROZEN.any()) or float((th - W0)[FROZEN][:, CORE].abs().max()) < 1e-7, 'the core that should stand still has moved'
@@ -177,6 +184,6 @@ for d in range(1, PARTS + 1):
         if TURN and bool(grow.any()): TURN.evening(grow)
         keep = (W0 + SA * (1 - SB / (SA ** 2).clamp(min=1e-20)).clamp(min=0))[sieve]; th[sieve] = keep; older.lerp_(th, follow * (1 - .5 * half[:, None].float())); th[half] = older[half]; LAST.copy_(th)
     torch.save(dict(part=d, th=th.cpu(), U2=U2.cpu(), U3=U3.cpu(), arms=ARMS), f'{W}/now.part'); os.replace(f'{W}/now.part', f'{W}/now.pt')
-    if str(d) in os.environ.get('KEEPD', str(PARTS)).split(','): torch.save([{k_: v[m].clone().cpu() for k_, v in E.named(th).items()} for m in range(M)], f'{W}/d{d}.pt'); np.savez_compressed(f'{W}/moments_{d}.npz', x=np.concatenate(MOM, 1)); MOM.clear()
+    if str(d) in os.environ.get('KEEPD', str(PARTS)).split(','): torch.save([{k_: v[m].clone().cpu() for k_, v in E.named(th).items()} for m in range(M)], f'{W}/d{d}.pt'); np.savez_compressed(f'{W}/moments_{d}.npz', x=np.concatenate([x_ for x_, _ in MOM], 1), before=np.concatenate([b_ for _, b_ in MOM], 1)); MOM.clear()
     if d % EVE == 0 or (d - 1) % PER + 1 in SEE: tell(d, f'| while living, right in the new {f(right[:, 0] / asked[:, 0].clamp(min=1))} in the old {f(right[:, 1] / asked[:, 1].clamp(min=1))} | belly empty {f(fed / PART)} | {time.time() - t0:.0f} s, learning {busy:.0f} s, dreaming {slept:.0f} s' + (f' | older self heard at {sum(share[-8:]) / len(share[-8:]):.2f} of the looks' if share else ''))
 C.send(None); ps.wait(); print('END', TAG, flush=True)

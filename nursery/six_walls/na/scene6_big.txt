@@ -1,0 +1,5 @@
+room: waiting, place 8 of 8 (97 of 116 GB committed, card 8.2 GB)
+room: waiting, place 2 of 8 (97 of 116 GB committed, card 8.1 GB)
+room: in (96 of 116 GB committed, card 0.0 GB, need 2.5/0)
+ 200 of own | again 0.94 (0.94) | .97 0.84 (0.86) | .9 0.15 (0.21) | one other 0.03 (0.05) | one hidden 0.06 (0.11) || called though never seen: one thing shared (0.01) new (0.01)
+ 400 of own | again 0.94 (0.94) | .97 0.18 (0.34) | .9 0.01 (0.03) | one other 0.00 (0.01) | one hidden 0.00 (0.02) || called though never seen: one thing shared (0.00) new  (0.00)

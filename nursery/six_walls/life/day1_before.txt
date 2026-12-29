@@ -1,14 +1,24 @@
-day1, 12-30, written before it goes to the door (seat life).  The first day of learning in a home where everything carries: ga's house of 07:08 (belly .05, food moves at one touch in 8, one move in four goes under a glass for 60 looks, she may take once (a hand on an open thing that is not the food closes the food), whoever answered is busy for 4 looks, what he tells is true and only of what she can have), her new ear and mouth in one sheet (mouth/ear_memory.py), every look by one_child.Being.look, food going round one way.
-Sixteen copies, dice 91, 8 parts of 6,144 looks, trainer home_life11.py (what the ear added to the hand is in the lesson, and only the brain is pushed), walker home_flock5.py.
-  1-4 the child with her memory   5-8 birth 4283   9-12 birth 4284   13-16 birth 4285 (these with a newborn memory)
-  in every four:  ㅏ core still, ㅑ core still, ㅏ core free, ㅑ core free     (ㅏ red yellow blue, ㅑ red blue yellow)     law turn*5+grow+news, with or without @still
-Beside them, all links still: the same four births, both ways round, 8 lives each, as many looks, the same home and dice (home_flock5.py TRY).
-Asked (the lead, 07:09): does the call stay or grow (the first one and the later ones) ; does she live better than the twin whose links stand still ; is childhood within .01 ; and, in the evening, when food has left, is the first other thing the food.
-Lines:
-  A the call       every copy with its own links, memory, ear and home as they are at the end of the day, 48 lives each: 300 looks in which nobody calls, then a visitor.  First call .70 or more and later ones .80 or more in 14 of 16, and in the mean of a birth not more than .05 under its still twins
-  B better         wholeness in part 8 at .02 or more above the still twins of the same birth and way round, 12 of 16
-  C childhood      every copy -.01 or better in the mean, no kind of room under -.05
-  D the order      in part 8 the first other thing is the food at .15 or more above the still twins, 12 of 16 ; and in the links (order.py: home never seen, newborn memory) the ㅑ copy leans above the ㅏ copy in all 8 pairs, the means .60 apart
-  E it still hears the learnt brains, frozen, in new lives: the deaf twin at .05 or more under the whole in the mean of each birth.  A day must not teach her to stop her ears
-  F the core       free stands beside still if it is not worse by more than .02 in wholeness, .05 in calls, .01 in childhood
-I expect: A 6 in 10, B 6, C 8, D 7, E 6, F 5 in 10.
+day1, 12-30, written at 07:33 before it goes to the door (seat life ; lines B1 B2 B3 are ga's of 07:24, the twin of the lot home, the deaf twin and the turning round of the order are the lead's of 07:19 and 07:22 ; it takes the place of day1_before_0717.txt, which never ran).
+THE HOME  ga's house of 07:08: belly .05 a look, food moves at one touch in 8, one move in four goes under a glass for 60 looks, she may take once (a hand on an open thing that is not the food closes the food), whoever answered is busy for 4 looks, what he tells is true and only of what she can have.  And food goes round in ONE ORDER, a child's own, all day.
+HER EAR   mouth/ear_memory.py with nothing told of word numbers and nothing of the lamp (raw, hers): one sheet for hearing and for saying, how much she heeds a sound is learnt from her belly.
+SIXTEEN COPIES  dice 91, every look by one_child.Being.look, trainer home_life11.py (what the ear added to the hand is in the lesson, only the brain is pushed), 12 parts of 6,144 looks.  Four births: the child with her memory, 4283 4284 4285 with a newborn one.  Each birth four times, law turn*5+grow+news@kept (07:40, before it ran: @kept, every stretch is learnt from beginning with the memory she really had ; memory's numbers: from an empty one the push points .48-.67 along the true one even after 256 looks of warming up, and copies lay still .26 instead of .06):
+   whole   her own order (home and 4284 red yellow blue, 4283 and 4285 red blue yellow), core free
+   still   the same, core still
+   lot     the same home, but food goes on by lot: what the day gives without an order
+   deaf    as whole, but she hears nothing all day: what being called does to the call
+  Day one is parts 1 to 8.  Then the order turns round (whole, still, deaf ; nobody says so) and they live on for half a day, parts 9 to 12.
+BESIDE THEM  twins whose links all stand still, 8 lives a birth, the same homes, as many looks ; and no brain at all: ga's one line ('stays with what has just fed it, leaves what has not') and a hand that knows the order (what learning it could give at most: .985 in his plate).  The one line stands in the first row of the evening's table.
+LINES  (three births of four, unless said)
+  B1  part 8, as they live: whole above the one line by more than .05 AND above her still twin by more than .02
+  B2  the lot twin does not rise like that: the rise of whole over its still twin is more than .02 above the rise of lot over the still twin of the lot home
+  B3  only the links: day one's brains, memory and ear newborn, 3,600 looks, last third: B1 again ; and she is better in her own order than in the other one by more than .02
+      how far she came: (lived - still) / (the hand that knows - still)
+  A   the call, in the evening of part 8, each copy as it is, 48 lives, 300 looks without a call and then a visitor: the first call and the later ones each not more than .10 under those of its own links of birth in the same moment
+  C   childhood: whole -.01 or better in the mean, no kind of room under -.05 (four of four)
+  D   the order turned round: in part 12 whole is again above her still twin by more than .02, and with a newborn memory now better in the new order than in the old
+  E   the learnt brains still need their ears: deaf in new lives costs more than .05
+Read beside them: still against whole (is a free core needed) ; deaf (if the call falls in whole and not in deaf, being called wears the call off even here ; then the lead is told before anything else).  After it, not in it: one night from the evening of part 8 (memory's nights.py, from the moments that are kept) for the same sixteen.
+THE ONE LINE, MENDED (written 07:55 ; mended 07:46, after the day had begun at 07:42 and before any number of the day had been looked at): my copy of ga's rule was weaker than his, .72-.75 against .85-.87, because it took a meal on a full belly for 'has not fed me' and left.  She feels food with her tongue when she is full, and so does his rule.  Mended: about .85, and the hand that knows the order .98 (small trial ; the big one is ring_hers_2.txt).  B1 and B3 are read against the MENDED rule.
+How much of the room she has filled is written beside B1: (lived - still) / (the hand that knows - still).
+At part 4 (half a day) the first call and the later ones are taken beside the deaf twin's ; if the first is more than .10 down, one line to the lead before the day goes on (it is not stopped).
+I expect: B1 6 in 10, B2 6, B3 5, A 6, C 8, D 5, E 8.

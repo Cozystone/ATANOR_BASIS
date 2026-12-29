@@ -1,0 +1,8 @@
+the home of the life seat SHARE=0.25 ONCE=1 BUSY=4 | the child of the home with her memory | foreign talk 0.1 | 24 lives a way, 4800 looks in 6 parts, dice 90, when from core, trace 0.9 x 0.8 | 47 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there | FIRST CALLS, there at once: the first after a minute without one (second half of life) ; the first three of life | CALLED ONCE at the end of life by each name, goes there: as it is, hungry
+recall ear             | 0.83 0.90 0.91 0.91 0.91 0.92 | 0.11 0.13 0.14 0.12 0.13 0.12 | 0.96 1.00 | 0.45 | 0.62 | 1.00 | 0.99 |   -  (7) ; 0.69 | 1.00 1.00
+recall ear trust       | 0.77 0.87 0.88 0.87 0.87 0.89 | 0.12 0.17 0.20 0.21 0.22 0.21 | 0.94 1.00 | 0.56 | 0.51 | 1.00 | 1.00 |   -  (6) ; 0.61 | 0.59 0.59
+recall ear nobrain     | 0.71 0.86 0.89 0.89 0.90 0.89 | 0.14 0.20 0.22 0.24 0.23 0.21 | 0.92 1.00 | 0.57 | 0.50 | 1.00 | 1.00 |   -  (7) ; 0.22 | 1.00 1.00
+recall ear trust void  | 0.79 0.86 0.87 0.50 0.50 0.50 | 0.13 0.18 0.23 0.21 0.07 0.04 | 0.96 0.01 | 0.01 | 0.12 | 0.22 | 0.11 | 0.27 (81) ; 0.62 | 0.44 0.44
+how much she heeds what a sound means, one number {'recall ear': [7.39, 'lowest tenth', 6.3, 'highest', 9.0], 'recall ear trust': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'recall ear nobrain': [10.68, 'lowest tenth', 9.7, 'highest', 11.6], 'recall ear trust void': [0.0, 'lowest tenth', 0.0, 'highest', 0.0]}
+   trust at the end, lowest tenth, middle, highest: recall ear trust 1.14 1.22 1.30 | recall ear trust void 1.13 1.16 1.26

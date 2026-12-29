@@ -2195,3 +2195,40 @@ Only those who were *told* unlearnt to come.  Three have now come to the same pl
 - z cannot be solved by any one table (.58), but one who holds on to what two words mean and finds from them which feature tells the families apart reaches .91 (lead's own reckoning, 4,000 lives).  The child is above every table at birth and below that one.  **So the first verdict stays a plain no: z could have been learnt, and was not.**
 - The rule of the second draw asks for "best table above .95": that leaves only the easier kinds.  Kinds like z, which no table solves, are kept apart for a third, deeper test.
 
+
+### 12-30, 07:24 to 07:45 Nothing left to learn, and what ends the slope
+
+**No kind is left for the test (na, 07:24).**  Of 38 kinds the child never lived in, six leave it under .75 at birth, three of these can be lived in without starving, and none of the three is solved by a single table.  Reason: the board of pairs we gave.  Whatever two clues settle, she knows as good as at birth.  A test of growth in such rooms asks a child who was born with the tables to learn the tables.
+So growth now has to be asked where *three* things must be bound, or where something stays the same from visit to visit that nobody can know at birth (words, z).
+
+- na's family of three clues (`three_clues.py`): six open for practice, thirteen closed.  Taken as built (parity: what a thing is worth hangs on (second + third) mod 3), one who knows which three and fills in the table by touching reaches .98-1.00 in the looks that are counted, binding two gives .33-.34.  Room .55 to .65, **and no step on the way**: neither one clue nor two say anything.
+- A second family with steps (usually this shape ; when that bell rings another ; when the thing happens to stand in that place yet another).  na priced it with brainless minds before any child saw it and found three of its six rooms solved by two clues alone ; being mended.  *Rule from now on: a new room is opened to a child only after four mindless minds have been priced in it (one clue, two, knowing which three, weighing all).*
+
+**What ends the slope?** (lead's question to memory's finding that after half a day in new rooms a push hardly comes again in another life.)  The home child's brain taught in one kind by 384 lives at once (`night/calm/far.py`; a ruler, not a way to bring anybody up).  First readings, one brain, one dice, not a verdict:
+
+| visits | w, nothing held back | w, childhood held back | z | three clues without steps |
+|---|---|---|---|---|
+| 768 | +.085 | +.034 | −.014 / −.058 | +.01 / .00 |
+| 1,920 | **+.121** (six tenths of the room) | **+.089** | +.035 / −.006 | +.01 / .00 |
+
+One life of four short days has as many visits (768) and gains +.03 to +.05.  So there is room, and the body can.  What differs is the portion: a life pushes after every four visits, a thousand times ; here one push sees ninety-six visits, thirty-two times.
+Written before the next run (`night/calm/portion.sh`, 07:44): the same 768, 1,536, 3,072 visits learnt from in portions of 8, 32, 128, 384, each portion with its own best rate, half of the lives hungry in all of them.  Line: a big portion beats portion 8 by .03 or more at 768 visits under both rules.  If it does, that is what the founder said on 12-29: by day little, by night the day gathered.  If not, the end of the slope sits in the life's own program.
+
+**The joined copies, "made to pick one" (memory, 07:44; four births, F1 = core free):**
+
+| | at birth 4283 4284 4285 4286 | after four short days | rise | tenths of the room |
+|---|---|---|---|---|
+| k (lived) | .73 .76 .84 .78 | .77 .80 .86 .82 | +.04 +.04 +.02 +.04 | 2.0 2.4 2.2 2.7 |
+| p (not lived) | .64 .68 .74 .68 | .68 .73 .77 .72 | +.04 +.05 +.03 +.04 | 2.0 3.1 3.0 2.5 |
+| r (not lived) | .71 .75 .81 .76 | .74 .76 .83 .78 | +.03 +.01 +.02 +.02 | 1.0 0.4 1.1 0.8 |
+| w (not lived) | .61 .65 .69 .65 | .64 .67 .71 .68 | +.03 +.02 +.02 +.03 | 1.2 1.0 1.2 1.4 |
+
+Lines: childhood stands in all three forms ; **"+.05 in the new" falls in all three** ; home after the second night F1 4/4, F2 4/4, F3 3/4 ; home after the change F1 4/4, F2 2/4, F3 3/4 ; calls still being counted.  Three quarters of what was learnt in the room that was lived in shows in rooms that were not: finding out quickly where one's own hand leads.  The form is F1, if its first call has not fallen by more than .15.
+
+**The new ear without word numbers and without the lamp stands in torch (speech, alone):** whole .97 .96 .97 .97, sheet emptied .50 .49 .51 .49, mute .51 .49 .50 .49.
+**Deciding for oneself whether to listen (speech):** in a home where following is sometimes a loss the lines stood with one dice and one of them fell with the other (.03).  And speech broke its own reading: six plain numbers of the body (belly, fed just now, touching ..) decide just as well as the brain's inside (.76 .76 .76 .73 against .76 .79 .77 .72).  *What meshed is belly and ear, not brain and ear.*
+Next for speech: a home larger than one look (six things, three in view), where the word tells of what is not in view and has to be held until it comes.
+
+**When ear and brain disagree (maker, alone):** heard and thought together, she goes to what has just hurt her .21 of the time ; *the same moment thought without the call: .04* (fed .86).  The brain knew ; the call drowned it.  On the table of real pictures the line (all four above .45, .10 above deaf) stands with three unseen dice (.48 .55 .55 .53 ; new sheet .54 .57 .49 .60) **but a hand without a brain does .55 too**: "sound is joined to sight, by the sheet of the ear that we gave".
+
+**The first day in ga's home went in at 07:41** (sixteen copies: four births, each whole / core still / food by lot / deaf ; lines in `six_walls/life/day1_before.txt`).

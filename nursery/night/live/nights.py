@@ -7,7 +7,8 @@ Every dream begins with nothing in mind.  One look long and nothing felt is ga's
    night(J, OP, named, th, T, dream, steps, rate)     th (copies x links) is changed in place; T: a turned.Turned (or whatever has turn, W, used), T is not changed by the night; rate is told as the rate of Adam that would learn as fast to the first order; which (copies, bool): who sleeps
         walk: a Walk(T) kept by the caller from night to night (as in the nights that were read); left out: every night begins anew
         -> how far the empty mind was from what is wanted, at the first and at the last step, copy by copy (nats a look)
-Two makers of dreams, for whoever wants them (neither knows anything of any room):
+Makers of dreams, for whoever wants them (none knows anything of any room):
+   two_looks(before, X, chances, n, g)   as of_the_day, but what was just felt is in it, and the look before comes first
    of_the_day(X, chances, n, g)       moments drawn by lot from what was lived: X looks x copies x 51, chances looks x copies x 4 (the leaning she really had).  felt=False, heard=False: nothing felt, nothing heard, as in ga's first form
    as_i_am_now(J, OP, p, st, scenes)  scenes(k) gives X; what she would do there now, with the memory she has now, is what the empty mind is to learn (ga's LAW=bed: nothing of the day need be kept; it missed the line in a world that changes, 04:33)
 What was learnt tonight can be kept against the nights to come (asked for by ga, 04:50):
@@ -39,6 +40,13 @@ def of_the_day(X, chances, n=32, g=None, felt=False, heard=False):
         if not felt: x[..., 34:51] = 0.
         if not heard: x[..., 24:32] = 0.
         return x[:, None], chances[q, i[None]].transpose(0, 1)[:, None]
+    return dream
+def two_looks(before, X, chances, n=32, g=None, heard=False):      # (12-30 07:45, asked for by the seat of life: a home whose food goes in an order, "red gave nothing, so now yellow") dreams of two looks: the look before as it was seen, nothing felt, nothing asked ; then the look itself, with what was just felt, and that one is asked.  With the feeling alone, one look long, the empty mind would have touched something it never saw, which no waking life has.   before, X: moments x copies x 51, the look before every moment and the moment ; chances: moments x copies x 4
+    P, M = X.shape[:2]; i = torch.arange(M, device=X.device)
+    def dream(k):
+        q = torch.randint(0, P, (n, M), generator=g, device=g.device if g is not None else X.device).to(X.device); x = torch.stack([before[q, i[None]], X[q, i[None]]]).permute(2, 0, 1, 3).clone(); x[:, 0, :, 34:51] = 0.      # copies x 2 x n x 51
+        if not heard: x[..., 24:32] = 0.
+        w = chances[q, i[None]].transpose(0, 1); on = torch.zeros(M, 2, n, device=X.device); on[:, 1] = 1.; return x, torch.stack([torch.full_like(w, .25), w], 1), on
     return dream
 def as_i_am_now(J, OP, p, st, scenes):
     @torch.no_grad()

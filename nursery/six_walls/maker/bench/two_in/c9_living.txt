@@ -1,0 +1,8 @@
+2026-12-30 07:33:14 begins
+an old drawer shut
+an old drawer shut
+visit 1: right at a call 0.486 of 1211 (by birth 0.48 0.49 0.50 0.47) | 0.486 (of 1211; wished right 0.528) | reaches at 0.90 of the looks, touches something 0.885, goes to a real thing 0.911 and meets that one first 0.915 | arms move by themselves 0.00 | of the things there it sees 0.869, of what it takes for things 0.886 are, knows 0.08 of the cloth | saw its own fingers on something hard at 0.00 of the looks | took 0.16 for bare cloth, wrongly 0.15 of them | of what its arms met it sa | 183 s
+visit 2: right at a call 0.476 of 1073 (by birth 0.49 0.49 0.47 0.46) | 0.476 (of 1073; wished right 0.507) | reaches at 0.87 of the looks, touches something 0.871, goes to a real thing 0.906 and meets that one first 0.925 | arms move by themselves 0.00 | of the things there it sees 0.897, of what it takes for things 0.894 are, knows 0.08 of the cloth | saw its own fingers on something hard at 0.00 of the looks | took 0.16 for bare cloth, wrongly 0.14 of them | of what its arms met it sa | 352 s
+visit 3: right at a call 0.416 of 956 (by birth 0.43 0.40 0.37 0.47) | 0.416 (of 956; wished right 0.447) | reaches at 0.85 of the looks, touches something 0.837, goes to a real thing 0.862 and meets that one first 0.912 | arms move by themselves 0.00 | of the things there it sees 0.841, of what it takes for things 0.845 are, knows 0.08 of the cloth | saw its own fingers on something hard at 0.00 of the looks | took 0.18 for bare cloth, wrongly 0.15 of them | of what its arms met it saw | 517 s
+written WORK/maker/hand/diary_living_body_g5_37.npz 67607 KB
+2026-12-30 07:41:55 ends after 521 s

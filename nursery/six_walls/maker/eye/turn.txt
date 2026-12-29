@@ -1,0 +1,6 @@
+living tables: (192, 80), a thread is one thing 0.914 | 2 s
+old films beside it (1500, 3, 3, 24, 24, 3) 2 s
+the eye as it is (films)                       | a thing with itself so many looks later, median (tenth) 1: 0.99 (0.82) 16: 0.84 (0.35) 40: 0.77 (0.21) | two of one table 0.55 (0.87) | which of the three was it, 16 looks ago 0.697 | the sheet points at the called one 0.566 of 1418 | 4 s
+films only, once more (as long)                | a thing with itself so many looks later, median (tenth) 1: 0.99 (0.77) 16: 0.79 (0.25) 40: 0.71 (0.12) | two of one table 0.47 (0.84) | which of the three was it, 16 looks ago 0.682 | the sheet points at the called one 0.554 of 1418 | 57 s
+films only, the head tilts (180)               | a thing with itself so many looks later, median (tenth) 1: 1.00 (0.92) 16: 0.94 (0.69) 40: 0.91 (0.61) | two of one table 0.75 (0.94) | which of the three was it, 16 looks ago 0.774 | the sheet points at the called one 0.586 of 1418 | 105 s
+tables, same = same thread                     | a thing with itself so many looks later, median (tenth) 1: 1.00 (0.92) 16: 0.93 (0.72) 40: 0.91 (0.65) | two of one table 0.70 (0.92) | which of the three was it, 16 looks ago 0.807 | the sheet points at the called one 0.615 of 1418 | 155 s

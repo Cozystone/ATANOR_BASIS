@@ -1,0 +1,21 @@
+"""Rooms in which three clues together say what a thing gives, every kind under a letter of its own (12-30 07:35, seat na ; letters changed 07:42: the jamo are the letters of the home's rooms, seat-memory saw it ; the family with stairs 07:50, the lead's word).  ROOMFILES=roomLot,roomTie,three_clues   (before drawn_rooms)
+   without stairs (roomLot.Lot3)    PRACTICE3 ㉠ SPN ㉡ SCP ㉢ CAN ㉣ SCN ㉤ PAN ㉥ SPB    CLOSED3 thirteen others: any two of the three clues say nothing at all
+   with stairs (Stairs, below)      SOFT3     ㊀ SPN ㊁ SCP ㊂ CAN ㊃ SCN ㊄ PAN ㊅ SPB    SHUT3   thirteen others: as a rule one shape is good; when a certain bell has rung, another; and when the one it would be stands at a certain place, another again.  One clue helps a little (about .5), two more (.67), all three wholly
+   S shape C colour P place A/L lamp N sound B the sound before.   (a company needs one clue at least by which the three things of a look differ, so lamp + sound + sound before is none)
+   PRACTICE3 and SOFT3 I (na) have opened: rooms of practice for ever.  CLOSED3 and SHUT3 nobody has opened: what is drawn for a test is drawn from there.  Do not open one, do not print a number of one."""
+import torch, infant2 as I, roomLot as RL
+from infant2 import DEV, K
+CL = dict(S=RL.S, C=RL.C, P=RL.P, A=RL.L_, L=RL.L_, N=RL.N_, B=RL.B_)
+class Stairs(RL.Lot3):      # as a rule the thing whose first clue is a0 is good ; when the third clue of that thing is c0, the one with a0 + sc instead ; and when the second clue of the one it would be now is b0, the next but sb ; all five drawn anew in every life ; each of the two exceptions holds in a third of the looks (07:58: the first writing dealt again until exactly one thing was good, and so never dealt the odd place at all)
+    def start(s): super().start(); n = s.n; s.a0, s.b0, s.c0, s.sb, s.sc = s.ri(3, n), s.ri(3, n), s.ri(3, n), 1 + s.ri(2, n), 1 + s.ri(2, n); a, b, c = s.three; s.b0 = s.b0 % 2 if b == RL.L_ else s.b0; s.c0 = s.c0 % 2 if c == RL.L_ else s.c0; s.odd = s.b0 if b == RL.L_ else s.c0 if c == RL.L_ else None
+    def sense(s):
+        n, i = s.n, s.i; a, b, c = s.three; q = s.r(n, 2, 3).argsort(2); lamp, snd, u = s.ri(2, n), s.ri(3, n), s.r(n); lamp = lamp if s.odd is None else torch.where(u < 1 / 3, s.odd, 1 - s.odd); flat = lambda x: x[:, None].expand(n, 3); s.cue = torch.stack([q[:, 0], q[:, 1], torch.arange(3, device=DEV).expand(n, 3), flat(lamp), flat(snd), flat(s.prev)], 2); s.prev = snd
+        ok = good(s.cue, s.three, *(x[:, None] for x in (s.a0, s.b0, s.c0, s.sb, s.sc)))[:, 0]; s.look = torch.cat([s.shape[i[:, None], s.cue[:, :, 0]], s.colour[i[:, None], s.cue[:, :, 1]]], 2); s.lamp = lamp.float(); s.sound = s.codes[i, snd]; s.v = torch.where(ok, s.good[:, None], -s.bad[:, None]); s.best = ok.float().argmax(1); s.probe = torch.full((n,), s.t >= 32, device=DEV)
+def good(cue, three, a0, b0, c0, sb, sc):      # cue n 3 6, the five each n (or 1) x rules -> n rules 3: the one thing that is good
+    a, b, c = three; A = cue[:, None, :, a]; at = lambda g: (A == g[..., None]).float().argmax(2); of = lambda x, j: cue[..., x].gather(1, j); one = lambda z: z if z.shape[0] == len(cue) else z.expand(len(cue), -1); a0, b0, c0, sb, sc = map(one, (a0, b0, c0, sb, sc)); g = (a0 + (of(c, at(a0)) == c0) * sc) % 3; g = (g + (of(b, at(g)) == b0) * sb) % 3; return A == g[..., None]
+OPEN_, REST_ = ('SPN', 'SCP', 'CAN', 'SCN', 'PAN', 'SPB'), ('SCA', 'SCB', 'SPA', 'CPA', 'CPN', 'CPB', 'SAN', 'SAB', 'SNB', 'CAB', 'CNB', 'PAB', 'PNB')
+PRACTICE3, CLOSED3 = dict(zip('㉠㉡㉢㉣㉤㉥', OPEN_)), dict(zip('㉦㉧㉨㉩㉪㉫㉬㉭㉮㉯㉰㉱㉲', REST_)); SOFT3, SHUT3 = dict(zip('㊀㊁㊂㊃㊄㊅', OPEN_)), dict(zip('㊆㊇㊈㊉㊊㊋㊌㊍㊎㊏㊐㊑㊒', REST_))
+assert len(CLOSED3) == len(SHUT3) == 13 and len(set(map(frozenset, OPEN_ + REST_))) == 19
+for d_, base in ((PRACTICE3, RL.Lot3), (CLOSED3, RL.Lot3), (SOFT3, Stairs), (SHUT3, Stairs)):
+    for k_, w_ in d_.items(): assert k_ not in I.WORLDS, f'{k_} is another room already'; I.WORLDS[k_] = type(('Three' if base is RL.Lot3 else 'Stairs') + w_, (base,), dict(three=tuple(CL[c] for c in w_))); I.FLOOR[k_] = 1 / 3
+if not {'ㄱ', 'ㄴ'} & set(I.WORLDS): I.WORLDS['ㄱ'], I.WORLDS['ㄴ'] = I.WORLDS['㉠'], I.WORLDS['㉡']; I.FLOOR['ㄱ'] = I.FLOOR['ㄴ'] = 1 / 3      # the lead's runs of 07:30 call the first two so ; use ㉠ ㉡ from now on (ㄱ ㄴ are rooms of the home when home_need is loaded)

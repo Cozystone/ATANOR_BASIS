@@ -1,0 +1,14 @@
+"""(seat 기억) nights.two_looks on the processor: a rule that only the feeling tells ("what I have just touched gave nothing: now the next one in the ring") is taught to the empty mind ; with one look and the feeling left out it cannot be."""
+import os, sys, torch; os.chdir('WORK/nursery'); os.environ.update(CPU='1', CUDA_VISIBLE_DEVICES='-1', FOOD='1', GIFTDIR='pair_three', PAIRS='1', SHEETS='16', MET='1', AWAKE='0', LETNUM='1.33,.23,.836'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.path.append('../na_check'); sys.argv = ['x', '-']; import gift, plain_5 as J, eye8, nights; torch.set_num_threads(2); torch.manual_seed(3); OP = gift.OP
+p0 = J.load(['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']); at, o = {}, 0
+for k, v in p0.items(): n_ = v[0].numel(); at[k] = (o, o + n_, tuple(v.shape[1:])); o += n_
+flat = torch.cat([v.reshape(1, -1).float() for v in p0.values()], 1); named = lambda th: {k: th[:, a:b].reshape(th.shape[0], *z) for k, (a, b, z) in at.items()}
+class T: W = torch.ones(1, o); used = torch.ones(1, o); turn = staticmethod(lambda x, back=False: x)
+COL = eye8.look(torch.tensor([[1., .1, .1], [.1, .2, 1.], [1., .9, .1]])); P = 512
+def day(P, g):      # moments: three things in any order ; the one touched before gave nothing ; the next one in the ring (red, blue, yellow) is wanted
+    o1, o2 = torch.rand(P, 3, generator=g).argsort(1), torch.rand(P, 3, generator=g).argsort(1); c = torch.randint(0, 3, (P,), generator=g); x = torch.zeros(2, P, 1, 51); x[0, :, 0, :24], x[1, :, 0, :24] = COL[o1].flatten(1), COL[o2].flatten(1); x[..., 32] = .5; slot = (o1 == c[:, None]).float().argmax(1); lk = COL[c]; felt = J.felt_of(COL[o1], slot, slot, torch.zeros(P), torch.ones(P)); x[1, :, 0, 34:51] = felt; w = (o2 == ((c + 1) % 3)[:, None]).float(); return x[0], x[1], torch.cat([w, torch.zeros(P, 1)], 1)[:, None] * .97 + .0075
+g = torch.Generator().manual_seed(1); b, x, w = day(P, g); b2, x2, w2 = day(256, torch.Generator().manual_seed(2))
+def right(th, two, felt): st = J.fresh(1, 256, opts=OP); X = torch.stack([b2, x2]).permute(2, 0, 1, 3).clone(); X[:, 0, :, 34:51] = 0.; X = X if two else X[:, 1:]; X = X if felt else torch.cat([X[..., :34], 0 * X[..., 34:]], -1); lg = nights.beats(J, OP, named(th), X, st)[0, -1].softmax(1); return float((lg * w2[:, 0]).sum(1).mean())
+print('as born: with two looks and the feeling', round(right(flat, 1, 1), 3), '| one look, no feeling', round(right(flat, 0, 0), 3), flush=True)
+for name, dream, two, felt in (('two looks, feeling', nights.two_looks(b, x, w, 32, torch.Generator().manual_seed(4)), 1, 1), ('one look, no feeling (of_the_day)', nights.of_the_day(x, w, 32, torch.Generator().manual_seed(4)), 0, 0)):
+    th = flat.clone(); far = nights.night(J, OP, named, th, T, dream, 60, 3e-4); print(name, '| far first %.3f last %.3f' % (float(far[0][0]), float(far[1][0])), '| does what the feeling says', round(right(th, two, felt), 3), flush=True)

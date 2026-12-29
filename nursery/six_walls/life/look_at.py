@@ -1,0 +1,13 @@
+"""one life of a brainless hand, look by look:  python look_at.py DULL WARM SHOW SEED LETTER"""
+import os, sys; DULL, WARM, SHOW, SEED, LET = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), sys.argv[5]; os.environ['CPU'] = '1'; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; os.environ.setdefault('LOAD', 'SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4')
+S_ = 'WORK/'; HERE = S_ + 'life_home/'; os.chdir(S_ + 'nursery'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.path += [HERE + 'rooms', HERE]; sys.argv = ['x', '-']
+import torch; torch.set_num_threads(2); torch.set_grad_enabled(False)
+import plain_5 as J, infant2 as I, home_room as H, home_load as HL, one_child as OC, importlib.util as U_; q_ = U_.spec_from_file_location('ear_memory', S_ + 'mouth/ear_memory.py'); Em = U_.module_from_spec(q_); q_.loader.exec_module(Em); HL.Load.RAW = True; P = {k: v.float() for k, v in J.load(['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']).items()}
+n = 24; g = torch.Generator().manual_seed(SEED); me = OC.Being(J, 1901858568, P, 1, n, 'cpu', SEED); me.ear = Em.Ear(n, 'cpu', raw=True, lamp='hers'); me.dull = torch.full((n,), DULL); w = I.WORLDS[LET](n, g, False); w.floor, w.harm, w.room, w.wide = .2, 1., LET, 1; me.kind[:], me.way[:] = w.o, w.ORD or 1; ws = [(torch.arange(n), w)]
+T = {k: torch.zeros(n) for k in ('food', 'slid', 'nothing', 'harm', 'closed', 'miss', 'glass', 'turn', 'known', 'said', 'whole', 'other')}; N_ = 'RBY'
+for t in range(WARM + SHOW):
+    fd = w.role.argmin(1); cl0 = w.under.any(1).clone(); L = me.look(ws); wrong = (w.met >= 0) & (w.met != fd)
+    if t >= WARM // 2:
+        for k, x in dict(food=w.met == fd, slid=w.met < 0, nothing=wrong & (L.r == 0), harm=wrong & (L.r < 0), closed=cl0, said=L.say > 0, turn=w.turned, known=w.o.gather(1, me.know.clamp(min=0)[:, None])[:, 0] == w.role.argmin(1), whole=I.whole(w.store), other=wrong).items(): T[k] += x.float()
+    if t >= WARM: j = 0; print(f"{t:5d} food {N_[int(fd[j])]}{'*' if bool(cl0[j]) else ' '} belly {float(L.belly[j]):.2f} | leans {' '.join('%5.1f' % float(L.lg[j, i]) for i in w.o[j].argsort().tolist())} (own {' '.join('%5.1f' % float(L.own_lg[j, i]) for i in w.o[j].argsort().tolist())}) lamp {int(L.lamp[j])} | goes {N_[int(w.o[j, int(L.a[j])])] if int(L.a[j]) < 3 else '-'} met {N_[int(w.met[j])] if int(w.met[j]) >= 0 else '-'} r {float(L.r[j]):+.2f} | says {N_[int(w.named[j])] if float(L.say[j]) > 0 else '-'} busy {int(w.busy[j])} | now knows {N_[int(w.o[j, int(me.know[j])])] if int(me.know[j]) >= 0 else '-'}")
+print({k: round(float(v.mean() / (WARM + SHOW - WARM // 2)), 3) for k, v in T.items()})

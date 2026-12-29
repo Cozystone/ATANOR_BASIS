@@ -1,0 +1,22 @@
+birth 4285, memory empty | 24 lives a way, 3600 looks, dice 944, naming by lot 1, home .05 .125 60 .25 (told under glass 0), foreign talk 0.1, busy 4, heeds 179 number(s), lit words laid 2, places change with the food 0, one common word at 0 of the touches | 127 s
+                         | wholeness from a third on, in the last third (there: children better off than in the whole) | in the second half: words a look | right by her own names | by the next child's names | told by lamp and name where it stands: there at once (how often told, a life) | not told: on the food
+recall ear one news2     | 0.898 0.913 ( 0 of 24) | 0.16 | 1.00 | 0.40 | 0.99 (188) | 0.91 | glass stood 12.5, words then 0.35, right 0.48, eats 0.65 | follows: lit +4.7 food +4.6 empty +4.7
+recall ear one news2 mute | 0.493 0.495 ( 0 of 24) | 0.00 |  -   |  -   |  -   (0) | 0.67 | glass stood 40.9, words then 0.00, right 0.00, eats 0.12 | follows: lit +0.0 food +1.5 empty +1.4
+recall ear one news2 other | 0.778 0.778 ( 0 of 24) | 0.03 | 1.00 | 0.42 | 0.95 (139) | 0.92 | glass stood 21.6, words then 0.04, right 0.44, eats 0.48 | follows: lit +4.2 food +4.0 empty +4.4
+recall ear one news2 any | 0.754 0.748 ( 0 of 24) | 0.09 | 1.00 | 0.39 | 0.94 (133) | 0.92 | glass stood 23.6, words then 0.12, right 0.41, eats 0.44 | follows: lit +4.1 food +4.0 empty +4.0
+recall ear one news2 deaf | 0.520 0.521 ( 0 of 24) | 0.07 | 1.00 | 0.36 | 0.20 (90) | 0.44 | glass stood 54.2, words then 0.08, right 0.28, eats 0.12 | follows: lit +0.0 food +0.0 empty +0.0
+recall ear one news2 void | 0.615 0.503 ( 0 of 24) | 0.09 | 0.02 | 0.02 | 0.55 (31) | 0.74 | glass stood 31.0, words then 0.12, right 0.13, eats 0.28 | follows: lit +4.3 food +4.2 empty +4.3
+recall ear one news2 blank | 0.667 0.678 ( 0 of 24) | 0.25 | 1.00 | 0.45 | 0.67 (206) | 0.56 | glass stood 29.7, words then 0.32, right 0.46, eats 0.23 | follows: lit +10.6 food +10.5 empty +10.7
+recall ear one news2 given | 0.915 0.930 (17 of 24) | 0.03 | 1.00 | 0.43 | 0.99 (202) | 0.90 | glass stood 10.9, words then 0.04, right 0.51, eats 0.66 | follows: lit +5.2 food +5.1 empty +5.0
+recall ear one news2 braindeaf | 0.753 0.792 ( 1 of 24) | 0.21 | 1.00 | 0.44 | 0.88 (172) | 0.68 | glass stood 28.8, words then 0.27, right 0.47, eats 0.35 | follows: lit +9.2 food +9.2 empty +9.4
+recall ear one news2 unheeded | 0.835 0.842 ( 7 of 24) | 0.13 | 1.00 | 0.39 | 0.86 (166) | 0.91 | glass stood 15.9, words then 0.22, right 0.40, eats 0.57 | follows: lit +0.0 food +0.0 empty +0.0
+recall ear one news2 nbr | 0.838 0.811 ( 0 of 24) | 0.17 | 1.00 | 0.41 | 0.96 (156) | 0.91 | glass stood 17.0, words then 0.17, right 0.46, eats 0.56 | follows: lit +4.5 food +4.3 empty +4.6
+recall ear one news2 otherfeel | 0.612 0.616 ( 0 of 24) | 0.27 | 1.00 | 0.40 | 0.86 (176) | 0.59 | glass stood 31.5, words then 0.28, right 0.28, eats 0.20 | follows: lit +14.6 food +14.6 empty +14.6
+recall ear one news2 lothand | 0.572 0.589 ( 0 of 24) | 0.18 | 1.00 | 0.44 | 0.78 (182) | 0.51 | glass stood 31.4, words then 0.20, right 0.29, eats 0.16 | follows: lit +12.4 food +12.6 empty +12.3
+recall ear one news2 stayhand | 0.857 0.863 ( 3 of 24) | 0.21 | 1.00 | 0.43 | 0.85 (209) | 0.93 | glass stood 16.4, words then 0.40, right 0.48, eats 0.57 | follows: lit +5.8 food +5.8 empty +5.7
+recall ear lampear       | 0.916 0.914 (12 of 24) | 0.14 | 1.00 | 0.43 | 1.00 (175) | 0.91 | glass stood 10.4, words then 0.35, right 0.45, eats 0.69 | follows: lit +5.7 food +0.0 empty +0.0
+recall ear lampear lothand | 0.627 0.634 ( 0 of 24) | 0.24 | 1.00 | 0.43 | 1.00 (196) | 0.33 | glass stood 31.5, words then 0.28, right 0.34, eats 0.19 | follows: lit +7.2 food +0.0 empty +0.0
+recall ear lampear stayhand | 0.919 0.921 (12 of 24) | 0.13 | 1.00 | 0.41 | 1.00 (192) | 0.97 | glass stood 10.9, words then 0.33, right 0.50, eats 0.71 | follows: lit +9.5 food +0.0 empty +0.0
+last                     | 0.613 0.590 ( 0 of 24) | 0.04 | 0.47 | 0.34 | 0.58 (101) | 0.90
+often                    | 0.682 0.684 ( 1 of 24) | 0.06 | 0.38 | 0.35 | 0.69 (127) | 0.92
+HOUSE .05 .125 60 .25 shut 0 busy 4 wrong 0 once 1 place 0 repeat 0 start 0 pays .3 0 -.1 talk 0.1 | birth 4285 | last third: whole 0.913 | lower by: mute +0.418 other +0.135 any +0.165 deaf +0.392 void +0.410 blank +0.236 given -0.017 braindeaf +0.121 unheeded +0.071 nbr +0.102 otherfeel +0.297 lothand +0.324 stayhand +0.050 | least of the five +0.135 STANDS | others: [recall ear lampear] 0.914 [recall ear lampear lothand] 0.634 [recall ear lampear stayhand] 0.921 [last] 0.590 [often] 0.684

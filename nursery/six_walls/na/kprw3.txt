@@ -1,2 +1,14 @@
 room: waiting, place 5 of 5 (104 of 116 GB committed, card 10.1 GB)
 room: waiting, place 2 of 6 (93 of 116 GB committed, card 5.2 GB)
+room: in (92 of 116 GB committed, card 6.3 GB, need 3.5/2.8)
+== ten voices
+snap/RJm_4283_u300 copy 0 | k 0.73/0.73(r0.01,0.02) p 0.65/0.66(r0.01,0.02) r 0.69/0.69(r0.02,0.04) w 0.61/0.61(r0.02,0.03) | mean right 0.668 knows 0.672
+snap/RJm_4284_u300 copy 0 | k 0.75/0.76(r0.02,0.06) p 0.66/0.67(r0.02,0.04) r 0.73/0.74(r0.03,0.08) w 0.64/0.65(r0.03,0.08) | mean right 0.696 knows 0.704
+snap/RJm_4285_u300 copy 0 | k 0.84/0.84(r0.01,0.01) p 0.73/0.74(r0.01,0.01) r 0.81/0.81(r0.01,0.03) w 0.68/0.68(r0.01,0.02) | mean right 0.763 knows 0.767
+snap/RJm_4286_u300 copy 0 | k 0.77/0.78(r0.03,0.03) p 0.67/0.68(r0.03,0.03) r 0.74/0.76(r0.04,0.05) w 0.63/0.65(r0.03,0.03) | mean right 0.704 knows 0.717
+== twenty-three
+snap/RJm_4283_u300 copy 0 | k 0.72/0.73(r0.01,0.02) p 0.64/0.64(r0.01,0.02) r 0.68/0.69(r0.02,0.04) w 0.60/0.60(r0.02,0.03) | mean right 0.662 knows 0.666
+snap/RJm_4284_u300 copy 0 | k 0.75/0.76(r0.02,0.06) p 0.67/0.67(r0.02,0.04) r 0.73/0.74(r0.03,0.08) w 0.64/0.65(r0.03,0.08) | mean right 0.696 knows 0.704
+snap/RJm_4285_u300 copy 0 | k 0.84/0.84(r0.01,0.01) p 0.73/0.73(r0.01,0.01) r 0.80/0.81(r0.01,0.03) w 0.68/0.69(r0.01,0.02) | mean right 0.763 knows 0.767
+snap/RJm_4286_u300 copy 0 | k 0.77/0.79(r0.03,0.03) p 0.66/0.67(r0.03,0.03) r 0.73/0.75(r0.04,0.05) w 0.63/0.65(r0.04,0.03) | mean right 0.699 knows 0.713
+Wed Dec 30 07:36:33     2026

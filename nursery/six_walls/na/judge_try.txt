@@ -4,3 +4,20 @@ point 1 read, 218 s
 point 2 read, 428 s
 point 3 read, 655 s
 point 4 read, 922 s
+new kinds read, 1302 s
+read ended 124
+Traceback (most recent call last):
+  File "WORK\na_check\judge_s2.py", line 69, in <module>
+    who = arms(ARMS_()); X = torch.load(f'{HERE}/{TAG}_points.pt'); last = torch.load(f'{HERE}/{TAG}_last.pt'); out = judge(X, last, who); out.update({f'birth {k}': float(last['birth'][k]) for k in 'XY'}); low = starved(); g1 = dict(X=who['XY'], Y=who['YX'])
+                                                                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\serialization.py", line 1530, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'WORK\\na_check/s2try_last.pt'
+judge ended 1
+Wed Dec 30 07:36:21     2026

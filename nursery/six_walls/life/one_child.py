@@ -4,11 +4,11 @@ The child that lives (home4.py: one life) and the copies that are measured (home
 Four sockets.  With all four empty she is the child as it lives at home now, to the last number (same_look.py).
   .ear      her ear and her mouth, one organ, mouth/ear_memory.py as it stands.  hear(lg, look, felt, snd, lamp, on, deaf) -> lg    speak(core, a, gain, g, on, hush) -> said, sound    double(g) -> the same chance, other dice    keep() back(d)
             Old() below puts the mouth of mouth/speech_mouth.py into the same socket (everything lived before 07:00 had that one)
-  .day      what changes her links while she lives, a rule of rules/ :  lived(row) at every look, moment(what she met, the chances of her acts) at home ; its learn() is called by the program, not here
+  .day      what changes her links while she lives, a rule of rules/ :  lived(row) at every look, moment(what she met, the chances of her acts) at home ; and, if it has them (memory, 07:36), waking(being) before anything of the look has happened (what she holds in mind now), held(being, L) after it (L.own_lg what her brain alone leant to, L.lg - L.own_lg what her ear added) ; its learn() is called by the program, not here
   .night    bed(her life as it is), night(whether this evening's brain may stay) ; called by the program in the evening
   boards    .places  na_check/scene.py: enter(st, look) before she thinks, keep(st) after.      The board of pairs lies inside the thinking itself: give another J and OP (na_check/pair_three)
 A room is anything with  sense() look store alive sound lamp step(a) ; a home that can hear has hear(said, sound) and mute ; with TWICE it is also told what the double of her would have said.
-For measuring only:  .deaf .blank .lots .bare (masks: hears nothing, forgets everything at every look, reaches for the three things by lot, finds her ear's sheet empty at every look) ;  .dull (numbers: 0 herself ; 1 and 2 no brain at all, only the ear's sheet and its mouth: full she lies still, else 1 a thing by lot at every look, 2 what fed her last, and when it does not, another by lot ; is it the brain that turns the ring, or the sheet?  the lead, 07:06 ; 3 ga's one line, never lying still: stays with what has just fed it, leaves what has not ; 4 a hand that knows the order in which food goes round, .kind: which thing lies where, .way: 1 or 2 ; what learning that order could give at most) ;  .before(ix, room, L) .after(ix, room, L): called before and after the hand goes, they may look and count, not touch"""
+For measuring only:  .deaf .blank .lots .bare (masks: hears nothing, forgets everything at every look, reaches for the three things by lot, finds her ear's sheet empty at every look) ;  .dull (numbers: 0 herself ; 1 and 2 no brain at all, only the ear's sheet and its mouth: full she lies still, else 1 a thing by lot at every look, 2 what fed her last, and when it does not, another by lot ; is it the brain that turns the ring, or the sheet?  the lead, 07:06 ; 3 ga's one line, never lying still: stays with what has just fed it, leaves what has not (fed: what the tongue tells, as in ga's plate and as she herself feels it ; a full belly gains nothing from food, and until 07:46 I read that as 'has not fed', which made the rule weaker than it is: .75 instead of .86) ; 4 a hand that knows the order in which food goes round, .kind: which thing lies where, .way: 1 or 2 ; what learning that order could give at most) ;  .before(ix, room, L) .after(ix, room, L): called before and after the hand goes, they may look and count, not touch"""
 import types, torch
 K, A, D, W = 3, 4, 8, 8      # things in view, acts (three and rest), numbers of a look, of a sound
 class Being:
@@ -17,6 +17,7 @@ class Being:
         s.g, s.gv = (torch.Generator(device=s.dev).manual_seed(seed + k) for k in (0, 5)); s.ear = s.day = s.night = s.places = None; s.echo = True; s.deaf = s.blank = s.lots = s.bare = s.dull = None; s.fed = z(D); s.last, s.know, s.lastf, s.kind, s.way = z().long() - 1, z().long() - 1, z(), torch.arange(K, device=s.dev).repeat(s.N, 1), z().long() + 1; s.words, s.taps = z(), z(); s.before = s.after = lambda ix, w, L: None
     @torch.no_grad()
     def look(s, rooms, polite=False, el=None):      # rooms: [(which lives, the room they stand in)] ; polite: she does what she leans to most, not by her own die ; el: seconds gone by, for a body with real time
+        if s.day is not None and hasattr(s.day, 'waking'): s.day.waking(s)
         N, J = s.N, s.J; z = lambda *k, t=torch.float32: torch.zeros(N, *k, dtype=t, device=s.dev); V = lambda x: x.reshape(s.M, s.n, *x.shape[1:]); L = types.SimpleNamespace(look=z(K, D), snd=z(W), lamp=z(), belly=z(), alive=z(), say=z(), sound=z(W), r=z(), sav=z(), ok=z(), pr=z(), e=z(t=torch.long))
         # she sees, and hears
         for ix, w in rooms:
@@ -55,10 +56,11 @@ class Being:
             s.after(ix, w, L)
         if held.any(): L.ok, L.pr = torch.where(held, torch.full_like(L.ok, -1.), L.ok), L.pr * ~held
         if s.dull is not None: i = torch.arange(N, device=s.dev); hit = L.a.clamp(max=K - 1); ate, miss = (L.r > 0) & (L.e < K), (L.a < K) & ~((L.r > 0) & (L.e < K)); other = (hit + 1 + torch.randint(0, 2, (N,), generator=s.gv, device=s.dev)) % K; s.fed = torch.where(ate[:, None], L.look[i, L.e.clamp(max=K - 1)], torch.where((miss & (s.wants(L) == hit))[:, None], L.look[i, other], s.fed))
-        if s.dull is not None: s.words = .9 * s.words + L.say; met = L.e < K; e_ = L.e.clamp(max=K - 1); ate = met & (L.r > 0); s.last, s.lastf = torch.where(met, e_, s.last), torch.where(met, 2. * ate.float() - 1, s.lastf); s.know = torch.where(ate, e_, torch.where(met & (e_ == s.know), (s.kind == ((s.kind.gather(1, e_[:, None])[:, 0] + 3 - s.way) % 3)[:, None]).float().argmax(1), s.know))
+        if s.dull is not None: s.words = .9 * s.words + L.say; met = L.e < K; e_ = L.e.clamp(max=K - 1); ate = met & (L.sav > 0); s.last, s.lastf = torch.where(met, e_, s.last), torch.where(met, 2. * ate.float() - 1, s.lastf); s.know = torch.where(ate, e_, torch.where(met & (e_ == s.know), (s.kind == ((s.kind.gather(1, e_[:, None])[:, 0] + 3 - s.way) % 3)[:, None]).float().argmax(1), s.know))
         s.felt = J.felt_of(L.look, L.e, L.a, L.sav, L.alive); L.lpa = L.lp.gather(1, L.a[:, None])[:, 0]; s.looks += 1
         if s.day is not None:
             s.day.lived(torch.cat([L.x, torch.stack([L.a.float(), L.r, L.sav, L.lpa, L.v], 1)], 1))
+            if hasattr(s.day, 'held'): s.day.held(s, L)
             if hasattr(s.day, 'moment') and all(hasattr(w, 'came') for _, w in rooms): s.day.moment(L.x, L.lp.exp())
         return L
     def five(s, L):      # no brain: when to speak is then learnt from belly and touch alone (ga's five numbers), each of them told by 44 cells

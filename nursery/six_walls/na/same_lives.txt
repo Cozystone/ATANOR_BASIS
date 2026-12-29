@@ -1,0 +1,21 @@
+room: waiting, place 5 of 5 (96 of 116 GB committed, card 7.1 GB)
+room: in (97 of 116 GB committed, card 8.7 GB, need 3/2.5)
+y       one by one 0.986 0.971 0.976 0.995 | together 0.986 0.971 0.976 0.995 | largest difference of all four counts 0.0000
+I       one by one 0.941 0.994 0.995 0.914 | together 0.941 0.994 0.995 0.914 | largest difference of all four counts 0.0000
+L       one by one 0.910 0.971 1.000 1.000 | together 0.910 0.971 1.000 1.000 | largest difference of all four counts 0.0000
+8       one by one 0.844 0.842 0.848 0.849 | together 0.844 0.842 0.848 0.849 | largest difference of all four counts 0.0000
+9       one by one 0.776 0.754 0.787 0.846 | together 0.776 0.754 0.787 0.846 | largest difference of all four counts 0.0000
+2       one by one 0.661 0.635 0.681 0.600 | together 0.661 0.635 0.681 0.600 | largest difference of all four counts 0.0000
+A       one by one 0.955 0.931 0.951 0.927 | together 0.967 0.900 0.962 0.924 | largest difference of all four counts 0.0314
+D       one by one 0.999 1.000 0.998 1.000 | together 0.999 1.000 0.998 1.000 | largest difference of all four counts 0.0000
+G       one by one 0.947 0.842 1.000 0.842 | together 0.947 0.842 1.000 0.842 | largest difference of all four counts 0.0000
+H       one by one 0.796 0.688 0.827 0.810 | together 0.796 0.688 0.827 0.810 | largest difference of all four counts 0.0000
+K       one by one 0.929 0.896 0.924 0.858 | together 0.929 0.896 0.924 0.858 | largest difference of all four counts 0.0000
+N       one by one 0.987 0.988 1.000 0.996 | together 0.987 0.988 1.000 0.996 | largest difference of all four counts 0.0000
+P       one by one 0.738 0.760 0.727 0.742 | together 0.738 0.760 0.727 0.742 | largest difference of all four counts 0.0000
+R       one by one 0.959 0.971 0.975 1.000 | together 0.959 0.971 0.975 1.000 | largest difference of all four counts 0.0000
+J       one by one 0.967 0.983 1.000 1.000 | together 0.967 0.983 1.000 1.000 | largest difference of all four counts 0.0000
+m       one by one 0.966 0.541 0.957 0.948 | together 0.966 0.541 0.957 0.948 | largest difference of all four counts 0.0000
+k       one by one 0.709 0.757 0.842 0.797 | together 0.709 0.757 0.842 0.797 | largest difference of all four counts 0.0000
+p       one by one 0.653 0.673 0.752 0.684 | together 0.653 0.673 0.752 0.684 | largest difference of all four counts 0.0000
+r       one by one 0.673 0.735 0.803 0.773 | together 0.673 0.735 0.803 0.773 | largest difference of all four counts 0.0000
