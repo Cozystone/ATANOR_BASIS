@@ -2232,3 +2232,47 @@ Next for speech: a home larger than one look (six things, three in view), where 
 **When ear and brain disagree (maker, alone):** heard and thought together, she goes to what has just hurt her .21 of the time ; *the same moment thought without the call: .04* (fed .86).  The brain knew ; the call drowned it.  On the table of real pictures the line (all four above .45, .10 above deaf) stands with three unseen dice (.48 .55 .55 .53 ; new sheet .54 .57 .49 .60) **but a hand without a brain does .55 too**: "sound is joined to sight, by the sheet of the ear that we gave".
 
 **The first day in ga's home went in at 07:41** (sixteen copies: four births, each whole / core still / food by lot / deaf ; lines in `six_walls/life/day1_before.txt`).
+
+
+### 12-30, 07:46 to 08:10 The slope does not end, it slows ; and four walls moved at once
+
+**A longer step (`r1`, lead; one brain, twelve copies, four short days, one new kind each; same rooms and lives for all).**  Made to pick one, rise of the kind that was lived in:
+
+| days lived (short) | step x5 | x9 | x15 |
+|---|---|---|---|
+| ¼ | +.005 | +.007 | +.010 |
+| ½ | +.012 | +.020 | +.022 |
+| 1 | +.025 | +.032 | +.037 |
+| 2 | +.032 | +.042 | +.045 |
+| 4 | +.042 | +.052 | **+.062** |
+
+"Learning stops after half a day" (memory, 06:50) was said too strongly: it goes on by about a hundredth and a half with every doubling, as learning curves do.  +.062 is three tenths to four tenths of the room.  Childhood after four days: x5 ±.00, x9 one copy lost one room by the count "made to pick" (J −.28), x15 −.004 on the mean, worst room −.07.  What hurts at home is avoided at every step (.00-.02).  The line "x15 must bring .02 more than x5" is met to the last printed digit (.0625 against .0425), so it is being counted again with four digits before a step is chosen.
+
+**What it is not** (each written before it was read):
+- *not the ways held back for the sake of the old rooms:* 384 lives at once, 15,360 visits: w +.154 free / +.141 held ; z **+.153 / +.137** (.71 to .87, room .21).  z is the room the first strict test called "not learnt".  This body can learn it.
+- *not the jitter of a single life:* the mean of six lives lived in w scores .71, each of them .71.  I had expected +.03.  All six learnt the same, and the same amount.
+- *not the full belly:* memory filled the belly at every door, nothing changed.  (My guess, withdrawn.)
+- *hardly the head full of the room before:* memory first read −.09 (one birth, rest counted as wrong) and I passed that on as "the greatest clue" ; with four births and made to pick it is −.02, and the sign differs from birth to birth.  Both withdrawn within ten minutes.
+- A life moves its links 6.6 to 10.9 long for +.04 to +.06 ; taught by hundreds it moves 1.1 for +.085.  *It moves much and learns little.*  Lives in w and lives in p share a third of their way.
+
+**What a living mind knows shows more in the living mind (memory, four births, k lived two days, made to pick):** asked with a newborn's empty memory +.04 +.06 +.03 +.04 (mean .780 to .823) ; asked as it goes on living, memory and all, **+.07 +.06 +.05 +.08** (.763 to .830).  From the next rehearsal on both rulers stand side by side from the beginning ; the line already written (empty memory) is not touched.  Still missing: a copy of the same age that never lived in that kind, asked in the same way.
+
+**The rooms for the next test (na):** two clues (.60-.69) is where this body is born in the six step rooms ; one who knows all is at 1.00, any single table .88-1.00 ; one can live there.  Seven of the thirteen closed ones pass the three signed rules of the draw unchanged.  The parity rooms are out: nobody can live there.
+
+**Speech, a home larger than one look (speech alone, one dice, practice ; lines written first, all six stand in four births).**  Six things and six names, three in view, food always moves to one that is not in view, and the name is said once.  When it comes into view one to four looks later, the first touch goes there:
+
+| | home child's birth | 4283 | 4284 | 4285 |
+|---|---|---|---|---|
+| nothing said | .31 | .32 | .34 | .33 |
+| the ear as it was | .35 | .33 | .33 | .32 |
+| **the ear that calls up a picture** | **.46** | **.85** | **.94** | **.57** |
+| same, the brain's own memory emptied every look | .32 | .37 | .30 | .35 |
+| it had really just eaten it | .57 | .72 | .82 | .53 |
+
+The sound calls up what the thing looks like, the child goes through it as if it had just been fed by it, and *its own memory* holds it until the thing appears.  For the first time a word goes through the brain and not around it.  Given by us, and said so: the sheet written the other way round (sound to look), that what is told is food, three calls at three places.  Learnt: which sound is which look.  A tape recorder holds the word better (1.00) and lives a little worse (.71 against .75-.84).  Next: the picture without the feeling, and a day in which the child has to find out what the picture is worth.
+
+**Own reasons (ga, one name).**  As first written (17) it fell in two births of four: they love one colour from birth and ask for it every morning.  With the two colours chosen to be equally liked at birth (17c, one change, written before) all six lines stand in all four: next morning, memory emptied, belly full, the child says the name of the thing *its own call* used to bring: 1.00 1.00 .82 .97 (no reason .50) ; the twin that got as much without calling .23 .47 .47 .50 ; with the yesterday of a twin that lived it the other way round .00 .00 .18 .03 ; after the world turns it follows (.93 .81 .73 .84).  A mindless count of "did it come when I spoke" does 1.00: it is a seed of a reason, not cleverness, and it sits in the little sheet of the mouth.  The hand still does not choose (.50), and *learning better in a life one chose oneself* stays **no** (lot .97, own .96 .92): that is the answer promised for 12-31.
+
+**Real table (maker, alone):** one ear for near things: hand = the brain's own thought + trust x pull, trust one number a life learnt from what came of it ; with a caller who lies the pull fades in three visits and comes back.  An eye taught by living ("what I pushed is still the same thing") knows a thing again after sixteen looks .70 to **.81** at a table it never saw (ceiling with the simulator's answers .85 ; only more film .68).
+
+**The first day in the home where every cut hurts (life, half a day, four births):** first and later calls 1.00 in twelve of twelve.  In the home before, the call was lost by then (.04-.72).  The links as learnt live better than those of birth in fifteen of sixteen copies ; copies with food by lot gain as much, so it is not the order of the home that was learnt.  Evening and night still to come.
