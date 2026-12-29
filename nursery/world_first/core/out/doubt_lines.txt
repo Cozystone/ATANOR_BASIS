@@ -1,0 +1,22 @@
+Strict reading: the same wires, listened to with doubt (Kalman filter).  Lines written 12-29 12:06:20 KST, before the run.  Sheet CORE-KALMAN.md, stamp 6f735ebeb998.  First attempt.  The run is about five minutes, so the door for long runs does not apply; both watchers are asked at the same time, and nothing is claimed before they have read the result.
+Births 6001-6012, never used.  year7_64.exe 30.1 SEED 1e-5 1e-3 7 0,1e4,.05,0,.0001   Mean of the twelve, day 29.6 (evening) and 30 (morning).
+K1  half of a familiar tune, with doubt: evening >= .50, morning >= .65
+K2  half of a brand-new tune after 3 minutes, with doubt: both >= .80
+K3  half of a tune never heard, with doubt: both between -.10 and .10; outside counts as a no
+K4  on the same wires, with doubt ahead of the old listening by >= .10 on the mean of evening and morning, for familiar and for brand-new both
+All four, or it is a no.  Beside it, not lines, the same births and days: one straight line (NA's d_fir D=32 forget=1e-4), tape with doubt, one speed 80 cells 6e-5 with doubt.  "Ahead" only if by .05 on the mean of evening and morning.
+
+READ once, 12-29 12:14:13 KST (the runs ended 12:11).  Births 6001-6012, day 29.6 (evening) / 30 (morning), mean of twelve.  Between the start and the reading only the words of the sheet were changed, at watcher ga's request (the filter is a ruler held to the wires from outside, not a part of the loop); the new stamp is 1dbf87910247; the numbers of the lines and the births are the same.  All four lines are met.
+K1  familiar half, read from outside: .67 / .76 (lines .50 / .65).  Lowest life .50 / .60
+K2  brand-new half: .88 / .85 (line .80)
+K3  never heard: -.02 / -.06 (within .10)
+K4  the ruler finds more than the loop itself brings out: familiar .71 against .49 (+.22), brand-new .86 against .61 (+.25) (line +.10)
+Births that pass K1 and K2 alone: 8 of 12.
+What the loop itself brings out, the same wires: familiar .43 / .55, brand-new .64 / .59.  How wrong the ruler's familiar half is against saying nothing (1): .69 / .50.
+Beside it, the same births and days:
+  one straight line (NA's, 8,448 numbers): familiar .65 / .58, brand-new .82 / .79.  The wires read from outside are ahead by .10 (familiar) and .06 (brand-new).  The loop itself is BEHIND the line by .12 and .19.
+  tape read the same way: familiar .49 / .64, brand-new .94 / .90.  Loop ahead by .15 on familiar tunes, behind by .06 on brand-new ones.
+  one speed, 80 cells, read the same way: familiar .61 / .48, brand-new .56 / .54.  Two speeds ahead by .17 and .31.
+
+ADDED 12:26 KST: a stronger mindless answer, watcher NA's program run on the same births 6001-6012: one straight line, no loop, learning with the loop's own two-speed law (trust .01), 8,704 numbers, day 29.6 / 30: familiar half .73 / .80, brand-new .95 / .93, never -.03 / -.03.  It is ahead of the wires read from outside (.67 / .76, .88 / .85) and far ahead of the loop itself (.43 / .55, .64 / .59).  So "the wires are ahead of the straight line by .10 and .06" above holds only for a line that learns at one speed, and must not be told.
+The same with 16,192 numbers (the last 44 looks instead of 32): familiar half .83 / .86, brand-new .95 / .92, never -.02 / -.02.

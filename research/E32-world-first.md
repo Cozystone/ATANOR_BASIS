@@ -940,3 +940,91 @@ Births 4001 to 4012, never used, 365 days, lines fixed 10:56:44, sheet `CORE-YEA
 - It costs one more table, 64 x 64: how unsure the loop is of its own state at this moment.  It is made new at every look and keeps nothing of the past.  About 58 microseconds a look.
 - Said on 12-28 (04:55): a solver of this family is a ruler and stays outside the child.  Taking it inside needs a reason and something has to go out for it.  The plan is in the next sheet, if practice bears it out.
 - In life, one day, eight births (two speeds as before, the Kalman filter used for hearing and learning too), evening / morning: clean, familiar half .51 / .56 -> .70 / .82, brand-new half .54 / .54 -> .81 / .80, going on by itself unchanged.  With hiss of .3 (its size told to the loop): brand-new half .83 / .80 -> .94 / .93, but **familiar half .45 / .65 -> .40 / .60 and going on .56 / .77 -> .47 / .69: worse**.
+
+- The same in the recorded signals of this PC (one step ahead, lower is better): old one-speed law .505, with the Kalman filter .516; two speeds with the threshold that keeps itself .513, with the filter .519.  **No gain on real signals.**
+- By day 2.6 / 3 a life lived with the filter is no better than the old life merely *read* with it (familiar half .56 / .72 against .62 / .77).  So it is not taken into the loop.
+
+**11:48 to 12:00  Taking things away: one principle instead of two speeds (practice only).  It failed.**
+
+- Tried: one speed, no hand-set thresholds, "correct by as much as you are unsure" for both the wires and the state, two tables of doubt, the size of the hiss found by the loop itself.
+- 64 cells, one day: going on with a familiar tune .73 / .74 (two speeds: .94 / .95), the half .46 / .51.  Letting doubt grow by a fixed amount instead of a fixed share (1e-7, 1e-6, 1e-5): familiar .66 / .59 / .48, brand-new .70 / .92 / .96: one is bought with the other.  Letting the wires learn from the whole correction: .40 / .88.
+- Two speeds stay.  Three hand-set numbers stay with them.
+
+### 12:10:49 The question that needs memory, a year, read once (births 4013 to 4024): all four lines passed
+
+Sheet `designs/CORE-HALF.md` (3b0e0528b1ea).  Two of the four voices are heard, the other two must come from what was lived.  Likeness (shape only).  Evening of day 364.6 / morning of day 365, twelve lives:
+
+| line | set beforehand | came out |
+|---|---|---|
+| H1 familiar half | .30 / .40 | **.46 / .64** |
+| H2 brand-new half, after three minutes | .50 both | **.71 / .68** |
+| H3 never heard | within .10 of nothing | **-.02 / -.00** |
+| H4 goes on by itself (lines A and B of the year) | .70 | familiar **.82 / .87**, brand-new **.96 / .94** |
+
+- Births that pass H1, H2, A and B alone: 8 of 12.
+- **Likeness looks at shape only.  With size counted, the loop's own answer is about as wrong as silence** (measured by watcher GA on day 29.6 / 30, silence = 1): familiar 1.14 / .84 on these births, 1.76 / 1.08 on births 6001 to 6012, a tune learnt just now 1.02 / .97 and 1.07 / 1.12; the straight line .84 / .59.  I had written, here and in the sheets, that the share got right is the square of the likeness.  That is wrong: it would hold only if the size were set right afterwards.
+- It was .49 / .64 on the very first day.
+- **One straight line without any loop does better on both** (watcher NA's, 8,448 numbers, the same births and days): familiar .66 / .65, brand-new .77 / .78.
+- The tape (a loop that only shifts), day 29.6 / 30: familiar .35 / .47, brand-new .74 / .77.  The loop on the same days: .50 / .62 and .66 / .69.  Ahead by .15 on the familiar, behind by .08 on the brand-new.
+- One speed with 80 cells: familiar .49 / .49, brand-new .48 / .50.  Two speeds are ahead by .06 and .20 on the mean.
+- Day 10 is as good as day 365 (.49 / .66).  It does not wear out.  It is not a memory of a year ago.
+- Watcher NA read the raw files again and passes the result for these words only (12:16): "well above chance on a question that needs memory; not worn out after a year".  Lines H1 to H3 are passed by the tape too, and by more by the straight line, so **the reading does not show that a loop is needed**.  "Two speeds are better" may be said for brand-new tunes (+.20); for the familiar ones the lead is .057 with a wobble of .028, and in practice it was .00 to .01.
+
+- Watcher GA passes the result too (12:26), for words that say in the same breath that a line without a loop does better, that the size is not met, and that nothing has been shown yet that only a loop can do.
+
+### 12:14:13 A ruler held to the wires from outside (births 6001 to 6012, a month, read once): all four lines passed
+
+Sheet `designs/CORE-KALMAN.md`.  Lines and births were fixed at 12:06 (stamp 6f735ebeb998).  At 12:14, before anything was read, the words were changed as watcher GA asked (new stamp 1dbf87910247): **the Kalman filter is not a part of the loop, it is a ruler that reads a copy of the wires from outside**, as was settled on 12-28 at 04:55.  The numbers of the lines and the births stayed the same.
+
+| evening / morning | what the loop brings out itself | read from outside, the same wires | one straight line, no loop | tape, read from outside | one speed 80 cells, read from outside |
+|---|---|---|---|---|---|
+| familiar half | .43 / .55 | **.67 / .76** (lines .50 / .65) | .65 / .58 | .49 / .64 | .61 / .48 |
+| brand-new half | .64 / .59 | **.88 / .85** (line .80) | .82 / .79 | .94 / .90 | .56 / .54 |
+| never heard | -.00 / -.03 | -.02 / -.06 | -.01 / .01 | .02 / -.06 | .00 / -.03 |
+
+- **There is more in the wires than the loop brings out of them** (.71 against .49 for familiar tunes, .86 against .61 for brand-new ones).  8 of 12 births pass K1 and K2 alone.
+- Read from outside, the wires are ahead of the straight line by .10 and .06.  The loop itself is behind it by .12 and .19.  **Do not repeat the first half of this:** it holds only for a line that learns at one speed.  Watcher NA gave the same straight line the loop's own two-speed law (practice births, day 10, familiar / brand-new): 8,704 numbers .66 / .70 and .94 / .95, 16,192 numbers .80 / .80 and .94 / .93, against the wires' .60 / .76 and .91 / .84.  On twelve births not used for picking: .74 / .79 and .93 / .90.  On the strict births 6001 to 6012 themselves (run 12:22 to 12:25): **8,704 numbers .73 / .80 and .95 / .93, 16,192 numbers .83 / .86 and .95 / .92, ahead of the wires read from outside and far ahead of the loop.**  **What is strong here is the way of learning at two speeds, not the inside of the loop.**
+- Where things lie (NA, practice): with only the slow part kept, familiar tunes read .80 / .81 (whole wires .68 / .81), a tune learnt just now 0.  So what is heard often lies wholly in the slow part and what was heard just now wholly in the quick part.  Evenings are worse because the day's quick writing *covers* the old, not because it is forgotten.  **Nothing passes from quick to slow**: a tune heard once for three minutes reads .87 at once, .39 within a quarter of an hour, .06 within an hour, 0 after.
+- NA found no leak: wiping the state before asking changes nothing (.69 / .80 against .68 / .81).  Growing the wires before birth is not needed here either (random wires fitted once: .74 / .83 and .87 / .81).
+- In hiss (.3) the ruler finds no more of the familiar tunes than the loop does.
+- Size counted (silence = 1): familiar, the loop itself 1.76 / 1.08, the ruler .69 / .50, the straight line .61 / .71 (GA).
+- Both watchers have read the result and pass it (NA 12:19, GA 12:26), for "there is more in the wires than the loop brings out" and nothing further: **the loop itself has not become any better.**
+
+### 11:56 Watcher NA on the whole-life sheet (`CORE-WHOLE.md`, b675d877c1a7): STOP, and right
+
+- **The gears do not mesh.**  Two loops with no wire between them pass four of the five lines better than the one loop.  When the tune that plays tells which limb the string is on, the loop moves the right one of the two in 62 % of turns; when the limb has just changed, in 27 % (two separate loops: 14 %; a tune that says nothing: 25 %).
+- The mobile must answer within one look (.13 s).  One look later: 98 / 100 % become 60 / 64 %.  A straight line of eight numbers does all of the body part as well.
+- Which limb it was yesterday is above chance only in the first ten days.
+- It learns the limb that moves *together* with the mobile, not the one that causes it.
+- Watcher GA stopped the same sheet (11:20) for the pushing line and asks for the founder's answer first.
+
+### 12:09 to 12:21 Why they do not mesh, and a first sign of how they could (practice, no body, no line set, nothing claimed)
+
+`mesh/`: one of two tunes plays; something knocks; one second later a light flashes, left with the first tune and right with the second.  Neither the tune nor the knock alone says which.  Asked on a copy that does not learn: just before the light, is the right side foretold higher?
+
+- **Straight cells can only add, so they cannot do it**: 46 to 54 % (chance 50), at any size and after any time.  The living loop is made of straight cells.  This is textbook knowledge and I should have seen it before asking one loop to do everything.
+- Letting the living loop's own cells bend (tanh), or tire, does not help either: 47 to 53 % after half a day (62 % in one of twelve).
+- **A back door in my own question, found at 12:20.**  In its first form the light kept flashing on the same side as long as one tune played, so "the same side as last time" was the right answer nearly every time and needed no tune.  Now every knock comes with a freshly drawn tune, and "as last time" is right in 45 to 51 %.  All numbers below are from the mended form.
+- Priced with fixed random wires and one reading fitted afterwards on every look, four births each: straight 48 to 53 %; bending cells all of one pace 88 to 93 % (256 cells); **bending cells each with its own pace (one to fifty looks) 88 to 98 % (128 cells), 92 to 100 % (256)**.
+- **Learning by itself, look by look** (`bend.c`, one speed, forgetting 1e-5; births 2001 to 2004; day .25 / .65): 256 cells, 64 straight and 192 bending, each with its own pace: **the right side is foretold higher in 99 to 100 % of flashes in all four births**, and it goes on with its two tunes at .95 to .98.  Straight cells only, 128: 46 to 54 %.
+- **It is the bending that does it, not the loop** (watcher NA, 12:20, four births, a quarter of a day, no light shown while asking): straight cells 48 %; bending and straight joined 98 %; **the same cells with every wire between them cut 96 %; no loop at all, only 128 bending cells each at its own pace, 88 %**.  NA found the back door too, separately, in the first form.
+- With the living loop's two speeds added (quick part .05; 256 cells, 128 straight; births 2001, 2002): a brand-new tune comes back to .97 to .99 and the two tunes stay at .98, and with its habit for one side taken away the right side is told in 96 to 100 %; but that habit is strong (raw 46 to 96 %): the quick part leans to whichever side flashed last.
+- What is wrong with it still: it foretells the wrong side nearly as strongly (.31 to .35 against .37 to .45); a brand-new tune is learnt badly in three minutes (.25 to .39; the living loop's law gives .96 in its own lives).
+- Family: echo state networks with leaky cells (Jaeger 2001, 2007), mixed straight and bending reservoirs (Inubushi and Yoshimura 2017), output feedback learnt by recursive least squares (Sussillo and Abbott 2009).  Nothing here is a new principle.
+- So the next thing to try is one loop whose cells differ, some straight and some bending, each at its own pace.  Not tried on a body, on long lives or on real signals.
+
+### 12:24 A question that ought to need a loop: hold it in mind (practice, births 2001 and 2002, one reading each at day .65)
+
+`mesh/hold.c`: a light flashes left or right.  Then a tune plays for a while and says nothing about it.  Then something knocks, and a second later the same side flashes again.  During the gap no sense carries the answer, so a window on the recent past or a cell with its own pace cannot help for long.  Side habit taken away, right side told:
+
+| gap | 256 cells, 64 straight and 192 bending, joined | 128 straight cells, joined | 256 bending cells, no wires between them |
+|---|---|---|---|
+| 1.3 to 2.6 s | **85 / 85 %** | 77 / 69 % | 70 / 68 % |
+| 5 to 11 s | 60 / 62 % | 56 / 58 % | 55 / 53 % |
+| 13 to 26 s | 50 / 55 % | 50 / 50 % | 50 / 50 % |
+| 40 to 53 s | 54 / 51 % | 43 / 43 % | 53 / 49 % |
+
+- Here, for the first time, the joined cells are ahead of the unjoined ones, and only over the shortest gap.  **Nothing can hold for more than about ten seconds.**
+- Reason, as far as it is understood: the ears are open all the time and wash the inside out, and the law of learning looks one step ahead only, so nothing tells the wires that something not felt now will matter later.
+- Two births and one setting.  No line was set; nothing is claimed.  This is the next wall.
+

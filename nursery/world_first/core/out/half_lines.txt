@@ -8,3 +8,17 @@ All four, or it is a no.  Beside it, not lines: one speed, 80 cells, 6e-5, the s
 "Two speeds are better" only if ahead by .05 on the mean of evening and morning, and only for that question.
 From the rule watcher: say the numbers, not "about half"; a familiar tune is one met about 22 times a day, not a memory of a year ago; the same question was first asked of the loop with a body (out/half1.txt, four births, 11:18).
 Known before this run (11:38): on the practice births the same wires answer far better (.73/.80 and .88/.87) when what the open ears correct is spread over the whole state as a Kalman filter does.  That is not in this reading.
+
+READ once, 12-29 12:10:49 KST (24 year-long lives and 12 thirty-day tapes; the last life ended 12:09).  Births 4013-4024.  All four lines are met.
+H1  familiar half .46 evening / .64 morning (lines .30 / .40); what is got right is at most the square, .21 / .41.  Lowest life .28 / .31
+H2  brand-new half after 3 minutes .71 / .68 (line .50)
+H3  never heard -.02 / -.00 (line within .10)
+H4  goes on by itself: familiar .82 / .87, brand-new .96 / .94 (line .70)
+Births that pass H1, H2, A and B alone: 8 of 12 (H1 11, H2 10, A and B 11).
+Beside it, the same births:
+  one speed, 80 cells, 6e-5, day 364.6 / 365: familiar half .49 / .49, brand-new half .48 / .50.  Two speeds are ahead by .06 (familiar) and .20 (brand-new) on the mean of evening and morning: "better" may be said, for these two questions.
+  tape, day 29.6 / 30: familiar half .35 / .47, brand-new .74 / .77; the loop's own day 29.6 / 30: .50 / .62 and .66 / .69.  The loop is ahead by .15 on familiar tunes and BEHIND by .08 on brand-new ones.
+  one straight line without any loop (watcher NA, 8,448 numbers), day 364.6 / 365: familiar half .66 / .65, brand-new .77 / .78.  IT IS BETTER THAN THE LOOP ON BOTH.
+Day 10 is as good as day 365 (.49 / .66 against .46 / .64): it does not wear out; it is not a memory of a year ago.
+
+CORRECTED 12:27 KST (watcher GA): "what is got right is at most the square" above must not be used.  Likeness looks at shape only.  With size counted the loop's own answer is about as wrong as silence (day 29.6 / 30, silence = 1): familiar 1.14 / .84, a tune learnt just now 1.02 / .97; the straight line, familiar, .84 / .59.
