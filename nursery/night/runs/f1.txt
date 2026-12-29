@@ -1,0 +1,85 @@
+2026-12-30 02:08 START ['f1', '32', '5', 'out/snap/sib1_yIL892ADGHKNPRJm_4286_u24.pt'] PER 16 PART 6144 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515007 files ['out/snap/sib1_yIL892ADGHKNPRJm_4286_u24.pt']
+12-30 02:09 f1 part 0  | broken 0
+   c7/.5/2e-5/plain                   childhood 0.799  | 7 0.740 c 0.768
+   7c/.5/2e-5/plain                   childhood 0.799  | 7 0.740 c 0.768
+   c7/0/2e-5/plain                    childhood 0.799  | 7 0.740 c 0.768
+   7c/0/2e-5/plain                    childhood 0.799  | 7 0.740 c 0.768
+   c7/0/4e-5/chain                    childhood 0.799  | 7 0.740 c 0.768
+   7c/0/4e-5/chain                    childhood 0.799  | 7 0.740 c 0.768
+   c7/0/2e-5/sieve                    childhood 0.799  | 7 0.740 c 0.768
+   7c/0/2e-5/sieve                    childhood 0.799  | 7 0.740 c 0.768
+   c7/0/2e-5/dreamK*1                 childhood 0.799  | 7 0.740 c 0.768
+   7c/0/2e-5/dreamK*1                 childhood 0.799  | 7 0.740 c 0.768
+   c7/0/2e-5/dreamK*8                 childhood 0.799  | 7 0.740 c 0.768
+   7c/0/2e-5/dreamK*8                 childhood 0.799  | 7 0.740 c 0.768
+   c7/0/2e-5/dreamR*1                 childhood 0.799  | 7 0.740 c 0.768
+   7c/0/2e-5/dreamR*1                 childhood 0.799  | 7 0.740 c 0.768
+   c7/0/2e-5/dreamR*8                 childhood 0.799  | 7 0.740 c 0.768
+   7c/0/2e-5/dreamR*8                 childhood 0.799  | 7 0.740 c 0.768
+   c7/0/2e-5/dreamR*8@birth           childhood 0.799  | 7 0.740 c 0.768
+   7c/0/2e-5/dreamR*8@birth           childhood 0.799  | 7 0.740 c 0.768
+   c7/0/4e-5/chain+dreamR*8           childhood 0.799  | 7 0.740 c 0.768
+   7c/0/4e-5/chain+dreamR*8           childhood 0.799  | 7 0.740 c 0.768
+12-30 02:12 f1 part 2 | while living, right in the new 0.76 0.83 0.79 0.83 0.83 0.85 0.78 0.85 0.78 0.84 0.80 0.78 0.79 0.74 0.78 0.81 0.76 0.74 0.78 0.87 in the old 0.76 0.72 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | fed 0.03 0.08 0.02 0.12 0.01 0.12 0.01 0.10 0.01 0.10 0.01 0.18 0.02 0.22 0.03 0.12 0.02 0.20 0.03 0.07 | 51 s, learning 34 s, dreaming 8 s | broken 0
+   c7/.5/2e-5/plain                   childhood 0.797 (-0.002) worst N-0.05 G-0.02 L-0.00 | 7 0.766 c 0.804
+   7c/.5/2e-5/plain                   childhood 0.793 (-0.006) worst K-0.02 G-0.02 N-0.02 | 7 0.796 c 0.782
+   c7/0/2e-5/plain                    childhood 0.787 (-0.013) worst N-0.11 G-0.04 K-0.02 | 7 0.779 c 0.826
+   7c/0/2e-5/plain                    childhood 0.793 (-0.006) worst K-0.03 G-0.02 N-0.02 | 7 0.795 c 0.787
+   c7/0/4e-5/chain                    childhood 0.784 (-0.015) worst N-0.10 G-0.05 K-0.03 | 7 0.771 c 0.842
+   7c/0/4e-5/chain                    childhood 0.794 (-0.006) worst G-0.05 m-0.02 y-0.02 | 7 0.875 c 0.778
+   c7/0/2e-5/sieve                    childhood 0.791 (-0.009) worst N-0.09 K-0.02 D-0.01 | 7 0.771 c 0.825
+   7c/0/2e-5/sieve                    childhood 0.793 (-0.006) worst N-0.03 G-0.02 m-0.02 | 7 0.841 c 0.792
+   c7/0/2e-5/dreamK*1                 childhood 0.792 (-0.007) worst G-0.05 N-0.03 D-0.01 | 7 0.762 c 0.826
+   7c/0/2e-5/dreamK*1                 childhood 0.795 (-0.004) worst G-0.02 y-0.01 N-0.01 | 7 0.818 c 0.783
+   c7/0/2e-5/dreamK*8                 childhood 0.796 (-0.003) worst N-0.03 G-0.02 D-0.01 | 7 0.758 c 0.809
+   7c/0/2e-5/dreamK*8                 childhood 0.796 (-0.003) worst G-0.02 K-0.01 D-0.01 | 7 0.798 c 0.779
+   c7/0/2e-5/dreamR*1                 childhood 0.795 (-0.005) worst G-0.04 N-0.03 K-0.02 | 7 0.753 c 0.809
+   7c/0/2e-5/dreamR*1                 childhood 0.797 (-0.002) worst G-0.02 K-0.01 y-0.00 | 7 0.790 c 0.778
+   c7/0/2e-5/dreamR*8                 childhood 0.797 (-0.003) worst G-0.02 N-0.01 K-0.01 | 7 0.747 c 0.788
+   7c/0/2e-5/dreamR*8                 childhood 0.796 (-0.003) worst G-0.02 N-0.02 K-0.01 | 7 0.768 c 0.777
+   c7/0/2e-5/dreamR*8@birth           childhood 0.796 (-0.003) worst N-0.03 G-0.02 K-0.01 | 7 0.743 c 0.790
+   7c/0/2e-5/dreamR*8@birth           childhood 0.797 (-0.003) worst G-0.02 R-0.01 K-0.01 | 7 0.756 c 0.774
+   c7/0/4e-5/chain+dreamR*8           childhood 0.796 (-0.003) worst G-0.02 N-0.02 2-0.01 | 7 0.747 c 0.791
+   7c/0/4e-5/chain+dreamR*8           childhood 0.796 (-0.004) worst N-0.03 G-0.02 A-0.01 | 7 0.768 c 0.779
+12-30 02:21 f1 part 8 | while living, right in the new 0.83 0.87 0.75 0.93 0.59 0.93 0.85 0.93 0.84 0.91 0.83 0.91 0.85 0.91 0.80 0.87 0.81 0.84 0.76 0.82 in the old 0.81 0.79 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | fed 0.02 0.05 0.00 0.04 0.01 0.05 0.00 0.05 0.00 0.06 0.01 0.06 0.00 0.06 0.01 0.10 0.01 0.10 0.02 0.15 | 62 s, learning 44 s, dreaming 12 s | broken 0
+   c7/.5/2e-5/plain                   childhood 0.784 (-0.015) worst N-0.12 G-0.07 K-0.03 | 7 0.782 c 0.846
+   7c/.5/2e-5/plain                   childhood 0.789 (-0.010) worst G-0.05 m-0.05 K-0.03 | 7 0.897 c 0.794
+   c7/0/2e-5/plain                    childhood 0.699 (-0.100) worst G-0.34 m-0.30 N-0.20 | 7 0.836 c 0.874
+   7c/0/2e-5/plain                    childhood 0.754 (-0.046) worst G-0.25 N-0.13 y-0.11 | 7 0.944 c 0.823
+   c7/0/4e-5/chain                    childhood 0.714 (-0.086) worst G-0.41 y-0.23 N-0.16 | 7 0.840 c 0.849
+   7c/0/4e-5/chain                    childhood 0.785 (-0.014) worst N-0.10 G-0.05 y-0.04 | 7 0.925 c 0.816
+   c7/0/2e-5/sieve                    childhood 0.750 (-0.049) worst G-0.30 N-0.14 m-0.07 | 7 0.773 c 0.862
+   7c/0/2e-5/sieve                    childhood 0.781 (-0.018) worst N-0.13 G-0.09 y-0.04 | 7 0.938 c 0.818
+   c7/0/2e-5/dreamK*1                 childhood 0.793 (-0.006) worst G-0.05 N-0.05 m-0.00 | 7 0.776 c 0.862
+   7c/0/2e-5/dreamK*1                 childhood 0.792 (-0.007) worst N-0.04 G-0.04 R-0.02 | 7 0.928 c 0.813
+   c7/0/2e-5/dreamK*8                 childhood 0.797 (-0.002) worst N-0.04 G-0.02 2-0.01 | 7 0.770 c 0.837
+   7c/0/2e-5/dreamK*8                 childhood 0.794 (-0.005) worst N-0.03 G-0.02 R-0.01 | 7 0.860 c 0.796
+   c7/0/2e-5/dreamR*1                 childhood 0.789 (-0.010) worst N-0.08 G-0.05 R-0.01 | 7 0.757 c 0.843
+   7c/0/2e-5/dreamR*1                 childhood 0.790 (-0.009) worst N-0.07 G-0.07 m-0.01 | 7 0.837 c 0.794
+   c7/0/2e-5/dreamR*8                 childhood 0.796 (-0.003) worst N-0.03 G-0.02 K-0.01 | 7 0.743 c 0.803
+   7c/0/2e-5/dreamR*8                 childhood 0.796 (-0.003) worst N-0.03 G-0.02 y-0.01 | 7 0.808 c 0.779
+   c7/0/2e-5/dreamR*8@birth           childhood 0.793 (-0.007) worst N-0.06 G-0.04 P-0.01 | 7 0.748 c 0.805
+   7c/0/2e-5/dreamR*8@birth           childhood 0.795 (-0.004) worst G-0.04 N-0.03 y-0.01 | 7 0.803 c 0.782
+   c7/0/4e-5/chain+dreamR*8           childhood 0.795 (-0.004) worst N-0.03 K-0.02 G-0.02 | 7 0.746 c 0.796
+   7c/0/4e-5/chain+dreamR*8           childhood 0.794 (-0.005) worst G-0.04 N-0.03 y-0.01 | 7 0.777 c 0.777
+12-30 02:40 f1 part 16 | while living, right in the new 0.83 0.91 0.49 0.94 0.45 0.93 0.48 0.95 0.64 0.93 0.83 0.94 0.70 0.95 0.81 0.90 0.83 0.92 0.81 0.88 in the old 0.72 0.82 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | fed 0.01 0.04 0.01 0.03 0.02 0.05 0.01 0.02 0.00 0.02 0.01 0.05 0.01 0.03 0.01 0.08 0.01 0.05 0.02 0.08 | 116 s, learning 73 s, dreaming 36 s | broken 0
+   c7/.5/2e-5/plain                   childhood 0.789 (-0.010) worst G-0.07 K-0.05 2-0.02 | 7 0.782 c 0.859
+   7c/.5/2e-5/plain                   childhood 0.786 (-0.014) worst G-0.07 N-0.05 K-0.04 | 7 0.964 c 0.815
+   c7/0/2e-5/plain                    childhood 0.622 (-0.178) worst m-0.38 N-0.38 P-0.37 | 7 0.822 c 0.824
+   7c/0/2e-5/plain                    childhood 0.694 (-0.106) worst G-0.32 y-0.28 N-0.28 | 7 0.973 c 0.848
+   c7/0/4e-5/chain                    childhood 0.670 (-0.130) worst G-0.54 m-0.36 y-0.33 | 7 0.840 c 0.828
+   7c/0/4e-5/chain                    childhood 0.764 (-0.036) worst G-0.21 N-0.16 y-0.07 | 7 0.935 c 0.825
+   c7/0/2e-5/sieve                    childhood 0.650 (-0.150) worst m-0.42 G-0.38 P-0.29 | 7 0.823 c 0.882
+   7c/0/2e-5/sieve                    childhood 0.719 (-0.080) worst G-0.39 N-0.27 y-0.19 | 7 0.968 c 0.839
+   c7/0/2e-5/dreamK*1                 childhood 0.785 (-0.014) worst N-0.09 G-0.07 m-0.02 | 7 0.788 c 0.878
+   7c/0/2e-5/dreamK*1                 childhood 0.792 (-0.007) worst N-0.06 G-0.05 R-0.03 | 7 0.976 c 0.833
+   c7/0/2e-5/dreamK*8                 childhood 0.796 (-0.003) worst N-0.04 G-0.02 R-0.00 | 7 0.776 c 0.863
+   7c/0/2e-5/dreamK*8                 childhood 0.792 (-0.007) worst N-0.05 G-0.04 K-0.01 | 7 0.933 c 0.817
+   c7/0/2e-5/dreamR*1                 childhood 0.774 (-0.025) worst m-0.11 N-0.11 G-0.09 | 7 0.771 c 0.870
+   7c/0/2e-5/dreamR*1                 childhood 0.779 (-0.021) worst N-0.20 G-0.09 R-0.03 | 7 0.897 c 0.814
+   c7/0/2e-5/dreamR*8                 childhood 0.790 (-0.009) worst N-0.07 G-0.05 K-0.01 | 7 0.753 c 0.829
+   7c/0/2e-5/dreamR*8                 childhood 0.793 (-0.006) worst N-0.06 G-0.04 R-0.01 | 7 0.851 c 0.789
+   c7/0/2e-5/dreamR*8@birth           childhood 0.792 (-0.008) worst N-0.08 G-0.04 K-0.02 | 7 0.755 c 0.821
+   7c/0/2e-5/dreamR*8@birth           childhood 0.795 (-0.005) worst G-0.04 N-0.03 D-0.01 | 7 0.806 c 0.782
+   c7/0/4e-5/chain+dreamR*8           childhood 0.793 (-0.007) worst N-0.05 G-0.04 K-0.02 | 7 0.742 c 0.814
+   7c/0/4e-5/chain+dreamR*8           childhood 0.794 (-0.005) worst N-0.05 G-0.04 y-0.01 | 7 0.814 c 0.784

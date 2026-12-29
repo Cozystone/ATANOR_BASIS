@@ -1502,17 +1502,57 @@ Speech wrote its own program before reading ga's and relived the same calls in 9
 | three days | c | 7 | childhood, mean | worst room of childhood |
 |---|---|---|---|---|
 | day 0 | .77 | .74 | .79 | |
-| step .00003 | .89 .89 | .98 .97 | .77 .78 (.77 .79) | −.09 −.08 (−.16 −.10) |
-| step .0001 | .90 .89 | .96 .96 | .74 .74 (.75 .76) | −.23 −.22 |
-| step .0004 | .91 .90 | .90 .96 | .63 .61 | −.58 −.59 |
+| step .00003 | .89 | .97 | .77 .79 | −.16 −.10 |
+| step .0001 | .89 | .96 | .75 .76 | −.21 −.19 |
+| step .0002 | .90 | .96 | .68 .70 | −.39 −.48 |
+| step .0004 | .90 | .96 | .72 .66 | −.26 −.39 |
 | ruler only: the whole day held, gone through at night, step .001 | .85 | .94 | .79 .78 | −.07 −.14 |
 
-(First figure: surprises weighed against a slow running mean, asked for by memory ; second, in brackets for childhood: against those minutes only.)  On a fresh sheet (515003, 2000 lives) the two copies of step .00003 read c .883 (day 0 .766) and 7 .972 (.741) ; with the memory wiped at every look .37 and .25, as on day 0.  So it is not a mere habit: what changed is how it learns within a visit.
+(One copy a cell ; the two figures of childhood are the copy that met c and the copy that met 7.)  On a fresh sheet (515003, 2000 lives) the two copies of step .00003 read c .883 (day 0 .766) and 7 .969 (.741) ; with the memory wiped at every look .37 and .24, as on day 0.  So it is not a mere habit: what changed is how it learns within a visit.  Memory read the same copies on another new sheet: childhood −.03 and −.01 on average, K −.16, N −.11 ; over all copies the same rooms wear (N in 15 of 16, K in 14, R in 11), whatever new kind was met.
 
-**Do names still stay after such days?** (asked for by maker: 240 copies of the home child's saved life, the same visit, then nobody comes ; second true call, went to the named thing) at once, after 5 and after 25 minutes: home brain .94 .87 .87 ; the same brain after one day with changing links, one copy with kind c .90 .83 .81, one with kind 7 .99 .96 .92 ; taught brain .77 .18 .23 ; after three such days, copy with c .77 .42 .51, copy with 7 .78 .07 .28.  So a day of changing links did not cost the home child's own brain its names ; it did not give them back to the taught one.  One copy each: a hint, not a finding.
+**A second form was broken, found by memory at 01:52.**  In the runs `ch_slow`, `ch_home` and `ch_low` surprises were weighed against a slow running mean, and there the mask of the looks lay in memory in another order than the learning step reads it: half of every stretch was taken for ends of life, look by look.  Those three runs are void as measurements of that form (they too learnt the new kinds, which says how little it takes).  Mended, with a guard in the learning step.  Memory also took back the idea itself: every push is cut to length one, so weighing cannot make quiet minutes push less.
+
+**Do names still stay after such days?** (asked for by maker ; the copies below come from the broken form, so read this only as a hint that days of changing links need not cost names: 240 copies of the home child's saved life, the same visit, then nobody comes ; second true call, went to the named thing) at once, after 5 and after 25 minutes: home brain .94 .87 .87 ; the same brain after one day with changing links, one copy with kind c .90 .83 .81, one with kind 7 .99 .96 .92 ; taught brain .77 .18 .23 ; after three such days, copy with c .77 .42 .51, copy with 7 .78 .07 .28.  So a day of changing links did not cost the home child's own brain its names ; it did not give them back to the taught one.  One copy each: a hint, not a finding.
 
 **What this is not.**  Learning a new kind by living, on copies, one or two copies a cell, kinds used for choosing.  Not yet growth (is the *second* new kind easier?), not at home, not with real senses, and half of every day is childhood given by us.  Nobody has tried to break it yet.
 
 **A fault of mine found on the way:** the learning step takes the last look of every stretch for the last look of life.  Its share is small (squares of surprise in the last 40 looks .08 with it, .06 without) ; mended before the strict run.
 
 **The line for the strict run** was written by na before any result on z and l, and mended by na at 01:38, still before any, because practice showed that a kind fills up within a day ([line](table-1230/line.md)).
+
+## 2026-12-30 01:55 to 02:45 (Korean time ; New York is fourteen hours behind): six walls at once
+
+«6개 벽 각자 의논해서 함께 뚫어. 진짜 사람 개발팀처럼 빠르고 유연하게. 내가 전에 말했던 것들도 너무 의무처럼 받아들이지 말고 뚫기 위한 방안을 내봐. 그리고 사람 방식도 연구했는데 왜 옛것을 아직도 잃지? 작은 고리 그거는 살며 이제부터 바뀌게 해도 돼»
+
+How it is read here: the home child's links may from now on change while it lives, once copies have shown that old things and names stay ; the old list of bans is a guide, a breach is told in one line ; four stay (no brain reared by others, no language model inside, no hand-written puppet, no pretending).  One owner a wall, one [board](walls-1230/board.md), three lines each, first results within the hour ([start](walls-1230/start.md)).  Everything below is practice on copies, mostly by one measurer, not yet attacked by a second.
+
+### Why old things were still lost
+
+Because the human way had been put only into the memory sheets.  The links that learn were one layer, and the two remedies our own study of mid-December names (following one's own older answers at night ; quick and slow links) had never been tried on them.  Found, not applied.  First measured (`night/live/mean_of_days.py`): the mean of three evenings' brains brings about half of the loss back with the new kind kept, half the way back to birth brings nearly all back with six to nine tenths of the new kept.  So a large share of the loss is jitter that piles up.  Part of the reason is in the learning step itself: every push is cut to length one, so a dull minute pushes as hard as a rich one.
+
+### Wall 1, no room of childhood in the day at all (`night/live/flock_life.py`, [run](../nursery/night/runs/f1.txt))
+
+Until now half of every day was childhood given by us.  Here it is none.  Brain: the one taught by its siblings ; two new kinds, met in both orders, two days of 49,152 looks each ; one copy a cell ; exam with an empty memory in never-seen rooms (sheet 515007) ; day 0: childhood .799, c .768, 7 .740, all twenty copies alike.
+
+| after two days in one new kind only (c first / 7 first) | childhood, mean of 16 kinds | the new kind |
+|---|---|---|
+| links as they are | −.178 / −.106 | .82 / .97 |
+| three layers of links (Benna and Fusi's cascade ; step doubled) | −.130 / −.036 | .83 / .94 |
+| each evening only what exceeds chance is kept (shrinkage) | −.150 / −.080 | .88 / .97 |
+| **hears its older self in rooms of a dream nobody ever lived** | **−.025 / −.021** | **.87 / .90** |
+| the same, eight times as loud | −.009 / −.006 | .83 / .85 |
+| ruler: the dream takes place in true rooms of childhood | −.014 / −.007 | .88 / .98 |
+| ruler: half of every day in rooms of childhood, as before | −.010 / −.014 | .86 / .96 |
+
+The older self is that of last evening, its memory empty (maker measured that an evening self that kept its day is no better teacher).  The dream room (`dreamroom.py`) is drawn by lot for every life: things, lamp, voices, which of them matters, how long a scene stays.  Nothing of the day is stored.  Family: learning without forgetting, pseudo-rehearsal, [policy consolidation](https://arxiv.org/abs/1902.00255), [sleep replay](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9755223/).  What we give: the form of the dream room and the rule that the older self is listened to.  Weak spot: the louder the older self, the slower the new.  Still falling a little every day (−.010 after one day, −.025 after two), so not yet solved.  The second new kind and a run of four new kinds on the home child's own brain are on their way.
+
+Practice in dreams (`night/live/dreamplay.py`, 41,000 dream lives) did so far nothing for 43 real kinds never lived (+.000), and without the older self's word it cost the childhood .29.
+
+### What the others saw in the same hour (their own words on the board)
+
+- **Wall 2, two clues that belong together** (na): there were three walls in one.  Finding: the memory sheets earned trust by how well they foretold the child's *own opinion* ; earning it by how well they foretold *the food of this life* lifts, with nothing learnt, voice with shape .63 to .81, colour with back .59 to .81, nine pairs on average .56 to .67 (home brain .38 to .55), childhood .80 to .79.  Mindless answers: one clue only .39, a table of all pairs 1.00, chance .33.  This is a thing we give.  Thing with place stays at .36, no sheet holds it.
+- **Wall 4, real senses** (maker): things cut from 577 videos never seen before, turned into eight numbers by a small eye that taught itself ; the unchanged brain of the home child's line solves rooms 8 and 9 with them at .69 and .68 (drawn things .75 .76, eyes covered .28 .31).  The eye's own share is small: an untaught eye .66 .65, eight straight lines .69 .69, mean colour only .49 .51.
+- **Wall 6, the way of learning** (memory): only links whose pushes of the last hours were steady move, as much as they were steady.  Half days of childhood: c .883 with −.016 (as it is .865 with −.041).  Pace learnt on the first new kind serves the second.
+- **The home** (life, and speech apart by its own program): letting the food run out now and then costs neither belly (.98 to 1.00) nor names (.89 to .93 from the second call).  A copy that lives where food always goes round in one order shows its yesterday for ten minutes when the order is turned (.625 against .409), but not after eight quiet hours.  A copy whose links change should.
+- Wall 3 (reasons of its own) and wall 5 (speech): running, nothing seen yet.
+- **A child that learns only from its own wholeness lies down at home** (life, 02:41, one copy a condition): the belly is always full there, so the share of looks it rests grows every two hours, .13 .17 .22 .28 (step .00002) and .14 .21 .34 .49 (step .00004), dream or no dream ; in the frozen home it does not.  So the home child's links stay as they are for now, though the founder has said yes: first there must be something to do once it is fed (a toy that answers ; the own-effect term the founder allowed on 12-07).  The home that lets links change (`nursery/parent/home2.py`, `nursery/fast9/learner.py`) has run on a copy of the life only: it steps, learns, keeps every evening's brain, examines childhood, and goes back by itself if childhood falls or if it lies still for more than three tenths of a day.

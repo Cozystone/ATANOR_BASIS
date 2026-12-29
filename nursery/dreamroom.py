@@ -1,0 +1,30 @@
+"""A dream (12-30, wall 1): a room that nobody ever lived.  For every life anew, by lot: its things, how many of them, how long a scene stays, whether the lamp flickers and voices are heard, WHICH of thing, lamp, voice and place matter (one or several), what every case is worth, and sometimes that the hands lead elsewhere.
+Used for two things: (a) in sleep, to hear what the older self would do in it (no past life is kept anywhere), (b) as an endless spring of new rooms.  No room of the childhood is copied in; only the shape of what a look can be."""
+import torch, infant2 as I
+DEV, K, D, W, A, GAIN = I.DEV, I.K, I.D, I.W, I.A, I.GAIN
+WORTH = torch.tensor([1., 1., -1., -1., -.5, 0.], device=DEV) * GAIN; HOLD = torch.tensor([1, 1, 4, 8], device=DEV); OFTEN = torch.tensor([.8, .4, .3, .3], device=DEV)
+class WDream(I.Base):
+    def start(s):
+        n = s.n; q = lambda k, *z: s.ri(k, n, *z); two = (s.r(n) < .5)[:, None, None]; s.pool = torch.where(two, torch.cat([I.SHAPE[q(6, 6)], I.SKIN[q(6, 6)]], 2) * .7, s.looks(6)); s.m = 3 + q(4); s.hold = HOLD[q(4)]; s.tones = I.SAY1[q(6, 4)] + I.SAY2[q(6, 4)]; s.loud = (s.r(n) < .5).float(); s.lit = s.r(n) < .6; s.on = s.r(n) < .5; s.pick = torch.zeros(n, K, dtype=torch.long, device=DEV); s.ti = q(4)
+        use = s.r(n, 4) < OFTEN; use[:, 0] |= ~use.any(1); s.use = use.long(); s.tab = WORTH[q(6, 6 * 2 * 4 * K)]; s.wire = torch.where((s.r(n) < .2)[:, None], I.PERMS[q(len(I.PERMS))], torch.arange(A, device=DEV).expand(n, A))
+    def sense(s):
+        new = s.t % s.hold == 0; z = s.r(s.n, 6) + 9. * (torch.arange(6, device=DEV) >= s.m[:, None]); s.pick = torch.where(new[:, None], z.argsort(1)[:, :K], s.pick); s.ti = torch.where(new, s.ri(4, s.n), s.ti); s.on = s.on ^ (s.lit & (s.r(s.n) < .15)); s.lamp = (s.on & s.lit).float(); s.sound = s.tones[s.i, s.ti] * s.loud[:, None]; s.look = s.pool[s.i[:, None], s.pick]
+        u = s.use; at = (s.pick * u[:, :1]) * 24 + (s.lamp.long() * u[:, 1])[:, None] * 12 + (s.ti * u[:, 2])[:, None] * K + torch.arange(K, device=DEV) * u[:, 3:]; s.v = s.tab.gather(1, at); top, ix = s.v.max(1); s.best = torch.where(top > 0, ix, K); s.probe = torch.full((s.n,), s.t >= 32, device=DEV)
+    def eff(s, a): return s.wire[s.i, a]
+I.WORLDS['~'] = WDream; I.FLOOR['~'] = .4
+class WPlay(I.Base):
+    """The dream for playing in (12-30 02:20), from easy to hard by lot for every life:  0 only what the thing is matters;  1 one more clue matters (lamp, voice, place or what was touched last), with the thing or alone;  2 and one twist of time or hands (the rule turns over once; an act shows only one to three looks later; a thing just eaten needs time; one thing must be touched first; the hands lead elsewhere; resting pays);  3 two clues and two twists.  Lamp and voices may be there without meaning anything.  Any of several equally good acts counts as right."""
+    LEVELS = 4
+    def start(s):
+        n = s.n; q = lambda k, *z: s.ri(k, n, *z); p = lambda x: s.r(n) < x; lv = s.lv = q(s.LEVELS); two = p(.5)[:, None, None]; s.pool = torch.where(two, torch.cat([I.SHAPE[q(6, 6)], I.SKIN[q(6, 6)]], 2) * .7, s.looks(6)); s.m = 3 + torch.where(lv < 2, q(2), q(4)); s.hold = HOLD[q(4)]; s.tones = I.SAY1[q(6, 4)] + I.SAY2[q(6, 4)]; s.nt = torch.where(lv < 3, 2, 4); s.pick = torch.zeros(n, K, dtype=torch.long, device=DEV); s.ti = q(2); s.was = torch.full((n,), 6, device=DEV); s.on = p(.5)
+        o = s.r(n, 4).argsort(1); c = torch.zeros(n, 5, dtype=torch.long, device=DEV); c[s.i, 1 + o[:, 0]] = (lv >= 1).long(); c[s.i, 1 + o[:, 1]] = (lv >= 3).long(); c[:, 0] = ((lv != 1) | p(.75)).long(); s.use = c; s.lit = p(.5) | (c[:, 1] > 0); s.loud = (p(.4) | (c[:, 2] > 0)).float(); s.tabs = WORTH[q(6, 2, 7 * 6 * 2 * 4 * K)]
+        w = s.r(n, 6).argsort(1).argsort(1) < torch.where(lv == 2, 1, torch.where(lv == 3, 2, 0))[:, None]; s.turn = torch.where(w[:, 0], 12 + q(30), 99); s.late = torch.where(w[:, 1], 1 + q(3), 0); s.tired = torch.where(w[:, 2], 3 + q(8), 0); s.key = torch.where(w[:, 3], q(3), -1); s.wire = torch.where(w[:, 4][:, None], I.PERMS[q(len(I.PERMS))], torch.arange(A, device=DEV).expand(n, A)); s.idle = torch.where(w[:, 5], GAIN * .4, 0.); s.due = torch.zeros(n, 4, device=DEV); s.ate = torch.full((n, 6), -99, device=DEV); s.open_ = s.key < 0
+    def sense(s):
+        new = s.t % s.hold == 0; z = s.r(s.n, 6) + 9. * (torch.arange(6, device=DEV) >= s.m[:, None]); s.pick = torch.where(new[:, None], z.argsort(1)[:, :K], s.pick); s.ti = torch.where(new, s.ri(4, s.n) % s.nt, s.ti); s.on = s.on ^ (s.lit & (s.r(s.n) < .15)); s.lamp = (s.on & s.lit).float(); s.sound = s.tones[s.i, s.ti] * s.loud[:, None]; s.look = s.pool[s.i[:, None], s.pick]
+        u = s.use; at = (s.was * u[:, 4])[:, None] * 144 + (s.pick * u[:, :1]) * 24 + (s.lamp.long() * u[:, 1])[:, None] * 12 + (s.ti * u[:, 2])[:, None] * K + torch.arange(K, device=DEV) * u[:, 3:4]; v = s.tabs[s.i, (s.t >= s.turn).long()].gather(1, at); again = (s.t - s.ate.gather(1, s.pick)) < s.tired[:, None]; v = torch.where(again & (v > 0), -v / 2, v); iskey = s.pick == s.key[:, None]; s.v = torch.where(s.open_[:, None], v, torch.where(iskey, .02, torch.where(v > 0, 0., v)))
+        top, ix = s.v.max(1); s.top = torch.maximum(top, s.idle); s.best = torch.where(top > s.idle, ix, K); s.probe = torch.full((s.n,), s.t >= 32, device=DEV)
+    def eff(s, a): e = s.wire[s.i, a]; w = torch.where(e < K, s.v[s.i, e.clamp(max=K - 1)], s.idle); s.best = torch.where(w >= s.top - 1e-6, e, s.best); return e
+    def gain(s, a, e):
+        on = e < K; it = s.pick.gather(1, e.clamp(max=K - 1)[:, None])[:, 0]; dv = torch.where(on, s.v[s.i, e.clamp(max=K - 1)], s.idle); s.open_ = s.open_ | (on & (it == s.key)); s.ate = torch.where(torch.zeros_like(s.ate, dtype=torch.bool).scatter(1, it[:, None], (on & (dv > 0))[:, None]), s.t, s.ate); s.was = torch.where(on, it, s.was)
+        s.due = torch.cat([s.due[:, 1:], torch.zeros(s.n, 1, device=DEV)], 1).scatter_add(1, s.late[:, None], dv[:, None]); return s.due[:, 0]
+I.WORLDS['?'] = WPlay; I.FLOOR['?'] = .4      # ('^' is the home with its food let loose: home_room.py)

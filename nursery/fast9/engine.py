@@ -241,7 +241,7 @@ class Adam:      # flock.Adam on one row a birth
         ok = g.square().sum(1, keepdim=True).isfinite(); s.bad += (~ok[:, 0]).float(); g = torch.where(ok, g, torch.zeros_like(g)); keep = (s.m.clone(), s.v.clone()) if not bool(ok.all()) else None; s.t += ok.float(); g = g * (1. / (g.square().sum(1, keepdim=True).sqrt() + 1e-6)).clamp(max=1.); s.m.lerp_(g, 1 - b1); s.v.mul_(b2).addcmul_(g, g, value=1 - b2)
         if keep: s.m.copy_(torch.where(ok, s.m, keep[0])); s.v.copy_(torch.where(ok, s.v, keep[1]))
         th -= ok * lr * (s.m / (1 - b1 ** s.t.clamp(min=1))) / ((s.v / (1 - b2 ** s.t.clamp(min=1))).sqrt() + 1e-8)
-def gae(R, V, mk, gam, lam, DT): M, T, n = R.shape; adv = torch.empty_like(R); LEARN.gae(M * n, M, n, T, R, V, mk, gam if torch.is_tensor(gam) else torch.full((M,), float(gam), device=DEV), lam, adv, DT, block=128); return adv
+def gae(R, V, mk, gam, lam, DT): assert all(x.is_contiguous() for x in (R, V, mk, DT)), 'laid in memory in another order than the card reads (12-30, found by memory)'; M, T, n = R.shape; adv = torch.empty_like(R); LEARN.gae(M * n, M, n, T, R, V, mk, gam if torch.is_tensor(gam) else torch.full((M,), float(gam), device=DEV), lam, adv, DT, block=128); return adv
 @torch.no_grad()
 def learn_many(th, opt, Zs, g, opts=None, gams=None, lam=.95, epochs=4, parts=4, clip=.2, lr=5e-4, cuts=None):
     """several kinds of life in every push (12-26): each push holds a quarter of the lives of every kind, added up as one mean over all looks lived; surprises are weighed within their own kind.  With one kind it is learn().
