@@ -14,3 +14,4 @@ All four lines: YES.  Births passing A to C alone: 11 of 12 (4012 missed B in th
 Beside it, not lines.  Tape, same law, same births, day 364.6 / 365: brand-new .957 / .955, familiar .563 / .728 (would miss B).
 One speed, 80 cells, day 99.6 / 100: forgetting 3e-5 familiar .769 / .757, brand-new .628 / .600 (would miss A); 1e-4 familiar .696 / .664, brand-new .884 / .860 (would miss B).
 But the doubter found at 11:16 that one speed with 6e-5, which I had not tried, passes all four on the practice births.  So: two speeds are better, not needed.
+Added 11:42 KST at the watchers' word: births passing all four lines, A to D: 11 of 12 (D: all twelve).  A to C were asked of loops a year old, D of loops of the same births that lived apart to day 100.

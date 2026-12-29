@@ -909,7 +909,14 @@ Births 4001 to 4012, never used, 365 days, lines fixed 10:56:44, sheet `CORE-YEA
 - Eleven of twelve births pass A to C alone (4012 has .63 familiar in the evening).  Never heard: .14 / .20.
 - Tape with the same law, same births: brand-new .957 / .955, familiar **.563** / .728.  It would miss B.
 - One speed, 80 cells, 100 days: 3e-5 misses A (.60 to .63), 1e-4 misses B (.66 to .70).  **The doubter's 6e-5 passes all four on the practice births.**
-- What may be said: a loop of 64 cells that has lived a year still learns a new tune, keeps its regulars, and follows when a regular changes, **with clean tunes, and on a question that a simple fitter answers without any memory**.  "Passed" in the full sense waits for both watchers.
+- What may be said: a loop of 64 cells that has lived a year still learns a new tune and keeps the five it hears every day.  Loops of the same births, *lived apart to day 100*, follow when a regular changes.  **With clean tunes, and on a question that a simple fitter answers without any memory.**  (Corrected 11:42: I had first written that the year-old loop did all of it.  Watcher GA stopped that sentence.)
+- What has to be said with it (both watchers, 11:40):
+  - **A regular is heard about 22 times a day, and the longest gap is one night.**  Day 10 is as good as day 365.  So this shows that it does *not wear out*, not that it kept anything for a year.  A tune heard more than 2,000 times in a hundred days is gone when it has not been heard for three (.17 to .19).
+  - **A new tune heard once is nearly gone by the next morning** (day 100: .79 in the evening, .21 in the morning).  One speed with 80 cells keeps it (1e-4 .89, 3e-5 .66).  So "two speeds are better" holds for the regulars and for what was learnt a moment ago, and is the wrong way round for yesterday.
+  - Line C could not have failed: 4,794 readings before it and this one all lie in .23 to .27.
+  - **Growing the inside before birth is not needed for this result.**  On the practice births a random set of wires fitted once so that nothing leaks keeps the regulars better (.85 / .91 against .77 / .87) and new tunes a little worse (.89 / .88); thirty-two evenly spread pendulums also pass A and B.
+  - Learning a brand-new tune is the work of the law and not of the loop: the tape does it as well.
+  - Both watchers have read the result and pass it, for these sentences only (GA 11:46, NA 11:40).  `gate.py claim` now reads their verdicts on what came out, not those on the start.
 
 ### 11:16 to 11:35 Noise: the threshold that keeps itself
 
@@ -925,3 +932,11 @@ Births 4001 to 4012, never used, 365 days, lines fixed 10:56:44, sheet `CORE-YEA
 - Mornings do not change.  It is the evening, when the quick part is full of the day and its hiss, that is mended, and only in part.
 - Tried the same half hour, three days each: believing the ear only partly (.7, .4, .2 of what it says) **does not help and in quiet ruins the mornings** (.90 to .23); writing less quickly (.02, .01) helps the evening (.55 to .64 to .70) and costs a little of the brand-new; not writing mistakes that are no bigger than usual helps a little (.55 to .66).  None of these is taken.
 - In the replay of what this PC really felt: .525 with it, .508 with the old one-speed law, .642 for guessing nothing.  **So on real signals the mended law is level with the old one, not better.**  The living loop stays as it is.
+
+**11:36 to 11:48  Recall was the thin part, not memory (practice births only)**
+
+- The question that needs memory: two of the four voices are heard, the other two have to come from what was lived.  The same grown wires (births 2001 to 2008) fill in a familiar tune with a likeness of .49 / .56 and a brand-new one with .65 / .62.  A quiet head or a cue fifteen times as long changes nothing.
+- When what the open ears correct is spread over the whole state in proportion to how unsure each direction is (a **Kalman filter** on the state; Luenberger's observer is the same idea with a fixed gain), the same wires give .73 / .80 and .88 / .87, and never-heard tunes stay at 0.  Nothing in the wires was changed.  So the old way of listening (the ear corrects only its own direction) threw away most of what was there.
+- It costs one more table, 64 x 64: how unsure the loop is of its own state at this moment.  It is made new at every look and keeps nothing of the past.  About 58 microseconds a look.
+- Said on 12-28 (04:55): a solver of this family is a ruler and stays outside the child.  Taking it inside needs a reason and something has to go out for it.  The plan is in the next sheet, if practice bears it out.
+- In life, one day, eight births (two speeds as before, the Kalman filter used for hearing and learning too), evening / morning: clean, familiar half .51 / .56 -> .70 / .82, brand-new half .54 / .54 -> .81 / .80, going on by itself unchanged.  With hiss of .3 (its size told to the loop): brand-new half .83 / .80 -> .94 / .93, but **familiar half .45 / .65 -> .40 / .60 and going on .56 / .77 -> .47 / .69: worse**.
