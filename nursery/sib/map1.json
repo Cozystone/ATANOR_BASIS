@@ -1,0 +1,45 @@
+{
+ "pupil": "out/snap/on3_on_yIL892ADGHKNPRJm_SEED_u150.pt",
+ "teach": {
+  "y": "out/snap/on3_cut_yIL892ADGHKNPRJm_4283_u200.pt",
+  "A": "out/snap/on3_cut_yIL892ADGHKNPRJm_4283_u200.pt",
+  "K": "out/snap/on3_cut_yIL892ADGHKNPRJm_4283_u200.pt",
+  "H": "out/snap/on3_cut_yIL892ADGHKNPRJm_4283_u200.pt",
+  "I": "out/snap/on3_cut_yIL892ADGHKNPRJm_4284_u200.pt",
+  "N": "out/snap/one4_yIL892ADGHKNPRJm_4285_u800.pt",
+  "G": "out/snap/one4_yIL892ADGHKNPRJm_4285_u800.pt",
+  "P": "out/snap/one4_yIL892ADGHKNPRJm_4285_u800.pt",
+  "L": "out/snap/on3_cut_yIL892ADGHKNPRJm_4286_u200.pt",
+  "R": "out/snap/on3_cut_yIL892ADGHKNPRJm_4286_u200.pt",
+  "2": "out/snap/one5_yIL892ADGHKNPRJm_4285_u300.pt",
+  "8": "out/snap/one5_yIL892ADGHKNPRJm_4285_u300.pt",
+  "9": "out/snap/day1_yIL892ADGHKNPRJm_4286_u300.pt",
+  "m": "out/snap/on3_on_yIL892ADGHKNPRJm_4285_u150.pt",
+  "D": "self",
+  "J": "self",
+  "&": "self",
+  "@": "self"
+ },
+ "lives": {
+  "y": 96,
+  "I": 96,
+  "L": 128,
+  "A": 128,
+  "D": 64,
+  "G": 192,
+  "H": 256,
+  "K": 256,
+  "N": 256,
+  "P": 96,
+  "R": 96,
+  "J": 96,
+  "m": 192,
+  "8": 64,
+  "9": 96,
+  "2": 128
+ },
+ "long": {
+  "&": 640,
+  "@": 128
+ }
+}

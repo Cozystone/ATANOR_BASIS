@@ -1398,3 +1398,63 @@ What its attacker found, and I take over: (1) when its bells change it can hear 
 ### 21:20 "How do you mean to reach the ultimate vision? Tell me the roadmap"
 
 Written out to the end in `ROADMAP.md` ("끝까지 가는 길").  What is new in it: the reason the heart comes first (its law of learning is meant to become the law of the child's brain ; it is the smallest form of the answer to hill 2) ; for every hill, how far others have come and what is missing ; the weakest place far ahead (first words, hill 4) is to be probed early with a very small brain, as soon as the loop stands.  Checked today by reading: RMA 2021, AdA 2023 (64 TPUs, five weeks, nothing kept after an episode), loss of plasticity (Nature 2024), Nested Learning (2025), real-time imitation (Nature Communications 2023), one child's head camera (Science 2024: 61 hours, 61.6 % of four, chance 25), a robot arm with five colours and eight verb clauses (Science Robotics 2025), Darwin Gödel Machine (20 to 50 %, the brain itself frozen), TinyStories (2.5 million weights are enough for simple stories, but GPT wrote the texts).  I know of no one who came from nothing to a conversation, to reading and code, or to mending its own brain.
+
+### 21:34 to 22:03 Three objections of the founder, all of them right
+
+1. 21:34 «아니 이전 로드맵 기준으로는 더 뚫지 않았나? 거기서 니가 노트처럼 만들어둔 기억을 고차원으로 바꾼거밖에 없는데 뭐가 이래».  The new roadmap said "none of the six hills yet" and nowhere said what the old line had crossed.  My fault of framing.  From now on both rulers stand side by side ([ROADMAP](ROADMAP.md), "옛 열네 관문으로 본 자리").
+2. 21:49 «이전 계획 아마 14단계짜리 기준으론 어디쯤인가 보고 왜 안 뚫리나 그 고질적 병목을 도출해».  Twelve and a half of fourteen by siblings together, six and two halves by 4286 alone, unchanged since the morning of 12-27.  The bottleneck: below.
+3. 22:03 «아니 깔끔하잖아. 신경망 하나, 창발적 능력들 근데 뭐가 이따구지? 형제들이 나눠서 넘었으면 예전에 베놈실험때 결합 테스트하던것처럼 상호습득시켜볼수도 있고».  Done the same hour: below.
+
+### 21:50 to 22:09 The chronic bottleneck ([full text](designs/BOTTLENECK.md))
+
+I wrote down my own guess first and told nobody.  Five agents read, blind to one another: the old gates, the new line, everything before 12-23, the way I lead, and the literature.  A sixth tried to refute them.  All came to the same place, and it was my guess too:
+
+**What the child learns by living does not become a lasting part of it.**  A day is held in one quick memory that the next days write over ; the lasting links stand still while it lives ; so everything new has to be reared in from outside, and each time old things wear away.
+
+- Back in a lived room some days later .41 .40 .36 / .37, in a never-seen room .38 .40 .34 / .36 ; only that evening's writing put back .89 .82 .80 / .79 (12-26 22:56).  Not "cannot find it" but "written over".
+- The same in the new line, whose brain is built quite differently: a tune heard once is gone in an hour.
+- In our own records since 11-21: a being that corrected itself while living went from 90 % to 1 % in the world it grew up in.
+- The lead has the same illness: the main brain was changed 23 times in under seven days (counted by the reader, his own way of counting).  At 00:20 on 12-27 I wrote "what is missing is the piling up", at 16:40 I began again from a blank brain, and the brain that crossed the unbroken life at 19:08 was left lying.
+- **Not explained by it:** the choosing hand ("knows, but cannot turn it into what will come if I do this": a second bottleneck), joining two clues, the missing line of gate 8, the real half of 13.  Gate 14 is an even bet.
+
+**A test that could have refuted it (22:22, `tmp/gist.py`, sheet 99601, the four unbroken-life brains, five rooms of a kind lived in one life and then a sixth, first eight looks, equal hunger, 200 lives):** gain of the sixth over the first C +.031, E +.025, S +.043 (kinds never lived), R −.001, 9 −.007, A −.051.  The line written before was +.10 in three of four.  Not refuted.
+
+**Gate 11 without notebooks, the unbroken-life brains (sheet 99411):** lead of a room lived before over a never-seen one .003 .006 −.010 .004, the same as with the sheets wiped.  Nothing of yesterday is there.
+
+### 22:17 Gate 1 was asked with a room I had thrown out
+
+On 12-23 at 02:15 I had written that room B is not worth learning (to know the cause lifts life from .990 to .992), "my room's fault", and put E, then R in its place.  On 12-27 at 07:12 I forgot it, asked with B, and booked 4286 as failed.  Asked again with R as decided then (line as before: .15 above the larger of itself wiped and the floor ; practice sheet 99701, 2000 lives, home brain), 4286 first, then its three siblings:
+
+| room | right | lead |
+|---|---|---|
+| A | .912 .938 .913 .935 | +.302 +.328 +.303 +.325 |
+| R | .987 .904 .915 .949 | +.467 +.384 +.395 +.429 |
+| C | .731 .727 .720 .720 | +.391 +.387 +.380 +.380 |
+| D | .995 .998 .997 .998 | +.708 +.750 +.715 +.720 |
+| G | .751 .829 .860 .835 | +.251 +.329 +.360 +.335 |
+| B, not counted | .450 .445 .460 .451 | −.060 −.065 −.050 −.059 |
+
+All four over the line in all five.  Not called passed: practice sheet, no watcher yet, and the room is changed after the result was known (it was chosen before, on 12-23 ; both facts belong together).
+
+### 22:04 to 22:31 Siblings teach one another (the founder's thought ; practice only)
+
+**What the Venom joining tests of 12-13 had shown** (`atanor_os/SPLIT_MERGE_1213.md`, a toy bench, not the being): averaging the numbers of two grown nets leaves both skills near chance ; living both records again keeps both ; one body with fresh experience of both does best (.84 to .92).  On 12-26 the average of 4286's own three brains gave nothing either.  Teaching between siblings had never been tried here.
+
+**How** (`sib/teach.py`, on copies): the pupil lives in the rooms of its childhood and acts by itself.  In every room the sibling that is best there gets exactly the same senses, with a memory of its own, and says at every look what it would do ; the pupil's choice, worth and foresight are pushed towards that word.  Where nobody is better the teacher is the pupil's own self of before the lesson.  No food and no reward is used.  Family: policy distillation (Rusu 2015), Actor-Mimic (Parisotto 2015), learning without forgetting (Li & Hoiem 2016), DAgger (Ross 2011) ; nothing new.  Pupils: the four unbroken-life brains of 12-27.  The rooms of gate 4 (C E S) are never used in the lessons.
+
+**Old gates before and after eight rounds (about six minutes), the same practice sheets 99401 and 99402** (order 4283 4284 4285 **4286**):
+
+| gate | before | after |
+|---|---|---|
+| 3 one child, eight rooms | no no no **no** (K: .199 .067 −.035 **.148**, line .15) | no no yes **yes** (K .205 .227 .214 **.195** ; the first two still miss room N) |
+| 4 kinds never lived | yes no no **yes** | yes yes yes **yes** (room S .723 to .805, line .69 ; before .698 / .722 for 4286) |
+| 6 | all | all |
+| 9 | all | all |
+| 10 | no yes yes **yes** | no yes yes **yes** |
+| 12 | yes no yes **yes** (days 9 to 16 of 4286: .69) | yes yes yes **yes** (.99) |
+
+So 4286 crosses 3, 4, 6, 9, 10 and 12 with one brain on practice sheets.
+
+**What this is and is not.**  It gathers what some sibling already had ; no ability is new, so it is not called emergence.  Nobody among the siblings can teach gate 11 or 14.  Practice sheets, one die, no control yet (the twin that hears only its own old self is next), no watcher.  It counts as something given before birth and goes on the list of what was given.  The child at home is unchanged.
+
+**Gate 8** (4286 misses one of five lines): the line that it misses counts only meals eaten when very hungry, so the better a child eats the less it scores ; written down on 12-26 06:07 and left standing because the result was already known.  To be asked again with a fair count for the old lineage too, the line written first.

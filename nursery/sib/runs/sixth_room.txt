@@ -1,0 +1,7 @@
+the sixth room of a kind, unbroken-life brains, order 4283 4284 4285 4286; C E S never lived, R 9 A lived
+night clears [] books 1 room C | first 8: after 0: 0.77 0.79 0.77 0.77 | after 1: 0.81 0.83 0.78 0.81 | after 5: 0.82 0.81 0.80 0.80 | rests 0.00 0.00 | gain +0.031 || 9-24 gain -0.000
+night clears [] books 1 room E | first 8: after 0: 0.59 0.65 0.61 0.67 | after 1: 0.63 0.68 0.65 0.62 | after 5: 0.66 0.65 0.65 0.66 | rests 0.35 0.47 | gain +0.025 || 9-24 gain -0.037
+night clears [] books 1 room S | first 8: after 0: 0.29 0.24 0.30 0.28 | after 1: 0.33 0.30 0.30 0.29 | after 5: 0.35 0.31 0.32 0.30 | rests 0.18 0.08 | gain +0.043 || 9-24 gain +0.003
+night clears [] books 1 room R | first 8: after 0: 0.60 0.65 0.60 0.68 | after 1: 0.65 0.68 0.67 0.62 | after 5: 0.61 0.64 0.66 0.61 | rests 0.37 0.45 | gain -0.001 || 9-24 gain -0.029
+night clears [] books 1 room 9 | first 8: after 0: 0.66 0.63 0.64 0.62 | after 1: 0.64 0.62 0.61 0.63 | after 5: 0.65 0.64 0.61 0.61 | rests 0.01 0.02 | gain -0.007 || 9-24 gain -0.007
+night clears [] books 1 room A | first 8: after 0: 0.60 0.60 0.57 0.61 | after 1: 0.59 0.52 0.53 0.54 | after 5: 0.53 0.54 0.54 0.55 | rests 0.01 0.00 | gain -0.051 || 9-24 gain -0.049

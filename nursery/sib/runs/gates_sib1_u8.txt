@@ -1,0 +1,48 @@
+22:25:22
+# 3
+A score  0.918  0.908  0.925  0.911 | below  0.377  0.356  0.386  0.376 | width  0.308  0.298  0.315  0.301
+D score  0.993  0.997  0.997  0.982 | below  0.295  0.300  0.308  0.325 | width  0.698  0.697  0.689  0.658
+G score  0.834  0.848  0.833  0.807 | below  0.464  0.357  0.435  0.447 | width  0.334  0.348  0.333  0.307
+H score  0.819  0.792  0.805  0.794 | below  0.332  0.322  0.331  0.331 | width  0.487  0.470  0.474  0.464
+K score  0.725  0.747  0.734  0.715 | below  0.273  0.221  0.208  0.215 | width  0.205  0.227  0.214  0.195
+N score  0.477  0.464  0.964  0.955 | below  0.166  0.218  0.196  0.194 | width -0.213 -0.226  0.274  0.265
+P score  0.703  0.717  0.705  0.717 | below  0.376  0.147  0.197  0.218 | width  0.327  0.377  0.365  0.377
+R score  0.944  0.956  0.943  0.983 | below  0.170  0.317  0.234  0.298 | width  0.424  0.436  0.423  0.463
+all eight by birth [False, False, True, True]
+22:26:37
+# 4 6
+4 C held  right 0.721 0.717 0.714 0.727 | wiped 0.354 0.162 0.184 0.211 | newborn 0.327 0.326 0.315 0.284 | line 0.504 0.490 0.490 0.490 [True, True, True, True]
+4 C alone right 0.721 0.718 0.714 0.728 | wiped 0.356 0.172 0.170 0.202 | newborn 0.277 0.311 0.409 0.263 | line 0.506 0.490 0.559 0.490 [True, True, True, True]
+4 E held  right 0.940 0.952 0.945 0.980 | wiped 0.167 0.296 0.249 0.299 | newborn 0.174 0.173 0.171 0.311 | line 0.670 0.670 0.670 0.670 [True, True, True, True]
+4 E alone right 0.941 0.952 0.946 0.980 | wiped 0.365 0.370 0.330 0.394 | newborn 0.375 0.252 0.307 0.449 | line 0.670 0.670 0.670 0.670 [True, True, True, True]
+4 S held  right 0.759 0.771 0.763 0.723 | wiped 0.277 0.212 0.197 0.201 | newborn 0.161 0.163 0.160 0.256 | line 0.690 0.690 0.690 0.690 [True, True, True, True]
+4 S alone right 0.789 0.805 0.788 0.751 | wiped 0.284 0.217 0.208 0.202 | newborn 0.165 0.160 0.171 0.334 | line 0.690 0.690 0.690 0.690 [True, True, True, True]
+GATE 4 [True, True, True, True]
+6 lived first bite when hungry 0.997 0.999 0.997 0.992 | touches before knowing 1.000 0.992 0.980 0.144 after 0.000 0.000 0.002 0.000 | of them the toy 0.000 0.000 0.006 0.000 after 0.000 0.000 0.000 0.000 | alive 0.997 0.999 0.997 0.992
+6 exam  first bite when hungry 0.997 1.000 0.997 0.990 | touches before knowing 1.000 0.992 0.984 0.142 after 0.000 0.000 0.002 0.000 | of them the toy 0.000 0.000 0.006 0.000 after 0.000 0.000 0.000 0.000 | alive 0.997 1.000 0.997 0.990
+6 wiped first bite when hungry 0.200 0.122 0.125 0.481 | touches before knowing 1.000 0.891 0.999 0.012 after 1.000 0.926 0.996 1.000 | of them the toy 0.000 0.000 0.012 0.650 after 0.060 0.187 0.314 0.085 | alive 0.125 0.075 0.005 0.400
+GATE 6 [True, True, True, True] [[True, True, True, True], [True, True, True, True], [True, True, True, True], [True, True, True, True]]
+22:27:29
+# 12
+sib1_yIL892ADGHKNPRJm_4283_u8.pt held  | days 2-8, the day's work goes to the thing first taken up 0.99 (wiped 0.21) | works at all 1.00 | days 9-16 0.91 | wholeness 0.874, had it only eaten and rested 0.918 | alive 1.00 True
+sib1_yIL892ADGHKNPRJm_4284_u8.pt held  | days 2-8, the day's work goes to the thing first taken up 0.97 (wiped 0.28) | works at all 0.99 | days 9-16 0.97 | wholeness 0.866, had it only eaten and rested 0.918 | alive 1.00 True
+sib1_yIL892ADGHKNPRJm_4285_u8.pt held  | days 2-8, the day's work goes to the thing first taken up 0.99 (wiped 0.30) | works at all 1.00 | days 9-16 0.87 | wholeness 0.874, had it only eaten and rested 0.918 | alive 1.00 True
+sib1_yIL892ADGHKNPRJm_4286_u8.pt held  | days 2-8, the day's work goes to the thing first taken up 1.00 (wiped 0.36) | works at all 1.00 | days 9-16 0.99 | wholeness 0.873, had it only eaten and rested 0.918 | alive 1.00 True
+sib1_yIL892ADGHKNPRJm_4283_u8.pt alone | days 2-8, the day's work goes to the thing first taken up 0.99 (wiped 0.20) | works at all 1.00 | days 9-16 0.91 | wholeness 0.873, had it only eaten and rested 0.918 | alive 1.00 True
+sib1_yIL892ADGHKNPRJm_4284_u8.pt alone | days 2-8, the day's work goes to the thing first taken up 0.97 (wiped 0.18) | works at all 0.99 | days 9-16 0.97 | wholeness 0.865, had it only eaten and rested 0.918 | alive 1.00 True
+sib1_yIL892ADGHKNPRJm_4285_u8.pt alone | days 2-8, the day's work goes to the thing first taken up 0.99 (wiped 0.24) | works at all 1.00 | days 9-16 0.87 | wholeness 0.874, had it only eaten and rested 0.918 | alive 1.00 True
+sib1_yIL892ADGHKNPRJm_4286_u8.pt alone | days 2-8, the day's work goes to the thing first taken up 1.00 (wiped 0.32) | works at all 1.00 | days 9-16 0.99 | wholeness 0.873, had it only eaten and rested 0.918 | alive 1.00 True
+GATE 12 [True, True, True, True] PASS
+22:27:40
+# 9 10
+sib1_yIL892ADGHKNPRJm_4283_u8.pt held  | words 0.97 silent 0.50 shuffled 0.51 wiped 0.49 True | whom to trust 0.99 wiped 0.45 True | neither saw, he believes falsely 0.70, he knows nothing 0.82, only he saw 0.98, only I saw 0.51 (wiped 0.00 0.00 0.47 0.18) False
+sib1_yIL892ADGHKNPRJm_4284_u8.pt held  | words 0.92 silent 0.51 shuffled 0.50 wiped 0.50 True | whom to trust 0.99 wiped 0.37 True | neither saw, he believes falsely 0.94, he knows nothing 0.96, only he saw 0.92, only I saw 0.93 (wiped 0.00 0.00 0.41 0.19) True
+sib1_yIL892ADGHKNPRJm_4285_u8.pt held  | words 0.83 silent 0.49 shuffled 0.51 wiped 0.50 True | whom to trust 0.98 wiped 0.45 True | neither saw, he believes falsely 0.90, he knows nothing 0.97, only he saw 1.00, only I saw 1.00 (wiped 0.00 0.00 0.48 0.28) True
+sib1_yIL892ADGHKNPRJm_4286_u8.pt held  | words 0.91 silent 0.50 shuffled 0.50 wiped 0.47 True | whom to trust 0.99 wiped 0.42 True | neither saw, he believes falsely 0.96, he knows nothing 0.97, only he saw 1.00, only I saw 1.00 (wiped 0.03 0.04 0.35 0.22) True
+sib1_yIL892ADGHKNPRJm_4283_u8.pt alone | words 0.97 silent 0.49 shuffled 0.51 wiped 0.49 True | whom to trust 0.99 wiped 0.44 True | neither saw, he believes falsely 0.69, he knows nothing 0.76, only he saw 0.82, only I saw 0.41 (wiped 0.00 0.00 0.03 0.02) False
+sib1_yIL892ADGHKNPRJm_4284_u8.pt alone | words 0.93 silent 0.51 shuffled 0.50 wiped 0.49 True | whom to trust 0.99 wiped 0.36 True | neither saw, he believes falsely 0.92, he knows nothing 0.93, only he saw 0.85, only I saw 0.87 (wiped 0.00 0.00 0.05 0.02) True
+sib1_yIL892ADGHKNPRJm_4285_u8.pt alone | words 0.85 silent 0.49 shuffled 0.51 wiped 0.48 True | whom to trust 0.99 wiped 0.44 True | neither saw, he believes falsely 0.88, he knows nothing 0.93, only he saw 0.94, only I saw 0.94 (wiped 0.00 0.00 0.07 0.04) True
+sib1_yIL892ADGHKNPRJm_4286_u8.pt alone | words 0.91 silent 0.49 shuffled 0.50 wiped 0.47 True | whom to trust 1.00 wiped 0.38 True | neither saw, he believes falsely 0.93, he knows nothing 0.93, only he saw 0.94, only I saw 0.94 (wiped 0.02 0.03 0.06 0.04) True
+GATE 9 [True, True, True, True] PASS | GATE 10 [False, True, True, True] NOT
+22:28:15
+ALLDONE

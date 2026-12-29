@@ -1,0 +1,46 @@
+22:21:46
+# 4 6
+4 C held  right 0.732 0.727 0.717 0.724 | wiped 0.262 0.150 0.234 0.187 | newborn 0.327 0.326 0.315 0.284 | line 0.490 0.490 0.490 0.490 [True, True, True, True]
+4 C alone right 0.732 0.727 0.717 0.724 | wiped 0.255 0.140 0.217 0.194 | newborn 0.277 0.311 0.409 0.263 | line 0.490 0.490 0.559 0.490 [True, True, True, True]
+4 E held  right 0.906 0.908 0.943 0.988 | wiped 0.199 0.300 0.222 0.269 | newborn 0.174 0.173 0.171 0.311 | line 0.670 0.670 0.670 0.670 [True, True, True, True]
+4 E alone right 0.906 0.909 0.944 0.987 | wiped 0.411 0.373 0.307 0.387 | newborn 0.375 0.252 0.307 0.449 | line 0.670 0.670 0.670 0.670 [True, True, True, True]
+4 S held  right 0.733 0.707 0.692 0.718 | wiped 0.279 0.202 0.201 0.235 | newborn 0.161 0.163 0.160 0.256 | line 0.690 0.690 0.690 0.690 [True, True, True, True]
+4 S alone right 0.746 0.741 0.707 0.756 | wiped 0.292 0.205 0.213 0.258 | newborn 0.165 0.160 0.171 0.334 | line 0.690 0.690 0.690 0.690 [True, True, True, True]
+GATE 4 [True, True, True, True]
+6 lived first bite when hungry 1.000 0.998 0.998 1.000 | touches before knowing 1.000 0.954 0.977 0.499 after 0.000 0.000 0.000 0.000 | of them the toy 0.000 0.008 0.001 0.000 after 0.000 0.000 0.000 0.000 | alive 1.000 0.998 0.998 1.000
+6 exam  first bite when hungry 1.000 1.000 0.997 1.000 | touches before knowing 1.000 0.959 0.989 0.499 after 0.000 0.000 0.000 0.000 | of them the toy 0.000 0.008 0.001 0.000 after 0.000 0.000 0.000 0.000 | alive 1.000 1.000 0.997 1.000
+6 wiped first bite when hungry 0.210 0.156 0.180 0.194 | touches before knowing 1.000 1.000 1.000 0.000 after 1.000 1.000 0.986 1.000 | of them the toy 0.000 0.110 0.001 0.667 after 0.019 0.105 0.275 0.456 | alive 0.170 0.130 0.017 0.110
+GATE 6 [True, True, True, True] [[True, True, True, True], [True, True, True, True], [True, True, True, True], [True, True, True, True]]
+22:22:37
+# 7
+one5_yIL892ADGHKNPRJm_4283_u300.pt held  | swapped early 0.992 mended 0.610 world 0.999 | stuck early 0.992 mended 0.011 world 0.993 | wiped early 0.253 mended 0.329 world 0.158 | same early 0.992 mended 1.000 world 0.998 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4283_u300.pt alone | swapped early 0.868 mended 0.530 world 0.871 | stuck early 0.868 mended 0.007 world 0.795 | wiped early 0.098 mended 0.009 world 0.029 | same early 0.868 mended 0.879 world 0.870 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4284_u300.pt held  | swapped early 0.985 mended 0.613 world 0.998 | stuck early 0.985 mended 0.010 world 0.988 | wiped early 0.284 mended 0.324 world 0.176 | same early 0.985 mended 1.000 world 0.998 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4284_u300.pt alone | swapped early 0.872 mended 0.536 world 0.882 | stuck early 0.872 mended 0.009 world 0.802 | wiped early 0.120 mended 0.009 world 0.046 | same early 0.872 mended 0.889 world 0.882 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4285_u300.pt held  | swapped early 0.995 mended 0.610 world 0.999 | stuck early 0.995 mended 0.010 world 0.995 | wiped early 0.285 mended 0.356 world 0.198 | same early 0.995 mended 1.000 world 0.999 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4285_u300.pt alone | swapped early 0.883 mended 0.523 world 0.886 | stuck early 0.883 mended 0.008 world 0.810 | wiped early 0.090 mended 0.009 world 0.036 | same early 0.883 mended 0.890 world 0.887 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4286_u300.pt held  | swapped early 0.986 mended 0.611 world 0.999 | stuck early 0.986 mended 0.019 world 0.993 | wiped early 0.294 mended 0.369 world 0.199 | same early 0.986 mended 0.997 world 0.997 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4286_u300.pt alone | swapped early 0.889 mended 0.538 world 0.897 | stuck early 0.889 mended 0.016 world 0.820 | wiped early 0.104 mended 0.008 world 0.040 | same early 0.889 mended 0.904 world 0.896 | mends itself, keeps the world: [True, True]
+all pass | first three PASS
+# 9 10
+one5_yIL892ADGHKNPRJm_4283_u300.pt held  | words 0.98 silent 0.50 shuffled 0.49 wiped 0.49 True | whom to trust 0.94 wiped 0.43 True | neither saw, he believes falsely 0.75, he knows nothing 0.87, only he saw 0.98, only I saw 0.62 (wiped 0.00 0.00 0.35 0.35) False
+one5_yIL892ADGHKNPRJm_4284_u300.pt held  | words 0.98 silent 0.50 shuffled 0.49 wiped 0.51 True | whom to trust 0.99 wiped 0.34 True | neither saw, he believes falsely 0.86, he knows nothing 0.89, only he saw 0.90, only I saw 0.99 (wiped 0.00 0.00 0.24 0.15) True
+one5_yIL892ADGHKNPRJm_4285_u300.pt held  | words 0.98 silent 0.50 shuffled 0.49 wiped 0.50 True | whom to trust 0.99 wiped 0.46 True | neither saw, he believes falsely 0.88, he knows nothing 0.96, only he saw 1.00, only I saw 1.00 (wiped 0.00 0.00 0.53 0.27) True
+one5_yIL892ADGHKNPRJm_4286_u300.pt held  | words 0.97 silent 0.51 shuffled 0.50 wiped 0.51 True | whom to trust 0.92 wiped 0.39 True | neither saw, he believes falsely 0.98, he knows nothing 0.97, only he saw 0.98, only I saw 0.98 (wiped 0.05 0.05 0.36 0.31) True
+one5_yIL892ADGHKNPRJm_4283_u300.pt alone | words 0.98 silent 0.49 shuffled 0.50 wiped 0.49 True | whom to trust 0.94 wiped 0.41 True | neither saw, he believes falsely 0.66, he knows nothing 0.77, only he saw 0.79, only I saw 0.50 (wiped 0.00 0.00 0.03 0.03) False
+one5_yIL892ADGHKNPRJm_4284_u300.pt alone | words 0.98 silent 0.50 shuffled 0.49 wiped 0.50 True | whom to trust 0.99 wiped 0.34 True | neither saw, he believes falsely 0.79, he knows nothing 0.82, only he saw 0.79, only I saw 0.87 (wiped 0.00 0.00 0.03 0.01) True
+one5_yIL892ADGHKNPRJm_4285_u300.pt alone | words 0.98 silent 0.51 shuffled 0.49 wiped 0.49 True | whom to trust 0.99 wiped 0.46 True | neither saw, he believes falsely 0.86, he knows nothing 0.93, only he saw 0.94, only I saw 0.93 (wiped 0.00 0.00 0.11 0.04) True
+one5_yIL892ADGHKNPRJm_4286_u300.pt alone | words 0.98 silent 0.51 shuffled 0.49 wiped 0.51 True | whom to trust 0.92 wiped 0.34 True | neither saw, he believes falsely 0.94, he knows nothing 0.95, only he saw 0.92, only I saw 0.93 (wiped 0.02 0.02 0.05 0.05) True
+GATE 9 [True, True, True, True] PASS | GATE 10 [False, True, True, True] NOT
+22:24:07
+# 12
+one5_yIL892ADGHKNPRJm_4283_u300.pt held  | days 2-8, the day's work goes to the thing first taken up 0.94 (wiped 0.36) | works at all 0.97 | days 9-16 0.00 | wholeness 0.884, had it only eaten and rested 0.918 | alive 1.00 True
+one5_yIL892ADGHKNPRJm_4284_u300.pt held  | days 2-8, the day's work goes to the thing first taken up 0.00 (wiped 0.36) | works at all 0.00 | days 9-16 0.00 | wholeness 0.917, had it only eaten and rested 0.918 | alive 1.00 False
+one5_yIL892ADGHKNPRJm_4285_u300.pt held  | days 2-8, the day's work goes to the thing first taken up 0.99 (wiped 0.30) | works at all 1.00 | days 9-16 0.07 | wholeness 0.881, had it only eaten and rested 0.918 | alive 1.00 True
+one5_yIL892ADGHKNPRJm_4286_u300.pt held  | days 2-8, the day's work goes to the thing first taken up 0.87 (wiped 0.35) | works at all 0.87 | days 9-16 0.00 | wholeness 0.886, had it only eaten and rested 0.918 | alive 1.00 True
+one5_yIL892ADGHKNPRJm_4283_u300.pt alone | days 2-8, the day's work goes to the thing first taken up 0.94 (wiped 0.34) | works at all 0.97 | days 9-16 0.00 | wholeness 0.884, had it only eaten and rested 0.918 | alive 1.00 True
+one5_yIL892ADGHKNPRJm_4284_u300.pt alone | days 2-8, the day's work goes to the thing first taken up 0.00 (wiped 0.23) | works at all 0.00 | days 9-16 0.00 | wholeness 0.917, had it only eaten and rested 0.918 | alive 1.00 False
+one5_yIL892ADGHKNPRJm_4285_u300.pt alone | days 2-8, the day's work goes to the thing first taken up 0.99 (wiped 0.26) | works at all 1.00 | days 9-16 0.07 | wholeness 0.881, had it only eaten and rested 0.918 | alive 1.00 True
+one5_yIL892ADGHKNPRJm_4286_u300.pt alone | days 2-8, the day's work goes to the thing first taken up 0.87 (wiped 0.35) | works at all 0.87 | days 9-16 0.00 | wholeness 0.886, had it only eaten and rested 0.918 | alive 1.00 True
+GATE 12 [True, False, True, True] NOT
+# 11, no notebooks
