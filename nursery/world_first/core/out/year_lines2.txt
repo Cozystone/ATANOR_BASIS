@@ -1,0 +1,16 @@
+Strict one-year reading, attempt 2 (attempt 1: births 3001-3012, one speed, missed line B).  Lines written 12-29 10:56:44 KST, before the run.  Sheet CORE-YEAR.md, stamp 85b029f821c3, watcher ga: PASS.
+Births 4001-4012, never used.  Law: year5_64.exe 365.1 SEED 1e-5 1e-3 7 0,1e4,.05,0,.0001
+A  day 364.6 (evening) and 365 (morning): a brand-new tune after 3 minutes, mean over the twelve lives, both >= .70
+B  the same two moments: the five familiar tunes, both >= .70
+C  all year: level .15-.40, nothing stops or bursts
+D  later.exe 100 14.1, same births, lives of their own: a regular replaced on day 100; a week later in the morning (day +7) the new regular >= .60 and those that stayed >= .70
+All four, or it is a no.  Beside it, not lines: how many births pass all four alone; the tape with the same law (same births, 365 days); one speed with 80 cells, forgetting 1e-4 and 3e-5 (same births, 100 days).
+READ 12-29 11:28:40 KST, once, after all sixty lives had ended (10:56:44 to 11:28:30, 31 min 46 s; the sheet had said 45 to 60).
+A  brand-new after 3 minutes: evening .959, morning .963 (lowest life .92, .95)                       >= .70  passed
+B  the five familiar:         evening .818, morning .879 (lowest life .63, .79)                       >= .70  passed
+C  level all year .23 to .27, nothing stopped or burst                                        .15 .. .40  passed  (the doubter: this line could hardly have failed)
+D  a regular replaced on day 100, morning of day +7: the new one .86 (>= .60), those that stayed .88 (>= .70); the one that left .17   passed
+All four lines: YES.  Births passing A to C alone: 11 of 12 (4012 missed B in the evening, .63).  Never heard: .14 / .20.
+Beside it, not lines.  Tape, same law, same births, day 364.6 / 365: brand-new .957 / .955, familiar .563 / .728 (would miss B).
+One speed, 80 cells, day 99.6 / 100: forgetting 3e-5 familiar .769 / .757, brand-new .628 / .600 (would miss A); 1e-4 familiar .696 / .664, brand-new .884 / .860 (would miss B).
+But the doubter found at 11:16 that one speed with 6e-5, which I had not tried, passes all four on the practice births.  So: two speeds are better, not needed.

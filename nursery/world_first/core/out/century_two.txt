@@ -1,0 +1,5 @@
+100.0 years = 23,907,272,727 looks each, 4 lives, 725 s
+  N 2 eps 0.0100 set 0.250 | mean 0.2497 | any 26 s: 0.239..0.261 | fewest live directions 2.00 | largest wire 1.15 | pinned 0.00000 | lived 100%
+  N 2 eps 0.0100 set 0.250 | mean 0.2497 | any 26 s: 0.239..0.261 | fewest live directions 2.00 | largest wire 1.15 | pinned 0.00000 | lived 100%
+  N 2 eps 0.0100 set 0.250 | mean 0.2497 | any 26 s: 0.239..0.261 | fewest live directions 2.00 | largest wire 1.15 | pinned 0.00000 | lived 100%
+  N 2 eps 0.0100 set 0.250 | mean 0.2497 | any 26 s: 0.239..0.261 | fewest live directions 2.00 | largest wire 1.16 | pinned 0.00000 | lived 100%

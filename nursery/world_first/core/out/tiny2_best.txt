@@ -1,0 +1,7 @@
+x +-4 w +-5/2 E 7 T 0 Q 2 | states 18,974,736 ends 6 | healthy 100.0000% ALL | level/set 0.90 (0.89..0.91) | weaker direction at least 0.57 | silent at most 12% | wires at the rail 5% | farthest 287 looks | longest ring 32 | 3 s
+    holds 41.374%: 32 looks round, level/set 0.90, top 1.79, silent 12%, weaker direction 0.74, healthy True
+    holds 41.374%: 32 looks round, level/set 0.90, top 1.79, silent 12%, weaker direction 0.74, healthy True
+    holds 6.312%: 16 looks round, level/set 0.91, top 2.29, silent 6%, weaker direction 0.57, healthy True
+    holds 6.312%: 16 looks round, level/set 0.91, top 2.29, silent 6%, weaker direction 0.57, healthy True
+    holds 2.314%: 32 looks round, level/set 0.89, top 1.43, silent 12%, weaker direction 0.76, healthy True
+    holds 2.314%: 32 looks round, level/set 0.89, top 1.43, silent 12%, weaker direction 0.76, healthy True

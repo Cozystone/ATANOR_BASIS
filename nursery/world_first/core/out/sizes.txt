@@ -1,0 +1,8 @@
+N    2 eps 0.15000 | level 0.245..0.245, biggest wire on its way 1.52, strongest/weakest direction 1.14 | x100: 0.245..0.246 | x1/100: 0.245..0.246 | half the cells cut: 0.245..0.246 | 7 s
+N    8 eps 0.03750 | level 0.241..0.242, biggest wire on its way 1.58, strongest/weakest direction 1.43 | x100: 0.241..0.242 | x1/100: 0.241..0.242 | half the cells cut: 0.241..0.242 | 10 s
+N   32 eps 0.00937 | level 0.240..0.242, biggest wire on its way 1.71, strongest/weakest direction 1.40 | x100: 0.240..0.242 | x1/100: 0.240..0.242 | half the cells cut: 0.241..0.242 | 20 s
+N  128 eps 0.00234 | level 0.240..0.241, biggest wire on its way 1.31, strongest/weakest direction 1.43 | x100: 0.240..0.242 | x1/100: 0.240..0.242 | half the cells cut: 0.240..0.241 | 57 s
+N  256 eps 0.00117 | level 0.240..0.241, biggest wire on its way 1.22, strongest/weakest direction 1.46 | x100: 0.240..0.241 | x1/100: 0.240..0.241 | half the cells cut: 0.240..0.241 | 77 s
+N  512 eps 0.00059 | level 0.240..0.241, biggest wire on its way 1.16, strongest/weakest direction 1.47 | x100: 0.240..0.241 | x1/100: 0.241..0.241 | half the cells cut: 0.230..0.231 | 54 s
+N 1024 eps 0.00029 | level 0.240..0.240, biggest wire on its way 1.11, strongest/weakest direction 215.76 | x100: 0.258..0.258 | x1/100: 0.240..0.241 | half the cells cut: 0.122..0.123 | 98 s
+N 2048 eps 0.00015 | level 0.224..0.224, biggest wire on its way 1.08, strongest/weakest direction 252.31 | x100: 0.925..0.925 | x1/100: 0.012..0.012 | half the cells cut: 0.115..0.115 | 150 s

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>스스로 도는 고리</title>
+<meta name="claude:search" content="작은 고리 하나가 화면 안에서 스스로 돌며 배우는 모습을 보는 실험 화면. 세 팔 가운데 줄에 묶인 팔을 고리가 찾아내고, 가락을 들려주면 혼자 이어 부르고, 하룻밤 재워 볼 수 있다. 심장만 보는 화면에서는 괴롭혀도 제 세기로 돌아오는지 본다. 어두운 강철빛 바탕에 구릿빛과 푸른 녹빛, 원자로를 닮은 둥근 고리.">
+<style>
+:root{
+  --steel:#232b2f; --steel-up:#2f393e; --seam:#48555b;
+  --bone:#ece6d9; --ash:#a9b2b1;
+  --copper:#d99468; --verdigris:#86bdaa;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{color-scheme:dark;background:var(--steel);color:var(--bone);-webkit-text-size-adjust:100%}
+body{margin:0;font:400 16px/1.6 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  padding:max(16px,env(safe-area-inset-top)) 18px 48px;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1000px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-bottom:18px}
+h1{font-size:26px;line-height:1.25;font-weight:800;letter-spacing:-.02em;margin:0}
+h2{font-size:17px;font-weight:700;margin:0 0 8px}
+p{margin:0}
+.view{display:grid;gap:26px 44px;grid-template-columns:minmax(0,1fr)}
+.vessel{width:100%;max-width:520px;margin:0 auto}
+canvas{display:block;width:100%}
+#ring,#hring{aspect-ratio:1/1;height:auto}
+#ring{cursor:pointer;touch-action:manipulation}
+.say{font-size:19px;font-weight:700;line-height:1.4;min-height:2.8em;margin-top:8px;text-wrap:balance}
+.cap{font-size:14px;line-height:1.5;color:var(--ash);margin-top:6px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.row+.row,.row+canvas,canvas+.row,.cap+.row{margin-top:12px}
+section+section{margin-top:28px}
+button{font:inherit;font-weight:600;color:var(--bone);background:var(--steel-up);border:1px solid var(--seam);
+  border-radius:6px;padding:10px 14px;min-height:46px;cursor:pointer;text-align:left}
+button:active{background:#3b474d}
+button:disabled{opacity:.45;cursor:default}
+button[aria-pressed=true],button[aria-selected=true]{background:var(--copper);border-color:var(--copper);color:#1d1510}
+.guard button[aria-pressed=true]{background:var(--verdigris);border-color:var(--verdigris);color:#10201a}
+button:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid var(--bone);outline-offset:2px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.three button{text-align:center;padding:10px 6px}
+#shares{height:132px;margin-top:18px}
+#notes{height:132px}
+.meters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}
+.meters div{border-top:2px solid var(--seam);padding-top:8px}
+.meters b{display:block;font-size:21px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.meters span{display:block;font-size:13px;line-height:1.4;color:var(--ash);margin-top:3px}
+#htrace{height:96px;margin-top:16px}
+label{display:block}
+input[type=range]{width:100%;accent-color:var(--copper);height:34px;margin:4px 0 0}
+.law{font:500 15px/1.75 "Cambria Math",Cambria,"Times New Roman",serif;background:var(--steel-up);padding:14px 16px;border-radius:6px;overflow-x:auto;white-space:nowrap}
+.foot{border-top:2px solid var(--seam);margin-top:34px;padding-top:20px;display:grid;gap:14px;max-width:68ch}
+.foot p{color:#d3cfc4}
+@media (min-width:860px){
+  body{padding-top:30px}
+  .view{grid-template-columns:minmax(0,520px) minmax(0,1fr);align-items:start}
+  h1{font-size:32px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>스스로 도는 고리</h1>
+  <div class="row" role="tablist" aria-label="볼 것">
+    <button role="tab" id="tabLife" aria-selected="true" aria-controls="life">몸과 기억</button>
+    <button role="tab" id="tabHeart" aria-selected="false" aria-controls="heart">심장만</button>
+  </div>
+</header>
+
+<div id="life" role="tabpanel" aria-labelledby="tabLife">
+<div class="view">
+  <div class="vessel">
+    <canvas id="ring" role="img" aria-label="64칸 고리 안에 팔 셋이 있고, 그중 하나가 줄로 가운데 불빛에 묶여 있는 그림"></canvas>
+    <p class="say" id="say" aria-live="polite">태어나는 중입니다.</p>
+    <div class="three" id="strings" role="group" aria-label="줄을 묶을 팔">
+      <button data-l="2">왼쪽 팔</button><button data-l="0">위쪽 팔</button><button data-l="1">오른쪽 팔</button>
+    </div>
+    <p class="cap">팔을 누르면 줄이 그 팔로 옮겨 갑니다. 고리에게는 알려 주지 않습니다. 묶인 팔이 움직이면 가운데 불빛이 흔들립니다.</p>
+    <canvas id="shares" role="img" aria-label="세 팔이 저마다 얼마나 움직였는지 지나온 길"></canvas>
+    <p class="cap">세 팔이 움직인 몫이 지나온 길입니다. 굵은 선이 그때 줄에 묶여 있던 팔이고, 점선이 우연(3분의 1)입니다.</p>
+  </div>
+
+  <div>
+    <section>
+      <h2>빠르기</h2>
+      <div class="row" id="speed">
+        <button data-s="1" aria-pressed="false">1배</button>
+        <button data-s="20" aria-pressed="true">20배</button>
+        <button data-s="200" aria-pressed="false">200배</button>
+      </div>
+    </section>
+    <section>
+      <h2>가락 가르치기</h2>
+      <canvas id="notes" role="img" aria-label="들려준 음과 고리가 부른 음"></canvas>
+      <p class="cap" id="tuneSay" aria-live="polite">구릿빛 점은 들려준 음, 푸른 고리는 고리가 부른 음입니다. 겹치면 맞은 것입니다.</p>
+      <div class="row">
+        <button id="teach" disabled>새 가락 3분 들려주기</button>
+        <button id="sound" aria-pressed="true">소리</button>
+      </div>
+      <div class="row" id="tunes"></div>
+    </section>
+    <section>
+      <h2>재우기</h2>
+      <div class="row"><button id="night" disabled>하룻밤 재우기</button></div>
+      <p class="cap" id="nightSay" aria-live="polite">귀를 닫고 여덟 시간을 혼자 돕니다. 한 번만 들은 가락은 한두 시간이면 거의 잊고, 여러 번 들은 가락은 자고 나도 남습니다.</p>
+    </section>
+    <section>
+      <h2>다시 태어나기</h2>
+      <div class="row"><button id="again">새 고리로 시작하기</button></div>
+      <p class="cap">배운 것이 모두 사라집니다. 태어날 때마다 다른 고리입니다.</p>
+    </section>
+  </div>
+</div>
+<div class="foot">
+  <p>이 화면은 녹화가 아닙니다. 숫자 1만 2천 개짜리 고리가 이 기기 안에서 지금 돌면서 배웁니다. 닫았다가 다시 열면 그사이를 잔 것으로 칩니다.</p>
+  <p>고리가 스스로 알아내는 것은 어느 팔이 세상을 움직이는가입니다. 알아낸 쪽으로 더 움직이게 하는 성질은 만든 쪽이 준 것입니다.</p>
+  <p>이것은 의식이 아닙니다. 팔 찾기만 보면 훨씬 단순한 반사로도 됩니다.</p>
+</div>
+</div>
+
+<div id="heart" role="tabpanel" aria-labelledby="tabHeart" hidden>
+<!--HEART-->
+</div>
+</main>
+<script>
+/*ENGINE*/
+(()=>{
+const $=i=>document.getElementById(i),DT=.132,NAME=['위쪽 팔','오른쪽 팔','왼쪽 팔'],ANG=[-Math.PI/2,Math.PI/6,Math.PI*5/6],COP='217,148,104',VER='134,189,170',BONE='236,230,217';
+const has=w=>{const c=w.charCodeAt(w.length-1)-0xAC00;return c>=0&&c%28>0},eul=w=>w+(has(w)?'을':'를');
+let L=null,tie=0,speed=20,sh=[1,1,1],hist=[],since=0,owe=0,prev=performance.now(),act=null,tunes=[],glow=null,shown=true,sound=true,morning=null,swingGlow=0,cost=.1;
+/* ---- sound: a small music box ---- */
+let AC=null; const PENT=[0,2,4,7,9],hz=(k,o)=>196*Math.pow(2,o+(12*Math.floor(k/5)+PENT[((k%5)+5)%5])/12);
+function pluck(f,g,type){ if(!sound||!AC)return; const t=AC.currentTime+.01,o=AC.createOscillator(),a=AC.createGain(); o.type=type;o.frequency.value=f;a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(g,t+.012);a.gain.exponentialRampToValueAtTime(.0004,t+.42);o.connect(a).connect(AC.destination);o.start(t);o.stop(t+.45) }
+const step=v=>Math.round(v*4.2)+3;
+/* ---- one look of the living loop, with what the picture needs ---- */
+function tick(ear,t){ L.look(ear,t); for(let l=0;l<3;l++)sh[l]+=(L.moved[l]-sh[l])/220; since++; if(L.looks%15===0){const s=sh[0]+sh[1]+sh[2];hist.push([sh[0]/s,sh[1]/s,sh[2]/s,t<0?-1:tie]);if(hist.length>420)hist.shift()}
+  if(morning&&t>=0){ if(morning.n<152){for(let l=0;l<3;l++)morning.a[l]+=L.moved[l];morning.n++} else if(!morning.done){morning.done=true;const m=morning.a.indexOf(Math.max(...morning.a));$('nightSay').textContent=m===morning.tie?`일어나서 첫 20초 동안 어제 그 ${eul(NAME[m])} 가장 많이 움직였습니다.`:`일어나서 첫 20초 동안은 ${eul(NAME[m])} 가장 많이 움직였습니다. 어제 줄은 ${NAME[morning.tie]}에 있었습니다.`} } }
+/* ---- being born, kept, opened again ---- */
+const KEY='atanor-loop-life-1',b64=a=>{const u=new Uint8Array(new Float32Array(a).buffer);let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(s)},un=(s,a)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);a.set(new Float32Array(u.buffer))};
+function keep(){ if(!L||act&&act.kind==='night')return; try{localStorage.setItem(KEY,JSON.stringify({at:Date.now(),W:b64(L.W),S:b64(L.S),P:b64(L.P[0]),C:L.C.map(b64),x:b64(L.x),R:[...L.R],lim:[...L.lim],pos:[...L.pos],om:L.om,looks:L.looks,tie,speed,sh,tunes:tunes.map(t=>({f:t.f,c:t.c,d:t.d,p:t.p,n:t.n}))}))}catch(e){} }
+function wake(){ try{ const s=JSON.parse(localStorage.getItem(KEY)); if(!s||!s.W)return false; L=Living(64,(Math.random()*2**31)|0,.1,1,true); un(s.W,L.W);un(s.S,L.S);un(s.P,L.P[0]);s.C.forEach((c,i)=>un(c,L.C[i]));un(s.x,L.x);L.R.set(s.R);L.lim.set(s.lim);L.pos.set(s.pos);L.om=s.om;L.looks=s.looks;tie=s.tie;speed=s.speed;sh=s.sh;tunes=s.tunes.map(t=>{const q=Tune(null,null,t);q.n=t.n;return q});
+    if([...L.W,...L.x].some(v=>!isFinite(v)))return false; const away=(Date.now()-s.at)/1000; if(away>30)act={kind:'night',n:Math.min(218182*3,Math.floor(away/DT)),i:0,away}; return true }catch(e){return false} }
+function birth(){ $('say').textContent='태어나는 중입니다.'; busy(true); setTimeout(()=>{ L=Living(64,(Math.random()*2**31)|0,.1,1); tie=(Math.random()*3)|0; sh=[1,1,1];hist=[];since=0;tunes=[];act=null;morning=null;notes.length=0; ready() },40) }
+function ready(){ glow=new Float64Array(L.N); busy(!!act); drawTunes(); ui() }
+function busy(b){ $('teach').disabled=$('night').disabled=b; document.querySelectorAll('#tunes button').forEach(e=>e.disabled=b) }
+/* ---- tunes ---- */
+const notes=[],o=new Float64Array(4); let playT=0;
+const same=(T,t0,n,learn)=>{let a=0,b=0,c=0;for(let t=0;t<n;t++){L.look(null,-1,2,learn);T.at(t0+t,o);for(let m=0;m<4;m++){a+=L.said[m]*o[m];b+=L.said[m]**2;c+=o[m]**2}}return Math.max(0,a/Math.sqrt(b*c+1e-300))};
+function before(T,t0){ const q=[L.W,L.S,L.P[0],L.x,L.R,L.lim,L.pos],k=q.map(a=>a.slice()),l=L.looks,n=L.n; for(let t=0;t<92;t++)L.look(T.at(t0+t,o),-1,2,false); const s=same(T,t0+92,46,false); q.forEach((a,i)=>a.set(k[i]));L.looks=l;L.n=n; return s }
+function teach(i){ if(!L||act)return; if(sound&&!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}} if(AC&&AC.state==='suspended')AC.resume();
+  const fresh=i<0; if(fresh){const T=Tune(L.uni,L.nor);T.n=0;tunes.push(T);if(tunes.length>6)tunes.shift();i=tunes.length-1} const T=tunes[i],t0=Math.floor(1e4*L.uni()); T.n++; notes.length=0; act={kind:'tune',T,i,fresh,t0,t:0,first:before(T,t0),fast:fresh?1400:0,hear:fresh?30:92,alone:62,own:0,a:0,b:0,c:0,owe:0}; busy(true);drawTunes() }
+function tuneStep(dt){ const A=act,T=A.T;
+  if(A.t<A.fast){ const n=Math.min(A.fast-A.t,Math.max(4,Math.min(12,Math.floor(9/cost)))); for(let k=0;k<n;k++){tick(T.at(A.t0+A.t,o),-1);if(A.t%2===0)note(o[0],L.said[0],false,false);A.t++} $('tuneSay').textContent=`3분을 빨리 감아 들려주는 중입니다. ${Math.floor(A.t*DT/60)}분 ${Math.floor(A.t*DT%60)}초`; return }
+  A.owe+=dt*(A.fast||A.t>=A.fast+A.hear?1:2)/DT; while(A.owe>=1){ A.owe--; const k=A.t-A.fast;
+    if(k<A.hear){ tick(T.at(A.t0+A.t,o),-1); if(k%2===0)note(o[0],L.said[0],false,true); $('tuneSay').textContent='들려주는 중입니다. 고리는 다음 음을 먼저 내다보며 따라 부릅니다.' }
+    else if(k<A.hear+A.alone){ tick(null,-1); T.at(A.t0+A.t,o); for(let m=0;m<4;m++){A.a+=L.said[m]*o[m];A.b+=L.said[m]**2;A.c+=o[m]**2} if(k%2===0)note(o[0],L.said[0],true,true); $('tuneSay').textContent='귀를 막았습니다. 이제 고리가 혼자 이어 부릅니다.' }
+    else { const s=Math.max(0,A.a/Math.sqrt(A.b*A.c+1e-300)); T.last=s; $('tuneSay').textContent=A.fresh?`혼자 부른 8초가 진짜 가락과 ${Math.round(100*s)}% 닮았습니다. 처음 들려줬을 때는 ${Math.round(100*A.first)}%였습니다.`:`가락 ${A.i+1}을 혼자 이어 불렀습니다. 진짜와 ${Math.round(100*s)}% 닮았습니다.`; act=null; busy(false); drawTunes(); return }
+    A.t++ } }
+function note(h,s,shut,loud){ notes.push([step(h),step(s),shut]); if(notes.length>62)notes.shift(); if(loud){ if(!shut)pluck(hz(step(h),0),.09,'sine'); pluck(hz(step(s),1),shut?.09:.035,'triangle') } }
+function drawTunes(){ $('tunes').innerHTML=''; tunes.forEach((T,i)=>{const b=document.createElement('button');b.textContent=`가락 ${i+1} 불러 보기`+(T.last!=null?` (${Math.round(100*T.last)}%)`:'');b.disabled=!!act;b.onclick=()=>teach(i);$('tunes').append(b)}) }
+/* ---- the night ---- */
+function nightStep(){ const A=act,t0=performance.now(); while(A.i<A.n&&performance.now()-t0<14){for(let k=0;k<200&&A.i<A.n;k++,A.i++)L.sleep()} const h=A.i*DT/3600; $('nightSay').textContent=`자는 중입니다. ${Math.floor(h)}시간 ${Math.floor(h*60%60)}분`;
+  if(A.i>=A.n){ $('nightSay').textContent=A.away?'화면이 닫혀 있던 동안을 마저 자고 일어났습니다.':'여덟 시간을 자고 일어났습니다. 어느 팔부터 움직이는지 보는 중입니다.'; morning={tie,a:[0,0,0],n:0}; sh=[1,1,1]; act=null; prev=performance.now(); busy(false); drawTunes() } }
+/* ---- pictures ---- */
+const HEAT=[[0,58,42,38],[.02,96,40,24],[.08,176,70,28],[.18,240,156,74],[.27,255,222,170],[.5,255,246,232],[.75,220,234,255],[1,172,204,255]];
+function heat(v,a=1){v=Math.max(0,Math.min(1,v));let i=1;while(i<HEAT.length-1&&v>HEAT[i][0])i++;const p=HEAT[i-1],n=HEAT[i],t=(v-p[0])/(n[0]-p[0]);return `rgba(${[1,2,3].map(c=>Math.round(p[c]+(n[c]-p[c])*Math.max(0,Math.min(1,t)))).join(',')},${a})`}
+const cv=['ring','shares','notes'].map($),cx=cv.map(c=>c.getContext('2d'));let D=1,Z=[];
+function fit(){D=Math.min(2,devicePixelRatio||1);Z=cv.map(c=>{const w=c.clientWidth,h=c.clientHeight;c.width=w*D;c.height=h*D;return[w,h]})}
+function drawRing(){ const R=cx[0],S=Z[0][0],c=S/2,N=L.N,st=2*Math.PI/N; R.setTransform(D,0,0,D,0,0);R.clearRect(0,0,S,S); const asleep=act&&act.kind==='night',up=!(act&&act.kind==='tune')&&!asleep;
+  for(let i=0;i<N;i++){const a0=-Math.PI/2+st*(i-.5)+.012,a1=a0+st-.024,v=glow[i];R.beginPath();R.arc(c,c,S*.478,a0,a1);R.arc(c,c,S*.412,a1,a0,true);R.closePath();R.fillStyle='#1b2124';R.fill();R.fillStyle=heat(v*.8,asleep?.35:.25+.75*Math.min(1,v*3));R.fill()}
+  R.lineCap='round'; R.strokeStyle='#39454a';R.lineWidth=S*.008;R.beginPath();R.arc(c,c,S*.398,0,7);R.stroke();
+  const k=S*.085,sum=sh[0]+sh[1]+sh[2],th=up?Math.max(-1,Math.min(1,L.angle*.9)):0,ta=ANG[tie],nx=-Math.sin(ta),ny=Math.cos(ta),mx=c+nx*th*S*.05,my=c+ny*th*S*.05; let tip=null;
+  for(let l=0;l<3;l++){const a=ANG[l],q=Math.max(-1.4,Math.min(1.4,L.pos[l]*4)),bx=c+S*.385*Math.cos(a),by=c+S*.385*Math.sin(a),px=-Math.sin(a),py=Math.cos(a),tx=c+S*.185*Math.cos(a)+px*q*k,ty=c+S*.185*Math.sin(a)+py*q*k,jx=c+S*.29*Math.cos(a)+px*q*k*.35,jy=c+S*.29*Math.sin(a)+py*q*k*.35,p=sh[l]/sum;
+    R.strokeStyle=asleep?'#5d6668':`rgb(${BONE})`;R.lineWidth=S*.034;R.lineJoin='round';R.beginPath();R.moveTo(bx,by);R.quadraticCurveTo(jx,jy,tx,ty);R.stroke();R.fillStyle=heat(.02+.5*Math.max(0,p-.15));R.beginPath();R.arc(tx,ty,S*.026,0,7);R.fill();R.strokeStyle=asleep?'#5d6668':`rgb(${BONE})`;R.lineWidth=S*.008;R.stroke(); if(l===tie)tip=[tx,ty]}
+  if(up){R.strokeStyle=`rgb(${COP})`;R.lineWidth=S*.007;R.beginPath();R.moveTo(tip[0],tip[1]);R.quadraticCurveTo((tip[0]+mx)/2+nx*S*.02,(tip[1]+my)/2+ny*S*.02,mx,my);R.stroke()}
+  const g=up?Math.min(1,.05+swingGlow*.8):.03,r=S*(.045+.02*g),G=R.createRadialGradient(mx,my,0,mx,my,r*2.6);G.addColorStop(0,heat(Math.min(1,g*1.3)));G.addColorStop(.36,heat(g,.95));G.addColorStop(.5,heat(g,.3));G.addColorStop(1,heat(g,0));R.fillStyle=G;R.beginPath();R.arc(mx,my,r*2.6,0,7);R.fill() }
+function drawShares(){ const T=cx[1],[w,h]=Z[1];T.setTransform(D,0,0,D,0,0);T.clearRect(0,0,w,h);const rt=76,W=w-rt,Y=v=>h-8-(h-16)*Math.min(1,Math.max(0,(v-.1)/.75)),X=i=>W-(hist.length-1-i)*W/420; T.setLineDash([4,5]);T.strokeStyle='#6d797c';T.lineWidth=1.2;T.beginPath();T.moveTo(0,Y(1/3));T.lineTo(W,Y(1/3));T.stroke();T.setLineDash([]);
+  const col=[`rgb(${COP})`,`rgb(${VER})`,`rgb(${BONE})`],n=hist.length; if(!n)return; T.lineJoin='round';T.lineCap='round';
+  for(let l=0;l<3;l++){T.strokeStyle=col[l];for(let i=1;i<n;){const on=hist[i][3]===l;T.lineWidth=on?4:1.6;T.globalAlpha=on?1:.75;T.beginPath();T.moveTo(X(i-1),Y(hist[i-1][l]));while(i<n&&(hist[i][3]===l)===on){T.lineTo(X(i),Y(hist[i][l]));i++}T.stroke()}}T.globalAlpha=1;
+  const e=hist[n-1],ys=[0,1,2].map(l=>[Y(e[l]),l]).sort((a,b)=>a[0]-b[0]);for(let i=1;i<3;i++)if(ys[i][0]-ys[i-1][0]<17)ys[i][0]=ys[i-1][0]+17;const over=ys[2][0]-(h-6);if(over>0)for(const y of ys)y[0]-=over;T.font='600 13px "Pretendard","Malgun Gothic",sans-serif';T.textBaseline='middle';for(const [y,l] of ys){T.fillStyle=col[l];T.beginPath();T.arc(W+9,y,4,0,7);T.fill();T.fillStyle=`rgb(${BONE})`;T.fillText(NAME[l],W+18,y)} }
+function drawNotes(){ const T=cx[2],[w,h]=Z[2];T.setTransform(D,0,0,D,0,0);T.clearRect(0,0,w,h);const Y=k=>h/2-(k-3)*(h-26)/12,dx=w/62;T.strokeStyle='#39454a';T.lineWidth=1;for(let k=-3;k<=9;k+=3){T.beginPath();T.moveTo(0,Y(k));T.lineTo(w,Y(k));T.stroke()}
+  if(!notes.length){T.fillStyle='#a9b2b1';T.font='400 14px "Pretendard","Malgun Gothic",sans-serif';T.textAlign='center';T.textBaseline='middle';T.fillText('아직 들려준 가락이 없습니다.',w/2,h/2);T.textAlign='left';return}
+  const s0=notes.findIndex(n=>n[2]);if(s0>=0){T.fillStyle='rgba(134,189,170,.10)';T.fillRect(s0*dx,0,w-s0*dx,h)}
+  notes.forEach(([a,b,shut],i)=>{const x=(i+.5)*dx,ya=Y(Math.max(-3,Math.min(9,a))),yb=Y(Math.max(-3,Math.min(9,b)));T.fillStyle=`rgba(${COP},${shut?.38:1})`;T.beginPath();T.arc(x,ya,3.2,0,7);T.fill();T.strokeStyle=`rgb(${VER})`;T.lineWidth=2;T.beginPath();T.arc(x,yb,5.4,0,7);T.stroke()}) }
+function words(){ if(act&&act.kind==='night')return '자고 있습니다.'; if(act)return '모빌을 잠시 내려 두고 가락을 듣고 있습니다.'; const s=sh[0]+sh[1]+sh[2],p=sh.map(v=>v/s),m=p.indexOf(Math.max(...p)); if(since<240)return `줄이 ${NAME[tie]}에 묶여 있습니다. 고리는 아직 모릅니다.`; if(m===tie&&p[m]>.4)return `찾았습니다. 줄에 묶인 ${eul(NAME[tie])} 가장 많이 움직입니다. ${Math.round(100*p[m])}%`; if(p[m]>.4)return `찾는 중입니다. 지금은 ${eul(NAME[m])} 많이 움직여 보고 있습니다.`; return '찾는 중입니다. 세 팔을 비슷하게 움직여 보고 있습니다.' }
+let txt=0;
+function frame(now){ const dt=Math.min(.1,(now-prev)/1000);prev=now; if(!shown||!L){requestAnimationFrame(frame);return}
+  if(act&&act.kind==='night')nightStep(); else if(act)tuneStep(dt); else { owe+=dt*speed/DT; const t0=performance.now();let n=0; while(owe>=1&&performance.now()-t0<11){tick(null,tie);owe--;n++} if(n>3)cost+=((performance.now()-t0)/n-cost)*.05; if(owe>speed)owe=0; }
+  const f=1-Math.exp(-dt/(speed===1&&!act?.12:.35));for(let i=0;i<L.N;i++){const e=L.x[i]*L.x[i];glow[i]+=((isFinite(e)?e:0)-glow[i])*f} swingGlow+=(Math.min(1,Math.abs(L.swing)*1.6)-swingGlow)*(1-Math.exp(-dt/.25));
+  drawRing();drawShares();drawNotes(); if(now-txt>220){txt=now;const s=words();if($('say').textContent!==s)$('say').textContent=s} requestAnimationFrame(frame) }
+/* ---- hands ---- */
+function move(l){ if(!L||l===tie||act)return; tie=l;since=0;morning=null;ui() }
+function ui(){ document.querySelectorAll('#strings button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===tie));document.querySelectorAll('#speed button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===speed));$('sound').setAttribute('aria-pressed',sound) }
+document.querySelectorAll('#strings button').forEach(b=>b.onclick=()=>move(+b.dataset.l)); document.querySelectorAll('#speed button').forEach(b=>b.onclick=()=>{speed=+b.dataset.s;owe=0;ui()});
+$('ring').onclick=e=>{const r=$('ring').getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;if(Math.hypot(x,y)<r.width*.07)return;const a=Math.atan2(y,x);let b=0,d=9;ANG.forEach((g,i)=>{const z=Math.abs(Math.atan2(Math.sin(a-g),Math.cos(a-g)));if(z<d){d=z;b=i}});move(b)};
+$('teach').onclick=()=>teach(-1); $('sound').onclick=()=>{sound=!sound;ui()}; $('night').onclick=()=>{if(L&&!act){act={kind:'night',n:218182,i:0};busy(true)}}; $('again').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}L=null;birth()};
+const show=h=>{shown=!h;$('life').hidden=h;$('heart').hidden=!h;$('tabLife').setAttribute('aria-selected',!h);$('tabHeart').setAttribute('aria-selected',h);window.__heart&&window.__heart(h);if(!h){fit();prev=performance.now()}}; $('tabLife').onclick=()=>show(false);$('tabHeart').onclick=()=>show(true);
+let hid=0;document.addEventListener('visibilitychange',()=>{if(document.hidden){hid=Date.now();keep()}else{if(hid&&L&&!act&&(Date.now()-hid)>30000){act={kind:'night',n:Math.min(218182*3,Math.floor((Date.now()-hid)/1000/DT)),i:0,away:1};busy(true)}hid=0;prev=performance.now()}});
+addEventListener('pagehide',keep);setInterval(keep,15000);addEventListener('resize',fit); fit(); if(wake())ready();else birth(); requestAnimationFrame(frame);
+window.__life={get L(){return L},get tie(){return tie},get sh(){return sh},move,teach,get act(){return act},tick:n=>{for(let i=0;i<n;i++)tick(null,tie)}};
+})();
+</script>
+<!--HEARTJS-->
+</body>
+</html>

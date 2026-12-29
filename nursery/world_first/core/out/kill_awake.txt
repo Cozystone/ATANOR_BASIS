@@ -1,0 +1,5 @@
+150 kills, 0 times the newer copy was spoilt, 182 s
+  survivor: age 181 s = 0.00 days, 181450 looks, of which heard 8349 | woken 151 times, mended 0 | level 0.282 (set 0.25) | wrong about what it hears 0.078, against 'as just now' 1.025 and 'nothing' 0.429 | state 75797abdf9498603
+  twin    : age 181 s = 0.00 days, 181450 looks, of which heard 8349 | woken 0 times, mended 0 | level 0.282 (set 0.25) | wrong about what it hears 0.078, against 'as just now' 1.025 and 'nothing' 0.429 | state 75797abdf9498603
+  the same to the last bit: True
+  born 1 | woken 150 | unreadable 0 | mended 0

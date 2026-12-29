@@ -1,0 +1,7 @@
+Step 3, the strict reading on forgetting.  Written 2026-12-29 09:24 Korean time, before any of these lives was started.
+Chosen on lives 2001, 2002: forgetting 1e-4 per look.  Read on lives 3001-3012 (never used), 365 days each; beside them the same lives with forgetting 1e-6.
+At day 365, mean over the twelve lives with 1e-4:
+  A  a brand-new tune heard for 3 minutes, then goes on by itself  >= .70
+  B  the five familiar tunes, go on by themselves                  >= .70
+  C  no life breaks; level within .15 .. .40 all year
+  D  A is higher than in the twin lives that hardly forget, by at least .25

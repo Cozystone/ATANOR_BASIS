@@ -1,0 +1,11 @@
+Tue Dec 29 10:21:26     2026
+STEP 5, strict reading of the body, lines written BEFORE the run.  (Settings were chosen on births 9001-9048; about 110 settings of the living loop in a body tried.)
+Births 10001-10256, never used before.  body2x.exe 256 10001 2 1350 1e-5,1e4,.05,.0001 .04 .02 .005 .5 0 .9   (same learning law as the memory of tunes)
+free 2 min | string on limb A 3 min | on limb B 3 min | on A again 3 min | cut 3 min.  Read: last minute of each.  Twin: same birth, sees another life's mobile.
+B1  the tied limb is the most moved limb in at least 80% of lives in each of the three tied phases ; twins at most 45%   (chance 33%)
+B2  share of all movement in the tied limb at least .45 in each, and at least twin + .10
+B3  after the string is cut limb A goes back to at most .40
+B4  level of the living loop within .10 .. .70, nothing breaks
+Control: back 0 (the answer does not run back) must stay at chance: at most 45% in each.
+READ 10:22 KST (once): own 96/93/93 % (twins 34/33/30) ; share .53/.52/.50 (twins .34/.33/.33) ; after the cut .34 ; level .18-.53 ; control without the way back 38/32/36 %.  All four lines passed.
+Correction 10:24 KST: settings of the living loop in a body tried before this reading: 155 lines in body1..6 plus a few debugging runs, not about 110.

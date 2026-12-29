@@ -1,0 +1,1 @@
+states 18974736, ending in a healthy ring 18974736, not 0, rings 6 (lengths 32 16 32 32 16 32), longest way there 287 looks = 38 s

@@ -1,0 +1,17 @@
+100.0 years = 23,907,272,727 looks each, 16 lives, 3208 s
+  N 8 eps 0.0178 set 0.498 | mean 0.4829 | any 26 s: 0.460..0.505 | fewest live directions 8.00 | largest wire 1.51 | pinned 0.07813 | lived 100%
+  N 2 eps 0.0623 set 0.407 | mean 0.4017 | any 26 s: 0.394..0.407 | fewest live directions 2.00 | largest wire 1.26 | pinned 0.00000 | lived 100%
+  N 2 eps 0.0356 set 0.330 | mean 0.3281 | any 26 s: 0.319..0.336 | fewest live directions 2.00 | largest wire 1.22 | pinned 0.00000 | lived 100%
+  N 2 eps 0.0028 set 0.495 | mean 0.4947 | any 26 s: 0.473..0.516 | fewest live directions 2.00 | largest wire 1.43 | pinned 0.00000 | lived 100%
+  N 8 eps 0.0040 set 0.147 | mean 0.1466 | any 26 s: 0.096..0.182 | fewest live directions 8.00 | largest wire 1.11 | pinned 0.00000 | lived 100%
+  N 6 eps 0.0559 set 0.122 | mean 0.1200 | any 26 s: 0.117..0.123 | fewest live directions 6.00 | largest wire 0.91 | pinned 0.00000 | lived 100%
+  N 8 eps 0.0010 set 0.326 | mean 0.3253 | any 26 s: 0.257..0.387 | fewest live directions 7.99 | largest wire 1.29 | pinned 0.00005 | lived 100%
+  N 3 eps 0.0439 set 0.070 | mean 0.0696 | any 26 s: 0.066..0.073 | fewest live directions 3.00 | largest wire 1.04 | pinned 0.00000 | lived 100%
+  N 6 eps 0.0393 set 0.066 | mean 0.0656 | any 26 s: 0.060..0.071 | fewest live directions 6.00 | largest wire 0.97 | pinned 0.00000 | lived 100%
+  N 3 eps 0.0086 set 0.282 | mean 0.2810 | any 26 s: 0.272..0.288 | fewest live directions 3.00 | largest wire 1.19 | pinned 0.00000 | lived 100%
+  N 4 eps 0.0040 set 0.260 | mean 0.2594 | any 26 s: 0.222..0.285 | fewest live directions 4.00 | largest wire 1.17 | pinned 0.00000 | lived 100%
+  N 2 eps 0.0036 set 0.463 | mean 0.4623 | any 26 s: 0.441..0.482 | fewest live directions 2.00 | largest wire 1.38 | pinned 0.00000 | lived 100%
+  N 6 eps 0.0032 set 0.333 | mean 0.3323 | any 26 s: 0.274..0.386 | fewest live directions 6.00 | largest wire 1.31 | pinned 0.00001 | lived 100%
+  N 8 eps 0.0078 set 0.281 | mean 0.2792 | any 26 s: 0.262..0.297 | fewest live directions 8.00 | largest wire 1.12 | pinned 0.00000 | lived 100%
+  N 6 eps 0.0102 set 0.274 | mean 0.2717 | any 26 s: 0.257..0.284 | fewest live directions 6.00 | largest wire 1.23 | pinned 0.00000 | lived 100%
+  N 2 eps 0.0128 set 0.161 | mean 0.1612 | any 26 s: 0.150..0.170 | fewest live directions 2.00 | largest wire 1.10 | pinned 0.00000 | lived 100%

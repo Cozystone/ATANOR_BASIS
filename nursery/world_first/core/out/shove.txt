@@ -1,0 +1,57 @@
+##### spark 1e-06
+=== 2 cells (6 numbers)
+its own wires x100            : back in 106 s (slowest 112 s), quietest 26 s 0.250, at the end 0.250..0.250, live 2.00 of 2
+its own wires x1/100          : back in 251 s (slowest 257 s), quietest 26 s 0.000, at the end 0.250..0.250, live 2.00 of 2
+noise from outside        x1   : during it, first 26 s 0.438, then 0.214..0.288; let go: back in 40 s (slowest 46 s), quietest 26 s 0.000, at the end 0.250..0.250, live 2.00 of 2
+noise from outside        x100 : during it, first 26 s 0.984, then 0.220..0.283; let go: back in 277 s (slowest 290 s), quietest 26 s 0.000, at the end 0.250..0.250, live 2.00 of 2
+one steady shove          x1   : during it, first 26 s 0.436, then 0.230..0.288; let go: back in 59 s (slowest 73 s), quietest 26 s 0.123, at the end 0.249..0.250, live 2.00 of 2
+one steady shove          x100 : during it, first 26 s 0.671, then 0.230..0.286; let go: back in 284 s (slowest 304 s), quietest 26 s 0.123, at the end 0.249..0.250, live 2.00 of 2
+one cell shaken by a wave x1   : during it, first 26 s 0.407, then 0.238..0.247; let go: back in 13 s (slowest 13 s), quietest 26 s 0.113, at the end 0.250..0.250, live 2.00 of 2
+one cell shaken by a wave x100 : during it, first 26 s 0.649, then 0.248..0.250; let go: back in 257 s (slowest 297 s), quietest 26 s 0.125, at the end 0.249..0.250, live 2.00 of 2
+half of the wires cut         : back in 363 s (slowest 3168 s), quietest 26 s 0.000, at the end 0.213..0.298, live 2.00 of 2
+half of the cells cut off     : back in 627 s (slowest 792 s), quietest 26 s 0.109, at the end 0.250..0.250, live 2.00 of 2
+=== 4 cells (20 numbers)
+its own wires x100            : back in 112 s (slowest 2112 s), quietest 26 s 0.217, at the end 0.218..0.278, live 4.00 of 4
+its own wires x1/100          : back in 251 s (slowest 2112 s), quietest 26 s 0.000, at the end 0.228..0.264, live 4.00 of 4
+noise from outside        x1   : during it, first 26 s 0.446, then 0.220..0.272; let go: back in 40 s (slowest 2112 s), quietest 26 s 0.000, at the end 0.222..0.271, live 4.00 of 4
+noise from outside        x100 : during it, first 26 s 0.985, then 0.225..0.273; let go: back in 277 s (slowest 2112 s), quietest 26 s 0.000, at the end 0.230..0.266, live 4.00 of 4
+one steady shove          x1   : during it, first 26 s 0.317, then 0.225..0.271; let go: back in 46 s (slowest 2112 s), quietest 26 s 0.163, at the end 0.218..0.286, live 4.00 of 4
+one steady shove          x100 : during it, first 26 s 0.502, then 0.232..0.265; let go: back in 238 s (slowest 931 s), quietest 26 s 0.163, at the end 0.244..0.255, live 4.00 of 4
+one cell shaken by a wave x1   : during it, first 26 s 0.294, then 0.235..0.275; let go: back in 13 s (slowest 2112 s), quietest 26 s 0.172, at the end 0.222..0.277, live 4.00 of 4
+one cell shaken by a wave x100 : during it, first 26 s 0.510, then 0.235..0.267; let go: back in 0 s (slowest 2112 s), quietest 26 s 0.165, at the end 0.230..0.259, live 4.00 of 4
+half of the wires cut         : back in 185 s (slowest 3168 s), quietest 26 s 0.000, at the end 0.212..0.279, live 3.99 of 4
+half of the cells cut off     : back in 601 s (slowest 3049 s), quietest 26 s 0.067, at the end 0.235..0.259, live 4.00 of 4
+=== 8 cells (72 numbers)
+its own wires x100            : back in 112 s (slowest 884 s), quietest 26 s 0.235, at the end 0.237..0.257, live 8.00 of 8
+its own wires x1/100          : back in 244 s (slowest 1967 s), quietest 26 s 0.000, at the end 0.238..0.260, live 8.00 of 8
+noise from outside        x1   : during it, first 26 s 0.456, then 0.229..0.274; let go: back in 40 s (slowest 1960 s), quietest 26 s 0.000, at the end 0.236..0.259, live 8.00 of 8
+noise from outside        x100 : during it, first 26 s 0.985, then 0.234..0.265; let go: back in 277 s (slowest 2079 s), quietest 26 s 0.000, at the end 0.240..0.258, live 8.00 of 8
+one steady shove          x1   : during it, first 26 s 0.274, then 0.234..0.261; let go: back in 0 s (slowest 20 s), quietest 26 s 0.213, at the end 0.239..0.257, live 8.00 of 8
+one steady shove          x100 : during it, first 26 s 0.405, then 0.234..0.261; let go: back in 0 s (slowest 238 s), quietest 26 s 0.206, at the end 0.239..0.256, live 8.00 of 8
+one cell shaken by a wave x1   : during it, first 26 s 0.263, then 0.239..0.260; let go: back in 0 s (slowest 0 s), quietest 26 s 0.215, at the end 0.235..0.258, live 8.00 of 8
+one cell shaken by a wave x100 : during it, first 26 s 0.409, then 0.237..0.259; let go: back in 0 s (slowest 251 s), quietest 26 s 0.204, at the end 0.233..0.261, live 8.00 of 8
+half of the wires cut         : back in 73 s (slowest 3168 s), quietest 26 s 0.000, at the end 0.235..0.258, live 8.00 of 8
+half of the cells cut off     : back in 594 s (slowest 3168 s), quietest 26 s 0.048, at the end 0.232..0.260, live 8.00 of 8
+##### spark 0
+=== 2 cells (6 numbers)
+its own wires x100            : back in 106 s (slowest 112 s), quietest 26 s 0.250, at the end 0.250..0.250, live 2.00 of 2
+its own wires x1/100          : back in 2112 s (slowest 2112 s), quietest 26 s 0.000, at the end 0.000..0.000, live 0.00 of 2
+noise from outside        x1   : during it, first 26 s 0.438, then 0.214..0.288; let go: back in 79 s (slowest 92 s), quietest 26 s 0.000, at the end 0.250..0.250, live 2.00 of 2
+noise from outside        x100 : during it, first 26 s 0.984, then 0.220..0.283; let go: back in 2112 s (slowest 2112 s), quietest 26 s 0.000, at the end 0.000..0.000, live 0.00 of 2
+one steady shove          x1   : during it, first 26 s 0.436, then 0.230..0.288; let go: back in 59 s (slowest 86 s), quietest 26 s 0.123, at the end 0.249..0.250, live 2.00 of 2
+one steady shove          x100 : during it, first 26 s 0.671, then 0.231..0.283; let go: back in 284 s (slowest 304 s), quietest 26 s 0.123, at the end 0.249..0.250, live 2.00 of 2
+one cell shaken by a wave x1   : during it, first 26 s 0.407, then 0.239..0.247; let go: back in 13 s (slowest 13 s), quietest 26 s 0.110, at the end 0.250..0.250, live 2.00 of 2
+one cell shaken by a wave x100 : during it, first 26 s 0.649, then 0.249..0.249; let go: back in 257 s (slowest 257 s), quietest 26 s 0.126, at the end 0.249..0.250, live 2.00 of 2
+half of the wires cut         : back in 3168 s (slowest 3168 s), quietest 26 s 0.000, at the end 0.000..0.250, live 0.00 of 2
+half of the cells cut off     : back in 3168 s (slowest 3168 s), quietest 26 s 0.108, at the end 0.125..0.125, live 1.00 of 2
+=== 4 cells (20 numbers)
+its own wires x100            : back in 112 s (slowest 2112 s), quietest 26 s 0.218, at the end 0.218..0.291, live 4.00 of 4
+its own wires x1/100          : back in 2112 s (slowest 2112 s), quietest 26 s 0.000, at the end 0.000..0.000, live 0.00 of 4
+noise from outside        x1   : during it, first 26 s 0.447, then 0.223..0.272; let go: back in 79 s (slowest 2112 s), quietest 26 s 0.000, at the end 0.223..0.269, live 4.00 of 4
+noise from outside        x100 : during it, first 26 s 0.985, then 0.226..0.273; let go: back in 2112 s (slowest 2112 s), quietest 26 s 0.000, at the end 0.000..0.000, live 0.00 of 4
+one steady shove          x1   : during it, first 26 s 0.319, then 0.214..0.280; let go: back in 46 s (slowest 2112 s), quietest 26 s 0.156, at the end 0.216..0.287, live 3.99 of 4
+one steady shove          x100 : during it, first 26 s 0.500, then 0.233..0.272; let go: back in 264 s (slowest 2112 s), quietest 26 s 0.159, at the end 0.228..0.273, live 4.00 of 4
+one cell shaken by a wave x1   : during it, first 26 s 0.296, then 0.230..0.276; let go: back in 13 s (slowest 2112 s), quietest 26 s 0.151, at the end 0.218..0.280, live 3.99 of 4
+one cell shaken by a wave x100 : during it, first 26 s 0.509, then 0.228..0.267; let go: back in 0 s (slowest 2112 s), quietest 26 s 0.164, at the end 0.236..0.264, live 4.00 of 4
+half of the wires cut         : back in 152 s (slowest 3168 s), quietest 26 s 0.000, at the end 0.000..0.350, live 0.00 of 4
+half of the cells cut off     : back in 3168 s (slowest 3168 s), quietest 26 s 0.066, at the end 0.125..0.125, live 2.00 of 4
