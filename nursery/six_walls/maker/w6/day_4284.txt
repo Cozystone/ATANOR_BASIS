@@ -20,3 +20,18 @@ h at birth right 0.559 knows 0.565 (wiped 0.24 0.33; rests at 0.02, hungry 0.03)
 3 at birth right 0.836 knows 0.841 (wiped 0.23 0.32; rests at 0.02, hungry 0.05) | +0.119 +0.114 | +0.115 +0.110 | +0.119 +0.114 | +0.117 +0.113 | 135 s
 4 at birth right 0.888 knows 0.888 (wiped 0.31 0.31; rests at 0.00, hungry 0.00) | -0.006 -0.004 | -0.013 -0.011 | -0.005 -0.004 | -0.009 -0.008 | 138 s
 5 at birth right 0.759 knows 0.762 (wiped 0.25 0.33; rests at 0.01, hungry 0.03) | +0.119 +0.116 | +0.119 +0.117 | +0.122 +0.119 | +0.119 +0.117 | 142 s
+6 at birth right 0.994 knows 0.994 (wiped 0.33 0.34; rests at 0.00, hungry 0.00) | -0.006 -0.006 | -0.006 -0.006 | -0.014 -0.014 | -0.013 -0.013 | 147 s
+d at birth right 0.734 knows 0.734 (wiped 0.36 0.36; rests at 0.00, hungry 0.00) | -0.050 -0.048 | -0.020 -0.020 | -0.005 -0.005 | -0.005 -0.005 | 154 s
+e at birth right 0.944 knows 0.944 (wiped 0.33 0.33; rests at 0.00, hungry 0.00) | -0.062 -0.060 | -0.047 -0.046 | -0.034 -0.034 | -0.040 -0.039 | 158 s
+j at birth right 0.820 knows 0.820 (wiped 0.29 0.30; rests at 0.00, hungry 0.00) | -0.033 -0.027 | -0.026 -0.025 | -0.025 -0.022 | -0.024 -0.022 | 163 s
+right: change against birth, mean over the 22 rooms where memory helped at birth (BTMVX()<>oiuh013456dej), ~ over copies; rooms that lost more than .02; worst
+   adam/8.0e-05               +0.0044~0.0031 | 8 lost | worst (-0.104 V-0.087 e-0.062 d-0.050 >-0.048
+   turn/8.0e-05               +0.0179~0.0026 | 4 lost | worst e-0.047 i-0.028 (-0.027 j-0.026 d-0.020
+   turn/2.4e-04               +0.0157~0.0025 | 4 lost | worst V-0.065 (-0.050 e-0.034 j-0.025 i-0.014
+   turnnow/4.0e-04            +0.0182~0.0014 | 4 lost | worst V-0.068 e-0.040 (-0.039 j-0.024 6-0.013
+knows: change against birth, mean over the 23 rooms where memory helped at birth (BTMVX()<>xoiuh013456dej), ~ over copies; rooms that lost more than .02; worst
+   adam/8.0e-05               +0.0140~0.0025 | 9 lost | worst (-0.099 V-0.087 e-0.060 <-0.056 d-0.048
+   turn/8.0e-05               +0.0128~0.0025 | 5 lost | worst M-0.061 e-0.046 j-0.025 (-0.022 i-0.020
+   turn/2.4e-04               +0.0067~0.0021 | 7 lost | worst M-0.096 V-0.061 (-0.049 B-0.042 T-0.039
+   turnnow/4.0e-04            +0.0106~0.0004 | 7 lost | worst M-0.070 V-0.068 e-0.039 (-0.035 j-0.022
+163 s

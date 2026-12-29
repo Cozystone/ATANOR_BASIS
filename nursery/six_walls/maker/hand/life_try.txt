@@ -1,0 +1,29 @@
+2026-12-30 04:34:48 lives 16 brains ['one5_yIL892ADGHKNPRJm_4283_u300', 'one5_yIL892ADGHKNPRJm_4284_u300', 'one5_yIL892ADGHKNPRJm_4285_u300', 'one5_yIL892ADGHKNPRJm_4286_u300'] eye eye_2.pt ear ear_1.pt dice 1  
+Traceback (most recent call last):
+  File "WORK\maker\hand\one_life.py", line 122, in <module>
+    few.append(day(k)); BODY.learn()
+               ~~~^^^
+  File "WORK\maker\hand\one_life.py", line 114, in day
+    else: Y.lives(p, [('9', n)], OP, DICE * 10000 + k, True, reset=wiped, floors=(.2,))
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK\nursery\fast9\anyroom.py", line 20, in lives
+    r, e, ok, pr, _ = [torch.cat(x)[back] for x in zip(*[w.step(x) for w, x in zip(ws, a[order].split(cut))])]; sense = c('savour') if op & J.TASTE else r
+                                                         ~~~~~~^^^
+  File "WORK\nursery\roomN.py", line 16, in step
+    old = s.role.clone(); o = s.o; out = super().step(a); e = out[1]; t = e < K; k = o[s.i, e.clamp(max=K - 1)]; s.met = torch.where(t & (s.know[s.i, k] > 0), k, s.met); s.seen[s.i[t], k[t]] = True
+                                         ~~~~~~~~~~~~^^^
+  File "WORK\nursery\room8n.py", line 10, in step
+    def step(s, a): out = super().step(a); turn = (s.r(s.n) < s.haz) & (out[1] < K); s.role = torch.where(turn[:, None], (s.role + 1 + s.ri(2, s.n)[:, None]) % 3, s.role); return out
+                          ~~~~~~~~~~~~^^^
+  File "WORK\nursery\infant2.py", line 31, in step
+    e = s.eff(a); dv = s.gain(a, e); dv = torch.where(dv < 0, dv * s.harm, dv); s.savour = dv * s.alive; right = e == s.best; w0 = whole(s.store)
+  File "WORK\maker\hand\one_life.py", line 100, in eff
+    if hit[k] >= 0: TABLE.lay(s.lap[k]); xy, _ = Ch.gone(s.X[k], TABLE.picture(None, [FILM[s.f3[k, j], j, s.at[k, j]] for j in range(3)], end[k]))
+                                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK/maker/hand\changed.py", line 11, in gone
+    return np.array([x, y], float), float(d[int(y), int(x)])
+                                            ~~~^^^
+ValueError: cannot convert float NaN to integer
+Traceback (most recent call last):
+Traceback (most recent call last):
+04:35:46

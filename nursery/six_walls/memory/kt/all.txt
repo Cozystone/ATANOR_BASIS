@@ -8,3 +8,8 @@ day 4 | belly 1.00 | rests in the day 0.03, harm 0.003 (times hurt in the first 
   memory emptied: touches at the first look 0.96 | of them on what fed it yesterday 0.986 (lot .67) | the thing it goes to least is the one that hurt it 0.99 (lot .33) | worlds with .90 and more 12 of 12 | by what was bad: red bad: 0.04 0.35 0.61 ; blue bad: 0
   as it is: touches at the first look 0.99 | of them on what fed it yesterday 0.971 (lot .67) | the thing it goes to least is the one that hurt it 0.89 (lot .33) | worlds with .90 and more 11 of 12 | by what was bad: red bad: 0.03 0.35 0.62 ; blue bad: 0.36 0.
 childhood 0.749 -> 0.741 ; lost -0.008 (brain by brain -0.031 to +0.008), 12 brains x 96 lives a room, 28s
+== turn3: turn 3e-4, seed 201
+day 4 | belly 1.00 | rests in the day 0.06, harm 0.003 (times hurt in the first 32, 128, 512 looks: 0.0 0.3 1.4) | evening rooms, rests: 0:0.09 1:0.06 2:0.09 3:0.09  | 95s
+  memory emptied: touches at the first look 0.94 | of them on what fed it yesterday 0.994 (lot .67) | the thing it goes to least is the one that hurt it 1.00 (lot .33) | worlds with .90 and more 12 of 12 | by what was bad: red bad: 0.01 0.42 0.58 ; blue bad: 0
+  as it is: touches at the first look 0.91 | of them on what fed it yesterday 0.985 (lot .67) | the thing it goes to least is the one that hurt it 0.82 (lot .33) | worlds with .90 and more 12 of 12 | by what was bad: red bad: 0.00 0.22 0.78 ; blue bad: 0.39 0.
+childhood 0.749 -> 0.750 ; lost +0.002 (brain by brain -0.004 to +0.009), 12 brains x 96 lives a room, 32s

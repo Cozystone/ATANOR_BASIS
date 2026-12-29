@@ -1,0 +1,10 @@
+04:33 g2 Vc7 spans 64 old visits of 8: 0 arms ['adam:8e-5*3', 'turn:8e-5*3', 'turn_g:8e-5*3', 'turn:4e-4*4', 'turn_g:4e-4*4'] dice 3 own (0.1, 30.0, 30.0, 0.999, 0.95, 10.0) | old at first 0.798 | new at first V 0.80 c 0.76 7 0.74 | 22 s
+   43s V span   8 | adam:8e-05 0.792 | turn:8e-05 0.819 | turn_g:8e-05 0.783 | turn:4e-04 0.788 | turn_g:4e-04 0.807 | steadiness 0.040 0.094 0.061 0.066 0.056
+   62s V span  16 | adam:8e-05 0.779 | turn:8e-05 0.814 | turn_g:8e-05 0.781 | turn:4e-04 0.787 | turn_g:4e-04 0.804 | steadiness 0.045 0.088 0.078 0.059 0.051
+   93s V span  32 | adam:8e-05 0.787 | turn:8e-05 0.825 | turn_g:8e-05 0.785 | turn:4e-04 0.782 | turn_g:4e-04 0.804 | steadiness 0.034 0.074 0.078 0.030 0.035
+  176s V span  64 | adam:8e-05 0.784 | turn:8e-05 0.806 | turn_g:8e-05 0.776 | turn:4e-04 0.786 | turn_g:4e-04 0.813 | steadiness 0.012 0.024 0.025 0.003 0.005
+ 185s 1. V (at first 0.799) after spans [8, 16, 32, 64]
+     adam  0.792 0.779 0.787 0.784 | old -0.016 | steadiness by quarters of the time 0.0427 0.0383 0.0226 0.0144
+     turn  0.801 0.799 0.800 0.795 | old -0.001 | steadiness by quarters of the time 0.0768 0.0543 0.0369 0.0163
+     turn_g 0.796 0.794 0.796 0.797 | old -0.005 | steadiness by quarters of the time 0.0659 0.0571 0.0369 0.0178
+  208s c span   8 | adam:8e-05 0.758 | turn:8e-05 0.777 | turn_g:8e-05 0.792 | turn:4e-04 0.804 | turn_g:4e-04 0.805 | steadiness 0.011 0.018 0.019 0.006 0.007

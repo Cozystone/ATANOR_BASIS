@@ -1,0 +1,1 @@
+04:36:37 START ['3', '270', '21', '60', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt', 'out/snap/one5_yIL892ADGHKNPRJm_4284_u300.pt', 'out/snap/sib1_yIL892ADGHKNPRJm_4286_u24.pt'] eta 0.5 mix 0.8

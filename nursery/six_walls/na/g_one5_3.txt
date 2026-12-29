@@ -1,29 +1,42 @@
-04:28:11
-A score  0.930  0.908  0.928  0.920 | below  0.393  0.430  0.391  0.351 | width  0.320  0.298  0.318  0.310
-D score  0.997  0.997  0.998  0.992 | below  0.245  0.294  0.286  0.289 | width  0.752  0.703  0.712  0.703
-Traceback (most recent call last):
-  File "WORK\na_check\with.py", line 5, in <module>
-    sys.argv = sys.argv[1:]; runpy.run_path(sys.argv[0], run_name='__main__')
-                             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "<frozen runpy>", line 287, in run_path
-  File "<frozen runpy>", line 98, in _run_module_code
-  File "<frozen runpy>", line 88, in _run_code
-  File "gates/one3.py", line 7, in <module>
-    a,b,w=J.exam(p,k,n*(4 if k=='G' else 1),sheet,op)[k]; a,b,w=(torch.as_tensor(x).float().cpu() for x in (a,b,w)); ok&=w>=.15; print(k,'score',f(a),'| below',f(b),'| width',f(w),flush=True)
-          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "WORK\nursery\fast9\plain_5.py", line 107, in exam
-    worst = {}
-    
-  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
-    return func(*args, **kwargs)
-  File "WORK\nursery\fast9\plain_5.py", line 92, in sit
-    def exam(p, rooms, n, seed, opts):
-    
-  File "WORK\nursery\fast9\plain_5.py", line 72, in beat
-    o = lin(p, 'act.2', torch.tanh(lin(p, 'act.0', h))).view(M, n, A, 2) + t; w = o[..., 0]; w = w - w.mean(2, keepdim=True)
-    
-  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\functional.py", line 373, in einsum
-    return _VF.einsum(equation, operands)  # type: ignore[attr-defined]
-           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 844.00 MiB. GPU 0 has a total capacity of 15.92 GiB of which 12.33 GiB is free. 3.00 GiB allowed; Of the allocated memory 1.92 GiB is allocated by PyTorch, and 318.98 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
-04:28:38 END
+04:30:53
+== 4283
+A score  0.949 | below  0.384 | width  0.339
+D score  0.997 | below  0.245 | width  0.752
+G score  0.839 | below  0.439 | width  0.339
+H score  0.801 | below  0.325 | width  0.476
+K score  0.709 | below  0.264 | width  0.189
+N score  0.521 | below  0.183 | width -0.169
+P score  0.716 | below  0.260 | width  0.376
+R score  0.920 | below  0.202 | width  0.400
+all eight by birth [False]
+== 4284
+A score  0.919 | below  0.429 | width  0.308
+D score  0.996 | below  0.279 | width  0.717
+G score  0.806 | below  0.348 | width  0.306
+H score  0.184 | below  0.320 | width -0.136
+K score  0.675 | below  0.214 | width  0.155
+N score  0.791 | below  0.173 | width  0.101
+P score  0.711 | below  0.131 | width  0.371
+R score  0.886 | below  0.318 | width  0.366
+all eight by birth [False]
+== 4285
+A score  0.935 | below  0.380 | width  0.325
+D score  0.999 | below  0.284 | width  0.715
+G score  0.857 | below  0.438 | width  0.357
+H score  0.803 | below  0.324 | width  0.479
+K score  0.672 | below  0.214 | width  0.152
+N score  0.984 | below  0.197 | width  0.294
+P score  0.699 | below  0.233 | width  0.359
+R score  0.951 | below  0.228 | width  0.431
+all eight by birth [True]
+== 4286
+A score  0.924 | below  0.347 | width  0.314
+D score  0.991 | below  0.295 | width  0.697
+G score  0.755 | below  0.461 | width  0.255
+H score  0.777 | below  0.325 | width  0.452
+K score  0.657 | below  0.251 | width  0.137
+N score  0.955 | below  0.207 | width  0.265
+P score  0.712 | below  0.183 | width  0.372
+R score  0.987 | below  0.298 | width  0.467
+all eight by birth [False]
+04:35:33 END

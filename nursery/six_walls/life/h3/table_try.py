@@ -1,0 +1,11 @@
+# can the table with two arms (seat maker's hand/room_body.py) be a room the child of home3 goes out to?  one life, 192 looks, no card
+import sys, types, os, time; os.environ['CPU'] = '1'; rt = types.ModuleType('rt'); rt.__file__ = 'rt.py'; none = lambda *a, **k: None; [setattr(rt, x, none) for x in ('build', 'run', 'launch', 'call', 'go')]; sys.modules['rt'] = rt
+M = 'WORK/maker/hand/room_body.py'; sys.path.insert(0, os.path.dirname(M)); sys.argv = [M, '9', '1', '5', 'one5_yIL892ADGHKNPRJm_4286_u300']; t = time.time()
+import room_body as RB, room_hear as RH, torch; J, I = RB.J, RB.I; torch.set_grad_enabled(False); make, kept = RB.A.Arms, {}; RB.A.Arms = lambda *a, **k: kept.setdefault((a, tuple(k.items())), None) or kept.update({(a, tuple(k.items())): make(*a, **k)}) or kept[(a, tuple(k.items()))]      # one pair of arms and one drawer for the whole life: a second drawer in the same program sees nothing
+print(f'woken in {time.time() - t:.0f} s', flush=True)
+Z = torch.load('WORK/maker/life_now.pt', map_location='cpu', weights_only=False); st, felt = Z['st'], Z['felt']; g = torch.Generator().manual_seed(3); C = RH.said_by_people(RB.bodied('9', 'eye_t21.pt', 'hand_1.pt', True), 'ear_1.pt'); ev = lambda x: x.view(1, 1, *x.shape[1:]).float(); ate, n, took = 0, 0, []
+for visit in range(3):
+    t = time.time(); w = C(1, g, False); w.floor, w.harm, w.store = .2, 1., torch.tensor([.6]); made = time.time() - t; S = []
+    for k in range(64):
+        t = time.time(); w.sense(); snd = w.sound.float() if torch.is_tensor(w.sound) else torch.zeros(1, 8); lamp = w.lamp.float() if torch.is_tensor(w.lamp) else torch.zeros(1); lk, sto, al = w.look.clone(), w.store.float().clone(), w.alive.clone(); lg, v, _, st = J.beat(RB.p, ev(lk), ev(sto), ev(lamp), ev(snd), ev(felt), st, RB.OP); a = torch.multinomial(lg.reshape(1, 4).softmax(1), 1, generator=g)[:, 0]; r, e, *_ = w.step(a); felt = J.felt_of(lk, e, a, (w.savour if hasattr(w, 'savour') else r).float(), al.float()); S.append(float(w.store)); took.append(time.time() - t)
+    print(f'visit {visit}: made in {made:.1f} s, a look {1000 * sum(took[-64:]) / 64:.0f} ms (longest {1000 * max(took[-64:]):.0f}), belly {S[0]:.2f} -> {S[-1]:.2f}, asked {int(w.count[1].sum())}, wished right {int(w.count[0].sum())}, hand landed where wished {int(w.count[3].sum())} of {int(w.count[2].sum())}', flush=True)

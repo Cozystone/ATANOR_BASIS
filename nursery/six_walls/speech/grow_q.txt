@@ -6,3 +6,37 @@ q wires 27060
 10 68s Two words a look: listened 0.194 nobody 0.229 reach 0.027 | words in a call 1.52 | the food 0.46 another 0.143 which one? 0.253 nothing 0.144 | guess 0.815 picture 0.14 noise 0.25
 18 119s One words a look: listened 0.373 nobody 0.657 reach 0.054 | words in a call 1.49 | the food 0.536 another 0.305 which one? 0.0 nothing 0.159 | guess 0.386 picture 0.099 noise 0.25
 19 124s Two words a look: listened 0.201 nobody 0.235 reach 0.024 | words in a call 1.58 | the food 0.511 another 0.133 which one? 0.231 nothing 0.126 | guess 0.813 picture 0.138 noise 0.25
+    hidden {'new_food': 0.787, 'old_food': 0.061, 'third': 0.037, 'not_understood': 0.115, 'called': 1.0, 'words': 1.51, 'calls_by_six': [0.2, 0.32, 0.31, 0.31]}
+    hand {'new_food': 0.738, 'old_food': 0.07, 'third': 0.039, 'not_understood': 0.153, 'called': 1.0, 'words': 1.45, 'calls_by_six': [0.07, 0.32, 0.33, 0.32]}
+    nobody {'new_food': 0.787, 'old_food': 0.061, 'third': 0.037, 'not_understood': 0.115, 'called': 1.0, 'words': 1.51, 'calls_by_six': [0.34, 0.77, 0.65, 0.33, 0.2, 0.18, 0.18, 0.19]}
+    new {'food': 0.395, 'both': 0.395, 'words': 1.64, 'within12': 0.68, 'after': 1.248, 'then': 1.672, 'brings': 0.425}
+    old {'food': 0.579, 'both': 0.579, 'words': 1.676, 'within12': 0.848, 'after': 1.081, 'then': 1.687, 'brings': 0.608}
+    apart {'food': 0.77, 'both': 0.397, 'words': 1.64, 'within12': 0.885, 'after': None, 'then': None, 'brings': None}
+27 170s One words a look: listened 0.326 nobody 0.581 reach 0.044 | words in a call 1.5 | the food 0.558 another 0.297 which one? 0.0 nothing 0.145 | guess 0.391 picture 0.1 noise 0.24
+28 174s Two words a look: listened 0.206 nobody 0.242 reach 0.024 | words in a call 1.65 | the food 0.575 another 0.121 which one? 0.195 nothing 0.109 | guess 0.807 picture 0.135 noise 0.24
+36 220s One words a look: listened 0.285 nobody 0.498 reach 0.035 | words in a call 1.5 | the food 0.614 another 0.274 which one? 0.0 nothing 0.111 | guess 0.392 picture 0.097 noise 0.24
+37 226s Two words a look: listened 0.206 nobody 0.235 reach 0.022 | words in a call 1.68 | the food 0.602 another 0.124 which one? 0.183 nothing 0.091 | guess 0.815 picture 0.136 noise 0.24
+45 285s One words a look: listened 0.222 nobody 0.343 reach 0.026 | words in a call 1.46 | the food 0.65 another 0.26 which one? 0.0 nothing 0.09 | guess 0.388 picture 0.097 noise 0.23
+46 292s Two words a look: listened 0.19 nobody 0.184 reach 0.019 | words in a call 1.73 | the food 0.657 another 0.121 which one? 0.159 nothing 0.064 | guess 0.811 picture 0.138 noise 0.23
+    hidden {'new_food': 0.825, 'old_food': 0.072, 'third': 0.034, 'not_understood': 0.065, 'called': 0.996, 'words': 1.49, 'calls_by_six': [0.12, 0.22, 0.22, 0.22]}
+    hand {'new_food': 0.765, 'old_food': 0.063, 'third': 0.036, 'not_understood': 0.114, 'called': 0.978, 'words': 1.5, 'calls_by_six': [0.02, 0.2, 0.26, 0.23]}
+    nobody {'new_food': 0.826, 'old_food': 0.072, 'third': 0.034, 'not_understood': 0.065, 'called': 0.997, 'words': 1.49, 'calls_by_six': [0.15, 0.42, 0.25, 0.08, 0.04, 0.03, 0.03, 0.03]}
+    new {'food': 0.474, 'both': 0.474, 'words': 1.735, 'within12': 0.65, 'after': 1.236, 'then': 1.779, 'brings': 0.522}
+    old {'food': 0.719, 'both': 0.719, 'words': 1.809, 'within12': 0.89, 'after': 1.101, 'then': 1.818, 'brings': 0.74}
+    apart {'food': 0.778, 'both': 0.479, 'words': 1.736, 'within12': 0.849, 'after': None, 'then': None, 'brings': None}
+54 342s One words a look: listened 0.176 nobody 0.238 reach 0.019 | words in a call 1.45 | the food 0.692 another 0.237 which one? 0.0 nothing 0.071 | guess 0.385 picture 0.097 noise 0.23
+55 351s Two words a look: listened 0.177 nobody 0.165 reach 0.018 | words in a call 1.75 | the food 0.659 another 0.13 which one? 0.149 nothing 0.061 | guess 0.81 picture 0.138 noise 0.23
+63 391s One words a look: listened 0.148 nobody 0.171 reach 0.015 | words in a call 1.43 | the food 0.73 another 0.216 which one? 0.0 nothing 0.054 | guess 0.391 picture 0.099 noise 0.23
+64 397s Two words a look: listened 0.165 nobody 0.146 reach 0.017 | words in a call 1.78 | the food 0.697 another 0.118 which one? 0.128 nothing 0.057 | guess 0.809 picture 0.136 noise 0.23
+72 435s One words a look: listened 0.12 nobody 0.122 reach 0.012 | words in a call 1.33 | the food 0.761 another 0.202 which one? 0.0 nothing 0.037 | guess 0.385 picture 0.099 noise 0.22
+73 440s Two words a look: listened 0.171 nobody 0.145 reach 0.015 | words in a call 1.78 | the food 0.733 another 0.109 which one? 0.117 nothing 0.041 | guess 0.808 picture 0.138 noise 0.22
+    hidden {'new_food': 0.816, 'old_food': 0.065, 'third': 0.026, 'not_understood': 0.047, 'called': 0.955, 'words': 1.25, 'calls_by_six': [0.05, 0.18, 0.17, 0.16]}
+    hand {'new_food': 0.683, 'old_food': 0.051, 'third': 0.022, 'not_understood': 0.049, 'called': 0.806, 'words': 1.27, 'calls_by_six': [0.0, 0.1, 0.18, 0.16]}
+    nobody {'new_food': 0.817, 'old_food': 0.065, 'third': 0.026, 'not_understood': 0.048, 'called': 0.957, 'words': 1.25, 'calls_by_six': [0.05, 0.21, 0.09, 0.02, 0.0, 0.0, 0.0, 0.0]}
+    new {'food': 0.447, 'both': 0.447, 'words': 1.718, 'within12': 0.533, 'after': 1.107, 'then': 1.679, 'brings': 0.482}
+    old {'food': 0.759, 'both': 0.759, 'words': 1.84, 'within12': 0.89, 'after': 1.072, 'then': 1.834, 'brings': 0.758}
+    apart {'food': 0.727, 'both': 0.435, 'words': 1.714, 'within12': 0.754, 'after': None, 'then': None, 'brings': None}
+81 494s One words a look: listened 0.093 nobody 0.086 reach 0.01 | words in a call 1.19 | the food 0.779 another 0.195 which one? 0.0 nothing 0.026 | guess 0.381 picture 0.096 noise 0.22
+82 502s Two words a look: listened 0.172 nobody 0.122 reach 0.015 | words in a call 1.79 | the food 0.741 another 0.1 which one? 0.128 nothing 0.031 | guess 0.81 picture 0.134 noise 0.22
+90 551s One words a look: listened 0.079 nobody 0.065 reach 0.007 | words in a call 1.13 | the food 0.788 another 0.196 which one? 0.0 nothing 0.016 | guess 0.39 picture 0.098 noise 0.21
+91 556s Two words a look: listened 0.189 nobody 0.125 reach 0.016 | words in a call 1.86 | the food 0.774 another 0.108 which one? 0.084 nothing 0.034 | guess 0.806 picture 0.133 noise 0.21

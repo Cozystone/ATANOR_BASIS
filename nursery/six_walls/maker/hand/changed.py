@@ -7,7 +7,9 @@ def gone(before, after, least=.12):      # -> (x, y) of what was there and is th
     if d.max() < least: return None, float(d.max())
     on = (np.abs(before.astype(np.int16) - after).max(2) > 26)
     s = (stands_out(before) - stands_out(after)) * (d > least) - 1e6 * (d <= least); y, x = np.unravel_index(s.argmax(), s.shape); v, u = np.mgrid[max(0, y - 22):y + 23, max(0, x - 22):x + 23]; v, u = v[(v < on.shape[0]) & (u < on.shape[1])], u[(v < on.shape[0]) & (u < on.shape[1])]; m = on[v, u] * np.exp(-((u - x) ** 2 + (v - y) ** 2) / 2 / 13. ** 2)
-    for _ in range(3): x, y = (u * m).sum() / m.sum(), (v * m).sum() / m.sum(); m = on[v, u] * np.exp(-((u - x) ** 2 + (v - y) ** 2) / 2 / 13. ** 2)      # settles in the middle of what changed around it
+    for _ in range(3):
+        if m.sum() < 1e-3: break      # nothing changed near it any more: it stays where it was
+        x, y = (u * m).sum() / m.sum(), (v * m).sum() / m.sum(); m = on[v, u] * np.exp(-((u - x) ** 2 + (v - y) ** 2) / 2 / 13. ** 2)      # settles in the middle of what changed around it
     return np.array([x, y], float), float(d[int(y), int(x)])
 if __name__ == '__main__':
     import arms as A, hand as Hd, find as Fd, torch, time

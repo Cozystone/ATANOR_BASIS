@@ -1648,3 +1648,38 @@ While trying to break the rule three of us read rooms that were being kept for a
 ### The strict test of growth, fixed before it starts
 
 Line by na (`research/walls-1230/growth_line.md`), choice of the step by the lead, written at 04:11 before the numbers it needed were there (`nursery/night/strict/chosen.md`): among the three ways tried on practice kinds the biggest step that keeps both the sixteen childhood rooms and the unmeasured ones within −.01.  All three kept both, so `turn*5+grow`.  The home child's brain, its present way of listening, two kinds it never lived (z, l), two days each, no old room lived, 8 + 8 + 4 + 4 copies.
+
+## 2026-12-30 04:00 to 04:40 (Korean time): the night hands the day over, and why a full child lies down
+
+Practice on copies ; the home child's links have not changed.
+
+### The night's law: with an empty memory, do what you did today with a full one (ga ; a second name from life)
+
+This is the founder's own proposal of 12-29 ("while a person sleeps the hippocampus replays the day and it is taken into the cortex"), tried where the wall is.  By day the links stand still and the quick overlaid memory holds what was met.  Asleep, the links are pulled, sixty small steps a night (1e-4), so that the child *with nothing in memory* does what it does *with today's memory*.  Nobody says what was good.  Lines were written before every reading ([`w3/lines.txt`](../nursery/six_walls/ga/w3/lines.txt)), twelve worlds that differ in which thing hurts, four twins each, new seeds:
+
+| after four days, memory wiped, belly full, six rooms alike for all | goes to what feeds in *its* world (lot .67) | rests | childhood |
+|---|---|---|---|
+| no night | .67 | .97, .98 | .752 |
+| night, moments of the day kept until bedtime (seed 201) | .986 ; twelve of twelve worlds above .90 | .04 | .740 (−.012, six brains −.025 to −.003) |
+| **night, nothing of the day kept: it is asked in rooms it dreams what it would do now** (seed 205) | .962 ; eleven of twelve | .06 | .750 (−.003, −.013 to +.009) |
+
+When the world turns round after four days (what hurt now feeds), three nights later the links follow the new one in eleven of twelve worlds, and it was hurt 1.9 times against 1.7 in the first 128 looks (seed 203 ; childhood −.016 after seven nights).  life read twelve of these brains with its own ruler: still comes when called .82 to .90 (.88 before), still lives at home as before.
+
+What it is not.  It says what it learnt yesterday, not that it has grown fond of anything: a taste between two things that feed alike does not survive the night (−.03, −.07).  A mindless table of what fed would pass too.  By day the links were frozen ; day learning and night together are being tried now, and other births.  Given by us: that every night the empty self is taught by today's self, sixty steps, the size of a step.  Family: complementary learning systems (McClelland 1995), generative replay, context distillation (Snell 2022).
+
+### Why a child that learns at home lies down: its belly is full (life)
+
+Under the new rule too, copies that only live at home rest more and more (.14 to .50, .65, .60 after a third of a day ; .05 to .15 with a quarter of the day outside).  It is not that something wore away: they rest above .7 of a full belly, under half a belly it is less than a hundredth of all looks and then they get up, and asked to pick they know the food .94 to .96.  So a full child has nothing to do in this home.  We will not pay it for moving.  The dark room of 12-10 again: the remedy is the world.
+
+### A day at home in the links, once more (life, with ga)
+
+ga found one more hole: in life's test home, avoiding what had hurt was enough to lean one way.  Without it: the copy that lived a day in a home that turns one way +.46 (life) and +.49 (ga), after two days +.55, the brain it was born with −.14, fifteen neighbours from homes with no order −.26 to +.07 after a day and −.39 to +.21 after two.  So for one copy it stands.  Four and four with the second day turned round are living now, line written before (`life_home/out3_before.txt`).
+
+### The chosen rule in rooms nobody measured, a second pair of eyes (maker)
+
+Other dice (907), counted to the last digit as the exam counts, 23 rooms: the home brain after a day with the chosen rule +.009 as done, +.008 as known ; one room lost more than .02 (e −.04).  Another birth (4284, k and r for .64 day each): the present way loses more than .02 in eight rooms (worst −.10), `turn` in four (worst −.05).  Rooms with real things and real voices are most often a little hurt, though the axes never saw three of the four.
+
+### The home child
+
+Since 04:32 somebody at its door now and then (one move in ten) calls the true name of what has just been moved, while it has not yet found it.  127 moves of food since 02:58, all found again, median three looks, the latest six, belly never under .75.
+
