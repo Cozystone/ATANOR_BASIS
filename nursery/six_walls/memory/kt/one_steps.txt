@@ -1,1 +1,4 @@
-room: waiting, place 8 of 8 (94 of 116 GB committed, card 7.6 GB)
+room: waiting, place 7 of 7 (106 of 116 GB committed, card 8.4 GB)
+room: in (110 of 124 GB committed, card 9.8 GB, need 6/3)
+2. a rehearsal, two days of nine minutes 05:15:29
+3. the life 05:20:16

@@ -10,9 +10,10 @@ for f in FILES:
     for i in ([int(c) for c in w.split(',')] if w else range(len(x))): sds.append(E.one(E.widened(x[i]))); names.append(f'{os.path.basename(p)}#{i}')
 th = torch.stack(sds).to(DEV); th[:, E.OFF['bank.trust'][0]] = math.log(.3); M = len(th); p = E.named(th); LET = ['Ⓣ'] + [RL.KEY[RL.NAME(r)] for r in RL.PAIRS]; take, keep = [], []; beat_ = J.beat
 def beat(*a, **k): o = beat_(*a, **k); take.append(o[0][..., :3].argmax(-1)); return o
-def read(room):
+def read(room): z = [read_(room, m) for m in range(M)]; return tuple(torch.cat(x) for x in zip(*z))      # one brain after another: the card holds about two thousand lives with the board
+def read_(room, b):
     W0 = I.WORLDS[room]; I.WORLDS['~~'] = type('q', (W0,), dict(start=lambda s: (W0.start(s), setattr(s, 'b_', []), keep.append(s))[0], step=lambda s, a: (s.b_.append(s.best.clone()), W0.step(s, a))[1])); I.FLOOR['~~'] = 1 / 3; J.beat = beat; take.clear(); keep.clear()
-    r = Y.lives(p, [('~~', N)], OP, SHEET, True, floors=(.2,))['~~'][0]; J.beat = beat_; m = (torch.stack(take).view(64, M, N) == torch.stack(keep[0].b_).view(64, M, N)).float().mean(2); return r.cpu(), m[32:].mean(0).cpu(), m[8:16].mean(0).cpu()
+    r = Y.lives(E.named(th[b:b + 1]), [('~~', N)], OP, SHEET, True, floors=(.2,))['~~'][0]; J.beat = beat_; m = (torch.stack(take).view(64, 1, N) == torch.stack(keep[0].b_).view(64, 1, N)).float().mean(2); return r.cpu(), m[32:].mean(0).cpu(), m[8:16].mean(0).cpu()
 got = {k: read(k) for k in LET}; pairs = [torch.stack([got[k][i] for k in LET[1:]]).mean(0) for i in range(3)]; q = lambda x, m: '%.3f' % float(x[m])
 print(time.strftime('%H:%M'), 'lives', N, 'sheet', SHEET, 'gift', os.environ.get('GIFTDIR'), 'patches', J.VP, '| %.0f s' % (time.time() - t0))
 for m in range(M): print(f'{names[m]:22s} three together: had to take one, last half {q(got["Ⓣ"][1], m)}, looks 8-16 {q(got["Ⓣ"][2], m)}, by the hand {q(got["Ⓣ"][0], m)} | nine pairs: {q(pairs[1], m)} {q(pairs[2], m)} {q(pairs[0], m)}')

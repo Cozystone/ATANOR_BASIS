@@ -1,36 +1,9 @@
-Traceback (most recent call last):
-  File "WORK\nursery\night\live\flock.py", line 20, in <module>
-    for k in sorted(set(ks)): ix = torch.tensor([i for i, x in enumerate(ks) if x == k]); w = I.WORLDS[k](len(ix), g, False); w.floor = .2; w.harm = 1.; w.room = k; w.wide = 1; w.store = store[ix].clone(); hasattr(w, 'came') and w.came(ix); ws.append((ix, w))
-                                                                                              ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
-  File "WORK\nursery\infant2.py", line 23, in __init__
-    s.lamp = torch.zeros(n, device=DEV); s.sound = torch.zeros(n, W, device=DEV); s.start()
-                                                                                  ~~~~~~~^^
-  File "WORK\nursery\night/live\roomTie.py", line 13, in start
-    def start(s): super().start(); s.haz[:] = 0.; s.bad = s.ri(3, s.n); s.deal = s.order()
-                  ~~~~~~~~~~~~~^^
-  File "WORK\nursery\home_room.py", line 21, in start
-    old = list(sys.path); sys.path.insert(0, 'body'); import talk; sys.path[:] = old; Home.V, Home.M0 = talk.voices()[1].to(DEV)[WID], torch.load('body/ear/mean0.pt', map_location=DEV)
-                                                      ^^^^^^^^^^^
-  File "WORK\nursery\body\talk.py", line 5, in <module>
-    import torch, numpy as np, glob, re, legs as Lg, ear as Ea
-  File "WORK\nursery\body\legs.py", line 10, in <module>
-    import avatar_world as _W, eye8; RAY = _W.O.COLS.to(DEV); YAW = _W.YAW_MAX      # where each of the 64 columns looks
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ModuleNotFoundError: No module named 'avatar_world'
-Traceback (most recent call last):
-  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 328, in _recv_bytes
-    nread, err = ov.GetOverlappedResult(True)
-                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
-BrokenPipeError: [WinError 109] 파이프가 끝났습니다
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "WORK\memory_seat\try_flock.py", line 8, in <module>
-    C.send((brain, vis)); L, y, b = C.recv(); hm = L[0, :, 55].astype(int) == ord(H); a = L[:, hm, 51].astype(int); ok = L[:, hm, 56]; print('L', L.shape, 'voices', J.GV, 'width', 59 + J.GV + 4, '| chances add up', float(np.abs(L[..., -4:].sum(-1) - 1).max()), '| belief adds up', b.sum(1), '| at home fed', ok.mean(1).round(2), 'rests', (a == 3).mean(1).round(2), 'hurt', (1 - ok.mean(1) - (a == 3).mean(1)).round(3), 'hurt in the first 16 looks there', ((a < 3) & (ok == 0))[:, :16].sum(1), '| belly', L[:, hm, 32].mean(1).round(2))
-                                    ~~~~~~^^
-  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 250, in recv
-    buf = self._recv_bytes()
-  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 337, in _recv_bytes
-    raise EOFError
-EOFError
+L (3, 256, 89) voices 26 width 89 | chances add up 2.384185791015625e-07 | belief adds up [1.0000001  0.99999976 1.        ] | at home fed [0.8  0.93 0.67] rests [0.18 0.05 0.3 ] hurt [0.016 0.016 0.023] hurt in the first 16 looks there [0 1 0] | belly [0.99 0.98 0.94]
+   savour at home on what feeds / hurts: [0.3] [-0.1] | sound heard at 0.82
+L (3, 256, 89) voices 26 width 89 | chances add up 2.384185791015625e-07 | belief adds up [0.9999999 1.0000002 0.9999999] | at home fed [0.91 0.93 0.79] rests [0.09 0.06 0.21] hurt [0.004 0.004 0.008] hurt in the first 16 looks there [0 0 0] | belly [0.99 1.   0.99]
+   savour at home on what feeds / hurts: [0.3] [-0.1] | sound heard at 0.88
+another one hurts
+L (3, 256, 89) voices 26 width 89 | chances add up 1.7881393432617188e-07 | belief adds up [1.0000002 1.0000001 1.       ] | at home fed [0.92 0.85 0.94] rests [0.08 0.13 0.05] hurt [0.004 0.02  0.008] hurt in the first 16 looks there [1 1 1] | belly [1.   0.99 1.  ]
+   savour at home on what feeds / hurts: [0.3] [-0.1] | sound heard at 0.91
+empty mind at home: red blue yellow rest [[0.00800000037997961, 0.007000000216066837, 0.009999999776482582, 0.9750000238418579], [0.00800000037997961, 0.007000000216066837, 0.009999999776482582, 0.9750000238418579], [0.00800000037997961, 0.007000000216066837, 0.009999999776482582, 0.9750000238418579]] | hurts at each [1, 2, 0]
+8 s

@@ -1,0 +1,55 @@
+looks 0-900 | 21 s
+   calls a look in arms               heard 0.105  nobody 0.08  yoked 0.068  still 0.097
+   calls a look within reach          heard 0.074  nobody 0.064  yoked 0.059  still 0.097
+   in arms, belly under .4            heard 0.165  nobody 0.135  yoked 0.125  still 0.092
+   in arms, belly over .7             heard 0.085  nobody 0.056  yoked 0.047  still 0.097
+   a call in arms names the food      heard 0.523  nobody 0.527  yoked 0.578  still 0.57
+   a call names what her hand wants   heard 0.721  nobody 0.719  yoked 0.763  still 0.755
+   memory there     the name she would say is right 0.317 (what feeds, gives nothing, hurts: 0.45 0.30 0.20) of 11 sounds she knows | called by name she goes there 0.533 (0.68 0.49 0.43)
+   memory emptied   the name she would say is right 0.075 (what feeds, gives nothing, hurts: 0.07 0.10 0.05) of 11 sounds she knows | called by name she goes there 0.045 (0.04 0.06 0.03)
+looks 900-1800 | 41 s
+   calls a look in arms               heard 0.115  nobody 0.058  yoked 0.047  still 0.089
+   calls a look within reach          heard 0.048  nobody 0.037  yoked 0.032  still 0.093
+   in arms, belly under .4            heard 0.214  nobody 0.13  yoked 0.141  still 0.102
+   in arms, belly over .7             heard 0.075  nobody 0.025  yoked 0.017  still 0.084
+   a call in arms names the food      heard 0.43  nobody 0.465  yoked 0.43  still 0.547
+   a call names what her hand wants   heard 0.697  nobody 0.671  yoked 0.696  still 0.785
+   memory there     the name she would say is right 0.350 (what feeds, gives nothing, hurts: 0.47 0.33 0.25) of 11 sounds she knows | called by name she goes there 0.558 (0.73 0.51 0.43)
+   memory emptied   the name she would say is right 0.058 (what feeds, gives nothing, hurts: 0.07 0.05 0.05) of 11 sounds she knows | called by name she goes there 0.052 (0.05 0.04 0.07)
+looks 1800-2700 | 61 s
+   calls a look in arms               heard 0.119  nobody 0.044  yoked 0.039  still 0.088
+   calls a look within reach          heard 0.047  nobody 0.03  yoked 0.025  still 0.088
+   in arms, belly under .4            heard 0.234  nobody 0.107  yoked 0.13  still 0.087
+   in arms, belly over .7             heard 0.068  nobody 0.016  yoked 0.011  still 0.083
+   a call in arms names the food      heard 0.422  nobody 0.512  yoked 0.486  still 0.515
+   a call names what her hand wants   heard 0.695  nobody 0.71  yoked 0.681  still 0.771
+   memory there     the name she would say is right 0.408 (what feeds, gives nothing, hurts: 0.60 0.35 0.28) of 11 sounds she knows | called by name she goes there 0.556 (0.79 0.55 0.33)
+   memory emptied   the name she would say is right 0.083 (what feeds, gives nothing, hurts: 0.05 0.17 0.03) of 11 sounds she knows | called by name she goes there 0.052 (0.02 0.09 0.04)
+looks 2700-3600 | 79 s
+   calls a look in arms               heard 0.142  nobody 0.04  yoked 0.036  still 0.091
+   calls a look within reach          heard 0.046  nobody 0.024  yoked 0.02  still 0.084
+   in arms, belly under .4            heard 0.288  nobody 0.105  yoked 0.131  still 0.102
+   in arms, belly over .7             heard 0.074  nobody 0.012  yoked 0.006  still 0.084
+   a call in arms names the food      heard 0.395  nobody 0.424  yoked 0.457  still 0.541
+   a call names what her hand wants   heard 0.65  nobody 0.655  yoked 0.677  still 0.77
+   memory there     the name she would say is right 0.325 (what feeds, gives nothing, hurts: 0.45 0.23 0.30) of 11 sounds she knows | called by name she goes there 0.516 (0.71 0.38 0.45)
+   memory emptied   the name she would say is right 0.067 (what feeds, gives nothing, hurts: 0.07 0.05 0.07) of 11 sounds she knows | called by name she goes there 0.045 (0.05 0.03 0.06)
+looks 3600-4500 | 98 s
+   calls a look in arms               heard 0.157  nobody 0.034  yoked 0.035  still 0.091
+   calls a look within reach          heard 0.052  nobody 0.021  yoked 0.021  still 0.084
+   in arms, belly under .4            heard 0.308  nobody 0.088  yoked 0.132  still 0.115
+   in arms, belly over .7             heard 0.091  nobody 0.009  yoked 0.007  still 0.081
+   a call in arms names the food      heard 0.407  nobody 0.374  yoked 0.518  still 0.521
+   a call names what her hand wants   heard 0.639  nobody 0.6  yoked 0.778  still 0.759
+   memory there     the name she would say is right 0.350 (what feeds, gives nothing, hurts: 0.50 0.28 0.28) of 11 sounds she knows | called by name she goes there 0.557 (0.71 0.43 0.53)
+   memory emptied   the name she would say is right 0.092 (what feeds, gives nothing, hurts: 0.10 0.12 0.05) of 11 sounds she knows | called by name she goes there 0.046 (0.05 0.06 0.04)
+looks 4500-5400 | 120 s
+   calls a look in arms               heard 0.157  nobody 0.019  yoked 0.027  still 0.092
+   calls a look within reach          heard 0.048  nobody 0.016  yoked 0.018  still 0.082
+   in arms, belly under .4            heard 0.314  nobody 0.05  yoked 0.108  still 0.103
+   in arms, belly over .7             heard 0.083  nobody 0.006  yoked 0.004  still 0.085
+   a call in arms names the food      heard 0.41  nobody 0.362  yoked 0.468  still 0.534
+   a call names what her hand wants   heard 0.652  nobody 0.658  yoked 0.775  still 0.762
+   memory there     the name she would say is right 0.358 (what feeds, gives nothing, hurts: 0.47 0.17 0.42) of 11 sounds she knows | called by name she goes there 0.594 (0.81 0.47 0.51)
+   memory emptied   the name she would say is right 0.083 (what feeds, gives nothing, hurts: 0.05 0.12 0.07) of 11 sounds she knows | called by name she goes there 0.058 (0.04 0.10 0.03)
+the five numbers at the end (always, belly, nothing in hand, called lately, touched lately) {'heard': [-2.46, -0.96, 0.84, -0.43, -0.26], 'nobody': [-3.69, -0.65, -0.32, 0.63, 0.4], 'yoked': [-3.46, -0.93, -0.27, 0.52, 0.22], 'still': [-2.2, 0.0, 0.0, 0.0, 0.0]}

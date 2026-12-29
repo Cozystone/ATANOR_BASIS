@@ -1,0 +1,18 @@
+"""seat maker for seat life, 12-30: the body, ready to be worn by the home (life_home/home3.py).  Five places in live(); nothing else changes.  Env TABLE = share of the outings that go to the table (0: no body at all, nothing is loaded).
+  1  in the thread that lives, before the life file is read      hands = home_body.Hands(I, SEED)
+  2  after the life file was read                                hands.wake(z.get('body'))
+  3  where an outing is chosen                                   k_ = hands.out(bag[-1]); k_ == bag[-1] and bag.pop()
+  4  when it comes home (or is fetched)                          say = hands.back(place)      practises what it lived, 3 to 5 s; -> one line for the diary, or None
+  5  in put(dict(...))                                           body=hands.keep()            1.5 MB; in the evening keep(True), 11 MB, holds the pictures it practises from too
+The table is an outing like the others: 64 looks, names said by the voices the exam never uses, the same belly, the same memory."""
+import os, sys, random; HERE = os.path.dirname(os.path.abspath(__file__)); LETTER = '탁'
+class Hands:
+    def __init__(s, I, seed, share=None, **how):
+        s.share = float(os.environ.get('TABLE', 0)) if share is None else share; s.on = s.share > 0; s.r = random.Random(seed)
+        if s.on: sys.path.append(HERE); import body; s.body = body; s.b = body.Body(1, seed, **how); I.WORLDS[LETTER] = s.b.room('9'); I.FLOOR[LETTER] = .5
+    def wake(s, z): s.on and z and s.b.back(z)
+    def out(s, childhood): return LETTER if s.on and s.r.random() < s.share else childhood
+    def back(s, place):
+        if not (s.on and place.room == LETTER): return None
+        s.b.learn(); c = {k: float(v.sum()) for k, v in place.count.items()}; return dict(reached=int(c['reached']), touched=int(c['touched']), landed=int(c['landed']), real=int(c['real']), called=int(c['asked']), right=int(c['right']), saw=int(c['found']), there=int(c['there']), changes_seen=int(s.b.nt[0]), sure=bool(s.b.ready[0]))
+    def keep(s, pictures=False): return s.b.keep(pictures) if s.on else None

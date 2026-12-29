@@ -31,7 +31,9 @@ if FOOD: th[:, E.OFF['bank.trust'][0]] = float(np.log(.3))
 opt = E.Adam(th); hand = 0 | 1 << 2 | 2 << 4 | 3 << 6
 T1, C2, T2, C3 = [float(x) for x in os.environ.get('CHAIN', '200,4,3200,8').split(',')]; chain = has('chain').float()[:, None]; U2, U3 = th.clone(), th.clone(); sieve = has('sieve'); W0, SA, SB, LAST = th.clone(), torch.zeros_like(th), torch.zeros_like(th), th.clone(); lam = many('dreamR') + many('dreamK') + many('dreamF'); Dk, Dr = has('dreamK').nonzero()[:, 0], (has('dreamR') | has('dreamF')).nonzero()[:, 0]; Dx = torch.cat([Dk, Dr]); pick_ = has('dreamF'); older = th.clone(); follow = (~has('@birth')).float()[:, None]; half = has('half'); steady = many('steady')[:, None]; firm = bool((steady > 0).any()); GAIN, B_ = float(os.environ.get('STEADY', 8)), float(os.environ.get('STEADYWIN', .99)); SM, SV, SW = torch.zeros_like(th), torch.zeros_like(th), [0., 0.]; LRA = torch.where(steady > 0, torch.zeros_like(LR), LR)
 STILL = [slice(*E.OFF[k][:2]) for k in ('bank.trust', 'bank.old', 'pair.pace', 'pair.trust')] if 'pair.pace' in E.OFF else []      # with na's board of pairs (GIFTDIR=pair_learn PAIRS=1 SHEETS=16 FOOD=1): how the voices are believed and how fast the patches write stay as given
+AT_ONCE = int(os.environ.get('AT_ONCE', 0))      # so many copies learn at once on the card (left out: all of them); the pushes are the same, only the memory they need is less
 def push(w, k, o, **more):
+    if 0 < AT_ONCE < len(w): return torch.cat([push(w[i:i + AT_ONCE], [x[i:i + AT_ONCE].contiguous() for x in k], o[i:i + AT_ONCE], **{q: v[i:i + AT_ONCE] if torch.is_tensor(v) else v for q, v in more.items()}) for i in range(0, len(w), AT_ONCE)])
     g_ = E.push(w, *k[:11], o, **more, **({'FT': k[11]} if len(k) > 11 else {}))
     for s_ in STILL: g_[:, s_] = 0.
     return g_

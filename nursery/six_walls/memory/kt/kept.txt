@@ -1,0 +1,5 @@
+eight steps: links apart at most 1.1920928955078125e-07 | moved 0.02715667150914669
+before: of the touches, to the called one (held / not held; lot .33): 0.39 / 0.38 0.29 / 0.30 0.35 / 0.32
+night 1: 10 s, holding 10 s | names of night 1, 2, 3: 0.71 / 0.72 0.30 / 0.32 0.30 / 0.29
+night 2: 10 s, holding 9 s | names of night 1, 2, 3: 0.68 / 0.66 0.63 / 0.63 0.32 / 0.33
+night 3: 11 s, holding 14 s | names of night 1, 2, 3: 0.57 / 0.54 0.60 / 0.58 0.72 / 0.72

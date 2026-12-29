@@ -1,0 +1,35 @@
+"""seat maker, 12-30 05:25: the ear on words nobody cut.  Google Speech Commands v2: 160 people, 35 words, each word said once by each, one second, alone (laid down by the lead).  The word is found by loudness only, as a being would: from where the sound rises to where it falls.
+Three words heard once each, from three people; one of them again from a fourth: which was it?  (guess .33)   No torch, no card: the small nets are read out of their files by numpy (0.4 GB).
+Lines written before looking (05:14): the learnt ear above .70, and .10 above the unlearnt one and above pitch only.  The lead's rule (05:19): if learnt is not .05 above eight straight lines, the straight lines become the one ear."""
+import os, sys, io, zipfile, pickle, time, collections, numpy as np; from scipy.special import erf
+HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/') + '/'; sys.path.insert(0, HERE + '../../nursery/body'); import ear as E; t0 = time.time(); SIDE = 24
+def load(f):      # a file of torch, without torch
+    z = zipfile.ZipFile(f); root = [n for n in z.namelist() if n.endswith('data.pkl')][0][:-8]; T = {'FloatStorage': np.float32, 'LongStorage': np.int64}
+    class U(pickle.Unpickler):
+        def find_class(s, m, n): return collections.OrderedDict if n == 'OrderedDict' else (lambda st, off, size, stride, *a: np.lib.stride_tricks.as_strided(st[off:], size, [x * st.itemsize for x in stride]).copy()) if n == '_rebuild_tensor_v2' else n
+        def persistent_load(s, p): return np.frombuffer(z.read(root + 'data/' + p[2]), T[p[1]])
+    return U(io.BytesIO(z.read(root + 'data.pkl'))).load()
+gelu = lambda x: .5 * x * (1 + erf(x / 2 ** .5)); unit = lambda z: z / np.maximum(np.linalg.norm(z, axis=1, keepdims=True), 1e-9)
+def conv(x, w, b, s, p): x = np.pad(x, ((0, 0), (0, 0), (p, p), (p, p))); k = w.shape[2]; q = np.lib.stride_tricks.sliding_window_view(x, (k, k), (2, 3))[:, :, ::s, ::s]; n, c, h, l = q.shape[:4]; return (q.transpose(0, 2, 3, 1, 4, 5).reshape(n * h * l, -1) @ w.reshape(len(w), -1).T + b).reshape(n, h, l, -1).transpose(0, 3, 1, 2)
+def body(e, X): return np.concatenate([(lambda x: gelu(gelu(conv(gelu(conv(gelu(conv(x, e['see.0.weight'], e['see.0.bias'], 2, 2)), e['see.2.weight'], e['see.2.bias'], 2, 1)), e['see.4.weight'], e['see.4.bias'], 2, 1)).reshape(len(x), -1) @ e['see.8.weight'].T + e['see.8.bias']) @ e['see.10.weight'].T + e['see.10.bias'])(X[i:i + 400, None]) for i in range(0, len(X), 400)])
+def lay(P, L):      # frames x 24 -> 24 parts of its length x 24 heights
+    at = 3 + (L - 8)[:, None] * np.linspace(0, 1, SIDE)[None]; at = np.clip(at, 0, P.shape[1] - 1); a = np.minimum(at.astype(int), P.shape[1] - 2); f = (at - a)[..., None]; i = np.arange(len(P))[:, None]; x = P[i, a] * (1 - f) + P[i, a + 1] * f; x = x - x.mean(2, keepdims=True); x = x - .5 * x.mean(1, keepdims=True); return (x / x.reshape(len(x), -1).std(1, ddof=1)[:, None, None]).astype(np.float32)
+def bank(): mel = lambda f: 2595 * np.log10(1 + f / 700); inv = lambda m: 700 * (10 ** (m / 2595) - 1); e = inv(np.linspace(mel(120), mel(7000), SIDE + 2)); f = np.fft.rfftfreq(512, 1 / 16000); return np.stack([np.clip(np.minimum((f - a) / (b - a), (c - f) / (c - b)), 0, None) for a, b, c in zip(e, e[1:], e[2:])])
+BANK = bank()
+def picture(x): x = np.append(x[0], x[1:] - .95 * x[:-1]).astype(np.float32); n = 1 + max(0, len(x) - 512) // 160; i = np.arange(512)[None] + 160 * np.arange(n)[:, None]; return np.log((np.abs(np.fft.rfft(x[i] * np.hanning(512).astype(np.float32), axis=1)) ** 2) @ BANK.T + 1e-6).astype(np.float32)      # as in hear.py
+def alone(x):      # where the sound is: loud frames, nobody says which word it is
+    b = E.bands(x); l = b.max(1); on = np.where(l > max(l.max() - 7, np.percentile(l, 10) + 1.5))[0]; return (0, len(x)) if len(on) < 8 else (max(0, on[0] * 160 - 320), min(len(x), on[-1] * 160 + 640 + 512))
+if __name__ == '__main__':
+    Z = np.load('D:/ATANOR-experiments/fetched/speech_commands_v2/single_words.npz'); S, who, what, words = Z['sound'], Z['who'], Z['what'], Z['words']; n = len(S); P, L, D = np.zeros((n, 99, SIDE), np.float32), np.zeros(n, int), np.zeros((n, 128)); bad = 0
+    for j in range(n): x = S[j] / 32768.; a, b = alone(x); x = x[a:b]; x = x if len(x) >= 2000 else np.pad(x, (0, 2000 - len(x))); q = picture(x); L[j] = min(len(q), 99); P[j, :L[j]] = q[:99]; y = E.shape(S[j] / 32768.); bad += y is None; D[j] = 0 if y is None else y
+    print('sayings', n, 'people', len(set(who)), 'words', len(words), '| length found, ms: median', int(np.median(L) * 10), 'from', int(np.percentile(L, 5) * 10), 'to', int(np.percentile(L, 95) * 10), '| nothing heard by the december ear', bad, '|', round(time.time() - t0), 's', flush=True); X = lay(P, L); Q = np.load(HERE + 'pictures.npz'); W, WHO, good, names = Q['word'], Q['who'], Q['good'], Q['names']; often = np.bincount(W, minlength=len(names)); ex = np.isin(W, [w for w in np.argsort(-good) if often[w] >= 20][:24]); quiet = np.isin(WHO, np.random.default_rng(4).permutation(np.unique(WHO))[:14]); ok = ~ex & ~quiet; R = lay(Q['P'][ok], Q['L'][ok]); learnt = set(names[W[ok]]); print('of the 35 words the ear had met in its learning:', [w for w in words if str(w).upper() in learnt], flush=True)
+    r = np.random.default_rng(2); trials = []      # the same questions for every way of hearing
+    while len(trials) < 20000: a = r.permutation(len(words))[:3]; p = r.permutation(160)[:4]; i = [np.where((what == a[k]) & (who == p[k]))[0] for k in range(3)] + [np.where((what == a[0]) & (who == p[3]))[0]]; all(map(len, i)) and trials.append([x[0] for x in i])
+    T = np.array(trials)
+    def tell(name, z): z = unit(z); v = np.stack([(z[T[:, 3]] * z[T[:, k]]).sum(1) for k in range(3)], 1); h = v[:, 0] > v[:, 1:].max(1); per = np.array([h[what[T[:, 0]] == w].mean() for w in range(len(words))]); o = per.argsort(); print(f'{name:42s} right of three {h.mean():.3f} | worst ' + ' '.join(f'{words[w]} {per[w]:.2f}' for w in o[:3]) + ' | best ' + ' '.join(f'{words[w]} {per[w]:.2f}' for w in o[-3:]), flush=True)
+    for f in ('ear_1.pt', 'ear_2.pt', *sys.argv[1:]): e = load(HERE + f); tell('learnt, ' + f, (body(e, X) - e['even.running_mean']) / np.sqrt(e['even.running_var'] + 1e-5))
+    e = load(HERE + 'born_1.pt'); z = body(e, R[:3000]); tell('unlearnt, born_1.pt', (body(e, X) - z.mean(0)) / z.std(0))
+    F_ = R.reshape(len(R), -1); mu = F_.mean(0); val, vec = np.linalg.eigh(np.cov((F_ - mu).T)); f_ = X.reshape(n, -1) - mu
+    for k in (8, 16, 32, 64): tell(f'{k} straight lines (from reading people)', f_ @ vec[:, -k:] / np.sqrt(val[-k:]))
+    tell('whole picture, 576 numbers', f_); m = (P.sum(1) / L[:, None]); m = m - m.mean(1, keepdims=True); M = Q['P'][ok].sum(1) / Q['L'][ok][:, None]; M = M - M.mean(1, keepdims=True); tell('pitch only, 24 numbers', (m - M.mean(0)) / M.std(0)); tell('how long it is', np.stack([np.cos(L / 99 * np.pi), np.sin(L / 99 * np.pi)], 1))
+    c = D.mean(0); tell('december ear, 128 numbers', D - c); tell('december ear, its first 8', (D - c) @ E.MIX[:, :8]); print(round(time.time() - t0), 's')

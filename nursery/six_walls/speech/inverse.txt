@@ -1,0 +1,17 @@
+words a voice has {'v0': 10, 'v1': 12, 'v2': 12} 2s
+1, 2  called by voice: goes to the called one, of her touches (worlds over .60) | comes at all | for red, blue, yellow: when it is called, when another is
+   after the night  v0 0.387 (0 of 5) | 0.71 | called 0.35 0.30 0.51, another 0.26 0.31 0.36 | worlds in which all three are gone to more when called: 0
+   after the night  v1 0.296 (0 of 12) | 0.68 | called 0.19 0.34 0.36, another 0.18 0.36 0.51 | worlds in which all three are gone to more when called: 0
+   after the night  v2 0.652 (9 of 12) | 0.91 | called 0.60 0.58 0.77, another 0.14 0.16 0.23 | worlds in which all three are gone to more when called: 11
+   no night         v0 0.359 (0 of 5) | 0.04 | called 0.30 0.28 0.49, another 0.29 0.30 0.37 | worlds in which all three are gone to more when called: 0
+   no night         v1 0.316 (0 of 12) | 0.05 | called 0.20 0.35 0.40, another 0.21 0.36 0.46 | worlds in which all three are gone to more when called: 2
+   no night         v2 0.328 (0 of 12) | 0.05 | called 0.26 0.23 0.50, another 0.24 0.29 0.47 | worlds in which all three are gone to more when called: 1
+3  the sound that would send herself there
+   after the night  a, twelve words tried: takes the right one 0.653 (lot .08), of her own three 0.875 (lot .33) | the next world's 0.083
+   after the night  b, 512 babbles: right and understood 0.236, nearest of the twelve 0.396 (lot .08), of her three 0.722 | likeness to the true name 0.32 | another world's 0.042
+   after the night  b, and six rounds of climbing: right and understood 0.264, nearest of the twelve 0.458 (lot .08), of her three 0.694 | likeness to the true name 0.33 | another world's 0.035
+18s
+   no night         a, twelve words tried: takes the right one 0.111 (lot .08), of her own three 0.306 (lot .33) | the next world's 0.056
+   no night         b, 512 babbles: right and understood 0.049, nearest of the twelve 0.104 (lot .08), of her three 0.299 | likeness to the true name -0.03 | another world's 0.062
+   no night         b, and six rounds of climbing: right and understood 0.049, nearest of the twelve 0.146 (lot .08), of her three 0.306 | likeness to the true name -0.05 | another world's 0.125
+29s

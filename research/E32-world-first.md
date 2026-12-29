@@ -1754,3 +1754,96 @@ First visits and childhood unharmed.  The strength and the threshold were picked
 - maker takes back half of a claim that stood on our board only ("its own reaches teach it what a thing is", .94): the arm in the simulation could feel things but not the table, though it touched the table 512 times of 512.  A body whose touch tells nothing, and which only sees what is gone from the picture afterwards, is being tried.
 - The judge of the strict test was written and frozen by na before any score was seen by its writer ([`3_line.md`](walls-1230/growth_line.md)).
 
+## 2026-12-30 05:10 to 05:40 (Korean time): why the call wears off, an ear that was flattered, and a first stone of the third wall
+
+### My line was lost: keeping small news small does not keep the call (lead ; read by life)
+
+`c1`, twelve copies of the home child, one day, dice 71 ([lines before the start](../nursery/night/calm/before.txt), [run](../nursery/night/calm/c1.txt)).  Line (a) asked for coming when called at .83 or more in all of the first five.  Not one reached it.
+
+| copies | come at once, belly as it is | when hungry | rest when called | a home never seen, names new |
+|---|---|---|---|---|
+| the home child as it is | .88 | .93 | .04 | .82 |
+| 1 to 3: home, a quarter outside, `+news` | **.16 .24 .35** | .49 .43 .73 | .61 .37 .40 | .67 .65 .65 |
+| 4, 5: home only, `+news` | **.59 .79** | .71 .87 | .02 .06 | .85 .79 |
+| 6: home only, without | .55 | .67 | .18 | .80 |
+| 7: home, a quarter outside, `+now` | .57 | .78 | .08 | .84 |
+| 8 to 10: only four new rooms, never home | **.86 .87 .87** | .93 .93 .93 | .03 | .85 |
+| 11, 12: four new rooms, every push stays | .65 .60 | .91 .91 | .30 | .66 .51 |
+
+Line (b) held (new rooms learnt as well: .738 and .753 with, .749 without), and a copy that lives only at home no longer lies down (home score at the end of the day .789 .783, without `+news` .528).  Childhood −.002 to −.005 in every arm walked by `turn`, −.15 and −.19 in the two that were not.
+
+What the table says: living in new rooms alone costs nothing, living at home alone a little, **the two mixed cost most**.  Where the call is lost (life): at home, with the child's own thick memory, called by the name of its own things.  In a never-seen home with an empty memory it still comes.
+
+**My guess, the door.**  A copy that goes out carries the thick memory of home along.  Outside, words are taken for the words of home and mislead ; surprise outside is twenty times that of home ; so what it learns is "with a thick memory do not listen", and at home the memory is always thick.  Test `c3`, twelve copies, lines written before the start: outings only to rooms without a sound, only to rooms with sounds, *with an empty memory that is given back at its own door*, and as it was.  life measures the other half: the lessons are relived from an empty memory 256 looks before, not from the memory it had (the trouble R2D2 mended by storing the state).
+
+### Two blind readers before anything is joined
+
+Two readers who had built none of it took apart the body and the mouth.  Their full words are on our board ; what changed:
+
+- **"Called, six times in ten the hand touches that thing first" is withdrawn.**  The words had been cut out of sentences by scissors that looked for the place most like other people's saying of that word.  And .625 is the first visit ; from the fourth on, memory going on, it is .49 to .51.
+- "It keeps the call if a true call comes 380 times a day" is broken under the chosen rule (.71 → .38, .88 → .65).
+- The mouth: *which* thing it calls is the child's own leaning ; the *name* came from a sheet we hung on, the *throat* is written by hand, the *moment* came from a small net we had reared, except in the newest mouth (below).  Names on that sheet fade by the clock.  Two numbers we quoted together (.91/.90 and "it stops when nobody comes") belong to two different mouths.
+- A test we now ask of the joined child: empty the one memory, and calling and coming when called must fall *together*.
+
+### One ear, with nothing learnt in it (maker)
+
+Words nobody had cut: Speech Commands, 160 unheard people, 35 words, three to choose from (lot .33).
+
+| ear | right |
+|---|---|
+| the ear reared on read sentences, two births | .68 .63 (line .70: **missed**) |
+| unlearnt, pitch only, length only | .51 .59 .36 |
+| the December ear, all 128 numbers | .69 |
+| **its eight straight lines** (from 3,808 snippets of read speech cut anywhere, no words, no labels) | **.65** |
+| the eight numbers the home gives today (the same 128 mixed by lot) | .56 |
+
+The earlier .948 is withdrawn ; the truth is .65 to .69.  As agreed beforehand the learnt ear is dropped: one ear for home, table and mouth, eight straight lines of 128 numbers.
+
+### A body that has only its own two pictures (maker, practice)
+
+No touch that tells "a thing": it sees what is gone from the picture afterwards.  Three copies, brain unchanged, 32 minutes: things seen .44 → .71, true things among those taken for one .60 → .81, first meets what it aimed at .14 → .58.  Called, .05 → .18: that is not yet using names.
+
+### When to call is learnt while living: two names (speech, ga)
+
+Six numbers on top of the child's hand, nothing reared beforehand.  Speech: in copies that are fed when they call, calling when hungry and out of reach goes .21 → .59 ; a twin that gets as much at the same moments, whatever it does, .07 → .01.  ga set out to break it with other dice (31, forty pairs): .27 against .08, in 37 of 40 pairs the one whose call brings something calls more ; the same with any one of the six feelings taken away, with only the constant one left (39), with the other five made noise (36).  So it is not our feelings that tell them apart but "when I do it, it comes".  It breaks where the answer comes five seconds late (18 of 40).  Infants can do more: with many repetitions answers three and five seconds late still made babies babble more (Reeve, Reeve and Poulson 1993, abstract read, https://pmc.ncbi.nlm.nih.gov/articles/PMC1322162).
+
+### A first stone of the third wall (ga, practice ; fresh dice wait at the door)
+
+The same pairs the next morning, quick memory wiped, the six numbers left, same room, same dice, nobody comes, nothing is learnt.  Hungry and held, they call: **.49 the one whose calls had brought something, .13 its twin that had been given just as much, .09 one whose yesterday was washed out.**  What they got was the same ; yesterday differed, and so does today.  Line written before (no. 17).  It is about *whether* to call, not *what* to want: there it is still .60, not passed.
+
+### The day writes the order, the night the names (ga, practice)
+
+| | order of the home in the links | goes when called, full belly, unseen room |
+|---|---|---|
+| neither | .00 | .03 |
+| day only | +1.47 | .03 |
+| night only | +.02 | .51 |
+| **both** | **+1.45** | **.30** |
+
+Neither rubs out the other.  A name heard for one day is still followed next morning with an empty memory .673 against .352 without a night (ten of twelve worlds, childhood +.002).  But names wear: with three new names every day, those of the first day .71, .60, .51 (lot .33).  Holding on to the links a night has leant on helps some (.54 → .70 after three days in memory's small test) ; asking yesterday's self as well is being read.
+
+### The first joined copy, first evening (memory, practice)
+
+na's board, the day walked by `turn`, ga's night, in one copy that lives on uncut ; six copies with all three, three without the night.  After one short day, quick memory emptied, at home: share of touches on the thing that hurts **.05 .01 .02 .10 .01 .01** with the night, .34 .27 .39 without (as at birth).  Childhood .000 to +.003 in all nine ; the new room lived that day .627 → .67 to .69, one not lived .748 → .79 to .81.  So here the night puts the home into the links, and touches neither the day's gain nor the old.  Four days are planned ; on the third the harmful thing changes.
+
+### Letting go, with nothing picked by us (na, practice)
+
+The strength had been picked among eight.  Now it is the probability that the room has changed, a room being 64 looks as in childhood, and "how wrong is usual" read off the brain's own childhood.  Uncut life, if it must pick one, looks 16 to 32 / second half:
+
+| brain | as it is | picked | **measured** | told where the door is |
+|---|---|---|---|---|
+| the home child's | .58 / .84 | .76 / .90 | **.77 / .86** | .79 / .92 |
+| 4284 | .56 / .80 | .78 / .92 | **.82 / .88** | .83 / .96 |
+| an earlier sibling | .62 / .85 | .81 / .93 | **.83 / .91** | .86 / .95 |
+
+A rule that changes halfway through a room is mended too (.60 .65 .66 → .82 .90 .87).  Two forms that failed: one that also learnt how often rooms change (it learnt "one look in five" and let go all the time, .95 → .59), one that took unexpected good for surprise.  Adams and MacKay 2007 (arXiv 0710.3742), Nassar and others 2010 (J. Neurosci. 30:12366).  *Not* mended by it: what an uncut life loses in the rooms of childhood (.69 → .55).  An earlier sibling loses almost nothing there ; the home child's brain was reared three hundred steps on fresh lives only.
+
+### Speaking by turning hearing round (speech, alone, once)
+
+After a night in which new names went into the links, memory emptied, the child looks at the thing, hears twelve words in its mind one after another, and says the one "that would make me go there": right .65 (lot .08, a brain without that night .11, the names of the world next door .08).  Nobody taught it to speak.  If this holds, a name is kept in one place only, and calling and coming when called stand and fall together.  What we gave: the twelve sounds to try.  Being asked harder now.
+
+### Also
+
+- Fetched: Speech Commands v0.02 (2.4 GB, checksum right), 5,401 single words of 160 people kept (120 MB), the archive deleted.
+- The home child itself: links unchanged, moved food found again 212 of 212 since the keeper stands at its door.
+- What the machine holds: 104 to 116 of 124 GB of promised memory, D: 14 GB free.  Runs wait in one line ; since 05:31 those that need no card may walk past those that wait for it.

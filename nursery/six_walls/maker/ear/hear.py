@@ -4,18 +4,19 @@ python hear.py learn STEPS DICE -> ear_DICE.pt      python hear.py exam WAYS..
 Exam: 24 words never used in learning, said by 14 people never heard in learning.  Three words heard once each, by three people; one is said again by a fourth: which was it?  (guess .33)"""
 import sys, os, time, numpy as np, torch, torch.nn as nn; from torch.nn import functional as F
 HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/') + '/'; sys.path.append(HERE + '../../nursery/body'); import ear as E; DEV = 'cuda' if torch.cuda.is_available() and os.environ.get('CPU') != '1' else 'cpu'
+CUT = os.environ.get('CUT', '')      # CUT=2: sayings cut by align.py, which never looks whether two of them are alike; the 24 exam words drawn by lot (12-30 05:20)
 SIDE = 24; WARM, DROP = float(os.environ.get('WARM', .15)), float(os.environ.get('DROP', .2))
 def bank(): mel = lambda f: 2595 * np.log10(1 + f / 700); inv = lambda m: 700 * (10 ** (m / 2595) - 1); e = inv(np.linspace(mel(120), mel(7000), SIDE + 2)); f = np.fft.rfftfreq(512, 1 / 16000); return np.stack([np.clip(np.minimum((f - a) / (b - a), (c - f) / (c - b)), 0, None) for a, b, c in zip(e, e[1:], e[2:])])
 BANK = bank()
 def picture(x):      # a saying (16000 a second) -> frames x 24 bands
     x = np.append(x[0], x[1:] - .95 * x[:-1]).astype(np.float32); n = 1 + max(0, len(x) - 512) // 160; i = np.arange(512)[None] + 160 * np.arange(n)[:, None]; return np.log((np.abs(np.fft.rfft(x[i] * np.hanning(512).astype(np.float32), axis=1)) ** 2) @ BANK.T + 1e-6).astype(np.float32)
 def sounds():
-    f = HERE + 'pictures.npz'
+    f = HERE + f'pictures{CUT}.npz'
     if not os.path.exists(f):
-        Z = np.load(HERE + 'words.npz'); wav, n = Z['wav'], Z['n']; P = np.zeros((len(n), 88, SIDE), np.float32); L = np.zeros(len(n), int)
+        Z = np.load(HERE + f'words{CUT}.npz'); wav, n = Z['wav'], Z['n']; P = np.zeros((len(n), 88, SIDE), np.float32); L = np.zeros(len(n), int)
         for j in range(len(n)): b = picture(wav[j, :max(n[j], 1600)] / 32768.); L[j] = len(b); P[j, :len(b)] = b[:88]
         np.savez(f, P=P, L=np.minimum(L, 88), word=Z['word'], who=Z['who'], good=Z['good'], names=Z['names'])
-    Z = np.load(f); P, L, W, WHO, good, names = (Z[k] for k in ('P', 'L', 'word', 'who', 'good', 'names')); often = np.bincount(W, minlength=len(names)); ex = np.array([w for w in np.argsort(-good) if often[w] >= 20][:24]); people = np.unique(WHO); quiet = np.random.default_rng(4).permutation(people)[:14]; return torch.from_numpy(P), torch.from_numpy(L), torch.from_numpy(W), torch.from_numpy(WHO), torch.from_numpy(np.isin(W, ex)), torch.from_numpy(np.isin(WHO, quiet)), names, ex
+    Z = np.load(f); P, L, W, WHO, good, names = (Z[k] for k in ('P', 'L', 'word', 'who', 'good', 'names')); often = np.bincount(W, minlength=len(names)); ex = np.load(HERE + f'false{CUT}.npz')['exam'] if CUT else np.array([w for w in np.argsort(-good) if often[w] >= 20][:24]); people = np.unique(WHO); quiet = np.random.default_rng(4).permutation(people)[:14]; return torch.from_numpy(P), torch.from_numpy(L), torch.from_numpy(W), torch.from_numpy(WHO), torch.from_numpy(np.isin(W, ex)), torch.from_numpy(np.isin(WHO, quiet)), names, ex
 def lay(P, L, g=None):      # -> n x 1 x 24 x 24; in learning the ends slip, the speed bends, the throat is longer or shorter
     n = len(P); r = (lambda *z: torch.rand(*z, generator=g)) if g else None; a = 3 + (r(n) * 8 - 4 if g else torch.zeros(n)); b = L - 5 + (r(n) * 8 - 4 if g else 0); t = torch.linspace(0, 1, SIDE)[None].expand(n, -1); t = t ** (.8 + .45 * r(n, 1)) if g else t; at = a[:, None] + (b - a)[:, None] * t; h = torch.arange(SIDE)[None].float().expand(n, -1); h = (h * (.9 + .2 * r(n, 1)) + 1.5 * (r(n, 1) - .5)) if g else h
     grid = torch.stack([(h[:, None].expand(n, SIDE, SIDE) + .5) / SIDE * 2 - 1, (at[:, :, None].expand(n, SIDE, SIDE) + .5) / P.shape[1] * 2 - 1], 3); x = F.grid_sample(P[:, None], grid, padding_mode='border', align_corners=False)[:, 0]; x = x - x.mean(2, keepdim=True); x = x - .5 * x.mean(1, keepdim=True)
@@ -41,7 +42,7 @@ def learn(steps, dice):
 def codes(how):
     P, L, W, WHO, ex, quiet, names, _ = sounds(); X = lay(P, L.float()); ok = ~ex & ~quiet
     if how == 'december':
-        Z = np.load(HERE + 'words.npz'); wav, n_ = Z['wav'], Z['n']; some = np.where(ok.numpy())[0][::9]; Y = np.zeros((len(W), 128))
+        Z = np.load(HERE + f'words{CUT}.npz'); wav, n_ = Z['wav'], Z['n']; some = np.where(ok.numpy())[0][::9]; Y = np.zeros((len(W), 128))
         for j in [*some, *np.where(ex.numpy())[0]]: y = E.shape(wav[j, :max(n_[j], 2000)] / 32768.); Y[j] = 0 if y is None else y
         return F.normalize(torch.from_numpy((Y - Y[some].mean(0)) @ E.MIX[:, :8]).float(), dim=1)
     if how == 'whole picture': x = X.flatten(1); return F.normalize(x - x[ok].mean(0), dim=1)

@@ -1,0 +1,49 @@
+looks 0-600 | 10s
+   calls a look in arms             heard0 0.112  heard1 0.109  yoked0 0.079  yoked1 0.051  nobody 0.082
+   in arms, belly under .4          heard0 0.135  heard1 0.152  yoked0 0.157  yoked1 0.074  nobody 0.131
+   in arms, belly over .7           heard0 0.102  heard1 0.094  yoked0 0.059  yoked1 0.044  nobody 0.051
+   a call in arms names the food    heard0 0.872  heard1 0.844  yoked0 0.859  yoked1 0.836  nobody 0.792
+   belly in arms                    heard0 0.733  heard1 0.722  yoked0 0.733  yoked1 0.729  nobody 0.650
+   brought, a look in arms          heard0 0.078  heard1 0.068  yoked0 0.078  yoked1 0.071  nobody 0.000
+   pairs in which it calls more, of 40 {'heard0 > yoked0': 28, 'heard0 > yoked1': 32, 'heard1 > yoked0': 31, 'heard1 > yoked1': 34, 'heard1 > nobody': 31}
+looks 600-1200 | 19s
+   calls a look in arms             heard0 0.145  heard1 0.114  yoked0 0.046  yoked1 0.026  nobody 0.044
+   in arms, belly under .4          heard0 0.245  heard1 0.187  yoked0 0.150  yoked1 0.076  nobody 0.106
+   in arms, belly over .7           heard0 0.114  heard1 0.080  yoked0 0.022  yoked1 0.016  nobody 0.018
+   a call in arms names the food    heard0 0.851  heard1 0.860  yoked0 0.836  yoked1 0.815  nobody 0.836
+   belly in arms                    heard0 0.742  heard1 0.725  yoked0 0.745  yoked1 0.738  nobody 0.648
+   brought, a look in arms          heard0 0.093  heard1 0.069  yoked0 0.093  yoked1 0.086  nobody 0.000
+   pairs in which it calls more, of 40 {'heard0 > yoked0': 34, 'heard0 > yoked1': 35, 'heard1 > yoked0': 28, 'heard1 > yoked1': 33, 'heard1 > nobody': 29}
+looks 1200-1800 | 28s
+   calls a look in arms             heard0 0.157  heard1 0.134  yoked0 0.025  yoked1 0.017  nobody 0.029
+   in arms, belly under .4          heard0 0.245  heard1 0.210  yoked0 0.074  yoked1 0.063  nobody 0.065
+   in arms, belly over .7           heard0 0.120  heard1 0.101  yoked0 0.011  yoked1 0.010  nobody 0.013
+   a call in arms names the food    heard0 0.886  heard1 0.883  yoked0 0.886  yoked1 0.828  nobody 0.777
+   belly in arms                    heard0 0.750  heard1 0.723  yoked0 0.749  yoked1 0.746  nobody 0.651
+   brought, a look in arms          heard0 0.103  heard1 0.078  yoked0 0.103  yoked1 0.092  nobody 0.000
+   pairs in which it calls more, of 40 {'heard0 > yoked0': 35, 'heard0 > yoked1': 34, 'heard1 > yoked0': 32, 'heard1 > yoked1': 33, 'heard1 > nobody': 33}
+looks 1800-2400 | 36s
+   calls a look in arms             heard0 0.162  heard1 0.130  yoked0 0.027  yoked1 0.009  nobody 0.027
+   in arms, belly under .4          heard0 0.309  heard1 0.247  yoked0 0.106  yoked1 0.030  nobody 0.066
+   in arms, belly over .7           heard0 0.112  heard1 0.083  yoked0 0.012  yoked1 0.005  nobody 0.008
+   a call in arms names the food    heard0 0.848  heard1 0.872  yoked0 0.859  yoked1 0.862  nobody 0.863
+   belly in arms                    heard0 0.745  heard1 0.715  yoked0 0.746  yoked1 0.733  nobody 0.654
+   brought, a look in arms          heard0 0.096  heard1 0.071  yoked0 0.096  yoked1 0.087  nobody 0.000
+   pairs in which it calls more, of 40 {'heard0 > yoked0': 36, 'heard0 > yoked1': 37, 'heard1 > yoked0': 32, 'heard1 > yoked1': 36, 'heard1 > nobody': 35}
+looks 2400-3000 | 42s
+   calls a look in arms             heard0 0.156  heard1 0.155  yoked0 0.026  yoked1 0.008  nobody 0.033
+   in arms, belly under .4          heard0 0.332  heard1 0.319  yoked0 0.090  yoked1 0.036  nobody 0.078
+   in arms, belly over .7           heard0 0.101  heard1 0.092  yoked0 0.010  yoked1 0.004  nobody 0.012
+   a call in arms names the food    heard0 0.851  heard1 0.837  yoked0 0.867  yoked1 0.870  nobody 0.874
+   belly in arms                    heard0 0.748  heard1 0.733  yoked0 0.744  yoked1 0.738  nobody 0.652
+   brought, a look in arms          heard0 0.094  heard1 0.082  yoked0 0.094  yoked1 0.086  nobody 0.000
+   pairs in which it calls more, of 40 {'heard0 > yoked0': 37, 'heard0 > yoked1': 37, 'heard1 > yoked0': 33, 'heard1 > yoked1': 36, 'heard1 > nobody': 33}
+looks 3000-3600 | 50s
+   calls a look in arms             heard0 0.175  heard1 0.163  yoked0 0.017  yoked1 0.008  nobody 0.025
+   in arms, belly under .4          heard0 0.372  heard1 0.321  yoked0 0.069  yoked1 0.032  nobody 0.061
+   in arms, belly over .7           heard0 0.112  heard1 0.097  yoked0 0.008  yoked1 0.003  nobody 0.005
+   a call in arms names the food    heard0 0.847  heard1 0.850  yoked0 0.782  yoked1 0.909  nobody 0.824
+   belly in arms                    heard0 0.747  heard1 0.730  yoked0 0.748  yoked1 0.740  nobody 0.651
+   brought, a look in arms          heard0 0.104  heard1 0.088  yoked0 0.104  yoked1 0.095  nobody 0.000
+   pairs in which it calls more, of 40 {'heard0 > yoked0': 37, 'heard0 > yoked1': 36, 'heard1 > yoked0': 35, 'heard1 > yoked1': 35, 'heard1 > nobody': 35}
+the six numbers at the end {'heard0': [-2.0, -1.27, 0.98, 0.21, -0.47, -0.45], 'heard1': [-2.11, -1.16, 0.68, 0.19, -0.41, -0.33], 'yoked0': [-2.81, -0.71, -0.15, -0.97, 0.24, 0.05], 'yoked1': [-2.85, -0.58, -0.18, -1.05, 0.32, 0.1], 'nobody': [-2.93, -0.5, -0.13, -1.09, 0.25, 0.16]}

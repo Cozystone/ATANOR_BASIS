@@ -1,0 +1,6 @@
+board pair_name L P LL LP LA LS PA PS LE PE LN | copies 128 | at home first 120 belly 0.996 on food 0.86
+                          first call, later, rests, made to point at the called, went to what feeds
+   called_truly           0.68 0.90 0.02 0.90 0.90 (11 s)
+   called_truly_hungry    0.73 0.93 0.00 0.93 0.93 (18 s)
+   called_falsely         0.66 0.34 0.17 0.41 0.15 (25 s)
+   nobody_calls           0.04 0.04 0.03 0.04 0.03 (33 s)

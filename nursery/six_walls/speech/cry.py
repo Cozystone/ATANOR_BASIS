@@ -7,10 +7,10 @@ Side by side in one run, the same kind of life:
   mixed     whoever listens takes every name for another's
   left      heard for the first third of the life, nobody for the second, heard again for the last
   still     heard, but the six numbers do not change
-   python cry.py home|new|two LIVES_A_GROUP LOOKS SEED [RATE]"""
+   python cry.py home|new|two LIVES_A_GROUP LOOKS SEED [RATE]      WHO=1: what is handed is not what she did, and she hears herself (mouth.py)   VOICE=voice7 FEEL=six|three|core|threecore TOGETHER=1: other makes of the mouth   GROUPS=   CRYTAG="""
 import os, sys, json, time; HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); ARG = sys.argv[1:]; WHERE, N, T, SEED = ARG[0], int(ARG[1]), int(ARG[2]), int(ARG[3]); RATE = float(ARG[4]) if len(ARG) > 4 else .05
 if WHERE == 'home': sys.argv = ['x', 'c', '1']; import home_mouth as H
-sys.argv = ['x']; import torch, mouth as M, pairs as Q; from voice6 import Voice; from torch.nn import functional as F
+sys.argv = ['x']; import torch, pairs as Q, mouth as M; Voice = __import__(os.environ.get('VOICE', 'voice6')).Voice; from torch.nn import functional as F
 DEV = M.DEV; GROUPS = os.environ.get('GROUPS', 'heard,nobody,yoked,mixed,left,still').split(','); n = N * len(GROUPS); g = torch.Generator(device=DEV).manual_seed(SEED); BR = Voice.BREATH; TWO = WHERE == 'two'; row = {k: slice(q * N, (q + 1) * N) for q, k in enumerate(GROUPS)}; GW = [M.P[k].float() for k in M.P if k.startswith('gate')][:2]
 room = {'home': lambda: H.Home, 'new': lambda: M.Room, 'two': lambda: Q.Room2}[WHERE](); room.breath = 0.
 if not TWO: room.haz = 1 / 30
@@ -26,7 +26,7 @@ for t in range(T):
     if 'yoked' in row: y_, h_ = row['yoked'], row['heard']; w.left[y_], w.held[y_] = w.left[h_], w.held[h_]; w.list[y_] = True
     if 'nobody' in row: w.list[row['nobody']] = False
     if 'left' in row and T // 3 <= t < 2 * T // 3: w.list[row['left']] = False
-    v, y = m_.look(w.st[0][0].float(), *GW, w.lg, w.look, w.felt, w.snd, w.store, gain, g); held, food, lis, belly = w.held.clone(), w.food.clone(), w.list.clone(), w.store.clone(); vl, yl = v.clone(), y.clone()
+    v, y = m_.look(w.st[0][0].float(), *GW, w.lg, w.look, w.felt, w.snd if TWO else w.snd * (1 - w.own)[:, None], w.store, gain, g); held, food, lis, belly = w.held.clone(), w.food.clone(), w.list.clone(), w.store.clone(); vl, yl = v.clone(), y.clone()
     if 'yoked' in row:      # whoever listens to the yoked one hears its neighbour's luck instead of its own voice
         k = (w.food[y_] + lend.clamp(min=0)) % 3; nm = w.meant[y_][k_, k][:, None] if not TWO else torch.stack([w.meant[y_][k_, w.kinds[y_][k_, k, 0]], w.meant[y_][k_, 3 + w.kinds[y_][k_, k, 1]]], 1); vl[y_], yl[y_] = (lend >= 0).float()[:, None].expand(N, P), nm
     gain = w.step(vl, yl.flatten(1)) if TWO else w.step(vl[:, 0], yl[:, 0]); said = v.sum(1) > 0
@@ -39,5 +39,6 @@ for t in range(T):
     if TWO: add('both words right', both, f1.float() * w.need); add('words in a call, two needed', v.sum(1), f1.float() * w.need); add('words in a call, one would do', v.sum(1), f1.float() * ~w.need)
     if (t + 1) % BIN == 0:
         e = {k: say(k) for k in ACC}; OUT.append(dict(upto=t + 1, **e)); ACC.clear(); print(f'looks {t + 1 - BIN}-{t + 1} ({time.time() - t0:.0f} s)', flush=True); [print(f'   {k:28s}', '  '.join(f'{G} {x}' for G, x in e[k].items()), flush=True) for k in e if k != 'words in a call' or TWO]
-W = {G: [round(float(x), 2) for x in m_.th[r].mean(0)] for G, r in row.items()}; print('the six numbers at the end (always, belly, nothing in hand, how loud the name, called lately, touched lately)'); [print('  ', G, x, 'spread', [round(float(x), 2) for x in m_.th[row[G]].std(0)], 'lives gone wrong', int((~m_.th[row[G]].isfinite()).any(1).sum())) for G, x in W.items()]
+W = {G: [round(float(x), 2) for x in m_.th[r].mean(0)[:6]] for G, r in row.items()}; print('the six numbers at the end (always, belly, nothing in hand, how loud the name, called lately, touched lately)'); [print('  ', G, x, 'spread', [round(float(x), 2) for x in m_.th[row[G]].std(0)[:6]], 'lives gone wrong', int((~m_.th[row[G]].isfinite()).any(1).sum())) for G, x in W.items()]
 hungry = OUT[-1]['in arms, belly under .4']; json.dump(dict(out=OUT, six=W, args=ARG), open(os.path.join(HERE, f'cry_{WHERE}_{SEED}.json'), 'w'), indent=1); torch.save(dict(voice=m_.keep(), row={G: [r.start, r.stop] for G, r in row.items()}), os.path.join(HERE, f'cry_{WHERE}_{SEED}.pt'))
+for e_ in ('json', 'pt'): os.environ.get('CRYTAG') and os.replace(os.path.join(HERE, f'cry_{WHERE}_{SEED}.{e_}'), os.path.join(HERE, f'cry_{WHERE}_{SEED}_{os.environ["CRYTAG"]}.{e_}'))

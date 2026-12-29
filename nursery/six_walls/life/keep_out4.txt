@@ -1,0 +1,13 @@
+copy 9 ^/.25/2e-5/turn*5+grow | called at a moment of the day: goes there, as she does now 0.45, as she did in the morning 0.39
+   after  30 pushes: goes there 0.39 | not called, as tonight 1.000 | far 0.042 -> 0.010 | 3 s
+   after  60 pushes: goes there 0.38 | not called, as tonight 0.999 | far 0.042 -> 0.008 | 5 s
+   after 120 pushes: goes there 0.39 | not called, as tonight 0.999 | far 0.042 -> 0.008 | 7 s
+copy 1 ^/.25/2e-5/turn*5+grow+called | called at a moment of the day: goes there, as she does now 0.33, as she did in the morning 0.37
+   after  30 pushes: goes there 0.39 | not called, as tonight 0.996 | far 0.081 -> 0.017 | 10 s
+   after  60 pushes: goes there 0.37 | not called, as tonight 0.997 | far 0.081 -> 0.006 | 11 s
+   after 120 pushes: goes there 0.37 | not called, as tonight 0.999 | far 0.081 -> 0.006 | 13 s
+copy 4 ^/.25/2e-5/turn*5+grow+dreamS*1 | called at a moment of the day: goes there, as she does now 0.32, as she did in the morning 0.48
+   after  30 pushes: goes there 0.47 | not called, as tonight 0.993 | far 0.182 -> 0.040 | 16 s
+   after  60 pushes: goes there 0.47 | not called, as tonight 0.992 | far 0.182 -> 0.013 | 18 s
+   after 120 pushes: goes there 0.48 | not called, as tonight 0.995 | far 0.182 -> 0.005 | 20 s
+saved keep_out4

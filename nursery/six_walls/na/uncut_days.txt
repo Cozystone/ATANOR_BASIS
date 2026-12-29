@@ -1,0 +1,3 @@
+room: waiting, place 8 of 8 (116 of 124 GB committed, card 0.0 GB)
+room: waiting, place 8 of 13 (108 of 124 GB committed, card 0.0 GB)
+room: waiting, place 4 of 15 (105 of 124 GB committed, card 0.0 GB)

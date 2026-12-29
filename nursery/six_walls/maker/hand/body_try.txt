@@ -1,23 +1,13 @@
-room: waiting, place 9 of 9 (102 of 118 GB committed, card 0.0 GB)
-room: waiting, place 1 of 7 (92 of 116 GB committed, card 0.0 GB)
-room: in (93 of 116 GB committed, card 0.0 GB, need 2/0)
-body made in 4.0 s; numbers in its nets a life: 107601
-Traceback (most recent call last):
-  File "WORK\maker\hand\body_try.py", line 9, in <module>
-    w = I.WORLDS[k](n, g, False); w.floor, w.harm, w.room, w.wide, w.store = .2, 1., k, 1, store.clone(); t = time.time()
-  File "WORK\nursery\infant2.py", line 23, in __init__
-    s.lamp = torch.zeros(n, device=DEV); s.sound = torch.zeros(n, W, device=DEV); s.start()
-                                                                                  ~~~~~~~^^
-  File "WORK/maker/hand\body.py", line 105, in start
-    super().start(); r, n = B.r, s.n; assert n == B.n, f'this body is made for {B.n} lives side by side, not {n}'; h = bool(s.hid); s.F, L, good = B.film[h]; f = good[r.integers(len(good), size=(n, 3))]; s.one = r.random(n) < .5; s.f3 = np.where(s.one[:, None], f[:, :1], f); s.end = np.minimum(L[s.f3, np.arange(3)], s.F.shape[2] - 1); s.near_by = 4 if h else 2; s.fr = (r.random((n, 3)) * (s.end + 1)).astype(int); s.lap = [Fd.printed(r, c, s.F[:len(L)], FAR)[0] if r.random() < .6 else c for c in (Fd.cloth(r, s.F[:len(L)]) for _ in range(n))]; s.count = {q: np.zeros(n) for q in KEYS}; s.before, s.look_no = {}, 0; s.stay = torch.zeros_like(s.stay); B.visits += 1; s.visit = B.visits
-    ~~~~~~~~~~~~~^^
-  File "WORK\nursery\roomN.py", line 10, in start
-    super().start(); s.names = 1.4 * F.normalize(torch.randn(s.n, 3, W, generator=s.g, device=DEV), dim=-1); s.told = torch.zeros(s.n, 3, dtype=torch.bool, device=DEV); s.met = torch.full((s.n,), -1, device=DEV); s.call = torch.zeros(s.n, dtype=torch.bool, device=DEV); s.mute = s.r(s.n) < (0. if s.hid else .15); s.liar = s.r(s.n) < (0. if s.hid else .1); s.miss = 0. if s.hid else .1; s.haz = s.haz if s.hid else torch.where(s.r(s.n) < .7, .5, s.haz); s.chat = 0. if s.hid else .15; s.wait = torch.zeros(s.n, dtype=torch.long, device=DEV); s.rough = .25 * s.r(s.n) if not s.hid else torch.full((s.n,), .15, device=DEV)      # no two sayings of a name sound alike (12-26 00:45)
-    ~~~~~~~~~~~~~^^
-  File "WORK\nursery\room8n.py", line 6, in start
-    s.drain = (.02 + .08 * s.r(s.n)) if not s.hid else torch.full((s.n,), .07, device=DEV); c = s.r(s.n, 3, 3); s.base = eye8.look(c / c.amax(2, keepdim=True).clamp(min=1e-3)); s.role = s.r(s.n, 3).argsort(1); s.haz = 1 / (4 + 12 * s.r(s.n)) if not s.hid else torch.full((s.n,), 1 / 8., device=DEV); s.know = torch.zeros(s.n, 3, device=DEV); s.know[s.i, s.ri(3, s.n)] = 1.; s.stay = s.r(s.n) < .7; s.o = s.order(); s.slip = .3 * s.r(s.n)
-                                                                                                                                                                                                                                                                                                                                                                                                                    ~~~~~~~^^
-  File "WORK/maker/hand\body.py", line 109, in order
-    n = s.n; s.look_no += 1; s.P = B.arms.places(n); there = s.know.cpu().numpy() > 0; s.Q = s.P.copy(); s.Q[~there] = np.nan; S = Hd.spot(s.P); s.X = np.stack([(B.arms.lay(s.lap[i]), B.arms.picture(s.Q[i], s.skins(i)))[1] for i in range(n)]); xy, v = B.look(s.X); s.nb = np.zeros(n, int); s.XY = np.zeros((n, 3, 2)); s.C = np.zeros((n, 3, 24, 24, 3), np.uint8); s.near = np.full((n, 3), -1); out = np.zeros((n, 3), int)
-             ^^^^^^^^^
-AttributeError: 'Table' object has no attribute 'look_no'
+room: waiting, place 9 of 9 (94 of 116 GB committed, card 0.0 GB)
+room: waiting, place 1 of 7 (105 of 116 GB committed, card 0.0 GB)
+room: in (104 of 116 GB committed, card 0.0 GB, need 2/0)
+body made in 3.8 s; numbers in its nets a life: 107601
+visit   4 (5 min at the table) | called, meets the right one first 0.053 (of 57; wished right 0.140) | reaches at 0.45 of the looks, touches something 0.128, goes to a real thing 0.686 and meets that one first 0.144 | arms move by themselves 0.52 | of the things there it sees 0.441, of what it takes for things 0.599 are | of what its arms met it saw 0.914 change, and fancied 0 more | touches [9, 44, 22] ready [False, False, False] | a look 98 ms, practising 7.5 s | belly 0.33
+visit   8 (11 min at the table) | called, meets the right one first 0.125 (of 72; wished right 0.153) | reaches at 0.62 of the looks, touches something 0.263, goes to a real thing 0.777 and meets that one first 0.286 | arms move by themselves 0.23 | of the things there it sees 0.633, of what it takes for things 0.726 are | of what its arms met it saw 0.875 change, and fancied 0 more | touches [45, 120, 61] ready [False, False, False] | a look 130 ms, practising 9.2 s | belly 0.22
+visit  12 (16 min at the table) | called, meets the right one first 0.124 (of 113; wished right 0.186) | reaches at 0.61 of the looks, touches something 0.428, goes to a real thing 0.909 and meets that one first 0.422 | arms move by themselves 0.24 | of the things there it sees 0.644, of what it takes for things 0.868 are | of what its arms met it saw 0.943 change, and fancied 0 more | touches [96, 222, 126] ready [False, True, False] | a look 178 ms, practising 14.0 s | belly 0.24
+visit  16 (21 min at the table) | called, meets the right one first 0.178 (of 129; wished right 0.279) | reaches at 0.63 of the looks, touches something 0.462, goes to a real thing 0.863 and meets that one first 0.475 | arms move by themselves 0.21 | of the things there it sees 0.656, of what it takes for things 0.843 are | of what its arms met it saw 0.920 change, and fancied 0 more | touches [149, 345, 199] ready [False, True, True] | a look 157 ms, practising 11.8 s | belly 0.48
+visit  20 (26 min at the table) | called, meets the right one first 0.098 (of 122; wished right 0.156) | reaches at 0.61 of the looks, touches something 0.498, goes to a real thing 0.835 and meets that one first 0.515 | arms move by themselves 0.18 | of the things there it sees 0.590, of what it takes for things 0.836 are | of what its arms met it saw 0.929 change, and fancied 0 more | touches [214, 471, 280] ready [False, True, False] | a look 230 ms, practising 14.9 s | belly 0.39
+visit  24 (32 min at the table) | called, meets the right one first 0.176 (of 131; wished right 0.221) | reaches at 0.75 of the looks, touches something 0.521, goes to a real thing 0.845 and meets that one first 0.575 | arms move by themselves 0.10 | of the things there it sees 0.709, of what it takes for things 0.810 are | of what its arms met it saw 0.934 change, and fancied 0 more | touches [319, 614, 371] ready [True, True, False] | a look 215 ms, practising 15.4 s | belly 0.26
+to keep, MB: nets 4.97  with what it practises 37.93
+taken up again, the same: True [319, 614, 371] [True, True, False]
+05:20:16

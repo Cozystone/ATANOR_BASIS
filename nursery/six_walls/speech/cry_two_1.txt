@@ -1,0 +1,151 @@
+looks 0-500 (9 s)
+   calls a look in arms         heard 0.117  nobody 0.112  yoked 0.09  mixed 0.111  left 0.138  still 0.177
+   calls a look within reach    heard 0.107  nobody 0.106  yoked 0.081  mixed 0.117  left 0.128  still 0.171
+   in arms, belly under .4      heard 0.167  nobody 0.131  yoked 0.116  mixed 0.174  left 0.223  still 0.196
+   in arms, belly over .7       heard 0.102  nobody 0.099  yoked 0.081  mixed 0.091  left 0.118  still 0.169
+   first call names the food    heard 0.634  nobody 0.643  yoked 0.648  mixed 0.667  left 0.676  still 0.649
+   looks until the first call   heard 3.0  nobody 3.061  yoked 3.131  mixed 3.069  left 2.891  still 2.626
+   words in a call              heard 1.083  nobody 1.078  yoked 1.043  mixed 1.084  left 1.111  still 1.043
+   belly in arms                heard 0.721  nobody 0.697  yoked 0.712  mixed 0.682  left 0.722  still 0.721
+   both words right             heard 0.017  nobody 0.039  yoked 0.025  mixed 0.024  left 0.018  still 0.027
+   words in a call, two needed  heard 1.044  nobody 1.071  yoked 1.031  mixed 1.078  left 1.047  still 1.032
+   words in a call, one would do heard 1.047  nobody 1.043  yoked 1.038  mixed 1.053  left 1.064  still 1.055
+looks 500-1000 (18 s)
+   calls a look in arms         heard 0.091  nobody 0.042  yoked 0.039  mixed 0.061  left 0.11  still 0.174
+   calls a look within reach    heard 0.076  nobody 0.041  yoked 0.035  mixed 0.069  left 0.069  still 0.164
+   in arms, belly under .4      heard 0.19  nobody 0.06  yoked 0.068  mixed 0.143  left 0.201  still 0.198
+   in arms, belly over .7       heard 0.058  nobody 0.035  yoked 0.03  mixed 0.038  left 0.073  still 0.162
+   first call names the food    heard 0.621  nobody 0.615  yoked 0.724  mixed 0.594  left 0.612  still 0.685
+   looks until the first call   heard 3.35  nobody 3.602  yoked 3.621  mixed 3.395  left 3.259  still 2.75
+   words in a call              heard 1.134  nobody 1.046  yoked 1.064  mixed 1.103  left 1.174  still 1.065
+   belly in arms                heard 0.714  nobody 0.695  yoked 0.709  mixed 0.689  left 0.711  still 0.733
+   both words right             heard 0.031  nobody 0.028  yoked 0.0  mixed 0.01  left 0.031  still 0.03
+   words in a call, two needed  heard 1.085  nobody 1.028  yoked 1.014  mixed 1.042  left 1.079  still 1.051
+   words in a call, one would do heard 1.064  nobody 1.047  yoked 1.013  mixed 1.042  left 1.081  still 1.07
+looks 1000-1500 (26 s)
+   calls a look in arms         heard 0.07  nobody 0.031  yoked 0.017  mixed 0.038  left 0.094  still 0.169
+   calls a look within reach    heard 0.064  nobody 0.031  yoked 0.022  mixed 0.042  left 0.058  still 0.167
+   in arms, belly under .4      heard 0.142  nobody 0.078  yoked 0.029  mixed 0.097  left 0.192  still 0.163
+   in arms, belly over .7       heard 0.047  nobody 0.02  yoked 0.012  mixed 0.024  left 0.058  still 0.163
+   first call names the food    heard 0.604  nobody 0.642  yoked 0.694  mixed 0.595  left 0.633  still 0.645
+   looks until the first call   heard 3.592  nobody 3.665  yoked 3.796  mixed 3.634  left 3.352  still 2.611
+   words in a call              heard 1.191  nobody 1.135  yoked 1.008  mixed 1.117  left 1.203  still 1.05
+   belly in arms                heard 0.711  nobody 0.687  yoked 0.709  mixed 0.689  left 0.706  still 0.727
+   both words right             heard 0.022  nobody 0.053  yoked 0.026  mixed 0.016  left 0.034  still 0.022
+   words in a call, two needed  heard 1.055  nobody 1.07  yoked 1.026  mixed 1.095  left 1.05  still 1.049
+   words in a call, one would do heard 1.087  nobody 1.059  yoked 1.0  mixed 1.022  left 1.106  still 1.059
+looks 1500-2000 (35 s)
+   calls a look in arms         heard 0.062  nobody 0.018  yoked 0.013  mixed 0.04  left 0.071  still 0.174
+   calls a look within reach    heard 0.046  nobody 0.019  yoked 0.019  mixed 0.04  left 0.039  still 0.162
+   in arms, belly under .4      heard 0.106  nobody 0.031  yoked 0.034  mixed 0.127  left 0.145  still 0.208
+   in arms, belly over .7       heard 0.041  nobody 0.015  yoked 0.008  mixed 0.014  left 0.044  still 0.163
+   first call names the food    heard 0.634  nobody 0.676  yoked 0.688  mixed 0.704  left 0.695  still 0.653
+   looks until the first call   heard 3.526  nobody 3.777  yoked 4.062  mixed 3.44  left 3.638  still 2.777
+   words in a call              heard 1.235  nobody 1.028  yoked 1.078  mixed 1.338  left 1.176  still 1.067
+   belly in arms                heard 0.684  nobody 0.68  yoked 0.701  mixed 0.666  left 0.698  still 0.719
+   both words right             heard 0.038  nobody 0.025  yoked 0.0  mixed 0.045  left 0.042  still 0.029
+   words in a call, two needed  heard 1.112  nobody 1.025  yoked 1.0  mixed 1.091  left 1.094  still 1.07
+   words in a call, one would do heard 1.097  nobody 1.012  yoked 1.067  mixed 1.066  left 1.117  still 1.066
+looks 2000-2500 (45 s)
+   calls a look in arms         heard 0.054  nobody 0.011  yoked 0.009  mixed 0.025  left 0.066  still 0.169
+   calls a look within reach    heard 0.03  nobody 0.013  yoked 0.017  mixed 0.022  left 0.041  still 0.161
+   in arms, belly under .4      heard 0.102  nobody 0.026  yoked 0.029  mixed 0.082  left 0.162  still 0.183
+   in arms, belly over .7       heard 0.024  nobody 0.008  yoked 0.005  mixed 0.009  left 0.032  still 0.156
+   first call names the food    heard 0.639  nobody 0.632  yoked 0.61  mixed 0.632  left 0.633  still 0.651
+   looks until the first call   heard 3.577  nobody 3.862  yoked 3.7  mixed 3.72  left 3.731  still 2.82
+   words in a call              heard 1.19  nobody 1.034  yoked 1.086  mixed 1.245  left 1.227  still 1.063
+   belly in arms                heard 0.685  nobody 0.696  yoked 0.701  mixed 0.686  left 0.691  still 0.713
+   both words right             heard 0.012  nobody 0.0  yoked 0.0  mixed 0.023  left 0.034  still 0.04
+   words in a call, two needed  heard 1.111  nobody 1.0  yoked 1.04  mixed 1.14  left 1.09  still 1.08
+   words in a call, one would do heard 1.114  nobody 1.038  yoked 1.086  mixed 1.093  left 1.075  still 1.064
+looks 2500-3000 (58 s)
+   calls a look in arms         heard 0.063  nobody 0.009  yoked 0.007  mixed 0.018  left 0.055  still 0.173
+   calls a look within reach    heard 0.035  nobody 0.012  yoked 0.009  mixed 0.018  left 0.029  still 0.166
+   in arms, belly under .4      heard 0.119  nobody 0.027  yoked 0.025  mixed 0.078  left 0.153  still 0.187
+   in arms, belly over .7       heard 0.045  nobody 0.006  yoked 0.003  mixed 0.005  left 0.02  still 0.159
+   first call names the food    heard 0.635  nobody 0.621  yoked 0.651  mixed 0.556  left 0.647  still 0.654
+   looks until the first call   heard 3.286  nobody 3.914  yoked 3.391  mixed 3.578  left 4.066  still 2.736
+   words in a call              heard 1.239  nobody 1.027  yoked 1.017  mixed 1.299  left 1.263  still 1.053
+   belly in arms                heard 0.696  nobody 0.702  yoked 0.686  mixed 0.696  left 0.672  still 0.718
+   both words right             heard 0.048  nobody 0.0  yoked 0.0  mixed 0.0  left 0.058  still 0.024
+   words in a call, two needed  heard 1.108  nobody 1.0  yoked 1.0  mixed 1.086  left 1.116  still 1.038
+   words in a call, one would do heard 1.159  nobody 1.0  yoked 1.0  mixed 1.062  left 1.1  still 1.06
+looks 3000-3500 (73 s)
+   calls a look in arms         heard 0.057  nobody 0.009  yoked 0.005  mixed 0.021  left 0.041  still 0.169
+   calls a look within reach    heard 0.035  nobody 0.009  yoked 0.006  mixed 0.023  left 0.024  still 0.159
+   in arms, belly under .4      heard 0.086  nobody 0.018  yoked 0.013  mixed 0.084  left 0.126  still 0.181
+   in arms, belly over .7       heard 0.039  nobody 0.006  yoked 0.004  mixed 0.006  left 0.02  still 0.155
+   first call names the food    heard 0.664  nobody 0.75  yoked 0.61  mixed 0.699  left 0.655  still 0.638
+   looks until the first call   heard 3.382  nobody 3.962  yoked 3.439  mixed 3.926  left 3.795  still 2.729
+   words in a call              heard 1.269  nobody 1.015  yoked 1.0  mixed 1.305  left 1.367  still 1.054
+   belly in arms                heard 0.702  nobody 0.683  yoked 0.694  mixed 0.689  left 0.676  still 0.708
+   both words right             heard 0.044  nobody 0.0  yoked 0.0  mixed 0.0  left 0.068  still 0.041
+   words in a call, two needed  heard 1.088  nobody 1.0  yoked 1.0  mixed 1.032  left 1.136  still 1.069
+   words in a call, one would do heard 1.156  nobody 1.0  yoked 1.0  mixed 1.125  left 1.107  still 1.043
+looks 3500-4000 (84 s)
+   calls a look in arms         heard 0.06  nobody 0.009  yoked 0.004  mixed 0.014  left 0.032  still 0.169
+   calls a look within reach    heard 0.031  nobody 0.011  yoked 0.006  mixed 0.016  left 0.027  still 0.168
+   in arms, belly under .4      heard 0.098  nobody 0.008  yoked 0.008  mixed 0.043  left 0.124  still 0.207
+   in arms, belly over .7       heard 0.037  nobody 0.007  yoked 0.002  mixed 0.005  left 0.013  still 0.15
+   first call names the food    heard 0.593  nobody 0.596  yoked 0.767  mixed 0.566  left 0.697  still 0.625
+   looks until the first call   heard 3.488  nobody 4.316  yoked 4.344  mixed 4.127  left 4.174  still 2.839
+   words in a call              heard 1.228  nobody 1.074  yoked 1.0  mixed 1.179  left 1.233  still 1.054
+   belly in arms                heard 0.697  nobody 0.69  yoked 0.69  mixed 0.679  left 0.687  still 0.711
+   both words right             heard 0.014  nobody 0.0  yoked 0.0  mixed 0.0  left 0.023  still 0.015
+   words in a call, two needed  heard 1.081  nobody 1.0  yoked 1.0  mixed 1.0  left 1.045  still 1.045
+   words in a call, one would do heard 1.132  nobody 1.079  yoked 1.0  mixed 1.103  left 1.076  still 1.059
+looks 4000-4500 (114 s)
+   calls a look in arms         heard 0.069  nobody 0.011  yoked 0.007  mixed 0.015  left 0.032  still 0.174
+   calls a look within reach    heard 0.039  nobody 0.012  yoked 0.007  mixed 0.017  left 0.029  still 0.162
+   in arms, belly under .4      heard 0.106  nobody 0.035  yoked 0.014  mixed 0.061  left 0.087  still 0.174
+   in arms, belly over .7       heard 0.041  nobody 0.004  yoked 0.005  mixed 0.006  left 0.014  still 0.161
+   first call names the food    heard 0.655  nobody 0.631  yoked 0.635  mixed 0.716  left 0.574  still 0.627
+   looks until the first call   heard 3.482  nobody 4.692  yoked 4.173  mixed 3.632  left 3.562  still 2.789
+   words in a call              heard 1.314  nobody 1.136  yoked 1.0  mixed 1.356  left 1.201  still 1.052
+   belly in arms                heard 0.704  nobody 0.682  yoked 0.693  mixed 0.693  left 0.686  still 0.722
+   both words right             heard 0.082  nobody 0.0  yoked 0.0  mixed 0.043  left 0.0  still 0.06
+   words in a call, two needed  heard 1.213  nobody 1.059  yoked 1.0  mixed 1.087  left 1.107  still 1.078
+   words in a call, one would do heard 1.116  nobody 1.083  yoked 1.0  mixed 1.089  left 1.075  still 1.044
+looks 4500-5000 (157 s)
+   calls a look in arms         heard 0.079  nobody 0.008  yoked 0.006  mixed 0.018  left 0.042  still 0.167
+   calls a look within reach    heard 0.05  nobody 0.014  yoked 0.006  mixed 0.018  left 0.033  still 0.159
+   in arms, belly under .4      heard 0.156  nobody 0.026  yoked 0.012  mixed 0.061  left 0.099  still 0.182
+   in arms, belly over .7       heard 0.038  nobody 0.003  yoked 0.004  mixed 0.007  left 0.02  still 0.154
+   first call names the food    heard 0.61  nobody 0.644  yoked 0.791  mixed 0.654  left 0.669  still 0.625
+   looks until the first call   heard 3.167  nobody 4.043  yoked 4.25  mixed 4.123  left 3.703  still 2.755
+   words in a call              heard 1.337  nobody 1.167  yoked 1.0  mixed 1.384  left 1.199  still 1.048
+   belly in arms                heard 0.697  nobody 0.68  yoked 0.692  mixed 0.681  left 0.692  still 0.704
+   both words right             heard 0.097  nobody 0.0  yoked 0.0  mixed 0.0  left 0.019  still 0.02
+   words in a call, two needed  heard 1.167  nobody 1.111  yoked 1.0  mixed 1.095  left 1.096  still 1.045
+   words in a call, one would do heard 1.173  nobody 1.034  yoked 1.0  mixed 1.1  left 1.049  still 1.044
+looks 5000-5500 (190 s)
+   calls a look in arms         heard 0.075  nobody 0.01  yoked 0.008  mixed 0.013  left 0.047  still 0.163
+   calls a look within reach    heard 0.047  nobody 0.012  yoked 0.011  mixed 0.011  left 0.029  still 0.157
+   in arms, belly under .4      heard 0.174  nobody 0.034  yoked 0.022  mixed 0.039  left 0.158  still 0.196
+   in arms, belly over .7       heard 0.033  nobody 0.003  yoked 0.004  mixed 0.004  left 0.019  still 0.149
+   first call names the food    heard 0.63  nobody 0.692  yoked 0.783  mixed 0.609  left 0.59  still 0.645
+   looks until the first call   heard 3.017  nobody 4.558  yoked 3.702  mixed 4.0  left 3.533  still 2.747
+   words in a call              heard 1.427  nobody 1.15  yoked 1.081  mixed 1.305  left 1.301  still 1.057
+   belly in arms                heard 0.698  nobody 0.692  yoked 0.696  mixed 0.673  left 0.713  still 0.718
+   both words right             heard 0.141  nobody 0.0  yoked 0.0  mixed 0.05  left 0.043  still 0.046
+   words in a call, two needed  heard 1.271  nobody 1.0  yoked 1.0  mixed 1.1  left 1.087  still 1.074
+   words in a call, one would do heard 1.211  nobody 1.067  yoked 1.067  mixed 1.068  left 1.181  still 1.046
+looks 5500-6000 (206 s)
+   calls a look in arms         heard 0.077  nobody 0.012  yoked 0.013  mixed 0.016  left 0.045  still 0.166
+   calls a look within reach    heard 0.049  nobody 0.014  yoked 0.013  mixed 0.016  left 0.033  still 0.163
+   in arms, belly under .4      heard 0.161  nobody 0.038  yoked 0.019  mixed 0.068  left 0.123  still 0.187
+   in arms, belly over .7       heard 0.041  nobody 0.003  yoked 0.008  mixed 0.004  left 0.022  still 0.152
+   first call names the food    heard 0.644  nobody 0.647  yoked 0.733  mixed 0.556  left 0.567  still 0.679
+   looks until the first call   heard 3.419  nobody 3.647  yoked 3.933  mixed 3.4  left 3.474  still 2.788
+   words in a call              heard 1.381  nobody 1.316  yoked 1.33  mixed 1.347  left 1.281  still 1.041
+   belly in arms                heard 0.701  nobody 0.673  yoked 0.713  mixed 0.692  left 0.694  still 0.721
+   both words right             heard 0.052  nobody 0.0  yoked 0.0  mixed 0.071  left 0.021  still 0.025
+   words in a call, two needed  heard 1.169  nobody 1.0  yoked 1.154  mixed 1.143  left 1.085  still 1.034
+   words in a call, one would do heard 1.233  nobody 1.098  yoked 1.125  mixed 1.118  left 1.145  still 1.044
+the six numbers at the end (always, belly, nothing in hand, how loud the name, called lately, touched lately)
+   heard [-3.07, -1.03, 0.58, -1.07, 0.05, -0.1] spread [0.75, 1.41, 0.94, 1.1, 0.71, 0.37] lives gone wrong 0
+   nobody [-3.54, -0.4, 0.06, -1.68, 0.36, 0.01] spread [0.56, 0.61, 0.36, 0.56, 0.5, 0.23] lives gone wrong 0
+   yoked [-3.42, -0.46, 0.1, -1.59, 0.36, -0.01] spread [0.54, 0.48, 0.34, 0.65, 0.41, 0.22] lives gone wrong 0
+   mixed [-3.4, -0.56, 0.06, -1.57, 0.12, -0.04] spread [0.48, 0.87, 0.59, 0.61, 0.6, 0.31] lives gone wrong 0
+   left [-3.38, -0.84, 0.49, -1.42, 0.01, -0.01] spread [0.61, 1.14, 0.75, 0.99, 0.7, 0.38] lives gone wrong 0
+   still [-2.2, 0.0, 0.0, 0.0, 0.0, 0.0] spread [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] lives gone wrong 0

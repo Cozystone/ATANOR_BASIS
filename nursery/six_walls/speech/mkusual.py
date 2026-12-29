@@ -1,0 +1,2 @@
+import os, glob, numpy as np, importlib.util as U; os.chdir('WORK/nursery')
+import ast, types; src = open('WORK/mouth/speech_mouth.py', encoding='utf-8').read(); q = U.spec_from_file_location('speech_ear', 'body/ear.py'); Ear = U.module_from_spec(q); q.loader.exec_module(Ear); HERE = 'WORK/mouth'; a = src.index('def make_usual'); b = src.index('class Mouth'); exec(src[a:b]); make_usual(sorted(glob.glob('body/ear/v2_w*_p*.wav'))); z = np.load(HERE + '/speech_usual.npz'); print(float(z['size']), z['usual'].round(2))      # numpy alone, no torch

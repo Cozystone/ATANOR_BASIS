@@ -27,3 +27,19 @@ Lines: (a) coming when called at part 8, polite, from the second call on: not lo
        (b) order.py at part 8: 8 (lived way 1) below -.30 and 9 (lived way 2) above +.30 (born lean -.14): it still learns the order of its home.
        (c) k p r w: the mean of 11 not more than .03 below c1's arm 10 (turn*5+grow).
 I expect: (a) holds (6 in 10), (b) holds (6 in 10), (c) holds (8 in 10).
+
+c1 read 05:21 by life (called2.py): line (a) is LOST in all five: .16 .24 .35 with outings, .59 .79 at home alone ; line (b) held.  A copy at home alone no longer lies down (.07 .08 rest, .37 without +news).  Copies that lived only in new rooms lost nothing (.86 .87 .87).
+
+c2 was never started (its room of nobody could not show the loss: life, 05:05).
+
+c3, written 05:27 before it is started (lead).  Twelve copies, dice 74, one day, all turn*5+grow+news, all at home with a quarter outside.  What differs is the door.
+  1-3    outings only to the ten rooms of childhood without any sound (8 A D G K N P R J m)
+  4-6    outings only to the six with sounds (y I L 9 2 H ; in 9 somebody calls by name, in 2 lamp and sound are arbitrary signs)
+  7-10   outings to all, but it goes out with an EMPTY quick memory and finds its home's memory again ; learnt from in the same way
+  11 12  as in c1 (memory goes along, all rooms)
+My guess (the door): it carries the thick memory of home outside ; there the words are taken for the words of home and mislead ; surprise outside is twenty times that of home ; so it learns "with a thick memory do not listen", and at home the memory is always thick.
+If so, called2.py at part 8, polite, from the second call on: 7-10 every one at least .59 (the lowest that lived at home alone), 11 12 not above .40, 1-3 above 4-6.
+If 7-10 are as low as 11 12 the guess is dead.  If 7-10 are high and 1-3 as low as 4-6, it is the door but not the words.
+Not told apart by this: the lie outside and the short memory of the lesson (the replay begins empty 256 looks before) ; both are gone in 7-10.  life measures that by itself.
+I expect: 7-10 high (6 in 10), 11 12 low (8 in 10), 1-3 above 4-6 (6 in 10).
+This is a way to find the cause, not yet a mend: here a program decides which memory is used where.

@@ -1,0 +1,10 @@
+2026-12-30 05:18:12 room 9, lives 800 dice 313 | right at the first call after look 32, of a thing whose name was told only before look 32; in brackets how many such calls (guess .33; anything but what fed last .50)
+  brain 0 one5_yIL892ADGHKNPRJm_4283_u300
+  brain 1 one5_yIL892ADGHKNPRJm_4284_u300
+  brain 2 one5_yIL892ADGHKNPRJm_4285_u300
+  brain 3 one5_yIL892ADGHKNPRJm_4286_u300
+painted                             | same  brain 0 0.701 (762) brain 1 0.626 (764) brain 2 0.710 (766) brain 3 0.723 (770)
+eye_2.pt               one scene    | same  brain 0 0.645 (763) brain 1 0.553 (771) brain 2 0.627 (766) brain 3 0.661 (767) | later brain 0 0.619 (763) brain 1 0.539 (768) brain 2 0.589 (766) brain 3 0.613 (767)
+eye_2.pt               three scenes | same  brain 0 0.703 (764) brain 1 0.625 (765) brain 2 0.699 (767) brain 3 0.681 (753) | later brain 0 0.662 (764) brain 1 0.608 (765) brain 2 0.675 (767) brain 3 0.656 (753)
+eye_t21.pt             one scene    | same  brain 0 0.604 (760) brain 1 0.519 (769) brain 2 0.601 (766) brain 3 0.640 (773) | later brain 0 0.562 (760) brain 1 0.487 (768) brain 2 0.584 (766) brain 3 0.599 (773)
+eye_t21.pt             three scenes | same  brain 0 0.675 (761) brain 1 0.587 (767) brain 2 0.695 (773) brain 3 0.666 (760) | later brain 0 0.654 (761) brain 1 0.561 (766) brain 2 0.652 (773) brain 3 0.642 (758)

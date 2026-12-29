@@ -1,0 +1,8 @@
+room: waiting, place 9 of 9 (96 of 116 GB committed, card 6.6 GB)
+room: waiting, place 1 of 6 (106 of 116 GB committed, card 8.4 GB)
+room: in (102 of 116 GB committed, card 8.4 GB, need 4/3)
+sheets 16 16 numbers of a brain 281714
+birth 0 | walking on the card against double numbers 1e-05 | push against the true slope: worst wire hand.prior 1e-05 | the trust 0e+00
+birth 1 | walking on the card against double numbers 1e-05 | push against the true slope: worst wire pre.bias 2e-05 | the trust 0e+00
+two brains of 128 lives: walking 3.5 s, one push 0.16 s, card memory at most 1.71 GB
+two brains of 128 lives: walking 3.7 s, one push 0.13 s, card memory at most 1.71 GB

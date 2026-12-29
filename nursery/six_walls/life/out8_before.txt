@@ -1,0 +1,10 @@
+out8, 12-30, written 05:12 before it is started (seats of life and speech).  Twelve copies of the home child, dice 70, trainer home_life8.py, walker home_flock_voice.py (a mouth of its own that has already learnt when to call: SIX), half a day (7 parts), a quarter outside.
+The home as it is (easy, belly full).  Once in a hundred looks or so she is taken in arms for 8 to 23 looks; one time in two the food has moved meanwhile.
+  1 5 9    !   she calls, and at the next look she is put down and what feeds now is called, truly
+  2 6 10   %   she calls, and at the next look she is put down without a word
+  3 7 11   #   her mouth is stopped; put down after the 8 to 23 looks, without a word
+  4 8 12   |   her mouth is stopped; put down after the 8 to 23 looks, and what feeds now is called, truly: as many true names, but not because she called
+all: turn*5+grow, the rule under which coming when called wore off to .04-.72 in half a day at a home where nobody calls (out3, out4).
+Lines at part 7, called2.py as always (polite, from the second call on; as it is .88):  is every ! copy above every # copy?  is the mean of ! .05 and more above the mean of | (being answered) or not (being called often)?
+And: is any arm not below .83 in all three copies?
+I expect: ! and | both above # (7 in 10), ! no better than | (6 in 10), neither reaches .83 in all three (6 in 10): in an easy home following still pays next to nothing.

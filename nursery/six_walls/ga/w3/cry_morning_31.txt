@@ -1,0 +1,5 @@
+cry2_home_31_all.pt | 40 pairs, the next morning, memory emptied, the same room and dice for both, nobody comes, nothing is learnt | 200 looks with the mouth still, then 400 | calls a look
+  called and it came         in arms and hungry 0.485 (its first eight such looks 0.469) | in arms and full 0.101 | within reach 0.067
+  it came whatever it did    in arms and hungry 0.127 (its first eight such looks 0.128) | in arms and full 0.011 | within reach 0.024
+  wiped                      in arms and hungry 0.090 (its first eight such looks 0.112) | in arms and full 0.091 | within reach 0.099
+  pair by pair (hungry, in arms): the one whose calls had brought it calls more in 32 of 40 pairs, the same in 3

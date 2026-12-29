@@ -1,0 +1,14 @@
+out7, 12-30, written 05:10 before it is started (seat life).  Fourteen copies of the home child, dice 69, trainer home_life8.py, one day (14 parts), a quarter outside, a sleep every half day for the last two.
+A TEST OF THE CAUSE, not a cure: the child is not to be made hungry so that it learns (the founder, 12-26: must there be food? one cannot go on for ever giving it an index of want).
+The lead's question: is coming when called kept where the caller is true and following him pays?  And: where finding food is worth something, does the day write its order into the links even with +news, and does nobody lie down?
+Homes (rooms/home_need.py): the belly empties four times as fast (.2 a look; food .3).  ㅂ nobody calls ; ㅅ one move of food in five is called, truly ; ㄱ ㄴ food goes round way 1 / way 2, one move in five is called.
+  1 2      ㅂ       turn*5+grow | ..+news
+  3 4 5 6  ㅅ       turn*5+grow twice | ..+news twice
+  7 8      ㄱ ㄴ    turn*5+grow
+  9-12     ㄱ ㄴ ㄱ ㄴ   ..+news
+  13 14    ㄱ ㄴ    ..+news+night*1
+Lines at part 14:
+  calls     called2.py as always (at the old easy home, belly as it is; and hungry): not below .83 / .90 in every one of 3-14.  Beside it, what it is in the needy home itself (DRAIN=.2), and the second measure: names never heard, '$', newborn memory (as it is .68)
+  order     order.py, lean over all losses and over the very first: every ㄴ above every ㄱ in 7-12
+  lying     rests when below half not above .1 more than as it is ; childhood mean not below -.01, no kind below -.05
+I expect: calls kept in 3-14 (6 in 10), worn off in 1 (7 in 10) and in 2 (5 in 10); order there in 7 8 (8 in 10) and in 9-12 (6 in 10); nobody lies down hungry (8 in 10).

@@ -1,0 +1,36 @@
+room: waiting, place 9 of 9 (95 of 118 GB committed, card 0.0 GB)
+room: waiting, place 1 of 8 (95 of 116 GB committed, card 0.0 GB)
+room: in (93 of 116 GB committed, card 0.0 GB, need 2/0)
+05:06:33 its missing in childhood, uncut: mean of the square by looks since the door 1-3 / 4-8 / 8-16 / 16-64, later visits one5 4286 1.322 1.447 1.606 1.255 | one5 4284 1.526 1.667 1.809 1.341 | sib1 4286 1.397 1.085 0.874 0.631
+05:07:48 fitted one5 4286 | rooms change every 5 acts, then it misses by 3.11 (square) | in a new life by 0.01, as sure as 1.2 looks | "lately" is 3 acts | only when worse: every 5, 3.11, 0.01, 1.0, 2
+05:07:48 fitted one5 4284 | rooms change every 6 acts, then it misses by 3.42 (square) | in a new life by 0.01, as sure as 0.7 looks | "lately" is 2 acts | only when worse: every 7, 3.50, 0.01, 0.6, 2
+05:07:48 fitted sib1 4286 | rooms change every 7 acts, then it misses by 2.27 (square) | in a new life by 0.00, as sure as 0.4 looks | "lately" is 1 acts | only when worse: every 7, 2.30, 0.00, 0.5, 1
+05:08:30 uncut, rooms SC+SP+SL+SN+CP+CL+CN+PL+PN
+  one5 4286 -     first visit 8-16 0.66 last half 0.95 | later visits 4-8 0.38 8-16 0.43 16-32 0.58 last half 0.84 | by the hand last half 0.71
+  one5 4286 6/6   first visit 8-16 0.62 last half 0.93 | later visits 4-8 0.39 8-16 0.49 16-32 0.76 last half 0.90 | by the hand last half 0.76
+  one5 4286 own   first visit 8-16 0.50 last half 0.59 | later visits 4-8 0.36 8-16 0.42 16-32 0.45 last half 0.48 | by the hand last half 0.31
+  one5 4286 own1  first visit 8-16 0.58 last half 0.68 | later visits 4-8 0.37 8-16 0.42 16-32 0.51 last half 0.54 | by the hand last half 0.41
+  one5 4286 FB    first visit 8-16 0.60 last half 0.94 | later visits 4-8 0.41 8-16 0.51 16-32 0.79 last half 0.92 | by the hand last half 0.78
+  one5 4284 -     first visit 8-16 0.70 last half 0.97 | later visits 4-8 0.40 8-16 0.44 16-32 0.56 last half 0.80 | by the hand last half 0.73
+  one5 4284 6/6   first visit 8-16 0.68 last half 0.95 | later visits 4-8 0.41 8-16 0.51 16-32 0.78 last half 0.92 | by the hand last half 0.83
+  one5 4284 own   first visit 8-16 0.51 last half 0.70 | later visits 4-8 0.37 8-16 0.42 16-32 0.47 last half 0.50 | by the hand last half 0.39
+  one5 4284 own1  first visit 8-16 0.64 last half 0.86 | later visits 4-8 0.42 8-16 0.48 16-32 0.69 last half 0.75 | by the hand last half 0.68
+  one5 4284 FB    first visit 8-16 0.71 last half 0.96 | later visits 4-8 0.39 8-16 0.49 16-32 0.83 last half 0.96 | by the hand last half 0.90
+  sib1 4286 -     first visit 8-16 0.64 last half 0.98 | later visits 4-8 0.37 8-16 0.47 16-32 0.62 last half 0.85 | by the hand last half 0.79
+  sib1 4286 6/6   first visit 8-16 0.63 last half 0.97 | later visits 4-8 0.41 8-16 0.53 16-32 0.81 last half 0.93 | by the hand last half 0.88
+  sib1 4286 own   first visit 8-16 0.48 last half 0.64 | later visits 4-8 0.39 8-16 0.45 16-32 0.50 last half 0.55 | by the hand last half 0.48
+  sib1 4286 own1  first visit 8-16 0.56 last half 0.72 | later visits 4-8 0.39 8-16 0.48 16-32 0.58 last half 0.64 | by the hand last half 0.59
+  sib1 4286 FB    first visit 8-16 0.64 last half 0.96 | later visits 4-8 0.41 8-16 0.59 16-32 0.86 last half 0.95 | by the hand last half 0.91
+05:08:50 new lives, the rule turns at look 48, rooms SC+SP+SL+SN+CP+CL+CN+PL+PN
+  one5 4286 -     40-48 0.91 | turned: next eight 0.21 8-16 0.45 16-32 0.60 32-64 0.71
+  one5 4286 6/6   40-48 0.96 | turned: next eight 0.32 8-16 0.56 16-32 0.84 32-64 0.91
+  one5 4286 own   40-48 0.59 | turned: next eight 0.31 8-16 0.41 16-32 0.45 32-64 0.50
+  one5 4286 own1  40-48 0.68 | turned: next eight 0.33 8-16 0.42 16-32 0.58 32-64 0.63
+  one5 4284 -     40-48 0.96 | turned: next eight 0.27 8-16 0.48 16-32 0.65 32-64 0.81
+  one5 4284 6/6   40-48 0.96 | turned: next eight 0.31 8-16 0.61 16-32 0.90 32-64 0.95
+  one5 4284 own   40-48 0.70 | turned: next eight 0.29 8-16 0.42 16-32 0.54 32-64 0.55
+  one5 4284 own1  40-48 0.89 | turned: next eight 0.31 8-16 0.56 16-32 0.77 32-64 0.78
+  sib1 4286 -     40-48 0.99 | turned: next eight 0.22 8-16 0.49 16-32 0.66 32-64 0.82
+  sib1 4286 6/6   40-48 0.97 | turned: next eight 0.31 8-16 0.59 16-32 0.91 32-64 0.96
+  sib1 4286 own   40-48 0.62 | turned: next eight 0.23 8-16 0.38 16-32 0.47 32-64 0.53
+  sib1 4286 own1  40-48 0.74 | turned: next eight 0.32 8-16 0.43 16-32 0.58 32-64 0.66

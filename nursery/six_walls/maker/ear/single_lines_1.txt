@@ -1,0 +1,35 @@
+ready 19 s
+picture 576: as it is                                              0.680
+picture 576: 8 straight lines, evened                              0.633
+picture 576: 16 straight lines, evened                             0.669
+picture 576: 8 straight lines, not evened                          0.635
+picture 576: 8 lines learnt by the rule, smoothing 0.1             0.621
+picture 576: 8 lines learnt by the rule, smoothing 0.3             0.635
+picture 576: 8 lines learnt by the rule, smoothing 0.6             0.646
+picture 576: 12 lines learnt by the rule, smoothing 0.1            0.644
+picture 576: 12 lines learnt by the rule, smoothing 0.3            0.657
+picture 576: 12 lines learnt by the rule, smoothing 0.6            0.666
+picture 576: 16 lines learnt by the rule, smoothing 0.1            0.650
+picture 576: 16 lines learnt by the rule, smoothing 0.3            0.661
+picture 576: 16 lines learnt by the rule, smoothing 0.6            0.678
+picture 576: 32 lines learnt by the rule, smoothing 0.1            0.657
+picture 576: 32 lines learnt by the rule, smoothing 0.3            0.670
+picture 576: 32 lines learnt by the rule, smoothing 0.6            0.665
+picture 576: 8 lines learnt by the rule, smoothing .3, not evened  0.631
+december 128: as it is                                             0.685
+december 128: 8 straight lines, evened                             0.643
+december 128: 16 straight lines, evened                            0.681
+december 128: 8 straight lines, not evened                         0.643
+december 128: 8 lines learnt by the rule, smoothing 0.1            0.665
+december 128: 8 lines learnt by the rule, smoothing 0.3            0.669
+december 128: 8 lines learnt by the rule, smoothing 0.6            0.662
+december 128: 12 lines learnt by the rule, smoothing 0.1           0.680
+december 128: 12 lines learnt by the rule, smoothing 0.3           0.684
+december 128: 12 lines learnt by the rule, smoothing 0.6           0.682
+december 128: 16 lines learnt by the rule, smoothing 0.1           0.691
+december 128: 16 lines learnt by the rule, smoothing 0.3           0.692
+december 128: 16 lines learnt by the rule, smoothing 0.6           0.687
+december 128: 32 lines learnt by the rule, smoothing 0.1           0.675
+december 128: 32 lines learnt by the rule, smoothing 0.3           0.668
+december 128: 32 lines learnt by the rule, smoothing 0.6           0.666
+december 128: 8 lines learnt by the rule, smoothing .3, not evened 0.669

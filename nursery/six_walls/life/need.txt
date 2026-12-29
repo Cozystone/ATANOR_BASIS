@@ -1,0 +1,10 @@
+^ need 0.05 | surprise, spread 0.053 | belly 0.981, below half 0.001, at the floor 0.000 | with food 0.83, still 0.10 | 54 s
+) need 0.05 | surprise, spread 0.048 | belly 0.984, below half 0.001, at the floor 0.000 | with food 0.85, still 0.09 | 80 s
+ㅂ need 0.10 | surprise, spread 0.133 | belly 0.965, below half 0.009, at the floor 0.001 | with food 0.84, still 0.09 | 177 s
+ㅂ need 0.15 | surprise, spread 0.289 | belly 0.938, below half 0.030, at the floor 0.004 | with food 0.85, still 0.08 | 239 s
+ㅂ need 0.20 | surprise, spread 0.538 | belly 0.887, below half 0.054, at the floor 0.014 | with food 0.86, still 0.07 | 357 s
+ㅅ need 0.20 | surprise, spread 0.467 | belly 0.906, below half 0.037, at the floor 0.009 | with food 0.87, still 0.07 | 494 s
+ㄱ need 0.20 | surprise, spread 0.494 | belly 0.899, below half 0.044, at the floor 0.012 | with food 0.86, still 0.07 | 604 s
+8 need 0.05 | surprise, spread 0.172 | belly 0.950, below half 0.013, at the floor 0.002 | with food nan, still nan | 607 s
+L need 0.05 | surprise, spread 0.493 | belly 0.779, below half 0.099, at the floor 0.019 | with food nan, still nan | 615 s
+y need 0.05 | surprise, spread 0.340 | belly 0.853, below half 0.094, at the floor 0.009 | with food nan, still nan | 621 s
