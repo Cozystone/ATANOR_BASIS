@@ -962,7 +962,7 @@ Sheet `designs/CORE-HALF.md` (3b0e0528b1ea).  Two of the four voices are heard, 
 | H4 goes on by itself (lines A and B of the year) | .70 | familiar **.82 / .87**, brand-new **.96 / .94** |
 
 - Births that pass H1, H2, A and B alone: 8 of 12.
-- **Likeness looks at shape only.  With size counted, the loop's own answer is about as wrong as silence** (measured by watcher GA on day 29.6 / 30, silence = 1): familiar 1.14 / .84 on these births, 1.76 / 1.08 on births 6001 to 6012, a tune learnt just now 1.02 / .97 and 1.07 / 1.12; the straight line .84 / .59.  I had written, here and in the sheets, that the share got right is the square of the likeness.  That is wrong: it would hold only if the size were set right afterwards.
+- **Likeness looks at shape only.  With size counted (silence = 1), the loop's own familiar half is worse than silence in the evening and a little better in the morning** (measured by watcher GA, day 99.6 / 100: 1.38 / .73; the straight line .67 / .66).  Day 29.6 / 30: familiar 1.14 / .84 on these births and 1.76 / 1.08 on births 6001 to 6012; a tune learnt just now 1.02 / .97 and 1.07 / 1.12, about as wrong as silence.  Not measured at a year.  I had written, here and in the sheets, that the share got right is the square of the likeness.  That is wrong: it would hold only if the size were set right afterwards.
 - It was .49 / .64 on the very first day.
 - **One straight line without any loop does better on both** (watcher NA's, 8,448 numbers, the same births and days): familiar .66 / .65, brand-new .77 / .78.
 - The tape (a loop that only shifts), day 29.6 / 30: familiar .35 / .47, brand-new .74 / .77.  The loop on the same days: .50 / .62 and .66 / .69.  Ahead by .15 on the familiar, behind by .08 on the brand-new.
@@ -1024,7 +1024,7 @@ Sheet `designs/CORE-KALMAN.md`.  Lines and births were fixed at 12:06 (stamp 6f7
 | 13 to 26 s | 50 / 55 % | 50 / 50 % | 50 / 50 % |
 | 40 to 53 s | 54 / 51 % | 43 / 43 % | 53 / 49 % |
 
-- Here, for the first time, the joined cells are ahead of the unjoined ones, and only over the shortest gap.  **Nothing can hold for more than about ten seconds.**
+- Here, for the first time, the joined cells are ahead of the unjoined ones, and only over the shortest gap.  The two nets are not the same cells with the wires cut (64 straight and 192 bending against 256 bending), so this does not yet show that a loop is needed.  **Nothing can hold for more than about ten seconds.**
 - Reason, as far as it is understood: the ears are open all the time and wash the inside out, and the law of learning looks one step ahead only, so nothing tells the wires that something not felt now will matter later.
 - Two births and one setting.  No line was set; nothing is claimed.  This is the next wall.
 
