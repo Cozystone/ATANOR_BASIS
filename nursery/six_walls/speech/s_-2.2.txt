@@ -1,0 +1,6 @@
+the home of the life seat COME=4 OPEN=8 | the child of the home with her memory | 24 lives a way, 2400 looks in 6 parts, dice 21, when from two, trace 0.9 x 0.8 | 14 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+recall ear still       | 0.64 0.63 0.64 0.62 0.65 0.65 | 0.10 0.10 0.10 0.10 0.10 0.10 | 0.91 1.00 | 0.34 | 0.28 | 0.89 | 1.00
+recall ear still deaf  | 0.64 0.64 0.65 0.64 0.64 0.66 | 0.10 0.10 0.10 0.10 0.10 0.10 | 0.88 1.00 | 0.44 | 0.25 | 0.36 | 1.00
+how much she heeds what a sound means, one number {'recall ear still': [5.86, 'lowest tenth', 1.7, 'highest', 8.2], 'recall ear still deaf': [0.0, 'lowest tenth', 0.0, 'highest', 0.0]}
+the numbers of when {'recall ear still': [-2.2, 0.0], 'recall ear still deaf': [-2.2, 0.0]}

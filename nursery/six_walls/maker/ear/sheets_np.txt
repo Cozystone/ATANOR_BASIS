@@ -1,0 +1,26 @@
+4079 calls | how alike two things in view look (cosine): median 0.46, tenth -0.12, nine tenths 0.89 | 24 s
+a fifth a hearing (as it is)                       0.766 0.742 0.703   mean 0.737
+a tenth                                            0.766 0.728 0.698   mean 0.731
+a twentieth                                        0.780 0.720 0.683   mean 0.728
+only laid over                                     0.734 0.673 0.645   mean 0.684
+a fifth, looks less what is common in view         0.708 0.701 0.690   mean 0.700
+a tenth, looks less common                         0.700 0.693 0.670   mean 0.688
+only laid over, looks less common                  0.660 0.645 0.608   mean 0.637
+a tenth, names less what is common to the three    0.779 0.734 0.714   mean 0.742
+a tenth, both                                      0.721 0.708 0.685   mean 0.705
+three looks multiplied, a fifth                    0.770 0.752 0.731   mean 0.751
+three looks multiplied, a tenth                    0.784 0.749 0.719   mean 0.751
+step falls with the hearings of such a look        0.756 0.725 0.690   mean 0.724
+the same, looks less common                        0.702 0.705 0.658   mean 0.688
+knows what it knows (1)                            0.772 0.771 0.747   mean 0.763
+the same (.3)                                      0.773 0.768 0.754   mean 0.765
+the same (3)                                       0.779 0.758 0.733   mean 0.757
+the same (1), looks less common                    0.738 0.746 0.723   mean 0.735
+the same, and names less common                    0.742 0.739 0.726   mean 0.735
+(1), 128 numbers                                   0.816 0.799 0.783   mean 0.799
+(1), 128 numbers, looks less common                0.766 0.779 0.757   mean 0.767
+a tenth, 128 numbers                               0.795 0.768 0.738   mean 0.767
+looks as a line, not multiplied, a fifth           0.721 0.682 0.658   mean 0.687
+the same, knows what it knows (1)                  0.774 0.711 0.664   mean 0.717
+mean by one who knows which is which, 8 lines      0.810 0.811 0.791   mean 0.804
+   the same, 128 numbers                           0.848 0.836 0.831   mean 0.839

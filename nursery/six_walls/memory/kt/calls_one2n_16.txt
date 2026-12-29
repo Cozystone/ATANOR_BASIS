@@ -1,0 +1,16 @@
+room: waiting, place 5 of 5 (96 of 116 GB committed, card 9.8 GB)
+room: waiting, place 4 of 8 (103 of 116 GB committed, card 12.6 GB)
+room: in (93 of 116 GB committed, card 0.0 GB, need 2.5/0)
+2026-12-30 06:45:37 ../nursery/night/live/one2n part 16 | 48 lives a brain, 300 looks at home first | all with the memory of the child | the belly empties by 0.05 a look
+                             | living: belly on-food rest | polite: 1st call, later, rests, made to point | hungry: the same | fetched from outside: 1st call (rooms 8 G y N) | always by the die: later rests | a home never seen, names never heard, newborn memory: right at once
+as it is                     | 0.996 0.85 0.08 | 0.60 0.87 0.06 0.90 | 0.75 0.93 0.00 0.93 | 0.45 (0.54 0.42 0.35 0.48) | 0.82 0.06 | 0.82
+wrpk/0/2e-5/turn*5+grow+night | 0.996 0.86 0.06 | 0.71 0.88 0.03 0.90 | 0.73 0.93 0.00 0.93 | 0.48 (0.69 0.40 0.33 0.50) | 0.80 0.07 | 0.90
+wrpk/0/2e-5/turn*5+grow+night | 0.998 0.87 0.06 | 0.67 0.88 0.03 0.89 | 0.69 0.94 0.00 0.94 | 0.43 (0.58 0.42 0.31 0.40) | 0.81 0.07 | 0.89
+wrpk/0/2e-5/turn*5+grow+night | 0.994 0.87 0.06 | 0.67 0.88 0.02 0.90 | 0.71 0.93 0.00 0.93 | 0.43 (0.50 0.48 0.33 0.40) | 0.81 0.06 | 0.89
+wrpk/0/2e-5/turn*5+grow+night@nstill | 0.997 0.87 0.06 | 0.56 0.86 0.03 0.87 | 0.56 0.90 0.00 0.90 | 0.47 (0.60 0.48 0.33 0.46) | 0.82 0.05 | 0.91
+wrpk/0/2e-5/turn*5+grow+night@nstill | 0.996 0.87 0.06 | 0.65 0.87 0.03 0.89 | 0.67 0.93 0.00 0.93 | 0.46 (0.62 0.46 0.23 0.52) | 0.79 0.09 | 0.85
+wrpk/0/2e-5/turn*5+grow+night@nstill | 0.997 0.88 0.05 | 0.71 0.89 0.03 0.91 | 0.73 0.93 0.00 0.93 | 0.49 (0.71 0.52 0.27 0.46) | 0.82 0.04 | 0.89
+wrpk/0/2e-5/turn*5+grow+night@still@nstill | 0.997 0.86 0.06 | 0.71 0.89 0.02 0.90 | 0.71 0.92 0.00 0.92 | 0.44 (0.60 0.42 0.31 0.42) | 0.82 0.05 | 0.87
+wrpk/0/2e-5/turn*5+grow+night@still@nstill | 0.997 0.87 0.07 | 0.58 0.91 0.04 0.93 | 0.62 0.95 0.00 0.95 | 0.46 (0.60 0.52 0.25 0.48) | 0.86 0.06 | 0.91
+wrpk/0/2e-5/turn*5+grow+night@still@nstill | 0.995 0.86 0.06 | 0.73 0.89 0.03 0.90 | 0.77 0.92 0.00 0.92 | 0.42 (0.54 0.23 0.38 0.52) | 0.81 0.05 | 0.88
+100 s

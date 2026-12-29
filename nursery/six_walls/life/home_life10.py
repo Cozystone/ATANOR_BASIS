@@ -22,7 +22,11 @@ A part = PART looks (an eighth of a day of 51,200).  python night/live/flock_lif
                Family: EKFAC (George et al. 2018) as the measure of Natural Continual Learning (Kao et al. 2021); evenings as in online Laplace (Ritter et al. 2018)
   dreamK*x     the same in the true rooms of its childhood: the ceiling of a perfect dream       ..@birth: the older self stays that of birth
 Read: exam with an empty memory in the same never-seen rooms (sheet EXAM); day 0 must agree between copies."""
-import sys, os, time, subprocess, re; ARG = sys.argv[1:]; sys.path[:0] = ['night/calm', 'fast9', '.', 'gates', 'body', 'night/live']; sys.argv = ['x', '-']; FOOD = os.environ.get('FOOD') == '1'      # FOOD=1: every copy of the run has na's gift (12-30): a memory sheet is trusted by how well it foretold food in this life, not the child's own opinion
+import sys, os, time, subprocess, re; ARG = sys.argv[1:]
+SET = f'WORK/life_home/{ARG[0]}.set'      # what a run does is settled when it goes in, not when it takes its place at the door: lines NAME=VALUE ; TAG= PARTS= DICE= for the words after the program's name (life, 12-30 06:35)
+for x_ in open(SET, encoding='utf-8').read().split('\n') if os.path.exists(SET) else []:
+    if '=' in x_: k_, v_ = x_.split('=', 1); i_ = {'TAG': 0, 'PARTS': 1, 'DICE': 2}.get(k_); ARG.__setitem__(i_, v_) if i_ is not None else os.environ.__setitem__(k_, v_)
+sys.path[:0] = ['night/calm', 'fast9', '.', 'gates', 'body', 'night/live']; sys.argv = ['x', '-']; FOOD = os.environ.get('FOOD') == '1'      # FOOD=1: every copy of the run has na's gift (12-30): a memory sheet is trusted by how well it foretold food in this life, not the child's own opinion
 if FOOD: sys.path.append('../na_check'); import gift
 from pathlib import Path
 import torch, numpy as np, anyroom as Y, rt, dreamroom

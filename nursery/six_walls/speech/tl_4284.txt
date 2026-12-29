@@ -1,0 +1,16 @@
+the home of the life seat  | birth 4284, memory empty | foreign talk 0.1 | 24 lives a way, 2400 looks in 6 parts, dice 26, when from core, trace 0.9 x 0.8 | 65 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+recall ear             | 0.72 0.85 0.92 0.95 0.95 0.95 | 0.14 0.19 0.22 0.22 0.25 0.23 | 0.92 1.00 | 0.33 | 0.61 | 1.00 | 1.00
+recall ear other       | 0.70 0.73 0.76 0.76 0.78 0.76 | 0.09 0.08 0.06 0.05 0.04 0.04 | 0.92 1.00 | 0.27 | 0.40 | 0.98 | 1.00
+recall ear other noheed | 0.67 0.72 0.73 0.75 0.76 0.75 | 0.07 0.06 0.06 0.05 0.04 0.04 | 0.90 0.99 | 0.30 | 0.39 | 0.75 | 1.00
+recall ear other void  | 0.69 0.72 0.77 0.74 0.74 0.74 | 0.08 0.07 0.06 0.06 0.04 0.04 | 0.92 0.01 | 0.01 | 0.38 | 0.66 | 1.00
+recall ear other nobrain | 0.65 0.70 0.73 0.74 0.76 0.74 | 0.08 0.08 0.06 0.05 0.04 0.04 | 0.89 0.99 | 0.39 | 0.42 | 0.91 | 1.00
+recall ear other nobrain void | 0.65 0.69 0.74 0.70 0.72 0.71 | 0.08 0.07 0.06 0.05 0.04 0.03 | 0.90 0.01 | 0.01 | 0.38 | 0.37 | 1.00
+recall ear other deaf  | 0.64 0.67 0.71 0.69 0.73 0.72 | 0.09 0.08 0.07 0.06 0.05 0.04 | 0.90 1.00 | 0.33 | 0.39 | 0.38 | 1.00
+recall ear litonly     | 0.76 0.92 0.97 0.98 0.97 0.98 | 0.17 0.21 0.23 0.22 0.21 0.19 | 0.92 1.00 | 0.49 | 0.69 | 0.99 | 1.00
+recall ear litbrain    | 0.71 0.89 0.96 0.98 0.98 0.98 | 0.12 0.19 0.23 0.23 0.22 0.21 | 0.91 1.00 | 0.48 | 0.70 | 0.99 | 1.00
+recall ear nobrain     | 0.73 0.87 0.96 0.98 0.98 0.98 | 0.14 0.20 0.23 0.22 0.23 0.20 | 0.91 1.00 | 0.58 | 0.76 | 0.75 | 1.00
+recall ear noheed      | 0.71 0.84 0.93 0.95 0.96 0.96 | 0.12 0.18 0.22 0.24 0.24 0.22 | 0.93 1.00 | 0.36 | 0.61 | 0.96 | 1.00
+recall ear apart       | 0.72 0.85 0.91 0.95 0.96 0.96 | 0.13 0.17 0.23 0.22 0.24 0.22 | 0.93 1.00 | 0.37 | 0.63 | 1.00 | 1.00
+recall ear litbrain apart | 0.71 0.85 0.94 0.97 0.97 0.98 | 0.13 0.18 0.21 0.21 0.21 0.20 | 0.90 1.00 | 0.50 | 0.69 | 0.99 | 1.00
+how much she heeds what a sound means, one number {'recall ear': [2.64, 'lowest tenth', 1.1, 'highest', 4.5], 'recall ear other': [5.42, 'lowest tenth', 3.3, 'highest', 7.3], 'recall ear other noheed': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'recall ear other void': [2.62, 'lowest tenth', -0.1, 'highest', 5.9], 'recall ear other nobrain': [8.21, 'lowest tenth', 6.7, 'highest', 9.9], 'recall ear other nobrain void': [5.8, 'lowest tenth', 1.7, 'highest', 8.7], 'recall ear other deaf': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'recall ear litonly': [2.2, 'lowest tenth', 0.9, 'highest', 3.8], 'recall ear litbrain': [2.29, 'lowest tenth', 1.2, 'highest', 3.7], 'recall ear nobrain': [3.67, 'lowest tenth', 0.6, 'highest', 7.2], 'recall ear noheed': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'recall ear apart': [2.89, 'lowest tenth', 1.6, 'highest', 4.6], 'recall ear litbrain apart': [1.93, 'lowest tenth', 0.8, 'highest', 2.9]}

@@ -1,6 +1,6 @@
 """seat maker, 12-30 05:35: a workbench that goes through the door once and stays: takes one job after another (files in bench/NAME_in/*.py, oldest first), runs each in this same process, writes what it says to the file beside it (.txt), moves on.  Goes away by itself after IDLE minutes without a job, or when bench/NAME_in/stop is there.
 python bench.py NAME [cpu|gpu]"""
-import sys, os, time, types, traceback, glob, io, contextlib
+import sys, os, time, types, traceback, glob, io, contextlib, gc
 NAME, WHERE = sys.argv[1], (sys.argv[2:] + ['cpu'])[0]; HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/') + '/'; BOX = HERE + NAME + '_in/'; os.makedirs(BOX, exist_ok=True); IDLE = 15
 if WHERE == 'cpu': os.environ['CPU'] = '1'; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; rt = types.ModuleType('rt'); rt.__file__ = 'rt.py'; none = lambda *a, **k: None; [setattr(rt, x, none) for x in ('build', 'run', 'launch', 'call', 'go')]; sys.modules['rt'] = rt
 os.chdir(HERE + '../../nursery'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live', HERE + '../hand']; sys.argv = ['x', '-']
@@ -21,5 +21,9 @@ while time.time() - last < IDLE * 60 and not os.path.exists(BOX + 'stop'):
         try: exec(compile(src, done, 'exec'), {'__name__': '__job__', '__file__': done})
         except BaseException: traceback.print_exc()
         print(time.strftime('%F %T'), f'ends after {time.time() - t:.0f} s', flush=True)
-    last = time.time()
+    for x in gc.get_objects():      # the drawers of pictures of this job are shut before the next one opens its own: of two in one program one goes blind, sooner or later (06:37: d1_flock saw nothing from its seventh visit on)
+        if type(x).__name__ == 'Renderer':
+            try: x.close()
+            except BaseException: pass
+    gc.collect(); last = time.time()
 print(time.strftime('%T'), 'bench', NAME, 'closed', flush=True)

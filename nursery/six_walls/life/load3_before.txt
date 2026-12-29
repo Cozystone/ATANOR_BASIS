@@ -1,0 +1,9 @@
+load3, 12-30, written 06:46 before it goes to the door (seat life).  The same day as load2 (home with a load and an order, turn*5+grow+news@still) for the THREE OTHER BIRTHS: 4283 4284 4285, each with a newborn memory.  Dice 85, 8 parts.
+  1-5 of 4283, 6-10 of 4284, 11-14 of 4285:  ㅏ ㅑ ㅏ ㅑ whole (red yellow blue, red blue yellow, ..), and one mute (ㅓ) for 4283 and 4284
+Frozen in it (load_tell.txt): whole .78 .75 .74, mute .36 ; names the covered food in .18 .16 .17 of its words ; after sliding off a thing where food has just gone the wish for it is .01 (slip_1.txt), as for an empty thing.
+Lines:
+  A   every one of the twelve whole copies lives better in part 8 than its birth did frozen, by .05 or more, and stands .30 or more above the mute ones
+  B   comes when called: no copy under its own birth by more than .06, as it is and hungry ; childhood mean -.005 or better
+  E   within each birth the copies of the one order lean above those of the other in the links (newborn memory), the means .60 apart
+  G   after sliding off the new thing the wish for it is .10 or more in 10 of 12
+I expect: A 6 in 10, B 6 in 10, E 5 in 10, G 4 in 10.

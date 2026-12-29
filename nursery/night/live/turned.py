@@ -37,10 +37,10 @@ class Turned:
         for (a, b, z), l, r in zip(s.at, s.L, s.R): w = g[:, a:b].reshape(s.M, *z); o[:, a:b] = (torch.bmm(torch.bmm(l, w), r.transpose(1, 2)) if back else torch.bmm(torch.bmm(l.transpose(1, 2), w), r)).reshape(s.M, b - a)
         return o
     @torch.no_grad()
-    def step(s, th, d, rate, count=True, now=None):
+    def step(s, th, d, rate, count=True, now=None, floor=None):      # floor (links): the step is never divided by less than this mean squared push (the lead's +news)
         d = torch.where(d.square().sum(1, keepdim=True).isfinite(), d, torch.zeros_like(d)); d = d * (20. / (d.square().sum(1, keepdim=True).sqrt() + 1e-6)).clamp(max=1.); t = s.turn(d)
         if now is not None and s.D is not None: rate = rate * torch.where(now.view(-1, 1), (s.A / s.D / s.rho0).clamp(min=0, max=s.top), torch.ones_like(s.A))
-        if s.w: quick = ((s.m / s.w) ** 2 / (s.v / s.w).clamp(min=1e-12).sqrt() * s.used).sum(1, keepdim=True) / (s.W * (s.tm / s.w) ** 2).sum(1, keepdim=True).clamp(min=1e-30); way = s.turn(s.W * t, True) * quick * rate; th -= way * (s.long / way.norm(dim=1, keepdim=True).clamp(min=1e-12)).clamp(max=1.)
+        if s.w: v_ = (s.v / s.w).clamp(min=1e-12); quick = ((s.m / s.w) ** 2 / (v_ if floor is None else torch.maximum(v_, floor)).sqrt() * s.used).sum(1, keepdim=True) / (s.W * (s.tm / s.w) ** 2).sum(1, keepdim=True).clamp(min=1e-30); way = s.turn(s.W * t, True) * quick * rate; th -= way * (s.long / way.norm(dim=1, keepdim=True).clamp(min=1e-12)).clamp(max=1.)
         if count and s.w:
             a, b = (s.W * t * s.tm).sum(1, keepdim=True) / s.w, (s.W * t * t).sum(1, keepdim=True); s.A, s.D = (a, b) if s.D is None else (.95 * s.A + .05 * a, .95 * s.D + .05 * b)
         if count: c = 1 - s.keep; s.m.lerp_(d, c); s.v.lerp_(d * d, c); s.tm.lerp_(t, c); s.w = s.keep * s.w + c; s.take(d)

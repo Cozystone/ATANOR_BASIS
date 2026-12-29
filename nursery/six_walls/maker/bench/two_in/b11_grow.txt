@@ -1,1 +1,5 @@
 2026-12-30 06:30:05 begins
+body made in 11.3 s | words to live with 18 (sayings a word 77 to 100), for exams 17
+visit   3 (4 min at the table) | called, meets the right one first 0.081 (of 86; wished right 0.198) | reaches at 0.51 of the looks, touches something 0.205, goes to a real thing 0.724 and meets that one first 0.157 | arms move by themselves 0.36 | of the things there it sees 0.646, of what it takes for things 0.726 are, knows 0.02 of the cloth | saw its own fingers on something hard at 0.45 of the looks | of what its arms met it saw 0.705 change, and fancied 1 more | moved by somebody 7.6 a visit | pictures [30, 30, 30, 30] pairs [0, 0, 0, 0] ready [False, False, False, False] | a look 140 ms, practising 4.0 s | belly 0.20
+left early, asked to
+2026-12-30 06:31:20 ends after 75 s

@@ -1,2 +1,30 @@
 room: waiting, place 7 of 7 (102 of 116 GB committed, card 12.1 GB)
 room: waiting, place 4 of 8 (97 of 116 GB committed, card 10.8 GB)
+room: waiting, place 2 of 5 (102 of 116 GB committed, card 13.6 GB)
+room: in (94 of 116 GB committed, card 9.7 GB, need 5.8/2.9)
+childhood: spread of the surprise 0.542, length of a push 4.793 ; 22 s
+turned rule: axes of 1 kind(s) of brain or room, from [2688] lives of 64 looks; kept for one brain 1938720 numbers beside 281682 links; 37 s
+2026-12-30 06:33 START ['load2', '8', '83', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] PER 100 PART 6144 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515101 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']
+12-30 06:37 load2 part 0  | broken 0
+   ㅏ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅏ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅏ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅑ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅑ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅑ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅏ/0/2e-5/turn*5+grow+news          childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅑ/0/2e-5/turn*5+grow+news          childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅓ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅕ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅡ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅣ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅗ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   ㅠ/0/2e-5/turn*5+grow+news@still    childhood 0.744  | ㅏ 0.032 ㅑ 0.088 ㅓ 0.122 ㅕ 0.095 ㅗ 0.098 ㅠ 0.128 ㅡ 0.077 ㅣ 0.054
+   counted looks, home and all: [256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256]
+   brain unmoved: share of the looks where what was done already looks a fifth more or less likely | relived from empty 0.30 0.15 0.12 0.05 0.32 0.05 0.02 0.23 0.54 0.22 0.05 0.27 0.32 0.10 | from the memory it had 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | largest gap then 0.0522
+   the card's push from the memory it had against torch's own: apart by 0.0168 of its length ; most of it in cell.weight_hh_l0 0.009 of 0.443, cell.weight_ih_l0 0.008 of 0.352, post.weight 0.007 of 0.071, gate.weight 0.006 of 0.032
+   the card's push from an empty one against torch's own: apart by 0.0440 of its length ; most of it in gate.weight 0.022 of 0.056, cell.weight_ih_l0 0.020 of 0.368, cell.weight_hh_l0 0.018 of 0.437, read.weight 0.014 of 0.044
+   the push from empty against the true one from the memory it had: 0.297 of its length apart, cosine 0.956
+part 1 | spread of the surprise 0.506 0.522 0.537 0.522 0.563 0.471 0.459 0.493 0.451 0.419 1.044 1.069 0.445 0.421 | length of a push 4.32 4.64 4.58 4.66 4.60 4.05 5.33 5.41 12.65 11.19 8.45 9.07 12.33 4.38 | way the links went 2.321 2.086 2.104 2.355 2.368 2.433 1.949 1.883 1.593 1.665 2.316 2.216 1.683 1.699 | 213 s
+part 2 | spread of the surprise 0.336 0.480 0.296 0.484 0.299 0.467 0.358 0.412 0.509 0.368 1.033 1.065 0.397 0.300 | length of a push 2.62 3.21 2.23 4.23 2.63 3.25 3.46 3.66 10.07 8.54 7.79 7.48 9.10 3.32 | way the links went 1.665 1.598 1.667 1.491 1.799 1.752 1.278 1.511 1.422 1.105 2.047 2.276 1.231 1.180 | 152 s
+part 3 | spread of the surprise 0.401 0.347 0.417 0.387 0.210 0.490 0.386 0.614 0.853 0.416 1.058 1.045 0.695 0.346 | length of a push 2.78 2.91 3.58 2.66 1.89 2.62 2.81 3.57 7.07 5.79 6.43 6.13 6.47 2.80 | way the links went 1.297 1.249 1.187 1.023 1.260 1.476 1.175 1.368 1.223 1.039 1.857 2.057 1.073 1.570 | 207 s

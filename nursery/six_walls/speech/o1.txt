@@ -1,0 +1,7 @@
+the home of the life seat COME=4 OPEN=8 | the child of the home with her memory | 24 lives a way, 2400 looks in 6 parts, dice 23, when from core, trace 0.9 x 0.8 | 24 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+recall ear slip        | 0.68 0.69 0.68 0.72 0.71 0.72 | 0.07 0.06 0.06 0.06 0.06 0.06 | 0.87 1.00 | 0.47 | 0.33 | 0.99 | 1.00
+recall ear seer        | 0.78 0.81 0.83 0.81 0.82 0.83 | 0.06 0.05 0.05 0.05 0.05 0.05 | 0.77 1.00 | 1.00 | 0.43 | 0.99 | 0.99
+recall ear slip deaf   | 0.70 0.71 0.70 0.70 0.73 0.71 | 0.07 0.06 0.06 0.06 0.06 0.06 | 0.74 1.00 | 0.51 | 0.29 | 0.44 | 0.99
+recall ear slip noheed | 0.67 0.69 0.68 0.67 0.70 0.68 | 0.07 0.06 0.06 0.07 0.06 0.06 | 0.82 1.00 | 0.40 | 0.31 | 0.54 | 1.00
+how much she heeds what a sound means, one number {'recall ear slip': [7.48, 'lowest tenth', 6.3, 'highest', 9.1], 'recall ear seer': [7.81, 'lowest tenth', 7.0, 'highest', 8.9], 'recall ear slip deaf': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'recall ear slip noheed': [0.0, 'lowest tenth', 0.0, 'highest', 0.0]}

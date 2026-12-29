@@ -1853,7 +1853,7 @@ After a night in which new names went into the links, memory emptied, the child 
 
 The question was: does the home child's brain, whose links now change while it lives, learn a *kind of room it has never lived in*, in two days, without losing the old ; and is the next kind learnt faster?  Twenty-four copies, two closed kinds (z and l), no room of childhood in between.  The line was written by na before the run (`research/walls-1230/growth_line.md`), the judging program was frozen at 04:54, the last sheet (610002, 2,000 lives a room) was opened once, by na, after the run had ended.
 
-**In plain words.**  In z all eight copies went slightly *down* after two days (.704 → .671).  In l three of eight went up and five did not (.683 → .695 on the mean ; asked was +.10, seven of eight by .05).  So a truly new ability was not learnt while living.  **What did stand, under strict conditions: nothing old was lost.**  Four days of changing links, mean loss .006, and none of sixteen copies lost more than .15 anywhere.  The second question cannot be asked where nothing was learnt.
+**In plain words.**  In z all eight copies went slightly *down* after two days (.704 → .671).  In l three of eight went up and five did not (.683 → .695 on the mean ; asked was +.10, seven of eight by .05).  ~~So a truly new ability was not learnt while living.~~  *[Wrong for l, right for z.  Made to pick one, all twenty copies that lived l know its rule, .70 at birth to .82 to .87 by group ; a full child rested and this exam counts a rest as a mistake: see 06:13 below.  The verdict stays NO.]*  **What did stand, under strict conditions: nothing old was lost.**  Four days of changing links, mean loss .006, and none of sixteen copies lost more than .15 anywhere.  The second question cannot be asked where nothing was learnt.
 
 What the program printed, untouched:
 
@@ -1873,9 +1873,9 @@ TWO. Is the second kind learnt faster?  (night sheet, seven points)
 beside: minds without a mind: z, always the odd one out .69; l, a table of eight cells 1.00.  Four copies reared 5000 pushes on that room alone: z .84, l .97 (12-27).  l was opened once before in another brain (sib1, maker, 03:46), and z and l were in my own table of frozen brains on their first day.
 ```
 
-**What stands beside it, none of which turns the verdict** (written down by na before judging, as asked by a reader): two days were 1,536 visits, not the 800 the line spoke of, so it had 1.9 times as long as promised and still did not learn ; in z a child must be right three times in four to eat at all, this brain is right seven times in ten at its best, so for half of the time its belly stood at the floor (in l a tenth of the time) and in z this test cannot tell "the rule is too weak" from "it was too hungry to learn" ; the lead, na and the reader had seen scores from the middle of the run (in a reader's report), after the judging program had been frozen ; at 05:54 the lead raised the right of way of the two programs on a full processor, which changes no sum.  Four twins that met l alone, never z, stood at .80 on the fourth day (birth .68).  That is four copies and not a result ; it says where to look next.
+**What stands beside it, none of which turns the verdict** (written down by na before judging, as asked by a reader): two days were 1,536 visits, not the 800 the line spoke of, so it had 1.9 times as long as promised and still did not learn ; in z a child must be right three times in four to eat at all, this brain is right seven times in ten at its best, so for half of the time its belly stood at the floor (in l a tenth of the time) and in z this test cannot tell "the rule is too weak" from "it was too hungry to learn" ; the lead, na and the reader had seen scores from the middle of the run (in a reader's report), after the judging program had been frozen ; at 05:54 the lead raised the right of way of the two programs on a full processor, which changes no sum.  Four twins that met l alone, never z, stood at .80 on the fourth day (birth .68).  ~~That is four copies and not a result ; it says where to look next.~~  *[06:45: it says nothing.  Made to pick, those four know l exactly as well as the eight that met it first (.865 and .865) ; they only rested less, .10 against .24.]*
 
-**What I think it means.**  On the kinds we practised on, a day gave +.07 to +.11.  Those were kinds in which the brain already had most of what is needed ; what we saw grow was an ability being sharpened, not a new one.  A room that needs a new way of putting things together takes this brain some thousands of steps (12-27: 5,000 steps on that room alone, z .84, l .97), and one life of two days does not give that many clean ones.  People do not learn such things by many small pushes either: what happened once is kept at once, and sleep hands it on.  Our quick memory has one place and writes over it.  So the next road to growth is not a stronger push.  It is a quick memory in which every scene has an address of its own, and the night, which already works, to carry what it holds into the links.
+**What I think it means.**  *[Written at 06:10, before the second count was read ; it is wrong wherever it says that nothing new was learnt.]*  On the kinds we practised on, a day gave +.07 to +.11.  Those were kinds in which the brain already had most of what is needed ; what we saw grow was an ability being sharpened, not a new one.  A room that needs a new way of putting things together takes this brain some thousands of steps (12-27: 5,000 steps on that room alone, z .84, l .97), and one life of two days does not give that many clean ones.  People do not learn such things by many small pushes either: what happened once is kept at once, and sleep hands it on.  Our quick memory has one place and writes over it.  So the next road to growth is not a stronger push.  It is a quick memory in which every scene has an address of its own, and the night, which already works, to carry what it holds into the links.
 
 
 ## 12-30, 06:13 (Korean time ; 16:13 New York): beside the verdict.  The verdict stays NO ; my first reading of it was half wrong
@@ -1892,7 +1892,7 @@ The five things to be laid beside the verdict had been fixed before it was read.
 | eight that lived z, then l | .67 / .67 | .67 / **.82** (.77 to .84, all eight) | .24 (0) |
 | four that lived old rooms, then l | .70 / .70 | .80 / **.87** | .10 (0) |
 
-**In l the rule was learnt, by all twenty copies that lived there and by none of the twenty-eight that did not, and it was still there two days later.**  It did not show because a child that knows is full, a full child rests, and this exam counts a rest as a mistake: the exam punished the child that had learnt.  A table of eight cells without any mind has 1.00 there.
+**In l the rule was learnt, by all twenty copies that lived there (single copies .77 to .91) and in none of the twenty readings of copies that had not (.67 to .72), and it was still there two days later.**  It did not show because a child that knows is full, a full child rests, and this exam counts a rest as a mistake: the exam punished the child that had learnt.  A table of eight cells without any mind has 1.00 there.
 
 **In z nothing was learnt, and it starved**: right .46 of the time on the first day, .24 on the second ; its belly at the floor .46, then .75 of the time.  Whether the rule is too weak or the child too hungry this test does not say.
 
@@ -1961,7 +1961,7 @@ Two lines were lost before one half held, so all of it is told.
 | **both** | **.92 .88 .93** | **.95 .93 .96** | .06 | .77 .77 .76 | **±.001** |
 | both, a quarter of the day outside | .95 .55 .67 | .96 .78 .82 | .05 | .77 .76 .76 | ±.001 |
 
-Line: all six without the lesson at .80 or more (yes) and the two plain ones below them (no: one is .91).  Half a line, then.  My other guess, that the false reliving does it, is dead.  For a child that stays at home the hole is closed by taking two things away, in three copies of three ; with outings it is still open.
+Line: all six without the lesson at .80 or more (yes) and the two plain ones below them (no: one is .91).  Half a line, then.  My other guess, that the false reliving does it, is dead.  For a child that stays at home the call is kept by taking two things away, in three copies of three ; with outings it is still open.  *[Withdrawn as a cure at 06:33: taking the lesson of feeling away also takes half of the learning of new kinds.  See c5 below.]*
 
 *memory had said all of it beforehand.*  It moved the brain by one day's push and let it live the same looks again, before hearing any number: both together lose nothing, the reliving alone no better, outings somewhat.  And it found the place: **only the core's own links.**  In the three copies of c1 that had lost most, everything the day had changed was kept and only `cell.*` was put back to birth: .31 .28 .36 → .73 .74 .74 (birth .74).  None of a dozen other groups does that.  A day in which the core stands still and all the rest learns is running (c5), lines written before.
 
@@ -2022,8 +2022,29 @@ The day before had named the place where the call wears off: the core's own link
 | **core still, lesson on** | **.87 .86 .89** | **.94 .94 .94** | .04 .05 .05 |
 | core still, lesson off | .87 .88 .90 | .96 .95 .94 | .06 .06 .07 |
 
+All of this counts from the second call on.  **The first call after such a day is lower: .69 .52 .64 with the core still, .62 .67 .66 with everything, .77 at birth.**  People meet the first call ; what is lost there is the frame of mind at the door (see below), and from here on every line has the first call beside it.
+
 Lines: all six at .80 or more: **yes**.  The still core at .80 of the learning or more: missed by a hair (.78).  Without the lesson of feeling at .90 or more: **no, .47**.  No childhood under -.005: yes (worst single rooms -.04 and -.03 with the core still).
 
 So what I had written an hour earlier has to be turned round: taking the lesson of feeling away closes the hole for a child that stays at home, and takes half of its learning with it.  It is the teacher of new things and stays on.  memory's forecast was right for the calls and wrong for this ; the third designer had warned of it.  With the brain held still one can see what that lesson does at home all day: 85 of 100 touches feed and were foretold to feed (+2.9 against +3.0) ; the rest are touches on a thing the food has just left, which a lot decides.  It tries all day to learn a surprise that cannot be learnt, and no scale or shift of its last layer would lessen it.
 
 Not shown: a second set of dice for the calls, other births, many days, whether a truly new rule is learnt with the core still, whether the order of a home's day still stays in the links.  The first and second run in the joined child (`join1`: four births, na's board, the night, three forms of the core), the last two in `c6` and `c7` ; lines of all three are written.
+
+### Where the day goes on pushing though nothing is left to learn (06:36 ; brains still, processor only: `night/calm/lessened.py`)
+
+Copies that had lived a day and their birth live the same looks with the same dice.  How large is what the lesson of feeling complains about (foretold against felt, squared)?
+
+| | birth | after the day | smaller by | lived there |
+|---|---|---|---|---|
+| home | .551 | .503 .522 .508 | **5 to 9 %** | all day |
+| new kind k | .924 | .648 .659 | **29 to 30 %** | a quarter of a day |
+| new kind p | 1.072 | .843 .842 | **21 %** | a quarter of a day |
+
+Of the complaint at home .63 is the first touch after the food has gone: a lot decides that, nobody can learn it ; after the day it is .74.  The rest did fall (.211 → .138).  So there is a little to learn at home, it is learnt, and the pushing goes on all day.  memory's joined copies fit this: one1, core free, four short days with only a quarter at home and the rest in *new* rooms, still comes when called (.81 .89 .87 .86 against .86).  What wears the call off is not living but pushing where nothing is left to learn.  The natural cure would be a push that shrinks as the complaint stops shrinking (learning progress ; Schmidhuber 1991, Oudeyer and Kaplan 2007), instead of links that we hold still.  Not built.
+
+With the core still by day and night, two short days: new kinds +.034 on the first day (.68 of the free one), +.053 on the second (.87).  The other links catch up.  The night teaches just as well with the core still (.04 .01 .00 against .04 .01 .00).
+
+### The door, read again (na, no second name yet)
+
+An hour outside does not wipe what the quick memory holds: give the sheets back whole and the call on coming home is .36 (.30 as it is, .76 for a twin that stayed in).  Give the core's own state back as well: .69 to .78.  What is lost at the door is the frame of mind, "this is home, and when called I go there".  My earlier reason (one place, written over) was wrong.  An organ given by us that keeps, overlaid in one sheet of fixed size, what the child thought and knew when it last stood in such a scene brings both back on return: first look in a known room .39 → .98, new rooms and rooms that only look alike undisturbed, and in a room that looks the same but feeds otherwise it errs once and turns round.  na found the danger itself: after two hundred places a new room is taken for known .81 of the time ; it is being changed and is not put into anything until that holds.
+

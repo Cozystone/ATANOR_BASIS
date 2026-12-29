@@ -1,0 +1,22 @@
+kept in the file: {'R': (13, 8, 2), 'Q': (13, 8), 'fore': (32, 12), 'fore0': (32, 12), 'Gf': (32, 281682), 'G0': (32, 281682), 'D': (12, 281682), 'arms': 'list', 'K': 'dict'} ['$', '��', 'childhood', 'her own home, called']
+Traceback (most recent call last):
+  File "WORK\memory_seat\steady_check.py", line 15, in <module>
+    rec, st0 = live(place, 900 + 50 * half); g, raw, odd = lessons(rec, st0, False); G[place, half] = [turn_(x) for x in g]; print(f'{place:5s} half {half}: surprise unscaled {raw:.3f} | {time.time() - t0:.0f} s', flush=True)
+               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "called_lean3", line 13, in live
+    if place == 'old':      # rooms of childhood only: the 'mixed' life without a home
+    
+  File "WORK\nursery\infant2.py", line 23, in __init__
+    s.lamp = torch.zeros(n, device=DEV); s.sound = torch.zeros(n, W, device=DEV); s.start()
+                                                                                  ~~~~~~~^^
+  File "WORK\nursery\home_room.py", line 21, in start
+    old = list(sys.path); sys.path.insert(0, 'body'); import talk; sys.path[:] = old; Home.V, Home.M0 = talk.voices()[1].to(DEV)[WID], torch.load('body/ear/mean0.pt', map_location=DEV)
+                                                      ^^^^^^^^^^^
+  File "WORK\nursery\body\talk.py", line 5, in <module>
+    import torch, numpy as np, glob, re, legs as Lg, ear as Ea
+  File "WORK\nursery\body\legs.py", line 10, in <module>
+    import avatar_world as _W, eye8; RAY = _W.O.COLS.to(DEV); YAW = _W.YAW_MAX      # where each of the 64 columns looks
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'avatar_world'

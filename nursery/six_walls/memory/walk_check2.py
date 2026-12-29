@@ -1,0 +1,14 @@
+"""(seat 기억, 12-30 07:15) The walker of the next form by itself (join_flock2.py, CUT=1, na's organ of places on copy 1): is every visit, gone through again from the memory handed over at its door, the visit that was lived?  And does a room met again call back?  Processor only."""
+import os, sys, subprocess, time; os.chdir('WORK/nursery'); os.environ.update(CPU='1', CUDA_VISIBLE_DEVICES='-1', KEEP='1', CUT='1', CHANCES='1', HAND='0', PLACE='-,MH,M'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.argv = ['x', '-']; sys.path.append('../na_check'); import gift, torch, numpy as np
+from multiprocessing.connection import Listener
+import plain_5 as J, kept_board as KB; torch.set_num_threads(2); torch.set_grad_enabled(False); OP = gift.OP; M = 3; p = J.load(['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] * M); p['bank.trust'][:, 0] = float(np.log(.3)); pipe = rf'\\.\pipe\walkcheck_{os.getpid()}'; hear = Listener(pipe, family='AF_PIPE'); ps = subprocess.Popen([sys.executable, '-B', 'night/live/join_flock2.py', pipe, str(M), '7', '2']); C = hear.accept(); assert C.recv() == 'up'; t0 = time.time()
+b = {k: v.contiguous().numpy() for k, v in p.items()}; H_ = '\u2302' * M; A = J.A
+for span, vis in enumerate((['lll', H_, 'kkk', 'www', H_, 'lkr', 'ppp', H_], [H_, 'kkk', 'lll', H_, 'www', 'ppp', 'rrr', H_])):
+    C.send((b, vis)); L, fed, held, *more = C.recv(); q = torch.from_numpy(L); gaps, packed = [], []
+    for iv, st_ in enumerate(held):
+        st = tuple(torch.from_numpy(x) for x in st_); x = q[:, iv * 64:iv * 64 + 64]; g = torch.zeros(M); z = KB.pack(list(st), J); st2 = list(J.fresh(M, 1, opts=OP)); o = J.O1 + J.GV; st2[0], st2[1], st2[4], st2[6] = z['h'], torch.cat([z['S'], z['S2']], 2), z['bank'], z['leads'].view(M, 1, A, A); last = st2[2].clone(); last[..., 24:25], last[..., 25:33] = z['lamp'], z['sound']; st2[2] = last; a5 = st2[5].clone(); a5[..., o:o + 8] = z['echo']; a5[..., o + 8:o + 8 + z['board'][0, 0].numel()] = z['board'].flatten(2); st2[5] = a5; st2 = tuple(st2); g2 = torch.zeros(M)
+        for t in range(64):
+            f = lambda s_: J.beat(p, x[:, t, :24].reshape(M, 1, 3, 8), x[:, t, 32:33], x[:, t, 33:34], x[:, None, t, 24:32], x[:, None, t, 34:51], s_, OP); lg, _, _, st = f(st); g = torch.maximum(g, (lg.reshape(M, A).log_softmax(1).gather(1, x[:, t, 51:52].long())[:, 0] - x[:, t, 54]).abs()); lg, _, _, st2 = f(st2); g2 = torch.maximum(g2, (lg.reshape(M, A).log_softmax(1).gather(1, x[:, t, 51:52].long())[:, 0] - x[:, t, 54]).abs())
+        gaps.append(g); packed.append(g2)
+    say = lambda y: ' / '.join(' '.join('%.4f' % float(v) for v in torch.stack(y)[:, m]) for m in range(M)); print('span', span, vis, '| largest gap of a log-chance, visit by visit, copy without / with MH / with M:', say(gaps), '| through what the learner is given (its trust not the lived one):', say(packed), '| %.0f s' % (time.time() - t0), flush=True)
+C.send(None); ps.wait()

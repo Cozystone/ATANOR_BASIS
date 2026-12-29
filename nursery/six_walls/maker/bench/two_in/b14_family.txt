@@ -1,0 +1,10 @@
+2026-12-30 06:39:52 begins
+a family of 1 voices                               goes to what feeds 0.661 0.596 0.640 0.697  mean 0.648 | no mind, nearest mean 0.996 | 3 s
+a family of 2 voices                               goes to what feeds 0.602 0.557 0.586 0.539  mean 0.571 | no mind, nearest mean 0.915 | 5 s
+a family of 4 voices                               goes to what feeds 0.564 0.514 0.524 0.477  mean 0.520 | no mind, nearest mean 0.858 | 8 s
+a family of 8 voices                               goes to what feeds 0.498 0.501 0.506 0.423  mean 0.482 | no mind, nearest mean 0.823 | 11 s
+another of 60 people at every hearing              goes to what feeds 0.529 0.486 0.450 0.393  mean 0.464 | no mind, nearest mean 0.806 | 13 s
+named by a family of 4, called by a stranger       goes to what feeds 0.477 0.498 0.491 0.417  mean 0.471 | no mind, nearest mean 0.776 | 16 s
+named by one voice, called by a stranger           goes to what feeds 0.482 0.490 0.504 0.411  mean 0.472 | no mind, nearest mean 0.732 | 18 s
+a family of 4, deaf                                goes to what feeds 0.257 0.301 0.270 0.270  mean 0.274 | no mind, nearest mean nan | 21 s
+2026-12-30 06:40:13 ends after 21 s

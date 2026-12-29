@@ -1,0 +1,9 @@
+ | birth 4285, memory empty | foreign talk 0.1 | 24 lives a way, 2400 looks in 6 parts, dice 25, when from core, trace 0.9 x 0.8 | 32 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there
+recall ear             | 0.79 0.92 0.94 0.96 0.96 0.96 | 0.15 0.18 0.20 0.21 0.19 0.19 | 0.88 0.96 | 0.44 | 0.77 | 0.99 | 1.00
+recall ear other       | 0.71 0.74 0.72 0.73 0.75 0.74 | 0.09 0.07 0.05 0.04 0.03 0.03 | 0.89 0.99 | 0.66 | 0.48 | 0.95 | 1.00
+recall ear other void  | 0.70 0.74 0.73 0.73 0.75 0.73 | 0.08 0.07 0.06 0.05 0.04 0.04 | 0.88 0.01 | 0.00 | 0.46 | 0.60 | 1.00
+recall ear other noheed | 0.71 0.73 0.72 0.73 0.74 0.74 | 0.08 0.07 0.05 0.05 0.04 0.04 | 0.89 0.99 | 0.63 | 0.47 | 0.82 | 1.00
+recall ear other noheed void | 0.68 0.73 0.73 0.73 0.76 0.74 | 0.08 0.06 0.05 0.05 0.04 0.04 | 0.87 0.02 | 0.02 | 0.47 | 0.82 | 1.00
+recall ear other deaf  | 0.56 0.60 0.63 0.64 0.64 0.66 | 0.10 0.08 0.06 0.05 0.04 0.03 | 0.87 1.00 | 0.57 | 0.33 | 0.09 | 1.00
+how much she heeds what a sound means, one number {'recall ear': [2.17, 'lowest tenth', 0.8, 'highest', 3.8], 'recall ear other': [4.85, 'lowest tenth', 2.5, 'highest', 7.9], 'recall ear other void': [3.65, 'lowest tenth', 0.5, 'highest', 8.0], 'recall ear other noheed': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'recall ear other noheed void': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'recall ear other deaf': [0.0, 'lowest tenth', 0.0, 'highest', 0.0]}

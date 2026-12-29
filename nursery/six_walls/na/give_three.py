@@ -7,7 +7,7 @@ for f in os.listdir('pair_one'): shutil.copy(f'pair_one/{f}', f'pair_three/{f}')
 s = open('pair_one/plain_5.py', encoding='utf-8').read()
 def R(a, b, k=1):
     global s; assert s.count(a) == k, (a[:100], s.count(a)); s = s.replace(a, b)
-HEAD_ = "MET, AWAKE = int(os.environ.get('MET', 1)), int(os.environ.get('AWAKE', 1)); END = 8 if MET else 4; NC = lambda x: int(x.split('~')[1]) if '~' in x else math.prod(NUM[c] for c in x); PC = [NC(x) for x in PAT]; CUT"
+HEAD_ = "MET, AWAKE = int(os.environ.get('MET', 1)), int(os.environ.get('AWAKE', 0)); END = 8 if MET else 4; NC = lambda x: int(x.split('~')[1]) if '~' in x else math.prod(NUM[c] for c in x); PC = [NC(x) for x in PAT]; CUT"
 R("PC = [math.prod(NUM[c] for c in x) for x in PAT]; CUT", HEAD_); R("+ NW + 4 if VP else 0) if GV > 16 else 0)", "+ NW + END if VP else 0) if GV > 16 else 0)")
 R("""    for x in PAT:
         u = f[x[0]]

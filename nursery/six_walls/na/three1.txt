@@ -1,0 +1,6 @@
+room: waiting, place 6 of 6 (97 of 116 GB committed, card 10.6 GB)
+room: waiting, place 5 of 8 (101 of 116 GB committed, card 12.6 GB)
+room: waiting, place 1 of 8 (94 of 116 GB committed, card 7.6 GB)
+room: in (94 of 116 GB committed, card 7.6 GB, need 3.5/3)
+06:45:23 patches ['L', 'P', 'LL', 'LP', 'LA', 'LS', 'PA', 'PS', 'LE', 'PE', 'LPA~64', 'LPS~64', 'LPE~64', 'LAS~64', 'LAE~64', 'LSE~64', 'PAS~64', 'PAE~64', 'PSE~64', 'ASE~64', 'LLP~64', 'LLA~64', 'LLS~64'] cells 1196 | numbers of fast memory 14623 | MET 1 AWAKE 0
+had to take one, by looks 1-8 9-16 17-32 33-64 65-128 || by the hand, the last of these

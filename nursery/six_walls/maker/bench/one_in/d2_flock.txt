@@ -1,0 +1,14 @@
+2026-12-30 06:33:47 begins
+    [0, 1, 3] {'there': [192, 188, 181], 'found': [110, 13, 167], 'taken': [123, 64, 192], 'reached': [19, 23, 37], 'touched': [5, 2, 0], 'twitched': [45, 41, 27], 'by_twitch': [11, 3, 0], 'met': [16, 5, 0], 'noticed': [13, 3, 0], 'watched': [35, 36, 33]} own hand [35, 36, 0, 33, 0, 0] things on [3, 3, 3] alive [True, True, True]
+visit 1 탁탁R탁H9 | 196 ms a look, practising in it | looks nothing is learnt from 192 | changes seen a copy [13, 3, 0, 0, 0, 0] pictures [10, 10, 0, 10, 0, 0] ready [False, False, False, False, False, False]
+    [0, 1, 2] {'there': [187, 176, 187], 'found': [98, 0, 105], 'taken': [98, 192, 192], 'reached': [26, 34, 30], 'touched': [10, 1, 1], 'twitched': [21, 16, 34], 'by_twitch': [2, 0, 3], 'met': [12, 1, 4], 'noticed': [9, 0, 4], 'watched': [28, 31, 32]} own hand [63, 67, 32, 33, 0, 0] things on [3, 3, 3] alive [True, True, True]
+visit 2 탁탁탁LKH | 198 ms a look, practising in it | looks nothing is learnt from 192 | changes seen a copy [23, 3, 5, 0, 0, 0] pictures [20, 20, 10, 10, 0, 0] ready [False, False, False, False, False, False]
+Traceback (most recent call last):
+  File "WORK\maker\bench\bench.py", line 21, in <module>
+    try: exec(compile(src, done, 'exec'), {'__name__': '__job__', '__file__': done})
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK/maker/bench/one_in/d2_flock.done", line 20, in <module>
+    if hasattr(w, 'count'): print('   ', ix.tolist(), {k: [int(v) for v in w.count[k]] for k in ('there', 'found', 'taken', 'reached', 'touched', 'twitched', 'by_twitch', 'met', 'noticed', 'watched')}, 'own hand', TR.B.nh.tolist(), 'things on', w.on.sum(1).tolist(), 'alive', w.alive.tolist() if torch.is_tensor(w.alive) else w.alive, flush=True)
+                                                                           ~~~~~~~^^^
+IndexError: too many indices for tensor of dimension 2
+2026-12-30 06:34:25 ends after 38 s

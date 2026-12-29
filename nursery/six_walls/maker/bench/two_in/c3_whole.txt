@@ -1,0 +1,6 @@
+2026-12-30 06:42:08 begins
+an old drawer shut
+an old drawer shut
+body_g5.pt bodies 4 tables lived 24 ready [True, True, True, True] | lives 120
+brains ['one5_yIL892ADGHKNPRJm_4283_u300.pt', 'one5_yIL892ADGHKNPRJm_4284_u300.pt', 'one5_yIL892ADGHKNPRJm_4285_u300.pt', 'one5_yIL892ADGHKNPRJm_4286_u300.pt']
+  visit 1: all goes on 0.383 | 0.352 (of 559; wished right 0.345) | reaches at 0.89 of the looks, touches something 0.862, goes to a real thing 0.882 and meets that one first 0.915 | arms move by themselves 0.00 | of the things there it sees 0.867, of what it takes for things 0.862 are, knows 0.08 of the cloth | saw its own fingers on something hard at 0.00 of the looks | took 0.18 for bare cloth, wrongly 0.13 of them | of what its arms met it saw 0.914 change, and fancied 11 more | 208 s

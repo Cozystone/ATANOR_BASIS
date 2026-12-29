@@ -1,0 +1,12 @@
+24 lives, dice 7105, brain 4286: 12 places of 512 looks, then 12 visits of 24
+had to take one, by looks 1-1 2-2 3-4 5-8 9-16 17-24 (first eight) || by the hand, first eight, rest || called back, known at the first look || old half of the rooms: first look, first eight
+-    end of a day 1.00 | numbers of the table 0 | 38 s
+    back     0.32 0.44 0.67 0.85 1.00 1.00 (0.69 se 0.03) || 0.61 1.00 || 0.00 0.00 || 0.35 0.65
+    never    0.42 0.39 0.67 0.84 0.98 1.00 (0.69 se 0.04) || 0.58 0.99 || 0.00 0.00
+    same     0.33 0.43 0.64 0.86 1.00 1.00 (0.69 se 0.02) || 0.62 1.00 || 0.00 0.00 || 0.34 0.67
+      same: takes what fed / gave nothing / harmed THERE, looks 1..6: 0.36 0.31 0.33 | 0.26 0.39 0.35 | 0.20 0.40 0.40 | 0.16 0.43 0.41 | 0.12 0.45 0.42 | 0.10 0.53 0.37
+sc   end of a day 1.00 | numbers of the table 2025216 | 91 s
+    back     0.96 0.99 1.00 1.00 1.00 1.00 (0.99 se 0.00) || 0.99 1.00 || 0.95 1.00 || 0.94 0.99
+    never    0.39 0.43 0.72 0.88 1.00 1.00 (0.72 se 0.03) || 0.59 1.00 || 0.00 0.02
+    same     0.01 0.38 0.69 0.94 0.98 0.99 (0.69 se 0.01) || 0.67 0.98 || 0.93 1.00 || 0.00 0.69
+      same: takes what fed / gave nothing / harmed THERE, looks 1..6: 0.94 0.03 0.03 | 0.17 0.46 0.38 | 0.26 0.35 0.40 | 0.05 0.53 0.42 | 0.04 0.51 0.44 | 0.02 0.54 0.44

@@ -1,0 +1,10 @@
+2026-12-30 06:31:33 begins
+visit 1 탁탁R탁H9 | 230 ms a look, practising in it | looks nothing is learnt from 192 | changes seen a copy [13, 3, 0, 0, 0, 0] pictures [10, 10, 0, 10, 0, 0] ready [False, False, False, False, False, False]
+visit 2 탁탁탁LKH | 197 ms a look, practising in it | looks nothing is learnt from 192 | changes seen a copy [23, 3, 5, 0, 0, 0] pictures [20, 20, 10, 10, 0, 0] ready [False, False, False, False, False, False]
+visit 3 P탁탁9탁m | 189 ms a look, practising in it | looks nothing is learnt from 192 | changes seen a copy [23, 13, 11, 0, 3, 0] pictures [20, 30, 20, 10, 10, 0] ready [False, False, False, False, False, False]
+visit 4 탁9탁8탁P | 188 ms a look, practising in it | looks nothing is learnt from 192 | changes seen a copy [44, 13, 18, 0, 6, 0] pictures [30, 30, 30, 10, 20, 0] ready [False, False, False, False, False, False]
+visit 5 탁탁탁J8D | 201 ms a look, practising in it | looks nothing is learnt from 192 | changes seen a copy [64, 33, 36, 0, 6, 0] pictures [40, 40, 40, 10, 20, 0] ready [False, False, False, False, False, False]
+visit 6 탁탁NyKm | 182 ms a look, practising in it | looks nothing is learnt from 128 | changes seen a copy [66, 41, 36, 0, 6, 0] pictures [50, 50, 40, 10, 20, 0] ready [False, False, False, False, False, False]
+visit 7 P탁KA탁P | 181 ms a look, practising in it | looks nothing is learnt from 128 | changes seen a copy [66, 41, 36, 0, 6, 0] pictures [50, 60, 40, 10, 30, 0] ready [False, False, False, False, False, False]
+visit 8 9탁탁L탁탁 | 233 ms a look, practising in it | looks nothing is learnt from 256 | changes seen a copy [66, 41, 36, 0, 6, 0] pictures [50, 70, 50, 10, 40, 10] ready [False, False, False, False, False, False]
+2026-12-30 06:33:17 ends after 103 s

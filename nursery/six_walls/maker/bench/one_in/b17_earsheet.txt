@@ -1,0 +1,28 @@
+2026-12-30 06:46:52 begins
+heeds 0                                                            | goes to what feeds 0.492 0.495 0.466 0.414  mean 0.467 | the sheet by itself 0.731 | 1 s
+heeds 3                                                            | goes to what feeds 0.534 0.558 0.519 0.475  mean 0.522 | the sheet by itself 0.727 | 2 s
+heeds 5                                                            | goes to what feeds 0.576 0.590 0.568 0.515  mean 0.562 | the sheet by itself 0.726 | 3 s
+heeds 7                                                            | goes to what feeds 0.601 0.622 0.583 0.542  mean 0.587 | the sheet by itself 0.725 | 4 s
+heeds 1000                                                         | goes to what feeds 0.706 0.741 0.706 0.695  mean 0.712 | the sheet by itself 0.727 | 5 s
+heeds 5, deaf                                                      | goes to what feeds 0.220 0.271 0.285 0.310  mean 0.271 | the sheet by itself 0.338 | 6 s
+heeds 5, a wrong name at the call                                  | goes to what feeds 0.251 0.210 0.233 0.172  mean 0.216 | the sheet by itself 0.148 | 7 s
+heeds 5, the name without the lamp                                 | goes to what feeds 0.206 0.180 0.181 0.212  mean 0.195 | the sheet by itself 0.330 | 8 s
+heeds 5, a perfect ear                                             | goes to what feeds 0.805 0.761 0.805 0.821  mean 0.798 | the sheet by itself 0.945 | 9 s
+heeds 5, things stay                                               | goes to what feeds 0.573 0.584 0.557 0.497  mean 0.553 | the sheet by itself 0.727 | 10 s
+heeds 5, three things out of three films                           | goes to what feeds 0.670 0.622 0.615 0.546  mean 0.613 | the sheet by itself 0.765 | 11 s
+heeds 5, callers never the namers                                  | goes to what feeds 0.563 0.591 0.547 0.514  mean 0.554 | the sheet by itself 0.719 | 12 s
+heeds 5, other dice                                                | goes to what feeds 0.586 0.550 0.559 0.527  mean 0.555 | the sheet by itself 0.715 | 13 s
+heeds 1000, deaf                                                   | goes to what feeds 0.220 0.271 0.285 0.310  mean 0.271 | the sheet by itself 0.338 | 14 s
+heeds 1000, a wrong name at the call                               | goes to what feeds 0.146 0.135 0.174 0.133  mean 0.147 | the sheet by itself 0.149 | 15 s
+heeds 1000, the name without the lamp                              | goes to what feeds 0.206 0.180 0.181 0.212  mean 0.195 | the sheet by itself 0.330 | 16 s
+heeds 1000, a perfect ear                                          | goes to what feeds 0.908 0.919 0.913 0.911  mean 0.913 | the sheet by itself 0.945 | 17 s
+heeds 1000, things stay                                            | goes to what feeds 0.702 0.713 0.708 0.708  mean 0.708 | the sheet by itself 0.726 | 18 s
+heeds 1000, three things out of three films                        | goes to what feeds 0.743 0.777 0.751 0.738  mean 0.752 | the sheet by itself 0.768 | 19 s
+heeds 1000, callers never the namers                               | goes to what feeds 0.665 0.705 0.704 0.696  mean 0.693 | the sheet by itself 0.710 | 20 s
+heeds 1000, other dice                                             | goes to what feeds 0.699 0.709 0.725 0.691  mean 0.706 | the sheet by itself 0.717 | 21 s
+heeds 5, the brain itself hears nothing, only the sheet does       | goes to what feeds 0.304 0.351 0.404 0.422  mean 0.370 | the sheet by itself 0.720 | 22 s
+heeds 5, NO BRAIN: the hand touches by lot, and the sheet          | goes to what feeds 0.584 0.647 0.574 0.581  mean 0.597 | the sheet by itself 0.763 | 24 s
+heeds 1000, the brain itself hears nothing, only the sheet does    | goes to what feeds 0.686 0.689 0.691 0.722  mean 0.697 | the sheet by itself 0.722 | 25 s
+heeds 1000, NO BRAIN: the hand touches by lot, and the sheet       | goes to what feeds 0.731 0.796 0.698 0.734  mean 0.740 | the sheet by itself 0.760 | 26 s
+no brain, no sheet: the hand by lot                                | goes to what feeds 0.250 0.267 0.255 0.228  mean 0.250 | the sheet by itself 0.770 | 27 s
+heeds 0, six visits, all goes on                                   | goes to what feeds 0.492 0.495 0.466 0.414  mean 0.467 | the sheet by itself 0.731 | visits 0.467/0.731 0.362/0.704 0.340/0.673 0.346/0.677 0.372/0.681 0.355/0.674 | 32 s

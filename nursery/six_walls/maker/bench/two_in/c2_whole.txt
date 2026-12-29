@@ -1,0 +1,27 @@
+2026-12-30 06:40:13 begins
+body_g5.pt bodies 4 tables lived 24 ready [True, True, True, True] | lives 120
+brains ['one5_yIL892ADGHKNPRJm_4283_u300.pt', 'one5_yIL892ADGHKNPRJm_4284_u300.pt', 'one5_yIL892ADGHKNPRJm_4285_u300.pt', 'one5_yIL892ADGHKNPRJm_4286_u300.pt']
+Traceback (most recent call last):
+  File "WORK\maker\bench\bench.py", line 21, in <module>
+    try: exec(compile(src, done, 'exec'), {'__name__': '__job__', '__file__': done})
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK/maker/bench/two_in/c2_whole.done", line 18, in <module>
+    w.sense(); lk, sto, al, lamp = w.look.clone() * ~on(3)[:, None, None], w.store.float().clone(), w.alive.clone(), w.lamp.float() * ~on(4); lg, val, _, st = J.beat(p, ev(lk), ev(sto), ev(lamp), ev(w.sound.float()), ev(felt), st, OP, el=torch.full((M, n), w.took)); a = lg.reshape(N, 4).argmax(1); r, e, *_ = w.step(a); felt = J.felt_of(lk, e, a, w.savour.float(), al.float())
+    ~~~~~~~^^
+  File "WORK/maker/bench/two_in/c2_whole.done", line 10, in sense
+    s.met_ = s.met.clone(); super().sense(); now = s.lamp > 0; food = (s.role == 0).float().argmax(1); s.named = torch.where(on(5), (food + 1 + s.ri(2, s.n)) % 3, food); w = s.word[s.i, s.named]; other = 1.4 * s.C8[w, (s.r(s.n) * s.nC[w]).long()]; s.sound = torch.where((on(5) & now & (s.sound.abs().sum(1) > 0))[:, None], other, s.sound); said = torch.where(now, food, s.met_).clamp(min=0); s.sound = torch.where((on(6) & (s.sound.abs().sum(1) > 0))[:, None], PURE[s.word[s.i, said]], s.sound); s.sound = s.sound * ~on(2)[:, None]
+                            ~~~~~~~~~~~~~^^
+  File "WORK/maker/bench/../hand\body.py", line 207, in sense
+    s.took, s.unsure = TOOK, torch.tensor(~B.ready[s.me], device=I.DEV); x = np.abs(s.fr + B.r.integers(-s.near_by, s.near_by + 1, (s.n, 3))); s.fr = np.maximum(np.where(x > s.end, 2 * s.end - x, x), 0); met = s.met.clone() if k == '9' else None; super().sense(); on = torch.tensor(np.arange(3)[None] < s.nb[:, None], device=I.DEV).float()[..., None]; s.look = B.codes(s.C, s.me).to(I.DEV) * on
+                                                                                                                                                                                                                                                       ~~~~~~~~~~~~~^^
+  File "WORK\nursery\roomN.py", line 13, in sense
+    super().sense(); food = (s.role == 0).float().argmax(1); s.call = s.call | (s.r(s.n) < s.chat); now = s.call & (s.wait <= 0); s.wait = s.wait - 1; who = torch.where(s.liar | (s.say == 'shuffled'), s.ri(3, s.n), food); said = torch.where(now, who, s.met); on = (said >= 0) & ~s.mute
+    ~~~~~~~~~~~~~^^
+  File "WORK\nursery\room8n.py", line 8, in sense
+    s.know = torch.maximum(s.know, (s.r(s.n, 3) < .25).float()); s.o = torch.where(s.stay[:, None], s.o, s.order()); s.look = (s.base * s.know[..., None])[s.i[:, None], s.o]; ro = s.role.gather(1, s.o); s.v = torch.tensor([.3, 0., -.1], device=DEV)[ro] * s.know.gather(1, s.o); s.best = (ro == 0).float().argmax(1); s.probe = torch.full((s.n,), s.t >= 8, device=DEV)
+                                                                                                         ~~~~~~~^^
+  File "WORK/maker/bench/../hand\body.py", line 195, in order
+    S = Hd.spot(np.stack([s.z[:, 1 + a:3 + a] for a in q], 1)); s.X = np.stack([(B.arms.lay(s.lap[i]), B.arms.picture(None, s.skins(i), s.z[i]))[1] for i in range(n)]); s.half = [B.small(x) for x in s.X]; assert s.X[0].std() > 1, 'the drawer of pictures has gone blind (another one in this program?)'; [B.sit(m, s.visit) for m in s.me]; [B.still(m, h) for m, h in zip(s.me, s.half)]; by = np.stack([B.known(m, h)[1] for m, h in zip(s.me, s.half)]); s.count['known'] += np.isfinite(by).mean((1, 2)); xy, v = B.look(s.X, s.me, by); [B.keeps(m, h) for m, h in zip(s.me, s.half) if not B.frozen]; s.nb = np.zeros(n, int); s.XY = np.zeros((n, 3, 2)); s.C = np.zeros((n, 3, 24, 24, 3), np.uint8); s.near = np.full((n, 3), -1); out = np.zeros((n, 3), int)
+                                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^
+AssertionError: the drawer of pictures has gone blind (another one in this program?)
+2026-12-30 06:40:23 ends after 10 s
