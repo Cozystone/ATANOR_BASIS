@@ -2094,3 +2094,104 @@ How much of what one life pushes comes again in another life of the same kind (b
 - What home teaches and what new rooms teach have nothing to do with each other (one way: −.00, −.05, −.00).
 - **So the call is not worn off by noise.  The child learns, and rightly, that in this home nobody has anything to say that matters.**  The blueprint's judge had come to the same place from the other side (in the home with a glass a deaf child lives as well or better).  The order of work is turned round: first a home in which listening is worth something, then the rule.  In such a home the same rule should push the call *up*.  That is the next thing to be measured, by its sign, before any day is run.
 
+## 12-30, 07:14.  The first home in which every cut hurts, in four births (ga, speech)
+
+Until now the ring turned but the ear carried nothing: a deaf child lived as well (blueprint's judge, 06:41).  ga found why: **being wrong was free.**  Whoever picked the wrong thing simply took another, so there was no reason to listen.  Not "because there are only three names".
+
+The home: belly .05 a look, food moves one touch in eight, one move in four puts it under a glass, **one pick only** (whoever's hand goes to an open thing that is not the food finds the food covered), whoever has answered is busy for four looks.  Links still, memory empty at first, the ear's sheet (given) with the gate of the lamp ; 24 children a birth, 3,600 looks, last third ; the line written first, new dice (921-924).
+
+| wholeness | home child | 4283 | 4284 | 4285 |
+|---|---|---|---|---|
+| **whole** | **.90** | **.91** | **.91** | **.92** |
+| deaf | .73 | .66 | .67 | .52 |
+| the neighbour is answered in her place | .81 | .84 | .83 | .81 |
+| any name does | .82 | .83 | .81 | .80 |
+| ear's sheet emptied | .52 | .52 | .53 | .52 |
+| mute | .56 | .58 | .58 | .58 |
+
+- All five cuts cost more than .05 in all four births (the narrowest: 4283, neighbour, .067).  Two names: speech found the place, ga built and read it in a bench of its own.
+- **What it is not yet:** links do not change here ; what the ear's sheet does is given, not learnt by the brain ; a hand without a brain beside the same sheet has not been read (on the maker's table it did as well as the brain: .74 to .71) ; emptying the brain's own memory at every look costs only .02-.08 ; being given food without asking is still .02-.05 better, so "asks for her own reasons" is not shown here either.
+- Tried and dropped: letting her inner state decide how much to heed a word, without the lamp (lead's design, 06:55): .93 .92 .90 .90 against .97 .96 .97 .95 with the lamp's gate, line was .03 ; and with a neighbour's inner state it did as well (.94 to .90).  One number dressed in 177.  My guess had been 6 in 10.
+- Tried and dropped: the sheet cleans the sound for the brain's own ear (lead's design): .46 where the line was .55 ; the maker's sum says why: the sheet points right .71 of the time, a brain with a perfect ear follows .67: .48 is the end of that road.
+
+### One look, one function (life)
+
+`one_child.py`: the shared child and the many copies now call the same look (sees, hears, thinks once, speaks, hand, feeling and belly, writes over).  With the new sockets empty: 3,000 looks of one child and 40,960 of many, no act different, largest difference 0.  With the new ear in it, links still, in the home as it was at 06:41: whole .97 .95 .94 .94 (old mouth .89 .78 .75 .74), mute .36, sheet emptied .36, deaf .94 .95 .96 .69: the mouth carries, the ear does not, hence the home above.
+
+### The table of real pictures (maker)
+
+Newborn bodies of 32 minutes, things and speakers never met: called, goes to the food: brain alone .38, with the ear's sheet at the children's own trust .43, fully trusted **.50** (4283-4286: .50 .61 .46 .45), deaf .25.  The line (.45, and .10 above deaf) is touched, not passed: 70 to 100 calls a birth swing by .06.
+
+### She does not foresee better than she acts (memory, 07:13)
+
+Asked: could the hand be taught by her own foresight of what each of the four acts would feel like, instead of by the luck of the one act tried?  Line written first: foresight must be right .05 more often than the hand in rooms never lived.  Made to pick one: hand .707 .715 .766 .751, foresight .720 .720 .766 .752 (4283-4286) ; copies that have lived for days +.006 to +.019 (six of six).  **No.**  Both read the same 128 numbers about "what this thing is" by one straight line each ; what one learns the other knows too.  The narrow place is not that the hand cannot do what is known, but that in new rooms only .67-.77 is known at all.
+
+### An ear that learns what the lamp means (speech, 07:10 ; numpy bench, two names for the home, one for the ear)
+
+- What pulled her astray was the sound her own hand makes.  So the sheet is asked only about **what her hand does not explain** (sound less what the sheet holds of the thing just touched), and a sound is laid over what was touched less, the better it fits something else in view.  Two strengths, lamp lit and lamp dark, both learnt from the belly from nought: life's home +3.3 +2.1 +2.4 +3.4 and +.2 +.2 +.7 +.1 ; the one-pick home +5.7 +3.4 +4.9 +4.5 and **-.9 -1.5 -.7 -1.3** (with other dice +1.0 -.4 +.3 +.3: not always).  The number of the word (which had been told by the program) is gone too.
+- Whole .96 .97 .96 .96 (gate of the lamp .96 .96 .96 .97) ; one-pick home .90 .90 .90 .89 (.90 .90 .91 .92).  Three given things out (two gates, the word's number), two given rules in.
+- **In this home a simple rule without a mind lives better than she does: .99.**  The home measures whether the gears mesh, not skill.
+- Speaking is meshed with her inner state (a neighbour's inner state from mid-life: .95 to .84).  **Listening and coming is not meshed but doubled**: with her brain's ear cut she still comes .90 .85 .91 .81, with the sheet emptied .53 .75 .66 .45, with both cut .33 .31 .37 .22 (chance).
+
+### When the second strict test is started (lead and na, 07:12 ; lines unchanged)
+
+A kind never lived can be used once.  So: form and step are chosen on w and p only ; the chosen body is frozen by fingerprint ; **one dress rehearsal** on z and k (four copies z then k, four k then z, new dice, every strict line, judged by na with the same program) ; only if both rooms pass, and at about +.13, two kinds are drawn and the strict run starts.  The verdict will carry "practice +.xx, drawn rooms +.yy" side by side, and how often the body was mended after a failed rehearsal (so far: none).
+
+## 12-30, 07:20.  A ring in which every cut hurts, without the lamp, in four births, two names
+
+ga built speech's ear anew from its description (a sheet asked only about what her own hand does not explain, one strength learnt from the belly, writing without looking at the lamp) and read it by lines written first, with new dice (941-944), 24 children a birth, 3,600 looks, last third, links still, the one-pick home:
+
+| wholeness | home child | 4283 | 4284 | 4285 |
+|---|---|---|---|---|
+| **whole** (with the lamp's gate .91 .91 .90 .91) | **.90** | **.92** | **.90** | **.91** |
+| deaf | .74 | .66 | .66 | .52 |
+| the neighbour is answered in her place | .76 | .82 | .79 | .78 |
+| any name does | .75 | .80 | .76 | .75 |
+| ear's sheet emptied | .51 | .53 | .54 | .50 |
+| mute | .49 | .48 | .51 | .50 |
+| brain's memory emptied at every look | .62 | .70 | .77 | .68 |
+| speaking from a neighbour's inner state, from mid-life | .83 | .84 | .83 | .81 |
+
+Nobody tells her any more whether a word was meant for her.
+
+**What the brain carries (ga's own line: .05 above the better of two brainless stand-ins ; NOT passed):**
+
+| | home child | 4283 | 4284 | 4285 |
+|---|---|---|---|---|
+| no brain, the hand is truly a lot | .60 | .59 | .58 | .59 |
+| brain, but a neighbour's belly and feelings | .61 | .63 | .63 | .62 |
+| **no brain, one line: stay with what fed you, leave what did not** | **.86** | **.86** | **.86** | **.86** |
+| the same line and the lamp's gate | .92 | .93 | .92 | .92 |
+
+So: .31 above a lot, .04-.05 above one line of rule.  The brain does the work and without it the ring falls, but the work is no more than remembering one touch.  A rule that also knows names does .99.  The place where a brain can beat a rule is the *order* in which the food goes round at home: ceiling of a hand that knows it .97 (short trial).  Hence the lines for the first day lived there: with an emptied memory above the one-line rule by .05 in three births of four ; no rise in a twin whose food goes by lot ; calls, the first one too, not fewer.
+
+**Asking for her own reasons, one act only (line 17b, now two names: ga, speech ran it again with two new sets of dice):** same things at the same times ; the child to whom they came because she called calls the next morning when hungry (.60 .57 .55), the one who simply received them does not (.06 .06 .06).  Only in calling, and the reason stays in the six numbers of the mouth, not in the links of the brain.
+
+### A day lived where the ear turned backwards teaches not to listen (life, `load2`, 07:20: none of its seven lines stands)
+
+Home of 06:25 (glass always, wrong picks free), old mouth, half of the links' ways as in the joined child, one day.  Same memory given to all, called by name:
+
+| after the day | first call | from the second on | when hungry |
+|---|---|---|---|
+| as born | .77 | .87 | .95 |
+| six whole, core still by day | .33 .40 .27 .54 .42 .54 | .66-.76 | .88-.94 |
+| two whole, core free | .29 .44 | .58 .54 | .88 .93 |
+| two mute and one nobody came to | .73 .62 .83 | .85 .83 .82 | .93-.95 |
+| one to whom they came but said nothing | .65 | .94 | .94 |
+
+Only those who were *told* unlearnt to come.  Three have now come to the same place by three roads (the judge of the blueprint, memory's ruler, this day): in that home what is said is worth nothing, and she learns so.  The order of the home did not go into the links either (it did in the quiet home, 26 of 26): under a glass the right guess slides off, so knowing the order was worth nothing.  In ga's home three moves of four go to an open place.
+
+### How much room there was to grow (na and lead, 07:20-07:25)
+
+| kind | at birth, made to pick | best single table | one who knows every rule | room |
+|---|---|---|---|---|
+| k | .79 | .89 | .93 | .14 |
+| p | .70 | .80 | .84 | .14 |
+| r | .77 | .87 | 1.00 | .23 |
+| w | .66 | .81 | .86 | .20 |
+| z | .70 | .58 | .91 | .21 |
+
+- "+.10" in k or p asks for seven tenths of all there is.  From now on every rise is written with the share of the room it fills.  The rises of 06:56 (.07-.09 for the birth 4286) are 4 to 5 tenths of the room.
+- z cannot be solved by any one table (.58), but one who holds on to what two words mean and finds from them which feature tells the families apart reaches .91 (lead's own reckoning, 4,000 lives).  The child is above every table at birth and below that one.  **So the first verdict stays a plain no: z could have been learnt, and was not.**
+- The rule of the second draw asks for "best table above .95": that leaves only the easier kinds.  Kinds like z, which no table solves, are kept apart for a third, deeper test.
+

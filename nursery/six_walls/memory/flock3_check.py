@@ -1,0 +1,12 @@
+"""(seat 기억, 12-30 07:25; processor only) join_flock3.py against join_flock2.py: same brains, same dice, same rooms that cannot hear: the same numbers to the last?   Then a short life in ga's home (LOAD): do the four births live there as they were priced, whole and deaf?     python flock3_check.py LOOKS"""
+import os, sys, subprocess, time; LOOKS = int(sys.argv[1]); os.chdir('WORK/nursery'); os.environ.update(CPU='1', CUDA_VISIBLE_DEVICES='-1', KEEP='1', CHANCES='1', HAND='0'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.argv = ['x', '-']; sys.path.append('../na_check'); import gift, torch, numpy as np
+from multiprocessing.connection import Listener
+import plain_5 as J; torch.set_num_threads(2); P = 'out/snap/one5_yIL892ADGHKNPRJm_%d_u300.pt'
+def walk(prog, births, spans, **env):
+    p = J.load([P % b for b in births]); p['bank.trust'][:, 0] = float(np.log(.3)); b = {k: v.contiguous().numpy() for k, v in p.items()}; pipe = rf'\\.\pipe\f3_{os.getpid()}_{time.time_ns()}'; hear = Listener(pipe, family='AF_PIPE'); ps = subprocess.Popen([sys.executable, '-B', 'night/live/' + prog, pipe, str(len(births)), '7', '3'], env={**os.environ, **({'ROOMFILES': 'roomLot,roomTie'} if prog == 'join_flock2.py' else {}), **env}); C = hear.accept(); assert C.recv() == 'up'; out = []; t = time.time()
+    for v in spans: C.send((b, v)); out.append(C.recv())
+    C.send(None); ps.wait(); print(f'{prog} {env}: {time.time() - t:.0f} s for {sum(len(v) for v in spans) * 64} looks', flush=True); return out
+H = '\u2302'; B = [4283, 4284, 4286]; spans = [['lll', H * 3, 'kpr', 'yIL', H * 3, 'lkw', '892', H * 3], [H * 3, 'kkk', 'ADG', H * 3, 'www', 'ppp', 'JmN', H * 3]]
+for cut in ('0', '1'):
+    a = walk('join_flock2.py', B, spans, CUT=cut); b = walk('join_flock3.py', B, spans, CUT=cut); print(f'CUT={cut}: largest difference of anything seen, done, felt or thought', max(float(np.abs(x[0] - y[0]).max()) for x, y in zip(a, b)), '| of the bellies found empty', max(float(np.abs(x[1] - y[1]).max()) for x, y in zip(a, b)), '| of the memories handed over', max(float(np.abs(u - v).max()) for x, y in zip(a, b) for s_, z_ in zip(x[2], y[2]) for u, v in zip(s_, z_)), '| handed over', len(a[0][2]), len(b[0][2]), flush=True)
+SAY = '../memory_seat/kt/flock3_home.txt'; open(SAY, 'w').close(); B8 = [4283, 4283, 4284, 4284, 4285, 4285, 4286, 4286]; walk('join_flock3.py', B8, [['ㄷ' * 8] * 8 for _ in range(LOOKS // 512)], CUT='1', DEAFS='0,1,0,1,0,1,0,1', SAY_HOME=SAY, SAYEVERY=str(LOOKS // 2)); print(open(SAY, encoding='utf-8').read())

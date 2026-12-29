@@ -1,0 +1,10 @@
+join_flock2.py {'CUT': '0'}: 10 s for 1024 looks
+join_flock3.py {'CUT': '0'}: 11 s for 1024 looks
+CUT=0: largest difference of anything seen, done, felt or thought 0.0 | of the bellies found empty 0.0 | of the memories handed over 0.0 | handed over 2 2
+join_flock2.py {'CUT': '1'}: 11 s for 1024 looks
+join_flock3.py {'CUT': '1'}: 10 s for 1024 looks
+CUT=1: largest difference of anything seen, done, felt or thought 0.0 | of the bellies found empty 0.0 | of the memories handed over 0.0 | handed over 8 8
+join_flock3.py {'CUT': '1', 'DEAFS': '0,1,0,1,0,1,0,1', 'SAY_HOME': '../memory_seat/kt/flock3_home.txt', 'SAYEVERY': '2048'}: 69 s for 4096 looks
+at home, 2048 looks: whole 0.89 0.61 0.84 0.67 0.83 0.53 0.87 0.60 | on what feeds 0.68 0.24 0.58 0.31 0.58 0.15 0.60 0.19 | on what harms 0.08 0.20 0.09 0.24 0.08 0.09 0.06 0.13 | rests 0.12 0.29 0.19 0.27 0.21 0.58 0.21 0.35 | says 0.13 0.15 0.10 0.35 0.06 0.14 0.13 0.19 | told with the lamp, share of looks 0.10 0.09 0.08 0.11 0.08 0.06 0.09 0.10 , there at that look 0.92 0.31 0.96 0.36 0.91 0.23 0.88 0.31 | heeds 5.42 0.00 7.99 0.00 5.69 0.00 4.60 0.00
+at home, 2048 looks: whole 0.94 0.54 0.95 0.71 0.91 0.52 0.91 0.77 | on what feeds 0.77 0.16 0.78 0.38 0.70 0.12 0.63 0.35 | on what harms 0.07 0.20 0.05 0.21 0.05 0.07 0.06 0.11 | rests 0.07 0.33 0.10 0.24 0.16 0.66 0.21 0.34 | says 0.19 0.12 0.17 0.43 0.08 0.10 0.16 0.28 | told with the lamp, share of looks 0.10 0.09 0.10 0.12 0.10 0.05 0.10 0.12 , there at that look 0.97 0.29 0.95 0.34 0.99 0.17 0.93 0.32 | heeds 5.32 0.00 8.05 0.00 6.46 0.00 5.37 0.00
+

@@ -1,0 +1,5 @@
+ | the child of the home with her memory | foreign talk 0.1 | 24 lives a way, 2400 looks in 6 parts, dice 74, when from core, trace 0.9 x 0.8 | 19 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there | FIRST CALLS, there at once: the first after a minute without one (second half of life) ; the first three of life | CALLED ONCE at the end of life by each name, goes there: as it is, hungry
+recall ear             | 0.82 0.95 0.97 0.98 0.98 0.98 | 0.14 0.17 0.18 0.17 0.17 0.16 | 0.86 1.00 | 0.65 | 0.73 | 0.92 | 1.00 |   -  (1) ; 0.56 | 0.95 0.98
+recall ear deaf        | 0.79 0.88 0.90 0.90 0.88 0.89 | 0.14 0.19 0.20 0.22 0.21 0.19 | 0.88 1.00 | 0.44 | 0.58 | 0.10 | 1.00 |   -  (1) ; 0.04 | 0.31 0.32
+how much she heeds what a sound means, one number {'recall ear': [2.14, 'lowest tenth', 0.5, 'highest', 3.4], 'recall ear deaf': [0.0, 'lowest tenth', 0.0, 'highest', 0.0]}

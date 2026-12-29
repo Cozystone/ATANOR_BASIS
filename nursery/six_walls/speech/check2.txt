@@ -1,0 +1,10 @@
+room: waiting, place 4 of 4 (97 of 116 GB committed, card 7.5 GB)
+room: in (103 of 116 GB committed, card 0.0 GB, need 2/0)
+== tr_a.npz
+looks 400 lives 4 | largest difference: leaning 9.5e-07, chance to speak 3.5e-07, what she says 3.6e-07, how much she heeds 1.0e-06 | words 235
+== tr_b.npz raw
+looks 400 lives 4 | largest difference: leaning 1.4e-06, chance to speak 3.2e-07, what she says 6.6e-07, how much she heeds 1.4e-06 | words 244
+== tr_d.npz hers
+looks 400 lives 4 | largest difference: leaning 1.4e-06, chance to speak 3.1e-07, what she says 3.6e-07, how much she heeds 1.4e-06 | words 269
+== tr_c.npz raw hers
+looks 400 lives 4 | largest difference: leaning 2.9e-06, chance to speak 7.5e-07, what she says 5.4e-07, how much she heeds 2.1e-06 | words 266

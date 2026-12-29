@@ -1,6 +1,6 @@
 """home4.py (12-30 07:10, seat life; made from home3.py by make_home4.py): home3.py whose child lives by ONE function, one_child.Being.look, the same that every measured copy lives by (the evening's exam too).
   Sockets, all empty: home3.py to the last number (same_look.py).   EAR=recall: mouth/ear_memory.py | RULE=rule_none: links stand still, else a rule of rules/ (day and night) | BOARD=folder: its plain_5 thinks with a board of pairs, with its OP | PLACES=1: na_check/scene.py
-  LOADED=1: the home of rooms/home_load.py, where some things have to be asked for (KIND: its letter).   SAME=1: she wakes with the very dice she fell asleep with
+  LOADED=1: the home of rooms/home_load.py, where some things have to be asked for (KIND: its letter ; LOAD: its numbers).   RAW=1 LAMP=hers: her ear is told no word numbers, and nothing about the lamp.   SAME=1: she wakes with the very dice she fell asleep with
 Home whose child learns while it lives, and goes out (12-30 04:00, seat life; made from the lead's parent/home2.py and fast9/learner.py, which stay as they are.  For copies of the life only, until the lead opens it on purpose.  The hand that tries to break it: ga).
 Why it goes out: a copy that learnt at home alone lay down more every hour (rest .14 -> .48 in ten hours: the belly is full, nothing is lost by lying).  With a quarter of the day in the rooms of its childhood, a minute in every four, it stays up (.07), keeps the old rooms and learns the home.  In one piece at the end of the day it does not work (.55), at the end of every hour less well (.13).
 Why it is called: a word nobody uses is forgotten.  TELL is the share of the moves of food that must be told: people's own calls first, and what is missing the keeper calls, only when food has moved of itself, at once and truly.
@@ -26,11 +26,15 @@ DEV, OP, CHILD, E = I.DEV, ENV('OP', 1901858568), 'yIL892ADGHKNPRJm', Y.E
 if str(DEV) != 'cpu': torch.cuda.set_per_process_memory_fraction(min(1., GB / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30)))
 def by_path(name, f): q = U_.spec_from_file_location(name, f); m = U_.module_from_spec(q); q.loader.exec_module(m); return m
 S_ = os.path.dirname(HERE) + '/'; Em = by_path('ear_memory', S_ + 'mouth/ear_memory.py') if EAR == 'recall' else None; Sc = by_path('scene', S_ + 'na_check/scene.py') if PLACES else None
-if LOADED: import home_load; Hearth = home_load.KINDS[os.environ.get('KIND', 'ㅏ')]
-else: Hearth = OC.hearth(HR)
+RAW, LAMP = ENV('RAW', 0) == 1, ENV('LAMP', 'ours')      # RAW=1: the home no longer tells her ear which word it is ; LAMP=hers: nothing about the lamp is given (mouth/ear_memory.py)
+if LOADED: import home_load; Hearth = home_load.KINDS[os.environ.get('KIND', 'ㅏ')]; Hearth.RAW = RAW
+else: Hearth = OC.hearth(HR, Em is not None, RAW)
+class Exam(HR.Home):      # where the evening's visitor comes: the home as it is ; with her new ear, a home that can hear her (else her ear would be shut there)
+    def ear(s, said, which): y = super().ear(said, which); return 7 * (HR.Home.V[said.clamp(min=0), which] - HR.Home.M0) * (said >= 0).float()[:, None] if RAW else y
+if Em: Exam.RAW, Exam.mute, Exam.held, Exam.hear = RAW, False, property(lambda s: torch.zeros(s.n, dtype=torch.bool, device=DEV)), lambda s, said, sound: None
 def being(p, n, life=None, seed=0):      # n lives with these links, as she is at this moment (life), all her sockets with them
     b = OC.Being(J, OP, p, 1, n, DEV, seed)
-    if Em: b.ear = Em.Ear(n, DEV)
+    if Em: b.ear = Em.Ear(n, DEV, raw=RAW, lamp=LAMP)
     if Sc: b.places = Sc.Scene(b.st, {2: 'all'})
     if life:
         f = lambda x: x.to(DEV).repeat(n, *[1] * (x.dim() - 1)); b.st, b.felt = tuple(x.to(DEV).repeat(1, n, *[1] * (x.dim() - 2)) for x in life['st']), f(life['felt']); h = life.get('her') or {}
@@ -55,7 +59,7 @@ def called(th, life, n=192, calls=24):      # somebody comes: food is moved and 
     if len(th) > 1: return torch.cat([called(t[None], life, n, calls) for t in th])
     p = E.named(th); N, out, ix = n, [], torch.arange(n, device=DEV)
     for belly in (0, .3, -1):
-        w = I.WORLDS['^'](N, torch.Generator(device=DEV).manual_seed(7), True); w.floor, w.harm, w.NAP = .2, 1., 0; w.role, w.o, w.store = (life[x].repeat(N, *[1] * (life[x].dim() - 1)) for x in ('role', 'o', 'store')); w.mean = life['mean'][None].repeat(N, 1, 1); w.heard = torch.tensor(life['heard'], device=DEV)[None].repeat(N, 1); b = being(p, n, life); g = torch.Generator(device=DEV).manual_seed(77); R, W = [], []
+        w = Exam(N, torch.Generator(device=DEV).manual_seed(7), True); w.floor, w.harm, w.NAP = .2, 1., 0; w.role, w.o, w.store = (life[x].repeat(N, *[1] * (life[x].dim() - 1)) for x in ('role', 'o', 'store')); w.mean = life['mean'][None].repeat(N, 1, 1); w.heard = torch.tensor(life['heard'], device=DEV)[None].repeat(N, 1); b = being(p, n, life); g = torch.Generator(device=DEV).manual_seed(77); R, W = [], []
         for t in range(100 + 10 * calls):
             ask = t >= 100 and t % 10 == 0
             if ask and belly >= 0: new = (w.role.argmin(1) + 1 + torch.randint(0, 2, (N,), generator=g, device=DEV)) % 3; w.do('feed', new); w.do('call', new)

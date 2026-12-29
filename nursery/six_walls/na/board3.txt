@@ -1,3 +1,7 @@
-room: waiting, place 5 of 5 (106 of 116 GB committed, card 11.8 GB)
-room: waiting, place 4 of 7 (104 of 116 GB committed, card 10.1 GB)
-room: waiting, place 3 of 8 (95 of 116 GB committed, card 0.0 GB)
+room: waiting, place 4 of 4 (96 of 116 GB committed, card 7.5 GB)
+room: in (103 of 116 GB committed, card 0.0 GB, need 2/0)
+gates written down each look 2 | let go: least that was left 1.000
+largest answer of the life 2.7932 | gap from the memory of then 4.92e-07 | from an empty board 1.90e+00
+gap look by look, from the memory of then: 1.7e-07 1.9e-07 3.3e-07 1.3e-07 1.5e-07 3.1e-07
+voices 23 cells 1196 | the board of the push against the kept board, both from empty: 0.00e+00
+largest answer of the voices of three alone 1.7927

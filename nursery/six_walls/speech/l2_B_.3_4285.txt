@@ -1,0 +1,7 @@
+the home of the life seat SHARE=0.25 ONCE=1 BUSY=4 | birth 4285, memory empty | foreign talk 0.1 | 16 lives a way, 4800 looks in 6 parts, dice 86, when from core, trace 0.9 x 0.8 | 33 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there | FIRST CALLS, there at once: the first after a minute without one (second half of life) ; the first three of life | CALLED ONCE at the end of life by each name, goes there: as it is, hungry
+recall ear             | 0.72 0.87 0.89 0.91 0.93 0.91 | 0.12 0.15 0.14 0.13 0.15 0.14 | 0.95 1.00 | 0.45 | 0.65 | 0.98 | 0.99 |   -  (5) ; 0.23 | 1.00 1.00
+recall ear openears    | 0.74 0.89 0.91 0.92 0.93 0.92 | 0.09 0.12 0.16 0.16 0.15 0.17 | 0.95 1.00 | 0.45 | 0.70 | 1.00 | 1.00 |   -  (2) ; 0.38 | 0.99 0.99
+how much she heeds what a sound means: lamp lit, not lit {'recall ear': [6.48, 0.25, 'lowest tenth', 4.6, -1.4, 'highest', 7.8, 2.3], 'recall ear openears': [5.84, -0.02, 'lowest tenth', 3.6, -2.7, 'highest', 7.4, 2.0]}
+   listens, recall ear             | said to her, she has nothing 0.88 0.95 0.97 0.97 0.97 0.98 | said to her, she is eating 0.93 0.97 0.98 0.98 0.98 0.98 | any other sound 0.68 0.68 0.73 0.76 0.77 0.76
+   listens, recall ear openears    | said to her, she has nothing 0.88 0.88 0.88 0.88 0.88 0.88 | said to her, she is eating 0.88 0.88 0.88 0.88 0.88 0.88 | any other sound 0.88 0.88 0.88 0.88 0.88 0.88

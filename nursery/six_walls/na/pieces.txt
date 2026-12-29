@@ -1,0 +1,21 @@
+room: waiting, place 5 of 5 (111 of 116 GB committed, card 11.6 GB)
+room: waiting, place 1 of 6 (104 of 116 GB committed, card 0.0 GB)
+room: in (90 of 116 GB committed, card 0.0 GB, need 2/0)
+A {'by': ['shape', 'place', 'lamp'], 'best': 0.95, 'keeps_all': 0.95, 'forgets': 0.95, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 44.0}
+D {'by': ['shape'], 'best': 1.0, 'keeps_all': 1.0, 'forgets': 1.0, 'turns': False, 'crossed': 1.0, 'turned': 0.0, 'asked': 40.0}
+G {'by': ['colour'], 'best': 0.43, 'keeps_all': 0.38, 'forgets': 0.43, 'turns': True, 'crossed': 0.0, 'turned': 0.0, 'asked': 1.0}
+H {'by': ['colour', 'sound'], 'best': 0.41, 'keeps_all': 0.39, 'forgets': 0.41, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 8.0}
+P {'by': ['shape'], 'best': 0.54, 'keeps_all': 0.54, 'forgets': 0.54, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 8.0}
+R {'by': ['shape'], 'best': 1.0, 'keeps_all': 1.0, 'forgets': 1.0, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 10.0}
+N {'by': ['shape'], 'best': 1.0, 'keeps_all': 1.0, 'forgets': 1.0, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 4.0}
+J {'by': ['shape'], 'best': 1.0, 'keeps_all': 1.0, 'forgets': 1.0, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 1.0}
+K {'by': ['shape'], 'best': 0.79, 'keeps_all': 0.79, 'forgets': 0.79, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 13.0}
+y {'by': ['colour'], 'best': 0.41, 'keeps_all': 0.41, 'forgets': 0.41, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 7.0}
+m {'by': ['shape'], 'best': 0.0, 'keeps_all': 0.0, 'forgets': 0.0, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 0.0}
+2 {'by': ['shape', 'place', 'sound'], 'best': 0.55, 'keeps_all': 0.55, 'forgets': 0.53, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 30.0}
+8 {'by': ['colour'], 'best': 0.71, 'keeps_all': 0.52, 'forgets': 0.71, 'turns': True, 'crossed': 0.0, 'turned': 0.0, 'asked': 56.0}
+9 {'by': ['colour', 'lamp', 'sound'], 'best': 0.83, 'keeps_all': 0.83, 'forgets': 0.82, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 5.0}
+I {'by': ['place', 'sound', 'how unlike the others'], 'best': 0.76, 'keeps_all': 0.57, 'forgets': 0.76, 'turns': True, 'crossed': 0.0, 'turned': 0.0, 'asked': 48.0}
+L {'by': ['shape', 'sound before'], 'best': 0.49, 'keeps_all': 0.49, 'forgets': 0.43, 'turns': False, 'crossed': 0.0, 'turned': 0.0, 'asked': 10.0}
+kinds 65 broke 0 20 s
+Wed Dec 30 07:30:54     2026

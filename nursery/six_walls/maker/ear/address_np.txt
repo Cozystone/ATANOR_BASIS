@@ -1,0 +1,22 @@
+80 lives, 2 tables | seen 0.80 of the things, of what it takes for things 0.83 are | cosine: hundredth, tenth, median, nine tenths, ninety-nine hundredths
+the same thing,  1 looks apart 0.19 0.82 0.99 1.00 1.00 23612
+the same thing,  2 looks apart 0.05 0.72 0.99 1.00 1.00 22986
+the same thing,  4 looks apart -0.09 0.58 0.96 1.00 1.00 21868
+the same thing, 16 looks apart -0.27 0.35 0.84 0.99 1.00 16650
+the same thing, 40 looks apart -0.39 0.21 0.77 0.95 0.99 7776
+two things of one table, same look -0.56 -0.05 0.55 0.87 0.96
+things of two tables -0.71 -0.36 0.22 0.69 0.88
+a place wrongly taken for a thing, with a true one -0.70 -0.38 0.19 0.66 0.88
+the eye64: the same thing 16 looks apart / two things of a table, median cosine 0.75 / 0.41 | by lot 0.47 / 0.26 | straight lines from the piece itself 0.57 / 0.34
+calls [1086 1041], the called one was in view at 0.90 | 28 s
+eight numbers, look x look (as the second sheet) points at the called one 0.556 0.564   mean 0.560
+the eye 64                                     points at the called one 0.560 0.541   mean 0.551
+an eye by lot, 64                              points at the called one 0.504 0.532   mean 0.518
+straight lines from the piece, 64              points at the called one 0.515 0.528   mean 0.521
+eight x eight and the eye 64                   points at the called one 0.550 0.553   mean 0.551
+WHERE it stands, alone                         points at the called one 0.501 0.550   mean 0.525
+eight x eight and where                        points at the called one 0.558 0.571   mean 0.564
+eight x eight and where, half as strong        points at the called one 0.582 0.574   mean 0.578
+the eye 64 and where                           points at the called one 0.563 0.577   mean 0.570
+the eye 64, eight x eight, and where           points at the called one 0.563 0.574   mean 0.568
+straight lines 64 and where                    points at the called one 0.540 0.571   mean 0.555

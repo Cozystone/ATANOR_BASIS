@@ -1,0 +1,21 @@
+200 of own          pair:128:.02:1+three:128:.03:1     ridge 0.0 | 0.98 0.52 0.31 0.09 | 0.02 0.05 || 0.03 nan 0.02
+200 of own          pair:256:.02:1+three:256:.03:1     ridge 0.0 | 0.98 0.83 0.68 0.33 | 0.08 0.21 || 0.06 nan 0.07
+200 of own          sum:64:.03:.4+pair:192:.02:1+three:256:.03:1 ridge 0.0 | 0.98 0.80 0.68 0.35 | 0.12 0.27 || 0.11 nan 0.10
+12 of 6             pair:128:.02:1+three:128:.03:1     ridge 0.0 | 0.98 0.91 0.83 0.52 | 0.35 0.39 || 0.31 0.95 0.03
+12 of 6             pair:256:.02:1+three:256:.03:1     ridge 0.0 | 0.98 0.94 0.91 0.74 | 0.33 0.50 || 0.41 0.96 0.02
+12 of 6             sum:64:.03:.4+pair:192:.02:1+three:256:.03:1 ridge 0.0 | 0.98 0.93 0.84 0.58 | 0.33 0.50 || 0.35 0.96 0.02
+30 of 12            pair:128:.02:1+three:128:.03:1     ridge 0.0 | 0.98 0.88 0.79 0.53 | 0.22 0.38 || 0.35 0.88 0.05
+30 of 12            pair:256:.02:1+three:256:.03:1     ridge 0.0 | 0.98 0.93 0.85 0.66 | 0.35 0.55 || 0.31 0.91 0.04
+30 of 12            sum:64:.03:.4+pair:192:.02:1+three:256:.03:1 ridge 0.0 | 0.98 0.91 0.85 0.61 | 0.36 0.53 || 0.37 0.94 0.05
+200 of 20           pair:128:.02:1+three:128:.03:1     ridge 0.0 | 0.96 0.45 0.30 0.11 | 0.05 0.12 || 0.18 0.85 0.02
+200 of 20           pair:256:.02:1+three:256:.03:1     ridge 0.0 | 0.98 0.70 0.54 0.28 | 0.12 0.24 || 0.35 0.96 0.07
+200 of 20           sum:64:.03:.4+pair:192:.02:1+three:256:.03:1 ridge 0.0 | 0.98 0.68 0.54 0.27 | 0.10 0.24 || 0.41 0.97 0.06
+50, home shares two pair:128:.02:1+three:128:.03:1     ridge 0.0 | 0.98 0.90 0.80 0.47 | 0.22 0.37 || 0.07 nan 0.05 | home itself, changed, hidden: 0.30 0.31
+50, home shares two pair:256:.02:1+three:256:.03:1     ridge 0.0 | 0.98 0.92 0.86 0.63 | 0.29 0.54 || 0.07 nan 0.05 | home itself, changed, hidden: 0.30 0.44
+50, home shares two sum:64:.03:.4+pair:192:.02:1+three:256:.03:1 ridge 0.0 | 0.98 0.92 0.85 0.60 | 0.37 0.64 || 0.10 nan 0.06 | home itself, changed, hidden: 0.23 0.59
+how like the view just before the view now is, same things seen with a little noise (code pair+three 256 ; one-thing picture):
+   looks alike 0.995: code 0.97 (lowest tenth 0.96), picture 0.98 (0.95)
+   looks alike 0.990: code 0.95 (lowest tenth 0.91), picture 0.95 (0.91)
+   looks alike 0.970: code 0.86 (lowest tenth 0.78), picture 0.87 (0.75)
+   looks alike 0.950: code 0.78 (lowest tenth 0.66), picture 0.80 (0.65)
+   looks alike 0.900: code 0.64 (lowest tenth 0.48), picture 0.65 (0.38)

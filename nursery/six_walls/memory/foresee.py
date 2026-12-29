@@ -4,7 +4,7 @@ python foresee.py KINDS LIVES SHEET FILE[:copies] ..      environment as the bra
 import sys, os; ARG = sys.argv[1:]; os.environ.update(CPU='1', CUDA_VISIBLE_DEVICES='-1'); os.chdir('WORK/nursery'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.path.append('../na_check'); sys.argv = ['x', '-']
 import gift, torch, numpy as np, plain_5 as J, anyroom as Y, infant2 as I
 for x in os.environ.get('ROOMFILES', '').split(','): x and __import__(x)
-torch.set_num_threads(int(os.environ.get('TH', 3))); torch.set_grad_enabled(False); OP, A, DEV = gift.OP, I.A, I.DEV; KINDS, N, SHEET = ARG[0], int(ARG[1]), int(ARG[2]); BETA = (0., .1, .3, 1., 3., 1e6); assert not set(KINDS) & set('CESc7'); base = J.load(['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'])
+torch.set_num_threads(int(os.environ.get('TH', 3))); torch.set_grad_enabled(False); OP, A, DEV = gift.OP, I.A, I.DEV; KINDS, N, SHEET = ARG[0], int(ARG[1]), int(ARG[2]); BETA = (0., .1, .3, 1., 3., 1e6); assert not set(KINDS) & set('CESc7z'); base = J.load(['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'])
 def brains(f):
     f, *c = f.split(':'); z = torch.load(f, map_location='cpu', weights_only=False)
     if not isinstance(z, list): p = J.load([f]); p['bank.trust'][:, 0] = float(np.log(.3)); return [(os.path.basename(f)[-12:-3], p)]

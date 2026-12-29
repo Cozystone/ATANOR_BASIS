@@ -1,0 +1,16 @@
+map of the table, mean error in dots 2.4
+threads (24 dots, 12 looks): a thread is one thing 0.912 1 s
+without my own pushes: a thread is one thing 0.889 2 s
+30 dots: a thread is one thing 0.909 3 s
+gathered over 4 looks: a thread is one thing 0.908 4 s
+over 40 looks: a thread is one thing 0.910 5 s
+leftovers only when alike (.6): a thread is one thing 0.913 6 s
+calls 1418, the called one in view 0.90
+as it is                                                       points at the called one 0.566
+threads (24 dots, 12 looks): a thread is one thing 0.912       points at the called one 0.614
+without my own pushes: a thread is one thing 0.889             points at the called one 0.606
+30 dots: a thread is one thing 0.909                           points at the called one 0.612
+gathered over 4 looks: a thread is one thing 0.908             points at the called one 0.595
+over 40 looks: a thread is one thing 0.910                     points at the called one 0.623
+leftovers only when alike (.6): a thread is one thing 0.913    points at the called one 0.618
+17 s

@@ -4,7 +4,7 @@ import sys, os, time, types, traceback, glob, io, contextlib, gc
 NAME, WHERE = sys.argv[1], (sys.argv[2:] + ['cpu'])[0]; HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/') + '/'; BOX = HERE + NAME + '_in/'; os.makedirs(BOX, exist_ok=True); IDLE = 15
 if WHERE == 'cpu': os.environ['CPU'] = '1'; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; rt = types.ModuleType('rt'); rt.__file__ = 'rt.py'; none = lambda *a, **k: None; [setattr(rt, x, none) for x in ('build', 'run', 'launch', 'call', 'go')]; sys.modules['rt'] = rt
 os.chdir(HERE + '../../nursery'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live', HERE + '../hand']; sys.argv = ['x', '-']
-import torch, numpy as np; torch.set_num_threads(4); torch.set_grad_enabled(False)
+import torch, numpy as np; torch.set_num_threads(3); torch.set_grad_enabled(False)
 if WHERE == 'cpu': import plain_5 as J, infant2 as I, roomsS, roomM, roomsQ, roomW, room8n, roomR, roomN, roomL, roomT, roomF, roomO
 else: import anyroom as Y; torch.cuda.set_per_process_memory_fraction(3 / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30))
 class Out(io.TextIOBase):      # everything a job says goes to its own file at once

@@ -1,22 +1,4 @@
-Traceback (most recent call last):
-  File "WORK\nursery\night\live\join_flock2.py", line 14, in <module>
-    sys.path.append('../na_check'); import scene; E_ = J.O1 + J.GV; pl_ = PLACE.split(','); SC = scene.Scene(st, {2: 'all', 5: (E_, E_ + 8)}); ON = torch.cat([torch.tensor([('H' if j_ == 0 else 'M') in x for x in pl_]).float()[:, None].expand(-1, z_) for j_, z_ in enumerate(SC.size)], 1)[:, None]; GO = torch.zeros(3, M); print('places: one table of', SC.numbers(), 'numbers a child, for ever', flush=True)
-                                                       ^^^^
-AttributeError: module 'plain_5' has no attribute 'O1'
-Traceback (most recent call last):
-  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 328, in _recv_bytes
-    nread, err = ov.GetOverlappedResult(True)
-                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
-BrokenPipeError: [WinError 109] �������� �������ϴ�
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "WORK\memory_seat\walk_check2.py", line 4, in <module>
-    import plain_5 as J, kept_board as KB; torch.set_num_threads(2); torch.set_grad_enabled(False); OP = gift.OP; M = 3; p = J.load(['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] * M); p['bank.trust'][:, 0] = float(np.log(.3)); pipe = rf'\\.\pipe\walkcheck_{os.getpid()}'; hear = Listener(pipe, family='AF_PIPE'); ps = subprocess.Popen([sys.executable, '-B', 'night/live/join_flock2.py', pipe, str(M), '7', '2']); C = hear.accept(); assert C.recv() == 'up'; t0 = time.time()
-                                                                                                                                                                                                                                                                                                                                                                                                                                                         ~~~~~~^^
-  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 250, in recv
-    buf = self._recv_bytes()
-  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 337, in _recv_bytes
-    raise EOFError
-EOFError
+places: one table of 2061139 numbers a child, for ever
+span 0 ['lll', '⌂⌂⌂', 'kkk', 'www', '⌂⌂⌂', 'lkr', 'ppp', '⌂⌂⌂'] | largest gap of a log-chance, visit by visit, copy without / with MH / with M: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 / 1.1201 0.0000 0.0000 0.0042 0.0000 0.0000 0.0000 0.0000 / 0.8699 0.0000 0.0000 0.0077 0.0000 0.4484 0.0000 0.0000 | through what the learner is given (its trust not the lived one): 0.0000 2.3176 2.1739 2.7727 0.6518 2.2733 3.8249 1.7204 / 1.1201 3.3651 1.0289 1.2893 0.2938 0.9058 2.1304 0.5228 / 0.8699 0.4965 1.4273 1.8428 0.5918 1.0092 0.9607 0.1704 | 16 s
+span 1 ['⌂⌂⌂', 'kkk', 'lll', '⌂⌂⌂', 'www', 'ppp', 'rrr', '⌂⌂⌂'] | largest gap of a log-chance, visit by visit, copy without / with MH / with M: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 / 0.0000 0.0000 0.0351 0.0000 0.1908 0.0000 0.3920 0.0000 / 0.0000 0.0000 0.3345 0.0000 0.0820 0.0000 0.9058 0.0000 | through what the learner is given (its trust not the lived one): 0.0712 0.7280 0.8283 0.5593 0.7868 1.1446 0.7072 1.3330 / 0.1139 2.5359 3.1596 3.1529 0.5861 1.1117 0.6815 0.2932 / 0.6024 0.7145 2.8568 2.8564 1.1106 1.0510 0.9732 0.9670 | 30 s
+places: how much was called back at the door 0.00 0.21 0.22 | at all the other looks of a visit together 0.000 0.062 0.116

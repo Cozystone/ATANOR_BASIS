@@ -1,0 +1,9 @@
+== at home all day, half a day (way gone 2.24)
+  home  spread of the surprise 0.042 | comes again in another life (length): surprise 0.006 (12)   worth 0.832 (11)   feeling 0.018 (118)   all three 0.026 (123) | core 0.033 rest 0.017 | does the way gone so far still help here (cosine, mean over lives) +0.033 | 88 s
+  new   spread of the surprise 1.081 | comes again in another life (length): surprise 0.018 (279)   worth 0.226 (296)   feeling 0.060 (430)   all three 0.087 (596) | core 0.073 rest 0.151 | does the way gone so far still help here (cosine, mean over lives) -0.006 | 185 s
+== at home all day, a day (way gone 3.04)
+  home  spread of the surprise 0.039 | comes again in another life (length): surprise 0.017 (8)   worth 0.888 (12)   feeling 0.036 (103)   all three 0.050 (104) | core 0.064 rest 0.036 | does the way gone so far still help here (cosine, mean over lives) +0.025 | 279 s
+  new   spread of the surprise 1.067 | comes again in another life (length): surprise 0.013 (278)   worth 0.225 (309)   feeling 0.087 (464)   all three 0.100 (599) | core 0.089 rest 0.157 | does the way gone so far still help here (cosine, mean over lives) -0.005 | 366 s
+== in new rooms all day, half a day (way gone 3.55)
+  home  spread of the surprise 0.056 | comes again in another life (length): surprise 0.001 (75)   worth 0.818 (20)   feeling 0.031 (218)   all three 0.025 (262) | core 0.019 rest 0.037 | does the way gone so far still help here (cosine, mean over lives) -0.008 | 469 s
+  new   spread of the surprise 0.553 | comes again in another life (length): surprise 0.007 (259)   worth 0.003 (115)   feeling 0.038 (191)   all three 0.022 (351) | core 0.012 rest 0.041 | does the way gone so far still help here (cosine, mean over lives) -0.003 | 576 s

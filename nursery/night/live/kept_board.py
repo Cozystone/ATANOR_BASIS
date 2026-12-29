@@ -34,14 +34,22 @@ def board_of(J):
             out = out + tau[..., v].transpose(1, 2)[..., None, None] * ((fade.clamp(max=0).exp() * low * w.transpose(2, 3))[:, :, :, None] * H_ @ e[:, :, None])
         return (out * 3 ** .5 * LOUDP).transpose(1, 2).reshape(M, T * b, K + 1, Q)
     return board
-def use(E, J):
-    import gift, rt; here = Path(E.HERE); s = kept_engine.kernels((here / 'learn.cu').read_text()); E.LEARN = rt.build(s, ('-maxrregcount=160',))
+def pulled(src):      # (12-30 07:35, after life_home/kept_pull.py) push(.., pull=copies x looks x lives x 4): what her ear added to the leaning of the hand at that look ; it counts in the chance of the act, and only the brain is pushed
+    for a, c in (('const int* rests, const float* LD, float* DLD) {', 'const int* rests, const float* LD, float* DLD, const float* PL) {'),
+        ('for (int c = 0; c < 4; c++) mx = fmaxf(mx, l[c] * sc); for (int c = 0; c < 4; c++) { p[c] = expf(l[c] * sc - mx); sm += p[c]; }', 'float ea[4] = {0, 0, 0, 0}; if (rests[m] & 8) for (int c = 0; c < 4; c++) ea[c] = PL[(size_t)row * 4 + c]; for (int c = 0; c < 4; c++) mx = fmaxf(mx, l[c] * sc + ea[c]); for (int c = 0; c < 4; c++) { p[c] = expf(l[c] * sc + ea[c] - mx); sm += p[c]; }'),
+        ('float k = expf(l[a] * sc - mx - logf(sm) - lp0[row])', 'float k = expf(l[a] * sc + ea[a] - mx - logf(sm) - lp0[row])')): assert src.count(a) == 1, (src.count(a), a); src = src.replace(a, c)
+    return src
+def use(E, J, pull=False):      # pull=True: the push takes what the ear added (pull=..) ; False: everything as it was before 07:35
+    if any('~' in x for x in J.PAT): import sys; from give_push import fold_kept; fold_kept(sys.modules[__name__], J)      # (12-30 07:20) na's folded voices (three senses together, GIFTDIR=pair_push): their cells are laid out here too ; with her ten voices of two nothing is changed
+    import gift, rt; here = Path(E.HERE); s = kept_engine.kernels((here / 'learn.cu').read_text()); s = pulled(s) if pull else s; E.LEARN = rt.build(s, ('-maxrregcount=160',))
     if not E._four: E._four.append(rt.build(s, ('-maxrregcount=160', '-DTK=4')))
     b = (gift.G / 'bank.cu').read_text(encoding='utf-8'); a = 'for (int i = 0; i < Q * CB; i++) S[i] = 0.f; float pw'; assert b.count(a) == 1; b = b.replace(a, 'for (int i = 0; i < Q * CB; i++) S[i] = on ? SS[((size_t)id * T * GB + g) * Q * CB + i] : 0.f; float pw')
     assert E.GV > 16 and not getattr(J, 'AWAKE', 0), 'made for the board: how much every voice was heard must be told by the life, and be the same for every choice'; E._bank.clear(); E._bank.update({tk: rt.build(b, (f'-DTK={tk}', f'-DGB={E.GB}', '-DGIVEN')) for tk in (3, 4)})
     l = (here / 'lead.cu').read_text(); a = 'for (int i = 0; i < 16; i++) D[i] = 0.f;'; assert l.count(a) == 1; E.LEADS = rt.build(l.replace(a, 'for (int i = 0; i < 16; i++) D[i] = L[(((size_t)m * T) * b + life) * 16 + i];'))
     p = source('push'); E.board_kept = board_of(J)
-    for old, new in (('FT=None):', 'FT=None, start=None, nofeel=None):'), ('((opts & STILL) > 0).int() + 2 * ld_.int(),', '(((opts & STILL) > 0).int() + 2 * ld_.int() + (0 if nofeel is None else 4 * nofeel.int())).contiguous(),'),
+    if pull:
+        for old, new in ((' clip, FIRM, DZU, DZK, DO, ((opts & STILL) > 0).int() + 2 * ld_.int(), LD, DLD, block=128)', ' clip, FIRM, DZU, DZK, DO, ((opts & STILL) > 0).int() + 2 * ld_.int(), LD, DLD, (e(1) if pull is None else pull.contiguous()), block=128)'),): assert p.count(old) == 1, (p.count(old), old); p = p.replace(old, new)
+    for old, new in (('FT=None):', 'FT=None, start=None, nofeel=None, pull=None):'), ('((opts & STILL) > 0).int() + 2 * ld_.int(),', '(((opts & STILL) > 0).int() + 2 * ld_.int() + (0 if nofeel is None else 4 * nofeel.int()) + (0 if pull is None else 8)).contiguous(),'),
         ('HS[:, 0] = 0;', "HS[:, 0] = 0 if start is None else start['h'];"),
         ('q, SS, E = e(M, N, K, Q), e(M, b, T, Q, P), e(M, N, Q);', "q, SS, E = e(M, N, K, Q), e(M, b, T, Q, P), e(M, N, Q); SS[:, :, 0] = 0 if start is None else start['S'];"),
         ('q2, SS2, EE2 = e(M, N, TK, Q), e(M, b, T, Q, P), e(M, N, Q);', "q2, SS2, EE2 = e(M, N, TK, Q), e(M, b, T, Q, P), e(M, N, Q); SS2[:, :, 0] = 0 if start is None else start['S2'];"),

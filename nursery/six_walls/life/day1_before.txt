@@ -1,0 +1,14 @@
+day1, 12-30, written before it goes to the door (seat life).  The first day of learning in a home where everything carries: ga's house of 07:08 (belly .05, food moves at one touch in 8, one move in four goes under a glass for 60 looks, she may take once (a hand on an open thing that is not the food closes the food), whoever answered is busy for 4 looks, what he tells is true and only of what she can have), her new ear and mouth in one sheet (mouth/ear_memory.py), every look by one_child.Being.look, food going round one way.
+Sixteen copies, dice 91, 8 parts of 6,144 looks, trainer home_life11.py (what the ear added to the hand is in the lesson, and only the brain is pushed), walker home_flock5.py.
+  1-4 the child with her memory   5-8 birth 4283   9-12 birth 4284   13-16 birth 4285 (these with a newborn memory)
+  in every four:  ㅏ core still, ㅑ core still, ㅏ core free, ㅑ core free     (ㅏ red yellow blue, ㅑ red blue yellow)     law turn*5+grow+news, with or without @still
+Beside them, all links still: the same four births, both ways round, 8 lives each, as many looks, the same home and dice (home_flock5.py TRY).
+Asked (the lead, 07:09): does the call stay or grow (the first one and the later ones) ; does she live better than the twin whose links stand still ; is childhood within .01 ; and, in the evening, when food has left, is the first other thing the food.
+Lines:
+  A the call       every copy with its own links, memory, ear and home as they are at the end of the day, 48 lives each: 300 looks in which nobody calls, then a visitor.  First call .70 or more and later ones .80 or more in 14 of 16, and in the mean of a birth not more than .05 under its still twins
+  B better         wholeness in part 8 at .02 or more above the still twins of the same birth and way round, 12 of 16
+  C childhood      every copy -.01 or better in the mean, no kind of room under -.05
+  D the order      in part 8 the first other thing is the food at .15 or more above the still twins, 12 of 16 ; and in the links (order.py: home never seen, newborn memory) the ㅑ copy leans above the ㅏ copy in all 8 pairs, the means .60 apart
+  E it still hears the learnt brains, frozen, in new lives: the deaf twin at .05 or more under the whole in the mean of each birth.  A day must not teach her to stop her ears
+  F the core       free stands beside still if it is not worse by more than .02 in wholeness, .05 in calls, .01 in childhood
+I expect: A 6 in 10, B 6, C 8, D 7, E 6, F 5 in 10.

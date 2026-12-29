@@ -1,3 +1,61 @@
 room: waiting, place 6 of 6 (106 of 116 GB committed, card 11.8 GB)
 room: waiting, place 5 of 7 (104 of 116 GB committed, card 10.1 GB)
 room: waiting, place 4 of 8 (94 of 116 GB committed, card 6.6 GB)
+room: in (92 of 116 GB committed, card 6.7 GB, need 3.5/3)
+== slope, ten voices
+sheets 16 16 numbers of a brain 281714
+birth 0 | walking on the card against double numbers 8e-06 | push against the true slope: worst wire hand.prior 2e-05 | the trust 0e+00
+birth 1 | walking on the card against double numbers 1e-05 | push against the true slope: worst wire val.bias 3e-05 | the trust 0e+00
+two brains of 128 lives: walking 3.5 s, one push 0.21 s, card memory at most 1.71 GB
+two brains of 128 lives: walking 3.3 s, one push 0.13 s, card memory at most 1.72 GB
+== slope, twenty-three
+sheets 16 16 numbers of a brain 281753
+birth 0 | walking on the card against double numbers 1e-05 | push against the true slope: worst wire gate.bias 6e-05 | the trust 0e+00
+birth 1 | walking on the card against double numbers 1e-05 | push against the true slope: worst wire pre.weight 2e-05 | the trust 0e+00
+Traceback (most recent call last):
+  File "WORK\na_check\check_sheets.py", line 18, in <module>
+    with torch.no_grad(): E.push(th_, X, a, LP, V, V, FE, mk, hand, torch.zeros(M, T, B, 24, device=DEV), EL, EW, opts, FT=FT)
+                          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK\nursery\fast9\engine.py", line 271, in push
+    if near is not None:
+    
+  File "WORK\nursery\fast9\engine.py", line 225, in board
+    if t: torch.baddbmm(gs, DD[:, t, :, H:], Wb, out=cr); torch.bmm(DD[:, t, :, :H3], Wcrz, out=dR)
+                                                                                  ^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 22.00 MiB. GPU 0 has a total capacity of 15.92 GiB of which 11.35 GiB is free. 3.00 GiB allowed; Of the allocated memory 2.87 GiB is allocated by PyTorch, and 117.09 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+== CAN and three more
+07:08:38 patches ['L', 'P', 'LL', 'LP', 'LA', 'LS', 'PA', 'PS', 'LE', 'PE', 'LPA~64', 'LPS~64', 'LPE~64', 'LAS~64', 'LAE~64', 'LSE~64', 'PAS~64', 'PAE~64', 'PSE~64', 'ASE~64', 'LLP~64', 'LLA~64', 'LLS~64'] cells 1196 | numbers of fast memory 14623 | MET 1 AWAKE 0
+had to take one, by looks 1-8 9-16 17-32 33-64 65-128 || by the hand, the last of these
+  CAN    one5 4283 twos    0.34 0.43 0.54 0.62 0.68 || 0.47
+  CAN    one5 4283 threes  0.37 0.42 0.59 0.71 0.78 || 0.63
+  CAN    one5 4284 twos    0.35 0.37 0.45 0.54 0.58 || 0.45
+  CAN    one5 4284 threes  0.34 0.42 0.56 0.77 0.85 || 0.73
+  CAN    one5 4285 twos    0.35 0.41 0.53 0.64 0.70 || 0.66
+  CAN    one5 4285 threes  0.37 0.42 0.59 0.81 0.89 || 0.81
+  CAN    one5 4286 twos    0.35 0.40 0.50 0.58 0.64 || 0.41
+  CAN    one5 4286 threes  0.32 0.42 0.56 0.76 0.84 || 0.64
+  SCN    one5 4283 twos    0.34 0.34 0.38 0.43 0.50 || 0.35
+  SCN    one5 4283 threes  0.31 0.37 0.43 0.56 0.64 || 0.49
+  SCN    one5 4284 twos    0.33 0.36 0.41 0.41 0.43 || 0.36
+  SCN    one5 4284 threes  0.32 0.35 0.41 0.60 0.74 || 0.61
+  SCN    one5 4285 twos    0.34 0.38 0.37 0.42 0.44 || 0.41
+  SCN    one5 4285 threes  0.36 0.38 0.42 0.64 0.75 || 0.60
+  SCN    one5 4286 twos    0.32 0.35 0.37 0.42 0.44 || 0.30
+  SCN    one5 4286 threes  0.35 0.36 0.43 0.55 0.69 || 0.49
+  PLN    one5 4283 twos    0.35 0.38 0.49 0.56 0.60 || 0.42
+  PLN    one5 4283 threes  0.35 0.47 0.73 0.83 0.82 || 0.74
+  PLN    one5 4284 twos    0.39 0.53 0.75 0.84 0.85 || 0.79
+  PLN    one5 4284 threes  0.41 0.59 0.82 0.88 0.89 || 0.83
+  PLN    one5 4285 twos    0.32 0.37 0.43 0.46 0.52 || 0.47
+  PLN    one5 4285 threes  0.35 0.48 0.78 0.93 0.92 || 0.86
+  PLN    one5 4286 twos    0.36 0.42 0.50 0.55 0.61 || 0.44
+  PLN    one5 4286 threes  0.38 0.47 0.75 0.89 0.90 || 0.77
+  SPB    one5 4283 twos    0.32 0.31 0.33 0.34 0.34 || 0.29
+  SPB    one5 4283 threes  0.35 0.34 0.39 0.57 0.73 || 0.52
+  SPB    one5 4284 twos    0.34 0.34 0.33 0.33 0.34 || 0.30
+  SPB    one5 4284 threes  0.34 0.34 0.43 0.64 0.76 || 0.62
+  SPB    one5 4285 twos    0.33 0.34 0.35 0.33 0.33 || 0.32
+  SPB    one5 4285 threes  0.35 0.34 0.41 0.61 0.81 || 0.69
+  SPB    one5 4286 twos    0.32 0.33 0.33 0.33 0.34 || 0.28
+  SPB    one5 4286 threes  0.34 0.36 0.41 0.59 0.75 || 0.53
+07:09:31 END 53 s

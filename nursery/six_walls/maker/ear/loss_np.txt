@@ -1,0 +1,13 @@
+names said after a touch 6569 | the eye saw no change 0.099 | at the right thing 0.871 | at a place that it took for a thing and is none 0.012 | at another thing 0.018
+calls 1418, the called one in view 0.90
+as it is                                                       right 0.566 (of those in view 0.627), points at a place that is no thing 0.073
+told the right place of the touch                              right 0.578 (of those in view 0.640), points at a place that is no thing 0.070
+told which thing is which, touch as the eye saw it             right 0.733 (of those in view 0.812), points at a place that is no thing 0.051
+told which thing is which, and the touch                       right 0.749 (of those in view 0.830), points at a place that is no thing 0.042
+each thing always with its own mean look, touch as the eye saw it right 0.717 (of those in view 0.795), points at a place that is no thing 0.058
+the same, and the touch told                                   right 0.731 (of those in view 0.809), points at a place that is no thing 0.058
+likeness of a thing with itself 16 looks later (median, tenth), by what changed meanwhile:
+  film frames gone by        0-1: 0.89 0.46 (529) | 1-3: 0.87 0.41 (2102) | 3-6: 0.87 0.41 (2690) | 6-12: 0.86 0.38 (3370) | 12-99: 0.83 0.38 (1476)
+  turned by (degrees)        0-3: 0.97 0.65 (2838) | 3-10: 0.86 0.38 (1805) | 10-30: 0.82 0.34 (3218) | 30-90: 0.77 0.31 (2140) | 90-181: 0.67 0.12 (166)
+  stands elsewhere by (cm)   0-0.5: 0.99 0.87 (1722) | 0.5-2: 0.91 0.56 (1061) | 2-5: 0.88 0.51 (1341) | 5-10: 0.84 0.40 (1150) | 10-99: 0.77 0.29 (4893)
+  still lying flat both times 0.611 else 0.80 | all: nothing changed (0-1 frames, under 3 degrees, under half a cm) 1.00 0.92 | 8 s
