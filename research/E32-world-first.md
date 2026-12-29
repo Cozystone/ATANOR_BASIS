@@ -1362,3 +1362,35 @@ How it slipped through: the baseline came from a file, not from the program unde
 - Ticks: covered, not erased.  Practice births 2001 to 2032 (watcher B): more than .1 behind right after one minute of ticks 26 of 32, after an hour of quiet 6, two hours 1, four hours 0 ; also after a full hour of ticks 32, 3, 1, 0.  Unseen births: 8 of 24 still behind after an hour of quiet, none after an hour of the usual life with songs.
 - `year_bare.c` is the loop of the year sheet (`loop3.h`, how 7), and the year sheet had already said .77 / .85 for day 100: **my .62 contradicted my own sheet the whole day.**  Watcher B withdraws the matching point of its first verdict too: with the level keeper switched off in the quiet the old loop is not better (−.010, error .005, day 30).
 - 5001 to 5024 are used up as unseen births.
+
+### 18:17 The next gear goes to a debate
+
+Seven agents, three drawings from three starting points (one law ; how living things do it ; change the world and not the loop), each attacked by another, one judge.  Asked for: what is learnt decides the hand, and what the hand does is what is learnt, by form ; no more hand-written lines than the present eight ; a room in which choosing is worth something, priced first.  Folder `core/next/`.  Practice births only.
+
+### 21:06 The founder answers: let the agents agree, and is it going well?
+
+«그건 에이전트들한테 물어봐서 합의해봐. 그리고 잘 되고있는거야?»  The fork (the ring with eight hand-written when-then lines, or the howl with one) goes to a debate: three sides and one outside eye, each with its own small checks, one round of answers, then a mediator (`core/next/agree/`).  The same five are asked, each by itself, whether the whole project is going well, because my own answer may be too kind.
+
+### 18:17 to 21:00 Three drawings of the next gear, each attacked by another agent
+
+Papers: `core/next/papers/` (three drawings, three attacks).  Practice births 2001 to 2048 only.  The judge is still at work.
+
+| drawing | what it is | after the attack |
+|---|---|---|
+| one law (`next/one_law/shaft.h`) | "no sound, no moment" is the only when-then line ; the limbs do what is foretold of them ; a box with 24 places that sings on only if it is answered | **broken.** An answer one look late (.13 s) turns it round: 1.15 deep, a lottery 1.72.  Written as a reward ("something sounded") every digit is the same.  A plain list does better at everything.  Worth keeping: why it climbs at all (several tries from an unmoved state) and so why `core/self` could not |
+| world (`next/world/wakes.c`) | the ring unchanged ; whoever its hand went along with in the dark is awake by day | **broken.** The maker's timetable does the sorting: let the strangers change at the same hour as the others and its own life is worse than a lottery (.58 against 1.25).  A doorkeeper without hand or being does as well or better |
+| living (`next/living/gear6.h`) | while somebody else sounds the hand no longer rests: it gets what the quick wires foretell less what the slow wires foretell, and the toys only go on while they are pushed in step | **stands, inside narrow limits** |
+
+The one that stands, counted again by me from its result files (settled likeness on the four new tunes after an hour, 48 births ; room B holds harder things that cannot be known):
+
+| life | room A | room B |
+|---|---|---|
+| its own | **.485** | **.388** |
+| lottery | .256 (own better in 48 of 48) | .255 (43 of 48) |
+| the other birth's life | .173 (48) | .134 (48) |
+| perfect chooser | .584 | .584 |
+| **a tape recorder with the same hand** | **.523** (own better in 10) | **.453** (own better in 13) |
+
+Both cuts hold in its silent room: learning off, the hand can no longer let go ; hand held, every wire stands still bit for bit after at most 20 s.  It is the first time in this line that choosing was worth something and the loop's own choice was better than a lottery.
+
+What its attacker found, and I take over: (1) when its bells change it can hear its own strokes as somebody else and learn them (one birth for 149 minutes) ; a mend without a new line exists (`next/living/broken/gear6p.h`).  (2) All tunes are equally loud ; with loudness from .6 to 1.8 the gain is gone (.476 against .517 over all eight tunes).  (3) It wants answers one or two looks late ; at four it is no better than a lottery.  (4) On a shelf that stays the same the choice fades within hours.  (5) The line count is 8 to 8 or 9, not 8 to 7.  (6) Quick less slow is half of learning progress: nothing is paid, but rule 5 is touched.  (7) A chooser that is simply told which toys are new does better.

@@ -1,0 +1,111 @@
+TRIES (world folder), in order, all on practice births 2001..2016 unless said ; times Korea
+1  curve.c   : how many hearings (20 s each) until the unchanged hand can go along with a thing that has hidden.  1 tone 1, 2 tones 2, 3 tones 2-3, 4 tones 3, 6 tones 3-4, 8 tones 8-12+.  Fine.
+2  price.c   : one thing after another, hand held.  24 things of which 18 never the same, 2 h : by lot 1.1 of 6 known, in turn 1.7, always the same 1.0, best oracle 4.6.  16 of which 8 : 3.25 / 5.6.  32 all knowable : 4.6 / 8.1.  So with many things that can never be known choosing is worth much.
+3  life.c first form (wood: a thing the hand meets and loses bolts and is heard ; one it stays with 3 s is gone for ten minutes).  Reach over 8 looks: almost nothing is ever met by chance (0 to 8 runs in 2 h).  BAD.
+4  life.c reach 4 looks : 14 to 50 runs in 2 h.  Too few.  BAD.
+5  life.c reach 2.5 and 3 looks, hold 16 and 24 : 60 to 140 runs ; own hand .12 to .69 known of 6, by lot .31 to .50, in turn .25 to .75 : NO GAIN from its own hand.  What is known is gone for ten minutes and forgotten ; three quarters of all chance meetings are with things that can never be known.  BAD: a room that takes away what is known teaches nothing that lasts.
+6  lamp.c    : by day are up those things with which the hand went along in the dark before (more than half of the work) ; all at once.  First births: what is up is something that can be known in .72 to .95 of the cases (by lot .25, learning off .0 to .57).  But only about one thing at a time is kept up, and at the end no more is known than by lot (inside .19 to .39 against .28 to .45).  It holds on to what it knows and hears nothing else.  Perfect knowledge, 4 at once: 2 to 4 of 6 ; 6 at once: 0 to 1.  BAD as it stands: "known stays" is a trap.
+7  round.c   : every thing leads to one other (drawn by lot when the wood was made) for the one who goes along with it ; half lost: the same again ; strayed: any.  K 64,128,256, never-the-same 0 or a third, FAR .5 or .8, 16 births, 2 h.  Own hand 6.4 / 9.6 / 15 known, by lot 6.1 / 10.8 / 11.9 ; with a third never the same 3.8 to 8.8 against 5.2 to 8.4.  Perfect (12 easiest in turn) 15.3 against 10.8 by lot at K 128.  NO GAIN: without things that spoil the hearing a lottery is as good as anything (what is heard of one thing serves for others), and the own life goes round among too few.  BAD.
+8  walk.c    : by day it hears the one it is with ; in the dark all go on unheard ; at dawn it is still with the same one if its hand went along with it (more than .35 of the work), else with anybody by lot ; a still hand is with nobody.  Some walkers have six gaits of their own and go through them day after day, the others never go the same way twice.  16 births, 2 h, K = 16 walkers of which 2 have a way of their own (12 gaits): own hand 3.25 (.42) known ; by lot 1.12 (.22) ; in turn .81 (.23) ; always the same one 1.62 (.48) ; perfect knowledge 4.31 (.27) and 4.19 ; the sounds of another birth in the same wood 2.88 (.33) ; the numbers of another birth in another wood 1.06 (.37) ; learning off .06, hand held 0 (wires moved 0.0000).
+             24 walkers, 1 good: 2.12 / .50 / .56 / .12 / 4.12 / copied sounds 2.38 / copied numbers .38.   24 walkers, 3 good (18 gaits): 3.19 / .94 / 1.94 / .75 / 4.38-4.56 / 3.69 / 1.69.
+             FIRST ROOM IN WHICH ITS OWN HAND IS WORTH SOMETHING (three times the lottery, three quarters of perfect knowledge).
+9  company.c : the walk with one law and no number: at dawn it is with the one with whom its hand went along most in the dark, argmax sum(hand . place), if more than nothing (law 1).  Also law 0 (walk.c) and law 2 (nearer to him than a hand lying still would have been, else by lot).  16 walkers, 2 of them with six gaits, 14 never the same twice ; 16 births, 2 h, known of 12.
+             law 1 : own 3.06 (.35) ; by lot .75 (.17) ; in turn .94 (.23) ; always the same 1.25 (.53) ; perfect 4.31 (.27), 4.19 (.28) ; copied sounds 3.62 (.33) ; copied numbers 1.06 (.37)
+                     rival hands: striking anything .69 (.24) ; echo of what it heard 1.44 (.36) ; the hand of a twin that never learns 1.38 (.22) ; a mindless straight-line fitter of this day's sound 4.12 (.31)
+                     learning off 0.00 ; hand held 0.00, wires moved 0.000 ; tape instead of wires, same learning: own 4.38 (.20), by lot 1.50 (.30), perfect 4.50 (.20), learning off 0.00
+             law 0 : own 3.12 (.33), by lot .69, perfect 4.31, copied sounds 3.38, copied numbers 1.25, fitter 3.81.   law 2 : own 2.38 (.44), by lot .75, copied sounds 2.56, fitter 3.81.
+             GOOD.  Law 1 is kept: no threshold, no lottery, no clause for the still hand.
+10 company.c with ROAD (a walker gets as far on his road as the hand went along with him, the next gait comes when he has got there) and PAST (before this life every being heard another half of the gaits, 2 or 4 times each).  16 births, 2 h.  Own / by lot / copied sounds of another birth in the same wood / copied numbers:
+             road 3.69 / .75 / 3.81 / 1.12 ; road + past 2 : 3.75 / .94 / 3.88 / .94 ; road + past 4 : 4.38 / 1.25 / 3.94 / 1.31 ; past 4 without road 4.19 / 1.00 / 4.06 / 1.25.
+             Against a strict copy (the very sounds another birth in this wood brought up) its own life is worth NOTHING more, in five rooms of five (-.56, -.12, -.12, +.44, +.12, errors .3 to .46).  Clear by form: what is worth hearing here is the same for all, a copy of a well chosen life is a well chosen life.
+11 short lives (.25 and .5 h) after a past of 4 or 8 hearings of another half of the gaits for every being, 4 walkers 1 rich, with and without road, 48 births: own minus strict copy .00 (.18), -.10 (.12), -.12 (.19), -.10 (.23), -.23 (.18), -.17 (.12), -.06 (.20), -.06 (.21).  NOTHING, eight times of eight.  Own minus lot +.69 to +1.98, own minus copied numbers +.83 to +1.81.
+12 dull walkers (one gait for ever) among them.  THE NUMBER-FREE LAW FALLS INTO THE TRAP: 16 walkers, 2 rich, 2 dull : it ends with a dull one in nearly every birth (late 1.00) and knows .19 (.14) of 12, LESS than by lot (.81) ; 6 dull: .06 against .50.  The fitter's hand falls into it too (1.88, .38).  Road alone does not help (.50, .06).
+             With road and a home at its end (home 4 or 12 days) the trap is gone: 2 dull: 1.00 (.26) and 1.50 (.39) against .75 and .69 by lot ; 6 dull: 1.75 (.35) and 1.94 (.31) against .62 and .38 ; perfect 3.56, 2.75, 3.62, 2.31.
+13 road and home at its end for 1, 2 or 4 days ; known, own / by lot / perfect (rich in turn) / the fitter's hand ; 16 births, 2 h :
+             16 walkers 2 rich 0 dull : 1.62/.75/4.81/2.69 ; 1.81/.88/3.81/2.25 ; 2.12/.94/4.19/2.50
+             16 walkers 2 rich 2 dull : 2.25/.62/4.50/2.00 ; 1.62/.81/4.50/1.88 ; 1.00/.75/4.00/2.00
+             16 walkers 2 rich 6 dull : 1.81/.62/4.12/2.25 ; 2.25/.62/4.00/2.31 ; 1.75/.62/4.38/1.69
+              8 walkers 2 rich 2 dull : 2.94/1.31/5.12/3.44 ; 3.44/1.31/4.50/3.56 ; 3.00/1.12/4.69/3.69
+             16 walkers 4 rich 4 dull : 3.38/1.94/4.69/3.44 ; 2.88/2.62/5.06/3.38 ; 3.44/2.25/4.75/4.56 (of 24)
+             The trap is gone in all, its own hand is worth 1.1 to 3.6 times the lottery.  Most is lost in looking for the next one among those who never go the same way twice (a whole day each).
+14 length of day and night in the room with roads and home for a day (the share of a night's way is now at most 1), own / by lot / perfect, 16 births:
+              8 walkers, 2 rich, 2 dull: 50+30 looks 2.06/.56/3.81 ; 76+30 3.00/1.44/3.88 ; 76+60 2.19/1.00/3.75 ; 100+40 3.12/.88/4.00 ; 152+40 3.44/1.38/4.50 ; 152+60 3.69/1.44/4.88 ; 152+100 2.31/1.31/4.50
+             16 walkers, 2 rich, 2 dull: 1.69/.75/3.94 ; 2.38/.50/4.44 ; .88/.94/3.75 (no gain) ; 1.69/.94/4.62 ; 2.12/.62/4.44 ; 2.44/.56/4.06 ; 1.38/1.25/4.38 (no gain)
+             Kept 152+60 as it was from the start.
+15 one when-then line of the loop taken out at a time (ring_less.h), room with roads, 8 walkers 2 rich 2 dull, 16 births, own / by lot / perfect:
+             all eight lines 3.69/1.44/4.88 ; without 5b (the .98 cut) 3.44 (.52)/1.00/4.38 ; without "hand still for 8 looks" 2.06/.94/3.62 ; without the settling in its own turn 2.75/1.19/4.25 ; without "strike again after 8 looks" 2.94/1.25/4.50 ; three at once (cut, still, settling) 2.62/.94/3.62 ; without "the hand rests when somebody else sings" 0.00/0.00/0.00 (it never learns) ; that and "still" together .19/.06/.88.
+             Learning off 0 to .19 and hand held 0 to .12 in all, wires moved 0.000 in both.
+             So in this room 5b can go: it was put in for an hour alone in a silent room, and here a hand that can move at all is never left alone longer than a night.
+16 BIG TABLE, 48 births (2001..2048), 2 h, the ring without 5b (= gear/ring.h, seven when-then lines, checked: same numbers to the last digit) ; known of 12 (error)
+   ROOM A, the number-free law, 16 walkers: 2 with six gaits, 14 never the same twice
+             own 3.98 (.21) ; by lot .79 (.12) ; in turn .96 (.16) ; always the same .85 (.22) ; perfect 4.40 (.16) ; copied sounds 4.02 (.18) ; copied numbers 1.00 (.21)
+             rival hands: anything .85 (.13) ; echo 1.40 (.19) ; never-learning twin 1.10 (.16) ; straight-line fitter of the day 4.40 (.16) ; tape instead of wires: own 4.73 (.16), lot 1.50 (.17), perfect 4.88 (.13), off 0.00
+             learning off 0.00 ; hand held 0.00 ; both from birth wires moved 0.000
+             cut after one hour: learning off: with one it can know in the last half hour .27 of the days (whole: .92) ; hand held: silent, wires moved 0.000000 after the first dawn
+             after one hour all it knows go away and others come: whole 3.10 (.19) known of the new 12, .88 of the last days with one of them ; learning off .25 (.09), .13 = the lottery
+             all eight lines: own 3.60 (.19), lot .73 (.11), perfect 4.29 (.15), off 0.00, held 0.00.
+   ROOM B, roads and home for a day, 8 walkers: 2 with six gaits, 2 dull, 4 never the same twice
+             own 3.10 (.24) ; by lot 1.29 (.15) ; in turn 1.02 (.15) ; always the same 1.19 (.25) ; perfect 4.27 (.22) ; copied sounds 3.23 (.26) ; copied numbers 1.02 (.17)
+             rival hands: anything 1.02 ; echo 1.44 ; never-learning twin 1.17 ; fitter 3.31 (.23) ; tape: own 3.50 (.19), lot 1.94 (.19), perfect 5.25 (.16), off .04
+             learning off .04 ; held 0.00 ; cut after an hour: off .28 of the last days with a knowable one (whole .66, lottery .25) ; held: silent, wires moved 0.000000
+             others come after one hour: whole 2.15 (.20), .65 of the last days ; off .31 (.09), .23.   Eight lines: own 3.08 (.24), lot 1.12 (.13), perfect 4.52 (.23).
+17 A DAY OF LIFE, 24 h, room A, every two hours all it could know go away and others of the same kind come ; 48 births ; known of the 12 then present, at the end of each two hours:
+             own     4.0 4.1 4.5 4.4 4.5 4.3 4.5 4.6 4.5 5.0 4.6 4.8   (no tiring, no wearing out)
+             by lot  0.8 1.4 1.1 1.4 1.6 1.6 1.4 1.6 1.3 1.7 2.1 1.3
+             perfect 4.4 3.8 4.4 4.5 4.2 4.6 4.7 4.7 5.0 4.9 4.8 4.8
+             learning off 0.0 all through.
+18 hiss in the room (a tune has .5 in every ear), room A, own / lot / perfect / fitter's hand: .02: 3.96/.88/4.23/4.40 ; .05: 2.35/.65/3.56/3.29 ; .1: .75/.29/2.67/2.27 (WEAK: the hand is no longer good enough to keep company).  Room B, .05: 1.98/.92/3.08/2.54.
+             With hiss .1 and the hand held the wires moved .022 (whole life 4.45): so "hand cut, wires stop" is exact only while the hiss stays under the whisper the loop takes for somebody.
+19 eight hours, 48 births: room A own 4.96 (.17), lot 2.02 (.18), perfect 4.90 (.15), copied sounds 4.94 (.19), off .04 ; gaits its own hand can go along with: own 3.58 (.11), lot .25 (.07), perfect 3.88 (.12).
+             room B own 4.73 (.25), lot 1.52 (.19), perfect 5.81 (.23), copied sounds 4.48 (.27), off .06 ; hand 2.52 / .31 / 3.73.
+20 room A with other numbers of walkers, 48 births, 2 h, own / lot / perfect: 8 walkers 2 rich 4.48/1.44/4.29 ; 16 w 1 rich 3.56/.46/4.02 (of 6) ; 16 w 4 rich 4.38/2.35/4.77 (of 24) ; 32 w 2 rich 3.40/.69/4.56 ; 60 w 2 rich 2.98/.38/4.77 ; 16 w 8 rich 5.96/3.50/5.73 (of 48) ;
+             everybody knowable (16 of 16): 8.02/7.10/6.85 (of 96: no gain in what it knows, +.92 (.63)) but its hand can go along with 3.35 against 1.83 by lot.
+             ONE dull walker: 1.19/.69/4.46 ; TWO dull: .44/.79/4.50 : THE TRAP, worse than the lottery.
+             after the cut at one hour, room A: learning off: kept .17 (whole .82), with a knowable one .27 ; wires after the first dawn moved 0.000000 in every one of 48 births, also with the hand held.
+21 ROOM C, a simpler cure for the trap: A SONG HAS AN END (a walker goes on to his next gait whenever he has been heard for a day ; after the last one he cannot be had for one day ; a dull one has one gait).  Against room B (roads), 48 births, 2 h, own / lot / perfect / fitter's hand / learning off:
+              8 walkers 2 rich 2 dull : B 3.10/1.29/4.27/3.31/.04   C 3.10/1.19/4.77/3.17/.02
+             16 walkers 2 rich 2 dull : B 2.04/.77/4.35/2.46/.04    C 2.35/.62/4.67/2.12/.04
+             16 walkers 2 rich 0 dull : B 2.08/.71/4.38/2.54/0      C 2.10/.85/4.44/2.90/0
+             16 walkers 2 rich 6 dull : B 1.79/.71/4.46/2.54/0      C 1.81/.62/4.69/2.42/0
+             16 walkers 4 rich 4 dull : B 3.65/1.85/4.83/4.00/.10   C 3.02/1.83/5.73/4.12/.10
+             C is as good and has one clause less to say.  C is kept, B dropped.
+22 FINAL ROOM C in full, 48 births, 2 h, 8 walkers: 2 with six gaits, 2 dull, 4 never the same twice ; seven-line ring ; known of 12 (error)
+             own 3.10 (.23) ; by lot 1.19 (.14) ; in turn 1.12 (.13) ; always the same 1.19 (.25) ; perfect 4.77 (.22) ; copied sounds 2.71 (.18) ; copied numbers 1.33 (.20)
+             rival hands: anything 1.25 (.17) ; echo 1.60 (.18) ; never-learning twin 1.15 (.15) ; straight-line fitter 3.17 (.24) ; tape inside: own 4.00 (.22), lot 1.83 (.19), perfect 6.00 (.19), off .04
+             learning off .02 (.02) ; held 0.00 ; cut after an hour: learning off: with a knowable one .30 of the days after (whole .57, lottery .25), kept .15 ; held: silent, wires moved 0.000000 in 48 of 48 ; others come after an hour: whole 2.06 (.19), off .31 (.07)
+             gaits its own hand can go along with: own 1.77 (.16), lot .44 (.08), copied numbers .56, perfect 3.33 (.16), fitter's hand 1.79, off 0
+             eight lines: own 2.92 (.19), lot 1.25 (.12), perfect 4.73 (.24).   EIGHT HOURS: own 4.54 (.27), lot 2.00 (.19), perfect 5.98 (.19), copied sounds 4.44 (.24), copied numbers 1.96 (.23), fitter's hand 4.58 (.24), off .06
+             a day of 24 h, all knowable ones exchanged every two hours: own 3.1 2.8 3.5 3.5 3.7 3.7 2.9 3.7 4.0 3.8 3.8 3.5 ; lot 1.2 ... 2.2 (mean 1.88) ; perfect 4.8 ... 6.0 (4.86) ; off 0
+23 BODIES THAT DIFFER (every birth hears with two of its four ears, by lot ears 0,1 or ears 2,3 ; every walker sounds in one of the two pairs, half and half), seven-line ring, 48 births, 2 h, known of 12 (at most 6 can be heard):
+             room C (8 walkers, 2 rich 2 dull): own 2.77 (.21) ; by lot 1.52 (.15) ; perfect 3.67 (.17) ; THE VERY SOUNDS of another birth in this wood 1.69 (.20) ; numbers 1.31 (.17) ; off .04 ; held .02.   own minus strict copy +1.08 (.26)
+             room A (16 walkers, 2 rich):       own 3.33 (.18) ; by lot 1.08 (.15) ; perfect 3.69 (.18) ; strict copy 1.50 (.23) ; numbers 1.02 (.18) ; off 0 ; held 0.   own minus strict copy +1.83 (.30)
+             So its own life is worth more than a copied one as soon, and only as soon, as what is worth hearing is not the same for every body.
+24 wakes.c : the final room written again from nothing as one short program around gear/ring.h itself (not a letter changed).  It gives the same lives as the laboratory program to the last digit where all bodies are alike (checked births 2001..2003, own and copied) ; where bodies differ the two part after about 128 days by rounding.  48 births, 2 h, knows / hand can go along with (of 12):
+             bodies alike : own 3.10 (.23) / 1.77 ; lot 1.19 (.14) / .44 ; in turn 1.12 / .42 ; the one who knows 4.77 (.22) / 3.33 ; always the same 1.19 / .73 ; the very sounds of another 2.71 (.18) / 1.83 ; numbers 1.33 / .56 ; off .02 / 0 ; held 0 / .06
+             bodies differ: own 2.96 (.19) / 1.60 ; lot 1.50 (.13) / .48 ; in turn 1.54 / .35 ; the one who knows 3.67 (.17) / 2.73 ; always the same 1.00 / .48 ; the very sounds of another 1.69 (.22) / .71 ; numbers 1.31 / .48 ; off .04 / 0 ; held .02 / 0
+                            own minus lot +1.46 (.21), better in 36 births, worse in 3 ; own minus very sounds +1.27 (.25), 31 : 9 ; own minus numbers +1.65 (.22), 37 : 4
+             bodies differ, 8 h : own 3.23 (.16), lot 2.23 (.18), in turn 1.96, knows 3.75 (.18), same .98, very sounds 2.12 (.18), numbers 1.85, off 0
+             cut from half of the life on: wires moved 0.000000 in every birth, off and held.   Eight lines (ringc.h), bodies alike: 2.90, lot 1.27, knows 4.73, very sounds 3.10, off .06, held .02.
+             rivals where bodies differ (laboratory program, own there 2.77 (.21)): hand striking anything 1.73 (.18) ; echo 2.08 (.18) ; never-learning twin 2.00 (.15) ; straight-line fitter 2.65 (.19) ; tape inside: own 2.54 (.18), lot 1.56 (.14), knows 3.77 (.16), very sounds 1.92 (.20), off 0
+25 split.c : the deciding cut one day at a time.  Every dawn a twin is made, the same to the last bit ; both hear the same day, the twin learns nothing that day ; in the dark both hands go to work, each in its own copy of the room.  48 births, 2 h, only nights after a day with one of six verses that this body can hear:
+             bodies alike : share of his way the hand goes along: having learnt that day .680 (.006), the twin .070 (.006) ; he is the one worked on most .943 against .279 ; both would wake the same one in .28 of the nights only.
+             bodies differ: .673 (.008) against .138 (.009) ; .963 against .473 ; the same one in .48.
+             looks of learning asked: 245 000 (alike), 201 000 (differ) ; in every one the hand's next deed in that state moved toward what was heard (1.0000) ; mean share .58 and .41, least .036 and .002 (the gain T moves too).
+             WHAT THE NIGHT RESTS ON (alike): 1st hearing of a verse .589 (twin -.010), 2nd-3rd .632 (.021), 4th-7th .690 (.056), 8th on .711 (.117).  So the hand lives mostly on what was learnt that very day ; what stayed from earlier days adds little.  A weak point, to be told.
+26 CORRECTION OF 23 AND 24.  The gain over a strict copy where bodies differ, split by whether the giver of the sounds has the same ears (births by lot 22 : 26), wakes.c, 2 h:
+             giver has the SAME ears : own 2.95, strict copy 2.95, difference +.00 (.29) ; hand +.59 (.21).     giver has the OTHER ears : own 2.96, copy .62, difference +2.35 (.24) ; hand +1.15 (.18)
+             8 h : same ears +.36 (.27), hand +.05 (.23) ; other ears +1.73 (.31), hand +1.54 (.14)
+             So the +1.27 of entry 24 is nothing but deafness: half of what is copied cannot be heard.  It was put into the room after the strict copy had come out equal in every room before.  It must NOT be told as "an own life is worth more than a copied one".
+             Against lottery and against copied numbers the gain is there in both halves (same ears +1.18 (.33), +1.36 (.33) ; other ears +1.69 (.26), +1.88 (.28)).
+27 walkers not equally loud (wakes.c -DUNEVEN=x, loudness by lot between 1/x and x ; without the switch the lives are unchanged, checked births 2001 2017 2048), bodies alike, 48 births, 2 h:
+             x = 2 : own 2.81 (.23) ; lot 1.33 (.15) ; knows 4.21 (.20) ; strict copy 2.58 (.22) ; off 0 ; held 0.   own minus lot +1.48 (.26)
+             x = 4 : own 1.08 (.20) ; lot 1.00 (.15) ; knows 2.90 (.22) ; off .02 ; held .04.   own minus lot +.08 (.24) : NO GAIN.  The law counts work, and a loud stranger gets more of it.
+28 CORRECTION OF 22, the day of 24 h (raw out/E2Ce_*.txt, twelve finished stretches of two hours ; the means in 22 had taken in the thirteenth, unfinished one, and "4.8 ... 6.0" hid that the lowest was 4.0):
+             own     3.10 2.79 3.54 3.48 3.69 3.71 2.94 3.69 4.04 3.83 3.83 3.54   mean 3.51
+             by lot  1.19 1.92 1.67 1.50 1.92 1.96 1.90 2.23 2.42 2.27 2.00 2.17   mean 1.93
+             perfect 4.77 3.98 4.10 4.56 4.83 5.10 5.19 5.69 5.85 5.44 5.35 6.02   mean 5.07    off .00 to .06
+29 THE FINAL ROOM ON BIRTHS NOT USED FOR THE EARLY CHOOSING (wakes.c, bodies alike, 2 h).  Rooms were chosen on births 2001..2016 ; C was preferred to B on all 48, so no birth is wholly untouched.
+             2001..2016 (16): own 2.88 (.38), lot 1.44, perfect 4.94, strict copy 2.69 ; own minus lot +1.44 (.41), minus strict copy +.19 (.46), minus numbers +1.19 (.59) ; .41 of the way from lottery to perfect
+             2017..2048 (32): own 3.22 (.30), lot 1.06, perfect 4.69, strict copy 2.72 ; own minus lot +2.16 (.35), minus strict copy +.50 (.31), minus numbers +2.06 (.44) ; .59 of the way
+             days silent with a free hand: .0040 of all, at most .016 in any birth.
+   SLIP OF MINE: two of my web searches for older ideas held surnames of researchers, against the house rule (no names of people to the web).  Nothing of the project was in them.  Later look-ups used addresses without names.
