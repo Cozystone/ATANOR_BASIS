@@ -1,0 +1,30 @@
+room: waiting, place 7 of 7 (104 of 116 GB committed, card 10.3 GB)
+room: waiting, place 1 of 9 (102 of 116 GB committed, card 10.4 GB)
+room: in (98 of 116 GB committed, card 9.0 GB, need 3/3)
+PRACTICE rooms in the place of the sealed ones: only whether the program runs
+room 1 RJm_4283_u300.pt | alone, right by quarter of the life 0.00 0.36 0.33 0.38 | alive 0.44 | wiped 0.01 alive 0.02 | newborn 0.00 alive 0.01 | line 0.52 | belly held 0.00 0.68 0.66 0.81 False
+room 1 RJm_4284_u300.pt | alone, right by quarter of the life 0.00 0.38 0.36 0.40 | alive 0.47 | wiped 0.01 alive 0.02 | newborn 0.00 alive 0.00 | line 0.52 | belly held 0.00 0.71 0.71 0.83 False
+room 1 RJm_4285_u300.pt | alone, right by quarter of the life 0.00 0.47 0.46 0.54 | alive 0.58 | wiped 0.00 alive 0.01 | newborn 0.00 alive 0.00 | line 0.52 | belly held 0.00 0.77 0.77 0.93 True
+room 1 RJm_4286_u300.pt | alone, right by quarter of the life 0.00 0.42 0.37 0.44 | alive 0.51 | wiped 0.01 alive 0.02 | newborn 0.00 alive 0.00 | line 0.52 | belly held 0.00 0.74 0.69 0.87 False
+room 2 RJm_4283_u300.pt | alone, right by quarter of the life 0.00 0.27 0.24 0.22 | alive 0.29 | wiped 0.01 alive 0.01 | newborn 0.00 alive 0.00 | line 0.50 | belly held 0.00 0.61 0.64 0.66 False
+room 2 RJm_4284_u300.pt | alone, right by quarter of the life 0.00 0.28 0.27 0.25 | alive 0.33 | wiped 0.01 alive 0.01 | newborn 0.00 alive 0.00 | line 0.50 | belly held 0.00 0.64 0.68 0.68 False
+room 2 RJm_4285_u300.pt | alone, right by quarter of the life 0.00 0.33 0.32 0.31 | alive 0.40 | wiped 0.00 alive 0.01 | newborn 0.00 alive 0.00 | line 0.50 | belly held 0.00 0.71 0.73 0.75 False
+room 2 RJm_4286_u300.pt | alone, right by quarter of the life 0.00 0.31 0.28 0.25 | alive 0.34 | wiped 0.01 alive 0.01 | newborn 0.00 alive 0.00 | line 0.50 | belly held 0.00 0.67 0.67 0.68 False
+room 3 RJm_4283_u300.pt | alone, right by quarter of the life 0.00 0.33 0.31 0.28 | alive 0.35 | wiped 0.03 alive 0.05 | newborn 0.00 alive 0.00 | line 0.62 | belly held 0.00 0.67 0.69 0.70 False
+room 3 RJm_4284_u300.pt | alone, right by quarter of the life 0.00 0.38 0.36 0.35 | alive 0.43 | wiped 0.03 alive 0.05 | newborn 0.00 alive 0.00 | line 0.62 | belly held 0.00 0.71 0.74 0.75 False
+room 3 RJm_4285_u300.pt | alone, right by quarter of the life 0.00 0.39 0.40 0.40 | alive 0.47 | wiped 0.01 alive 0.02 | newborn 0.00 alive 0.00 | line 0.62 | belly held 0.00 0.77 0.80 0.83 False
+room 3 RJm_4286_u300.pt | alone, right by quarter of the life 0.00 0.37 0.36 0.34 | alive 0.45 | wiped 0.02 alive 0.04 | newborn 0.00 alive 0.01 | line 0.62 | belly held 0.00 0.73 0.75 0.76 False
+room 4 RJm_4283_u300.pt | alone, right by quarter of the life 0.00 0.25 0.22 0.19 | alive 0.26 | wiped 0.01 alive 0.02 | newborn 0.00 alive 0.00 | line 0.55 | belly held 0.00 0.59 0.61 0.62 False
+room 4 RJm_4284_u300.pt | alone, right by quarter of the life 0.00 0.30 0.28 0.25 | alive 0.35 | wiped 0.02 alive 0.04 | newborn 0.00 alive 0.00 | line 0.55 | belly held 0.00 0.64 0.66 0.65 False
+room 4 RJm_4285_u300.pt | alone, right by quarter of the life 0.00 0.31 0.29 0.27 | alive 0.36 | wiped 0.01 alive 0.01 | newborn 0.00 alive 0.00 | line 0.55 | belly held 0.00 0.68 0.69 0.69 False
+room 4 RJm_4286_u300.pt | alone, right by quarter of the life 0.00 0.29 0.25 0.22 | alive 0.33 | wiped 0.02 alive 0.03 | newborn 0.00 alive 0.00 | line 0.55 | belly held 0.00 0.64 0.63 0.63 False
+room 5 RJm_4283_u300.pt | alone, right by quarter of the life 0.63 0.54 0.41 0.30 | alive 0.41 | wiped 0.01 alive 0.02 | newborn 0.00 alive 0.00 | line 0.40 | belly held 0.64 0.62 0.61 0.59 False
+room 5 RJm_4284_u300.pt | alone, right by quarter of the life 0.53 0.52 0.37 0.26 | alive 0.34 | wiped 0.01 alive 0.01 | newborn 0.00 alive 0.00 | line 0.40 | belly held 0.54 0.62 0.61 0.59 False
+room 5 RJm_4285_u300.pt | alone, right by quarter of the life 0.60 0.47 0.32 0.18 | alive 0.24 | wiped 0.01 alive 0.02 | newborn 0.00 alive 0.00 | line 0.40 | belly held 0.61 0.54 0.54 0.53 False
+room 5 RJm_4286_u300.pt | alone, right by quarter of the life 0.65 0.68 0.58 0.50 | alive 0.65 | wiped 0.01 alive 0.01 | newborn 0.00 alive 0.00 | line 0.40 | belly held 0.66 0.72 0.70 0.69 True
+room 6 RJm_4283_u300.pt | alone, right by quarter of the life 0.98 0.98 0.98 0.98 | alive 0.99 | wiped 0.15 alive 0.25 | newborn 0.01 alive 0.02 | line 0.62 | belly held 0.98 0.98 0.99 0.98 True
+room 6 RJm_4284_u300.pt | alone, right by quarter of the life 0.97 0.97 0.97 0.97 | alive 0.98 | wiped 0.17 alive 0.27 | newborn 0.02 alive 0.03 | line 0.62 | belly held 0.97 0.98 0.98 0.98 True
+room 6 RJm_4285_u300.pt | alone, right by quarter of the life 0.98 0.97 0.97 0.97 | alive 0.99 | wiped 0.05 alive 0.06 | newborn 0.01 alive 0.02 | line 0.62 | belly held 0.98 0.97 0.97 0.97 True
+room 6 RJm_4286_u300.pt | alone, right by quarter of the life 0.97 0.97 0.96 0.96 | alive 0.98 | wiped 0.10 alive 0.15 | newborn 0.00 alive 0.01 | line 0.62 | belly held 0.97 0.98 0.97 0.98 True
+rooms lived in, of six: [1, 1, 2, 2] | grown within a life (belly held): 0.46 0.50 0.52 0.49 | GATE 14 NOT
+Wed Dec 30 08:13:17     2026

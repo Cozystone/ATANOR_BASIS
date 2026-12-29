@@ -3,3 +3,14 @@ room: waiting, place 2 of 8 (97 of 116 GB committed, card 8.1 GB)
 room: in (96 of 116 GB committed, card 0.0 GB, need 2.5/0)
  200 of own | again 0.94 (0.94) | .97 0.84 (0.86) | .9 0.15 (0.21) | one other 0.03 (0.05) | one hidden 0.06 (0.11) || called though never seen: one thing shared (0.01) new (0.01)
  400 of own | again 0.94 (0.94) | .97 0.18 (0.34) | .9 0.01 (0.03) | one other 0.00 (0.01) | one hidden 0.00 (0.02) || called though never seen: one thing shared (0.00) new  (0.00)
+ 200 of 20 | again 0.94 (0.94) | .97 0.40 (0.51) | .9 0.05 (0.11) | one other 0.02 (0.14) | one hidden 0.04 (0.19) || called though never seen: one thing shared (0.04) new  (0.00) same things (0.27)
+numbers for V=8000: 4915200
+  12 of own | again 0.94 (0.94) | .97 0.92 (0.92) | .9 0.73 (0.73) | one other 0.53 (0.54) | one hidden 0.82 (0.82) || called though never seen: one thing shared (0.06) new  (0.01)
+  50 of own | again 0.94 (0.94) | .97 0.92 (0.92) | .9 0.71 (0.71) | one other 0.24 (0.24) | one hidden 0.62 (0.63) || called though never seen: one thing shared (0.02) new (0.01)
+  12 of 6 | again 0.90 (0.93) | .97 0.87 (0.90) | .9 0.66 (0.69) | one other 0.18 (0.48) | one hidden 0.21 (0.42) || called though never seen: one thing shared (0.10) new (0.00) same things (0.33)
+  30 of 8 | again 0.91 (0.93) | .97 0.88 (0.90) | .9 0.56 (0.57) | one other 0.09 (0.27) | one hidden 0.05 (0.14) || called though never seen: one thing shared (0.05) new (0.00) same things (0.19)
+  50 of 12 | again 0.93 (0.93) | .97 0.90 (0.91) | .9 0.50 (0.51) | one other 0.05 (0.18) | one hidden 0.07 (0.17) || called though never seen: one thing shared (0.03) new  (0.00) same things (0.19)
+  12 of own, home shares two with four | again 0.93 (0.94) | .97 0.91 (0.92) | .9 0.71 (0.72) | one other 0.36 (0.51) | one hidden 0.55 (0.69) || called though never seen: one thing shared (0.07) new (0.01) | home itself: again 0.88 (0.94) other 0.21 (0.51) hidden 0.18 (0.46)
+  50 of own, home shares two with four | again 0.94 (0.94) | .97 0.91 (0.92) | .9 0.70 (0.71) | one other 0.24 (0.26) | one hidden 0.55 (0.58) || called though never seen: one thing shared (0.01) new  (0.01) | home itself: again 0.82 (0.94) other 0.10 (0.29) hidden 0.15 (0.33)
+numbers for V=8000: 4915200
+Wed Dec 30 07:51:38     2026

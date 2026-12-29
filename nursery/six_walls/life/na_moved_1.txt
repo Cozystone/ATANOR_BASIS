@@ -1,0 +1,23 @@
+room: waiting, place 10 of 10 (93 of 116 GB committed, card 7.7 GB)
+room: waiting, place 4 of 6 (109 of 116 GB committed, card 12.4 GB)
+room: in (103 of 116 GB committed, card 0.0 GB, need 3/0)
+food moved while she was out
+birth the child as it is, 32 lives, seed 7, links never changed; 48 minutes, then an outing | called at home: goes there (its chance), rests, goes there (polite), points at it
+   -        a quarter outside  moved: food after 3 looks (half), 6 (nine in ten), mean 3.3 | her first touch is where it was 0.38 | touches of the old one before that 0.9 | whole in those 40 looks 0.975
+            not moved: food after 2 looks (half), 5 (nine in ten), mean 2.7 | her first touch is where it was 0.47 | touches of the old one before that 0.0 | whole in those 40 looks 0.974 | called back 0.003 a look | 79 s
+   -        home only          moved: food after 3 looks (half), 5 (nine in ten), mean 3.5 | her first touch is where it was 0.94 | touches of the old one before that 1.4 | whole in those 40 looks 0.995
+            not moved: food after 1 looks (half), 2 (nine in ten), mean 1.2 | her first touch is where it was 0.97 | touches of the old one before that 0.0 | whole in those 40 looks 1.000 | called back 0.000 a look | 109 s
+   sc:MH    a quarter outside  moved: food after 3 looks (half), 5 (nine in ten), mean 2.9 | her first touch is where it was 0.75 | touches of the old one before that 1.1 | whole in those 40 looks 0.973
+            not moved: food after 1 looks (half), 3 (nine in ten), mean 1.4 | her first touch is where it was 0.84 | touches of the old one before that 0.0 | whole in those 40 looks 0.988 | called back 0.003 a look | 183 s
+   told:MH  a quarter outside  moved: food after 3 looks (half), 4 (nine in ten), mean 3.0 | her first touch is where it was 0.81 | touches of the old one before that 1.1 | whole in those 40 looks 0.972
+            not moved: food after 1 looks (half), 2 (nine in ten), mean 1.2 | her first touch is where it was 0.97 | touches of the old one before that 0.0 | whole in those 40 looks 0.990 | called back 0.003 a look | 246 s
+food moved while she was out
+birth 4283, 32 lives, seed 7, links never changed; 48 minutes, then an outing | called at home: goes there (its chance), rests, goes there (polite), points at it
+   -        a quarter outside  moved: food after 3 looks (half), 5 (nine in ten), mean 3.0 | her first touch is where it was 0.50 | touches of the old one before that 0.9 | whole in those 40 looks 0.982
+            not moved: food after 1 looks (half), 4 (nine in ten), mean 1.8 | her first touch is where it was 0.66 | touches of the old one before that 0.0 | whole in those 40 looks 0.991 | called back 0.002 a look | 92 s
+   -        home only          moved: food after 3 looks (half), 4 (nine in ten), mean 3.1 | her first touch is where it was 0.94 | touches of the old one before that 1.2 | whole in those 40 looks 0.998
+            not moved: food after 1 looks (half), 1 (nine in ten), mean 1.0 | her first touch is where it was 0.97 | touches of the old one before that 0.0 | whole in those 40 looks 1.000 | called back 0.000 a look | 143 s
+   sc:MH    a quarter outside  moved: food after 3 looks (half), 5 (nine in ten), mean 3.1 | her first touch is where it was 0.84 | touches of the old one before that 1.3 | whole in those 40 looks 0.979
+            not moved: food after 1 looks (half), 1 (nine in ten), mean 1.1 | her first touch is where it was 0.94 | touches of the old one before that 0.0 | whole in those 40 looks 0.993 | called back 0.002 a look | 252 s
+   told:MH  a quarter outside  moved: food after 3 looks (half), 4 (nine in ten), mean 2.9 | her first touch is where it was 0.84 | touches of the old one before that 1.2 | whole in those 40 looks 0.979
+            not moved: food after 1 looks (half), 1 (nine in ten), mean 1.1 | her first touch is where it was 0.97 | touches of the old one before that 0.0 | whole in those 40 looks 0.990 | called back 0.002 a look | 356 s

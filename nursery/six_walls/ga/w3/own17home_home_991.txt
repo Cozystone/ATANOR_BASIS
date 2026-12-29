@@ -1,0 +1,13 @@
+the child of the home with her memory | 24 lives a way, 3600 looks, dice 991, naming by lot 1, home .05 .125 60 .25 (told under glass 0), foreign talk 0.1, busy 4, heeds 179 number(s), lit words laid 2, places change with the food 0, one common word at 0 of the touches | 73 s
+                         | wholeness from a third on, in the last third (there: children better off than in the whole) | in the second half: words a look | right by her own names | by the next child's names | told by lamp and name where it stands: there at once (how often told, a life) | not told: on the food
+recall ear one news2 what | 0.893 0.902 ( 0 of 24) | 0.18 | 0.95 | 0.37 | 0.96 (169) | 0.82 | glass stood 13.8, words then 0.38, right 0.47, eats 0.59 | follows: lit +4.8 food +4.7 empty +4.8
+recall ear one news2 what mute | 0.484 0.492 ( 0 of 24) | 0.00 |  -   |  -   |  -   (0) | 0.60 | glass stood 42.5, words then 0.00, right 0.00, eats 0.11 | follows: lit +0.0 food +0.9 empty +0.9
+recall ear one news2 what other | 0.750 0.754 ( 0 of 24) | 0.02 | 0.98 | 0.37 | 0.92 (125) | 0.81 | glass stood 23.9, words then 0.03, right 0.45, eats 0.40 | follows: lit +5.0 food +5.0 empty +4.9
+recall ear one news2 what any | 0.727 0.728 ( 0 of 24) | 0.10 | 0.94 | 0.42 | 0.92 (114) | 0.82 | glass stood 26.0, words then 0.14, right 0.46, eats 0.38 | follows: lit +5.3 food +5.2 empty +5.1
+recall ear one news2 what deaf | 0.734 0.740 ( 0 of 24) | 0.33 | 0.95 | 0.36 | 0.36 (175) | 0.68 | glass stood 28.1, words then 0.46, right 0.47, eats 0.30 | follows: lit +0.0 food +0.0 empty +0.0
+recall ear one news2 what void | 0.616 0.509 ( 0 of 24) | 0.09 | 0.01 | 0.01 | 0.68 (24) | 0.72 | glass stood 31.3, words then 0.13, right 0.14, eats 0.27 | follows: lit +3.5 food +3.8 empty +3.8
+recall ear one news2 what blank | 0.596 0.606 ( 0 of 24) | 0.19 | 0.92 | 0.39 | 0.72 (149) | 0.17 | glass stood 33.8, words then 0.24, right 0.43, eats 0.13 | follows: lit +12.5 food +12.5 empty +12.4
+recall ear one news2 what stayhand | 0.707 0.711 ( 0 of 24) | 0.25 | 0.56 | 0.29 | 0.79 (150) | 0.93 | glass stood 26.5, words then 0.36, right 0.39, eats 0.38 | follows: lit +6.5 food +6.4 empty +6.6
+recall ear one news2     | 0.885 0.896 (12 of 24) | 0.18 | 1.00 | 0.39 | 0.95 (169) | 0.82 | glass stood 14.0, words then 0.36, right 0.48, eats 0.58 | follows: lit +4.9 food +4.8 empty +4.7
+HOUSE .05 .125 60 .25 shut 0 busy 4 wrong 0 once 1 place 0 repeat 0 start 0 pays .3 0 -.1 talk 0.1 | birth home | last third: whole 0.902 | lower by: mute +0.411 other +0.148 any +0.175 deaf +0.162 void +0.394 blank +0.297 stayhand +0.191 | least of the five +0.148 STANDS | others: [recall ear one news2] 0.896
+  X (her word) ; Y (by itself)

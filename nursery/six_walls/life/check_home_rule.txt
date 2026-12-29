@@ -1,0 +1,15 @@
+room: waiting, place 4 of 4 (85 of 116 GB committed, card 3.6 GB)
+room: in (91 of 116 GB committed, card 5.8 GB, need 4/2.6)
+axes of childhood measured in 38 s
+childhood: spread of the surprise 0.544, length of a push 5.613
+the rule stands, 58 s
+look 512: learnt 0, 0.00 s, moved by 0.00000
+look 1024: what is learnt from, lived over again: largest gap in a log chance 0.0388 from the memory she had, 5.35 from an empty one | her ear pulled at 0.69 of the looks
+look 1024: learnt 1, 1.76 s, moved by 0.18783
+look 1536: what is learnt from, lived over again: largest gap in a log chance 0.4826 from the memory she had, 2.69 from an empty one | her ear pulled at 0.69 of the looks
+look 1536: learnt 2, 1.76 s, moved by 0.14924
+14 looks a second
+a night: 10 s, 1434 moments, empty mind from the day (1.5425312519073486, 0.7498445510864258), moved by 0.8437, the core by 0.0e+00
+a bad evening undone: what is kept of childhood is as in the morning: True | after the good one it had changed: True
+put away: 8.3 MB
+lives on after the evening: True

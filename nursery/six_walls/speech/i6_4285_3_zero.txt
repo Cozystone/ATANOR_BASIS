@@ -1,0 +1,7 @@
+the home of the life seat SHARE=0.25 ONCE=1 BUSY=4 | birth 4285, memory empty | foreign talk 0.1 | 12 lives a way, 2400 looks in 6 parts, dice 105, when from core, trace 0.9 x 0.8 | 17 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there | FIRST CALLS, there at once: the first after a minute without one (second half of life) ; the first three of life | CALLED ONCE at the end of life by each name, goes there: as it is, hungry
+recall ear noheed image | 0.72 0.82 0.83 0.86 0.86 0.85 | 0.10 0.10 0.11 0.11 0.12 0.13 | 0.87 1.00 | 0.58 | 0.46 | 0.45 | 0.99 |   -  (8) ; 0.28 | 0.90 0.90
+how much she heeds what a sound means, one number {'recall ear noheed image': [0.0, 'lowest tenth', 0.0, 'highest', 0.0]}
+told of a thing she can have at once, second half of life, belly under .5: how often, goes to it, rests, goes elsewhere | recall ear noheed image 235 0.41 0.57 0.02
+told of a thing she can have at once, second half of life, .5 to .75: how often, goes to it, rests, goes elsewhere | recall ear noheed image 144 0.40 0.59 0.01
+told of a thing she can have at once, second half of life, over .75: how often, goes to it, rests, goes elsewhere | recall ear noheed image 800 0.49 0.44 0.07

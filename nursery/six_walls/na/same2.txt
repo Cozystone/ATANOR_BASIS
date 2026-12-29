@@ -1,0 +1,15 @@
+room: waiting, place 11 of 11 (91 of 116 GB committed, card 5.7 GB)
+room: waiting, place 4 of 7 (106 of 116 GB committed, card 11.7 GB)
+room: waiting, place 1 of 8 (100 of 116 GB committed, card 9.3 GB)
+room: in (100 of 116 GB committed, card 9.3 GB, need 3/2.5)
+y       one by one 0.986 0.971 0.976 0.995 | together 0.986 0.971 0.976 0.995 | largest difference of all four counts 0.0000
+I       one by one 0.941 0.994 0.995 0.914 | together 0.941 0.994 0.995 0.914 | largest difference of all four counts 0.0000
+k       one by one 0.709 0.757 0.842 0.797 | together 0.709 0.757 0.842 0.797 | largest difference of all four counts 0.0000
+㉠       one by one 0.363 0.365 0.376 0.356 | together 0.363 0.365 0.376 0.356 | largest difference of all four counts 0.0000
+㉢       one by one 0.620 0.534 0.636 0.554 | together 0.620 0.534 0.636 0.554 | largest difference of all four counts 0.0000
+㊀       one by one 0.602 0.601 0.641 0.618 | together 0.602 0.601 0.641 0.618 | largest difference of all four counts 0.0000
+y wiped one by one 0.467 0.507 0.545 0.538 | together 0.467 0.507 0.545 0.538 | largest difference of all four counts 0.0000
+I wiped one by one 0.447 0.464 0.462 0.481 | together 0.447 0.464 0.462 0.481 | largest difference of all four counts 0.0000
+k wiped one by one 0.383 0.395 0.354 0.369 | together 0.383 0.395 0.354 0.369 | largest difference of all four counts 0.0000
+one by one 150 s, together 37 s ; worst 0.0000
+Wed Dec 30 08:05:43     2026

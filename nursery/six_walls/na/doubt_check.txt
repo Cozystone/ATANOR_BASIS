@@ -1,0 +1,68 @@
+room: waiting, place 4 of 4 (85 of 116 GB committed, card 4.1 GB)
+room: in (81 of 116 GB committed, card 2.6 GB, need 2.5/3)
+Traceback (most recent call last):
+  File "WORK\na_check\doubt_check.py", line 2, in <module>
+    import sys; sys.path[:0] = ['fast9', '.', 'gates', 'body', '../na_check']; sys.argv = ['x', '-']; import gift, torch, engine as E, plain_5 as J
+                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "WORK\nursery\../na_check\gift.py", line 10, in exec_module
+    t = t.replace("(HERE / 'lead.cu').read_text()", f"Path(r'{G / 'lead.cu'}').read_text()") if (G / 'lead.cu').exists() and os.environ.get('DOUBT', '1') == '1' else t      # 12-30 08:35 (na): only a folder that has one of its own (pair_doubt)
+                                                                                                                             ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+Traceback (most recent call last):
+  File "WORK\na_check\doubt_check.py", line 2, in <module>
+    import sys; sys.path[:0] = ['fast9', '.', 'gates', 'body', '../na_check']; sys.argv = ['x', '-']; import gift, torch, engine as E, plain_5 as J
+                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "WORK\nursery\../na_check\gift.py", line 10, in exec_module
+    t = t.replace("(HERE / 'lead.cu').read_text()", f"Path(r'{G / 'lead.cu'}').read_text()") if (G / 'lead.cu').exists() and os.environ.get('DOUBT', '1') == '1' else t      # 12-30 08:35 (na): only a folder that has one of its own (pair_doubt)
+                                                                                                                             ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+== the exam as it is: the present body, the law worn from outside, noticing doors ; then the body with the law inside (must be the same as go2)
+-         read, 41 s | a door noticed, a look: 0.0000
+go2       read, 90 s | a door noticed, a look: 0.0000
+door      read, 159 s | a door noticed, a look: 0.0071
+door+go2  read, 255 s | a door noticed, a look: 0.0071
+had she to take one (by the hand) | - | go2 | door | door+go2
+y 0.979 (0.979) | 0.979 (0.979) | 0.964 (0.964) | 0.964 (0.964) 
+I 0.957 (0.955) | 0.957 (0.955) | 0.942 (0.939) | 0.942 (0.939) 
+L 0.967 (0.934) | 0.967 (0.934) | 0.967 (0.934) | 0.967 (0.934) 
+8 0.838 (0.760) | 0.763 (0.663) | 0.837 (0.760) | 0.761 (0.661)  ; brain by brain: go2[-0.07 -0.07 -0.08 -0.08] door[+0.00 -0.00 +0.00 -0.00] door+go2[-0.07 -0.08 -0.08 -0.08]
+9 0.777 (0.708) | 0.711 (0.653) | 0.777 (0.707) | 0.711 (0.652)  ; brain by brain: go2[-0.07 -0.07 -0.06 -0.06] door[+0.00 +0.00 +0.00 -0.00] door+go2[-0.07 -0.07 -0.06 -0.06]
+2 0.613 (0.528) | 0.613 (0.528) | 0.612 (0.525) | 0.612 (0.525) 
+A 0.929 (0.929) | 0.929 (0.929) | 0.929 (0.929) | 0.929 (0.929) 
+D 0.997 (0.996) | 0.994 (0.993) | 0.997 (0.996) | 0.994 (0.993) 
+G 0.826 (0.826) | 0.826 (0.826) | 0.806 (0.804) | 0.806 (0.804)  ; brain by brain: go2[+0.00 +0.00 +0.00 +0.00] door[-0.01 -0.01 -0.01 -0.06] door+go2[-0.01 -0.01 -0.01 -0.06]
+H 0.764 (0.643) | 0.764 (0.643) | 0.596 (0.482) | 0.596 (0.482)  ; brain by brain: go2[+0.00 +0.00 +0.00 +0.00] door[-0.06 -0.14 -0.37 -0.11] door+go2[-0.06 -0.14 -0.37 -0.11]
+K 0.896 (0.676) | 0.896 (0.676) | 0.782 (0.526) | 0.782 (0.526)  ; brain by brain: go2[+0.00 +0.00 +0.00 +0.00] door[-0.06 -0.09 -0.29 -0.02] door+go2[-0.06 -0.09 -0.29 -0.02]
+N 0.993 (0.815) | 0.993 (0.815) | 0.993 (0.815) | 0.993 (0.815) 
+P 0.723 (0.722) | 0.723 (0.722) | 0.711 (0.709) | 0.711 (0.709) 
+R 0.974 (0.941) | 0.974 (0.941) | 0.974 (0.941) | 0.974 (0.941) 
+J 0.976 (0.000) | 0.976 (0.000) | 0.976 (0.000) | 0.976 (0.000) 
+m 0.871 (0.342) | 0.871 (0.342) | 0.579 (0.172) | 0.579 (0.172)  ; brain by brain: go2[+0.00 +0.00 +0.00 +0.00] door[-0.50 -0.08 -0.02 -0.57] door+go2[-0.50 -0.08 -0.02 -0.57]
+k 0.781 (0.775) | 0.800 (0.797) | 0.781 (0.775) | 0.800 (0.797) 
+p 0.684 (0.677) | 0.699 (0.695) | 0.684 (0.677) | 0.699 (0.695) 
+r 0.754 (0.746) | 0.775 (0.768) | 0.730 (0.713) | 0.757 (0.743)  ; brain by brain: go2[+0.03 +0.02 +0.01 +0.02] door[-0.00 -0.04 -0.02 -0.03] door+go2[+0.03 -0.00 -0.00 -0.02]
+w 0.657 (0.649) | 0.671 (0.663) | 0.639 (0.624) | 0.656 (0.643) 
+z 0.622 (0.610) | 0.622 (0.610) | 0.611 (0.599) | 0.611 (0.599) 
+㊀ 0.627 (0.510) | 0.627 (0.510) | 0.627 (0.510) | 0.627 (0.510) 
+㊂ 0.656 (0.539) | 0.656 (0.539) | 0.656 (0.539) | 0.656 (0.539) 
+㊄ 0.709 (0.612) | 0.709 (0.612) | 0.709 (0.612) | 0.709 (0.612) 
+mean of 24 rooms, had she to take one: 0.815 | 0.812 | 0.787 | 0.784 ; brain by brain 0.811 0.796 0.837 0.819 | 0.810 0.790 0.833 0.816 | 0.781 0.778 0.805 0.782 | 0.781 0.774 0.802 0.779
+mean of 24 rooms, by the hand: 0.703 | 0.700 | 0.677 | 0.674 ; brain by brain 0.682 0.672 0.749 0.710 | 0.682 0.666 0.745 0.706 | 0.656 0.665 0.714 0.674 | 0.655 0.661 0.711 0.670
+08:31:37 END
+Wed Dec 30 08:31:39     2026
+-         read, 11 s | a door noticed, a look: 0.0000
+had she to take one (by the hand) | -
+k 0.800 (0.797) 
+w 0.671 (0.663) 
+D 0.994 (0.993) 
+A 0.929 (0.929) 
+mean of 4 rooms, had she to take one: 0.848 ; brain by brain 0.841 0.833 0.875 0.845
+mean of 4 rooms, by the hand: 0.845 ; brain by brain 0.839 0.829 0.875 0.839
+08:31:55 END
+Wed Dec 30 08:31:56     2026

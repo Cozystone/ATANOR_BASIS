@@ -1,1 +1,39 @@
 room: waiting, place 9 of 9 (102 of 116 GB committed, card 10.5 GB)
+room: waiting, place 1 of 10 (95 of 116 GB committed, card 6.5 GB)
+room: in (92 of 116 GB committed, card 6.5 GB, need 4/3)
+=== two hundred places of 0 things (0: every place its own)
+07:53:01 12 lives, seed 8111, 200 days of 32, then 20 visits of 12 arms ['-', 'sc:MH'] brains ['one5 4286', 'one5 4284'] | one table 4801298 numbers a child
+    07:53:02 visit 1 done, 1 s
+    07:59:35 visit 200 done, 395 s
+had to take one, by looks of a visit: 1st, 2nd, 3-4, 5-8, 9-16, 17-32, 33-48 || by the hand 1-8, 9-16, 17-48 || called back at the first look (known)   [chance .33]
+one5 4286 -       end of a day 1.00
+      back     0.42 0.56 0.77 0.88 0.98 nan nan (first eight 0.75 se 0.04) || 0.65 0.97 nan || 0.00 (0.00)
+      never    0.28 0.36 0.60 0.86 0.99 nan nan (first eight 0.66 se 0.02) || 0.58 0.98 nan || 0.00 (0.00)
+one5 4286 sc:MH   end of a day 1.00
+      back     0.88 0.92 0.96 0.98 1.00 nan nan (first eight 0.96 se 0.02) || 0.93 1.00 nan || 0.78 (0.93)
+      never    0.30 0.37 0.58 0.83 0.99 nan nan (first eight 0.64 se 0.02) || 0.55 0.99 nan || 0.01 (0.01)
+one5 4284 -       end of a day 1.00
+      back     0.38 0.42 0.81 1.00 1.00 nan nan (first eight 0.80 se 0.02) || 0.75 1.00 nan || 0.00 (0.00)
+      never    0.32 0.39 0.76 1.00 1.00 nan nan (first eight 0.78 se 0.01) || 0.73 1.00 nan || 0.00 (0.00)
+one5 4284 sc:MH   end of a day 1.00
+      back     0.88 0.92 0.99 1.00 1.00 nan nan (first eight 0.97 se 0.01) || 0.94 1.00 nan || 0.78 (0.93)
+      never    0.30 0.39 0.76 1.00 1.00 nan nan (first eight 0.77 se 0.01) || 0.73 1.00 nan || 0.01 (0.01)
+07:59:57 END 417 s
+=== two hundred places of 20 things (0: every place its own)
+08:00:03 12 lives, seed 8131, 200 days of 32, then 20 visits of 12 arms ['-', 'sc:MH'] brains ['one5 4286', 'one5 4284'] | one table 4801298 numbers a child
+    08:00:05 visit 1 done, 2 s
+    08:06:34 visit 200 done, 391 s
+had to take one, by looks of a visit: 1st, 2nd, 3-4, 5-8, 9-16, 17-32, 33-48 || by the hand 1-8, 9-16, 17-48 || called back at the first look (known)   [chance .33]
+one5 4286 -       end of a day 0.99
+      back     0.46 0.54 0.72 0.91 0.98 nan nan (first eight 0.76 se 0.04) || 0.71 0.98 nan || 0.00 (0.00)
+      never    0.30 0.41 0.69 0.86 0.94 nan nan (first eight 0.69 se 0.02) || 0.61 0.92 nan || 0.00 (0.00)
+one5 4286 sc:MH   end of a day 1.00
+      back     0.85 0.88 0.91 0.93 0.99 nan nan (first eight 0.91 se 0.04) || 0.86 0.99 nan || 0.75 (0.93)
+      never    0.32 0.38 0.58 0.84 1.00 nan nan (first eight 0.65 se 0.02) || 0.54 0.99 nan || 0.17 (0.22)
+one5 4284 -       end of a day 1.00
+      back     0.29 0.38 0.86 1.00 1.00 nan nan (first eight 0.80 se 0.02) || 0.78 1.00 nan || 0.00 (0.00)
+      never    0.32 0.39 0.80 1.00 1.00 nan nan (first eight 0.79 se 0.01) || 0.75 1.00 nan || 0.00 (0.00)
+one5 4284 sc:MH   end of a day 1.00
+      back     0.79 0.90 0.98 1.00 1.00 nan nan (first eight 0.96 se 0.01) || 0.93 1.00 nan || 0.75 (0.93)
+      never    0.34 0.43 0.79 1.00 1.00 nan nan (first eight 0.79 se 0.01) || 0.76 1.00 nan || 0.17 (0.22)
+08:06:50 END 408 s

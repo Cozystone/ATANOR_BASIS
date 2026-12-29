@@ -9,11 +9,11 @@ NEW=1: as at home when food has moved: X is not what fed it until now but anothe
 (06:50: until now the other ways were laid one look too late, for the room settles what a touch brings when it is looked at, not when it is touched)   python slip.py LIVES SEED THREADS births..      births: home, 4283 .., load2/d8.pt#0 (with the child's memory)"""
 import os, sys; N, SEED, TH = [int(x) for x in sys.argv[1:4]]; BIRTHS = sys.argv[4:]; os.environ['CPU'] = '1'; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; S_ = 'WORK/'; os.chdir(S_ + 'nursery'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.path.append(S_ + 'life_home/rooms'); sys.argv = ['x', '-']
 import torch, plain_5 as J, infant2 as I, home_room as H, home_load as L; from infant2 import DEV, K
-torch.set_num_threads(TH); torch.set_grad_enabled(False); OP = 1901858568; WARM, SPAN, TOLD = int(os.environ.get('WARM', 240)), int(os.environ.get('SPAN', 12)), os.environ.get('TOLD') == '1'; one = lambda b: {k: v.float() for k, v in J.load([f"out/snap/one5_yIL892ADGHKNPRJm_{'4286' if b in ('home', 'base') else b}_u300.pt"]).items()}; base = one('base'); all_ = []
+torch.set_num_threads(TH); torch.set_grad_enabled(False); OP = 1901858568; WARM, SPAN, TOLD = int(os.environ.get('WARM', 240)), int(os.environ.get('SPAN', 12)), os.environ.get('TOLD') == '1'; one = lambda b: {k: v.float() for k, v in J.load([f"out/snap/one5_yIL892ADGHKNPRJm_{'4286' if b in ('home', 'homen', 'base') else b}_u300.pt"]).items()}; base = one('base'); all_ = []
 for b in BIRTHS:
-    if '#' in b: q = torch.load(S_ + 'life_home/' + b.split('#')[0], map_location='cpu', weights_only=False)[int(b.split('#')[1])]; all_.append({k: (q[k].float()[None] if k in q else v) for k, v in base.items()})
+    if '#' in b: f_, r_ = (b[:-1] if b.endswith('n') else b).split('#'); r_, of_ = (r_.split('@') + ['base'])[:2]; q = torch.load(S_ + 'life_home/' + f_, map_location='cpu', weights_only=False)[int(r_)]; all_.append({k: (q[k].float()[None] if k in q else v) for k, v in one(of_).items()})      # 12-30 08:40: day1/d8.pt#8@4284n = the ninth brain of a run, what the run does not keep taken from birth 4284 ; n: with a newborn memory
     else: all_.append(one(b))
-P = {k: torch.cat([x[k] for x in all_]) for k in base}; B = len(BIRTHS); g = torch.Generator().manual_seed(SEED); Z = torch.load(S_ + 'maker/life_now.pt', map_location='cpu', weights_only=False); keeps = torch.tensor([b == 'home' or '#' in b for b in BIRTHS])
+P = {k: torch.cat([x[k] for x in all_]) for k in base}; B = len(BIRTHS); g = torch.Generator().manual_seed(SEED); Z = torch.load(S_ + 'maker/life_now.pt', map_location='cpu', weights_only=False); keeps = torch.tensor([b == 'home' or ('#' in b and not b.endswith('n')) for b in BIRTHS])
 class Open(L.Load): SHARE, SAYS, TELLS, SPEAKS = 0., False, False, False
 def fresh(n): f = J.fresh(B, n, opts=OP); z = tuple(x.repeat(B, n, *[1] * (x.dim() - 2)) for x in Z['st']); return tuple(torch.where(keeps.view(B, *[1] * (x.dim() - 1)), y, x) for x, y in zip(f, z))
 def beat(w, st, felt, snd=None, lamp=None): n = w.n // B; V = lambda x: x.view(B, n, *x.shape[1:]).float(); lg, v, _, st = J.beat(P, V(w.look), V(w.store), V(w.lamp if lamp is None else lamp), V(w.sound if snd is None else snd), V(felt), st, OP); return lg.reshape(w.n, 4), st
@@ -32,6 +32,6 @@ for way in ('food', 'glass', 'empty', 'gone'):
         a = torch.multinomial(p, 1, generator=g)[:, 0]; back += (a == at).float() / SPAN; look = q.look.clone(); r, e, *_ = q.step(a); f_ = J.felt_of(look, e, a, q.savour, torch.ones(q.n))
     R[way] = (out, back)
 m = lambda x: [float((x.view(B, N) * ate.view(B, N)).sum(1)[b] / ate.view(B, N).sum(1)[b].clamp(min=1)) for b in range(B)]
-print(f"{'':16s} way   | the next look: leans to X, to the others, to rest | X is what it wants most (the mouth's word): 1, 2, 3 looks later | tries X again, share of the next {SPAN} looks")
+print(f"{'':22s} way   | the next look: leans to X, to the others, to rest | X is what it wants most (the mouth's word): 1, 2, 3 looks later | tries X again, share of the next {SPAN} looks")
 for b in range(B):
-    for way in R: o, bk = R[way]; print(f"{BIRTHS[b]:16s} {way:6s}| {' '.join('%.2f' % m(o[0][:, j])[b] for j in range(3))} | {' '.join('%.2f' % m(o[t][:, 3])[b] for t in range(3))} | {m(bk)[b]:.2f}", flush=True)
+    for way in R: o, bk = R[way]; print(f"{BIRTHS[b]:22s} {way:6s}| {' '.join('%.2f' % m(o[0][:, j])[b] for j in range(3))} | {' '.join('%.2f' % m(o[t][:, 3])[b] for t in range(3))} | {m(bk)[b]:.2f}", flush=True)

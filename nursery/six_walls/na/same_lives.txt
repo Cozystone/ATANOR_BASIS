@@ -19,3 +19,13 @@ m       one by one 0.966 0.541 0.957 0.948 | together 0.966 0.541 0.957 0.948 | 
 k       one by one 0.709 0.757 0.842 0.797 | together 0.709 0.757 0.842 0.797 | largest difference of all four counts 0.0000
 p       one by one 0.653 0.673 0.752 0.684 | together 0.653 0.673 0.752 0.684 | largest difference of all four counts 0.0000
 r       one by one 0.673 0.735 0.803 0.773 | together 0.673 0.735 0.803 0.773 | largest difference of all four counts 0.0000
+w       one by one 0.609 0.658 0.676 0.656 | together 0.609 0.658 0.676 0.656 | largest difference of all four counts 0.0000
+Traceback (most recent call last):
+  File "WORK\na_check\same_lives.py", line 41, in <module>
+    t = time.time(); a = torch.cat([count(T2, T2.E.named(th[m:m + 1]), [(k, n)], 515201, wipe=wipe)[k] for m in range(len(th))], 1); s1 += time.time() - t; t = time.time(); b = count(T2, T2.E.named(th), [(k, n)], 515201, wipe=wipe)[k]; s2 += time.time() - t; d = float((a - b).abs().max()); worst = max(worst, d); print(k, 'wiped' if wipe else '     ', 'one by one', ' '.join('%.3f' % float(x) for x in a[1]), '| together', ' '.join('%.3f' % float(x) for x in b[1]), '| largest difference of all four counts %.4f' % d, flush=True)
+                                    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK\na_check\same_lives.py", line 27, in count
+    World = I.WORLDS[k]; ctx = [None]
+            ~~~~~~~~^^^
+KeyError: '㉠'
+Wed Dec 30 07:50:34     2026

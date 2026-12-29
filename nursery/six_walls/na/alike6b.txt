@@ -63,3 +63,43 @@ in rooms that look the same but feed otherwise: which thing it would take, by wh
 4286 mix:MH  0.97 0.03 0.00 | 0.19 0.28 0.53 | 0.09 0.25 0.66 | 0.03 0.34 0.62 | 0.03 0.34 0.62 | 0.03 0.34 0.62 | 0.16 0.06 0.16 0.09 0.06 0.09
 07:50:16 END 156 s
 === twelve places of 6 things, birth 4283
+Traceback (most recent call last):
+  File "WORK\na_check\alike.py", line 16, in <module>
+    let = torch.load(f"../na_check/{ENV('LET', 'let_21.pt')}"); own = lambda b: let['worse'][let['files'].index(FILES[b])]; p['pair.let'] = torch.stack([own(b) if a[-1] == '!' else own(b) * torch.tensor([1., 1, 0, 1, 1, 1, 1, 1, 1]) for a, b in al]).to(DEV)      # hazard nought: nothing is ever let go
+                                                                                                                                                                                     ~~~^^^
+  File "WORK\na_check\alike.py", line 16, in <lambda>
+    let = torch.load(f"../na_check/{ENV('LET', 'let_21.pt')}"); own = lambda b: let['worse'][let['files'].index(FILES[b])]; p['pair.let'] = torch.stack([own(b) if a[-1] == '!' else own(b) * torch.tensor([1., 1, 0, 1, 1, 1, 1, 1, 1]) for a, b in al]).to(DEV)      # hazard nought: nothing is ever let go
+                                                                                             ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+ValueError: 'out/snap/one5_yIL892ADGHKNPRJm_4283_u300.pt' is not in list
+=== twelve places of 6 things, birth 4284
+07:50:30 24 lives, seed 9101, 12 days of 48, then 16 visits of 12 arms ['-', 'sc:MH'] brains ['one5 4284'] | one table 4801298 numbers a child
+    07:50:33 visit 1 done, 3 s
+    07:51:08 visit 12 done, 38 s
+had to take one, by looks of a visit: 1st, 2nd, 3-4, 5-8, 9-16, 17-32, 33-48 || by the hand 1-8, 9-16, 17-48 || called back at the first look (known)   [chance .33]
+one5 4284 -       end of a day 1.00
+      back     0.31 0.49 0.88 1.00 1.00 nan nan (first eight 0.82 se 0.02) || 0.79 1.00 nan || 0.00 (0.00)
+      never    0.27 0.47 0.90 1.00 1.00 nan nan (first eight 0.82 se 0.01) || 0.80 1.00 nan || 0.00 (0.00)
+      new      0.33 0.36 0.78 0.99 1.00 nan nan (first eight 0.78 se 0.02) || 0.73 1.00 nan || 0.00 (0.00)
+      gone     0.21 0.44 0.91 1.00 1.00 nan nan (first eight 0.81 se 0.02) || 0.79 1.00 nan || 0.00 (0.00)
+      other    0.29 0.35 0.85 1.00 1.00 nan nan (first eight 0.79 se 0.02) || 0.77 1.00 nan || 0.00 (0.00)
+      same     0.35 0.54 0.89 1.00 1.00 nan nan (first eight 0.83 se 0.02) || 0.82 1.00 nan || 0.00 (0.00)
+one5 4284 sc:MH   end of a day 1.00
+      back     0.78 0.89 0.97 1.00 1.00 nan nan (first eight 0.95 se 0.01) || 0.92 1.00 nan || 0.67 (0.94)
+      never    0.33 0.47 0.87 1.00 1.00 nan nan (first eight 0.82 se 0.02) || 0.79 1.00 nan || 0.22 (0.30)
+      new      0.29 0.32 0.78 1.00 1.00 nan nan (first eight 0.77 se 0.02) || 0.73 1.00 nan || 0.01 (0.01)
+      gone     0.38 0.56 0.95 1.00 1.00 nan nan (first eight 0.85 se 0.02) || 0.84 1.00 nan || 0.25 (0.33)
+      other    0.48 0.56 0.85 0.99 1.00 nan nan (first eight 0.84 se 0.02) || 0.81 1.00 nan || 0.35 (0.43)
+      same     0.19 0.44 0.93 1.00 1.00 nan nan (first eight 0.81 se 0.02) || 0.80 1.00 nan || 0.67 (0.94)
+in rooms that look the same but feed otherwise: which thing it would take, by what that thing was THERE: the feeder / the one that gave nothing / the one that harmed;  looks 1, 2, 3, 4, 5, 6 | the hand rested
+4284 -       0.38 0.40 0.23 | 0.23 0.40 0.38 | 0.10 0.46 0.44 | 0.00 0.52 0.48 | 0.00 0.54 0.46 | 0.00 0.54 0.46 | 0.52 0.04 0.00 0.00 0.00 0.00
+4284 sc:MH   0.67 0.21 0.12 | 0.29 0.38 0.33 | 0.04 0.44 0.52 | 0.00 0.54 0.46 | 0.00 0.54 0.46 | 0.00 0.54 0.46 | 0.31 0.04 0.00 0.00 0.00 0.00
+07:51:19 END 50 s
+=== twelve places of 6 things, birth 4285
+Traceback (most recent call last):
+  File "WORK\na_check\alike.py", line 16, in <module>
+    let = torch.load(f"../na_check/{ENV('LET', 'let_21.pt')}"); own = lambda b: let['worse'][let['files'].index(FILES[b])]; p['pair.let'] = torch.stack([own(b) if a[-1] == '!' else own(b) * torch.tensor([1., 1, 0, 1, 1, 1, 1, 1, 1]) for a, b in al]).to(DEV)      # hazard nought: nothing is ever let go
+                                                                                                                                                                                     ~~~^^^
+  File "WORK\na_check\alike.py", line 16, in <lambda>
+    let = torch.load(f"../na_check/{ENV('LET', 'let_21.pt')}"); own = lambda b: let['worse'][let['files'].index(FILES[b])]; p['pair.let'] = torch.stack([own(b) if a[-1] == '!' else own(b) * torch.tensor([1., 1, 0, 1, 1, 1, 1, 1, 1]) for a, b in al]).to(DEV)      # hazard nought: nothing is ever let go
+                                                                                             ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+ValueError: 'out/snap/one5_yIL892ADGHKNPRJm_4285_u300.pt' is not in list

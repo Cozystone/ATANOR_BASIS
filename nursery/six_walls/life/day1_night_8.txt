@@ -1,0 +1,21 @@
+room: waiting, place 9 of 9 (105 of 116 GB committed, card 10.0 GB)
+room: in (95 of 116 GB committed, card 8.6 GB, need 4/3.2)
+childhood: spread of the surprise 0.539, length of a push 4.690 ; 22 s
+turned rule: axes of 4 kind(s) of brain or room, from [768, 768, 768, 768] lives of 64 looks; kept for one brain 1938720 numbers beside 281682 links; 44 s
+12-30 08:15 day1 a night after d8 | form 2 rate 0.0001 asks 60 many 32 | 109 s
+   ㅏㅑ/0/2e-5/turn*5+grow+news@kept    empty mind from the day 1.22 > 0.36 | childhood at birth 0.752, evening -0.000, after the night +0.001, worst N-0.00 9-0.00 I-0.00
+   ㅏㅑ/0/2e-5/turn*5+grow+news@kept@still empty mind from the day 1.12 > 0.40 | childhood at birth 0.752, evening +0.001, after the night -0.001, worst G-0.02 9-0.01 A-0.00
+   ㄷ/0/2e-5/turn*5+grow+news@kept     empty mind from the day 1.80 > 0.58 | childhood at birth 0.752, evening -0.000, after the night -0.001, worst G-0.02 9-0.01 R-0.00
+   ㅏㅑ/0/2e-5/turn*5+grow+news@kept    empty mind from the day 1.51 > 0.32 | childhood at birth 0.752, evening +0.002, after the night -0.002, worst G-0.04 9-0.02 A-0.01
+   ㅑㅏ/0/2e-5/turn*5+grow+news@kept    empty mind from the day 1.30 > 0.14 | childhood at birth 0.715, evening -0.001, after the night -0.002, worst G-0.02 9-0.01 I-0.01
+   ㅑㅏ/0/2e-5/turn*5+grow+news@kept@still empty mind from the day 0.76 > 0.26 | childhood at birth 0.715, evening -0.001, after the night -0.000, worst 9-0.01 I-0.01 2-0.01
+   ㄷ/0/2e-5/turn*5+grow+news@kept     empty mind from the day 0.68 > 0.41 | childhood at birth 0.715, evening -0.001, after the night -0.002, worst m-0.02 I-0.01 R-0.00
+   ㅑㅏ/0/2e-5/turn*5+grow+news@kept    empty mind from the day 1.62 > 0.52 | childhood at birth 0.715, evening -0.001, after the night +0.001, worst 9-0.01 L-0.01 K-0.01
+   ㅏㅑ/0/2e-5/turn*5+grow+news@kept    empty mind from the day 0.25 > 0.52 | childhood at birth 0.675, evening -0.001, after the night -0.001, worst 9-0.01 K-0.01 R-0.01
+   ㅏㅑ/0/2e-5/turn*5+grow+news@kept@still empty mind from the day 0.35 > 0.56 | childhood at birth 0.675, evening +0.001, after the night +0.000, worst K-0.01 y-0.00 D-0.00
+   ㄷ/0/2e-5/turn*5+grow+news@kept     empty mind from the day 0.32 > 0.36 | childhood at birth 0.675, evening +0.001, after the night -0.000, worst K-0.01 H-0.00 9-0.00
+   ㅏㅑ/0/2e-5/turn*5+grow+news@kept    empty mind from the day 0.84 > 0.27 | childhood at birth 0.675, evening -0.003, after the night -0.003, worst N-0.03 9-0.02 R-0.01
+   ㅑㅏ/0/2e-5/turn*5+grow+news@kept    empty mind from the day 0.91 > 0.34 | childhood at birth 0.772, evening +0.001, after the night +0.000, worst A-0.01 9-0.01 m-0.00
+   ㅑㅏ/0/2e-5/turn*5+grow+news@kept@still empty mind from the day 0.94 > 0.28 | childhood at birth 0.772, evening -0.003, after the night -0.004, worst D-0.03 m-0.02 G-0.02
+   ㄷ/0/2e-5/turn*5+grow+news@kept     empty mind from the day 1.14 > 0.31 | childhood at birth 0.772, evening +0.001, after the night -0.001, worst y-0.01 m-0.01 A-0.01
+   ㅑㅏ/0/2e-5/turn*5+grow+news@kept    empty mind from the day 1.74 > 1.03 | childhood at birth 0.772, evening -0.000, after the night +0.001, worst m-0.01 H-0.00 L-0.00

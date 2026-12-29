@@ -1,0 +1,19 @@
+room: waiting, place 8 of 8 (103 of 116 GB committed, card 10.9 GB)
+room: waiting, place 5 of 8 (107 of 116 GB committed, card 11.7 GB)
+room: in (106 of 116 GB committed, card 0.0 GB, need 3/0)
+08:17:51 | lives a letter 8 | looks a part 6144 | dice 91 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 | echo 1 | told words laid 1 | 785 s
+   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
+  home with her memory | from a third on: ㅏ 0.91 (+-0.00) | ㄷ 0.90 (+-0.02)
+   ㅏ | 0.89 0.91 0.91 0.91 0.91 0.91 0.91 0.92 | 0.16 | 1.00 | 0.98 | 0.26 | 0.54 0.45 | 0.99 | 0.97 | 0.61 | 0.23 | 7.2 -5.2 | 1.00 1.00 ; 1.00 1.00 | 0.82 | 0.53 (of 5931)
+   ㄷ | 0.86 0.88 0.89 0.90 0.88 0.90 0.89 0.91 | 0.13 | 1.00 | 0.99 | 0.28 | 0.41 0.45 | 0.98 | 0.88 | 0.61 | 0.21 | 4.5 -3.9 | 0.88 0.90 ; 0.88 0.89 | 0.74 | 0.45 (of 6202)
+  4284 newborn memory | from a third on: ㅏ 0.92 (+-0.00) | ㄷ 0.92 (+-0.00)
+   ㅏ | 0.89 0.91 0.91 0.92 0.93 0.93 0.92 0.91 | 0.12 | 1.00 | 0.98 | 0.25 | 0.41 0.43 | 0.97 | 0.98 | 0.73 | 0.11 | 5.9 -6.2 | 1.00 1.00 ; 1.00 1.00 | 0.82 | 0.51 (of 7147)
+   ㄷ | 0.90 0.93 0.92 0.93 0.93 0.91 0.92 0.93 | 0.16 | 1.00 | 0.99 | 0.23 | 0.63 0.43 | 0.99 | 0.98 | 0.76 | 0.10 | 7.4 -4.1 | 1.00 1.00 ; 1.00 1.00 | 0.82 | 0.48 (of 7103)
+08:31:21 | lives a letter 8 | looks a part 6144 | dice 91 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 | echo 1 | told words laid 1 | 806 s
+   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
+  4283 newborn memory | from a third on: ㅑ 0.93 (+-0.00) | ㄷ 0.92 (+-0.00)
+   ㅑ | 0.88 0.91 0.92 0.93 0.92 0.93 0.93 0.92 | 0.11 | 1.00 | 0.99 | 0.25 | 0.39 0.43 | 0.98 | 0.99 | 0.75 | 0.08 | 6.5 -4.0 | 1.00 1.00 ; 1.00 1.00 | 0.80 | 0.41 (of 7334) | goes on red-yellow-blue: from red 0.56 yellow 0.71 blue 0.49, order with the liking taken out +0.37 (+-0.02)
+   ㄷ | 0.88 0.91 0.92 0.93 0.92 0.92 0.92 0.94 | 0.12 | 1.00 | 0.98 | 0.22 | 0.49 0.42 | 0.98 | 0.99 | 0.78 | 0.07 | 6.5 -5.9 | 1.00 1.00 ; 1.00 1.00 | 0.80 | 0.39 (of 7381) | goes on red-yellow-blue: from red 0.47 yellow 0.60 blue 0.36, order with the liking taken out -0.09 (+-0.02)
+  4285 newborn memory | from a third on: ㅑ 0.93 (+-0.00) | ㄷ 0.93 (+-0.00)
+   ㅑ | 0.89 0.92 0.92 0.92 0.93 0.93 0.94 0.93 | 0.11 | 1.00 | 0.99 | 0.25 | 0.40 0.48 | 0.98 | 0.99 | 0.74 | 0.11 | 7.6 -1.6 | 1.00 1.00 ; 1.00 1.00 | 0.79 | 0.36 (of 7359) | goes on red-yellow-blue: from red 0.76 yellow 0.46 blue 0.71, order with the liking taken out +0.62 (+-0.03)
+   ㄷ | 0.89 0.92 0.92 0.93 0.94 0.94 0.94 0.93 | 0.15 | 1.00 | 0.99 | 0.23 | 0.57 0.46 | 0.98 | 0.99 | 0.76 | 0.10 | 6.6 -2.0 | 1.00 1.00 ; 1.00 1.00 | 0.82 | 0.50 (of 7293) | goes on red-yellow-blue: from red 0.61 yellow 0.41 blue 0.59, order with the liking taken out +0.13 (+-0.02)

@@ -7,6 +7,7 @@ class _Find:
     def create_module(s, spec): return None
     def exec_module(s, m):
         t = open(G / (m.__name__ + '.py'), encoding='utf-8').read(); m.__file__ = str(F9 / (m.__name__ + '.py')); t = t.replace("(HERE / 'bank.cu').read_text()", f"Path(r'{G / 'bank.cu'}').read_text()"); t = t.replace("(HERE / 'joint.cu').read_text()", f"Path(r'{G / 'joint.cu'}').read_text()") if (G / 'joint.cu').exists() else t
+        t = t.replace("(HERE / 'lead.cu').read_text()", f"Path(r'{G / 'lead.cu'}').read_text()") if (G / 'lead.cu').exists() and __import__('os').environ.get('DOUBT', '1') == '1' else t      # 12-30 08:35 (na): only a folder that has one of its own (pair_doubt)
         if m.__name__ == 'anyroom':
             import os
             if os.environ.get('CPU'): t = t.replace('import torch, engine as E, plain_5 as J', 'import torch, plain_5 as J').split("if __name__ ==")[0]

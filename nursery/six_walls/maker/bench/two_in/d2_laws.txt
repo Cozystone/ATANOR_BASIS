@@ -1,0 +1,20 @@
+2026-12-30 08:09:31 begins
+an old drawer shut
+lives 80 bodies in the file 4 {}
+table 1 the old way          | belly's gain a look, by quarters 0.24 0.37 0.36 0.32 mean 0.324 | touches something 0.825, goes to a true thing 0.854 and meets that one first 0.916 | sees of the things there 0.856, of what it takes for things are 0.852 | 226 s
+table 1 two rules (ceiling)  | belly's gain a look, by quarters 0.38 0.52 0.50 0.58 mean 0.495 | touches something 0.932, goes to a true thing 0.972 and meets that one first 0.920 | sees of the things there 0.945, of what it takes for things are 0.959 | 226 s
+table 1 mend the arm         | belly's gain a look, by quarters 0.55 0.31 0.36 0.44 mean 0.414 | touches something 0.823, goes to a true thing 0.885 and meets that one first 0.880 | sees of the things there 0.883, of what it takes for things are 0.867 | 226 s
+table 1 wear the place       | belly's gain a look, by quarters 0.37 0.40 0.48 0.35 mean 0.400 | touches something 0.931, goes to a true thing 0.936 and meets that one first 0.958 | sees of the things there 0.863, of what it takes for things are 0.922 | 226 s
+table 1 both laws            | belly's gain a look, by quarters 0.38 0.45 0.46 0.49 mean 0.443 | touches something 0.918, goes to a true thing 0.925 and meets that one first 0.952 | sees of the things there 0.872, of what it takes for things are 0.903 | 226 s
+table 2 the old way          | belly's gain a look, by quarters 0.40 0.44 0.35 0.34 mean 0.383 | touches something 0.863, goes to a true thing 0.935 and meets that one first 0.873 | sees of the things there 0.862, of what it takes for things are 0.908 | 405 s
+table 2 two rules (ceiling)  | belly's gain a look, by quarters 0.36 0.53 0.42 0.39 mean 0.424 | touches something 0.878, goes to a true thing 0.912 and meets that one first 0.913 | sees of the things there 0.884, of what it takes for things are 0.870 | 405 s
+table 2 mend the arm         | belly's gain a look, by quarters 0.31 0.55 0.48 0.50 mean 0.459 | touches something 0.896, goes to a true thing 0.916 and meets that one first 0.929 | sees of the things there 0.893, of what it takes for things are 0.882 | 405 s
+table 2 wear the place       | belly's gain a look, by quarters 0.37 0.41 0.41 0.37 mean 0.391 | touches something 0.900, goes to a true thing 0.910 and meets that one first 0.954 | sees of the things there 0.850, of what it takes for things are 0.890 | 405 s
+table 2 both laws            | belly's gain a look, by quarters 0.38 0.35 0.39 0.40 mean 0.377 | touches something 0.878, goes to a true thing 0.889 and meets that one first 0.946 | sees of the things there 0.848, of what it takes for things are 0.850 | 405 s
+written (9164, 11)
+the old way          | reaches 1834, in vain 0.215, straight again where the last was in vain 0.108 | of the vain ones: a true thing stood there 0.59; fingers seen on something hard 0.95, then beside the place meant by (dots, median) 22 where a thing stood, 14 where none did
+two rules (ceiling)  | reaches 1856, in vain 0.150, straight again where the last was in vain 0.071 | of the vain ones: a true thing stood there 0.70; fingers seen on something hard 0.97, then beside the place meant by (dots, median) 14 where a thing stood, 11 where none did
+mend the arm         | reaches 1872, in vain 0.191, straight again where the last was in vain 0.103 | of the vain ones: a true thing stood there 0.55; fingers seen on something hard 0.90, then beside the place meant by (dots, median) 22 where a thing stood, 5 where none did
+wear the place       | reaches 1800, in vain 0.138, straight again where the last was in vain 0.017 | of the vain ones: a true thing stood there 0.56; fingers seen on something hard 0.97, then beside the place meant by (dots, median) 14 where a thing stood, 17 where none did
+both laws            | reaches 1802, in vain 0.152, straight again where the last was in vain 0.026 | of the vain ones: a true thing stood there 0.52; fingers seen on something hard 0.91, then beside the place meant by (dots, median) 14 where a thing stood, 8 where none did
+2026-12-30 08:16:19 ends after 408 s

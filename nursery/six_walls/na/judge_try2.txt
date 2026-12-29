@@ -1,1 +1,38 @@
 room: waiting, place 9 of 9 (103 of 116 GB committed, card 9.0 GB)
+room: waiting, place 2 of 8 (101 of 116 GB committed, card 10.2 GB)
+room: in (105 of 116 GB committed, card 11.2 GB, need 3.5/3)
+point 1 read, 20 s
+point 2 read, 31 s
+point 3 read, 41 s
+point 4 read, 52 s
+new kinds read, 102 s
+old rooms yIL8 read, 136 s
+old rooms 92AD read, 172 s
+old rooms GHKN read, 203 s
+old rooms PRJm read, 231 s
+kept; now: judge
+read ended 0
+ONE. Does it change?  (last sheet, 8 copies that met the kind first, after two days, against birth)
+  X: at birth 0.770 -> 0.771, gain +0.001 (copies -0.004 -0.007 0.006 0.005 0.010 0.007 -0.002 -0.006), 0 of 8 by .05 | with memory wiped at every look gain +0.001 | night sheet 0.766 -> 0.758 | does not stand
+     beside: the 8 that met X second, after their two days +0.009; what the first 8 still have of it on the fourth night +0.004
+  Y: at birth 0.688 -> 0.694, gain +0.005 (copies -0.001 0.010 0.010 0.006 -0.003 0.008 0.007 0.004), 0 of 8 by .05 | with memory wiped at every look gain -0.001 | night sheet 0.669 -> 0.671 | does not stand
+     beside: the 8 that met Y second, after their two days +0.010; what the first 8 still have of it on the fourth night +0.012
+  had to take one: old rooms on the fourth night: mean loss +0.000 (copies -0.001 -0.001 -0.002 -0.002 -0.001 0.003 0.001 0.001 0.001 0.000 0.004 -0.001 -0.000 -0.000 -0.004 0.005), copies that lose nowhere more than .15: 16 of 16, worst of each H-0.01 J-0.03 2-0.01 J-0.02 J-0.02 J-0.05 J-0.03 J-0.08 J-0.02 9-0.01 J-0.05 J-0.02 J-0.07 2-0.02 J-0.02 J-0.08 | kept
+  by the hand: old rooms on the fourth night: mean loss -0.002 (copies -0.000 -0.003 -0.002 -0.004 -0.003 -0.001 -0.002 -0.004 -0.000 0.001 -0.000 -0.003 -0.005 -0.002 -0.007 0.001), copies that lose nowhere more than .15: 16 of 16, worst of each K-0.01 N-0.01 N-0.02 K-0.01 K-0.01 A-0.01 N-0.01 K-0.01 N-0.01 K-0.02 N-0.01 K-0.02 9-0.01 K-0.02 K-0.00 N-0.02 | kept
+  ONE: NO   (X does not stand, so Y is not looked at for a pass)
+TWO. Is the second kind learnt faster?  (night sheet, seven points)
+  X: first 0.763 0.758 | second 0.762 0.766 | twins 0.764 0.767 | one step -0.0045, lead +0.0036 = -0.79 steps, pairs 48 of 64 | head start before living it -0.0039 | against the twins -0.0016, pairs 16 of 32 | nothing learnt
+  Y: first 0.670 0.671 | second 0.671 0.670 | twins 0.663 0.671 | one step +0.0010, lead -0.0002 = -0.24 steps, pairs 28 of 64 | head start before living it +0.0045 | against the twins +0.0035, pairs 20 of 32 | nothing learnt
+  pairs together 76 of 128 (line 104)
+  TWO: NOT KNOWN (nothing learnt to be faster at)
+  belly empty while living X: 0.03
+  belly empty while living Y: 0.09
+beside (never judged), those that met it first, after two days | the hand right, rests, rests when hungry: X birth 0.76 -> 0.76, rests 0.02, 0.03 | Y birth 0.68 -> 0.68, rests 0.03, 0.03
+  X = 방 k (drawrooms._mk.<locals>.W1): 값을 정하는 것 모양·등불 | 살다가 바뀌나 예 | 손이 엇갈리나 1.00, 살다가 0.00 | 어린 시절에 같은 묶음을 산 방 없음; 낱낱: 모양 L2ADKNPRJm, 등불 9A; 같은 수를 묶는 방 IL92AH
+     말할 수 있는 것: "한 번도 안 산 섞임을 못 배웠다" | 자리의 몇 할: 태어나서 0.77, 다 아는 이 0.93, 오름 +0.001 = 자리의 0.01
+  Y = 방 p (drawrooms._mk.<locals>.W1): 값을 정하는 것 모양·등불 | 살다가 바뀌나 예 | 손이 엇갈리나 0.95, 살다가 0.00 | 어린 시절에 같은 묶음을 산 방 없음; 낱낱: 모양 L2ADKNPRJm, 등불 9A; 같은 수를 묶는 방 IL92AH
+     말할 수 있는 것: "한 번도 안 산 섞임을 못 배웠다" | 자리의 몇 할: 태어나서 0.69, 다 아는 이 0.84, 오름 +0.005 = 자리의 0.03
+  둘이 나눠 가진 조각: 모양, 등불, 살다가 바뀜, 엇갈린 손, 실마리 2개를 묶는 일. 그러니 "갈수록 빨리"가 나와도 그 조각을 먼저 배운 덕일 수 있다(배우는 법이 나아졌다는 말이 아니다)
+  조각은 표로 잰 것이라 어림이다(열에 하나는 틀릴 수 있다). 이 표는 뽑기 전에 적어 두었다: na_check/pieces.json
+judge ended 0
+Wed Dec 30 08:01:44     2026

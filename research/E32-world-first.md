@@ -2276,3 +2276,77 @@ The sound calls up what the thing looks like, the child goes through it as if it
 **Real table (maker, alone):** one ear for near things: hand = the brain's own thought + trust x pull, trust one number a life learnt from what came of it ; with a caller who lies the pull fades in three visits and comes back.  An eye taught by living ("what I pushed is still the same thing") knows a thing again after sixteen looks .70 to **.81** at a table it never saw (ceiling with the simulator's answers .85 ; only more film .68).
 
 **The first day in the home where every cut hurts (life, half a day, four births):** first and later calls 1.00 in twelve of twelve.  In the home before, the call was lost by then (.04-.72).  The links as learnt live better than those of birth in fifteen of sixteen copies ; copies with food by lot gain as much, so it is not the order of the home that was learnt.  Evening and night still to come.
+
+### 12-30 08:10 to 08:30  Why one life learns little: it is never surprised ; and the evening that goes over the day
+
+**The door (twelve copies of the home child's birth, room w only, four short days, step x9, made to pick, 600 lives ; the line was written before: believed if three copies rise .03 above "as she lives" on day four and none lies under the best of those).**  Rise over birth after half a day / one / two / four days:
+
+| | w, the room lived in | p, never lived in |
+|---|---|---|
+| as she lives (learns from the memory she had) | .037 .050 .060 .080 | .027 .030 .037 .047 |
+| **an empty memory at every door** | .050 **.083** .093 .107 | .057 **.083** .087 .090 |
+| belly set to a half at every door | .037 .050 .060 .073 | .023 .033 .037 .043 |
+| both | .057 .090 .107 **.123** | .060 .090 .100 .097 |
+
+By the letter the empty memory alone misses (+.027 on day four, though all three copies lie above) ; empty memory with a half belly holds (+.043) ; the belly alone is nothing.  One day with an empty mind is worth four days as she lives.  Childhood after four days ("had she to pick"): −.002 −.020 .000 as she lives, −.012 −.011 −.012 emptied, −.021 −.013 −.020 both ; the room that suffers is J (−.04 to −.31).  ga found the same root at the same hour from the other side (the hand that does not choose): *by day the quick memory already knows it all, so the links have nothing to learn.*
+
+**Going over the day again in the evening** (single visits, no life yet ; 256 visits gathered, gone over four times four, every round with that evening's eyes: V-trace ; childhood held back):
+
+| visits | one round (best step) | four rounds x5 / x10 / x20 | p, never taught (four, x20) | childhood (four) |
+|---|---|---|---|---|
+| 256 (a short day) | +.029 | +.048 +.068 **+.080** | +.081 | +.001 +.007 −.005 |
+| 512 | +.064 | +.092 +.094 +.098 | +.096 | +.001 +.003 .000 |
+| 768 | +.081 | +.105 **+.113** +.108 | +.098 | −.002 +.004 −.008 |
+
+The line written before (+.03 over the best single round, childhood within .010) holds at .032 ; one birth, one dice ; new dice next.  This is the founder's own proposal of 12-29 ("the hippocampus plays the day back while one sleeps") and the piece that had never been tried.  Seat of memory found a small hole in it (from the second round on the mean that is taken off must be weighed like the rest) ; mended for all later runs.
+
+**Two kinds of getting better (memory, eleven copies of one birth, links shut, 48 lives).**  Asked as they live on, copies that lived four days rise +.09 to +.15 over birth in *every* room, lived or not ; what belongs to the very room they lived in is +.04 to +.055 (empty mind: .00 to +.023).  The first is nearer to what the founder means by growing ; the strict line hangs on the second, and by it this body would not pass today.  So the next question is another one: live one kind a day, five days, and ask whether kinds *never lived* go on rising.
+
+**Can this body bind three clues? (384 lives at once, 15,360 visits, childhood held back, rest counts as wrong.)**  The six step rooms: two clues .60 (.68).  ㊄ .52 to **.80**, ㊂ .44 to .61, ㊃ .50 to .58, ㊀ .43 to .53, all still rising.  By my line ("and six tenths of the room") even ㊄ misses (.58 of it).  It can, slowly, and rooms differ much.
+
+**A hand that doubts itself (na, four births, new dice, 90 lives, no learning, nobody says "a door").**  When the hand does not go where it was meant, what was believed of the hand is doubted by as much as it was wrong.  k .769 to .795, w .636 to .649, the same as if told that a new room begins and the hand's sheet emptied (.791 .648) ; the first eight looks in a new room .46 to .56 ; rooms with a straight hand unchanged to the last digit.  Three births rise, one (4284) does not.  In the step rooms it is not the hand but the thoughts and the paper that carry over (.555 against .603 with all emptied).  Not used until it has a second name.
+
+**Speech, new dice.**  The form of 08:00 stood in three births ; the home child's fell under three lines (.128 for .15, .82 for .85, .035 for .10).  The cause: what was called up was gone through as "food came while I sat still", and in childhood there was a room where sitting still was right.  Gone through as "my hand went there and got it", it goes (practice, one dice): .59 and .67 where the ear alone gives .35 .33.  And the gift is smaller now: **what a word is worth is no longer given.**  It begins at nought and follows what the hand really got after a word ; four births come up to the form with the feeling given, and beside one who always tells wrong it stays at nought.  To be read with new dice and new lines.
+
+**The first calls hold (memory, four births, half a day with open links in ga's home):** later calls .99 1.00 1.00 .92 to 1.00 1.00 1.00 .97 ; in the older home only the home child's birth loses (.92 to .82).
+
+### 12-30 08:33  THE RING HELD WHILE IT LEARNED (life ; copies of four births ; practice ; ga is breaking it now)
+
+Until this morning the closed ring (she calls, someone answers, she hears a name, she comes, she is fed, she has something to call for) had only stood with the learning switched off.  Now sixteen copies lived a day in that home *with their links open*.  Everything below was written down before it was read (`life_home/day1_before.txt`, 07:41 and 08:13).
+
+**1. Cut it anywhere after the day, and it still hurts everywhere.**  Whole, then with one thing cut ; birth's links to the links after a day ; 16 lives a cell, same cuts and same dice as before the day:
+
+| | whole | mouth shut | ears shut | ear's sheet emptied | quick memory emptied | any name does | neighbour's call |
+|---|---|---|---|---|---|---|---|
+| home child's birth | .90 to **.98** | .48 .46 | .74 .83 | .51 .48 | .55 .55 | .78 .80 | .80 .74 |
+| 4284 | .88 to **.96** | .53 .52 | .69 .61 | .54 .52 | .83 .84 | .80 .82 | .81 .81 |
+| 4283 | .89 to **.91** | .49 .51 | .69 .73 | .49 .52 | .72 .69 | .82 .82 | .83 .84 |
+| 4285 | .89 to **.98** | .50 .47 | .53 .64 | .50 .48 | .62 .64 | .81 .85 | .81 .73 |
+
+Whole not lower than at birth: four of four.  Each of six cuts costs more than .05: **twenty-four of twenty-four.**  I had feared that a learner would find its way *out* of the ring (a day in the older home had taught "do not listen").  It did not: in twenty cells the cut costs more than at birth.  First and later calls 1.00 in all twelve copies that hear.  Childhood rooms within .003 in all sixteen.
+
+**2. It is in the links.**  Memory and ear emptied, the links alone: .90 .91 .92 .91 to **.98 .97 .97 .92** (line: above birth in three of four, holds).
+
+**3. What did not stand, said first by the one who built it.**
+- *It did not learn the order of the home.*  Copies fed by lot rose just as much (.97 .96 .94 .98).  The name of the rise is "touches what harms less", and ga's first look says: "when two are empty, it is the third" (.42 to .77, one birth).
+- The question that seemed to show the order (.70 against .28) can be answered by liking colours in a fixed order (.67 against .33).  Asked again without liking the lean is there in all eight (+.5 to +1.0, error .11) but two of the lot-fed copies lean by chance as much.  Not claimed ; asked again with the order turned round.
+- 4283 hardly rose.
+- A mindless one-line rule (fed: stay, else leave) lives at .88 in this home, a hand that knows the order .98-.99.  What the rule scores when it also remembers which two were just empty is being counted: until then nobody says "better than a rule".
+
+**The far teaching of the step rooms, had she to pick:** birth ㊂ .62 ㊄ .65 ㊀ .62 ㊃ .67 ; taught ㊂ .78, ㊄ **.85-.89**, ㊀ .69, others being counted (two clues bind .60 ㊂ ㊄, .68 ㊀ ㊃).
+
+### 12-30 08:36  Corrected within half an hour: "learns nearly twice as much from an empty mind" was the frame, not the learning (na)
+
+The twelve copies of the door test, asked in both ways (250 lives, same rooms, made to pick ; rise over birth asked in the same way):
+
+| | w, empty mind | w, **living on** | p, empty mind | p, **living on** |
+|---|---|---|---|---|
+| birth | .651 | .604 | .667 | .652 |
+| learnt as she lives | +.073 | **+.135** | +.056 | +.092 |
+| learnt with an empty memory at every door | **+.099** | +.121 | **+.104** | +.093 |
+| empty memory and half a belly | +.110 | +.129 | +.114 | +.093 |
+
+Each is best in the frame it lived in.  Learning from an empty mind leads only when asked with an empty mind.  So my table of 08:16 says nothing yet about learning *more*, and what I told the founder in two short notes ("nearly twice as much in the same day") is withdrawn.  What stands: (1) going over the day four times in the evening against once, asked in the same frame both times ; whether that too survives the second ruler is to be read before it is used.  (2) Copies that learnt as they live cured themselves of being misled by the room before: birth loses .047 by living on (.651 to .604), they gain (.724 to .739).  Nobody told them where a door is.
+na also withdrew two mends of her own: noticing a door by oneself ("new things" are not a door: three childhood rooms fell by .11 to .29) and believing at once what the hand just showed (rooms where the hand slips now and then fell by .07).
+
+**The founder's question of 08:33: "that it hurts wherever one cuts the six places, is that not the same with people?  Like the rubber hand."**  Half yes.  To be tried as one test with two knobs, whose doing it was and whether it came in time (ga writes the lines): two halves of it are already in the drawer, measured apart: what came by itself right after the child had called something else began to count as its own doing ; what its own call really brought, four or five looks late, did not.

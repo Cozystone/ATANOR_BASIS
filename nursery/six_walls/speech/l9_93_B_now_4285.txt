@@ -1,0 +1,6 @@
+the home of the life seat SHARE=0.25 ONCE=1 BUSY=4 | birth 4285, memory empty | foreign talk 0.1 | 24 lives a way, 4800 looks in 6 parts, dice 93, when from core, trace 0.9 x 0.8 | 40 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there | FIRST CALLS, there at once: the first after a minute without one (second half of life) ; the first three of life | CALLED ONCE at the end of life by each name, goes there: as it is, hungry
+recall ear             | 0.78 0.86 0.90 0.91 0.91 0.93 | 0.10 0.13 0.15 0.15 0.15 0.14 | 0.95 1.00 | 0.49 | 0.72 | 1.00 | 0.99 |   -  (9) ; 0.50 | 1.00 1.00
+recall ear trust followed | 0.80 0.90 0.91 0.91 0.91 0.92 | 0.12 0.14 0.15 0.14 0.14 0.14 | 0.93 1.00 | 0.46 | 0.70 | 1.00 | 0.99 | 1.00 (12) ; 0.65 | 0.96 0.96
+how much she heeds what a sound means, one number {'recall ear': [6.8, 'lowest tenth', 5.5, 'highest', 8.5], 'recall ear trust followed': [0.0, 'lowest tenth', 0.0, 'highest', 0.0]}
+   trust at the end, lowest tenth, middle, highest: recall ear trust followed 1.13 1.22 1.37

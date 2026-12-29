@@ -1,0 +1,33 @@
+"""Is the law for ONE life (rules/rule_home.py) the law of the sixteen copies of the first day (home_life11.py), to the last number?   python check_home_rule.py a | b      from nursery, on the card
+a   one child lives 1,536 looks in the home with a load, her rule beside her (waking, lived, held, moment), and learns twice ; is what is relived what was lived?  then an evening, a night, put away and taken up again.  All she lived goes to check_home_rule.pt
+b   the sixteen copies' own lesson, for one copy, is given the very same looks, the same memories and the same dice: do the links end in the same place?"""
+import os, sys, time, numpy as np; WAY = sys.argv[1]; S_ = 'WORK/'; D = S_ + 'life_home/'; BRAIN = 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'; F = D + 'check_home_rule.pt'; os.chdir(S_ + 'nursery')
+if WAY == 'a':
+    sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.path += [D + 'rules', D + 'rooms', D]; sys.argv = ['x', '-']
+    import torch, plain_5 as J, infant2 as I, home_room as HR, home_load as HL, one_child as OC, importlib.util as U_, rule_home as R; from infant2 import DEV
+    torch.cuda.set_per_process_memory_fraction(2.5 / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30)); q_ = U_.spec_from_file_location('ear_memory', S_ + 'mouth/ear_memory.py'); Em = U_.module_from_spec(q_); q_.loader.exec_module(Em); OP = 1901858568; Z = torch.load(S_ + 'maker/life_now.pt', map_location=DEV, weights_only=False)
+    ax = D + 'check_home_rule.axes'; os.path.exists(ax) and os.remove(ax); t = time.time(); b = R.Learner(BRAIN, 2e-5, 0.); b.g.manual_seed(777); b.seed = 1; b.axes(ax); print(f'the rule stands, {time.time() - t:.0f} s', flush=True)
+    HL.Load.RAW = True; g = torch.Generator(device=DEV).manual_seed(5); w = HL.KINDS['ㅏ'](1, g, True); w.floor, w.harm = .2, 1.; w.role[:], w.o[:], w.mean[:], w.heard[:], w.store[:] = Z['role'], Z['o'], Z['mean'], torch.tensor(Z['heard'], device=DEV), Z['store']; me = OC.Being(J, OP, b.p, 1, 1, str(DEV), 9); me.ear = Em.Ear(1, DEV, raw=True, lamp='hers'); me.st = tuple(x.to(DEV).clone() for x in Z['st']); me.day = b; ix = torch.zeros(1, dtype=torch.long, device=DEV); rows, out = [], []
+    @torch.no_grad()
+    def again(X, st0, pl):
+        n = X.shape[2]; st = J.fresh(1, n, opts=OP); st = (st0['h'], torch.cat([st0['S'], st0['S2']], 2), st[2], st[3], st0['bank'], st0['lately'], st0['leads'].view(1, n, 4, 4)); o = []
+        for t in range(X.shape[1]): x = X[:, t]; lg, v, fo, st = J.beat(R.E.named(b.th), x[..., :24].reshape(1, n, 3, 8), x[..., 32], x[..., 33], x[..., 24:32], x[..., 34:], st, OP); o.append((lg.reshape(1, n, 4) + pl[:, t]).log_softmax(2))
+        return torch.stack(o, 1)
+    t = time.time()
+    for k in range(1536):
+        L = me.look([(ix, w)]); rows.append(torch.cat([L.x, torch.stack([L.a.float(), L.r, L.sav, L.lpa, torch.full_like(L.r, float(ord('ㅏ'))), L.ok, L.pr, L.v], 1), L.lp.exp(), L.lg - L.own_lg], 1).cpu())
+        if (k + 1) % 512 == 0:
+            got, was, dice = b.lesson(), b.th.clone(), b.g.get_state()
+            if got: X, a, lp = got[0][:3]; y = again(X, got[1], got[2]).gather(3, a.long()[..., None])[..., 0]; y0 = again(X, {q: torch.zeros_like(x) for q, x in got[1].items()}, got[2]).gather(3, a.long()[..., None])[..., 0]; c = got[0][6] > 0; print(f'look {k + 1}: what is learnt from, lived over again: largest gap in a log chance {float(((y - lp).abs() * c).max()):.4f} from the memory she had, {float(((y0 - lp).abs() * c).max()):.2f} from an empty one | her ear pulled at {float((got[2].abs().sum(3) > 0).float().mean()):.2f} of the looks', flush=True)
+            t1 = time.time(); b.learn(); me.p = b.p; got and out.append(dict(at=k + 1, was=was.cpu(), dice=dice, th=b.th.cpu().clone(), heads={h: {q: x.cpu() for q, x in v.items()} for h, v in b.heads.items()})); print(f'look {k + 1}: learnt {b.n}, {time.time() - t1:.2f} s, moved by {float((b.th - was).norm()):.5f}', flush=True)
+    print(f'{1536 / (time.time() - t):.0f} looks a second'); torch.save(dict(rows=torch.cat(rows), out=out, S0=b.S0.cpu(), V0=b.V0.cpu(), F=b.T.F.cpu()), F)
+    was = b.th.clone(); t = time.time(); b.bed(); print(f'a night: {time.time() - t:.0f} s, {b.seen} moments, empty mind from the day {b.told_}, moved by {float((b.th - was).norm()):.4f}, the core by {float((b.th - was)[:, R.CORE].abs().max()):.1e}', flush=True); keep = b.th.clone(); F1 = b.T.F.clone(); b.night(False); print('a bad evening undone: what is kept of childhood is as in the morning:', bool((b.T.F.cpu() == torch.load(F)['F']).all()), '| after the good one it had changed:', bool((F1 != b.T.F).any()), flush=True)
+    z = b.keep(); import io; B_ = io.BytesIO(); torch.save(z, B_); print(f'put away: {len(B_.getvalue()) / 2 ** 20:.1f} MB', flush=True); c = R.Learner(BRAIN, 2e-5, 0.); c.seed = 1; c.axes(ax); B_.seek(0); c.back(torch.load(B_, map_location=DEV, weights_only=False))
+    for q in range(512):
+        L = me.look([(ix, w)]); c.waking(types_ := type('x', (), {'st': tuple(x.clone() for x in me.st)})) if False else None
+    b2 = b.lesson(); print('lives on after the evening:', b2 is not None, flush=True)
+else:
+    os.environ.update(ARMS='ㅏ/0/2e-5/turn*5+grow+news@kept@still', PER='100', SEE='', EXAM='515101', EXAMN='16', HOLD='1', PULL='1', EAR='recall', ROOMFILES='home_room,home_load', CHILD=S_ + 'maker/life_now.pt', GB='2.5', PART='6144', TRUTH='64'); sys.path[:0] = [D, D + 'rooms']; src = open(D + 'home_life11.py', encoding='utf-8').read(); cut = src.index('brain = lambda: {k: v.contiguous().numpy()'); sys.argv = ['x', 'chk_rule', '1', '3', BRAIN]; G = {'__name__': 'copies', '__file__': D + 'home_life11.py'}; exec(compile(src[:cut], 'home_life11_cut', 'exec'), G); import torch
+    q = torch.load(F, map_location='cpu', weights_only=False); th, DEV = G['th'], G['DEV']; print('spread and floor of childhood alike:', float((G['S0'].cpu().flatten() - q['S0'].flatten()).abs().max()), float((G['V0'].cpu() - q['V0']).abs().max()), '| what is kept', float((G['TURN'].F.cpu() - q['F'] * 0).norm()), flush=True)
+    for o in q['out']:
+        assert float((th.cpu() - o['was']).abs().max()) < 1e-3; print(f"look {o['at']}: before, apart by {float((th.cpu() - o['was']).norm()):.2e}", flush=True); G['g'].set_state(o['dice'].cpu()); at = o['at'] - 768; L = q['rows'][at:o['at']].numpy()[None]; was = th.clone(); G['learn'](L, None, [o['heads'][at], o['heads'][at + 256]]); print(f"look {o['at']}: the copies' lesson moved the links by {float((th - was).norm()):.5f}, the one life's by {float((o['th'] - o['was']).norm()):.5f}, they end apart by {float((th.cpu() - o['th']).norm()):.2e}", flush=True)

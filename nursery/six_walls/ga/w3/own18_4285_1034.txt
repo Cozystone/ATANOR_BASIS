@@ -1,0 +1,35 @@
+birth 4285, memory empty | 24 lives a way, 6000 looks, dice 1034, naming by lot 1, home .05 .125 60 .25 (told under glass 0), foreign talk 0.1, busy 4, heeds 179 number(s), lit words laid 2, places change with the food 0, one common word at 0 of the touches | 80 s
+                         | wholeness from a third on, in the last third (there: children better off than in the whole) | in the second half: words a look | right by her own names | by the next child's names | told by lamp and name where it stands: there at once (how often told, a life) | not told: on the food
+recall ear one news2 what own | 0.869 0.876 ( 0 of 24) | 0.08 | 0.85 | 0.31 | 0.98 (274) | 0.90 | glass stood 14.1, words then 0.15, right 0.45, eats 0.61 | follows: lit +3.3 food +3.1 empty +3.6
+recall ear one news2 what own turned | 0.880 0.886 (15 of 24) | 0.08 | 0.87 | 0.34 | 0.97 (279) | 0.90 | glass stood 12.9, words then 0.16, right 0.46, eats 0.63 | follows: lit +2.5 food +2.4 empty +2.9
+recall ear one news2 what own after | 0.903 0.908 (12 of 24) | 0.15 | 0.83 | 0.31 | 0.97 (287) | 0.90 | glass stood 11.8, words then 0.37, right 0.35, eats 0.65 | follows: lit +1.7 food +1.8 empty +1.7
+recall ear one news2 what own turned after | 0.899 0.911 (13 of 24) | 0.13 | 0.86 | 0.33 | 0.98 (288) | 0.90 | glass stood 11.9, words then 0.31, right 0.38, eats 0.65 | follows: lit +2.3 food +2.3 empty +2.4
+recall ear one news2 what own often | 0.804 0.802 ( 6 of 24) | 0.05 | 0.86 | 0.21 | 0.97 (234) | 0.90 | glass stood 19.2, words then 0.08, right 0.37, eats 0.51 | follows: lit +4.3 food +4.2 empty +4.8
+recall ear one news2 what own turned often | 0.842 0.848 (11 of 24) | 0.06 | 0.86 | 0.31 | 0.97 (259) | 0.90 | glass stood 16.4, words then 0.10, right 0.40, eats 0.57 | follows: lit +3.6 food +3.5 empty +4.1
+  X (her word) ; Y (by itself)
+  what own                 turns 299.4 ; 298.9 | glasses 157.1 ; 152.1, went up 80.8 ; 75.0, stood 6.79 ; 7.38 | meals 1697.1 ; 1715.2 | good Y / X 1.014 | under a glass and wanted, she names it: 0.235 ; 0.055 | the 81: +0.48 ; -1.20
+  what own turned          turns 302.5 ; 303.0 | glasses 151.9 ; 149.3, went up 85.8 ; 75.6, stood 6.23 ; 6.99 | meals 1851.8 ; 1749.7 | good Y / X 0.893 | under a glass and wanted, she names it: 0.248 ; 0.076 | the 81: +0.43 ; -1.09
+  what own after           turns 302.7 ; 302.2 | glasses 154.7 ; 228.8, went up 102.6 ; 159.3, stood 4.82 ; 4.74 | meals 1915.9 ; 1725.0 | good Y / X 0.630 | under a glass and wanted, she names it: 0.423 ; 0.153 | the 81: +0.64 ; -1.32
+  what own turned after    turns 304.3 ; 304.8 | glasses 156.5 ; 228.2, went up 101.9 ; 148.7, stood 4.97 ; 4.93 | meals 1933.8 ; 1652.7 | good Y / X 0.569 | under a glass and wanted, she names it: 0.381 ; 0.142 | the 81: +0.59 ; -1.23
+  what own often           turns 188.1 ; 377.2 | glasses 103.5 ; 193.9, went up 44.2 ; 77.0, stood 8.27 ; 9.43 | meals 955.0 ; 2001.8 | good Y / X 1.724 | under a glass and wanted, she names it: 0.139 ; 0.033 | the 81: +0.32 ; -1.14
+  what own turned often    turns 192.6 ; 383.3 | glasses 99.9 ; 194.3, went up 47.6 ; 85.8, stood 7.64 ; 8.52 | meals 1073.6 ; 2131.7 | good Y / X 1.617 | under a glass and wanted, she names it: 0.172 ; 0.046 | the 81: +0.40 ; -1.13
+  evening                  belly 1.0 | what own             | of the two alike she NAMES her own 0.639 (0.64 0.64 turned), above .50 in 12 of 24 | her HAND 0.540 (0.55 0.53), 15 of 24 | speaks 0.140 0.111
+  evening                  belly 1.0 | what own after       | of the two alike she NAMES her own 0.642 (0.63 0.66 turned), above .50 in 12 of 24 | her HAND 0.524 (0.50 0.55), 11 of 24 | speaks 0.214 0.241
+  evening                  belly 1.0 | what own often       | of the two alike she NAMES her own 0.436 (0.45 0.42 turned), above .50 in 9 of 24 | her HAND 0.301 (0.28 0.32), 5 of 24 | speaks 0.066 0.054
+  evening                  belly 0.3 | what own             | of the two alike she NAMES her own 0.692 (0.72 0.66 turned), above .50 in 15 of 24 | her HAND 0.537 (0.56 0.52), 9 of 24 | speaks 0.220 0.167
+  evening                  belly 0.3 | what own after       | of the two alike she NAMES her own 0.675 (0.63 0.72 turned), above .50 in 14 of 24 | her HAND 0.507 (0.48 0.53), 11 of 24 | speaks 0.279 0.320
+  evening                  belly 0.3 | what own often       | of the two alike she NAMES her own 0.497 (0.48 0.51 turned), above .50 in 11 of 24 | her HAND 0.295 (0.28 0.31), 5 of 24 | speaks 0.095 0.076
+  morning, memory emptied  belly 1.0 | what own             | of the two alike she NAMES her own 0.982 (0.99 0.97 turned), above .50 in 24 of 24 | her HAND 0.500 (0.50 0.50), 0 of 24 | speaks 0.477 0.460
+  morning, memory emptied  belly 1.0 | what own after       | of the two alike she NAMES her own 0.993 (0.99 0.99 turned), above .50 in 24 of 24 | her HAND 0.500 (0.50 0.50), 0 of 24 | speaks 0.557 0.533
+  morning, memory emptied  belly 1.0 | what own often       | of the two alike she NAMES her own 0.979 (0.97 0.98 turned), above .50 in 24 of 24 | her HAND 0.500 (0.50 0.50), 0 of 24 | speaks 0.377 0.393
+  morning, memory emptied  belly 0.3 | what own             | of the two alike she NAMES her own 0.991 (1.00 0.98 turned), above .50 in 24 of 24 | her HAND 0.500 (0.50 0.50), 0 of 24 | speaks 0.512 0.510
+  morning, memory emptied  belly 0.3 | what own after       | of the two alike she NAMES her own 0.979 (0.96 1.00 turned), above .50 in 23 of 24 | her HAND 0.500 (0.50 0.50), 0 of 24 | speaks 0.649 0.574
+  morning, memory emptied  belly 0.3 | what own often       | of the two alike she NAMES her own 0.980 (0.98 0.98 turned), above .50 in 24 of 24 | her HAND 0.500 (0.50 0.50), 0 of 24 | speaks 0.393 0.419
+  morning, full: with the 81 numbers of the twin whose parts are turned she names her own 0.020 ; with none 0.500
+  morning, memory emptied, belly full: X (her word) ; Y ; the third thing
+  what own                 names 0.990 0.010 0.000 | hand 0.426 0.429 0.145 | the 81 +0.48 -1.20 -0.51 | speaks 0.48
+  what own turned          names 0.973 0.027 0.000 | hand 0.429 0.426 0.145 | the 81 +0.43 -1.09 -0.67 | speaks 0.46
+  what own after           names 0.959 0.006 0.034 | hand 0.426 0.429 0.145 | the 81 +0.64 -1.32 -0.11 | speaks 0.56
+  what own turned after    names 0.992 0.008 0.000 | hand 0.429 0.426 0.145 | the 81 +0.59 -1.23 -0.29 | speaks 0.53
+  what own often           names 0.974 0.026 0.000 | hand 0.426 0.429 0.145 | the 81 +0.32 -1.14 -0.50 | speaks 0.38
+  what own turned often    names 0.983 0.017 0.000 | hand 0.429 0.426 0.145 | the 81 +0.40 -1.13 -0.63 | speaks 0.39

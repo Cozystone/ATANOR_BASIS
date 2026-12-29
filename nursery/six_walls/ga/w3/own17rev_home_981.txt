@@ -1,0 +1,12 @@
+the child of the home with her memory | 24 lives a way, 9000 looks, dice 981, naming by lot 1, home .05 .125 60 .25 (told under glass 0), foreign talk 0.1, busy 4, heeds 179 number(s), lit words laid 2, places change with the food 0, one common word at 0 of the touches | 58 s
+                         | wholeness from a third on, in the last third (there: children better off than in the whole) | in the second half: words a look | right by her own names | by the next child's names | told by lamp and name where it stands: there at once (how often told, a life) | not told: on the food
+recall ear one news2 what own | 0.887 0.910 ( 0 of 24) | 0.08 | 0.93 | 0.44 | 0.97 (400) | 0.82 | glass stood 13.6, words then 0.20, right 0.50, eats 0.58 | follows: lit +2.7 food +2.7 empty +3.4
+recall ear one news2 what own turned | 0.878 0.897 ( 9 of 24) | 0.08 | 0.94 | 0.42 | 0.97 (396) | 0.82 | glass stood 14.1, words then 0.17, right 0.51, eats 0.57 | follows: lit +3.1 food +3.0 empty +3.3
+  X (her word) ; Y (by itself)
+  what own                 turns 436.8 ; 436.2 | glasses 211.0 ; 212.5, went up 123.2 ; 121.5, stood 6.35 ; 6.53 | meals 2680.2 ; 2614.4 | good Y / X 1.012 | under a glass and wanted, she names it: 0.196 ; 0.170 | the 81: +0.02 ; -0.86
+  what own turned          turns 432.6 ; 433.4 | glasses 212.5 ; 209.7, went up 113.4 ; 111.4, stood 6.78 ; 7.14 | meals 2567.3 ; 2562.8 | good Y / X 1.063 | under a glass and wanted, she names it: 0.181 ; 0.141 | the 81: +0.13 ; -0.85
+  evening                  belly 1.0 | what own             | of the two alike she NAMES her own 0.580 (0.56 0.60 turned), above .50 in 11 of 24 | her HAND 0.487 (0.48 0.50), 10 of 24 | speaks 0.089 0.092
+  evening                  belly 0.3 | what own             | of the two alike she NAMES her own 0.581 (0.56 0.60 turned), above .50 in 13 of 24 | her HAND 0.480 (0.46 0.50), 9 of 24 | speaks 0.226 0.193
+  morning, memory emptied  belly 1.0 | what own             | of the two alike she NAMES her own 0.873 (0.81 0.93 turned), above .50 in 23 of 24 | her HAND 0.500 (0.49 0.51), 0 of 24 | speaks 0.433 0.334
+  morning, memory emptied  belly 0.3 | what own             | of the two alike she NAMES her own 0.761 (0.68 0.84 turned), above .50 in 15 of 24 | her HAND 0.500 (0.47 0.53), 0 of 24 | speaks 0.562 0.472
+  morning, full: with the 81 numbers of the twin whose parts are turned she names her own 0.129 ; with none 0.500

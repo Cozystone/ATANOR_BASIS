@@ -1,0 +1,15 @@
+six things, three in view | birth 4284, memory empty | 24 lives a way, 1800 looks, dice 101 | he says the name once, when the food has gone | view of 2 to 6 looks | words for nothing 0.1 | food moves at one eating in 8 | 63 s
+         | wholeness, part by part       | first grab in a view where the food lies: right, first last part | of these, told before this view came, by looks since: 1-2, 3-5, 6-10, 11+ (last half) | words a look, first last | heeds: now, inner
+image noheed | 0.81 0.83 0.84 0.83 0.84 0.83 | 0.86 0.88 | 0.99(233) 0.96(330) 0.91(446) 0.87(1187) | 0.00 0.00 | -0.1 0.0
+image noheed nocore | 0.74 0.79 0.78 0.79 0.79 0.79 | 0.73 0.77 | 0.90(179) 0.80(303) 0.81(371) 0.76(1199) | 0.00 0.00 | 0.0 0.0
+image noheed void | 0.81 0.83 0.84 0.77 0.76 0.74 | 0.86 0.64 | 0.43(181) 0.54(270) 0.66(409) 0.79(1228) | 0.00 0.00 | -0.1 0.0
+loop     | 0.77 0.83 0.86 0.85 0.86 0.84 | 0.73 0.88 | 0.93(240) 0.95(336) 0.95(455) 0.92(1230) | 0.00 0.00 | 0.1 7.0
+rule     | 0.61 0.63 0.61 0.61 0.60 0.64 | 0.41 0.44 | 0.33(109) 0.33(188) 0.42(250) 0.42(1060) | 0.00 0.00 | 0.0 0.0
+lot      | 0.62 0.63 0.61 0.61 0.61 0.64 | 0.40 0.43 | 0.31(102) 0.33(190) 0.42(254) 0.43(1069) | 0.00 0.00 | 0.0 0.0
+the word first, the thing later: her first act when it lies there is to go to it (lot .33, or less if she rests); looks in between 0 1 2 4 8
+image noheed | nothing in between 0.97 0.95 0.97 0.89 0.75 | what she touches is named 0.97 0.96 0.96 0.88 0.79 | another thing feeds her 0.98 0.98 0.88 0.60 0.26 | no word at all 0.30 0.33 0.31 0.32 0.35 | no word, but it was in her hand and fed her once 0.85 0.82 0.82 0.80 0.68
+image noheed nocore | nothing in between 0.92 0.62 0.57 0.59 0.53 | what she touches is named 0.92 0.77 0.73 0.65 0.63 | another thing feeds her 0.92 0.71 0.71 0.58 0.30 | no word at all 0.34 0.29 0.30 0.34 0.32 | no word, but it was in her hand and fed her once 0.88 0.81 0.75 0.80 0.75
+image noheed void | nothing in between 0.33 0.35 0.39 0.33 0.31 | what she touches is named 0.29 0.26 0.35 0.35 0.33 | another thing feeds her 0.31 0.26 0.30 0.12 0.05 | no word at all 0.30 0.32 0.35 0.35 0.35 | no word, but it was in her hand and fed her once 0.91 0.80 0.81 0.81 0.68
+loop     | nothing in between 0.37 0.97 0.94 0.93 0.92 | what she touches is named 0.32 0.91 0.95 0.91 0.93 | another thing feeds her 0.37 0.69 0.43 0.15 0.06 | no word at all 0.33 0.29 0.32 0.34 0.34 | no word, but it was in her hand and fed her once 0.87 0.87 0.85 0.79 0.73
+rule     | nothing in between 1.00 0.38 0.34 0.37 0.33 | what she touches is named 1.00 0.29 0.34 0.32 0.33 | another thing feeds her 1.00 0.28 0.34 0.33 0.38 | no word at all 0.31 0.30 0.33 0.35 0.30 | no word, but it was in her hand and fed her once 1.00 0.33 0.35 0.34 0.33
+lot      | nothing in between 0.36 0.38 0.34 0.37 0.33 | what she touches is named 0.31 0.29 0.34 0.32 0.33 | another thing feeds her 0.33 0.28 0.34 0.33 0.38 | no word at all 0.31 0.30 0.33 0.35 0.30 | no word, but it was in her hand and fed her once 1.00 0.33 0.35 0.34 0.33
