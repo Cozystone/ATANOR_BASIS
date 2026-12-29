@@ -12,3 +12,7 @@ broken by: share
    sc:MH    home only          at first 0.63 0.04 0.67 0.67 | after 3,000 looks 0.68 0.09 0.75 0.77 | 1 min on 0.68 0.10 0.75 0.77 | 3 min on 0.66 0.08 0.75 0.75 | 10 min on 0.64 0.11 0.70 0.75 | right in the rooms outside 0.000 | called back 0.000 a look | 211 s
 broken by: hide
 birth the child as it is, 32 lives, seed 7, links never changed; 48 minutes, then an outing | called at home: goes there (its chance), rests, goes there (polite), points at it
+   -        a quarter outside  at first 0.63 0.04 0.67 0.67 | just back 0.29 0.08 0.34 0.39 | 1 min on 0.36 0.09 0.42 0.45 | 3 min on 0.37 0.06 0.38 0.38 | 10 min on 0.64 0.07 0.73 0.77 | right in the rooms outside 0.511 | called back 0.005 a look | 49 s
+   -        home only          at first 0.63 0.04 0.67 0.67 | after 3,000 looks 0.63 0.12 0.72 0.78 | 1 min on 0.70 0.06 0.77 0.78 | 3 min on 0.66 0.07 0.77 0.77 | 10 min on 0.68 0.09 0.78 0.80 | right in the rooms outside 0.000 | called back 0.000 a look | 88 s
+   sc:MH    a quarter outside  at first 0.63 0.04 0.67 0.67 | just back 0.43 0.04 0.45 0.47 | 1 min on 0.46 0.10 0.52 0.55 | 3 min on 0.50 0.04 0.53 0.53 | 10 min on 0.65 0.07 0.75 0.75 | right in the rooms outside 0.523 | called back 0.005 a look | 160 s
+   sc:MH    home only          at first 0.63 0.04 0.67 0.67 | after 3,000 looks 0.63 0.12 0.72 0.78 | 1 min on 0.70 0.06 0.77 0.78 | 3 min on 0.66 0.07 0.77 0.77 | 10 min on 0.68 0.09 0.78 0.80 | right in the rooms outside 0.000 | called back 0.000 a look | 194 s

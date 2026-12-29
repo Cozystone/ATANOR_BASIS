@@ -2,7 +2,7 @@
     import importlib.util as U; q = U.spec_from_file_location('ear_memory', '.../mouth/ear_memory.py'); Em = U.module_from_spec(q); q.loader.exec_module(Em)
     E = Em.Ear(n)      n lives side by side, 7 KB a life, never more
   at every look, AFTER the brain has thought (lg: the raw leanings of the hand, n x 4) and BEFORE the act is drawn:
-    lg = E.hear(lg, look, felt, snd, lamp, on)      look n x 3 x 8 | felt n x 17 | snd n x 8: what sounded in the room, never her own voice coming back | lamp n | on n (bool): who stands in a home that can hear (None: all).   Draw the act from what comes back
+    lg = E.hear(lg, look, felt, snd, lamp, on, deaf)      look n x 3 x 8 | felt n x 17 | snd n x 8: what sounded in the room, never her own voice coming back | lamp n | on n (bool): who stands in a home that can hear (None: all) | deaf n (bool): for a twin whose hand hears nothing (give the true snd and lamp all the same: the sheet is still written).   Draw the act from what comes back
     say, sound = E.speak(core, a, gain, g, on, hush)      core n x 176 (st[0]) | a: the act drawn | gain: how much her wholeness changed through the look before | g: a generator | hush: who may not speak    -> say n (0. 1.), sound n x 8 (what she says; at the next look it is what her brain hears, without the lamp, if nothing else sounds)
     say2, sound2 = E.double(g)      the same chance and the same thought at the same look, other dice.  Leaves no trace (for ga's glass that opens by itself)
     E.keep() / E.back(d)
@@ -21,9 +21,9 @@ class Ear:
     def cells(s, x): c = torch.cat([s.near1(x), torch.zeros_like(x[..., :1])], -1); return (c[..., :, None] * c[..., None, :]).flatten(-2)
     def own(s, look): return torch.einsum('ndc,n...c->n...d', s.Q, s.cells(look))      # the sound that belongs to a look
     @torch.no_grad()
-    def hear(s, lg, look, felt, snd, lamp, on=None):
+    def hear(s, lg, look, felt, snd, lamp, on=None, deaf=None):
         on = torch.ones(s.n, dtype=torch.bool, device=s.dev) if on is None else on; look, felt, snd = look.float(), felt.float(), snd.float(); u = s.cells(felt[:, :8]); there = ((snd.abs().sum(1) > 0) & (felt[:, :8].abs().sum(1) > 0) & ((lamp <= 0) | s.LITLAID)).float(); Q = s.Q * s.KEEPS + ((snd - (s.Q @ u[..., None])[..., 0]) * (s.FIFTH * there)[:, None])[..., None] * u[:, None]; s.Q = torch.where(on[:, None, None], Q, s.Q)
-        s.hk = (s.near1(s.own(look)) * s.near1(snd)[:, None]).sum(2).clamp(min=0) * ((lamp > 0) & on).float()[:, None]; s.look, s.lg = look, torch.cat([lg[:, :3].float() + s.heeds[:, None] * s.hk, lg[:, 3:].float()], 1); return s.lg
+        s.hk = (s.near1(s.own(look)) * s.near1(snd)[:, None]).sum(2).clamp(min=0) * ((lamp > 0) & on & (True if deaf is None else ~deaf)).float()[:, None]; s.look, s.lg = look, torch.cat([lg[:, :3].float() + s.heeds[:, None] * s.hk, lg[:, 3:].float()], 1); return s.lg
     def feels(s, h, on): c = torch.where(s.ready[:, None] == 0, h, s.hm); f = ((h - c) / (s.hv + 1e-4).sqrt()).clamp(-3, 3) * (3 / s.C) ** .5; w = on[:, None]; s.hv = torch.where(w, s.hv + .005 * ((h - c).square() - s.hv), s.hv); s.hm = torch.where(w, c + .005 * (h - c), s.hm); return torch.cat([torch.ones_like(f[:, :1]), f], 1)
     def voice(s, z): m = torch.nn.functional.normalize(s.own(s.look[torch.arange(s.n, device=s.dev), s.lg[:, :3].argmax(1)]) + 1e-9, dim=1) + .15 / 1.4 * z; return 1.4 * torch.nn.functional.normalize(m, dim=1)
     @torch.no_grad()

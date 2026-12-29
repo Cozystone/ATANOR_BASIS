@@ -1,22 +1,26 @@
-kept in the file: {'R': (13, 8, 2), 'Q': (13, 8), 'fore': (32, 12), 'fore0': (32, 12), 'Gf': (32, 281682), 'G0': (32, 281682), 'D': (12, 281682), 'arms': 'list', 'K': 'dict'} ['$', '��', 'childhood', 'her own home, called']
-Traceback (most recent call last):
-  File "WORK\memory_seat\steady_check.py", line 15, in <module>
-    rec, st0 = live(place, 900 + 50 * half); g, raw, odd = lessons(rec, st0, False); G[place, half] = [turn_(x) for x in g]; print(f'{place:5s} half {half}: surprise unscaled {raw:.3f} | {time.time() - t0:.0f} s', flush=True)
-               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
-  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
-    return func(*args, **kwargs)
-  File "called_lean3", line 13, in live
-    if place == 'old':      # rooms of childhood only: the 'mixed' life without a home
-    
-  File "WORK\nursery\infant2.py", line 23, in __init__
-    s.lamp = torch.zeros(n, device=DEV); s.sound = torch.zeros(n, W, device=DEV); s.start()
-                                                                                  ~~~~~~~^^
-  File "WORK\nursery\home_room.py", line 21, in start
-    old = list(sys.path); sys.path.insert(0, 'body'); import talk; sys.path[:] = old; Home.V, Home.M0 = talk.voices()[1].to(DEV)[WID], torch.load('body/ear/mean0.pt', map_location=DEV)
-                                                      ^^^^^^^^^^^
-  File "WORK\nursery\body\talk.py", line 5, in <module>
-    import torch, numpy as np, glob, re, legs as Lg, ear as Ea
-  File "WORK\nursery\body\legs.py", line 10, in <module>
-    import avatar_world as _W, eye8; RAY = _W.O.COLS.to(DEV); YAW = _W.YAW_MAX      # where each of the 64 columns looks
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ModuleNotFoundError: No module named 'avatar_world'
+kept in the file: {'R': (13, 8, 2), 'Q': (13, 8), 'fore': (32, 12), 'fore0': (32, 12), 'Gf': (32, 281682), 'G0': (32, 281682), 'D': (12, 281682), 'arms': 'list', 'K': 'dict'} ['$', 'ㅎ', 'childhood', 'her own home, called']
+home  half 0: surprise unscaled 0.041 | 69 s
+home  half 1: surprise unscaled 0.038 | 152 s
+new   half 0: surprise unscaled 1.093 | 231 s
+new   half 1: surprise unscaled 1.073 | 325 s
+old   half 0: surprise unscaled 0.985 | 420 s
+old   half 1: surprise unscaled 0.982 | 527 s
+links of the core 120912 of 281682
+1  how much of a push comes again in another life (and how long a push is, in the measure of the rule)
+  home  surprise 0.006 (11.99)   worth 0.620 (7.38)   feeling 0.062 (148.97)   all three 0.064 (149.14)
+  new   surprise 0.006 (284.47)   worth 0.183 (298.83)   feeling 0.109 (318.46)   all three 0.089 (538.56)
+  old   surprise 0.001 (389.80)   worth 0.048 (476.00)   feeling 0.020 (518.72)   all three 0.027 (913.03)
+   gain on another life of the same kind from one step on one life, in hundredths of what the step itself is long (mean over pairs of <g_i, g_j>): the core | the rest
+  home  surprise 0.597 of 83.06 | 0.290 of 60.69   worth 27.669 of 46.61 | 6.154 of 7.91   feeling 657.928 of 13956.04 | 716.865 of 8236.03   all three 688.888 of 13834.33 | 737.669 of 8407.61
+  new   surprise 286.829 of 63248.85 | 204.031 of 17671.66   worth 15557.367 of 88146.76 | 812.423 of 1154.25   feeling 3829.020 of 73194.44 | 7220.271 of 28223.63   all three 17102.271 of 240731.79 | 8730.608 of 49318.58
+  old   surprise 160.421 of 122672.30 | 20.996 of 29275.03   worth 10387.862 of 225576.27 | 400.581 of 1002.52   feeling 2654.855 of 213409.91 | 2740.106 of 55659.25   all three 19415.146 of 743408.86 | 3145.361 of 90222.17
+     one way, home and new: -0.00 -0.05 -0.00
+     one way, home and old: -0.01 -0.06 -0.00
+     one way, new and old: +0.04 +0.20 +0.13
+2  a day of 48 pushes, keep 0.95: gain in new rooms on other lives ; harm to the calls, from the day at home (and from the day in new rooms), mean square, at the rate at which the gain is that of the plain rule ; the same for the acts of childhood
+  plain      gain 1.000 of the plain | at the same gain: calls, from home 255432122368.000 (from new 24590560768.000) | childhood, from home 12672917504.000 (from new 309274075136.000) | what it thought comes again, surprise worth feeling all: at home 0.004 0.530 0.039 0.041 in new rooms 0.003 0.167 0.123 0.095
+  brain      gain 0.085 of the plain | at the same gain: calls, from home inf (from new 24389933445.807) | childhood, from home inf (from new 322330659024.139) | what it thought comes again, surprise worth feeling all: at home 0.004 0.530 0.039 0.041 in new rooms 0.003 0.167 0.123 0.095
+  lesson     gain 4662691962153203721568256.000 of the plain | at the same gain: calls, from home inf (from new inf) | childhood, from home inf (from new inf) | what it thought comes again, surprise worth feeling all: at home 0.004 0.530 0.039 0.041 in new rooms 0.003 0.167 0.123 0.095
+  direction  gain 0.263 of the plain | at the same gain: calls, from home 40040479288.052 (from new 10684917407.964) | childhood, from home 6345633437.123 (from new 186397707149.219) | what it thought comes again, surprise worth feeling all: at home 0.004 0.530 0.039 0.041 in new rooms 0.003 0.167 0.123 0.095
+  both       gain 0.352 of the plain | at the same gain: calls, from home 21937343287.914 (from new 10208936906.156) | childhood, from home 4317276955.955 (from new 114957856968.028) | what it thought comes again, surprise worth feeling all: at home 0.004 0.530 0.039 0.041 in new rooms 0.003 0.167 0.123 0.095
+536 s

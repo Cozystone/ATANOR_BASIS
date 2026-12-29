@@ -1,0 +1,6 @@
+the home of the life seat SHARE=0.25 ONCE=1 BUSY=4 | the child of the home with her memory | foreign talk 0.1 | 24 lives a way, 2400 looks in 6 parts, dice 72, when from core, trace 0.9 x 0.8 | 34 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there | FIRST CALLS, there at once: the first after a minute without one (second half of life) ; the first three of life | CALLED ONCE at the end of life by each name, goes there: as it is, hungry
+recall ear             | 0.77 0.87 0.91 0.90 0.91 0.91 | 0.12 0.12 0.13 0.15 0.14 0.15 | 0.90 1.00 | 0.48 | 0.62 | 0.98 | 1.00 |   -  (4) ; 0.58 | 0.99 0.99
+recall ear noheed      | 0.77 0.82 0.83 0.85 0.85 0.83 | 0.13 0.15 0.16 0.16 0.17 0.19 | 0.92 1.00 | 0.40 | 0.51 | 0.74 | 1.00 |   -  (5) ; 0.57 | 0.72 0.76
+recall ear deaf        | 0.60 0.71 0.70 0.74 0.70 0.73 | 0.14 0.20 0.27 0.26 0.28 0.26 | 0.83 1.00 | 0.47 | 0.29 | 0.38 | 1.00 |   -  (4) ; 0.19 | 0.30 0.32
+how much she heeds what a sound means, one number {'recall ear': [6.5, 'lowest tenth', 4.8, 'highest', 8.1], 'recall ear noheed': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'recall ear deaf': [0.0, 'lowest tenth', 0.0, 'highest', 0.0]}

@@ -1,0 +1,7 @@
+12 things, 3 on the table, one goes at one look in 60 | the home child, memory empty | 24 lives a way, 3600 looks in 6 parts, dice 2 | words for nothing 0.1 | belly 0.05 a look, food moves at one touch in 4, food +0.3, harm -0.3 | 47 s
+             | wholeness, part by part        | words a look, first last | says the right name (of all), first last | told: there at once, first last | eats | touches what harms | somebody there | FIRST CALL after a minute without one: there at once | asked at the end: goes to the one called (lot .33) | says of every thing its name (lot .08) | heeds
+whole        | 0.64 0.73 0.79 0.79 0.82 0.81 | 0.16 0.30 | 0.94 0.98 | 0.59 0.95 | 0.31 | 0.14 | 1.00 | 0.55 (44) | 0.93 | 0.91 | 9.4
+noheed       | 0.65 0.70 0.74 0.75 0.77 0.76 | 0.20 0.30 | 0.95 0.98 | 0.44 0.42 | 0.26 | 0.15 | 1.00 | 0.43 (37) | 0.39 | 0.90 | 0.0
+deaf         | 0.61 0.71 0.76 0.76 0.76 0.78 | 0.17 0.32 | 0.93 0.97 | 0.37 0.30 | 0.31 | 0.13 | 1.00 | 0.49 (35) | 0.33 | 0.89 | 0.0
+other        | 0.59 0.66 0.69 0.67 0.70 0.70 | 0.08 0.03 | 0.93 0.99 | 0.57 0.95 | 0.22 | 0.17 | 1.00 | 0.60 (63) | 0.92 | 0.90 | 9.8
+mute         | 0.48 0.48 0.48 0.49 0.49 0.49 | 0.00 0.00 |   -    -  |   -    -  | 0.10 | 0.18 | 0.00 |   -  (0) | 0.37 | 0.91 | 0.0

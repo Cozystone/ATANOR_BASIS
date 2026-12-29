@@ -1,0 +1,36 @@
+# THE WHOLE LINE once more, other dice: true pictures, true arms, true voices; things, words and people never met; newborn bodies 32 minutes old (body_g5), now still; four births of the brain (links still); memory, belly and the ear's sheet go on through three tables.
+# Line (05:14, 05:35): right at a call above .45 and .10 above the deaf in all four births.  c4 (dice 5) only just touched it: .50 .61 .46 .45 with the first sheet wholly heeded.
+# Here the second sheet beside it (ear/sheet.py: writes as much as it does not know, 128 numbers), and the twins that say whose work it is: NO BRAIN (the hand by lot, and the sheet), the NEIGHBOUR's sheet, deaf, another thing's name.
+# GIVEN: the sheet and its wire to the hand, the lamp at a call, the name of what was touched, at most three places, the colour of its own arms and that the fingers hang down, .6 s out and .6 s back.
+import sys, os, time, gc, importlib.util as U, numpy as np, torch
+for x_ in gc.get_objects():
+    if type(x_).__name__ == 'Renderer':
+        try: x_.close(); print('an old drawer shut', flush=True)
+        except BaseException as e_: print('could not shut', repr(e_)[:80])
+x_ = None; gc.collect(); S0 = 'WORK/'
+def bring(name, path): q_ = U.spec_from_file_location(name, path); m_ = U.module_from_spec(q_); q_.loader.exec_module(m_); return m_
+Em, Sh = bring('ear_memory', S0 + 'mouth/ear_memory.py'), bring('maker_sheet', S0 + 'maker/ear/sheet.py')
+import plain_5 as J, infant2 as I; sys.modules.pop('body', None); import body
+G_ = globals(); GROWN, DICE, VISITS = (G_.get(k, d) for k, d in (('GROWN', 'body_g5.pt'), ('DICE', 31), ('VISITS', 3))); BIRTH = [4283, 4284, 4285, 4286]; BRAINS = G_.get('BRAINS', [f'out/snap/one5_yIL892ADGHKNPRJm_{b}_u300.pt' for b in BIRTH])
+WAYS = G_.get('WAYS', [('the brain alone', 3), ('first sheet, heeded wholly', 6), ('second sheet, heeded wholly', 8), ('second sheet, heeded 5', 4), ('second, wholly, deaf', 3), ('second, wholly, wrong name', 2), ("second, wholly, the neighbour's", 2), ('NO BRAIN, by lot, second sheet', 4)]); W = {k: i for i, (k, _) in enumerate(WAYS)}; WAY = [w for w, (_, c) in enumerate(WAYS) for _ in range(c)]; M, n = 4, len(WAY); N = M * n; way = np.tile(WAY, M); on = lambda *w: torch.tensor(np.isin(way, [i for i, (k, _) in enumerate(WAYS) if any(x in k for x in w)]))
+DEAF, WRONG, NEIGH, LOT, FIRST, SECOND = on('deaf'), on('wrong'), on('neighbour'), on('NO BRAIN'), on('first sheet'), on('second'); HEED = torch.where(on('heeded 5'), 5., 1000.)
+m = torch.load(body.HERE + GROWN, map_location='cpu', weights_only=False)['n']; B = body.Body(N, DICE, grown=GROWN, who=[i % m for i in range(N)], cap=1, pairs=1); B.frozen = True; OP = 1901858568; p = J.load(BRAINS); g = torch.Generator().manual_seed(DICE); print(GROWN, 'dice', DICE, '| lives', N, '| brains', [os.path.basename(x) for x in BRAINS], flush=True)
+q = np.load(S0 + 'maker/ear/voices_one.npz'); ln = np.load(S0 + 'maker/ear/one_ear.npz'); ok = q['ok'] & np.isin(q['word'], q['exam_words']) & np.isin(q['who'], q['exam_people']); rows = [np.where((q['word'] == w) & ok)[0] for w in np.unique(q['word'][ok])]; Xs = q['shape'] - ln['mean']; Xs = 1.4 * Xs / np.linalg.norm(Xs, axis=1, keepdims=True); C1 = torch.zeros(len(rows), max(map(len, rows)), 128); [C1[i, :len(r)].copy_(torch.from_numpy(Xs[r].astype(np.float32))) for i, r in enumerate(rows)]
+class T(B.room('9')):
+    def sense(s):
+        met = s.met.clone(); super().sense(); now, some = s.lamp > 0, s.sound.abs().sum(1) > 0; food = (s.role == 0).float().argmax(1); s.named = torch.where(WRONG, (food + 1 + s.ri(2, s.n)) % 3, food); said = torch.where(now, s.named, met).clamp(min=0); w = s.word[s.i, said]; k = (s.r(s.n) * s.nC[w]).long(); some = (some & ~DEAF).float()[:, None]; s.sound, s.full = 1.4 * s.C8[w, k] * some, C1[w, k] * some
+    def eff(s, a):
+        o, pr = s.o.clone(), s.probe.clone(); e = super().eff(a); k = torch.where(e < 3, o[s.i, e.clamp(max=2)], -1); s.to_named = getattr(s, 'to_named', 0) + (pr & (k == s.named)).float().numpy(); s.none = getattr(s, 'none', 0) + (pr & (e == 3)).float().numpy(); s.eaten = getattr(s, 'eaten', 0) + (~pr & (k == (s.role == 0).float().argmax(1))).float().numpy(); s.free_ = getattr(s, 'free_', 0) + (~pr).float().numpy(); return e
+E, S2 = Em.Ear(N), Sh.Sheet(N); E.heeds[:] = 0.; ev = lambda x: x.view(M, n, *x.shape[1:]).float(); st, felt, store, C, t0 = J.fresh(M, n, opts=OP), torch.zeros(N, 17), torch.full((N,), .5), [], time.time(); roll = (torch.arange(N).view(M, n).roll(1, 1)).flatten()
+for v in range(VISITS):
+    w = T(N, g, True); w.floor, w.harm, w.room, w.wide, w.store = .2, 1., '#', n, store.clone(); full = 0
+    for t in range(64):
+        w.sense(); lk, sto, al, lamp = w.look.clone(), w.store.float().clone(), w.alive.clone(), w.lamp.float(); lg, val, _, st = J.beat(p, ev(lk), ev(sto), ev(lamp), ev(w.sound.float()), ev(felt), st, OP, el=torch.full((M, n), w.took)); lg = torch.where(LOT[:, None], torch.rand(N, 4, generator=g) * 4, lg.reshape(N, 4)); door = float(t > 0)
+        E.hear(lg, lk, felt * door, w.sound.float(), lamp); k1 = E.hk; own = S2.own(lk); k2 = S2.hear(lk, felt[:, :8] * door, w.full, lamp); k2 = torch.where(NEIGH[:, None], (Sh.near1(S2.own(lk)[:] if not NEIGH.any() else torch.einsum('ndc,nkc->nkd', S2.Q[roll], Sh.cells(lk))) * Sh.near1(w.full)[:, None]).sum(2).clamp(min=0) * (lamp > 0).float()[:, None], k2)
+        k = torch.where(FIRST[:, None], k1, k2) * (FIRST | SECOND).float()[:, None] * HEED[:, None]; a = torch.cat([lg[:, :3] + k, lg[:, 3:]], 1).argmax(1); r, e, *_ = w.step(a); felt = J.felt_of(lk, e, a, w.savour.float(), al.float()); full = full + w.store.float().numpy() / 64
+    store = w.store.float(); C.append({**{k: x.copy() for k, x in w.count.items()}, 'named': w.to_named, 'none': w.none, 'eaten': w.eaten, 'free': w.free_, 'full': full}); c = C[-1]; print(f"  visit {v + 1}: brain alone {c['right'][way == 0].sum() / c['asked'][way == 0].sum():.3f}, first sheet {c['right'][way == 1].sum() / c['asked'][way == 1].sum():.3f}, second {c['right'][way == 2].sum() / c['asked'][way == 2].sum():.3f} | {body.tale([c], N)[len('called, meets the right one first '):]} | {time.time() - t0:.0f} s", flush=True)
+S = lambda k, w, vs, b=None: sum(C[v][k][(way == w) & (True if b is None else np.arange(N) // n == b)].sum() for v in vs); every = range(VISITS)
+def share(k, w, vs, b=None, by='asked'): return S(k, w, vs, b) / max(1, S(by, w, vs, b))
+for w, (name, c_) in enumerate(WAYS):
+    if S('asked', w, every): print(f'{name:34s} right at a call {share("right", w, every):.3f} (by birth ' + ' '.join(f'{share("right", w, every, b):.3f}' for b in range(M)) + f'; of ' + ' '.join(str(int(S("asked", w, every, b))) for b in range(M)) + f') | goes to the one NAMED {share("named", w, every):.3f} | nothing met {share("none", w, every):.2f} | first visit {share("right", w, [0]):.3f}, later {share("right", w, range(1, VISITS)):.3f} || between the calls meets what feeds {share("eaten", w, every, by="free"):.2f}, how full {S("full", w, every) / (c_ * M * VISITS):.2f}', flush=True)
+torch.save(dict(C=C, way=way, ways=WAYS, birth=BIRTH, grown=GROWN, dice=DICE), body.HERE + f'whole2_{os.path.basename(GROWN)[:-3]}_{DICE}.pt')

@@ -2048,3 +2048,49 @@ With the core still by day and night, two short days: new kinds +.034 on the fir
 
 An hour outside does not wipe what the quick memory holds: give the sheets back whole and the call on coming home is .36 (.30 as it is, .76 for a twin that stayed in).  Give the core's own state back as well: .69 to .78.  What is lost at the door is the frame of mind, "this is home, and when called I go there".  My earlier reason (one place, written over) was wrong.  An organ given by us that keeps, overlaid in one sheet of fixed size, what the child thought and knew when it last stood in such a scene brings both back on return: first look in a known room .39 → .98, new rooms and rooms that only look alike undisturbed, and in a room that looks the same but feeds otherwise it errs once and turns round.  na found the danger itself: after two hundred places a new room is taken for known .81 of the time ; it is being changed and is not put into anything until that holds.
 
+
+## 12-30, 06:56 (Korean time ; 12-29 16:56 New York): the joined copy in four births.  Two lines of four stand
+
+*Practice on copies.  Lines and forecasts were written at 06:08, before the run began (`nursery/night/calm/one4.sh`).  This is the breaking of memory's joined copy (board of pairs, day by the turned rule, ga's night) by somebody who did not build it: four births, other dice, other exam rooms ; four short days, one new kind a day, a quarter of the time at home, no old room ; what hurts at home changes after the second evening.  For every birth two copies with the night and one without.*
+
+| line | what was asked | what came |
+|---|---|---|
+| 1 childhood | every copy within .01 on the mean, no room lost by more than .06 | the means −.005 to +.005 ; **one room of one copy lost .061** (one of 192 readings): **falls by a hair** |
+| 2 new kinds | all four up by .03 or more in every copy | all 48 readings are up ; **.03 is not reached in birth 4283 (two of its three copies, +.02) and in 4285 (r and k, which stood high at birth)**: **falls** |
+| 3 home after the 2nd night | with an emptied memory at most .10 of the touches on what hurts, 7 of 8 | **.01 .04 .03 .02 .09 .02 .03 .01: eight of eight** |
+| 4 after the change, two nights later | the same, 6 of 8 | **.03 .03 .01 .04 .02 .05 .03 .02: eight of eight** |
+
+The four without the night: .02 .12 .11 .39 before the change (I had foretold .20 to .47: wrong for three of them), **.08 .32 .29 .34 after it**, and two of them lie down (.85 and .98 of the time).  Read at the second evening alone it looked as if three births avoid what hurts without any night.  They do not: they have a leaning from birth that happened to point the right way (4283 goes to the same thing .90 of the time before and after), and when the world turned they did not follow.
+
+**What has two names now** (memory, lead ; and memory adds: the emptied mind at home is the same to the last digit before a night as after the night before, so the day itself hands nothing over, the night does all of it): what a day at home taught is in the links after the night, and follows when the home changes, in four births of four.  **What has not:** that every birth grows.  The mean rise of the four new kinds is .09 and .03 (4283), .08 .07 (4284), .04 .03 (4285), .08 .07 (4286).  All four kinds rise from the first day on, though only one of them is lived that day: what grows is mostly one skill of choosing that serves them all, not four rules learnt one by one.  *[07:01: and now I can say which.  Our four practice kinds k p r w all have one piece in common: the hand is wired crosswise (which arm does what is drawn by lot in every room).  In childhood only one kind of sixteen was wholly like that.  So what a day in one of them teaches, and what shows in the other three, is finding out quickly where one's own hand leads.  That is growth, but of one skill ; it is not "four new kinds in four days".]*
+
+### The board of pairs already knows some of what we called new
+
+Memory found at 06:54 that the kind l, which its joined run was to learn, is done at .92 .89 .95 .92 by the four births **with the board of pairs, on the first day, with no link changed** (.68 without the board).  So its line was rewritten before any copy had been scored, and the second strict test will draw its kinds with the very body that is tested.  From here on every table keeps two things apart: what the board gives (an organ of ours) and what living teaches.
+
+### Ear: the sheet does it alone
+
+A child who is called by a stranger, with a word it never heard before, goes to the thing: .71 .74 .71 .70 in four births with one sheet of 81 cells in the ear, .49 .50 .47 .41 without it, .27 deaf (maker, 06:53 ; coded look, 60 people, another speaker each time).  The line written beforehand (.45 in every birth, .10 above deaf) is passed.  **But a hand that touches by lot, with the sheet and no brain at all, comes .74.**  The brain does something else in that time: it lives (food .78 of the touches between calls against .25, belly .90 against .50).  Two parts that share the work and do not help each other are an assembly, not one being.  Two ways to make them mesh are being tried: how far a heard word moves the hand is read from the brain's own state instead of from one number behind a lamp (speech), and the sheet cleans the sound for the brain's own ear instead of speaking to the hand (maker).
+
+### Places that come back, and three clues at once (na ; practice, given organs, one name)
+
+*[07:02, the same morning: **the organ of places is broken, by ga.**  In all the trials below every room had things of its own.  With six things dealt out over twelve rooms the address, which is a sum over the things in view, cannot tell the rooms apart: the right room comes back .56 of the time, and a room never seen is taken for a known one at .94 and calls up a memory that is false.  na has withdrawn "it may go in".  What is written below, and the numbers of 06:38 on coming home (.30 to .69), hold only where every place has its own things.  Mend being tried: cells that answer to pairs of things.]*
+
+- After **two hundred** places truly lived through, a room that is entered again is known at the first look: .38 → **.95** (first eight looks .67 → .99) ; in a room never seen the organ stays silent (.03 called back ; .38 → .33) ; in a room that looks the same but where another thing feeds, the first touch is wrong (.35 → .02) and from the third look on it is ahead of the child without the organ (.76 against .61).  It does not cling more the longer it has lived.  At four hundred places about half is kept.
+- What has to be mended before it goes in: everything of the quick memory is exchanged at the door, so a *name* learnt outside would be gone at home.  Names belong to the whole world, food belongs to the place.
+- Rooms in which three things have to be put together (chance .33): shape, place and sound .39 .37 .39 .36 → **.70 .75 .79 .75** ; shape, colour and place .39 .35 .32 .34 → **.68 .74 .75 .72**, in the looks 65 to 128 ; the rooms of childhood and the nine pairs unchanged.  Slow: the first 32 looks are still near chance.  The learning rule does not know these voices yet.
+
+### Why living at home wears the call off: it learns rightly that listening is worth nothing there (memory, 07:04)
+
+How much of what one life pushes comes again in another life of the same kind (birth 4286, 96 lives, share of the square, in the measure of the rule):
+
+| | surprise of an act | how good life is | what a touch feels like | all three |
+|---|---|---|---|---|
+| at home | .006 | **.620** | .062 | **.064** |
+| new kinds k p r w | .006 | .183 | .109 | **.089** |
+| childhood | .001 | .048 | .020 | .027 |
+
+- "Push only as far as the pushes agree" cannot tell a quiet home from a new world: there is truly something to learn at home, and it agrees with itself.
+- What home teaches and what new rooms teach have nothing to do with each other (one way: −.00, −.05, −.00).
+- **So the call is not worn off by noise.  The child learns, and rightly, that in this home nobody has anything to say that matters.**  The blueprint's judge had come to the same place from the other side (in the home with a glass a deaf child lives as well or better).  The order of work is turned round: first a home in which listening is worth something, then the rule.  In such a home the same rule should push the call *up*.  That is the next thing to be measured, by its sign, before any day is run.
+

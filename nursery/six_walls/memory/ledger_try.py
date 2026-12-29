@@ -1,0 +1,8 @@
+"""(seat 기억) the door's own reckoning alone, no brain: does one regression on the look of a place keep 'nothing more comes of it here' apart from 'a place never seen'?  made-up numbers: what came of it, home .35 falling to 0 over 100 visits, elsewhere .35, noise .25 ; one visit in four at home (or every one), new things in every other room"""
+import torch, sys; sys.path.append('WORK/na_check'); import scene; torch.set_num_threads(2); g = torch.Generator().manual_seed(1); u = lambda x: x / x.norm(dim=-1, keepdim=True); EYE = scene.Scene((torch.zeros(1, 1, 1),), {}); WD = 256; M = 16
+for share, noise, F in ((.25, .25, 1 / 512), (1., .25, 1 / 512), (.25, .5, 1 / 512), (.25, .25, 1 / 128)):
+    HA, HP = torch.zeros(M, WD), torch.eye(WD).repeat(M, 1, 1); home = u(torch.randn(M, 3, 8, generator=g)); out = {0: [], 1: []}; nh = 0
+    for v in range(1024):
+        h = (v + 1) * share // 1 > v * share // 1; lk = home if h else u(torch.randn(M, 3, 8, generator=g)); c = EYE.code(lk[:, None])[:, 0]; say = 1 + (HA * c).sum(1); nh += h; m = .35 * max(0., 1 - nh / 100) if h else .35; s = m + noise * torch.randn(M, generator=g); out[int(h)].append(((say - .05) / .15).clamp(.05, 1)); Pc = torch.bmm(HP, c[:, :, None])[:, :, 0]; k = Pc / (1 + (c * Pc).sum(1, keepdim=True)); HA += k * (s.clamp(-1, 1) - 1 - (HA * c).sum(1))[:, None]; HP -= k[:, :, None] * Pc[:, None]; HA *= 1 - F; HP += F * (torch.eye(WD) - HP)
+    f = lambda x, n=8: ' '.join('%.2f' % float(torch.stack([x[i] for i in z]).mean()) for z in torch.arange(len(x)).tensor_split(n)) if x else '-'
+    print(f'home {share} noise {noise} fade 1/{1 / F:.0f} | how far open, at home by eighths of the day {f(out[1])} | elsewhere {f(out[0])}')

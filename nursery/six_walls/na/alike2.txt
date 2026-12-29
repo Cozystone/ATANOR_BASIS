@@ -1,2 +1,126 @@
 room: waiting, place 8 of 8 (103 of 116 GB committed, card 12.5 GB)
 room: waiting, place 5 of 8 (92 of 116 GB committed, card 7.4 GB)
+room: in (97 of 116 GB committed, card 0.0 GB, need 3.5/0)
+== 12 places
+06:47:37 32 lives, seed 7002, 12 days of 128, then 12 visits of 48 arms ['-', 'sc:MH', 'sc:MH!'] brains ['one5 4286'] | one table 2060111 numbers a child
+    06:47:40 visit 1 done, 3 s
+    06:48:11 visit 12 done, 34 s
+had to take one, by looks of a visit: 1st, 2nd, 3-4, 5-8, 9-16, 17-32, 33-48 || by the hand 1-8, 9-16, 17-48 || called back at the first look (known)   [chance .33]
+one5 4286 -       end of a day 1.00
+      back     0.25 0.35 0.53 0.74 1.00 1.00 1.00 (first eight 0.58 se 0.03) || 0.42 0.99 1.00 || 0.00 (0.00)
+      never    0.40 0.43 0.62 0.83 1.00 1.00 1.00 (first eight 0.67 se 0.03) || 0.57 1.00 1.00 || 0.00 (0.00)
+      same     0.37 0.38 0.64 0.85 1.00 1.00 1.00 (first eight 0.68 se 0.03) || 0.54 1.00 1.00 || 0.00 (0.00)
+      near .9  0.30 0.34 0.53 0.73 1.00 1.00 1.00 (first eight 0.58 se 0.04) || 0.43 1.00 1.00 || 0.00 (0.00)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+one5 4286 sc:MH   end of a day 1.00
+      back     0.96 1.00 1.00 1.00 1.00 1.00 1.00 (first eight 0.99 se 0.00) || 0.98 1.00 1.00 || 0.96 (1.00)
+      never    0.44 0.42 0.67 0.84 1.00 1.00 1.00 (first eight 0.70 se 0.03) || 0.59 1.00 1.00 || 0.00 (0.01)
+      same     0.02 0.46 0.76 0.96 0.99 1.00 1.00 (first eight 0.73 se 0.01) || 0.69 0.98 1.00 || 0.94 (1.00)
+      near .9  0.28 0.33 0.59 0.79 1.00 1.00 1.00 (first eight 0.62 se 0.04) || 0.48 1.00 1.00 || 0.07 (0.22)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+one5 4286 sc:MH!  end of a day 1.00
+      back     0.98 1.00 1.00 1.00 1.00 1.00 1.00 (first eight 1.00 se 0.00) || 0.99 1.00 1.00 || 0.96 (1.00)
+      never    0.43 0.44 0.61 0.84 1.00 1.00 1.00 (first eight 0.68 se 0.03) || 0.59 0.99 1.00 || 0.00 (0.01)
+      same     0.02 0.47 0.76 0.96 0.99 1.00 1.00 (first eight 0.73 se 0.01) || 0.70 0.99 1.00 || 0.94 (1.00)
+      near .9  0.23 0.30 0.61 0.78 1.00 1.00 1.00 (first eight 0.61 se 0.04) || 0.46 0.99 1.00 || 0.07 (0.22)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+in rooms that look the same but feed otherwise: which thing it would take, by what that thing was THERE: the feeder / the one that gave nothing / the one that harmed;  looks 1, 2, 3, 4, 5, 6 | the hand rested
+4286 -       0.38 0.34 0.27 | 0.36 0.30 0.34 | 0.21 0.41 0.38 | 0.15 0.45 0.41 | 0.13 0.43 0.44 | 0.12 0.46 0.41 | 0.89 0.45 0.46 0.40 0.30 0.10
+4286 sc:MH   0.95 0.02 0.04 | 0.27 0.44 0.30 | 0.20 0.38 0.43 | 0.05 0.53 0.42 | 0.05 0.52 0.42 | 0.01 0.56 0.43 | 0.07 0.08 0.11 0.09 0.11 0.08
+4286 sc:MH!  0.95 0.02 0.04 | 0.27 0.43 0.30 | 0.17 0.41 0.42 | 0.05 0.52 0.42 | 0.05 0.55 0.40 | 0.02 0.57 0.41 | 0.05 0.04 0.12 0.09 0.12 0.05
+06:48:28 END 52 s
+== 50 places
+06:48:34 24 lives, seed 7003, 50 days of 32, then 14 visits of 24 arms ['-', 'sc:MH'] brains ['one5 4286'] | one table 2060111 numbers a child
+    06:48:35 visit 1 done, 1 s
+    06:49:16 visit 50 done, 42 s
+had to take one, by looks of a visit: 1st, 2nd, 3-4, 5-8, 9-16, 17-32, 33-48 || by the hand 1-8, 9-16, 17-48 || called back at the first look (known)   [chance .33]
+one5 4286 -       end of a day 1.00
+      back     0.32 0.40 0.70 0.88 1.00 1.00 nan (first eight 0.70 se 0.03) || 0.60 1.00 1.00 || 0.00 (0.00)
+      never    0.32 0.46 0.70 0.89 1.00 1.00 nan (first eight 0.72 se 0.03) || 0.62 1.00 1.00 || 0.00 (0.00)
+      same     0.40 0.43 0.65 0.87 1.00 1.00 nan (first eight 0.70 se 0.03) || 0.59 1.00 1.00 || 0.00 (0.00)
+      near .9  0.32 0.33 0.58 0.81 1.00 1.00 nan (first eight 0.63 se 0.03) || 0.57 0.99 1.00 || 0.00 (0.00)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+one5 4286 sc:MH   end of a day 1.00
+      back     0.98 0.98 0.99 0.99 1.00 1.00 nan (first eight 0.99 se 0.01) || 0.99 1.00 1.00 || 0.96 (1.00)
+      never    0.44 0.47 0.72 0.90 1.00 1.00 nan (first eight 0.74 se 0.03) || 0.63 0.99 1.00 || 0.01 (0.05)
+      same     0.03 0.38 0.76 0.95 0.98 0.98 nan (first eight 0.72 se 0.02) || 0.69 0.97 0.98 || 0.94 (1.00)
+      near .9  0.31 0.32 0.58 0.77 1.00 1.00 nan (first eight 0.61 se 0.04) || 0.55 1.00 1.00 || 0.07 (0.22)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+in rooms that look the same but feed otherwise: which thing it would take, by what that thing was THERE: the feeder / the one that gave nothing / the one that harmed;  looks 1, 2, 3, 4, 5, 6 | the hand rested
+4286 -       0.31 0.40 0.29 | 0.36 0.39 0.25 | 0.24 0.47 0.29 | 0.15 0.46 0.39 | 0.12 0.53 0.35 | 0.12 0.51 0.36 | 0.74 0.38 0.38 0.32 0.24 0.14
+4286 sc:MH   0.94 0.01 0.04 | 0.35 0.39 0.26 | 0.14 0.57 0.29 | 0.06 0.54 0.40 | 0.04 0.53 0.43 | 0.03 0.53 0.44 | 0.11 0.08 0.17 0.08 0.06 0.07
+06:49:24 END 50 s
+== 200 places
+06:49:29 16 lives, seed 7004, 200 days of 32, then 14 visits of 24 arms ['-', 'sc:MH'] brains ['one5 4286'] | one table 2060111 numbers a child
+    06:49:29 visit 1 done, 1 s
+    06:51:36 visit 200 done, 127 s
+had to take one, by looks of a visit: 1st, 2nd, 3-4, 5-8, 9-16, 17-32, 33-48 || by the hand 1-8, 9-16, 17-48 || called back at the first look (known)   [chance .33]
+one5 4286 -       end of a day 0.99
+      back     0.38 0.45 0.60 0.84 0.98 0.99 nan (first eight 0.67 se 0.04) || 0.55 0.97 0.99 || 0.00 (0.00)
+      never    0.38 0.44 0.69 0.88 0.98 0.98 nan (first eight 0.71 se 0.03) || 0.59 0.98 0.98 || 0.00 (0.00)
+      same     0.35 0.42 0.61 0.78 0.98 1.00 nan (first eight 0.64 se 0.05) || 0.58 0.98 0.98 || 0.00 (0.00)
+      near .9  0.40 0.46 0.65 0.80 0.96 0.98 nan (first eight 0.67 se 0.05) || 0.60 0.96 0.98 || 0.00 (0.00)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+one5 4286 sc:MH   end of a day 1.00
+      back     0.95 1.00 1.00 1.00 1.00 1.00 nan (first eight 0.99 se 0.00) || 0.98 1.00 1.00 || 0.92 (0.98)
+      never    0.33 0.39 0.60 0.85 1.00 1.00 nan (first eight 0.66 se 0.04) || 0.54 1.00 1.00 || 0.03 (0.11)
+      same     0.02 0.35 0.76 0.92 0.96 0.97 nan (first eight 0.70 se 0.03) || 0.65 0.95 0.97 || 0.90 (0.97)
+      near .9  0.44 0.46 0.61 0.86 0.99 1.00 nan (first eight 0.70 se 0.04) || 0.58 0.98 1.00 || 0.08 (0.24)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+in rooms that look the same but feed otherwise: which thing it would take, by what that thing was THERE: the feeder / the one that gave nothing / the one that harmed;  looks 1, 2, 3, 4, 5, 6 | the hand rested
+4286 -       0.42 0.31 0.27 | 0.40 0.27 0.33 | 0.17 0.40 0.44 | 0.12 0.44 0.44 | 0.15 0.42 0.44 | 0.19 0.44 0.38 | 0.65 0.33 0.33 0.38 0.31 0.10
+4286 sc:MH   0.98 0.02 0.00 | 0.29 0.25 0.46 | 0.08 0.50 0.42 | 0.02 0.54 0.44 | 0.00 0.56 0.44 | 0.00 0.56 0.44 | 0.17 0.17 0.19 0.17 0.10 0.12
+06:51:40 END 132 s
+== 200 places, the third make (known by leverage)
+06:51:43 16 lives, seed 7004, 200 days of 32, then 14 visits of 24 arms ['sc:MH'] brains ['one5 4286'] | one table 2043663 numbers a child
+    06:51:43 visit 1 done, 0 s
+    06:54:53 visit 200 done, 190 s
+had to take one, by looks of a visit: 1st, 2nd, 3-4, 5-8, 9-16, 17-32, 33-48 || by the hand 1-8, 9-16, 17-48 || called back at the first look (known)   [chance .33]
+one5 4286 sc:MH   end of a day 0.99
+      back     0.94 0.92 0.95 0.96 0.96 0.96 nan (first eight 0.95 se 0.02) || 0.94 0.96 0.96 || 0.93 (0.99)
+      never    0.33 0.44 0.62 0.80 0.96 0.96 nan (first eight 0.65 se 0.03) || 0.57 0.96 0.96 || 0.44 (0.82)
+      same     0.04 0.40 0.75 0.94 0.97 0.95 nan (first eight 0.71 se 0.03) || 0.67 0.97 0.95 || 0.92 (0.99)
+      near .9  0.25 0.25 0.60 0.86 0.97 0.96 nan (first eight 0.64 se 0.03) || 0.52 0.96 0.96 || 0.55 (0.87)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+in rooms that look the same but feed otherwise: which thing it would take, by what that thing was THERE: the feeder / the one that gave nothing / the one that harmed;  looks 1, 2, 3, 4, 5, 6 | the hand rested
+4286 sc:MH   0.90 0.04 0.06 | 0.27 0.33 0.40 | 0.15 0.44 0.42 | 0.06 0.56 0.38 | 0.00 0.58 0.42 | 0.00 0.60 0.40 | 0.10 0.19 0.21 0.10 0.06 0.06
+06:55:12 END 210 s
+== 12 places, every one lived four times as long
+06:55:18 16 lives, seed 7005, 12 days of 512, then 12 visits of 48 arms ['-', 'sc:MH', 'sc:MH!'] brains ['one5 4286'] | one table 2060111 numbers a child
+    06:57:59 visit 1 done, 161 s
+    07:02:59 visit 12 done, 461 s
+had to take one, by looks of a visit: 1st, 2nd, 3-4, 5-8, 9-16, 17-32, 33-48 || by the hand 1-8, 9-16, 17-48 || called back at the first look (known)   [chance .33]
+one5 4286 -       end of a day 1.00
+      back     0.42 0.44 0.64 0.79 0.99 1.00 1.00 (first eight 0.66 se 0.05) || 0.51 0.99 1.00 || 0.00 (0.00)
+      never    0.35 0.46 0.70 0.87 1.00 1.00 1.00 (first eight 0.71 se 0.04) || 0.58 1.00 1.00 || 0.00 (0.00)
+      same     0.41 0.50 0.69 0.86 1.00 1.00 1.00 (first eight 0.71 se 0.04) || 0.61 0.99 1.00 || 0.00 (0.00)
+      near .9  0.44 0.59 0.70 0.86 1.00 1.00 1.00 (first eight 0.73 se 0.05) || 0.64 1.00 1.00 || 0.00 (0.00)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+one5 4286 sc:MH   end of a day 1.00
+      back     0.96 0.96 1.00 1.00 1.00 1.00 1.00 (first eight 0.99 se 0.01) || 0.99 1.00 1.00 || 0.94 (1.00)
+      never    0.33 0.54 0.68 0.87 1.00 1.00 1.00 (first eight 0.71 se 0.04) || 0.64 1.00 1.00 || 0.00 (0.02)
+      same     0.00 0.38 0.70 0.96 1.00 1.00 1.00 (first eight 0.70 se 0.02) || 0.68 0.99 1.00 || 0.93 (1.00)
+      near .9  0.38 0.44 0.62 0.78 1.00 1.00 1.00 (first eight 0.65 se 0.06) || 0.55 1.00 1.00 || 0.08 (0.25)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+one5 4286 sc:MH!  end of a day 1.00
+      back     0.96 0.98 0.99 1.00 1.00 1.00 1.00 (first eight 0.99 se 0.01) || 0.99 1.00 1.00 || 0.94 (1.00)
+      never    0.33 0.38 0.64 0.86 1.00 1.00 1.00 (first eight 0.68 se 0.04) || 0.59 1.00 1.00 || 0.00 (0.02)
+      same     0.02 0.36 0.72 0.95 1.00 1.00 1.00 (first eight 0.70 se 0.02) || 0.67 0.99 1.00 || 0.93 (1.00)
+      near .9  0.41 0.44 0.59 0.76 1.00 1.00 1.00 (first eight 0.63 se 0.06) || 0.51 0.99 1.00 || 0.08 (0.25)
+      near .7  nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+      one      nan nan nan nan nan nan nan (first eight nan se nan) || nan nan nan || nan (nan)
+in rooms that look the same but feed otherwise: which thing it would take, by what that thing was THERE: the feeder / the one that gave nothing / the one that harmed;  looks 1, 2, 3, 4, 5, 6 | the hand rested
+4286 -       0.30 0.36 0.34 | 0.20 0.36 0.44 | 0.20 0.36 0.44 | 0.12 0.36 0.52 | 0.14 0.34 0.52 | 0.12 0.34 0.53 | 0.72 0.34 0.39 0.33 0.25 0.12
+4286 sc:MH   0.98 0.00 0.02 | 0.33 0.22 0.45 | 0.23 0.33 0.44 | 0.09 0.36 0.55 | 0.05 0.38 0.58 | 0.02 0.38 0.61 | 0.03 0.03 0.09 0.11 0.08 0.05
+4286 sc:MH!  0.98 0.02 0.00 | 0.31 0.22 0.47 | 0.25 0.28 0.47 | 0.11 0.38 0.52 | 0.08 0.34 0.58 | 0.00 0.41 0.59 | 0.03 0.03 0.14 0.11 0.08 0.06
+07:03:29 END 492 s

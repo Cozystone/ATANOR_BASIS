@@ -1,0 +1,9 @@
+import numpy as np; H = 'WORK/maker/'; r = np.random.default_rng(3)
+q = np.load(H + 'ear/voices_one.npz'); ln = np.load(H + 'ear/one_ear.npz'); ok = q['ok'] & np.isin(q['who'], q['exam_people']); rows = [np.where((q['word'] == w) & ok)[0] for w in q['exam_words']]; rows = [x for x in rows if len(x) >= 20]; U = lambda x: x / np.maximum(np.linalg.norm(x, axis=-1, keepdims=True), 1e-9)
+X = U(q['shape'] - ln['mean']); L = ln['lines']; R = U(r.normal(size=(len(rows), 128)))
+def gather(n, k=2000):      # names gathered from n sayings, two gatherings of the same word and one of another word
+    a = r.integers(len(rows), size=k); b = (a + r.integers(1, len(rows), k)) % len(rows); g = lambda w: np.stack([X[r.choice(rows[i], n, replace=False)].mean(0) for i in w]); return g(a), g(a), g(b), a, b
+print('cosines, same word / another word; in 128 numbers, on the eight lines, and on the eight lines with the usual sound taken off')
+for n in (1, 2, 4, 8, 16):
+    A, A2, B, a, b = gather(n); m = X[np.concatenate(rows)].mean(0); f = lambda x, y: (U(x) * U(y)).sum(1); print(f'{n:2d} sayings | 128: {f(A, A2).mean():.2f} / {f(A, B).mean():.2f} | 8: {f(U(A) @ L, U(A2) @ L).mean():.2f} / {f(U(A) @ L, U(B) @ L).mean():.2f}, tenth and nine tenths of others {np.quantile(f(U(A) @ L, U(B) @ L), .1):.2f} {np.quantile(f(U(A) @ L, U(B) @ L), .9):.2f} | usual off, 128: {f(A - m, A2 - m).mean():.2f} / {f(A - m, B - m).mean():.2f} 8: {f((A - m) @ L, (A2 - m) @ L).mean():.2f} / {f((A - m) @ L, (B - m) @ L).mean():.2f}, {np.quantile(f((A - m) @ L, (B - m) @ L), .1):.2f} {np.quantile(f((A - m) @ L, (B - m) @ L), .9):.2f}')
+c = (R @ L); c = U(c); print('perfect ear on the eight lines, another word', round(float((c @ c.T)[~np.eye(len(c), dtype=bool)].mean()), 2), 'spread', round(float((c @ c.T)[~np.eye(len(c), dtype=bool)].std()), 2))

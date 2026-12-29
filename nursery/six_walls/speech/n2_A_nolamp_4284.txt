@@ -1,0 +1,7 @@
+the home of the life seat  | birth 4284, memory empty | foreign talk 0.1 | 24 lives a way, 2400 looks in 6 parts, dice 74, when from core, trace 0.9 x 0.8 | 26 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there | FIRST CALLS, there at once: the first after a minute without one (second half of life) ; the first three of life | CALLED ONCE at the end of life by each name, goes there: as it is, hungry
+recall ear             | 0.73 0.89 0.94 0.95 0.96 0.96 | 0.13 0.20 0.23 0.24 0.23 0.22 | 0.92 1.00 | 0.37 | 0.64 | 0.98 | 1.00 |   -  (0) ; 0.54 | 0.97 0.98
+recall ear other void  | 0.67 0.74 0.75 0.74 0.72 0.73 | 0.08 0.07 0.05 0.05 0.04 0.04 | 0.92 0.01 | 0.01 | 0.37 | 0.67 | 1.00 | 0.60 (25) ; 0.51 | 0.63 0.62
+recall ear nobrain     | 0.75 0.87 0.95 0.97 0.98 0.97 | 0.14 0.20 0.21 0.22 0.21 0.19 | 0.93 1.00 | 0.56 | 0.73 | 0.76 | 1.00 |   -  (2) ; 0.38 | 0.56 0.57
+recall ear nobrain other void | 0.65 0.71 0.75 0.72 0.70 0.70 | 0.08 0.07 0.06 0.05 0.05 0.04 | 0.89 0.03 | 0.02 | 0.35 | 0.41 | 1.00 | 0.23 (26) ; 0.26 | 0.32 0.31
+how much she heeds what a sound means, one number {'recall ear': [2.68, 'lowest tenth', 1.4, 'highest', 5.1], 'recall ear other void': [0.38, 'lowest tenth', -4.0, 'highest', 3.4], 'recall ear nobrain': [2.97, 'lowest tenth', -0.0, 'highest', 5.6], 'recall ear nobrain other void': [-0.15, 'lowest tenth', -4.1, 'highest', 4.7]}

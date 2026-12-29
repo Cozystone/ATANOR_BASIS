@@ -1,0 +1,18 @@
+--- 3 names, 1 tables | after so many hearings since the swap: 0 4 8 16 32 64 0 | 36 s
+a fifth a hearing (as it is)                 back at a table 0.76 | swapped: goes to the new one 0.14 0.17 0.25 0.49 0.63 0.74 0.00 | the one that kept its name 0.78 0.79 0.82 0.81 0.83 0.80 0.00
+a fifth, 128 numbers                         back at a table 0.81 | swapped: goes to the new one 0.11 0.14 0.22 0.49 0.69 0.81 0.00 | the one that kept its name 0.82 0.83 0.88 0.85 0.86 0.86 0.00
+knows what it knows, 128                     back at a table 0.82 | swapped: goes to the new one 0.09 0.10 0.08 0.09 0.14 0.36 0.00 | the one that kept its name 0.83 0.85 0.89 0.84 0.89 0.89 0.00
+the same, a heard address less sure by .02   back at a table 0.82 | swapped: goes to the new one 0.10 0.12 0.14 0.28 0.55 0.75 0.00 | the one that kept its name 0.84 0.83 0.90 0.85 0.90 0.88 0.00
+by .05                                       back at a table 0.81 | swapped: goes to the new one 0.11 0.13 0.22 0.48 0.65 0.78 0.00 | the one that kept its name 0.83 0.85 0.88 0.84 0.87 0.86 0.00
+by .1                                        back at a table 0.81 | swapped: goes to the new one 0.11 0.18 0.30 0.55 0.69 0.79 0.00 | the one that kept its name 0.83 0.85 0.86 0.84 0.87 0.86 0.00
+by .2                                        back at a table 0.80 | swapped: goes to the new one 0.12 0.26 0.42 0.62 0.71 0.79 0.00 | the one that kept its name 0.83 0.86 0.85 0.81 0.85 0.82 0.00
+by .1, eight numbers                         back at a table 0.75 | swapped: goes to the new one 0.14 0.21 0.33 0.53 0.66 0.73 0.00 | the one that kept its name 0.77 0.81 0.82 0.81 0.83 0.80 0.00
+--- 9 names, 3 tables | after so many hearings since the swap: 0 4 9 16 32 64 0 | 128 s
+a fifth a hearing (as it is)                 back at a table 0.71 | swapped: goes to the new one 0.17 0.23 0.34 0.55 0.69 0.77 0.00 | the one that kept its name 0.70 0.75 0.77 0.81 0.76 0.76 0.00
+a fifth, 128 numbers                         back at a table 0.77 | swapped: goes to the new one 0.13 0.21 0.33 0.57 0.73 0.83 0.00 | the one that kept its name 0.76 0.81 0.82 0.86 0.82 0.84 0.00
+knows what it knows, 128                     back at a table 0.84 | swapped: goes to the new one 0.09 0.08 0.09 0.10 0.16 0.35 0.00 | the one that kept its name 0.85 0.86 0.87 0.87 0.86 0.90 0.00
+the same, a heard address less sure by .02   back at a table 0.83 | swapped: goes to the new one 0.10 0.10 0.15 0.31 0.60 0.78 0.00 | the one that kept its name 0.81 0.83 0.86 0.88 0.85 0.86 0.00
+by .05                                       back at a table 0.81 | swapped: goes to the new one 0.11 0.15 0.24 0.47 0.68 0.81 0.00 | the one that kept its name 0.80 0.82 0.86 0.87 0.83 0.86 0.00
+by .1                                        back at a table 0.80 | swapped: goes to the new one 0.11 0.19 0.34 0.56 0.71 0.81 0.00 | the one that kept its name 0.78 0.82 0.84 0.86 0.82 0.84 0.00
+by .2                                        back at a table 0.79 | swapped: goes to the new one 0.12 0.26 0.44 0.64 0.72 0.81 0.00 | the one that kept its name 0.77 0.81 0.84 0.85 0.81 0.82 0.00
+by .1, eight numbers                         back at a table 0.74 | swapped: goes to the new one 0.14 0.23 0.34 0.53 0.67 0.75 0.00 | the one that kept its name 0.72 0.77 0.79 0.81 0.77 0.78 0.00

@@ -1,0 +1,7 @@
+home3 run 1 (1500, 56) 14 s
+home3 run 2 (1500, 56) 16 s
+home4 run 1 (1500, 56) 16 s
+home4 run 2 (1500, 56) 84 s
+run 1: looks 1500 1500 | other acts 0 | largest difference of any number 0.00e+00 | acts [494, 412, 380, 214] | looks outside or with a lamp 100
+run 2: looks 1500 1500 | other acts 0 | largest difference of any number 0.00e+00 | acts [460, 454, 405, 181] | looks outside or with a lamp 46
+the life as it was put to sleep at the end: st 0.0e+00 felt 0.0e+00 mean 0.0e+00 heard 0.0e+00 role 0.0e+00 o 0.0e+00 store 0.0e+00 looks 0.0e+00 owes 0.0e+00 told 0.0e+00 moves 0.0e+00 bag 0.0e+00 | food moved 71 71 | told [8, 27, 13] [8, 27, 13]

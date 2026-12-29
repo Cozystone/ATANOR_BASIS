@@ -1,0 +1,3 @@
+"""runs a home on the processor alone, without the card's own programs:  python on_cpu.py home4.py BRAIN LIFE PORT"""
+import os, sys, types; os.environ['CPU'] = '1'; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; rt = types.ModuleType('rt'); rt.__file__ = 'rt.py'; no = lambda *a, **k: None; [setattr(rt, x, no) for x in ('build', 'run', 'launch', 'call', 'go')]; sys.modules['rt'] = rt
+f = os.path.join(os.path.dirname(os.path.abspath(__file__)), sys.argv[1]); sys.argv = [f] + sys.argv[2:]; __file__ = f; import torch; torch.set_num_threads(int(os.environ.get('THREADS', 2))); exec(compile(open(f, encoding='utf-8').read(), f, 'exec'))

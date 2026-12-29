@@ -1,0 +1,6 @@
+"""the evening's exam 'somebody comes' of home4.py against that of home3.py: the same numbers?   python same_call.py LIVES      from nursery, processor only"""
+import os, sys, types; n = int(sys.argv[1]); os.environ['CPU'] = '1'; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; os.environ['RULE'] = 'rule_none'; rt = types.ModuleType('rt'); rt.__file__ = 'rt.py'; no = lambda *a, **k: None; [setattr(rt, x, no) for x in ('build', 'run', 'launch', 'call', 'go')]; sys.modules['rt'] = rt
+D = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/'); import torch, time; torch.set_num_threads(4); z = torch.load('WORK/maker/life_now.pt', map_location='cpu', weights_only=False); R = {}
+for f in ('home3', 'home4'):
+    sys.argv = [f, 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt', D + '/same/call.pt', '8791']; g = {'__name__': f, '__file__': f'{D}/{f}.py'}; exec(compile(open(f'{D}/{f}.py', encoding='utf-8').read(), f, 'exec'), g); t = time.time(); b = g['Rule']('out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt', 2e-5, 1.); R[f] = g['called'](b.th, z, n=n, calls=24); print(f, R[f].tolist(), f'{time.time() - t:.0f} s', flush=True)
+print('largest difference of the four they share:', float((R['home3'][:, :4] - R['home4'][:, :4]).abs().max()), '| the first call, never written until now:', round(float(R['home4'][0, 4]), 3))

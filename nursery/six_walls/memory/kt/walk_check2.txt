@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "WORK\nursery\night\live\join_flock2.py", line 14, in <module>
+    sys.path.append('../na_check'); import scene; E_ = J.O1 + J.GV; pl_ = PLACE.split(','); SC = scene.Scene(st, {2: 'all', 5: (E_, E_ + 8)}); ON = torch.cat([torch.tensor([('H' if j_ == 0 else 'M') in x for x in pl_]).float()[:, None].expand(-1, z_) for j_, z_ in enumerate(SC.size)], 1)[:, None]; GO = torch.zeros(3, M); print('places: one table of', SC.numbers(), 'numbers a child, for ever', flush=True)
+                                                       ^^^^
+AttributeError: module 'plain_5' has no attribute 'O1'
+Traceback (most recent call last):
+  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 328, in _recv_bytes
+    nread, err = ov.GetOverlappedResult(True)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+BrokenPipeError: [WinError 109] �������� �������ϴ�
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "WORK\memory_seat\walk_check2.py", line 4, in <module>
+    import plain_5 as J, kept_board as KB; torch.set_num_threads(2); torch.set_grad_enabled(False); OP = gift.OP; M = 3; p = J.load(['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] * M); p['bank.trust'][:, 0] = float(np.log(.3)); pipe = rf'\\.\pipe\walkcheck_{os.getpid()}'; hear = Listener(pipe, family='AF_PIPE'); ps = subprocess.Popen([sys.executable, '-B', 'night/live/join_flock2.py', pipe, str(M), '7', '2']); C = hear.accept(); assert C.recv() == 'up'; t0 = time.time()
+                                                                                                                                                                                                                                                                                                                                                                                                                                                         ~~~~~~^^
+  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 250, in recv
+    buf = self._recv_bytes()
+  File "C:\ProgramData\miniconda3\Lib\multiprocessing\connection.py", line 337, in _recv_bytes
+    raise EOFError
+EOFError

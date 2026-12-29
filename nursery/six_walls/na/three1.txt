@@ -4,3 +4,51 @@ room: waiting, place 1 of 8 (94 of 116 GB committed, card 7.6 GB)
 room: in (94 of 116 GB committed, card 7.6 GB, need 3.5/3)
 06:45:23 patches ['L', 'P', 'LL', 'LP', 'LA', 'LS', 'PA', 'PS', 'LE', 'PE', 'LPA~64', 'LPS~64', 'LPE~64', 'LAS~64', 'LAE~64', 'LSE~64', 'PAS~64', 'PAE~64', 'PSE~64', 'ASE~64', 'LLP~64', 'LLA~64', 'LLS~64'] cells 1196 | numbers of fast memory 14623 | MET 1 AWAKE 0
 had to take one, by looks 1-8 9-16 17-32 33-64 65-128 || by the hand, the last of these
+  child  one5 4283 twos    0.52 0.62 0.64 0.66 0.66 || 0.80
+  child  one5 4283 threes  0.52 0.63 0.64 0.66 0.66 || 0.80
+  child  one5 4284 twos    0.53 0.62 0.63 0.64 0.65 || 0.80
+  child  one5 4284 threes  0.53 0.62 0.64 0.64 0.65 || 0.80
+  child  one5 4285 twos    0.54 0.63 0.64 0.66 0.66 || 0.83
+  child  one5 4285 threes  0.54 0.62 0.64 0.66 0.66 || 0.83
+  child  one5 4286 twos    0.52 0.62 0.64 0.65 0.66 || 0.81
+  child  one5 4286 threes  0.52 0.62 0.64 0.65 0.66 || 0.81
+     last part, threes less twos, room by room: y +0.02/+0.02/+0.03/-0.01 I -0.01/-0.00/+0.00/+0.00 L -0.00/+0.01/-0.00/-0.00 8 +0.02/+0.01/-0.02/-0.01 9 +0.01/-0.02/-0.01/+0.00 2 +0.02/+0.03/+0.01/-0.02 A -0.02/+0.01/+0.03/-0.01 D +0.02/-0.04/+0.02/+0.01 G +0.00/-0.00/+0.00/+0.01 H -0.00/+0.00/-0.00/+0.00 K +0.00/+0.01/-0.01/+0.01 N +0.01/-0.00/-0.01/-0.00 P -0.00/+0.00/+0.00/+0.00 R +0.02/+0.03/-0.00/+0.02 J +0.00/+0.00/+0.00/+0.00 m +0.01/+0.00/+0.00/+0.01
+  two    one5 4283 twos    0.40 0.63 0.83 0.87 0.88 || 0.83
+  two    one5 4283 threes  0.41 0.64 0.82 0.87 0.88 || 0.82
+  two    one5 4284 twos    0.41 0.65 0.92 0.97 0.95 || 0.90
+  two    one5 4284 threes  0.40 0.67 0.92 0.96 0.95 || 0.91
+  two    one5 4285 twos    0.40 0.66 0.91 0.96 0.95 || 0.91
+  two    one5 4285 threes  0.40 0.68 0.91 0.95 0.95 || 0.91
+  two    one5 4286 twos    0.39 0.59 0.85 0.94 0.94 || 0.87
+  two    one5 4286 threes  0.40 0.60 0.85 0.94 0.94 || 0.86
+     last part, threes less twos, room by room: SC -0.01/-0.02/-0.00/+0.01 SP -0.00/+0.01/-0.00/+0.01 SL +0.03/-0.01/-0.00/-0.00 SN -0.01/+0.00/-0.00/-0.01 CP -0.01/-0.00/-0.02/+0.01 CL -0.04/-0.00/+0.01/+0.00 CN +0.02/+0.00/-0.00/+0.00 PL +0.00/+0.01/-0.00/+0.00 PN -0.01/+0.01/+0.01/-0.01
+  SPN    one5 4283 twos    0.36 0.34 0.35 0.37 0.39 || 0.29
+  SPN    one5 4283 threes  0.36 0.34 0.41 0.56 0.70 || 0.49
+  SPN    one5 4284 twos    0.34 0.32 0.35 0.36 0.37 || 0.32
+  SPN    one5 4284 threes  0.35 0.36 0.43 0.60 0.75 || 0.59
+  SPN    one5 4285 twos    0.33 0.34 0.35 0.36 0.39 || 0.36
+  SPN    one5 4285 threes  0.34 0.37 0.42 0.60 0.79 || 0.66
+  SPN    one5 4286 twos    0.30 0.33 0.34 0.35 0.36 || 0.29
+  SPN    one5 4286 threes  0.35 0.31 0.41 0.60 0.75 || 0.53
+  SCP    one5 4283 twos    0.31 0.30 0.33 0.32 0.39 || 0.30
+  SCP    one5 4283 threes  0.33 0.31 0.41 0.56 0.68 || 0.51
+  SCP    one5 4284 twos    0.31 0.33 0.33 0.34 0.35 || 0.30
+  SCP    one5 4284 threes  0.30 0.32 0.41 0.59 0.74 || 0.60
+  SCP    one5 4285 twos    0.30 0.30 0.32 0.32 0.32 || 0.31
+  SCP    one5 4285 threes  0.32 0.31 0.38 0.60 0.75 || 0.62
+  SCP    one5 4286 twos    0.32 0.31 0.32 0.34 0.34 || 0.28
+  SCP    one5 4286 threes  0.31 0.32 0.38 0.56 0.72 || 0.53
+Traceback (most recent call last):
+  File "WORK\na_check\three.py", line 14, in <module>
+    mu, ha = live(p, [False] * len(al), [r], D_ + sum(map(ord, r)), 1, LK); acc = acc + torch.stack([torch.stack([mu[0, x:y].mean(0) for x, y in cuts] + [ha[0, cuts[-1][0]:cuts[-1][1]].mean(0)])]) / len(rooms)
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "door3", line 15, in live
+    if len(rooms) > 1: tot[G, r] = mu[0, cuts[-1][0]:cuts[-1][1]].mean(0)
+    
+  File "door3", line 9, in <lambda>
+    if os.environ.get('LET') == '1': t = torch.load('../na_check/let_21.pt'); p['pair.let'] = torch.stack([t['worse'][t['files'].index(FILES[b])] for _, b in al]).to(DEV)
+                                                           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "door3", line 9, in <genexpr>
+    if os.environ.get('LET') == '1': t = torch.load('../na_check/let_21.pt'); p['pair.let'] = torch.stack([t['worse'][t['files'].index(FILES[b])] for _, b in al]).to(DEV)
+                                                                 ^^^^^
+KeyError: 'A'

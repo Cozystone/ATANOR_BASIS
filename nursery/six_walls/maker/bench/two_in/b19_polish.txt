@@ -1,0 +1,47 @@
+2026-12-30 06:57:40 begins
+Traceback (most recent call last):
+  File "WORK\maker\bench\bench.py", line 21, in <module>
+    try: exec(compile(src, done, 'exec'), {'__name__': '__job__', '__file__': done})
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK/maker/bench/two_in/b19_polish.done", line 33, in <module>
+    say('raw'); say('a perfect ear', V=PURE); say('deaf', says='deaf')
+    ~~~^^^^^^^
+  File "WORK/maker/bench/two_in/b19_polish.done", line 32, in say
+    h = {}; o, _ = Rb.go(visits=visits, V=kw.pop('V', V), carry=kw.pop('carry', 'all'), hold=h, **kw); r = o[0]; z = h.get('hit'); print(f'{name:78s} | ' + ' '.join(f'{float(v):.3f}' for v in r[0]) + f'  mean {float(r[0].mean()):.3f}' + (f' | the sheet points right {float(z[0] / z[1].clamp(min=1)):.2f}' if z is not None else '') + (' | visits ' + ' '.join(f'{float(v[0].mean()):.3f}' for v in o) if visits > 1 else '') + f' | {time.time() - t0:.0f} s', flush=True)
+                   ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK/audit/senses\real_brain.py", line 44, in go
+    w.sense(); look, sto, al = w.look.clone(), w.store.float().clone(), w.alive.clone(); lg, _, _, st = J.beat(p, V(look), V(sto), V(w.lamp), V(w.sound), V(felt), st, opts, el=e_l); a = lg.reshape(N, A).argmax(1); c = w.probe & w.alive if torch.is_tensor(w.alive) else w.probe; o = w.o.clone(); said = w.said.clone(); r, e, *_ = w.step(a); good = (e == w.best) if False else (o[w.i, e.clamp(max=2)] == (torch.where(e < K, o[w.i, e.clamp(max=2)], -1))) & (e < K); hit = torch.where(e < K, o[w.i, e.clamp(max=2)], -1)
+                                                                                                                                                                                                                                                                                                                                         ~~~~~~^^^
+TypeError: 'float' object is not callable
+2026-12-30 06:57:46 ends after 6 s
+2026-12-30 06:58:34 begins
+raw                                                                            | 0.492 0.495 0.466 0.414  mean 0.467 | 1 s
+a perfect ear                                                                  | 0.686 0.626 0.638 0.735  mean 0.671 | 4 s
+deaf                                                                           | 0.220 0.271 0.285 0.310  mean 0.271 | 7 s
+touch: as known so far, call: raw                                              | 0.504 0.512 0.484 0.427  mean 0.482 | the sheet points right 0.70 | 10 s
+touch: as known so far, call: drawn to what is in view, sharpness 8            | 0.403 0.407 0.362 0.378  mean 0.387 | the sheet points right 0.70 | 12 s
+touch: as known so far, call: drawn to what is in view, sharpness 20           | 0.414 0.422 0.377 0.396  mean 0.402 | the sheet points right 0.70 | 14 s
+touch: as known so far, call: drawn to what is in view, sharpness 50           | 0.413 0.414 0.380 0.405  mean 0.403 | the sheet points right 0.70 | 17 s
+touch: as known so far, call: drawn to what is in view, sharpness 1000         | 0.403 0.435 0.386 0.420  mean 0.411 | the sheet points right 0.70 | 19 s
+touch and call drawn alike (the same ear), sharpness 1000                      | 0.391 0.428 0.373 0.396  mean 0.397 | the sheet points right 0.70 | 26 s
+touch and call drawn alike, sharpness 20                                       | 0.409 0.414 0.376 0.381  mean 0.395 | the sheet points right 0.71 | 30 s
+touch raw, call drawn, 1000                                                    | 0.445 0.379 0.402 0.320  mean 0.387 | the sheet points right 0.70 | 32 s
+ceiling: at the call always the right thing as known so far                    | 0.453 0.460 0.457 0.462  mean 0.458 | the sheet points right 0.70 | 38 s
+SURE sheet, touch as known so far, call drawn 20                               | 0.455 0.468 0.419 0.456  mean 0.449 | the sheet points right 0.71 | 51 s
+SURE sheet, touch as known so far, call drawn 1000                             | 0.453 0.485 0.413 0.468  mean 0.455 | the sheet points right 0.71 | 126 s
+SURE, nothing is less sure again                                               | 0.461 0.511 0.434 0.452  mean 0.464 | the sheet points right 0.72 | 132 s
+SURE, ceiling                                                                  | 0.540 0.500 0.492 0.521  mean 0.513 | the sheet points right 0.70 | 134 s
+SURE, nothing less sure again, ceiling                                         | 0.556 0.537 0.529 0.526  mean 0.537 | the sheet points right 0.72 | 137 s
+SURE, touch raw, call drawn                                                    | 0.454 0.419 0.440 0.351  mean 0.416 | the sheet points right 0.72 | 140 s
+SURE, touch and call drawn alike                                               | 0.462 0.473 0.396 0.440  mean 0.443 | the sheet points right 0.71 | 147 s
+SURE, the NEIGHBOUR's sheet                                                    | 0.329 0.331 0.362 0.301  mean 0.331 | the sheet points right 0.34 | 153 s
+SURE, deaf                                                                     | 0.220 0.271 0.285 0.310  mean 0.271 | the sheet points right 0.00 | 157 s
+SURE, a wrong name at the call                                                 | 0.284 0.258 0.247 0.222  mean 0.253 | the sheet points right 0.73 | 159 s
+SURE, the name without the lamp                                                | 0.205 0.220 0.213 0.171  mean 0.202 | the sheet points right 0.72 | 164 s
+SURE, things stay                                                              | 0.448 0.435 0.436 0.447  mean 0.442 | the sheet points right 0.71 | 169 s
+SURE, three films                                                              | 0.521 0.518 0.544 0.484  mean 0.517 | the sheet points right 0.73 | 175 s
+SURE, other dice                                                               | 0.474 0.415 0.458 0.455  mean 0.450 | the sheet points right 0.69 | 178 s
+SURE, six visits, all goes on                                                  | 0.453 0.485 0.413 0.468  mean 0.455 | the sheet points right 0.70 | visits 0.455 0.413 0.358 0.364 0.365 0.384 | 199 s
+SURE, six visits, the brain emptied                                            | 0.453 0.485 0.413 0.468  mean 0.455 | the sheet points right 0.70 | visits 0.455 0.453 0.440 0.419 0.431 0.441 | 234 s
+raw, six visits, all goes on                                                   | 0.492 0.495 0.466 0.414  mean 0.467 | visits 0.467 0.362 0.340 0.346 0.372 0.355 | 251 s
+2026-12-30 07:02:45 ends after 251 s

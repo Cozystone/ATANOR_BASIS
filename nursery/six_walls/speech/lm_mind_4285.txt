@@ -1,0 +1,7 @@
+the home of the life seat  | birth 4285, memory empty | foreign talk 0.1 | 16 lives a way, 14400 looks in 6 parts, dice 73, when from core, trace 0.9 x 0.8 | 83 s
+                       | wholeness, part by part        | words a look, part by part     | its word is the right name: first, last part | under the glass its word is the food | eats | told: there at once | somebody there | FIRST CALLS, there at once: the first after a minute without one (second half of life) ; the first three of life | CALLED ONCE at the end of life by each name, goes there: as it is, hungry
+recall ear             | 0.83 0.92 0.90 0.91 0.90 0.90 | 0.21 0.25 0.24 0.25 0.27 0.28 | 0.99 1.00 | 0.22 | 0.61 | 0.99 | 1.00 | 1.00 (31) ; 0.33 | 0.98 0.98
+recall ear othercore   | 0.83 0.93 0.92 0.92 0.93 0.91 | 0.22 0.25 0.24 0.24 0.24 0.26 | 0.99 1.00 | 0.24 | 0.60 | 0.97 | 1.00 | 0.93 (14) ; 0.40 | 0.94 0.93
+how much she heeds what a sound means, one number {'recall ear': [0.0, 'lowest tenth', 0.0, 'highest', 0.0], 'recall ear othercore': [0.0, 'lowest tenth', 0.0, 'highest', 0.0]}
+   heeds, recall ear               | said to her 2.9 4.5 5.7 6.7 7.2 8.0 | rings, after food 1.9 2.6 3.2 3.8 4.0 4.5 | rings, after nothing 2.4 3.2 4.6 4.7 5.0 5.3 | means nothing 2.0 2.8 3.6 3.9 4.2 4.7 | her own voice 1.0 1.5 2.0 1.9 1.8 2.5
+   heeds, recall ear othercore     | said to her 1.6 1.8 2.1 2.5 2.6 2.8 | rings, after food 1.7 2.0 2.3 2.6 2.7 2.9 | rings, after nothing 2.4 2.8 3.2 3.6 3.6 4.0 | means nothing 1.9 2.2 2.5 2.9 2.9 3.2 | her own voice 1.4 1.8 2.1 2.6 2.4 2.7

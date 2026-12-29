@@ -1,0 +1,46 @@
+35 words; 502 scenes
+--- 3 names on 1 tables, 4 rounds | 8 s
+a fifth a hearing (as it is)               middle of a visit, by rounds 0.72 0.80 0.77 0.78   back at the table, nothing touched yet 0.79 0.79 0.82
+a tenth                                    middle of a visit, by rounds 0.73 0.80 0.78 0.80   back at the table, nothing touched yet 0.77 0.79 0.82
+three looks multiplied, a fifth            middle of a visit, by rounds 0.72 0.80 0.76 0.79   back at the table, nothing touched yet 0.78 0.80 0.82
+knows what it knows (1)                    middle of a visit, by rounds 0.73 0.82 0.80 0.82   back at the table, nothing touched yet 0.81 0.81 0.83
+a fifth, 128 numbers                       middle of a visit, by rounds 0.78 0.86 0.83 0.85   back at the table, nothing touched yet 0.82 0.84 0.85
+knows what it knows (1), 128 numbers       middle of a visit, by rounds 0.79 0.88 0.87 0.86   back at the table, nothing touched yet 0.85 0.87 0.86
+mean by one who knows which is which, 8    middle of a visit, by rounds 0.77 0.84 0.82 0.84   back at the table, nothing touched yet 0.82 0.84 0.85
+   the same, 128 numbers                   middle of a visit, by rounds 0.83 0.90 0.88 0.88   back at the table, nothing touched yet 0.89 0.91 0.88
+--- 6 names on 2 tables, 2 rounds | 15 s
+a fifth a hearing (as it is)               middle of a visit, by rounds 0.74 0.78   back at the table, nothing touched yet 0.73
+a tenth                                    middle of a visit, by rounds 0.74 0.77   back at the table, nothing touched yet 0.73
+three looks multiplied, a fifth            middle of a visit, by rounds 0.75 0.79   back at the table, nothing touched yet 0.77
+knows what it knows (1)                    middle of a visit, by rounds 0.76 0.80   back at the table, nothing touched yet 0.79
+a fifth, 128 numbers                       middle of a visit, by rounds 0.80 0.83   back at the table, nothing touched yet 0.79
+knows what it knows (1), 128 numbers       middle of a visit, by rounds 0.80 0.85   back at the table, nothing touched yet 0.84
+mean by one who knows which is which, 8    middle of a visit, by rounds 0.79 0.82   back at the table, nothing touched yet 0.84
+   the same, 128 numbers                   middle of a visit, by rounds 0.83 0.88   back at the table, nothing touched yet 0.89
+--- 9 names on 3 tables, 2 rounds | 25 s
+a fifth a hearing (as it is)               middle of a visit, by rounds 0.72 0.76   back at the table, nothing touched yet 0.69
+a tenth                                    middle of a visit, by rounds 0.70 0.75   back at the table, nothing touched yet 0.70
+three looks multiplied, a fifth            middle of a visit, by rounds 0.75 0.77   back at the table, nothing touched yet 0.72
+knows what it knows (1)                    middle of a visit, by rounds 0.75 0.80   back at the table, nothing touched yet 0.78
+a fifth, 128 numbers                       middle of a visit, by rounds 0.78 0.81   back at the table, nothing touched yet 0.73
+knows what it knows (1), 128 numbers       middle of a visit, by rounds 0.80 0.84   back at the table, nothing touched yet 0.81
+mean by one who knows which is which, 8    middle of a visit, by rounds 0.78 0.83   back at the table, nothing touched yet 0.81
+   the same, 128 numbers                   middle of a visit, by rounds 0.82 0.87   back at the table, nothing touched yet 0.86
+--- 12 names on 4 tables, 2 rounds | 38 s
+a fifth a hearing (as it is)               middle of a visit, by rounds 0.71 0.74   back at the table, nothing touched yet 0.66
+a tenth                                    middle of a visit, by rounds 0.69 0.73   back at the table, nothing touched yet 0.65
+three looks multiplied, a fifth            middle of a visit, by rounds 0.73 0.76   back at the table, nothing touched yet 0.72
+knows what it knows (1)                    middle of a visit, by rounds 0.75 0.78   back at the table, nothing touched yet 0.75
+a fifth, 128 numbers                       middle of a visit, by rounds 0.75 0.79   back at the table, nothing touched yet 0.72
+knows what it knows (1), 128 numbers       middle of a visit, by rounds 0.79 0.83   back at the table, nothing touched yet 0.82
+mean by one who knows which is which, 8    middle of a visit, by rounds 0.78 0.81   back at the table, nothing touched yet 0.81
+   the same, 128 numbers                   middle of a visit, by rounds 0.83 0.86   back at the table, nothing touched yet 0.87
+--- 24 names on 8 tables, 2 rounds | 65 s
+a fifth a hearing (as it is)               middle of a visit, by rounds 0.71 0.74   back at the table, nothing touched yet 0.55
+a tenth                                    middle of a visit, by rounds 0.68 0.71   back at the table, nothing touched yet 0.55
+three looks multiplied, a fifth            middle of a visit, by rounds 0.73 0.76   back at the table, nothing touched yet 0.65
+knows what it knows (1)                    middle of a visit, by rounds 0.71 0.76   back at the table, nothing touched yet 0.71
+a fifth, 128 numbers                       middle of a visit, by rounds 0.76 0.78   back at the table, nothing touched yet 0.59
+knows what it knows (1), 128 numbers       middle of a visit, by rounds 0.77 0.82   back at the table, nothing touched yet 0.76
+mean by one who knows which is which, 8    middle of a visit, by rounds 0.80 0.83   back at the table, nothing touched yet 0.82
+   the same, 128 numbers                   middle of a visit, by rounds 0.84 0.89   back at the table, nothing touched yet 0.86
