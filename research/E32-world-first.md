@@ -1653,7 +1653,7 @@ Line by na (`research/walls-1230/growth_line.md`), choice of the step by the lea
 
 Practice on copies ; the home child's links have not changed.
 
-### The night's law: with an empty memory, do what you did today with a full one (ga ; a second name from life)
+### The night's law: with an empty memory, do what you did today with a full one (ga ; life's name is on the first form only)
 
 This is the founder's own proposal of 12-29 ("while a person sleeps the hippocampus replays the day and it is taken into the cortex"), tried where the wall is.  By day the links stand still and the quick overlaid memory holds what was met.  Asleep, the links are pulled, sixty small steps a night (1e-4), so that the child *with nothing in memory* does what it does *with today's memory*.  Nobody says what was good.  Lines were written before every reading ([`w3/lines.txt`](../nursery/six_walls/ga/w3/lines.txt)), twelve worlds that differ in which thing hurts, four twins each, new seeds:
 
@@ -1663,9 +1663,19 @@ This is the founder's own proposal of 12-29 ("while a person sleeps the hippocam
 | night, moments of the day kept until bedtime (seed 201) | .986 ; twelve of twelve worlds above .90 | .04 | .740 (−.012, six brains −.025 to −.003) |
 | **night, nothing of the day kept: it is asked in rooms it dreams what it would do now** (seed 205) | .962 ; eleven of twelve | .06 | .750 (−.003, −.013 to +.009) |
 
-When the world turns round after four days (what hurt now feeds), three nights later the links follow the new one in eleven of twelve worlds, and it was hurt 1.9 times against 1.7 in the first 128 looks (seed 203 ; childhood −.016 after seven nights).  life read twelve of these brains with its own ruler: still comes when called .82 to .90 (.88 before), still lives at home as before.
+When the world turns round after four days (what hurt now feeds), asked three nights later, memory wiped (line: .90 in at least eleven of twelve worlds):
 
-What it is not.  It says what it learnt yesterday, not that it has grown fond of anything: a taste between two things that feed alike does not survive the night (−.03, −.07).  A mindless table of what fed would pass too.  By day the links were frozen ; day learning and night together are being tried now, and other births.  Given by us: that every night the empty self is taught by today's self, sixty steps, the size of a step.  Family: complementary learning systems (McClelland 1995), generative replay, context distillation (Snell 2022).
+| | worlds above .90 | childhood |
+|---|---|---|
+| moments of the day kept until bedtime (seed 203) | 11 of 12, on the line ; hurt 1.9 times in the first 128 looks against 1.7 | −.016 after seven nights |
+| **nothing kept, dreamt rooms (seed 207)** | **6 of 12: missed** | −.013 |
+| the same with the push filtered by `turn` (seed 207 again, a second try, so practice) | 12 of 12 | −.005 |
+
+Other births, nothing kept (seed 209): 4283 ten of twelve, one short of the line, 4284 and 4285 twelve of twelve ; childhood −.004 −.011 −.015.  life read twelve brains of the *first* form with its own ruler: still comes when called .82 to .90 (.88 before), still lives at home as before ; so the first form has two names, the second only ga's.
+
+What may be said: a day stays in the links.  It almost works without keeping anything of the day, but it still sways on the day the world changes.
+
+What it is not.  It says what it learnt yesterday, not that it has grown fond of anything: a taste between two things that feed alike does not survive the night (−.03, −.07), because there is none left to carry over: half of it is gone in five minutes by day.  A mindless table of what fed would pass too.  By day the links were frozen ; day learning and night together are being tried now, and other births.  Given by us: that every night the empty self is taught by today's self ; *when* it sleeps (our clock, not its tiredness), *how much* (sixty steps of 1e-4, one value picked in practice), and in the second form *what it dreams* (ga mixes for it the three things it knows ; the first form remembers its own day instead and pays with a ledger).  Infants keep what they learnt if they sleep after it (Seehagen 2015, from memory).  Family: complementary learning systems (McClelland 1995), generative replay, context distillation (Snell 2022).
 
 ### Why a child that learns at home lies down: its belly is full (life)
 
