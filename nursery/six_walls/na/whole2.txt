@@ -1,0 +1,14 @@
+03:39:55 food sheets 64 dice 7 lives 120
+  nine pairs 0.72 0.77 0.85 0.68 0.85 | place with thing 0.59 0.64 0.64 0.57 0.72 | shape x colour 0.70 0.82 0.79 0.74 0.84 | three at once 0.34 0.37 0.41 0.34 0.39 03:40:32
+  childhood 16 rooms 0.73 0.68 0.78 0.75 0.79 03:41:08
+  never lived 49 rooms 0.73 0.73 0.75 0.74 0.75 03:43:51
+03:43:51 END
+03:44:56 sheets 64 feet 23 dice 41 | nine pairs 0.75 0.79 0.86 0.69 0.89 0.86 0.88 0.88 mean 0.82 | by pair, mean of brains SC 0.76 SP 0.71 CP 0.75 SL 0.89 SN 0.80 CL 0.88 CN 0.77 PL 0.96 PN 0.91 S 0.98 SPN 0.40
+03:45:46 sheets 128 feet 23 dice 41 | nine pairs 0.77 0.82 0.89 0.68 0.90 0.89 0.92 0.89 mean 0.85 | by pair, mean of brains SC 0.83 SP 0.77 CP 0.77 SL 0.90 SN 0.80 CL 0.90 CN 0.79 PL 0.96 PN 0.91 S 0.98 SPN 0.40
+03:46:32 sheets 64 feet 23 dice 42 | nine pairs 0.71 0.75 0.87 0.61 0.84 0.84 0.86 0.81 mean 0.79 | by pair, mean of brains SC 0.49 SP 0.79 CP 0.82 SL 0.80 SN 0.83 CL 0.79 CN 0.81 PL 0.93 PN 0.82 S 0.97 SPN 0.34
+03:47:22 sheets 128 feet 23 dice 42 | nine pairs 0.78 0.80 0.88 0.72 0.90 0.89 0.91 0.91 mean 0.85 | by pair, mean of brains SC 0.72 SP 0.84 CP 0.79 SL 0.86 SN 0.85 CL 0.84 CN 0.83 PL 0.97 PN 0.93 S 0.98 SPN 0.36
+03:47:26 food sheets 128 dice 7 lives 120
+  nine pairs 0.76 0.82 0.90 0.72 0.90 | place with thing 0.70 0.77 0.85 0.69 0.87 | shape x colour 0.70 0.84 0.81 0.66 0.78 | three at once 0.34 0.37 0.44 0.33 0.40 03:48:13
+  childhood 16 rooms 0.73 0.67 0.77 0.75 0.79 03:49:09
+  never lived 49 rooms 0.73 0.73 0.75 0.74 0.74 03:51:12
+03:51:12 END

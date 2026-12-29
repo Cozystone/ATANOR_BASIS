@@ -1,0 +1,5 @@
+FROZEN, no naps, one hour | hour  1: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 25 s
+FROZEN, no naps, one hour | WHOLE DAY: belly 1.000, worst copy in its worst hour 1.00, hungry 0.0000, hurt 0.0000 a look, longest hungry stretch 0 looks, first guess right 0.000
+FROZEN, no naps, one hour | after the day, visitor (true): went to the new food at once: 1st call 0.71, 2nd-6th 0.95, 7th-12th 1.00, 13th-24th 1.00 | from the 2nd on 0.989 (standard error over copies 0.005)
+FROZEN, no naps, one hour | after the day, visitor (wrong): went to the new food at once: 1st call 0.71, 2nd-6th 0.08, 7th-12th 0.14, 13th-24th 0.16 | from the 2nd on 0.139 (standard error over copies 0.015)
+FROZEN, no naps, one hour | after the day, visitor (silent): went to the new food at once: 1st call 0.00, 2nd-6th 0.00, 7th-12th 0.00, 13th-24th 0.00 | from the 2nd on 0.000 (standard error over copies 0.000)

@@ -1,0 +1,14 @@
+2026-12-30 01:17:51 copies 240
+
+LIFE maker/life_now.pt
+stays, 0 looks after the visit               | true calls 1st 0.90 2nd 0.94 3rd 0.97, first 14 0.96, 15-24 0.98 (red 0.95 blue 0.95 yellow 1.00) | moved silently 0.02 | untrue word, went to the named 0.90 0.72 0.70 0.59 | knows what feeds, places changed 0.33 | 15 s
+stays, 290 looks after the visit             | true calls 1st 0.77 2nd 0.88 3rd 0.89, first 14 0.90, 15-24 0.97 (red 0.88 blue 0.91 yellow 1.00) | moved silently 0.02 | untrue word, went to the named 0.73 0.70 0.68 0.57 | knows what feeds, places changed 0.25 | 24 s
+stays, 1490 looks after the visit            | true calls 1st 0.54 2nd 0.86 3rd 0.86, first 14 0.88, 15-24 0.98 (red 0.88 blue 0.89 yellow 0.99) | moved silently 0.01 | untrue word, went to the named 0.46 0.68 0.70 0.42 | knows what feeds, places changed 0.37 | 49 s
+stays, 3590 looks after the visit            | true calls 1st 0.51 2nd 0.86 3rd 0.86, first 14 0.88, 15-24 0.98 (red 0.87 blue 0.89 yellow 0.99) | moved silently 0.02 | untrue word, went to the named 0.47 0.66 0.71 0.41 | knows what feeds, places changed 0.37 | 91 s
+moves in, 0 looks after the visit            | true calls 1st 0.61 2nd 0.77 3rd 0.82, first 14 0.91, 15-24 0.98 (red 0.92 blue 0.95 yellow 0.96) | moved silently 0.02 | untrue word, went to the named 0.67 0.42 0.38 0.22 | knows what feeds, places changed 0.92 | 93 s
+moves in, 290 looks after the visit          | true calls 1st 0.10 2nd 0.18 3rd 0.43, first 14 0.76, 15-24 0.98 (red 0.83 blue 0.86 yellow 0.87) | moved silently 0.04 | untrue word, went to the named 0.09 0.13 0.14 0.14 | knows what feeds, places changed 0.59 | 102 s
+moves in, 1490 looks after the visit         | true calls 1st 0.16 2nd 0.24 3rd 0.43, first 14 0.77, 15-24 0.98 (red 0.83 blue 0.87 yellow 0.87) | moved silently 0.05 | untrue word, went to the named 0.15 0.12 0.15 0.12 | knows what feeds, places changed 0.61 | 129 s
+moves in, 3590 looks after the visit         | true calls 1st 0.15 2nd 0.20 3rd 0.42, first 14 0.77, 15-24 0.98 (red 0.83 blue 0.87 yellow 0.87) | moved silently 0.04 | untrue word, went to the named 0.14 0.12 0.14 0.11 | knows what feeds, places changed 0.61 | 168 s
+rides along, 0 looks after the visit         | true calls 1st 0.66 2nd 0.76 3rd 0.88, first 14 0.93, 15-24 0.99 (red 0.93 blue 0.96 yellow 0.97) | moved silently 0.03 | untrue word, went to the named 0.67 0.43 0.35 0.26 | knows what feeds, places changed 0.88 | 171 s
+rides along, 290 looks after the visit       | true calls 1st 0.18 2nd 0.32 3rd 0.50, first 14 0.80, 15-24 0.98 (red 0.85 blue 0.87 yellow 0.90) | moved silently 0.04 | untrue word, went to the named 0.17 0.17 0.15 0.15 | knows what feeds, places changed 0.59 | 180 s
+GPU GB 0.04 01:20:51

@@ -1,0 +1,17 @@
+2026-12-30 03:56:54 chooses by lot | of 512 tables: things seen a table 2.959 | the newborn hand meets the wished one: 0.000 (anything: 0.031)
+03:56:59 tries   256 (about 5 minutes of a life) own touches     7 | reaches for a thing and meets it first: 0.211 (anything 0.256) | left arm used 0.80 | pressed on by 1.25 | 5 s
+03:57:03 tries   512 (about 11 minutes of a life) own touches    45 | reaches for a thing and meets it first: 0.828 (anything 0.863) | left arm used 0.56 | pressed on by 1.14 | 9 s
+03:57:07 tries   768 (about 16 minutes of a life) own touches   151 | reaches for a thing and meets it first: 0.891 (anything 0.922) | left arm used 0.54 | pressed on by 1.13 | 14 s
+03:57:11 tries  1024 (about 21 minutes of a life) own touches   310 | reaches for a thing and meets it first: 0.900 (anything 0.924) | left arm used 0.53 | pressed on by 1.15 | 17 s
+03:57:15 tries  1280 (about 26 minutes of a life) own touches   475 | reaches for a thing and meets it first: 0.930 (anything 0.957) | left arm used 0.53 | pressed on by 1.18 | 21 s
+03:57:19 tries  1536 (about 32 minutes of a life) own touches   657 | reaches for a thing and meets it first: 0.951 (anything 0.975) | left arm used 0.53 | pressed on by 1.20 | 26 s
+03:57:24 tries  1792 (about 37 minutes of a life) own touches   841 | reaches for a thing and meets it first: 0.951 (anything 0.973) | left arm used 0.54 | pressed on by 1.20 | 30 s
+03:57:28 tries  2048 (about 42 minutes of a life) own touches  1033 | reaches for a thing and meets it first: 0.959 (anything 0.979) | left arm used 0.54 | pressed on by 1.20 | 35 s
+03:57:33 tries  2304 (about 48 minutes of a life) own touches  1235 | reaches for a thing and meets it first: 0.969 (anything 0.980) | left arm used 0.54 | pressed on by 1.20 | 39 s
+03:57:38 tries  2560 (about 53 minutes of a life) own touches  1428 | reaches for a thing and meets it first: 0.971 (anything 0.980) | left arm used 0.55 | pressed on by 1.21 | 44 s
+03:57:42 tries  2816 (about 58 minutes of a life) own touches  1638 | reaches for a thing and meets it first: 0.967 (anything 0.982) | left arm used 0.58 | pressed on by 1.22 | 49 s
+03:57:47 tries  3072 (about 63 minutes of a life) own touches  1854 | reaches for a thing and meets it first: 0.971 (anything 0.988) | left arm used 0.60 | pressed on by 1.23 | 53 s
+03:57:52 tries  3328 (about 69 minutes of a life) own touches  2070 | reaches for a thing and meets it first: 0.980 (anything 0.996) | left arm used 0.60 | pressed on by 1.22 | 58 s
+03:57:56 tries  3584 (about 74 minutes of a life) own touches  2287 | reaches for a thing and meets it first: 0.979 (anything 0.996) | left arm used 0.62 | pressed on by 1.22 | 63 s
+03:58:01 tries  3840 (about 79 minutes of a life) own touches  2501 | reaches for a thing and meets it first: 0.979 (anything 0.996) | left arm used 0.62 | pressed on by 1.22 | 67 s
+03:58:06 tries  4096 (about 85 minutes of a life) own touches  2718 | reaches for a thing and meets it first: 0.975 (anything 0.996) | left arm used 0.62 | pressed on by 1.22 | 72 s

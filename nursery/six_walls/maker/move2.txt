@@ -1,0 +1,10 @@
+2026-12-30 01:14:05 copies 240
+
+LIFE maker/life_now.pt
+new, only the core of the old memory         | true calls 1st 0.00 2nd 0.35 3rd 0.67, first 14 0.83, 15-24 0.99 (red 0.86 blue 0.92 yellow 0.90) | moved silently 0.04 | untrue word, went to the named 0.00 0.69 0.49 0.35 | knows what feeds, places changed 0.64 | 3 s
+new, only the sheets of the old memory       | true calls 1st 0.00 2nd 0.07 3rd 0.39, first 14 0.76, 15-24 0.99 (red 0.83 blue 0.88 yellow 0.87) | moved silently 0.03 | untrue word, went to the named 0.00 0.08 0.28 0.25 | knows what feeds, places changed 1.00 | 6 s
+old, own, 290 looks alone (at its food 1.00, rests 0.00) | true calls 1st 0.45 2nd 0.85 3rd 0.69, first 14 0.83, 15-24 0.97 (red 0.82 blue 0.84 yellow 1.00) | moved silently 0.01 | untrue word, went to the named 0.47 0.71 0.80 0.56 | knows what feeds, places changed 0.33 | 15 s
+old, own, 1490 looks alone (at its food 1.00, rests 0.00) | true calls 1st 0.45 2nd 0.89 3rd 0.75, first 14 0.86, 15-24 0.97 (red 0.83 blue 0.88 yellow 1.00) | moved silently 0.01 | untrue word, went to the named 0.47 0.79 0.82 0.54 | knows what feeds, places changed 0.33 | 40 s
+old, own, 7190 looks alone (at its food 1.00, rests 0.00) | true calls 1st 0.45 2nd 0.92 3rd 0.75, first 14 0.85, 15-24 0.97 (red 0.83 blue 0.87 yellow 1.00) | moved silently 0.02 | untrue word, went to the named 0.47 0.79 0.80 0.58 | knows what feeds, places changed 0.32 | 147 s
+new, own, 290 looks alone (at its food 1.00, rests 0.00) | true calls 1st 0.00 2nd 0.20 3rd 0.42, first 14 0.76, 15-24 0.98 (red 0.82 blue 0.88 yellow 0.86) | moved silently 0.04 | untrue word, went to the named 0.00 0.11 0.22 0.21 | knows what feeds, places changed 0.38 | 156 s
+new, own, 1490 looks alone (at its food 1.00, rests 0.00) | true calls 1st 0.00 2nd 0.17 3rd 0.30, first 14 0.73, 15-24 0.98 (red 0.81 blue 0.87 yellow 0.84) | moved silently 0.04 | untrue word, went to the named 0.00 0.03 0.14 0.15 | knows what feeds, places changed 0.33 | 183 s

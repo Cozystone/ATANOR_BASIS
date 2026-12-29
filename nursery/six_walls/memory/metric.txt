@@ -1,0 +1,67 @@
+axes ready 36 s
+share of all pushing in the first hundredth of links: as they are 0.67, turned 0.91
+old rooms for the harm 512 49 s
+1. 40 copies that really lived, 16 old kinds: what was lost against what the measures say
+   by copy (mean over the old kinds): first order -0.79, whole Fisher 0.92, its diagonal 0.70, length 0.22 | in order: -0.87 0.88 0.71 0.17
+   by copy and kind: first order -0.36, whole Fisher 0.22 | in order: -0.25 0.18
+   the same, every kind against its own mean over the copies: first order -0.43, whole Fisher 0.36; every copy against its own mean over the kinds: -0.17 -0.04
+   best mix: lost = -0.78 x first order + -0.06 x whole Fisher +0.007, alike 0.36
+   f1 c7/.5/2e-5/plain              lost  0.015 | first -0.0319 whole  0.0139 diagonal  0.0001 length  0.70
+   f1 7c/.5/2e-5/plain              lost  0.010 | first -0.0304 whole  0.0057 diagonal  0.0001 length  0.69
+   f1 c7/0/2e-5/plain               lost  0.100 | first -0.0477 whole  0.0505 diagonal  0.0002 length  1.21
+   f1 7c/0/2e-5/plain               lost  0.046 | first -0.0170 whole  0.0139 diagonal  0.0001 length  1.05
+   f1 c7/0/4e-5/chain               lost  0.086 | first -0.0369 whole  0.0268 diagonal  0.0001 length  0.98
+   f1 7c/0/4e-5/chain               lost  0.014 | first -0.0193 whole  0.0065 diagonal  0.0001 length  0.76
+   f1 c7/0/2e-5/sieve               lost  0.049 | first -0.0328 whole  0.0310 diagonal  0.0001 length  0.84
+   f1 7c/0/2e-5/sieve               lost  0.018 | first -0.0136 whole  0.0070 diagonal  0.0001 length  0.79
+   f1 c7/0/2e-5/dreamK*1            lost  0.006 | first -0.0012 whole  0.0030 diagonal  0.0001 length  1.14
+   f1 7c/0/2e-5/dreamK*1            lost  0.007 | first -0.0016 whole  0.0021 diagonal  0.0001 length  1.04
+   f1 c7/0/2e-5/dreamK*8            lost  0.002 | first  0.0005 whole  0.0008 diagonal  0.0001 length  0.91
+   f1 7c/0/2e-5/dreamK*8            lost  0.005 | first -0.0026 whole  0.0005 diagonal  0.0001 length  0.88
+   f1 c7/0/2e-5/dreamR*1            lost  0.010 | first -0.0089 whole  0.0029 diagonal  0.0001 length  1.08
+   f1 7c/0/2e-5/dreamR*1            lost  0.009 | first -0.0046 whole  0.0019 diagonal  0.0001 length  0.97
+   f1 c7/0/2e-5/dreamR*8            lost  0.003 | first -0.0022 whole  0.0003 diagonal  0.0000 length  0.75
+   f1 7c/0/2e-5/dreamR*8            lost  0.003 | first -0.0019 whole  0.0003 diagonal  0.0000 length  0.77
+   f1 c7/0/2e-5/dreamR*8@birth      lost  0.007 | first -0.0026 whole  0.0005 diagonal  0.0000 length  0.78
+   f1 7c/0/2e-5/dreamR*8@birth      lost  0.004 | first -0.0015 whole  0.0004 diagonal  0.0000 length  0.81
+   f1 c7/0/4e-5/chain+dreamR*8      lost  0.004 | first -0.0046 whole  0.0003 diagonal  0.0000 length  0.54
+   f1 7c/0/4e-5/chain+dreamR*8      lost  0.005 | first  0.0007 whole  0.0002 diagonal  0.0000 length  0.54
+   h1 c7/0/2e-5/plain               lost  0.031 | first -0.0371 whole  0.0209 diagonal  0.0001 length  0.71
+   h1 c7/0/2e-5/plain               lost  0.029 | first -0.0393 whole  0.0235 diagonal  0.0001 length  0.73
+   h1 7c/0/2e-5/plain               lost  0.010 | first -0.0156 whole  0.0038 diagonal  0.0001 length  0.67
+   h1 7c/0/2e-5/plain               lost  0.012 | first -0.0158 whole  0.0038 diagonal  0.0001 length  0.66
+   h1 c7/0/2e-5/steady              lost  0.017 | first -0.0175 whole  0.0049 diagonal  0.0000 length  1.33
+   h1 c7/0/2e-5/steady              lost  0.013 | first -0.0165 whole  0.0036 diagonal  0.0000 length  1.22
+   h1 c7/0/2e-5/steady              lost  0.023 | first -0.0181 whole  0.0053 diagonal  0.0000 length  1.38
+   h1 7c/0/2e-5/steady              lost  0.004 | first  0.0014 whole  0.0011 diagonal  0.0000 length  0.88
+   h1 7c/0/2e-5/steady              lost  0.003 | first  0.0017 whole  0.0012 diagonal  0.0000 length  0.85
+   h1 7c/0/2e-5/steady              lost  0.004 | first  0.0017 whole  0.0014 diagonal  0.0000 length  0.86
+   h1 c7/0/2e-5/steady*3            lost  0.021 | first -0.0230 whole  0.0110 diagonal  0.0001 length  2.35
+   h1 c7/0/2e-5/steady*3            lost  0.045 | first -0.0216 whole  0.0117 diagonal  0.0001 length  2.28
+   h1 7c/0/2e-5/steady*3            lost  0.004 | first  0.0016 whole  0.0020 diagonal  0.0000 length  1.48
+   h1 7c/0/2e-5/steady*3            lost  0.008 | first  0.0021 whole  0.0020 diagonal  0.0000 length  1.53
+   h1 c7/0/2e-5/dreamR*1+steady     lost  0.005 | first -0.0053 whole  0.0010 diagonal  0.0000 length  1.28
+   h1 c7/0/2e-5/dreamR*1+steady     lost  0.006 | first -0.0041 whole  0.0008 diagonal  0.0000 length  1.17
+   h1 c7/0/2e-5/dreamR*1+steady     lost  0.007 | first -0.0053 whole  0.0007 diagonal  0.0000 length  1.14
+   h1 7c/0/2e-5/dreamR*1+steady     lost  0.002 | first -0.0009 whole  0.0003 diagonal  0.0000 length  0.77
+   h1 7c/0/2e-5/dreamR*1+steady     lost  0.003 | first -0.0011 whole  0.0006 diagonal  0.0000 length  0.84
+   h1 7c/0/2e-5/dreamR*1+steady     lost  0.002 | first -0.0002 whole  0.0004 diagonal  0.0000 length  0.88
+by old kind, mean over copies: lost / first order / whole Fisher: y 0.02/-0.004/0.006 I 0.00/-0.003/0.002 L 0.00/-0.008/0.003 8 0.00/-0.008/0.003 9 0.01/-0.010/0.009 2 -0.00/-0.036/0.020 A -0.00/-0.013/0.022 D 0.01/-0.003/0.000 G 0.09/-0.019/0.002 H -0.00/-0.003/0.000 K 0.02/-0.023/0.015 N 0.07/-0.010/0.001 P 0.02/-0.004/0.003 R 0.02/-0.011/0.001 J -0.00/-0.003/0.000 m 0.02/-0.031/0.021
+c 60 s 7 75 s k 90 s 
+for one room lived: gain G (G = 1 for all), shaking by chance N, by the steady part S; harm after n rooms at such a speed that the gain is the same | gain for the same harm against adam at n = 100, 800, 5000
+  c adam             N     0.405 S   0.17730 (S n/N at 800: 350.12) old rooms pulled +0.17 |  1.00  1.00  1.00
+  c F                N     0.232 S   0.04618 (S n/N at 800: 159.23) old rooms pulled +0.09 |  1.93  1.96  1.96
+  c turned           N     0.100 S   0.00479 (S n/N at 800: 38.39) old rooms pulled +0.02 |  5.59  6.01  6.07
+  c F x speeds       N     0.058 S   0.05879 (S n/N at 800: 812.69) old rooms pulled +0.09 |  1.75  1.74  1.74
+  c turned x speeds  N     0.031 S   0.00513 (S n/N at 800: 134.52) old rooms pulled +0.02 |  5.77  5.86  5.87
+  7 adam             N     0.850 S   0.02883 (S n/N at 800: 27.12) old rooms pulled +0.02 |  1.00  1.00  1.00
+  7 F                N     0.111 S   0.00870 (S n/N at 800: 62.70) old rooms pulled -0.01 |  1.95  1.84  1.82
+  7 turned           N     0.009 S   0.00035 (S n/N at 800: 32.80) old rooms pulled -0.00 |  9.25  9.09  9.07
+  7 F x speeds       N     0.205 S   0.01469 (S n/N at 800: 57.36) old rooms pulled +0.00 |  1.49  1.41  1.40
+  7 turned x speeds  N     0.007 S   0.00069 (S n/N at 800: 77.89) old rooms pulled -0.00 |  6.98  6.52  6.46
+  k adam             N     0.651 S   0.23417 (S n/N at 800: 287.95) old rooms pulled +0.18 |  1.00  1.00  1.00
+  k F                N     0.447 S   0.06662 (S n/N at 800: 119.21) old rooms pulled +0.10 |  1.84  1.87  1.87
+  k turned           N     0.074 S   0.00403 (S n/N at 800: 43.41) old rooms pulled +0.01 |  7.10  7.55  7.61
+  k F x speeds       N     0.094 S   0.07403 (S n/N at 800: 628.02) old rooms pulled +0.10 |  1.79  1.78  1.78
+  k turned x speeds  N     0.027 S   0.00453 (S n/N at 800: 134.38) old rooms pulled +0.01 |  7.08  7.18  7.19
+155 s, card 2.79 GB

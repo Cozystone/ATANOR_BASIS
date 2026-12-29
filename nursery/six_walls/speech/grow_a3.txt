@@ -1,0 +1,31 @@
+listening 1 10s word guessed: error 2.106 | what feeds pictured: error 1.274
+listening 50 19s word guessed: error 1.687 | what feeds pictured: error 0.231
+listening 100 27s word guessed: error 1.202 | what feeds pictured: error 0.191
+listening 150 35s word guessed: error 0.885 | what feeds pictured: error 0.156
+listening 200 44s word guessed: error 0.688 | what feeds pictured: error 0.134
+listening 250 52s word guessed: error 0.548 | what feeds pictured: error 0.122
+listening 300 58s word guessed: error 0.467 | what feeds pictured: error 0.112
+a new wires 22306
+1 6s calls: listened 0.138 nobody 0.131 within reach 0.14 | for the food, in view 0.351 out of sight 0.242 | of the picture: in view 0.496 out of sight 0.497 | pull 0.04 guess err 0.462 picture err 0.127 noise 0.25
+10 61s calls: listened 0.089 nobody 0.095 within reach 0.069 | for the food, in view 0.454 out of sight 0.414 | of the picture: in view 0.713 out of sight 0.72 | pull 0.45 guess err 0.408 picture err 0.15 noise 0.24
+20 106s calls: listened 0.152 nobody 0.208 within reach 0.047 | for the food, in view 0.48 out of sight 0.495 | of the picture: in view 0.78 out of sight 0.794 | pull 0.84 guess err 0.369 picture err 0.124 noise 0.23
+   exam, out of sight: food {'new_food': 0.745, 'old_food': 0.079, 'third': 0.063, 'not_understood': 0.113} spoke of the picture 0.926
+   exam, out of sight: other {'new_food': 0.8, 'old_food': 0.048, 'third': 0.043, 'not_understood': 0.11} spoke of the picture 0.892
+   exam, out of sight: None {'new_food': 0.796, 'old_food': 0.052, 'third': 0.04, 'not_understood': 0.112} spoke of the picture 0.885
+30 140s calls: listened 0.214 nobody 0.341 within reach 0.048 | for the food, in view 0.521 out of sight 0.522 | of the picture: in view 0.748 out of sight 0.776 | pull 1.15 guess err 0.34 picture err 0.119 noise 0.22
+40 170s calls: listened 0.234 nobody 0.407 within reach 0.051 | for the food, in view 0.536 out of sight 0.49 | of the picture: in view 0.644 out of sight 0.652 | pull 1.35 guess err 0.332 picture err 0.114 noise 0.21
+50 210s calls: listened 0.233 nobody 0.398 within reach 0.044 | for the food, in view 0.567 out of sight 0.481 | of the picture: in view 0.598 out of sight 0.608 | pull 1.73 guess err 0.326 picture err 0.109 noise 0.2
+   exam, out of sight: food {'new_food': 0.796, 'old_food': 0.089, 'third': 0.072, 'not_understood': 0.044} spoke of the picture 0.89
+   exam, out of sight: other {'new_food': 0.882, 'old_food': 0.042, 'third': 0.03, 'not_understood': 0.046} spoke of the picture 0.828
+   exam, out of sight: None {'new_food': 0.874, 'old_food': 0.044, 'third': 0.033, 'not_understood': 0.049} spoke of the picture 0.8
+60 250s calls: listened 0.23 nobody 0.378 within reach 0.04 | for the food, in view 0.586 out of sight 0.479 | of the picture: in view 0.626 out of sight 0.595 | pull 1.93 guess err 0.318 picture err 0.107 noise 0.2
+70 282s calls: listened 0.228 nobody 0.343 within reach 0.032 | for the food, in view 0.611 out of sight 0.516 | of the picture: in view 0.609 out of sight 0.606 | pull 2.16 guess err 0.317 picture err 0.106 noise 0.19
+   exam, out of sight: food {'new_food': 0.83, 'old_food': 0.078, 'third': 0.063, 'not_understood': 0.029} spoke of the picture 0.913
+   exam, out of sight: other {'new_food': 0.895, 'old_food': 0.043, 'third': 0.027, 'not_understood': 0.035} spoke of the picture 0.841
+   exam, out of sight: None {'new_food': 0.892, 'old_food': 0.045, 'third': 0.028, 'not_understood': 0.034} spoke of the picture 0.821
+80 355s calls: listened 0.226 nobody 0.297 within reach 0.029 | for the food, in view 0.622 out of sight 0.516 | of the picture: in view 0.616 out of sight 0.593 | pull 2.17 guess err 0.316 picture err 0.107 noise 0.19
+90 421s calls: listened 0.235 nobody 0.266 within reach 0.027 | for the food, in view 0.631 out of sight 0.505 | of the picture: in view 0.627 out of sight 0.579 | pull 2.23 guess err 0.32 picture err 0.106 noise 0.18
+100 487s calls: listened 0.23 nobody 0.227 within reach 0.025 | for the food, in view 0.626 out of sight 0.512 | of the picture: in view 0.621 out of sight 0.577 | pull 2.5 guess err 0.311 picture err 0.104 noise 0.18
+   exam, out of sight: food {'new_food': 0.828, 'old_food': 0.073, 'third': 0.049, 'not_understood': 0.025} spoke of the picture 0.904
+   exam, out of sight: other {'new_food': 0.885, 'old_food': 0.041, 'third': 0.025, 'not_understood': 0.027} spoke of the picture 0.858
+   exam, out of sight: None {'new_food': 0.883, 'old_food': 0.044, 'third': 0.025, 'not_understood': 0.027} spoke of the picture 0.844

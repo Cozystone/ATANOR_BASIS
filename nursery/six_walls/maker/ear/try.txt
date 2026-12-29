@@ -1,0 +1,7 @@
+TRY dice 5 steps 500 warm 0.15 drop 0.2 | words kept back, people never heard: right of three 0.895 30 words 217 sayings
+TRY dice 5 steps 1200 warm 0.15 drop 0.2 | words kept back, people never heard: right of three 0.868 30 words 217 sayings
+TRY dice 5 steps 2500 warm 0.15 drop 0.2 | words kept back, people never heard: right of three 0.793 30 words 217 sayings
+TRY dice 5 steps 1200 warm 0.3 drop 0.2 | words kept back, people never heard: right of three 0.842 30 words 217 sayings
+TRY dice 5 steps 1200 warm 0.15 drop 0.5 | words kept back, people never heard: right of three 0.895 30 words 217 sayings
+TRY dice 5 steps 2500 warm 0.3 drop 0.5 | words kept back, people never heard: right of three 0.821 30 words 217 sayings
+03:14:42

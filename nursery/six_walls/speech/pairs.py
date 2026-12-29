@@ -1,0 +1,114 @@
+"""Two words (12-30, speech).  The same organ as in mouth.py, now with room for two words in a second, said one after the other.  Her brain (4286) is not touched.
+Things are made of a colour and a shape, three of each (nine kinds), all new in every life; each colour and each shape has a word, new in every life.  A named touch is heard as "colour word, shape word".
+Held in arms she sees three things and may say no word, one, or two.  The listener understands a word when it comes near (cos > .6) to one of the six, wherever it stands, and hands over the thing in view that fits all he understood; if several fit he does not know which and nothing happens.  Every word costs a breath.
+In half of the lives the shape word comes first.  Nobody tells her that names have parts, which word goes with which part, that a thing never named can be called, or when one word is enough.
+   python pairs.py grow TAG SEED UPDATES       python pairs.py exam TAG"""
+import os, sys, json, time, math; HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); ARG = sys.argv[1:]; sys.argv = [sys.argv[0], '-']
+import torch, mouth as M; from torch import nn; from torch.nn import functional as F
+ONE = 40; DEV, J, OP, PAY, whole, NEAR, nrm, u1 = M.DEV, M.J, M.OP, M.PAY, M.whole, M.NEAR, M.nrm, M.u1; HZ, PM, NX = 48, 32, 58
+class Mouth2(nn.Module):      # span: how many words fit in one breath; in the first days one, later two (it opens by itself, as a child's does)
+    def __init__(s):
+        super().__init__(); s.cell = nn.GRU(NX, HZ); s.key = nn.Linear(8, PM); s.gate = nn.Linear(HZ + 2, 1); s.keep = nn.Parameter(torch.tensor(4.)); s.pull = nn.Parameter(torch.zeros(1)); s.look = nn.Linear(8 + HZ, 24); s.look2 = nn.Linear(24, 1, bias=False); s.throat = nn.Linear(8, 8, bias=False); s.own = nn.Linear(HZ, 16); s.when = nn.Sequential(nn.Linear(HZ + 20, 64), nn.Tanh(), nn.Linear(64, 4))      # to call at all | the first word only, the second only, both
+        s.like, s.span = 1., 2; s.val = nn.Sequential(nn.Linear(HZ + 20 + 13, 64), nn.Tanh(), nn.Linear(64, 1)); s.lnoise = nn.Parameter(torch.tensor(math.log(.25)))
+        nn.init.normal_(s.throat.weight, 0, .1); nn.init.normal_(s.own.weight, 0, .02); nn.init.zeros_(s.own.bias); nn.init.constant_(s.gate.bias, -1.); nn.init.zeros_(s.when[2].bias); s.when[2].bias.data[0] = -1.
+    noise = property(lambda s: s.lnoise.exp().clamp(.05, 1.))
+    def born(s, n): return torch.zeros(1, n, HZ, device=DEV), torch.zeros(n, 16, PM, device=DEV)
+    def g_(s, z, on, tch): return s.gate(torch.cat([z, on[..., None], tch[..., None]], -1)).sigmoid()[..., 0] * on
+    def ask(s, z, look, lg): return 30 * s.pull * lg[..., :3] + s.look2(torch.tanh(s.look(torch.cat([look, z[..., None, :].expand(*look.shape[:-1], HZ)], -1))))[..., 0]
+    def sheet(s, S, z, snd, on, fl, tch, look, lg): k = nrm(torch.tanh(s.key(fl))) * tch[:, None]; guess = (S @ k[..., None])[..., 0]; S = S * s.keep.sigmoid() + (s.g_(z, on, tch)[:, None] * (snd - guess))[..., None] * k[:, None]; return S, guess, torch.einsum('nsp,nkp->nks', S, nrm(torch.tanh(s.key(look)))), s.ask(z, look, lg)
+    def whole_life(s, z, c): k = nrm(torch.tanh(s.key(c['fl']))) * c['tch'][..., None]; G, N_ = run16(k, nrm(torch.tanh(s.key(c['look']))), s.g_(z, c['on'], c['tch']), c['snd'], s.keep.sigmoid()); return G, N_, s.ask(z, c['look'], c['lg'])
+    def out(s, z, n_, j, priv):      # what she is about to say of the chosen thing, and how like that is to what she would say of the two others (one number a word)
+        m = n_.gather(-2, j[..., None, None].expand(*j.shape, 1, 16))[..., 0, :]; two = lambda x: x.view(*x.shape[:-1], 2, 8); a, b = F.normalize(two(n_), dim=-1), F.normalize(two(m), dim=-1); like = (a * b[..., None, :, :]).sum(-1); me = F.one_hot(j, 3).to(like.dtype)[..., None]; like = (like * (1 - me) - 9 * me).amax(-2); size = two(m).square().sum(-1).add(1e-6).sqrt(); f = torch.cat([z, m, like * s.like, size], -1); wh = s.when(f); wh = wh if s.span == 2 else torch.cat([wh[..., :3], wh[..., 3:] - 30.], -1); return s.throat(two(m)).flatten(-2) + s.own(z), wh, s.val(torch.cat([f, priv], -1))[..., 0]
+@torch.jit.script
+def run16(k, kj, g, snd, keep):
+    T = k.shape[0]; n = k.shape[1]; S = torch.zeros(n, 16, k.shape[2], device=k.device); G = []; R = []
+    for t in range(T):
+        kt = k[t].unsqueeze(2); a = torch.bmm(S, kt); S = S * keep + torch.bmm((snd[t].unsqueeze(2) - a) * g[t].view(n, 1, 1), kt.transpose(1, 2)); G.append(a.squeeze(2)); R.append(torch.bmm(kj[t], S.transpose(1, 2)))
+    return torch.stack(G), torch.stack(R)
+def logp(m, w, y, v, noise, e, j): d = -((y - m) ** 2).view(*y.shape[:-1], 2, 8).sum(-1) / (2 * noise ** 2) - 8 * noise.log(); on = (v.sum(-1) > 0).to(m.dtype); which = (v[..., 0] + 2 * v[..., 1] - 1).clamp(min=0).long(); return -F.softplus(-w[..., 0]) * on - F.softplus(w[..., 0]) * (1 - on) + on * (w[..., 1:].log_softmax(-1).gather(-1, which[..., None])[..., 0] + e.log_softmax(-1).gather(-1, j[..., None])[..., 0]) + (d * v).sum(-1)
+def speak(wh, g): n = wh.shape[0]; on = torch.rand(n, generator=g, device=DEV) < wh[:, 0].sigmoid(); q = 1 + torch.multinomial(wh[:, 1:].softmax(1), 1, generator=g)[:, 0]; return torch.stack([on & (q != 2), on & (q != 1)], 1).float()
+def frame(n, k, d, g): return torch.linalg.qr(torch.randn(n, d, k, generator=g, device=DEV))[0].transpose(1, 2)
+class Room2:
+    mobs, kin, breath = .75, .75, .01      # in rearing it grows from nothing to this over the first forty steps 
+    """exam (python: way): 'new' the food is a pair never shown and never named in this life; 'old' its name was heard; 'apart' nothing in view shares a colour or a shape with it, so one word would do"""
+    def __init__(s, n, g, plan='train', way='new', words=None):
+        s.r, s.ri, s.n, s.g, s.plan, s.way, s.t = (lambda *z: torch.rand(*z, generator=g, device=DEV)), (lambda k, *z: torch.randint(0, k, z, generator=g, device=DEV)), n, g, plan, way, 0; s.i = torch.arange(n, device=DEV); s.sh, s.co = frame(n, 3, 4, g) * .7, frame(n, 3, 4, g) * .7; s.words = words
+        s.name = 1.4 * F.normalize(torch.randn(n, 6, 8, generator=g, device=DEV), dim=2) if words is None else None      # 0-2 colours, 3-5 shapes
+        if words is not None: s.w = s.r(n, words.shape[0]).argsort(1)[:, :6]; s.name = 1.4 * F.normalize(words[s.w].mean(2), dim=2)
+        s.store = .3 + .5 * s.r(n); s.felt = torch.zeros(n, 17, device=DEV); s.st = J.fresh(1, n, opts=OP); s.held = torch.zeros(n, dtype=torch.bool, device=DEV); s.mob = torch.ones(n, dtype=torch.bool, device=DEV); s.list = torch.ones_like(s.mob); s.y0, s.v0 = torch.zeros(n, 16, device=DEV), torch.zeros(n, 2, device=DEV); s.met = torch.full((n,), -1, device=DEV); s.heardw = torch.zeros(n, 6, device=DEV); s.left = torch.zeros(n, device=DEV, dtype=torch.long); s.kinds = torch.zeros(n, 3, 2, dtype=torch.long, device=DEV); s.food = s.ri(3, n); s.o = s.r(n, 3).argsort(1); s.haz = torch.zeros(n, device=DEV); s.told = torch.full((n,), -1, device=DEV); s.a_, s.b_ = s.ri(3, n), s.ri(3, n); s.meant = s.name; s.flip = s.r(n) < .5; s.named = torch.zeros(n, 9, dtype=torch.bool, device=DEV)
+    def deal(s, sel, kin, a, b, food0=None):      # three things on the table: kin: (a b) (a b') (a' b); apart: three that share nothing
+        n = s.n; d1, d2 = 1 + s.ri(2, n), 1 + s.ri(2, n); A = torch.stack([a, torch.where(kin, a, a + d1), torch.where(kin, a + d1, a - d1)], 1) % 3; Bb = torch.stack([b, b + d2, torch.where(kin, b, b - d2)], 1) % 3; s.kinds = torch.where(sel[:, None, None], torch.stack([A, Bb], 2), s.kinds); s.food = torch.where(sel, s.ri(3, n) if food0 is None else food0, s.food); s.o = torch.where(sel[:, None], s.r(n, 3).argsort(1), s.o)
+    def sense(s):
+        n, t = s.n, s.t; Y = torch.ones(n, dtype=torch.bool, device=DEV)
+        if s.plan == 'train':
+            s.left = s.left - 1; sw = s.left <= 0; new = sw & (s.held | (t == 0)); s.held = torch.where(sw, ~(new), s.held); s.deal(new, s.r(n) < s.kin, s.ri(3, n), s.ri(3, n), torch.where(s.r(n) < .4, 0, s.ri(3, n))); up = sw & ~new; s.o = torch.where(up[:, None], s.r(n, 3).argsort(1), s.o); s.left = torch.where(new, 9 + s.ri(6, n), torch.where(up, 5 + s.ri(6, n), s.left)); s.mob = torch.where(new, s.r(n) < s.mobs, s.mob) | (t < 9); s.haz = torch.where(new, torch.where(s.mob, .3, 0.), s.haz); s.list = torch.where(up, s.r(n) < .8, s.list)
+        else:      # two named rounds of 18 looks: six of the nine kinds, all six words, never the pairs (a, a+c) | a silent round of 12 with the food to be found | held for 12
+            c = s.b_; R0, R1, R2 = t == 0, t == 18, t == 36; z = s.a_ * 0
+            if R0 or R1: q = (1 if R0 else 2); al = torch.arange(3, device=DEV)[None].expand(n, 3); s.kinds = torch.stack([al, (al + c[:, None] + q) % 3], 2); s.food = s.ri(3, n); s.o = s.r(n, 3).argsort(1); s.haz[:] = .35; s.mob[:] = True
+            if R2: s.haz[:] = 0.; s.mob[:] = False; pick = {'new': 0, 'apart': 0, 'old': 1}[s.way]; s.deal(Y, Y if s.way != 'apart' else ~Y, s.a_, (s.a_ + c + pick) % 3, z)
+            if t == 48: s.held[:] = True; s.o = s.r(n, 3).argsort(1); s.at_new = s.met == s.food
+        s.look = torch.cat([s.sh[s.i[:, None], s.kinds[:, :, 1]], s.co[s.i[:, None], s.kinds[:, :, 0]]], 2)[s.i[:, None], s.o]; name = s.mob & ~s.held & (s.met >= 0); ab = s.was_kind if t else s.kinds[:, 0]; ix = torch.stack([ab[:, 0], 3 + ab[:, 1]], 1); ix = torch.where(s.flip[:, None], ix.flip(1), ix); s.named[s.i, ab[:, 0] * 3 + ab[:, 1]] |= name; w_ = s.name[s.i[:, None], ix] if s.words is None else s.words[s.w[s.i[:, None], ix], s.ri(s.words.shape[1], n, 2)]; w_ = 1.4 * F.normalize(w_ + (.1 * torch.randn(n, 2, 8, generator=s.g, device=DEV) if s.words is None else 0.), dim=2); s.snd = w_.flatten(1) * name[:, None]; s.heardw.scatter_add_(1, ix, name[:, None].float().expand(n, 2))
+        old_ear = 1.4 * F.normalize(w_.sum(1), dim=1) * name[:, None]; s.lg, s.st = M.think(u1(s.look), u1(s.store), u1(torch.zeros(n, device=DEV)), u1(old_ear), u1(s.felt), s.st); s.lg = s.lg[0]; on = name.float(); pf = F.one_hot(s.food, 3).float().gather(1, s.o)
+        s.x = torch.cat([s.snd, s.felt, on[:, None], s.store[:, None], s.v0, s.y0 / 2, s.lg.softmax(1), (s.felt.abs().sum(1) == 0).float()[:, None]], 1); s.priv = torch.cat([s.store[:, None], s.held.float()[:, None], (s.held & s.list).float()[:, None], s.left[:, None] / 12., s.lg.softmax(1), pf, on[:, None], s.haz[:, None]], 1); return on
+    def step(s, v, y):      # v: two gates, y: two words of eight numbers
+        n = s.n; c = torch.einsum('nsd,nkd->nsk', F.normalize(y.view(n, 2, 8), dim=2), s.meant / 1.4); best, w = c.max(2); und = (v > 0) & (best > NEAR); s.said_w = torch.where(und, w, -1); fit = torch.ones(n, 3, dtype=torch.bool, device=DEV)
+        for q in range(2): col = w[:, q] < 3; f = torch.where(col[:, None], s.kinds[:, :, 0] == w[:, q:q + 1], s.kinds[:, :, 1] == w[:, q:q + 1] - 3); fit = fit & (f | ~und[:, q:q + 1])
+        some = und.any(1) & (fit.sum(1) == 1); s.heard_as = torch.where(some, fit.long().argmax(1), torch.where(und.any(1) & (fit.sum(1) > 1), -2, -1)); give = torch.where(s.held & s.list, s.heard_as, -1); a = s.lg.argmax(1); pos = torch.where(s.held, torch.where(give >= 0, (s.o == give[:, None]).long().argmax(1), 3), a); thing = torch.where(pos < 3, s.o[s.i, pos.clamp(max=2)], -1); s.need = (s.kinds == s.kinds[s.i, s.food][:, None]).sum(1).gt(1).all(1); d = (thing - s.food) % 3; dv = torch.where(thing >= 0, PAY[d], 0.)
+        w0 = whole(s.store); s.store = (s.store + dv - .05).clamp(.02, 1.); rw = whole(s.store) - w0 - s.breath * v.sum(1); one = F.one_hot(pos, 4).float(); acted = (~s.held | (give >= 0)).float(); s.felt = torch.cat([torch.where((pos < 3)[:, None], s.look[s.i, pos.clamp(max=2)], torch.zeros(n, 8, device=DEV)), one, one, dv[:, None] * 10], 1) * acted[:, None]; s.met = torch.where(s.held, -1, thing); s.was_kind = s.kinds[s.i, thing.clamp(min=0)]; s.v0, s.y0, s.got = v, y * v.repeat_interleave(8, 1), thing
+        turn = (s.r(n) < s.haz) & (thing >= 0) & ~s.held; s.food = torch.where(turn, (s.food + 1 + s.ri(2, n)) % 3, s.food); s.t += 1; return rw
+@torch.no_grad()
+def live(net, n, g, T=72, mute=False, speaker=None, twin=None, **k):
+    w = Room2(n, g, **k); z, S = net.born(n); w.meant = torch.cat([w.name[:, :3].roll(1, 1), w.name[:, 3:].roll(1, 1)], 1) if twin == 'mixed' else w.name; Z = {q: [] for q in 'x look snd on fl tch lg priv v y lp val rw held heard food list j e wish said need'.split()}
+    for t in range(T):
+        if twin == 'wiped' and t == 48: z, S = net.born(n)
+        on = w.sense(); fl = w.felt[:, :8]; tch = (fl.abs().sum(1) > 0).float(); _, z = net.cell(w.x[None], z); S, _, n_, e = net.sheet(S, z[0], w.snd, on, fl, tch, w.look, w.lg); j = torch.multinomial(e.softmax(1), 1, generator=g)[:, 0]; m, wh, val = net.out(z[0], n_, j, w.priv); v = speak(wh, g) * (not mute); y = m + net.noise * torch.randn(n, 16, generator=g, device=DEV); v, y = speaker(w, t, v, y) if speaker else (v, y); held, food, lis = w.held.clone(), w.food.clone(), w.list.clone(); wish = w.o.gather(1, w.lg[:, :3].argmax(1)[:, None])[:, 0]; rw = w.step(v, y)
+        for q, a in zip(Z, (w.x, w.look, w.snd, on, fl, tch, w.lg, w.priv, v, y, logp(m, wh, y, v, net.noise, e, j), val, rw, held, w.heard_as, food, lis, j, e, wish, w.said_w, w.need)): Z[q].append(a)
+    return {q: torch.stack(a) for q, a in Z.items()}, w
+def guess_loss(net, G, c): ok = c['on'] * c['tch']; two = lambda x: x.view(*x.shape[:-1], 2, 8); return (((net.throat(two(G)) - two(c['snd'])) ** 2).sum((-1, -2)) * ok).sum() / ok.sum().clamp(min=1)
+def learn(net, opt, Z, g, guess=.3, epochs=2, parts=4, gam=.9, lam=.8):
+    T, n = Z['val'].shape; adv = torch.zeros(T, n, device=DEV); last = nv = torch.zeros(n, device=DEV); R = Z['rw'] * 10
+    for t in reversed(range(T)): d = R[t] + gam * nv - Z['val'][t]; last = d + gam * lam * last; adv[t] = last; nv = Z['val'][t]
+    ret = adv + Z['val']; adv = (adv - adv.mean()) / (adv.std() + 1e-6); gl_ = 0.
+    for _ in range(epochs):
+        for q in torch.randperm(n, generator=g, device=DEV).chunk(parts): c = {k: a[:, q] for k, a in Z.items()}; z, _ = net.cell(c['x'], torch.zeros(1, len(q), HZ, device=DEV)); G, N_, e = net.whole_life(z, c); m, wh, val = net.out(z, N_, c['j'], c['priv']); lp = logp(m, wh, c['y'], c['v'], net.noise, e, c['j']); k = (lp - c['lp']).clamp(-5, 5).exp(); ad = adv[:, q]; gl = guess_loss(net, G, c); loss = -torch.min(k * ad, k.clamp(.8, 1.2) * ad).mean() + .5 * F.mse_loss(val, ret[:, q]) + guess * gl; opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(net.parameters(), 1.); opt.step(); gl_ += float(gl) / epochs / parts
+    return gl_
+def listen(net, g, n=2048, batches=3, steps=400):
+    t0 = time.time(); keep = ('x', 'look', 'snd', 'on', 'fl', 'tch', 'lg'); Zs = [{k: a for k, a in live(net, n, g, mute=True)[0].items() if k in keep} for _ in range(batches)]; opt = torch.optim.Adam(net.parameters(), 3e-3); print('lived to listen', round(time.time() - t0), 's', flush=True)
+    for u in range(1, steps + 1):
+        Z = Zs[u % batches]; q = torch.randint(0, n, (512,), generator=g, device=DEV); c = {k: a[:, q] for k, a in Z.items()}; z, _ = net.cell(c['x'], torch.zeros(1, 512, HZ, device=DEV)); G, _, _ = net.whole_life(z, c); loss = guess_loss(net, G, c); opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(net.parameters(), 1.); opt.step()
+        if u % 50 == 0 or u == 1: print('listening', u, f'{time.time() - t0:.0f}s', 'error of two words', round(float(loss), 3), 'keep', round(float(net.keep.sigmoid()), 3), flush=True)
+@torch.no_grad()
+def exam(net, n=2048, seed=88, way='new', words=None, speaker=None, mute=False, twin=None):      # twin: 'mixed' the listener knows every word as another one; 'wiped' her organ forgets just before she is held
+    g = torch.Generator(device=DEV).manual_seed(seed); Z, r = live(net, n, g, T=60, plan='exam', way=way, words=words, speaker=speaker, mute=mute, twin=twin); sel = r.at_new & (r.heardw >= 1).all(1); h, v, sd = Z['heard'][48:], Z['v'][48:], Z['said'][48:]; at = torch.arange(12, device=DEV)[:, None].expand(12, n); any_ = v.sum(2) > 0; f = torch.where(any_, at, 99).amin(0); did = f < 99; f = f.clamp(max=11); a, b = r.kinds[:, 0, 0], r.kinds[:, 0, 1]; s1 = sd[f, r.i]; rc = (s1 == a[:, None]).any(1); rs = (s1 == 3 + b[:, None]).any(1); q = lambda m: round(float(m[sel].float().mean()), 3); nw = v[f, r.i].sum(1); fed = ((h == r.food[None]) & any_).any(0); amb = did & (h[f, r.i] == -2); nxt = torch.where(any_ & (at > f[None]), at, 99).amin(0); again = amb & (nxt < 99); n1, n2 = v[f, r.i].sum(1), v[nxt.clamp(max=11), r.i].sum(1)      # when she was not understood because one word fits two things: what does she say next
+    if mute:      # what she would say of the food, were she to speak: both words understood
+        return dict(counted=round(float(sel.float().mean()), 3), wish_is_food=round(float((Z['wish'][48:] == Z['food'][48:])[:, sel].float().mean()), 3))
+    return dict(counted=round(float(sel.float().mean()), 3), called=q(did), first=dict(food=q(did & (h[f, r.i] == r.food)), other=q(did & (h[f, r.i] >= 0) & (h[f, r.i] != r.food)), which_one=q(did & (h[f, r.i] == -2)), not_understood=q(did & (h[f, r.i] == -1))), first_words=dict(both=q(did & rc & rs), only_colour=q(did & rc & ~rs), only_shape=q(did & rs & ~rc), neither=q(did & ~rs & ~rc)), words_in_first=round(float(nw[sel & did].float().mean()), 2) if (sel & did).any() else None, words_when_calling=round(float(v.sum(2)[:, sel][any_[:, sel]].mean()), 2) if any_[:, sel].any() else None, calls=round(float(any_[:, sel].float().mean()), 3), handed_the_food_within_12=q(fed), after_which_one=dict(lives=int((again & sel).sum()), words_before=round(float(n1[again & sel].float().mean()), 2) if (again & sel).any() else None, words_next=round(float(n2[again & sel].float().mean()), 2) if (again & sel).any() else None), wish_is_food=round(float((Z['wish'][48:] == Z['food'][48:])[:, sel].float().mean()), 3))
+def grow(tag, seed, ups, n=2048, start=None, mobs=.75, lr=1e-3):
+    torch.manual_seed(seed); g = torch.Generator(device=DEV).manual_seed(seed); net = Mouth2().to(DEV); f0 = start or os.path.join(HERE, f'heard2_{seed}.pt'); net.load_state_dict(torch.load(f0, map_location=DEV)) if os.path.exists(f0) else (listen(net, g), torch.save(net.state_dict(), f0)); Room2.mobs = mobs
+    one = torch.load(os.path.join(HERE, 'mouth_c.pt'), map_location=DEV); start or net.pull.data.copy_(one['pull']); print('from the days of one word she keeps one thing: how much the choice of what to speak of hears the wish', round(30 * float(net.pull), 2)); opt = torch.optim.Adam(net.parameters(), lr); t0 = time.time(); H = []; print(tag, 'new wires', sum(p.numel() for p in net.parameters()), flush=True)
+    for u in range(1, ups + 1):
+        one_ = u <= ONE and not start; net.span = 1 if one_ else 2; Room2.breath = .01; Room2.kin = 0. if one_ else .75; Z, w = live(net, n, g); gl = learn(net, opt, Z, g); net.span, Room2.breath, Room2.kin = 2, .01, .75
+        if u % 10 == 0 or u == 1: hl, hn = Z['held'] & Z['list'], Z['held'] & ~Z['list']; c = lambda m: round(float(Z['v'].sum(2)[m].mean()), 3); vh = (Z['v'].sum(2) > 0) & hl; und = Z['heard'] >= 0; print(u, f'{time.time() - t0:.0f}s', 'words a look: listened', c(hl), 'nobody', c(hn), 'within reach', c(~Z['held']), '| words in a call', round(float(Z['v'].sum(2)[vh].mean()), 2), '| calls understood', round(float(und[vh].float().mean()), 3), 'for the food', round(float((Z['heard'] == Z['food'])[vh].float().mean()), 3), '| words when two are needed', round(float(Z['v'].sum(2)[vh & Z['need']].mean()), 2), 'when one would do', round(float(Z['v'].sum(2)[vh & ~Z['need']].mean()), 2), '| pull', round(30 * float(net.pull), 2), 'keep', round(float(net.keep.sigmoid()), 3), 'guess err', round(gl, 3), 'noise', round(float(net.noise), 2), flush=True)
+        if u % 25 == 0 or u == ups: e = {k: exam(net, way=k) for k in ('new', 'old', 'apart')}; H.append(dict(u=u, **e)); [print('   exam', k, x['first'], x['first_words'], 'words', x['words_in_first'], flush=True) for k, x in e.items()]; torch.save(net.state_dict(), os.path.join(HERE, f'pairs_{tag}.pt'))
+    json.dump(H, open(os.path.join(HERE, f'pairs_{tag}.json'), 'w'), indent=1)
+class Speaker:      # speakers without a mind; all three are told which thing feeds.  whole: a table of whole names (never named: it says the name of the named thing most like it) | one: the colour word only | parts: two tables, one of colour words and one of shape words
+    def __init__(s, kind): s.kind = kind
+    def __call__(s, w, t, v, y):
+        k = w.kinds[w.i, w.food]; a, b = k[:, 0], k[:, 1]
+        if s.kind == 'whole': al = torch.arange(9, device=DEV)[None]; like = w.named.float() * (1 + ((al // 3 == a[:, None]).float() + (al % 3 == b[:, None]).float())) + 1e-3 * w.r(w.n, 9); q = like.argmax(1); a, b = q // 3, q % 3
+        said = torch.stack([w.name[w.i, a], w.name[w.i, 3 + b]], 1).flatten(1); on = (w.held & (w.store < .6)).float(); return torch.stack([on, on * (s.kind != 'one')], 1), said
+if __name__ == '__main__':
+    if ARG[0] == 'grow': grow(ARG[1], int(ARG[2]), int(ARG[3]))
+    elif ARG[0] == 'more': grow(ARG[2], int(ARG[3]), int(ARG[4]), start=os.path.join(HERE, f'pairs_{ARG[1]}.pt'), mobs=float(ARG[5]), lr=float(ARG[6]))      # more OLD NEW SEED UPDATES SHARE_OF_NAMED_TABLES RATE
+    elif ARG[0] == 'look':
+        net = Mouth2().to(DEV)
+        for k in ('new', 'old', 'apart'): print(k, exam(net, 1024, 5, k, mute=True), flush=True)
+        g = torch.Generator(device=DEV).manual_seed(1); Z, w = live(net, 1024, g, mute=True); h = Z['held']; print('train form: wish is the food, held', round(float((Z['wish'] == Z['food'])[h].float().mean()), 3), 'within reach', round(float((Z['wish'] == Z['food'])[~h].float().mean()), 3), '| held share', round(float(h.float().mean()), 2), '| words heard', w.heardw.mean(0).tolist())
+    else:
+        NX_ = int(ARG[2]) if len(ARG) > 2 else 4096; net = Mouth2().to(DEV); net.load_state_dict(torch.load(os.path.join(HERE, f'pairs_{ARG[1]}.pt'), map_location=DEV)); W_ = M.words(); R = {}
+        for k in ('new', 'old', 'apart'): R[k] = exam(net, NX_, 99, k); print(k, R[k], flush=True)
+        for k in ('new', 'old', 'apart'): R['recorded ' + k] = exam(net, NX_, 99, k, words=W_); print('recorded', k, R['recorded ' + k], flush=True)
+        for tw in ('mixed', 'wiped'): R[tw] = exam(net, NX_, 99, 'new', twin=tw); print(tw, R[tw], flush=True)
+        for k in ('whole', 'one', 'parts'): R['speaker ' + k] = exam(net, NX_, 99, 'new', speaker=Speaker(k)); print('without a mind:', k, R['speaker ' + k]['first'], flush=True)
+        net.like = 0.; R['no likeness'] = exam(net, NX_, 99, 'new'); print('without hearing how alike the names in view are', R['no likeness'], flush=True)
+        json.dump(R, open(os.path.join(HERE, f'exam2_{ARG[1]}.json'), 'w'), indent=1)

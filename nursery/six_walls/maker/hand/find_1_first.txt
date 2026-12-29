@@ -1,0 +1,14 @@
+2026-12-30 03:33:30 of three things, how many do its three highest places fall on (checks: a cloth of a kind never met)
+old rule, told the bare cloth (ceiling)      | plain 1.000 cloud 1.000 stripes 1.000 film 0.987 checks 1.000
+old rule, the wood table in mind             | plain 0.297 cloud 0.240 stripes 0.232 film 0.057 checks 0.255
+contrast, nothing learnt                     | plain 0.987 cloud 0.969 stripes 0.938 film 0.719 checks 0.909
+unlearnt net                                 | plain 0.307 cloud 0.318 stripes 0.258 film 0.286 checks 0.198
+03:33:46 reaches   512 (met something 0.26)  | plain 0.932 cloud 0.911 stripes 0.891 film 0.669 checks 0.914
+03:33:58 reaches  1024 (met something 0.40)  | plain 0.852 cloud 0.893 stripes 0.841 film 0.776 checks 0.836
+03:34:10 reaches  1536 (met something 0.46)  | plain 0.938 cloud 0.956 stripes 0.904 film 0.846 checks 0.919
+03:34:23 reaches  2048 (met something 0.50)  | plain 0.969 cloud 0.974 stripes 0.919 film 0.878 checks 0.940
+03:34:37 reaches  2560 (met something 0.51)  | plain 0.948 cloud 0.971 stripes 0.885 film 0.862 checks 0.924
+03:34:51 reaches  3072 (met something 0.53)  | plain 0.945 cloud 0.969 stripes 0.898 film 0.852 checks 0.945
+03:35:03 reaches  3584 (met something 0.54)  | plain 0.901 cloud 0.904 stripes 0.852 film 0.862 checks 0.865
+03:35:15 reaches  4096 (met something 0.55)  | plain 0.862 cloud 0.885 stripes 0.833 film 0.846 checks 0.815
+03:35:29 reaches  4608 (met something 0.56)  | plain 0.904 cloud 0.919 stripes 0.898 film 0.849 checks 0.880

@@ -1,0 +1,10 @@
+lived to listen 17 s
+listening 1 18s error 2.104 | after the first 24 looks: the word guessed near enough (cos > .6) 0.022 keep 0.982
+listening 50 33s error 1.866 | after the first 24 looks: the word guessed near enough (cos > .6) 0.216 keep 0.982
+listening 100 45s error 1.27 | after the first 24 looks: the word guessed near enough (cos > .6) 0.911 keep 0.985
+listening 150 60s error 0.935 | after the first 24 looks: the word guessed near enough (cos > .6) 0.861 keep 0.988
+listening 200 74s error 0.731 | after the first 24 looks: the word guessed near enough (cos > .6) 0.861 keep 0.99
+b new wires 21736
+1 11s calls: listened 0.203 nobody 0.207 within reach 0.201 | of calls understood 0.349 for the food 0.091 | belly held 0.646 | pull -0.0 keep 0.99 guess err 0.729 noise 0.25 | GB 0.47
+10 83s calls: listened 0.048 nobody 0.051 within reach 0.049 | of calls understood 0.378 for the food 0.093 | belly held 0.639 | pull -0.08 keep 0.991 guess err 0.643 noise 0.26 | GB 0.47
+20 175s calls: listened 0.011 nobody 0.012 within reach 0.01 | of calls understood 0.51 for the food 0.147 | belly held 0.639 | pull -0.16 keep 0.992 guess err 0.546 noise 0.25 | GB 0.47

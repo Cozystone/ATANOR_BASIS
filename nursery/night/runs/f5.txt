@@ -1,0 +1,2 @@
+turned rule: axes of 1 kind(s) of brain or room, from [1152] lives of 64 looks; kept for one brain 1938720 numbers beside 281682 links; 84 s
+2026-12-30 03:57 START ['f5', '16', '21', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] PER 8 PART 6144 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515020 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']

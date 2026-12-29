@@ -1,0 +1,26 @@
+2026-12-30 00:55:02
+copies of the home child's saved life (life_copy.pt, saved 00:51, after the visit), CPU, practice; 96 copies, 24 calls, dice 11, then 12
+   by call: [0.7, 0.55, 0.55, 0.43, 0.52, 0.39, 0.44, 0.38, 0.36, 0.42, 0.36, 0.43, 0.41, 0.43, 0.31, 0.32, 0.38, 0.32, 0.29, 0.35, 0.33, 0.33, 0.28, 0.35]
+visited         went to the thing named 0.401 (red 0.06 blue 0.14 yellow 0.99) | went to what feeds now 0.872 | went to yellow 0.872
+   by call: [0.49, 0.82, 0.83, 0.82, 0.78, 0.8, 0.82, 0.85, 0.83, 0.9, 0.85, 0.95, 0.91, 0.93, 0.91, 0.94, 0.94, 0.94, 0.97, 0.95, 0.96, 0.97, 0.99, 0.99]
+tells           went to the thing named 0.881 (red 0.71 blue 0.94 yellow 0.99) | went to what feeds now 0.881 | went to yellow 0.401
+   by call: [0.48, 0.48, 0.48, 0.38, 0.48, 0.47, 0.41, 0.4, 0.36, 0.42, 0.3, 0.39, 0.34, 0.34, 0.38, 0.31, 0.4, 0.33, 0.4, 0.44, 0.38, 0.39, 0.31, 0.41]
+silent          went to the thing named 0.394 (red 0.39 blue 0.36 yellow 0.43) | went to what feeds now 0.034 | went to yellow 0.294
+   by call: [0.76, 0.81, 0.77, 0.64, 0.61, 0.51, 0.4, 0.44, 0.48, 0.44, 0.52, 0.35, 0.52, 0.43, 0.44, 0.35, 0.41, 0.36, 0.34, 0.29, 0.44, 0.41, 0.34, 0.48]
+false           went to the thing named 0.481 (red 0.39 blue 0.46 yellow 0.59) | went to what feeds now 0.199 | went to yellow 0.407
+   by call: [0.7, 0.58, 0.64, 0.59, 0.58, 0.61, 0.62, 0.58, 0.62, 0.66, 0.62, 0.64, 0.68, 0.7, 0.59, 0.68, 0.7, 0.62, 0.61, 0.67, 0.67, 0.68, 0.64, 0.67]
+allfeed         went to the thing named 0.640 (red 0.14 blue 0.91 yellow 0.87) | went to what feeds now 0.103 | went to yellow 0.488
+   by call: [0.43, 0.33, 0.31, 0.31, 0.35, 0.34, 0.34, 0.3, 0.33, 0.4, 0.3, 0.4, 0.4, 0.42, 0.3, 0.31, 0.38, 0.31, 0.28, 0.31, 0.32, 0.28, 0.28, 0.35]
+allfeed_silent  went to the thing named 0.338 (red 0.00 blue 0.00 yellow 1.00) | went to what feeds now 0.000 | went to yellow 1.000
+   by call: [0.61, 0.47, 0.53, 0.53, 0.42, 0.48, 0.35, 0.45, 0.32, 0.32, 0.44, 0.5, 0.33, 0.31, 0.42, 0.34, 0.36, 0.28, 0.34, 0.29, 0.34, 0.3, 0.32, 0.36]
+visited         went to the thing named 0.394 (red 0.07 blue 0.13 yellow 0.99) | went to what feeds now 0.872 | went to yellow 0.872
+   by call: [0.47, 0.75, 0.9, 0.76, 0.88, 0.81, 0.81, 0.88, 0.81, 0.85, 0.84, 0.91, 0.95, 0.86, 0.92, 0.97, 0.98, 0.98, 0.95, 0.96, 0.97, 0.95, 0.99, 0.99]
+tells           went to the thing named 0.880 (red 0.71 blue 0.93 yellow 0.99) | went to what feeds now 0.880 | went to yellow 0.402
+   by call: [0.53, 0.45, 0.44, 0.29, 0.38, 0.35, 0.33, 0.34, 0.3, 0.43, 0.38, 0.32, 0.31, 0.36, 0.31, 0.39, 0.38, 0.24, 0.38, 0.32, 0.34, 0.33, 0.28, 0.35]
+silent          went to the thing named 0.356 (red 0.35 blue 0.33 yellow 0.39) | went to what feeds now 0.033 | went to yellow 0.295
+   by call: [0.77, 0.92, 0.68, 0.56, 0.52, 0.51, 0.46, 0.42, 0.45, 0.54, 0.38, 0.46, 0.4, 0.39, 0.36, 0.39, 0.3, 0.46, 0.53, 0.47, 0.45, 0.47, 0.4, 0.46]
+false           went to the thing named 0.488 (red 0.38 blue 0.49 yellow 0.59) | went to what feeds now 0.198 | went to yellow 0.425
+   by call: [0.61, 0.58, 0.62, 0.7, 0.51, 0.61, 0.6, 0.75, 0.65, 0.61, 0.72, 0.75, 0.61, 0.66, 0.68, 0.71, 0.74, 0.57, 0.62, 0.68, 0.62, 0.68, 0.59, 0.66]
+allfeed         went to the thing named 0.648 (red 0.13 blue 0.92 yellow 0.87) | went to what feeds now 0.089 | went to yellow 0.481
+   by call: [0.3, 0.24, 0.41, 0.36, 0.28, 0.33, 0.27, 0.4, 0.28, 0.3, 0.42, 0.45, 0.31, 0.3, 0.39, 0.33, 0.35, 0.28, 0.32, 0.26, 0.33, 0.3, 0.31, 0.34]
+allfeed_silent  went to the thing named 0.329 (red 0.00 blue 0.00 yellow 1.00) | went to what feeds now 0.000 | went to yellow 1.000

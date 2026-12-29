@@ -1556,3 +1556,52 @@ Practice in dreams (`night/live/dreamplay.py`, 41,000 dream lives) did so far no
 - **The home** (life, and speech apart by its own program): letting the food run out now and then costs neither belly (.98 to 1.00) nor names (.89 to .93 from the second call).  A copy that lives where food always goes round in one order shows its yesterday for ten minutes when the order is turned (.625 against .409), but not after eight quiet hours.  A copy whose links change should.
 - Wall 3 (reasons of its own) and wall 5 (speech): running, nothing seen yet.
 - **A child that learns only from its own wholeness lies down at home** (life, 02:41, one copy a condition): the belly is always full there, so the share of looks it rests grows every two hours, .13 .17 .22 .28 (step .00002) and .14 .21 .34 .49 (step .00004), dream or no dream ; in the frozen home it does not.  So the home child's links stay as they are for now, though the founder has said yes: first there must be something to do once it is fed (a toy that answers ; the own-effect term the founder allowed on 12-07).  The home that lets links change (`nursery/parent/home2.py`, `nursery/fast9/learner.py`) has run on a copy of the life only: it steps, learns, keeps every evening's brain, examines childhood, and goes back by itself if childhood falls or if it lies still for more than three tenths of a day.
+
+## 2026-12-30 02:45 to 04:00 (Korean time): the first signs that a lived day stays
+
+Everything here is practice on copies.  Where a second colleague tried to break a result it is said.  The home child's brain was not changed.  Programs and short logs of all seven: [`nursery/six_walls`](../nursery/six_walls), the uncut life [`nursery/night/live`](../nursery/night/live), board [as it stood](walls-1230/board.md).
+
+### Why the old is lost, and a rule that leaves it alone (memory)
+
+Forty copies that had really lived without their old rooms were asked how much each change shook 2,048 old rooms.  What was lost goes .92 with the *whole* Fisher measure of childhood, while the link by link measure (its diagonal, the ground of EWC and of our own `steady`) sees some hundredth of it.  So the harm is many links going the same way at once, along the few directions in which the old rooms themselves push hard.  The rule `turn` (`nursery/night/live/turned.py`) measures these axes once, sees every push along them, and holds back only what goes their way.  No old room is lived again, no dream is needed.  Family: Natural Continual Learning (Kao 2021), EKFAC (George 2018) ; not a new rule.  Kept from childhood: 1.94 million numbers beside 282 thousand links, about seven times the brain (8 MB), and it does not grow.
+
+The run that measures it best is f4 (home brain, one new kind a day, four kinds in two orders, no old room in the day, sheet 515020, one copy a cell, na's new way of listening ; day 0: childhood .739, k .76 p .66 r .74 w .62), beside f3, the same with the earlier remedies.  Change of childhood / the four new kinds, mean of the two orders:
+
+| | after a quarter day | after one day | after two days |
+|---|---|---|---|
+| links as they are | | −.105 / .83 .75 .76 .68 | −.154 / .81 .70 .72 .64 |
+| older self heard in dreams, only where its way was better, four times as loud, steady links | | −.005 / .81 .71 .78 .67 | −.007 / .82 .72 .79 .68 |
+| **turn, five times the step** | **+.001 / .82 .72 .78 .68** | see the run | see the run |
+
+### Does a day at home stay in the links? (life, one copy so far ; seven more being read, then ga tries to break it)
+
+In a home where food always goes round in the same order a copy lived ten hours with its links changing.  Then 256 doubles of it were given a new day, half in yesterday's order, half in the reverse.  First other place tried when the food runs out (chance .50):
+
+| | same order | reversed |
+|---|---|---|
+| **memory emptied, only the links know** | .87 .90 .87 | .35 .35 .29 |
+| after eight hours in which nothing happened | .80 .87 .84 | .37 .34 .29 |
+
+With frozen links the same night leaves nothing (difference −.03 ± .05).  The price stands beside it: turned round, it holds on to yesterday for at least an hour.
+
+### A child that learns at home no longer lies down
+
+Outings to rooms of its childhood, mixed in minute by minute, end the lying down with no new reward: at a quarter of the day it rests .06 to .09 (eight copies), at an eighth .06 ; bunched into one outing a day it does not work (.47).  Childhood stays (mean −.004 to +.003 ; one room of one copy −.07).  Coming at once when called fades in copies nobody calls (.89 to .66) and mostly by resting instead of coming: a word nobody uses is lost.  A home with somebody who calls is being lived now.
+
+### The home child itself
+
+Since 02:56 its food is no longer frozen: a keeper at its door moves it about once in thirty touches (through the door only, brain untouched).  In fifty minutes 83 moves, all found again, half within three tries, the latest within five, belly never under .75.  Visited at 03:46 with the keeper on hold: ten moves, five with the true name called ; it went to the named thing at that very look 4 of 5, against 0 of 5 when nothing was said.
+
+### Two clues (na, a second name from speech for new pairs)
+
+Newborn sheets (wires by lot, trusted by how well they foretell food in this life, nothing learnt) beside the sixteen grown ones: nine pairs .67 to .81 to .85 with 0, 48, 112 sheets.  They used to cost childhood ; with the old sixteen speaking as *one voice* that has to compete, childhood is whole again on five brains (.73 .68 .78 .75 .79 beside .72 .68 .78 .75 .79) and the pairs still rise .55 to .77.  Three clues at once fail (.34 to .42, chance .33).  Then na broke our ruler: a mindless table that joins all five senses two by two and three by three, 3,500 numbers, reaches 1.00 on the nine pairs and .91 on three clues.  So these rooms cannot say that anything about our sheets is clever.
+
+**Laid down: births by night** (lead).  Belief carried over the evening, the least believed half of the newborn sheets giving up their places.  Over four days the first looks of a visit rose .52 to .57 on nine pairs with children of the believed, .50 to .52 with children by lot, and .50 to .59 with *no births at all, only yesterday's belief kept*.  With five senses one can join everything at birth, so births wait for a world with more clues than can all be joined ([log](../nursery/night/runs/n1.txt)).
+
+**A leftover thought costs something** (lead, `nursery/night/prior/onelife.py`): in one uncut life through changing rooms the thought carried out of the last room takes .05 to .09 off the next (childhood rooms .56, with only the core's thought emptied at the door .64 ; nine pairs .52 and .60 ; six drawn kinds .73 and .74).  Emptying the sheets or the reckoning of belief changes nothing.  People have the doorway effect.  Nothing is built on this yet.
+
+### Real senses, hands and words
+
+- maker: two arms at a table, three things in skins cut from never-seen films, names spoken by never-heard people: the unchanged brain first touches the named one .63 (four births .71 .53 .62 .65 ; ears shut, memory emptied or eyes covered .27 ; mean colour .36 ; drawn eyes and a hand that never misses .82).  Its hand learnt to reach by an hour of its own touching.  Given: what is not empty table is a thing, three free joints, words cut out for it.
+- speech: held in somebody's arms, seeing and not reaching, a copy says the name of the thing it wants .91 (other names .01, a brain with shuffled names .05), in its own throat (an ear that knows the grown voice understands 12 of 12, one that knows only strangers .40).  Two words never heard together are understood .99 at first meeting (na and speech ; whole table .34, one word .50) ; this is the form of an inborn board, not learning.  What is out of sight it cannot call (.03), and it calls on when nobody listens.
+- ga: in the small arm that lives on by itself yesterday's own play makes today's choosing (.36 to .47 between twins, two names), only while a skill is not yet mastered.  Whether it *chooses* better than a lot would: no (24 of 40).  The home child shows none of this yet (.01).

@@ -1,0 +1,13 @@
+2026-12-30 03:14:44 room 9, lives 500 a brain, dice 111 | goes first to the one called; in brackets memory wiped at every look (guess .33)
+  brain 0 one5_yIL892ADGHKNPRJm_4283_u300
+  brain 1 one5_yIL892ADGHKNPRJm_4284_u300
+  brain 2 one5_yIL892ADGHKNPRJm_4285_u300
+  brain 3 one5_yIL892ADGHKNPRJm_4286_u300
+painted / code                       | mean 0.707 | 0.726 (0.31) 0.640 (0.28) 0.700 (0.33) 0.762 (0.31)
+painted / deaf                       | mean 0.327 | 0.308 (0.31) 0.322 (0.29) 0.301 (0.32) 0.378 (0.30)
+painted / ear_1.pt                   | mean 0.667 | 0.699 (0.31) 0.615 (0.28) 0.659 (0.34) 0.695 (0.33)
+painted / eight straight lines       | mean 0.668 | 0.691 (0.32) 0.621 (0.28) 0.645 (0.35) 0.716 (0.33)
+painted / december                   | mean 0.543 | 0.582 (0.31) 0.512 (0.27) 0.562 (0.34) 0.518 (0.31)
+painted / born_1.pt                  | mean 0.538 | 0.587 (0.30) 0.510 (0.28) 0.538 (0.36) 0.518 (0.30)
+eye_2.pt / ear_1.pt                  | mean 0.589 | 0.607 (0.28) 0.551 (0.27) 0.585 (0.33) 0.614 (0.31)
+eye_2.pt / eight straight lines      | mean 0.597 | 0.598 (0.31) 0.568 (0.27) 0.572 (0.32) 0.651 (0.30)

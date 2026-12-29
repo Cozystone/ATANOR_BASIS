@@ -1,0 +1,29 @@
+2026-12-30 03:36:42 of three things, how many do its three highest places fall on (checks: a cloth of a kind never met)
+old rule, told the bare cloth (ceiling)      | plain 1.000 film 0.987 checks 1.000 plain+flat 1.000 (on flat ones 0.000) film+flat 0.987 (on flat ones 0.000) checks+flat 1.000 (on flat ones 0.000)
+old rule, the wood table in mind             | plain 0.318 film 0.044 checks 0.224 plain+flat 0.216 (on flat ones 0.232) film+flat 0.026 (on flat ones 0.042) checks+flat 0.201 (on flat ones 0.156)
+contrast, nothing learnt                     | plain 0.982 film 0.688 checks 0.938 plain+flat 0.794 (on flat ones 0.190) film+flat 0.562 (on flat ones 0.237) checks+flat 0.789 (on flat ones 0.161)
+unlearnt net                                 | plain 0.279 film 0.292 checks 0.232 plain+flat 0.208 (on flat ones 0.245) film+flat 0.193 (on flat ones 0.216) checks+flat 0.185 (on flat ones 0.164)
+03:37:03 reaches   512 (met something 0.26)  | plain 0.878 film 0.654 checks 0.935 plain+flat 0.711 (on flat ones 0.219) film+flat 0.547 (on flat ones 0.216) checks+flat 0.732 (on flat ones 0.219)
+03:37:17 reaches  1024 (met something 0.38)  | plain 0.880 film 0.620 checks 0.901 plain+flat 0.807 (on flat ones 0.109) film+flat 0.596 (on flat ones 0.133) checks+flat 0.818 (on flat ones 0.107)
+03:37:34 reaches  1536 (met something 0.44)  | plain 0.914 film 0.672 checks 0.922 plain+flat 0.891 (on flat ones 0.044) film+flat 0.669 (on flat ones 0.096) checks+flat 0.904 (on flat ones 0.042)
+03:37:51 reaches  2048 (met something 0.49)  | plain 0.930 film 0.701 checks 0.938 plain+flat 0.880 (on flat ones 0.047) film+flat 0.711 (on flat ones 0.076) checks+flat 0.906 (on flat ones 0.039)
+03:38:09 reaches  2560 (met something 0.50)  | plain 0.930 film 0.763 checks 0.911 plain+flat 0.898 (on flat ones 0.036) film+flat 0.737 (on flat ones 0.078) checks+flat 0.906 (on flat ones 0.031)
+03:38:27 reaches  3072 (met something 0.52)  | plain 0.927 film 0.802 checks 0.927 plain+flat 0.909 (on flat ones 0.036) film+flat 0.760 (on flat ones 0.076) checks+flat 0.909 (on flat ones 0.026)
+03:38:43 reaches  3584 (met something 0.52)  | plain 0.964 film 0.841 checks 0.953 plain+flat 0.932 (on flat ones 0.026) film+flat 0.802 (on flat ones 0.073) checks+flat 0.922 (on flat ones 0.029)
+03:39:00 reaches  4096 (met something 0.53)  | plain 0.953 film 0.846 checks 0.951 plain+flat 0.935 (on flat ones 0.026) film+flat 0.820 (on flat ones 0.062) checks+flat 0.922 (on flat ones 0.029)
+03:39:16 reaches  4608 (met something 0.54)  | plain 0.961 film 0.826 checks 0.953 plain+flat 0.938 (on flat ones 0.026) film+flat 0.802 (on flat ones 0.052) checks+flat 0.922 (on flat ones 0.023)
+03:39:34 reaches  5120 (met something 0.54)  | plain 0.932 film 0.849 checks 0.930 plain+flat 0.935 (on flat ones 0.018) film+flat 0.810 (on flat ones 0.052) checks+flat 0.888 (on flat ones 0.026)
+03:39:50 reaches  5632 (met something 0.55)  | plain 0.904 film 0.826 checks 0.872 plain+flat 0.885 (on flat ones 0.026) film+flat 0.771 (on flat ones 0.062) checks+flat 0.859 (on flat ones 0.023)
+03:40:07 reaches  6144 (met something 0.55)  | plain 0.885 film 0.820 checks 0.865 plain+flat 0.872 (on flat ones 0.023) film+flat 0.755 (on flat ones 0.057) checks+flat 0.823 (on flat ones 0.031)
+03:40:26 reaches  6656 (met something 0.55)  | plain 0.854 film 0.815 checks 0.844 plain+flat 0.841 (on flat ones 0.023) film+flat 0.732 (on flat ones 0.049) checks+flat 0.807 (on flat ones 0.029)
+03:40:44 reaches  7168 (met something 0.56)  | plain 0.857 film 0.810 checks 0.849 plain+flat 0.828 (on flat ones 0.023) film+flat 0.763 (on flat ones 0.042) checks+flat 0.802 (on flat ones 0.031)
+03:40:59 reaches  7680 (met something 0.56)  | plain 0.839 film 0.794 checks 0.805 plain+flat 0.826 (on flat ones 0.018) film+flat 0.753 (on flat ones 0.031) checks+flat 0.797 (on flat ones 0.023)
+Traceback (most recent call last):
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\mujoco\rendering\classic\renderer.py", line 343, in __del__
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\mujoco\rendering\classic\renderer.py", line 329, in close
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\mujoco\rendering\classic\renderer.py", line 343, in __del__
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\mujoco\rendering\classic\renderer.py", line 329, in close
+Traceback (most recent call last):
+03:41:01

@@ -1,0 +1,23 @@
+lived to listen 14 s
+listening 1 14s error of two words 3.972 keep 0.982
+listening 50 21s error of two words 3.059 keep 0.984
+listening 100 25s error of two words 2.302 keep 0.987
+listening 150 30s error of two words 1.711 keep 0.989
+listening 200 33s error of two words 1.269 keep 0.991
+listening 250 36s error of two words 0.996 keep 0.993
+listening 300 38s error of two words 0.881 keep 0.994
+listening 350 41s error of two words 0.824 keep 0.994
+listening 400 44s error of two words 0.789 keep 0.995
+q new wires 28123
+1 6s words a look: listened 0.4 nobody 0.391 within reach 0.395 | words in a call 1.45 | calls understood 0.581 for the food 0.191 | words when two are needed 1.45 when one would do 1.45 | pull -0.0 keep 0.995 guess err 0.785 noise 0.25
+10 36s words a look: listened 0.323 nobody 0.324 within reach 0.313 | words in a call 1.44 | calls understood 0.603 for the food 0.269 | words when two are needed 1.43 when one would do 1.44 | pull 0.3 keep 0.995 guess err 0.762 noise 0.25
+20 76s words a look: listened 0.137 nobody 0.151 within reach 0.117 | words in a call 1.43 | calls understood 0.609 for the food 0.281 | words when two are needed 1.42 when one would do 1.43 | pull 0.63 keep 0.995 guess err 0.747 noise 0.25
+   exam new {'food': 0.059, 'other': 0.068, 'which_one': 0.229, 'not_understood': 0.084} {'both': 0.059, 'only_colour': 0.132, 'only_shape': 0.139, 'neither': 0.111} words 1.36
+   exam old {'food': 0.102, 'other': 0.047, 'which_one': 0.264, 'not_understood': 0.047} {'both': 0.102, 'only_colour': 0.141, 'only_shape': 0.154, 'neither': 0.064} words 1.37
+   exam apart {'food': 0.305, 'other': 0.085, 'which_one': 0.0, 'not_understood': 0.078} {'both': 0.064, 'only_colour': 0.119, 'only_shape': 0.141, 'neither': 0.144} words 1.35
+30 116s words a look: listened 0.052 nobody 0.053 within reach 0.039 | words in a call 1.38 | calls understood 0.627 for the food 0.283 | words when two are needed 1.39 when one would do 1.38 | pull 0.81 keep 0.996 guess err 0.74 noise 0.25
+40 143s words a look: listened 0.019 nobody 0.021 within reach 0.014 | words in a call 1.27 | calls understood 0.615 for the food 0.274 | words when two are needed 1.22 when one would do 1.28 | pull 0.9 keep 0.996 guess err 0.746 noise 0.25
+50 169s words a look: listened 0.006 nobody 0.006 within reach 0.004 | words in a call 1.23 | calls understood 0.609 for the food 0.257 | words when two are needed 1.27 when one would do 1.22 | pull 0.89 keep 0.996 guess err 0.738 noise 0.25
+   exam new {'food': 0.001, 'other': 0.003, 'which_one': 0.015, 'not_understood': 0.005} {'both': 0.001, 'only_colour': 0.008, 'only_shape': 0.009, 'neither': 0.006} words 1.13
+   exam old {'food': 0.002, 'other': 0.002, 'which_one': 0.015, 'not_understood': 0.005} {'both': 0.002, 'only_colour': 0.009, 'only_shape': 0.006, 'neither': 0.007} words 1.13
+   exam apart {'food': 0.02, 'other': 0.004, 'which_one': 0.0, 'not_understood': 0.006} {'both': 0.002, 'only_colour': 0.01, 'only_shape': 0.01, 'neither': 0.008} words 1.14

@@ -1,0 +1,14 @@
+LIFTED | hour  1: belly 0.995 (worst copy 0.98), hungry 0.002 of looks, hurt 0.0307 a look, red 0.33 blue 0.32 yellow 0.31 rest 0.04, food moved 115 times, first other thing tried is the food 0.48 (of 2646) | 25 s
+LIFTED | hour  2: belly 0.995 (worst copy 0.99), hungry 0.003 of looks, hurt 0.0321 a look, red 0.32 blue 0.32 yellow 0.31 rest 0.05, food moved 120 times, first other thing tried is the food 0.48 (of 2753) | 49 s
+LIFTED | hour  3: belly 0.995 (worst copy 0.99), hungry 0.002 of looks, hurt 0.0307 a look, red 0.32 blue 0.30 yellow 0.33 rest 0.06, food moved 115 times, first other thing tried is the food 0.50 (of 2650) | 74 s
+LIFTED | hour  6: belly 0.995 (worst copy 0.99), hungry 0.002 of looks, hurt 0.0308 a look, red 0.31 blue 0.31 yellow 0.32 rest 0.06, food moved 114 times, first other thing tried is the food 0.50 (of 2655) | 148 s
+LIFTED | hour  9: belly 0.995 (worst copy 0.98), hungry 0.002 of looks, hurt 0.0303 a look, red 0.33 blue 0.31 yellow 0.30 rest 0.06, food moved 113 times, first other thing tried is the food 0.51 (of 2604) | 219 s
+LIFTED | hour 12: belly 0.995 (worst copy 0.99), hungry 0.002 of looks, hurt 0.0307 a look, red 0.33 blue 0.31 yellow 0.31 rest 0.05, food moved 116 times, first other thing tried is the food 0.49 (of 2676) | 289 s
+LIFTED | hour 15: belly 0.995 (worst copy 0.98), hungry 0.002 of looks, hurt 0.0304 a look, red 0.31 blue 0.33 yellow 0.31 rest 0.05, food moved 117 times, first other thing tried is the food 0.49 (of 2699) | 363 s
+LIFTED | hour 18: belly 0.996 (worst copy 0.99), hungry 0.001 of looks, hurt 0.0298 a look, red 0.32 blue 0.32 yellow 0.32 rest 0.04, food moved 115 times, first other thing tried is the food 0.48 (of 2648) | 438 s
+LIFTED | hour 21: belly 0.994 (worst copy 0.98), hungry 0.003 of looks, hurt 0.0313 a look, red 0.32 blue 0.30 yellow 0.32 rest 0.06, food moved 115 times, first other thing tried is the food 0.47 (of 2650) | 511 s
+LIFTED | hour 24: belly 0.996 (worst copy 0.99), hungry 0.001 of looks, hurt 0.0311 a look, red 0.33 blue 0.32 yellow 0.31 rest 0.04, food moved 119 times, first other thing tried is the food 0.47 (of 2733) | 584 s
+LIFTED | WHOLE DAY: belly 0.995, worst copy in its worst hour 0.97, hungry 0.0022, hurt 0.0306 a look, longest hungry stretch 29 looks, first guess right 0.487
+LIFTED | after the day, visitor (true): went to the new food at once: 1st call 0.54, 2nd-6th 0.81, 7th-12th 0.88, 13th-24th 0.95 | from the 2nd on 0.904 (standard error over copies 0.016)
+LIFTED | after the day, visitor (wrong): went to the new food at once: 1st call 0.29, 2nd-6th 0.17, 7th-12th 0.13, 13th-24th 0.13 | from the 2nd on 0.138 (standard error over copies 0.018)
+LIFTED | after the day, visitor (silent): went to the new food at once: 1st call 0.00, 2nd-6th 0.02, 7th-12th 0.00, 13th-24th 0.00 | from the 2nd on 0.004 (standard error over copies 0.004)

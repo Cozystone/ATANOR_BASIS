@@ -1,0 +1,17 @@
+haz 0.033, 0 s alone | yesterday truth                            (went right then 0.85) | today, to the new food at once: 1st 0.96, 2nd-6th 0.94, 7th-12th 0.97, 13th-24th 0.97 | 2nd-12th 0.958
+haz 0.033, 0 s alone | yesterday lies                             (went right then 0.13) | today, to the new food at once: 1st 0.29, 2nd-6th 0.37, 7th-12th 0.37, 13th-24th 0.38 | 2nd-12th 0.367
+haz 0.033, 0 s alone | yesterday nobody                           (went right then 0.00) | today, to the new food at once: 1st 0.92, 2nd-6th 0.89, 7th-12th 0.88, 13th-24th 0.90 | 2nd-12th 0.883
+     truth minus lies, calls 2-12: +0.591 (standard error over copies 0.031) | 10 s
+     truth minus nobody, calls 2-12: +0.076 (standard error over copies 0.018) | 10 s
+haz 0.033, 310 s alone | yesterday truth                            (went right then 0.85) | today, to the new food at once: 1st 0.54, 2nd-6th 0.86, 7th-12th 0.94, 13th-24th 0.97 | 2nd-12th 0.905
+haz 0.033, 310 s alone | yesterday lies                             (went right then 0.13) | today, to the new food at once: 1st 0.62, 2nd-6th 0.87, 7th-12th 0.92, 13th-24th 0.96 | 2nd-12th 0.898
+haz 0.033, 310 s alone | yesterday nobody                           (went right then 0.00) | today, to the new food at once: 1st 0.46, 2nd-6th 0.87, 7th-12th 0.91, 13th-24th 0.93 | 2nd-12th 0.890
+haz 0.033, 310 s alone | yesterday truth, memory emptied at naps    (went right then 0.85) | today, to the new food at once: 1st 0.29, 2nd-6th 0.73, 7th-12th 0.90, 13th-24th 0.97 | 2nd-12th 0.822
+     truth minus lies, calls 2-12: +0.008 (standard error over copies 0.024) | 21 s
+     truth minus nobody, calls 2-12: +0.015 (standard error over copies 0.023) | 21 s
+haz 0.033, 3600 s alone | yesterday truth                            (went right then 0.85) | today, to the new food at once: 1st 0.62, 2nd-6th 0.82, 7th-12th 0.90, 13th-24th 0.98 | 2nd-12th 0.860
+haz 0.033, 3600 s alone | yesterday lies                             (went right then 0.13) | today, to the new food at once: 1st 0.58, 2nd-6th 0.79, 7th-12th 0.91, 13th-24th 0.95 | 2nd-12th 0.856
+haz 0.033, 3600 s alone | yesterday nobody                           (went right then 0.00) | today, to the new food at once: 1st 0.58, 2nd-6th 0.82, 7th-12th 0.85, 13th-24th 0.95 | 2nd-12th 0.837
+haz 0.033, 3600 s alone | yesterday truth, memory emptied at naps    (went right then 0.85) | today, to the new food at once: 1st 0.04, 2nd-6th 0.80, 7th-12th 0.95, 13th-24th 0.95 | 2nd-12th 0.883
+     truth minus lies, calls 2-12: +0.004 (standard error over copies 0.019) | 107 s
+     truth minus nobody, calls 2-12: +0.023 (standard error over copies 0.032) | 107 s

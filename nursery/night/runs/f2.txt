@@ -1,0 +1,54 @@
+2026-12-30 02:29 START ['f2', '32', '21', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] PER 8 PART 6144 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515020 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']
+12-30 02:33 f2 part 0  | broken 0
+   wrpk/0/2e-5/plain                  childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   pkwr/0/2e-5/plain                  childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   wrpk/0/2e-5/dreamR*1               childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   pkwr/0/2e-5/dreamR*1               childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   wrpk/0/2e-5/dreamR*1+sieve         childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   pkwr/0/2e-5/dreamR*1+sieve         childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   wrpk/0/2e-5/dreamR*1+half          childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   pkwr/0/2e-5/dreamR*1+half          childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   wrpk/0/2e-5/dreamR*2+sieve         childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   pkwr/0/2e-5/dreamR*2+sieve         childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   wrpk/0/4e-5/dreamR*2+half          childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+   pkwr/0/4e-5/dreamR*2+half          childhood 0.748  | k 0.671 p 0.600 r 0.703 w 0.599
+12-30 02:40 f2 part 2 | while living, right in the new 0.46 0.53 0.46 0.51 0.48 0.46 0.42 0.54 0.43 0.53 0.41 0.46 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | fed 0.19 0.13 0.20 0.18 0.18 0.22 0.26 0.15 0.26 0.16 0.27 0.19 | 97 s, learning 84 s, dreaming 8 s | broken 0
+   wrpk/0/2e-5/plain                  childhood 0.744 (-0.004) worst I-0.03 m-0.02 A-0.02 | k 0.733 p 0.661 r 0.773 w 0.661
+   pkwr/0/2e-5/plain                  childhood 0.738 (-0.010) worst m-0.05 I-0.04 H-0.02 | k 0.743 p 0.665 r 0.745 w 0.648
+   wrpk/0/2e-5/dreamR*1               childhood 0.747 (-0.001) worst m-0.02 I-0.02 H-0.01 | k 0.698 p 0.627 r 0.740 w 0.631
+   pkwr/0/2e-5/dreamR*1               childhood 0.745 (-0.003) worst G-0.03 I-0.02 K-0.01 | k 0.700 p 0.623 r 0.725 w 0.618
+   wrpk/0/2e-5/dreamR*1+sieve         childhood 0.744 (-0.003) worst I-0.02 m-0.02 A-0.01 | k 0.706 p 0.631 r 0.740 w 0.633
+   pkwr/0/2e-5/dreamR*1+sieve         childhood 0.744 (-0.004) worst m-0.03 K-0.02 I-0.02 | k 0.706 p 0.626 r 0.719 w 0.618
+   wrpk/0/2e-5/dreamR*1+half          childhood 0.744 (-0.004) worst m-0.02 I-0.02 G-0.02 | k 0.700 p 0.624 r 0.730 w 0.629
+   pkwr/0/2e-5/dreamR*1+half          childhood 0.747 (-0.001) worst m-0.02 I-0.01 2-0.01 | k 0.707 p 0.633 r 0.729 w 0.620
+   wrpk/0/2e-5/dreamR*2+sieve         childhood 0.745 (-0.003) worst I-0.02 m-0.01 K-0.01 | k 0.685 p 0.614 r 0.727 w 0.617
+   pkwr/0/2e-5/dreamR*2+sieve         childhood 0.744 (-0.004) worst m-0.03 I-0.02 H-0.01 | k 0.692 p 0.618 r 0.713 w 0.607
+   wrpk/0/4e-5/dreamR*2+half          childhood 0.741 (-0.007) worst m-0.03 I-0.02 K-0.02 | k 0.689 p 0.618 r 0.722 w 0.613
+   pkwr/0/4e-5/dreamR*2+half          childhood 0.737 (-0.010) worst m-0.06 N-0.03 I-0.02 | k 0.712 p 0.629 r 0.718 w 0.620
+12-30 02:44 f2 part 4 | while living, right in the new 0.56 0.65 0.44 0.35 0.53 0.44 0.50 0.60 0.44 0.45 0.37 0.55 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | fed 0.07 0.05 0.21 0.32 0.11 0.22 0.13 0.09 0.21 0.21 0.29 0.11 | 67 s, learning 51 s, dreaming 8 s | broken 0
+   wrpk/0/2e-5/plain                  childhood 0.726 (-0.022) worst I-0.09 m-0.06 K-0.05 | k 0.768 p 0.701 r 0.791 w 0.703
+   pkwr/0/2e-5/plain                  childhood 0.732 (-0.015) worst K-0.07 I-0.05 m-0.04 | k 0.788 p 0.709 r 0.767 w 0.684
+   wrpk/0/2e-5/dreamR*1               childhood 0.744 (-0.004) worst m-0.04 I-0.02 K-0.02 | k 0.711 p 0.639 r 0.751 w 0.639
+   pkwr/0/2e-5/dreamR*1               childhood 0.741 (-0.007) worst m-0.04 I-0.03 R-0.02 | k 0.700 p 0.623 r 0.708 w 0.603
+   wrpk/0/2e-5/dreamR*1+sieve         childhood 0.742 (-0.006) worst m-0.03 N-0.02 G-0.02 | k 0.717 p 0.645 r 0.753 w 0.645
+   pkwr/0/2e-5/dreamR*1+sieve         childhood 0.741 (-0.007) worst m-0.06 I-0.02 K-0.02 | k 0.715 p 0.639 r 0.719 w 0.618
+   wrpk/0/2e-5/dreamR*1+half          childhood 0.741 (-0.007) worst m-0.05 I-0.02 G-0.02 | k 0.725 p 0.649 r 0.756 w 0.649
+   pkwr/0/2e-5/dreamR*1+half          childhood 0.744 (-0.004) worst m-0.04 K-0.01 R-0.01 | k 0.714 p 0.641 r 0.729 w 0.624
+   wrpk/0/2e-5/dreamR*2+sieve         childhood 0.741 (-0.007) worst m-0.04 I-0.03 K-0.02 | k 0.694 p 0.623 r 0.730 w 0.623
+   pkwr/0/2e-5/dreamR*2+sieve         childhood 0.741 (-0.007) worst m-0.05 I-0.02 2-0.02 | k 0.700 p 0.624 r 0.711 w 0.611
+   wrpk/0/4e-5/dreamR*2+half          childhood 0.745 (-0.003) worst m-0.04 I-0.02 R-0.01 | k 0.698 p 0.625 r 0.725 w 0.622
+   pkwr/0/4e-5/dreamR*2+half          childhood 0.744 (-0.004) worst m-0.04 K-0.03 I-0.02 | k 0.705 p 0.628 r 0.725 w 0.629
+12-30 02:51 f2 part 8 | while living, right in the new 0.55 0.65 0.36 0.21 0.55 0.31 0.61 0.62 0.35 0.40 0.60 0.41 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | fed 0.08 0.06 0.31 0.51 0.08 0.36 0.04 0.06 0.30 0.23 0.05 0.24 | 86 s, learning 45 s, dreaming 4 s | broken 0
+   wrpk/0/2e-5/plain                  childhood 0.646 (-0.102) worst m-0.36 y-0.31 R-0.22 | k 0.768 p 0.702 r 0.767 w 0.691
+   pkwr/0/2e-5/plain                  childhood 0.690 (-0.057) worst K-0.20 R-0.16 I-0.13 | k 0.806 p 0.724 r 0.736 w 0.667
+   wrpk/0/2e-5/dreamR*1               childhood 0.742 (-0.006) worst m-0.07 I-0.03 K-0.02 | k 0.708 p 0.634 r 0.742 w 0.628
+   pkwr/0/2e-5/dreamR*1               childhood 0.742 (-0.006) worst I-0.05 R-0.04 G-0.02 | k 0.683 p 0.607 r 0.698 w 0.596
+   wrpk/0/2e-5/dreamR*1+sieve         childhood 0.742 (-0.006) worst m-0.05 I-0.02 2-0.02 | k 0.719 p 0.645 r 0.753 w 0.651
+   pkwr/0/2e-5/dreamR*1+sieve         childhood 0.744 (-0.003) worst I-0.04 G-0.02 K-0.01 | k 0.687 p 0.613 r 0.704 w 0.599
+   wrpk/0/2e-5/dreamR*1+half          childhood 0.746 (-0.002) worst m-0.03 I-0.01 K-0.01 | k 0.701 p 0.625 r 0.735 w 0.632
+   pkwr/0/2e-5/dreamR*1+half          childhood 0.744 (-0.004) worst m-0.04 2-0.02 K-0.01 | k 0.701 p 0.626 r 0.720 w 0.615
+   wrpk/0/2e-5/dreamR*2+sieve         childhood 0.746 (-0.002) worst m-0.03 K-0.02 I-0.02 | k 0.690 p 0.618 r 0.719 w 0.613
+   pkwr/0/2e-5/dreamR*2+sieve         childhood 0.743 (-0.005) worst m-0.03 G-0.02 2-0.01 | k 0.687 p 0.613 r 0.712 w 0.608
+   wrpk/0/4e-5/dreamR*2+half          childhood 0.750 (+0.002) worst m-0.02 R-0.00 P-0.00 | k 0.694 p 0.621 r 0.732 w 0.628
+   pkwr/0/4e-5/dreamR*2+half          childhood 0.744 (-0.004) worst 2-0.02 m-0.02 I-0.01 | k 0.690 p 0.618 r 0.711 w 0.606
+12-30 02:57 stopped by its owner after a day: the unfiltered dream keeps the old and blocks the new (right while living .21-.40 against .55-.65, belly empty .24-.51 of the time)

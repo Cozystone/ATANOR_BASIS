@@ -1,0 +1,6 @@
+mode 1 seed 2001 day 0.6 | familiar fancy 0.852 hand 0.843 | new fancy 0.840 hand 0.871 | never fancy 0.117 hand 0.146 | level 0.20 0.43 | quiet passed 0.998 loud 1.03 | fancysame 0.852 0.840
+mode 1 seed 2001 day 1 | familiar fancy 0.862 hand 0.860 | new fancy 0.982 hand 0.878 | never fancy 0.168 hand 0.160 | level 0.23 0.40 | quiet passed 0.998 loud 1.01 | fancysame 0.862 0.982
+mode 1 seed 2001 day 2.6 | familiar fancy 0.848 hand 0.837 | new fancy 0.986 hand 0.957 | never fancy 0.084 hand 0.093 | level 0.11 0.31 | quiet passed 0.998 loud 0.95 | fancysame 0.848 0.986
+mode 1 seed 2001 day 3 | familiar fancy 0.919 hand 0.890 | new fancy 0.957 hand 0.928 | never fancy 0.276 hand 0.243 | level 0.13 0.29 | quiet passed 0.998 loud 0.96 | fancysame 0.919 0.957
+mode 1 seed 2001 day 9.6 | familiar fancy 0.791 hand 0.778 | new fancy 0.984 hand 0.976 | never fancy 0.033 hand 0.034 | level 0.09 0.30 | quiet passed 0.998 loud 0.95 | fancysame 0.791 0.984
+mode 1 seed 2001 day 10 | familiar fancy 0.911 hand 0.897 | new fancy 0.983 hand 0.951 | never fancy 0.304 hand 0.288 | level 0.17 0.31 | quiet passed 0.998 loud 0.91 | fancysame 0.911 0.983

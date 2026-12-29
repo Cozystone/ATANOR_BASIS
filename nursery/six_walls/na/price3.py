@@ -1,0 +1,13 @@
+# seat na, 12-30: what those without a mind get in the room of three clues at once (thing x place x sound; every single clue and every pair says nothing), and on the nine pairs.
+import sys, os, itertools; sys.path[:0] = ['fast9', '.', 'gates', 'body', '../na_check']; sys.argv = ['x', '-']; import torch, roomLot as RL; from infant2 import DEV
+torch.set_num_threads(4); f = lambda x: ' '.join('%.2f' % float(v) for v in x.view(8, -1).mean(1)); eye = torch.eye(3); SZ = (3, 3, 3, 2, 3)      # shape colour place lamp sound
+def tables(w, sets):      # the key of every candidate thing in every table
+    c = torch.cat([w.cue[:, :, :5]], 2).long(); return [sum(c[:, :, s] * int(torch.tensor((1,) + SZ)[:1].item() if j == 0 else torch.tensor([SZ[z] for z in S_[:j]]).prod()) for j, s in enumerate(S_)) for S_ in sets]
+def count(sets, cl, n=1500, seed=21, sharp=6., LOOKS=64):      # one table for each set of clues: mean of what was felt under this key; tables trusted by how well they foretold
+    w = cl(n, torch.Generator(device=DEV).manual_seed(seed), True); w.floor = .2; i = torch.arange(n); G = len(sets); su, nu, er = torch.zeros(n, G, 162), torch.zeros(n, G, 162), torch.zeros(n, G)
+    for t in range(LOOKS):
+        w.sense(); k = torch.stack(tables(w, sets), 2); g = torch.arange(G); m = (su[i[:, None, None], g, k] + 1 / 3 * .5) / (nu[i[:, None, None], g, k] + .5); tr = (-sharp * er).softmax(1); a = ((m * tr[:, None]).sum(2) + 1e-3 * torch.rand(n, 3)).argmax(1); y = (a == w.best).float(); ka = k[i, a]; er += (m[i, a] - y[:, None]) ** 2; su[i[:, None], g, ka] += y[:, None]; nu[i[:, None], g, ka] += 1; w.step(a)
+    return torch.stack(w.right).float().mean(1)
+three = type('q3', (RL.Lot3,), dict(three=(RL.S, RL.P, RL.N_))); one = [(s,) for s in range(5)]; two = list(itertools.combinations(range(5), 2)); tri = list(itertools.combinations(range(5), 3))
+for nm, sets in (('knows which three', [(0, 2, 4)]), ('counts all threes, pairs, single clues and trusts what foretold', one + two + tri), ('counts all pairs and single clues', one + two), ('the whole scene as one key', [(0, 1, 2, 3, 4)])): r = count(sets, three); print(f'three at once | {nm:64s}', f(r), '| last half %.2f' % r[32:].mean(), flush=True)
+r = [count(one + two + tri, type('q', (RL.Lot,), dict(only=p)), 600)[32:].mean().item() for p in RL.PAIRS]; print('nine pairs | counts all threes, pairs, single clues and trusts   mean of last half %.2f' % (sum(r) / 9)); r = [count([(0, 1, 2, 3, 4)], type('q', (RL.Lot,), dict(only=p)), 600)[32:].mean().item() for p in RL.PAIRS]; print('nine pairs | the whole scene as one key   mean of last half %.2f' % (sum(r) / 9))

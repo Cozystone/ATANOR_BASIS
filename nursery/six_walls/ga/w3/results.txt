@@ -1,0 +1,211 @@
+(가, 12-30) 읽은 수 모두. 프로그램은 cradle6.c 하나로 모았다(LIKE=0 DRIFT=0 이 바탕). 읽을 때 쓴 판은 cradle2.c(1~3), cradle3.c(4), cradle4.c(5), cradle5.c(E), cradle6.c(6)이고 바탕의 식은 같다.
+== lines 1-3, births 7001-7040 (self: 7001-7024), read once, 02:55-03:07. order in self: 3 kinds, 8 kinds, 3 kinds stirring by lot all its life, 3 kinds born liking one
+Wed Dec 30 02:55:43     2026
+J  3 looks   250 n 40 | put your hand there, eyes shut: own 0.085 lot 0.088 posture 0.084 other 0.081 even 0.061 | own better than lot 23 posture 19 other 18 | within .1 after looking twice: own 0.88 lot 0.86 posture 0.87 other 0.85 even 0.92 | answers own 15 lot 5 posture 4 other 5 even 4
+      where will my hand be: postures by lot own 0.125 lot 0.100 posture 0.106 other 0.104 even 0.168 (own better 12 17 14) ; places evenly over the reach own 0.168 lot 0.154 posture 0.156 other 0.155 even 0.141 (own better 19 20 18)
+J  3 looks   500 n 40 | put your hand there, eyes shut: own 0.039 lot 0.046 posture 0.047 other 0.047 even 0.027 | own better than lot 24 posture 29 other 23 | within .1 after looking twice: own 0.97 lot 0.95 posture 0.97 other 0.95 even 0.98 | answers own 35 lot 10 posture 9 other 10 even 9
+      where will my hand be: postures by lot own 0.056 lot 0.044 posture 0.046 other 0.049 even 0.087 (own better 12 16 18) ; places evenly over the reach own 0.077 lot 0.075 posture 0.084 other 0.082 even 0.062 (own better 24 22 20)
+J  3 looks  1000 n 40 | put your hand there, eyes shut: own 0.018 lot 0.028 posture 0.025 other 0.025 even 0.013 | own better than lot 28 posture 29 other 28 | within .1 after looking twice: own 1.00 lot 0.99 posture 0.99 other 0.99 even 1.00 | answers own 77 lot 19 posture 18 other 21 even 17
+      where will my hand be: postures by lot own 0.022 lot 0.020 posture 0.019 other 0.023 even 0.047 (own better 16 17 19) ; places evenly over the reach own 0.029 lot 0.041 posture 0.038 other 0.041 even 0.026 (own better 30 27 32)
+J  3 looks  2000 n 40 | put your hand there, eyes shut: own 0.010 lot 0.018 posture 0.016 other 0.016 even 0.009 | own better than lot 31 posture 36 other 35 | within .1 after looking twice: own 1.00 lot 1.00 posture 1.00 other 1.00 even 1.00 | answers own 159 lot 37 posture 34 other 43 even 33
+      where will my hand be: postures by lot own 0.009 lot 0.010 posture 0.009 other 0.011 even 0.023 (own better 21 22 28) ; places evenly over the reach own 0.010 lot 0.022 posture 0.019 other 0.021 even 0.010 (own better 35 37 35)
+J  3 looks  4000 n 40 | put your hand there, eyes shut: own 0.008 lot 0.012 posture 0.011 other 0.012 even 0.007 | own better than lot 31 posture 39 other 32 | within .1 after looking twice: own 1.00 lot 1.00 posture 1.00 other 1.00 even 1.00 | answers own 327 lot 74 posture 68 other 84 even 66
+      where will my hand be: postures by lot own 0.005 lot 0.005 posture 0.005 other 0.007 even 0.013 (own better 20 21 30) ; places evenly over the reach own 0.005 lot 0.012 posture 0.011 other 0.013 even 0.005 (own better 38 40 38)
+J  8 looks   250 n 40 | put your hand there, eyes shut: own 0.250 lot 0.320 posture 0.298 other 0.292 even 0.184 | own better than lot 30 posture 29 other 23 | within .1 after looking twice: own 0.52 lot 0.40 posture 0.42 other 0.44 even 0.64 | answers own 10 lot 3 posture 4 other 4 even 4
+      where will my hand be: postures by lot own 0.312 lot 0.306 posture 0.286 other 0.291 even 0.402 (own better 18 10 12) ; places evenly over the reach own 0.479 lot 0.488 posture 0.480 other 0.468 even 0.259 (own better 20 20 17)
+J  8 looks   500 n 40 | put your hand there, eyes shut: own 0.171 lot 0.218 posture 0.216 other 0.209 even 0.132 | own better than lot 30 posture 31 other 29 | within .1 after looking twice: own 0.69 lot 0.55 posture 0.54 other 0.58 even 0.77 | answers own 25 lot 7 posture 7 other 8 even 9
+      where will my hand be: postures by lot own 0.250 lot 0.235 posture 0.226 other 0.233 even 0.354 (own better 15 9 13) ; places evenly over the reach own 0.379 lot 0.394 posture 0.397 other 0.384 even 0.173 (own better 25 26 22)
+J  8 looks  1000 n 40 | put your hand there, eyes shut: own 0.126 lot 0.166 posture 0.168 other 0.166 even 0.115 | own better than lot 32 posture 34 other 31 | within .1 after looking twice: own 0.79 lot 0.68 posture 0.66 other 0.68 even 0.83 | answers own 57 lot 15 posture 15 other 15 even 17
+      where will my hand be: postures by lot own 0.208 lot 0.182 posture 0.179 other 0.184 even 0.314 (own better 10 6 9) ; places evenly over the reach own 0.290 lot 0.308 posture 0.320 other 0.317 even 0.132 (own better 23 28 26)
+J  8 looks  2000 n 40 | put your hand there, eyes shut: own 0.108 lot 0.137 posture 0.142 other 0.135 even 0.100 | own better than lot 36 posture 35 other 32 | within .1 after looking twice: own 0.85 lot 0.77 posture 0.75 other 0.80 even 0.86 | answers own 121 lot 30 posture 28 other 30 even 33
+      where will my hand be: postures by lot own 0.172 lot 0.139 posture 0.142 other 0.146 even 0.287 (own better 0 2 2) ; places evenly over the reach own 0.202 lot 0.263 posture 0.267 other 0.273 even 0.100 (own better 35 36 34)
+J  8 looks  4000 n 40 | put your hand there, eyes shut: own 0.094 lot 0.122 posture 0.123 other 0.127 even 0.102 | own better than lot 36 posture 35 other 38 | within .1 after looking twice: own 0.88 lot 0.84 posture 0.83 other 0.82 even 0.86 | answers own 250 lot 60 posture 57 other 59 even 66
+      where will my hand be: postures by lot own 0.148 lot 0.108 posture 0.113 other 0.118 even 0.277 (own better 0 1 1) ; places evenly over the reach own 0.156 lot 0.241 posture 0.246 other 0.244 even 0.076 (own better 40 38 40)
+J 16 looks   250 n 40 | put your hand there, eyes shut: own 0.492 lot 0.485 posture 0.490 other 0.495 even 0.329 | own better than lot 16 posture 17 other 18 | within .1 after looking twice: own 0.23 lot 0.22 posture 0.22 other 0.20 even 0.36 | answers own 5 lot 3 posture 2 other 3 even 4
+      where will my hand be: postures by lot own 0.249 lot 0.253 posture 0.224 other 0.245 even 0.416 (own better 23 12 18) ; places evenly over the reach own 0.757 lot 0.726 posture 0.745 other 0.710 even 0.297 (own better 14 18 14)
+J 16 looks   500 n 40 | put your hand there, eyes shut: own 0.416 lot 0.457 posture 0.455 other 0.459 even 0.303 | own better than lot 27 posture 22 other 27 | within .1 after looking twice: own 0.28 lot 0.25 posture 0.23 other 0.23 even 0.40 | answers own 12 lot 5 posture 6 other 6 even 9
+      where will my hand be: postures by lot own 0.228 lot 0.214 posture 0.202 other 0.212 even 0.409 (own better 21 8 17) ; places evenly over the reach own 0.740 lot 0.726 posture 0.723 other 0.695 even 0.215 (own better 16 19 15)
+J 16 looks  1000 n 40 | put your hand there, eyes shut: own 0.332 lot 0.408 posture 0.391 other 0.391 even 0.301 | own better than lot 33 posture 31 other 32 | within .1 after looking twice: own 0.37 lot 0.27 posture 0.29 other 0.27 even 0.42 | answers own 29 lot 10 posture 11 other 10 even 17
+      where will my hand be: postures by lot own 0.222 lot 0.187 posture 0.184 other 0.187 even 0.401 (own better 3 3 3) ; places evenly over the reach own 0.643 lot 0.672 posture 0.658 other 0.654 even 0.167 (own better 23 18 20)
+J 16 looks  2000 n 40 | put your hand there, eyes shut: own 0.245 lot 0.342 posture 0.336 other 0.327 even 0.321 | own better than lot 39 posture 38 other 39 | within .1 after looking twice: own 0.46 lot 0.33 posture 0.32 other 0.35 even 0.40 | answers own 66 lot 21 posture 20 other 20 even 32
+      where will my hand be: postures by lot own 0.206 lot 0.159 posture 0.163 other 0.161 even 0.412 (own better 1 1 0) ; places evenly over the reach own 0.526 lot 0.634 posture 0.611 other 0.617 even 0.143 (own better 34 28 31)
+J 16 looks  4000 n 40 | put your hand there, eyes shut: own 0.211 lot 0.281 posture 0.274 other 0.284 even 0.338 | own better than lot 37 posture 38 other 39 | within .1 after looking twice: own 0.55 lot 0.43 posture 0.42 other 0.41 even 0.39 | answers own 145 lot 43 posture 41 other 41 even 64
+      where will my hand be: postures by lot own 0.183 lot 0.129 posture 0.140 other 0.137 even 0.437 (own better 0 1 0) ; places evenly over the reach own 0.443 lot 0.608 posture 0.583 other 0.588 even 0.121 (own better 37 36 35)
+Wed Dec 30 02:56:54     2026
+J 8 births 40 | answers in childhood 250, yesterday 20 | a mindless tally (go to the kind that answered most so far): 0.958
+  whole                       first = yesterday's 0.685 (lot .333) | births over a half 39 of 40, lowest 0.44 | when it hangs farthest 0.47 | first = nearest 0.49 | three alike 0.21 | nothing touched 0.00 | looks to first, median 5
+  yesterday wiped             first = yesterday's 0.333 (lot .333) | births over a half 0 of 40, lowest 0.33 | when it hangs farthest 0.11 | first = nearest 0.60 | three alike 1.00 | nothing touched 0.00 | looks to first, median 4
+  whole, colours moved round  first = yesterday's 0.685 (lot .333) | births over a half 39 of 40, lowest 0.47 | when it hangs farthest 0.47 | first = nearest 0.48 | three alike 0.21 | nothing touched 0.00 | looks to first, median 5
+  colours moved round: same colour 0.44, same place 0.38 (lot .33 each)
+Wed Dec 30 02:57:01     2026
+3 kinds, as it is
+J 8 kinds 3 births 24 copies 8 | answers a day 27 42 43 42 43 41
+  how far apart the twins are, day by day: 0.05 0.19 0.14 0.10 0.09 0.09 0.09 | of that, not chance of measuring: 0.87 0.77 0.60 0.56 0.48 0.45
+  A kept from one morning to the next: 0.33 0.41 0.42 0.34 0.31 | mean 0.36 | births over 0: 22 of 24 | day 1 to 6: 0.11
+  B foretold by what it itself played with the day before: 0.72 0.61 0.42 0.34 0.25 0.22 | mean 0.43
+  C toys wiped on the last evening: against itself -0.06 (spread 0.06)
+  D with the next twin's knowledge of toys: like that twin 0.41, like itself -0.07 (two different twins, untouched: -0.18)
+  its favourite is its favourite again the next morning 0.58 ; it is the favourite of another twin the next morning 0.53
+Wed Dec 30 02:58:28     2026
+8 kinds, as it is
+J 8 kinds 8 births 24 copies 8 | answers a day 28 37 38 39 39 39
+  how far apart the twins are, day by day: 0.11 0.35 0.31 0.27 0.23 0.22 0.20 | of that, not chance of measuring: 0.84 0.80 0.75 0.69 0.64 0.60
+  A kept from one morning to the next: 0.38 0.48 0.51 0.50 0.49 | mean 0.47 | births over 0: 24 of 24 | day 1 to 6: 0.17
+  B foretold by what it itself played with the day before: 0.62 0.52 0.45 0.37 0.36 0.30 | mean 0.44
+  C toys wiped on the last evening: against itself 0.00 (spread 0.11)
+  D with the next twin's knowledge of toys: like that twin 0.67, like itself -0.04 (two different twins, untouched: -0.14)
+  its favourite is its favourite again the next morning 0.26 ; it is the favourite of another twin the next morning 0.20
+Wed Dec 30 03:05:16     2026
+3 kinds, stirs by lot all its life
+J 8 kinds 3 births 24 copies 8 | answers a day 7 7 7 7 7 7
+  how far apart the twins are, day by day: 0.06 0.06 0.06 0.06 0.06 0.06 0.06 | of that, not chance of measuring: -0.06 0.05 0.05 -0.02 -0.00 -0.01
+  A kept from one morning to the next: 0.08 0.05 -0.02 0.04 0.01 | mean 0.03 | births over 0: 15 of 24 | day 1 to 6: -0.03
+  B foretold by what it itself played with the day before: -0.02 -0.00 0.01 -0.02 -0.02 -0.03 | mean -0.01
+  C toys wiped on the last evening: against itself 1.00 (spread 0.06)
+  D with the next twin's knowledge of toys: like that twin -0.13, like itself 1.00 (two different twins, untouched: -0.13)
+  its favourite is its favourite again the next morning 0.58 ; it is the favourite of another twin the next morning 0.57
+3 kinds, born liking one
+J 8 kinds 3 births 24 copies 8 | answers a day 19 24 23 22 22 20
+  how far apart the twins are, day by day: 0.06 0.07 0.07 0.06 0.06 0.06 0.05 | of that, not chance of measuring: 0.27 0.31 0.02 0.26 0.03 -0.21
+  A kept from one morning to the next: 0.19 0.09 0.13 0.15 0.02 | mean 0.12 | births over 0: 19 of 24 | day 1 to 6: 0.08
+  B foretold by what it itself played with the day before: -0.03 -0.01 -0.11 0.05 -0.01 0.05 | mean -0.01
+  C toys wiped on the last evening: against itself 0.03 (spread 0.06)
+  D with the next twin's knowledge of toys: like that twin -0.25, like itself 1.00 (two different twins, untouched: -0.25)
+  its favourite is its favourite again the next morning 1.00 ; it is the favourite of another twin the next morning 1.00
+Wed Dec 30 03:07:49     2026
+done
+
+== line 4, births 7101-7140
+Wed Dec 30 03:02:14     2026
+J  3 looks   250 n 40 | hand there, eyes shut: own 0.078 lot 0.081 posture 0.085 other 0.086 place 0.072 even 0.054 | own better than lot 23 posture 23 other 18 PLACE 20 ; place better than lot 22 | twice own 0.89 lot 0.88 posture 0.87 other 0.86 place 0.89 even 0.93 | answers own 15 lot 5 posture 5 other 5 place 4 even 4
+      where will my hand be: postures by lot own 0.116 lot 0.106 posture 0.099 other 0.112 place 0.167 even 0.168 ; even places own 0.150 lot 0.154 posture 0.147 other 0.157 place 0.171 even 0.133
+J  3 looks   500 n 40 | hand there, eyes shut: own 0.034 lot 0.042 posture 0.044 other 0.045 place 0.033 even 0.024 | own better than lot 28 posture 29 other 25 PLACE 21 ; place better than lot 29 | twice own 0.98 lot 0.96 posture 0.97 other 0.94 place 0.97 even 0.99 | answers own 36 lot 11 posture 10 other 11 place 8 even 9
+      where will my hand be: postures by lot own 0.050 lot 0.046 posture 0.046 other 0.053 place 0.080 even 0.087 ; even places own 0.067 lot 0.074 posture 0.075 other 0.083 place 0.078 even 0.059
+J  3 looks  1000 n 40 | hand there, eyes shut: own 0.017 lot 0.026 posture 0.024 other 0.025 place 0.014 even 0.012 | own better than lot 31 posture 33 other 27 PLACE 16 ; place better than lot 34 | twice own 1.00 lot 0.99 posture 1.00 other 0.99 place 1.00 even 1.00 | answers own 78 lot 20 posture 19 other 22 place 15 even 17
+      where will my hand be: postures by lot own 0.020 lot 0.020 posture 0.019 other 0.020 place 0.034 even 0.046 ; even places own 0.026 lot 0.037 posture 0.035 other 0.036 place 0.031 even 0.025
+J  3 looks  2000 n 40 | hand there, eyes shut: own 0.011 lot 0.016 posture 0.017 other 0.016 place 0.009 even 0.009 | own better than lot 35 posture 39 other 33 PLACE 14 ; place better than lot 36 | twice own 1.00 lot 1.00 posture 1.00 other 1.00 place 1.00 even 1.00 | answers own 160 lot 38 posture 35 other 41 place 29 even 33
+      where will my hand be: postures by lot own 0.009 lot 0.010 posture 0.009 other 0.010 place 0.015 even 0.024 ; even places own 0.010 lot 0.018 posture 0.019 other 0.018 place 0.012 even 0.011
+J  3 looks  4000 n 40 | hand there, eyes shut: own 0.009 lot 0.012 posture 0.012 other 0.012 place 0.008 even 0.008 | own better than lot 36 posture 39 other 28 PLACE 14 ; place better than lot 33 | twice own 1.00 lot 1.00 posture 1.00 other 1.00 place 1.00 even 1.00 | answers own 328 lot 76 posture 71 other 82 place 58 even 66
+      where will my hand be: postures by lot own 0.005 lot 0.005 posture 0.005 other 0.006 place 0.008 even 0.013 ; even places own 0.006 lot 0.010 posture 0.011 other 0.011 place 0.006 even 0.005
+J  8 looks   250 n 40 | hand there, eyes shut: own 0.268 lot 0.313 posture 0.285 other 0.303 place 0.217 even 0.166 | own better than lot 27 posture 23 other 25 PLACE 12 ; place better than lot 35 | twice own 0.49 lot 0.40 posture 0.42 other 0.41 place 0.56 even 0.70 | answers own 10 lot 4 posture 4 other 4 place 4 even 5
+      where will my hand be: postures by lot own 0.299 lot 0.294 posture 0.282 other 0.292 place 0.341 even 0.400 ; even places own 0.474 lot 0.485 posture 0.454 other 0.464 place 0.415 even 0.241
+J  8 looks   500 n 40 | hand there, eyes shut: own 0.183 lot 0.232 posture 0.224 other 0.212 place 0.163 even 0.131 | own better than lot 27 posture 31 other 24 PLACE 15 ; place better than lot 33 | twice own 0.66 lot 0.53 posture 0.55 other 0.58 place 0.68 even 0.80 | answers own 23 lot 8 posture 8 other 8 place 8 even 8
+      where will my hand be: postures by lot own 0.249 lot 0.226 posture 0.221 other 0.231 place 0.285 even 0.347 ; even places own 0.387 lot 0.398 posture 0.394 other 0.382 place 0.327 even 0.164
+J  8 looks  1000 n 40 | hand there, eyes shut: own 0.129 lot 0.165 posture 0.160 other 0.161 place 0.130 even 0.102 | own better than lot 35 posture 32 other 34 PLACE 19 ; place better than lot 30 | twice own 0.80 lot 0.67 posture 0.69 other 0.68 place 0.78 even 0.88 | answers own 53 lot 15 posture 14 other 15 place 15 even 16
+      where will my hand be: postures by lot own 0.207 lot 0.175 posture 0.176 other 0.185 place 0.246 even 0.310 ; even places own 0.271 lot 0.319 posture 0.316 other 0.296 place 0.264 even 0.118
+J  8 looks  2000 n 40 | hand there, eyes shut: own 0.097 lot 0.135 posture 0.141 other 0.138 place 0.114 even 0.097 | own better than lot 35 posture 39 other 37 PLACE 29 ; place better than lot 29 | twice own 0.87 lot 0.78 posture 0.77 other 0.75 place 0.82 even 0.89 | answers own 117 lot 29 posture 28 other 30 place 30 even 32
+      where will my hand be: postures by lot own 0.175 lot 0.135 posture 0.140 other 0.146 place 0.221 even 0.284 ; even places own 0.178 lot 0.251 posture 0.255 other 0.252 place 0.206 even 0.092
+J  8 looks  4000 n 40 | hand there, eyes shut: own 0.090 lot 0.119 posture 0.125 other 0.126 place 0.108 even 0.102 | own better than lot 35 posture 37 other 36 PLACE 30 ; place better than lot 27 | twice own 0.89 lot 0.83 posture 0.82 other 0.81 place 0.85 even 0.86 | answers own 246 lot 58 posture 56 other 57 place 57 even 64
+      where will my hand be: postures by lot own 0.147 lot 0.107 posture 0.111 other 0.119 place 0.190 even 0.274 ; even places own 0.145 lot 0.232 posture 0.226 other 0.233 place 0.167 even 0.071
+J 16 looks   250 n 40 | hand there, eyes shut: own 0.471 lot 0.510 posture 0.486 other 0.497 place 0.384 even 0.349 | own better than lot 26 posture 21 other 22 PLACE 8 ; place better than lot 38 | twice own 0.24 lot 0.19 posture 0.21 other 0.20 place 0.31 even 0.33 | answers own 5 lot 2 posture 2 other 2 place 3 even 4
+      where will my hand be: postures by lot own 0.253 lot 0.248 posture 0.228 other 0.239 place 0.309 even 0.424 ; even places own 0.749 lot 0.730 posture 0.728 other 0.727 place 0.635 even 0.297
+J 16 looks   500 n 40 | hand there, eyes shut: own 0.415 lot 0.452 posture 0.453 other 0.463 place 0.313 even 0.315 | own better than lot 22 posture 26 other 31 PLACE 7 ; place better than lot 38 | twice own 0.29 lot 0.24 posture 0.22 other 0.23 place 0.42 even 0.39 | answers own 13 lot 5 posture 5 other 5 place 7 even 8
+      where will my hand be: postures by lot own 0.231 lot 0.212 posture 0.204 other 0.206 place 0.312 even 0.408 ; even places own 0.715 lot 0.693 posture 0.707 other 0.710 place 0.574 even 0.222
+J 16 looks  1000 n 40 | hand there, eyes shut: own 0.312 lot 0.394 posture 0.401 other 0.395 place 0.297 even 0.312 | own better than lot 28 posture 34 other 33 PLACE 18 ; place better than lot 35 | twice own 0.39 lot 0.27 posture 0.27 other 0.30 place 0.41 even 0.42 | answers own 31 lot 10 posture 10 other 11 place 14 even 17
+      where will my hand be: postures by lot own 0.228 lot 0.189 posture 0.184 other 0.188 place 0.333 even 0.399 ; even places own 0.606 lot 0.624 posture 0.643 other 0.630 place 0.544 even 0.176
+J 16 looks  2000 n 40 | hand there, eyes shut: own 0.258 lot 0.330 posture 0.326 other 0.325 place 0.270 even 0.343 | own better than lot 37 posture 34 other 31 PLACE 25 ; place better than lot 33 | twice own 0.46 lot 0.34 posture 0.34 other 0.37 place 0.42 even 0.37 | answers own 69 lot 21 posture 21 other 22 place 29 even 33
+      where will my hand be: postures by lot own 0.208 lot 0.160 posture 0.161 other 0.162 place 0.333 even 0.418 ; even places own 0.522 lot 0.594 posture 0.582 other 0.576 place 0.487 even 0.143
+J 16 looks  4000 n 40 | hand there, eyes shut: own 0.216 lot 0.276 posture 0.270 other 0.279 place 0.244 even 0.366 | own better than lot 39 posture 34 other 34 PLACE 32 ; place better than lot 29 | twice own 0.51 lot 0.43 posture 0.42 other 0.40 place 0.46 even 0.37 | answers own 148 lot 41 posture 39 other 40 place 58 even 66
+      where will my hand be: postures by lot own 0.187 lot 0.129 posture 0.138 other 0.136 place 0.298 even 0.439 ; even places own 0.438 lot 0.589 posture 0.570 other 0.560 place 0.418 even 0.123
+Wed Dec 30 03:04:19     2026
+done
+
+== line 5, births 7201-7240
+J  8 looks   500 n 40 | hand there, eyes shut: own 0.183 lot 0.236 place 0.157 toylot 0.161 | own better than lot 28 place 12 toylot 16 | twice own 0.64 lot 0.53 place 0.72 toylot 0.69 | answers own 24 lot 8 place 8 toylot 27
+J  8 looks  1000 n 40 | hand there, eyes shut: own 0.130 lot 0.166 place 0.132 toylot 0.132 | own better than lot 35 place 22 toylot 25 | twice own 0.79 lot 0.67 place 0.79 toylot 0.76 | answers own 55 lot 16 place 15 toylot 56
+J  8 looks  2000 n 40 | hand there, eyes shut: own 0.108 lot 0.138 place 0.120 toylot 0.118 | own better than lot 35 place 26 toylot 29 | twice own 0.83 lot 0.78 place 0.80 toylot 0.83 | answers own 117 lot 30 place 28 toylot 114
+J  8 looks  4000 n 40 | hand there, eyes shut: own 0.095 lot 0.120 place 0.108 toylot 0.103 | own better than lot 35 place 27 toylot 24 | twice own 0.89 lot 0.83 place 0.84 toylot 0.85 | answers own 244 lot 59 place 57 toylot 235
+J 16 looks   500 n 40 | hand there, eyes shut: own 0.416 lot 0.503 place 0.317 toylot 0.332 | own better than lot 33 place 6 toylot 8 | twice own 0.27 lot 0.20 place 0.38 toylot 0.38 | answers own 14 lot 5 place 8 toylot 19
+J 16 looks  1000 n 40 | hand there, eyes shut: own 0.322 lot 0.428 place 0.296 toylot 0.285 | own better than lot 35 place 18 toylot 13 | twice own 0.36 lot 0.24 place 0.40 toylot 0.40 | answers own 33 lot 11 place 15 toylot 40
+J 16 looks  2000 n 40 | hand there, eyes shut: own 0.243 lot 0.354 place 0.262 toylot 0.256 | own better than lot 38 place 27 toylot 21 | twice own 0.46 lot 0.33 place 0.45 toylot 0.44 | answers own 72 lot 21 place 29 toylot 78
+J 16 looks  4000 n 40 | hand there, eyes shut: own 0.213 lot 0.292 place 0.230 toylot 0.224 | own better than lot 36 place 28 toylot 24 | twice own 0.50 lot 0.42 place 0.49 toylot 0.50 | answers own 147 lot 40 place 56 toylot 155
+
+== the same twins once more with the body swapped too (E), births 7001-7024, 3 kinds then 8 kinds
+Wed Dec 30 03:18:22     2026
+J 8 kinds 3 births 24 copies 8 | answers a day 27 42 43 42 43 41
+  how far apart the twins are, day by day: 0.05 0.19 0.14 0.10 0.09 0.09 0.09 | of that, not chance of measuring: 0.87 0.77 0.59 0.57 0.46 0.46
+  A kept from one morning to the next: 0.33 0.41 0.40 0.35 0.32 | mean 0.36 | births over 0: 22 of 24 | day 1 to 6: 0.12
+  B foretold by what it itself played with the day before: 0.72 0.61 0.43 0.34 0.25 0.21 | mean 0.43
+  C toys wiped on the last evening: against itself -0.06 (spread 0.06)
+  D with the next twin's knowledge of toys: like that twin 0.43, like itself -0.11 (two different twins, untouched: -0.21)
+  E with the next twin's knowledge of its body, its own of toys: like that twin -0.05, like itself 0.48
+  its favourite is its favourite again the next morning 0.59 ; it is the favourite of another twin the next morning 0.54
+Wed Dec 30 03:20:15     2026
+J 8 kinds 8 births 24 copies 8 | answers a day 28 37 38 39 39 39
+  how far apart the twins are, day by day: 0.11 0.35 0.31 0.27 0.23 0.22 0.20 | of that, not chance of measuring: 0.84 0.80 0.75 0.68 0.64 0.59
+  A kept from one morning to the next: 0.38 0.47 0.50 0.50 0.50 | mean 0.47 | births over 0: 24 of 24 | day 1 to 6: 0.17
+  B foretold by what it itself played with the day before: 0.61 0.52 0.44 0.36 0.35 0.30 | mean 0.43
+  C toys wiped on the last evening: against itself -0.00 (spread 0.11)
+  D with the next twin's knowledge of toys: like that twin 0.67, like itself -0.05 (two different twins, untouched: -0.16)
+  E with the next twin's knowledge of its body, its own of toys: like that twin -0.10, like itself 0.68
+  its favourite is its favourite again the next morning 0.26 ; it is the favourite of another twin the next morning 0.20
+Wed Dec 30 03:26:29     2026
+done
+
+== line 6, births 7301-7348 (rooms 3 to 12: dead .145, alive .376, 42 of 48 births)
+  births 48 | its favourite was gone to first in 0.43 of the evening rooms
+  the favourite answers on   its hand comes to the favourite first, room by room: 0.40 0.36 0.41 0.34 0.43 0.44 0.30 0.26 0.46 0.40 0.35 0.37 | answers from the two others a room: 3.2 2.9 3.1 3.8 3.1 3.4 3.5 3.7 2.9 3.4 3.8 3.3
+  the favourite is dead      its hand comes to the favourite first, room by room: 0.40 0.26 0.16 0.23 0.17 0.22 0.10 0.06 0.18 0.17 0.09 0.07 | answers from the two others a room: 3.1 2.8 2.9 4.1 3.4 3.7 4.1 4.3 3.4 3.8 4.5 4.2
+
+== a mindless urn in the twins' test (urn.py)
+J 0 kinds 3 births 24 copies 8 | answers a day 40 40 40 40 40 40
+  how far apart the twins are, day by day: 0.11 0.41 0.41 0.41 0.40 0.41 0.41 | of that, not chance of measuring: 0.95 0.94 0.94 0.95 0.95 0.95
+  A kept from one morning to the next: 0.94 0.94 0.94 0.94 0.95 | mean 0.94 | births over 0: 24 of 24 | day 1 to 6: 0.92
+  B foretold by what it itself played with the day before: 0.97 0.95 0.95 0.95 0.95 0.94 | mean 0.95
+  C toys wiped on the last evening: against itself -0.04 (spread 0.12)
+  D with the next twin's knowledge of toys: like that twin 0.95, like itself -0.14 (two different twins, untouched: -0.19)
+  its favourite is its favourite again the next morning 0.87 ; it is the favourite of another twin the next morning 0.32
+
+== PRACTICE, births 1-6, 16 kinds
+J 8 kinds 16 births 6 copies 6 | answers a day 17 35 34 41 37 38
+  how far apart the twins are, day by day: 0.16 0.56 0.55 0.52 0.47 0.43 0.40 | of that, not chance of measuring: 0.82 0.81 0.78 0.74 0.72 0.69
+  A kept from one morning to the next: 0.41 0.50 0.59 0.64 0.62 | mean 0.55 | births over 0: 6 of 6 | day 1 to 6: 0.09
+  B foretold by what it itself played with the day before: 0.53 0.54 0.52 0.40 0.35 0.27 | mean 0.43
+  C toys wiped on the last evening: against itself 0.02 (spread 0.17)
+  D with the next twin's knowledge of toys: like that twin 0.75, like itself -0.10 (two different twins, untouched: -0.19)
+  its favourite is its favourite again the next morning 0.23 ; it is the favourite of another twin the next morning 0.15
+
+== PRACTICE, copies of the child of the home, 16 worlds x 8 twins x 5 days of 1200 looks, full belly in the evening, then hungry (.3)
+J 0 kinds 3 births 16 copies 8 | answers a day 1085 1062 1059 1047 1050
+  how far apart the twins are, day by day: 0.00 0.13 0.17 0.14 0.14 0.16 | of that, not chance of measuring: 0.93 0.92 0.86 0.88 0.88
+  A kept from one morning to the next: 0.02 -0.02 0.05 0.01 | mean 0.01 | births over 0: 9 of 16 | day 1 to 5: 0.11
+  B foretold by what it itself played with the day before: -0.11 0.15 -0.08 -0.02 -0.10 | mean -0.03
+  C toys wiped on the last evening: against itself 0.00 (spread 0.00)
+  D with the next twin's knowledge of toys: like that twin 1.00, like itself -0.29 (two different twins, untouched: -0.29)
+  its favourite is its favourite again the next morning 0.22 ; it is the favourite of another twin the next morning 0.22
+J 0 kinds 3 births 16 copies 8 | answers a day 1085 1062 1059 1047 1050
+  how far apart the twins are, day by day: 0.00 0.10 0.14 0.12 0.15 0.15 | of that, not chance of measuring: 0.88 0.90 0.79 0.87 0.92
+  A kept from one morning to the next: 0.02 -0.07 -0.06 -0.06 | mean -0.04 | births over 0: 6 of 16 | day 1 to 5: 0.00
+  B foretold by what it itself played with the day before: -0.00 0.14 -0.04 0.05 -0.02 | mean 0.03
+  C toys wiped on the last evening: against itself 0.00 (spread 0.00)
+  D with the next twin's knowledge of toys: like that twin 1.00, like itself -0.06 (two different twins, untouched: -0.06)
+  its favourite is its favourite again the next morning 0.21 ; it is the favourite of another twin the next morning 0.21
+
+== seat-life's own break, 03:29 (his births 8001-8012, never read before; his own counting, a mind is only compared with one asked in OTHER rooms; life_home/twins/break_self.py)
+J 8 kinds 8 births 12 copies 8 days 6
+  one twin against itself the same morning, other rooms: 0.02 0.78 0.62 0.60 0.54 0.47 0.45
+  A  kept to the next morning, always other rooms: 0.32 0.32 0.40 0.40 0.37 | by births 0.36 +- 0.02 (12 of 12 births)
+     the same with twins mixed up from one morning to the next: 0.01 -0.06 -0.06 -0.04 -0.05 (eight twins compared with their mean give -.14)
+  D  with the next twin's toys, against that twin   SAME rooms 0.54 | OTHER rooms 0.44, by births 0.43 +- 0.03 (12 of 12 births)
+     the ceiling, that twin against itself in other rooms 0.45 ; against itself with its own toys, SAME rooms 0.04, OTHER rooms -0.06
+  C  toys wiped, against itself, other rooms -0.03
+  B  what it played with the day before, against that morning 0.60 0.49 0.42 0.31 0.32 0.20 | the twin next to it -0.08 -0.07 -0.08 -0.03 -0.02 -0.05
+J 8 kinds 3 births 12 copies 8 days 6
+  one twin against itself the same morning, other rooms: -0.01 0.85 0.74 0.59 0.57 0.58 0.54
+  A  kept to the next morning, always other rooms: 0.26 0.42 0.41 0.46 0.52 | by births 0.40 +- 0.04 (12 of 12 births)
+     the same with twins mixed up from one morning to the next: 0.04 0.08 -0.04 -0.09 -0.03 (eight twins compared with their mean give -.14)
+  D  with the next twin's toys, against that twin   SAME rooms 0.50 | OTHER rooms 0.48, by births 0.43 +- 0.07 (11 of 12 births)
+     the ceiling, that twin against itself in other rooms 0.54 ; against itself with its own toys, SAME rooms 0.11, OTHER rooms -0.04
+  C  toys wiped, against itself, other rooms 0.07
+  B  what it played with the day before, against that morning 0.64 0.46 0.38 0.40 0.36 0.30 | the twin next to it 0.02 -0.09 -0.06 -0.09 -0.11 -0.06
+   counted by the toy it first AIMED at (his cradle_aim.c) instead of the first that answered: next morning .37 / .41, next twin's toys .48 / .52, wiped .00 / .00 (8 kinds / 3 kinds, his numbers)
+
+== the same with easy toys (RAD .15), births 8001-8012, 8 kinds: the favourites fade as everything is mastered
+J 8 kinds 8 births 12 copies 8 | answers a day 34 49 48 46 50 46
+  how far apart the twins are, day by day: 0.11 0.26 0.18 0.15 0.13 0.12 0.11 | of that, not chance of measuring: 0.71 0.47 0.36 0.23 -0.01 -0.21
+  A kept from one morning to the next: 0.22 0.21 0.20 0.08 -0.06 | mean 0.13 | births over 0: 12 of 12 | day 1 to 6: -0.04
+  B foretold by what it itself played with the day before: 0.53 0.36 0.22 0.19 0.01 0.01 | mean 0.22
+  C toys wiped on the last evening: against itself 0.05 (spread 0.12)
+  D with the next twin's knowledge of toys: like that twin 0.15, like itself 0.19 (two different twins, untouched: -0.11)
+  E with the next twin's knowledge of its body, its own of toys: like that twin 0.03, like itself 0.25
+  its favourite is its favourite again the next morning 0.33 ; it is the favourite of another twin the next morning 0.33

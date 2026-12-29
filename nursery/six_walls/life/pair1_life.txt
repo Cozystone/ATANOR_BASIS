@@ -1,0 +1,18 @@
+2026-12-30 03:43 START ['pair1', '6', '71', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] PER 100 PART 6144 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515010 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']
+12-30 03:46 pair1 part 0  | broken 0
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291
+   "/.25/2e-5/plain                   childhood 0.752  | " 0.291

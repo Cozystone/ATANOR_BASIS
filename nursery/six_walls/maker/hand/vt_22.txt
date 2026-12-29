@@ -1,0 +1,7 @@
+03:09:01 step 1000 right of three at the table (learning films) 0.932 35 s
+03:09:29 step 2000 right of three at the table (learning films) 0.943 63 s
+03:09:58 step 3000 right of three at the table (learning films) 0.950 91 s
+03:10:31 step 4000 right of three at the table (learning films) 0.956 125 s
+03:10:58 step 5000 right of three at the table (learning films) 0.958 152 s
+03:11:27 step 6000 right of three at the table (learning films) 0.959 181 s
+dice 22 on 500 tables kept back: which is which 0.965 | to itself 0.965 | to the others 0.47 scenes with a pair above .9: 0.21 | from eye_2.pt 6000 steps, tables 17981 heat 0.1 near 1.0

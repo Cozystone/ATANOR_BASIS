@@ -1,0 +1,5 @@
+"""Must be exactly the same: until the first thing is handed to her, the child with the mouth and the child without it do the very same with their hands."""
+import os, sys; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; sys.argv = ['x', '-']; HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import torch, mouth as M; torch.set_num_threads(4); net = M.Mouth(); net.load_state_dict(torch.load(os.path.join(HERE, 'mouth_c.pt'), map_location='cpu')); r = {}
+for mute in (True, False): Z, w = M.live(net, 1000, torch.Generator().manual_seed(4), T=80, mute=mute, plan='exam'); r[mute] = (Z['lg'], Z['v'], Z['thing'])
+a, b = r[True], r[False]; given = ((b[2] >= 0) & (torch.arange(80)[:, None] >= 56)).float().cummax(0)[0]; before = torch.cat([torch.zeros(1, 1000), given[:-1]]) == 0; print('looks before anything was handed over:', int(before.sum()), '| hand choices that differ', int((a[0].argmax(2) != b[0].argmax(2))[before].sum()), '| largest difference in leaning', float((a[0] - b[0]).abs().amax(2)[before].max()), '| words said meanwhile', int(b[1][before].sum()))

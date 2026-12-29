@@ -1,0 +1,6 @@
+mode 1 seed 2009 day 0.6 | familiar fancy 0.817 hand 0.488 | new fancy 0.926 hand 0.726 | never fancy 0.025 hand 0.012 | level 0.11 0.41 | quiet passed 1.000 loud 0.99 | fancysame 0.817 0.926
+mode 1 seed 2009 day 1 | familiar fancy 0.950 hand 0.639 | new fancy 0.976 hand 0.723 | never fancy 0.169 hand 0.130 | level 0.12 0.40 | quiet passed 1.000 loud 1.02 | fancysame 0.950 0.976
+mode 1 seed 2009 day 2.6 | familiar fancy 0.795 hand 0.485 | new fancy 0.988 hand 0.695 | never fancy 0.097 hand 0.046 | level 0.03 0.29 | quiet passed 1.000 loud 0.91 | fancysame 0.795 0.988
+mode 1 seed 2009 day 3 | familiar fancy 0.917 hand 0.595 | new fancy 0.982 hand 0.704 | never fancy 0.099 hand 0.148 | level 0.12 0.25 | quiet passed 1.000 loud 0.91 | fancysame 0.917 0.982
+mode 1 seed 2009 day 9.6 | familiar fancy 0.792 hand 0.505 | new fancy 0.968 hand 0.790 | never fancy 0.013 hand 0.038 | level 0.04 0.29 | quiet passed 1.000 loud 0.90 | fancysame 0.792 0.968
+mode 1 seed 2009 day 10 | familiar fancy 0.872 hand 0.543 | new fancy 0.949 hand 0.697 | never fancy 0.195 hand 0.172 | level 0.04 0.28 | quiet passed 1.000 loud 0.90 | fancysame 0.872 0.949

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "WORK\life_home\night.py", line 13, in <module>
+    WHO = [m for m, a in enumerate(arms) if a.startswith('=') and (ONLY is None or m in ONLY)]; M = len(WHO); birth = torch.load(os.environ['BIRTH'], map_location='cpu', weights_only=True) if os.environ.get('BIRTH') else None; P = {k: torch.stack([(birth if birth is not None else B[m])[k].float() for m in WHO]) for k in B[WHO[0]]} if birth is None or set(birth) >= set(B[WHO[0]]) else None; assert P is not None, 'the brain of birth lacks some links'
+                                                                                                                                                                                                                                                                                                                                                                                                                ^^^^^^^^^^^^^
+AssertionError: the brain of birth lacks some links

@@ -1,0 +1,23 @@
+2026-12-30 02:01:49 lives a group 48 rooms a life 4 visits 800 orders 24 kinds c7k dice 31 device cpu numbers a mind 3154
+  brain 0 sib1_yIL892ADGHKNPRJm_4286_u24
+-- after 200 visits (12800 looks), belly own (its own is 0.84), 239 s
+   brain 0 c half | BLANK 0.761 | LIVED -0.001 (+-0.005) | COUNCIL +0.008 (+-0.004) | early: BLANK 0.541 LIVED +0.109 COUNCIL +0.127
+   brain 0 7 half | BLANK 0.880 | LIVED -0.165 (+-0.033) | COUNCIL -0.149 (+-0.029) | early: BLANK 0.574 LIVED -0.035 COUNCIL -0.030
+   brain 0 k half | BLANK 0.728 | LIVED -0.059 (+-0.010) | COUNCIL -0.050 (+-0.007) | early: BLANK 0.604 LIVED -0.006 COUNCIL +0.005
+   brain 0 c old  | BLANK 0.751 | LIVED -0.020 (+-0.005) | COUNCIL -0.014 (+-0.006) | early: BLANK 0.488 LIVED +0.098 COUNCIL +0.109
+   brain 0 7 old  | BLANK 0.858 | LIVED -0.144 (+-0.033) | COUNCIL -0.134 (+-0.024) | early: BLANK 0.561 LIVED -0.049 COUNCIL -0.035
+   brain 0 k old  | BLANK 0.720 | LIVED -0.030 (+-0.009) | COUNCIL -0.026 (+-0.006) | early: BLANK 0.597 LIVED +0.009 COUNCIL +0.011
+-- after 200 visits (12800 looks), belly .5 (its own is 0.84), 251 s
+   brain 0 c half | BLANK 0.767 | LIVED -0.000 (+-0.003) | COUNCIL +0.003 (+-0.004) | early: BLANK 0.672 LIVED -0.022 COUNCIL -0.003
+   brain 0 7 half | BLANK 0.769 | LIVED -0.072 (+-0.023) | COUNCIL -0.098 (+-0.019) | early: BLANK 0.577 LIVED -0.045 COUNCIL -0.046
+   brain 0 k half | BLANK 0.681 | LIVED -0.026 (+-0.012) | COUNCIL -0.030 (+-0.008) | early: BLANK 0.600 LIVED -0.039 COUNCIL -0.028
+   brain 0 c old  | BLANK 0.754 | LIVED -0.017 (+-0.005) | COUNCIL -0.013 (+-0.006) | early: BLANK 0.661 LIVED -0.064 COUNCIL -0.039
+   brain 0 7 old  | BLANK 0.761 | LIVED -0.075 (+-0.020) | COUNCIL -0.088 (+-0.015) | early: BLANK 0.569 LIVED -0.054 COUNCIL -0.054
+   brain 0 k old  | BLANK 0.686 | LIVED -0.010 (+-0.011) | COUNCIL -0.013 (+-0.008) | early: BLANK 0.608 LIVED -0.018 COUNCIL -0.026
+-- after 500 visits (32000 looks), belly own (its own is 0.93), 548 s
+   brain 0 c half | BLANK 0.753 | LIVED +0.010 (+-0.008) | COUNCIL +0.006 (+-0.005) | early: BLANK 0.515 LIVED +0.150 COUNCIL +0.165
+   brain 0 7 half | BLANK 0.865 | LIVED -0.133 (+-0.031) | COUNCIL -0.174 (+-0.024) | early: BLANK 0.556 LIVED -0.012 COUNCIL -0.038
+   brain 0 k half | BLANK 0.747 | LIVED -0.055 (+-0.009) | COUNCIL -0.049 (+-0.009) | early: BLANK 0.601 LIVED -0.002 COUNCIL +0.018
+   brain 0 c old  | BLANK 0.755 | LIVED -0.012 (+-0.006) | COUNCIL -0.009 (+-0.005) | early: BLANK 0.471 LIVED +0.139 COUNCIL +0.154
+   brain 0 7 old  | BLANK 0.904 | LIVED -0.163 (+-0.030) | COUNCIL -0.151 (+-0.031) | early: BLANK 0.577 LIVED -0.034 COUNCIL -0.022
+   brain 0 k old  | BLANK 0.731 | LIVED -0.037 (+-0.009) | COUNCIL -0.036 (+-0.007) | early: BLANK 0.583 LIVED +0.030 COUNCIL +0.032

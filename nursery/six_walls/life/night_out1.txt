@@ -1,0 +1,11 @@
+2026-12-30 03:34:23 out1 part 6 night 8.0 hours, 256 lives a copy 
+  now   0-10 min  | order as yesterday / turned round, a copy: 0.66/0.37 | all: 0.663 / 0.368, difference +0.294 (standard error over 1 copies 0.000)
+  now   10-30 min | order as yesterday / turned round, a copy: 0.79/0.40 | all: 0.790 / 0.399, difference +0.390 (standard error over 1 copies 0.000)
+  now   30-60 min | order as yesterday / turned round, a copy: 0.83/0.38 | all: 0.828 / 0.378, difference +0.450 (standard error over 1 copies 0.000)
+  links 0-10 min  | order as yesterday / turned round, a copy: 0.87/0.35 | all: 0.872 / 0.347, difference +0.525 (standard error over 1 copies 0.000)
+  links 10-30 min | order as yesterday / turned round, a copy: 0.90/0.35 | all: 0.895 / 0.345, difference +0.550 (standard error over 1 copies 0.000)
+  links 30-60 min | order as yesterday / turned round, a copy: 0.87/0.29 | all: 0.872 / 0.291, difference +0.581 (standard error over 1 copies 0.000)
+  night 0-10 min  | order as yesterday / turned round, a copy: 0.80/0.37 | all: 0.800 / 0.372, difference +0.428 (standard error over 1 copies 0.000)
+  night 10-30 min | order as yesterday / turned round, a copy: 0.87/0.34 | all: 0.867 / 0.343, difference +0.524 (standard error over 1 copies 0.000)
+  night 30-60 min | order as yesterday / turned round, a copy: 0.84/0.29 | all: 0.845 / 0.292, difference +0.553 (standard error over 1 copies 0.000)
+   copies: =/.5/4e-5/dreamF*4 | 491 s

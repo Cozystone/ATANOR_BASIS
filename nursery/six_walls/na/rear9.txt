@@ -1,0 +1,9 @@
+2026-12-30 02:50:21 START ['rear9', '13', '30', '1024', '.0003', '81', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt', 'out/snap/sib1_yIL892ADGHKNPRJm_4286_u24.pt']
+02:50:33 rear9 0 old trust | childhood 0.75 0.78 | room 9 0.76 0.72 | room I 0.91 0.99 | room 2 0.35 0.46 | never lived pairs 0.37 0.54 | sharp 0.15 0.03
+02:50:46 rear9 0 new trust | childhood 0.72 0.77 | room 9 0.72 0.68 | room I 0.82 0.96 | room 2 0.40 0.52 | never lived pairs 0.53 0.64 | sharp 0.30 0.30
+02:56:58 rear9 10 old trust | childhood 0.75 0.77 | room 9 0.76 0.72 | room I 0.94 0.99 | room 2 0.36 0.44 | never lived pairs 0.40 0.51 | sharp 0.15 0.04
+02:57:10 rear9 10 new trust | childhood 0.75 0.76 | room 9 0.72 0.69 | room I 0.92 0.99 | room 2 0.42 0.48 | never lived pairs 0.51 0.60 | sharp 0.29 0.29
+03:01:20 rear9 20 old trust | childhood 0.74 0.76 | room 9 0.74 0.71 | room I 0.95 0.99 | room 2 0.35 0.41 | never lived pairs 0.38 0.48 | sharp 0.15 0.04
+03:01:24 rear9 20 new trust | childhood 0.75 0.75 | room 9 0.72 0.71 | room I 0.95 0.99 | room 2 0.40 0.45 | never lived pairs 0.54 0.57 | sharp 0.28 0.28
+2.2 updates a minute each
+03:03:22 END rear9

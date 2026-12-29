@@ -1,0 +1,11 @@
+2026-12-30 01:22:42 copies 240 | true calls: 1st, 2nd, first 14
+one4_yIL892ADGHKNPRJm_4286_u800              right after the visit 0.78 0.86 0.91 | after 290 quiet looks 0.60 0.70 0.77
+one5_yIL892ADGHKNPRJm_4286_u300              right after the visit 0.90 0.94 0.96 | after 290 quiet looks 0.76 0.87 0.90
+gen1_yIL892ADGHKNPRJm_4286_u400              right after the visit 0.89 0.90 0.96 | after 290 quiet looks 0.80 0.90 0.95
+mix2_yIL892ADGHKNPRJm_4286_u268              right after the visit 0.99 1.00 1.00 | after 290 quiet looks 0.90 0.95 0.98
+on_on_yIL892ADGHKNPRJm_4286_u50              right after the visit 0.84 0.87 0.95 | after 290 quiet looks 0.01 0.25 0.75
+on3_cut_yIL892ADGHKNPRJm_4286_u200           right after the visit 0.40 0.50 0.56 | after 290 quiet looks 0.46 0.62 0.66
+on3_on_yIL892ADGHKNPRJm_4286_u150            right after the visit 0.79 0.87 0.93 | after 290 quiet looks 0.39 0.55 0.84
+sib1_yIL892ADGHKNPRJm_4286_u24               right after the visit 0.61 0.77 0.91 | after 290 quiet looks 0.09 0.18 0.77
+ctl1_yIL892ADGHKNPRJm_4286_u24               right after the visit 0.73 0.84 0.93 | after 290 quiet looks 0.29 0.54 0.82
+01:24:31

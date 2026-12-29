@@ -1,0 +1,29 @@
+03:33 t1 c7 spans 64 old visits of 8: 0 arms ['adam:8e-5*3', 'snr:4e-4*3', 'turn:8e-5*4', 'turn:4e-4*4', 'turnnow:4e-4*4', 'turnsnr:4e-4*4'] dice 1 own (0.1, 30.0, 30.0, 0.999, 0.95, 10.0) | old at first 0.798 | new at first c 0.76 7 0.73 | 45 s
+   74s c span   4 | adam:8e-05 0.775 | snr:4e-04 0.817 | turn:8e-05 0.775 | turn:4e-04 0.783 | turnnow:4e-04 0.784 | turnsnr:4e-04 0.786 | steadiness 0.111 0.115 0.133 0.122 0.136 0.133
+  104s c span   8 | adam:8e-05 0.788 | snr:4e-04 0.836 | turn:8e-05 0.785 | turn:4e-04 0.804 | turnnow:4e-04 0.804 | turnsnr:4e-04 0.813 | steadiness 0.109 0.100 0.143 0.125 0.156 0.109
+          old after 16 | adam:8e-05 -0.004 | snr:4e-04 -0.036 | turn:8e-05 -0.000 | turn:4e-04 -0.000 | turnnow:4e-04 +0.001 | turnsnr:4e-04 -0.002
+  163s c span  16 | adam:8e-05 0.807 | snr:4e-04 0.862 | turn:8e-05 0.809 | turn:4e-04 0.832 | turnnow:4e-04 0.828 | turnsnr:4e-04 0.855 | steadiness 0.104 0.078 0.132 0.103 0.142 0.079
+  220s c span  32 | adam:8e-05 0.828 | snr:4e-04 0.887 | turn:8e-05 0.836 | turn:4e-04 0.863 | turnnow:4e-04 0.857 | turnsnr:4e-04 0.900 | steadiness 0.073 0.046 0.092 0.066 0.069 0.048
+          old after 64 | adam:8e-05 -0.031 | snr:4e-04 -0.076 | turn:8e-05 -0.005 | turn:4e-04 -0.007 | turnnow:4e-04 -0.010 | turnsnr:4e-04 -0.045
+  374s c span  64 | adam:8e-05 0.851 | snr:4e-04 0.903 | turn:8e-05 0.866 | turn:4e-04 0.895 | turnnow:4e-04 0.887 | turnsnr:4e-04 0.907 | steadiness 0.041 0.025 0.041 0.025 0.024 0.011
+ 400s 1. c (at first 0.764) after spans [4, 8, 16, 32, 64]
+     adam  0.775 0.788 0.807 0.828 0.851 | old -0.031 | steadiness by quarters of the time 0.1062 0.0810 0.0609 0.0451
+     snr   0.817 0.836 0.862 0.887 0.903 | old -0.076 | steadiness by quarters of the time 0.0926 0.0547 0.0355 0.0267
+     turn  0.779 0.795 0.821 0.850 0.880 | old -0.006 | steadiness by quarters of the time 0.1250 0.0901 0.0587 0.0383
+     turnnow 0.784 0.804 0.828 0.857 0.887 | old -0.010 | steadiness by quarters of the time 0.1459 0.0904 0.0481 0.0271
+     turnsnr 0.786 0.813 0.855 0.900 0.907 | old -0.045 | steadiness by quarters of the time 0.0986 0.0576 0.0331 0.0152
+  422s 7 span   4 | adam:8e-05 0.770 | snr:4e-04 0.892 | turn:8e-05 0.804 | turn:4e-04 0.808 | turnnow:4e-04 0.799 | turnsnr:4e-04 0.886 | steadiness 0.024 0.022 0.020 0.012 0.018 0.007
+  435s 7 span   8 | adam:8e-05 0.770 | snr:4e-04 0.897 | turn:8e-05 0.856 | turn:4e-04 0.846 | turnnow:4e-04 0.838 | turnsnr:4e-04 0.915 | steadiness 0.038 0.027 0.020 0.017 0.024 0.009
+          old after 16 | adam:8e-05 -0.035 | snr:4e-04 -0.084 | turn:8e-05 -0.003 | turn:4e-04 -0.012 | turnnow:4e-04 -0.013 | turnsnr:4e-04 -0.051
+  474s 7 span  16 | adam:8e-05 0.773 | snr:4e-04 0.921 | turn:8e-05 0.934 | turn:4e-04 0.924 | turnnow:4e-04 0.921 | turnsnr:4e-04 0.947 | steadiness 0.062 0.025 0.027 0.019 0.033 0.012
+  513s 7 span  32 | adam:8e-05 0.845 | snr:4e-04 0.943 | turn:8e-05 0.971 | turn:4e-04 0.968 | turnnow:4e-04 0.962 | turnsnr:4e-04 0.953 | steadiness 0.063 0.025 0.030 0.020 0.032 0.010
+          old after 64 | adam:8e-05 -0.087 | snr:4e-04 -0.098 | turn:8e-05 -0.006 | turn:4e-04 -0.045 | turnnow:4e-04 -0.018 | turnsnr:4e-04 -0.060
+  618s 7 span  64 | adam:8e-05 0.955 | snr:4e-04 0.950 | turn:8e-05 0.973 | turn:4e-04 0.971 | turnnow:4e-04 0.968 | turnsnr:4e-04 0.965 | steadiness 0.032 0.015 0.017 0.006 0.014 0.003
+ 636s 2. 7 (at first 0.731) after spans [4, 8, 16, 32, 64]
+     adam  0.770 0.770 0.773 0.845 0.955 | old -0.087 | steadiness by quarters of the time 0.0461 0.0586 0.0551 0.0374
+     snr   0.892 0.897 0.921 0.943 0.950 | old -0.098 | steadiness by quarters of the time 0.0257 0.0257 0.0207 0.0158
+     turn  0.806 0.851 0.929 0.970 0.972 | old -0.025 | steadiness by quarters of the time 0.0199 0.0252 0.0211 0.0144
+     turnnow 0.799 0.838 0.921 0.962 0.968 | old -0.018 | steadiness by quarters of the time 0.0267 0.0334 0.0243 0.0160
+     turnsnr 0.886 0.915 0.947 0.953 0.965 | old -0.060 | steadiness by quarters of the time 0.0097 0.0103 0.0077 0.0040
+left at the end: | adam c 0.839 7 0.955 | snr c 0.905 7 0.950 | turn c 0.877 7 0.972 | turnnow c 0.883 7 0.968 | turnsnr c 0.907 7 0.965
+644 s, card 1.63 GB

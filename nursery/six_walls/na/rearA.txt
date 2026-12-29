@@ -1,0 +1,23 @@
+2026-12-30 02:10:09 START ['rearA', '13', '1024', '.0005', '71', '0', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt', 'out/snap/sib1_yIL892ADGHKNPRJm_4286_u24.pt']
+childhood 0.74 0.80
+02:10:17 rearA 0 visits 0.00M | lots as lived: second eighth 0.46 0.53 last half 0.54 0.66 | NEVER LIVED PAIRS: second eighth 0.40 0.43 last half 0.37 0.53 | broken [0, 0]
+02:11:45 rearA 20 visits 0.02M | lots as lived: second eighth 0.57 0.58 last half 0.67 0.75 | NEVER LIVED PAIRS: second eighth 0.43 0.46 last half 0.52 0.60 | broken [0, 0]
+02:13:23 rearA 40 visits 0.04M | lots as lived: second eighth 0.59 0.56 last half 0.73 0.72 | NEVER LIVED PAIRS: second eighth 0.46 0.44 last half 0.58 0.55 | broken [0, 0]
+02:15:42 rearA 60 visits 0.06M | lots as lived: second eighth 0.63 0.55 last half 0.77 0.71 | NEVER LIVED PAIRS: second eighth 0.49 0.45 last half 0.60 0.52 | broken [0, 0]
+02:18:06 rearA 80 visits 0.08M | lots as lived: second eighth 0.65 0.56 last half 0.79 0.72 | NEVER LIVED PAIRS: second eighth 0.47 0.45 last half 0.57 0.49 | broken [0, 0]
+02:20:30 rearA 100 visits 0.10M | lots as lived: second eighth 0.71 0.58 last half 0.88 0.77 | NEVER LIVED PAIRS: second eighth 0.48 0.43 last half 0.60 0.51 | broken [0, 0]
+02:23:26 rearA 118 visits 0.12M | lots as lived: second eighth 0.73 0.60 last half 0.93 0.79 | NEVER LIVED PAIRS: second eighth 0.48 0.42 last half 0.61 0.51 | broken [0, 0]
+    SC lived       | nobody tells 0.77 0.57 | told 0.79 0.61
+    SP lived       | nobody tells 0.84 0.48 | told 0.56 0.44
+    SL lived       | nobody tells 0.99 0.92 | told 0.98 0.97
+    SN never lived | nobody tells 0.71 0.55 | told 0.88 0.78
+    CP never lived | nobody tells 0.43 0.40 | told 0.47 0.41
+    CL never lived | nobody tells 0.69 0.60 | told 0.95 0.95
+    CN lived       | nobody tells 0.92 0.72 | told 0.91 0.84
+    PL lived       | nobody tells 1.00 0.98 | told 0.59 0.74
+    PN lived       | nobody tells 0.98 0.81 | told 0.43 0.55
+    S lived       | nobody tells 1.00 1.00 | told 1.00 1.00
+    C lived       | nobody tells 1.00 1.00 | told 1.00 1.00
+    P lived       | nobody tells 1.00 1.00 | told 0.88 1.00
+childhood 0.44 0.42 was 0.74 0.80 | worst room -0.76 -0.77 | 7.5 updates a minute, GPU GB 1.20
+02:25:50 END rearA

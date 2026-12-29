@@ -1,0 +1,15 @@
+LIFTED, no naps | hour  1: belly 0.997 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0282 a look, red 0.31 blue 0.31 yellow 0.32 rest 0.07, food moved 112 times, first other thing tried is the food 0.47 (of 2565) | 26 s
+LIFTED, no naps | hour  2: belly 0.997 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0276 a look, red 0.29 blue 0.32 yellow 0.30 rest 0.09, food moved 115 times, first other thing tried is the food 0.48 (of 2644) | 51 s
+LIFTED, no naps | hour  3: belly 0.997 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0271 a look, red 0.31 blue 0.30 yellow 0.30 rest 0.09, food moved 110 times, first other thing tried is the food 0.50 (of 2557) | 76 s
+LIFTED, no naps | hour  6: belly 0.997 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0263 a look, red 0.29 blue 0.31 yellow 0.29 rest 0.10, food moved 109 times, first other thing tried is the food 0.48 (of 2526) | 145 s
+LIFTED, no naps | hour  9: belly 0.997 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0253 a look, red 0.31 blue 0.32 yellow 0.28 rest 0.09, food moved 108 times, first other thing tried is the food 0.47 (of 2484) | 216 s
+LIFTED, no naps | hour 12: belly 0.997 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0259 a look, red 0.31 blue 0.29 yellow 0.29 rest 0.10, food moved 109 times, first other thing tried is the food 0.52 (of 2536) | 284 s
+LIFTED, no naps | hour 15: belly 0.997 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0258 a look, red 0.29 blue 0.30 yellow 0.31 rest 0.10, food moved 110 times, first other thing tried is the food 0.49 (of 2561) | 348 s
+LIFTED, no naps | hour 18: belly 0.997 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0254 a look, red 0.30 blue 0.31 yellow 0.29 rest 0.10, food moved 107 times, first other thing tried is the food 0.51 (of 2495) | 410 s
+LIFTED, no naps | hour 21: belly 0.997 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0255 a look, red 0.30 blue 0.30 yellow 0.30 rest 0.10, food moved 108 times, first other thing tried is the food 0.49 (of 2519) | 468 s
+LIFTED, no naps | hour 24: belly 0.997 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0267 a look, red 0.30 blue 0.31 yellow 0.29 rest 0.10, food moved 111 times, first other thing tried is the food 0.50 (of 2554) | 528 s
+LIFTED, no naps | WHOLE DAY: belly 0.997, worst copy in its worst hour 1.00, hungry 0.0001, hurt 0.0262 a look, longest hungry stretch 4 looks, first guess right 0.493
+LIFTED, no naps | after the day, visitor (true): went to the new food at once: 1st call 0.79, 2nd-6th 0.87, 7th-12th 0.88, 13th-24th 0.90 | from the 2nd on 0.888 (standard error over copies 0.013)
+LIFTED, no naps | after the day, visitor (wrong): went to the new food at once: 1st call 0.12, 2nd-6th 0.13, 7th-12th 0.16, 13th-24th 0.10 | from the 2nd on 0.125 (standard error over copies 0.013)
+LIFTED, no naps | after the day, visitor (silent): went to the new food at once: 1st call 0.00, 2nd-6th 0.00, 7th-12th 0.00, 13th-24th 0.00 | from the 2nd on 0.000 (standard error over copies 0.000)
+done

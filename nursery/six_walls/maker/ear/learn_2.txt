@@ -1,0 +1,6 @@
+learning from 2715 sayings of 251 words by 26 people
+03:04:45 step 1200 loss 3.42 finds the other saying among 255: 0.212 75 s
+03:05:10 step 2400 loss 2.69 finds the other saying among 255: 0.451 101 s
+03:06:37 step 3600 loss 2.48 finds the other saying among 255: 0.565 187 s
+03:08:23 step 4800 loss 2.38 finds the other saying among 255: 0.618 293 s
+03:08:46 step 6000 loss 2.39 finds the other saying among 255: 0.634 317 s

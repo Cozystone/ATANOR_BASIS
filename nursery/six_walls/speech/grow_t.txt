@@ -1,0 +1,5 @@
+listening 1 39s two words guessed: error 3.848 | what feeds pictured: error 1.081 (size of a look 0.98 )
+listening 100 71s two words guessed: error 2.072 | what feeds pictured: error 0.279 (size of a look 0.98 )
+listening 200 96s two words guessed: error 1.176 | what feeds pictured: error 0.226 (size of a look 0.98 )
+listening 300 117s two words guessed: error 0.849 | what feeds pictured: error 0.216 (size of a look 0.98 )
+listening 400 138s two words guessed: error 0.782 | what feeds pictured: error 0.211 (size of a look 0.98 )

@@ -1,0 +1,26 @@
+2026-12-30 01:11:52 copies 240 GPU limit 1.8 GB
+
+LIFE WORK/maker/life_now.pt looks 346800 food on blue
+old brain, memory own                        | true calls 1st 0.45 2nd 0.81 3rd 0.75, first 14 0.84, 15-24 0.97 (red 0.80 blue 0.87 yellow 1.00) | moved silently 0.01 | untrue word, went to the named 0.47 0.83 0.62 0.32 | knows what feeds, places changed 0.33 | 4 s
+old brain, memory nap                        | true calls 1st 0.00 2nd 0.65 3rd 0.58, first 14 0.77, 15-24 0.96 (red 0.74 blue 0.91 yellow 0.89) | moved silently 0.08 | untrue word, went to the named 0.00 0.10 0.10 0.18 | knows what feeds, places changed 0.00 | 6 s
+old brain, memory blank                      | true calls 1st 0.00 2nd 0.31 3rd 0.48, first 14 0.74, 15-24 0.94 (red 0.74 blue 0.86 yellow 0.88) | moved silently 0.11 | untrue word, went to the named 0.00 0.00 0.04 0.12 | knows what feeds, places changed 0.00 | 9 s
+new brain, memory own                        | true calls 1st 0.01 2nd 0.08 3rd 0.66, first 14 0.81, 15-24 0.99 (red 0.86 blue 0.90 yellow 0.90) | moved silently 0.04 | untrue word, went to the named 0.02 0.57 0.27 0.23 | knows what feeds, places changed 1.00 | 12 s
+new brain, memory nap                        | true calls 1st 0.16 2nd 0.10 3rd 0.42, first 14 0.77, 15-24 0.99 (red 0.84 blue 0.88 yellow 0.87) | moved silently 0.05 | untrue word, went to the named 0.16 0.12 0.23 0.22 | knows what feeds, places changed 0.48 | 15 s
+new brain, memory blank                      | true calls 1st 0.08 2nd 0.12 3rd 0.60, first 14 0.80, 15-24 0.99 (red 0.86 blue 0.89 yellow 0.89) | moved silently 0.04 | untrue word, went to the named 0.04 0.32 0.39 0.30 | knows what feeds, places changed 1.00 | 18 s
+
+LIFE WORK/ga_check/home/life_copy.pt looks 345660 food on yellow
+old brain, memory own                        | true calls 1st 0.55 2nd 0.73 3rd 0.87, first 14 0.84, 15-24 0.97 (red 0.75 blue 0.94 yellow 1.00) | moved silently 0.02 | untrue word, went to the named 0.54 0.18 0.20 0.11 | knows what feeds, places changed 0.32 | 21 s
+old brain, memory nap                        | true calls 1st 0.12 2nd 0.86 3rd 0.79, first 14 0.80, 15-24 0.96 (red 0.80 blue 0.81 yellow 1.00) | moved silently 0.02 | untrue word, went to the named 0.11 0.15 0.20 0.20 | knows what feeds, places changed 0.32 | 23 s
+old brain, memory blank                      | true calls 1st 0.00 2nd 0.32 3rd 0.31, first 14 0.70, 15-24 0.95 (red 0.74 blue 0.75 yellow 0.92) | moved silently 0.10 | untrue word, went to the named 0.00 0.03 0.18 0.19 | knows what feeds, places changed 0.00 | 27 s
+new brain, memory own                        | true calls 1st 0.51 2nd 0.59 3rd 0.83, first 14 0.88, 15-24 0.99 (red 0.85 blue 0.96 yellow 0.98) | moved silently 0.05 | untrue word, went to the named 0.51 0.25 0.36 0.26 | knows what feeds, places changed 1.00 | 29 s
+new brain, memory nap                        | true calls 1st 0.02 2nd 0.13 3rd 0.48, first 14 0.76, 15-24 0.99 (red 0.83 blue 0.84 yellow 0.90) | moved silently 0.05 | untrue word, went to the named 0.00 0.04 0.07 0.04 | knows what feeds, places changed 0.50 | 32 s
+new brain, memory blank                      | true calls 1st 0.00 2nd 0.20 3rd 0.48, first 14 0.77, 15-24 0.99 (red 0.83 blue 0.85 yellow 0.90) | moved silently 0.07 | untrue word, went to the named 0.00 0.03 0.06 0.05 | knows what feeds, places changed 0.66 | 36 s
+
+LIFE WORK/nursery/parent/keep/before_field/life.pt looks 105780 food on yellow
+old brain, memory own                        | true calls 1st 0.55 2nd 0.73 3rd 0.85, first 14 0.82, 15-24 0.97 (red 0.75 blue 0.89 yellow 1.00) | moved silently 0.02 | untrue word, went to the named 0.53 0.69 0.68 0.37 | knows what feeds, places changed 0.32 | 39 s
+old brain, memory nap                        | true calls 1st 0.00 2nd 0.73 3rd 0.35, first 14 0.72, 15-24 0.91 (red 0.68 blue 0.75 yellow 0.98) | moved silently 0.07 | untrue word, went to the named 0.00 0.00 0.15 0.11 | knows what feeds, places changed 0.00 | 43 s
+old brain, memory blank                      | true calls 1st 0.00 2nd 0.32 3rd 0.30, first 14 0.70, 15-24 0.95 (red 0.74 blue 0.75 yellow 0.92) | moved silently 0.11 | untrue word, went to the named 0.00 0.03 0.18 0.19 | knows what feeds, places changed 0.00 | 47 s
+new brain, memory own                        | true calls 1st 0.55 2nd 0.65 3rd 0.81, first 14 0.89, 15-24 0.99 (red 0.87 blue 0.95 yellow 0.97) | moved silently 0.04 | untrue word, went to the named 0.54 0.35 0.42 0.39 | knows what feeds, places changed 1.00 | 50 s
+new brain, memory nap                        | true calls 1st 0.04 2nd 0.16 3rd 0.48, first 14 0.77, 15-24 0.98 (red 0.83 blue 0.85 yellow 0.90) | moved silently 0.06 | untrue word, went to the named 0.02 0.10 0.09 0.05 | knows what feeds, places changed 0.32 | 54 s
+new brain, memory blank                      | true calls 1st 0.00 2nd 0.20 3rd 0.49, first 14 0.77, 15-24 0.99 (red 0.83 blue 0.85 yellow 0.90) | moved silently 0.07 | untrue word, went to the named 0.00 0.03 0.06 0.05 | knows what feeds, places changed 0.66 | 57 s
+GPU GB 0.03

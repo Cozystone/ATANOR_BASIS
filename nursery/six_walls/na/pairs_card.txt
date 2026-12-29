@@ -1,0 +1,4 @@
+03:31:26 sheets 16 feet 23 dice 1 | nine pairs 0.61 0.61 0.77 0.56 0.72 0.69 0.75 0.67 mean 0.67 | by pair, mean of brains SC 0.47 SP 0.36 CP 0.36 SL 0.78 SN 0.80 CL 0.78 CN 0.77 PL 0.88 PN 0.85 S 0.97 SPN 0.35
+03:32:31 sheets 64 feet 23 dice 41 | nine pairs 0.76 0.78 0.86 0.72 0.89 0.87 0.88 0.88 mean 0.83 | by pair, mean of brains SC 0.79 SP 0.73 CP 0.76 SL 0.89 SN 0.81 CL 0.88 CN 0.77 PL 0.95 PN 0.90 S 0.98 SPN 0.42
+03:33:51 sheets 128 feet 23 dice 41 | nine pairs 0.78 0.80 0.88 0.73 0.90 0.90 0.91 0.91 mean 0.85 | by pair, mean of brains SC 0.85 SP 0.79 CP 0.79 SL 0.89 SN 0.80 CL 0.90 CN 0.80 PL 0.95 PN 0.89 S 0.98 SPN 0.43
+03:35:02 sheets 64 feet 23 dice 42 | nine pairs 0.72 0.75 0.85 0.65 0.85 0.84 0.87 0.83 mean 0.79 | by pair, mean of brains SC 0.50 SP 0.81 CP 0.83 SL 0.82 SN 0.83 CL 0.79 CN 0.83 PL 0.93 PN 0.81 S 0.98 SPN 0.34

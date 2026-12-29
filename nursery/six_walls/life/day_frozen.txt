@@ -1,0 +1,14 @@
+AS NOW (frozen) | hour  1: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 25 s
+AS NOW (frozen) | hour  2: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 50 s
+AS NOW (frozen) | hour  3: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 75 s
+AS NOW (frozen) | hour  6: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 150 s
+AS NOW (frozen) | hour  9: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 220 s
+AS NOW (frozen) | hour 12: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 290 s
+AS NOW (frozen) | hour 15: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 363 s
+AS NOW (frozen) | hour 18: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 438 s
+AS NOW (frozen) | hour 21: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 514 s
+AS NOW (frozen) | hour 24: belly 1.000 (worst copy 1.00), hungry 0.000 of looks, hurt 0.0000 a look, red 0.00 blue 1.00 yellow 0.00 rest 0.00, food moved 0 times, first other thing tried is the food 0.00 (of 0) | 590 s
+AS NOW (frozen) | WHOLE DAY: belly 1.000, worst copy in its worst hour 1.00, hungry 0.0000, hurt 0.0000 a look, longest hungry stretch 0 looks, first guess right 0.000
+AS NOW (frozen) | after the day, visitor (true): went to the new food at once: 1st call 0.58, 2nd-6th 0.75, 7th-12th 0.86, 13th-24th 0.93 | from the 2nd on 0.871 (standard error over copies 0.012)
+AS NOW (frozen) | after the day, visitor (wrong): went to the new food at once: 1st call 0.71, 2nd-6th 0.14, 7th-12th 0.10, 13th-24th 0.10 | from the 2nd on 0.111 (standard error over copies 0.015)
+AS NOW (frozen) | after the day, visitor (silent): went to the new food at once: 1st call 0.00, 2nd-6th 0.00, 7th-12th 0.00, 13th-24th 0.00 | from the 2nd on 0.000 (standard error over copies 0.000)

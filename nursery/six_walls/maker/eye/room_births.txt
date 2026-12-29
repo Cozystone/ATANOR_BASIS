@@ -1,0 +1,11 @@
+2026-12-30 02:41:22 lives 600 films e2_ dice 91 device cuda | right in room 8 / in room 9 (names); in brackets: the same child with its memory wiped at every look
+  brain 0 one5_yIL892ADGHKNPRJm_4283_u300
+  brain 1 one5_yIL892ADGHKNPRJm_4284_u300
+  brain 2 one5_yIL892ADGHKNPRJm_4285_u300
+  brain 3 one5_yIL892ADGHKNPRJm_4286_u300
+painted                                         | brain 0: 8 0.757 (0.47)  9 0.732 (0.29) | brain 1: 8 0.759 (0.38)  9 0.636 (0.28) | brain 2: 8 0.752 (0.37)  9 0.684 (0.34) | brain 3: 8 0.749 (0.25)  9 0.758 (0.31)
+blind                                           | brain 0: 8 0.319 (0.27)  9 0.297 (0.30) | brain 1: 8 0.319 (0.23)  9 0.311 (0.27) | brain 2: 8 0.324 (0.25)  9 0.325 (0.29) | brain 3: 8 0.282 (0.22)  9 0.308 (0.31)
+eye_2.pt                     three of one scene | brain 0: 8 0.719 (0.44)  9 0.653 (0.31) | brain 1: 8 0.715 (0.36)  9 0.589 (0.26) | brain 2: 8 0.731 (0.31)  9 0.624 (0.31) | brain 3: 8 0.687 (0.24)  9 0.682 (0.31)
+eye_2.pt                     three scenes       | brain 0: 8 0.751 (0.43)  9 0.694 (0.28) | brain 1: 8 0.750 (0.38)  9 0.601 (0.29) | brain 2: 8 0.756 (0.35)  9 0.669 (0.34) | brain 3: 8 0.730 (0.24)  9 0.758 (0.31)
+eight straight lines         three of one scene | brain 0: 8 0.722 (0.43)  9 0.650 (0.29) | brain 1: 8 0.721 (0.37)  9 0.595 (0.27) | brain 2: 8 0.732 (0.32)  9 0.611 (0.32) | brain 3: 8 0.691 (0.23)  9 0.706 (0.30)
+eight straight lines         three scenes       | brain 0: 8 0.745 (0.43)  9 0.684 (0.29) | brain 1: 8 0.746 (0.38)  9 0.605 (0.28) | brain 2: 8 0.755 (0.34)  9 0.669 (0.34) | brain 3: 8 0.716 (0.24)  9 0.732 (0.30)

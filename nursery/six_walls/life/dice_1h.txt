@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "WORK\life_home\dice.py", line 25, in <module>
+    print(f"{tag} | {HRS} hours, {N} copies: belly {float(b[0]):.3f}, on what feeds {float(b[1]):.3f}, on what harms {float(b[2]):.4f}, rest {float(b[3]):.3f}, when food has run out the first other thing is the food {float(l.w.hit.sum() / l.w.asked.sum().clamp(min=1)):.3f} | {time.time() - t0:.0f} s", flush=True)
+                                                                                                                                                                                                                               ^^^^^^^
+AttributeError: 'Home' object has no attribute 'hit'. Did you mean: 'hid'?

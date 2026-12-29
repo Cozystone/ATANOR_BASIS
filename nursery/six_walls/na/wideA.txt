@@ -1,0 +1,2 @@
+2026-12-30 03:52:18 START ['wideA', '11', '60', '768', '.0003', '81', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt', 'out/snap/sib1_yIL892ADGHKNPRJm_4286_u24.pt'] sheets 64 rooms yIL892ADGHKNPRJm
+03:54:18 wideA 0 (wires free: yes yes no no ) | childhood 0.74 0.80 0.74 0.79 | 9 0.77 0.68 0.74 0.71 | I 0.92 0.99 0.92 0.99 | 2 0.40 0.54 0.41 0.49 | nine pairs 0.70 0.87 0.72 0.87 | place with thing 0.63 0.79 0.65 0.79 | shape x colour 0.67 0.82 0.72 0.82 | three 0.34 0.43 0.35 0.42 | sharp 0.30 0.30 0.30 0.30

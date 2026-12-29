@@ -1,0 +1,18 @@
+lived to listen 14 s
+listening 1 14s error 2.111 | after the first 24 looks: the word guessed near enough (cos > .6) 0.022 keep 0.982
+listening 50 36s error 1.869 | after the first 24 looks: the word guessed near enough (cos > .6) 0.207 keep 0.982
+listening 100 50s error 1.241 | after the first 24 looks: the word guessed near enough (cos > .6) 0.941 keep 0.985
+listening 150 63s error 0.885 | after the first 24 looks: the word guessed near enough (cos > .6) 0.956 keep 0.988
+listening 200 74s error 0.668 | after the first 24 looks: the word guessed near enough (cos > .6) 0.957 keep 0.99
+c new wires 21736
+1 9s calls: listened 0.214 nobody 0.218 within reach 0.214 | of calls understood 0.611 for the food 0.227 | belly held 0.675 | pull 0.01 keep 0.99 guess err 0.654 noise 0.25 | GB 0.47
+10 67s calls: listened 0.093 nobody 0.097 within reach 0.083 | of calls understood 0.698 for the food 0.324 | belly held 0.666 | pull 0.37 keep 0.991 guess err 0.57 noise 0.24 | GB 0.47
+20 129s calls: listened 0.162 nobody 0.204 within reach 0.062 | of calls understood 0.799 for the food 0.449 | belly held 0.715 | pull 0.96 keep 0.992 guess err 0.491 noise 0.23 | GB 0.47
+   exam true {'new_food': 0.709, 'old_food': 0.064, 'third': 0.048, 'not_understood': 0.179} mixed {'new_food': 0.053, 'old_food': 0.37, 'third': 0.398, 'not_understood': 0.179}
+30 194s calls: listened 0.275 nobody 0.474 within reach 0.065 | of calls understood 0.819 for the food 0.48 | belly held 0.782 | pull 1.32 keep 0.992 guess err 0.434 noise 0.21 | GB 0.47
+40 251s calls: listened 0.305 nobody 0.572 within reach 0.062 | of calls understood 0.838 for the food 0.489 | belly held 0.804 | pull 1.55 keep 0.993 guess err 0.398 noise 0.2 | GB 0.47
+50 300s calls: listened 0.297 nobody 0.577 within reach 0.06 | of calls understood 0.84 for the food 0.492 | belly held 0.804 | pull 1.79 keep 0.993 guess err 0.372 noise 0.19 | GB 0.47
+   exam true {'new_food': 0.851, 'old_food': 0.058, 'third': 0.039, 'not_understood': 0.052} mixed {'new_food': 0.043, 'old_food': 0.436, 'third': 0.469, 'not_understood': 0.052}
+60 329s calls: listened 0.32 nobody 0.627 within reach 0.063 | of calls understood 0.847 for the food 0.499 | belly held 0.822 | pull 1.92 keep 0.994 guess err 0.36 noise 0.19 | GB 0.47
+70 369s calls: listened 0.3 nobody 0.603 within reach 0.056 | of calls understood 0.852 for the food 0.498 | belly held 0.812 | pull 2.05 keep 0.994 guess err 0.352 noise 0.18 | GB 0.47
+   exam true {'new_food': 0.874, 'old_food': 0.057, 'third': 0.036, 'not_understood': 0.034} mixed {'new_food': 0.041, 'old_food': 0.446, 'third': 0.479, 'not_understood': 0.034}

@@ -1,0 +1,19 @@
+2 '^' uncut against made anew at every visit: largest difference 0.0e+00
+2 '=' uncut against made anew at every visit: largest difference 0.0e+00
+2 '!' uncut against made anew at every visit: largest difference 0.0e+00
+2 '#' uncut against made anew at every visit: largest difference 0.0e+00
+2 '%' uncut against made anew at every visit: largest difference 0.0e+00
+3 the second room opens: steps of the old order that still hold 12 of 18 (12 expected), a full round of four in every home True, food where it was True
+   the twelve looks: most alike pair 0.49; red blue yellow among themselves 0.25
+4 '=' who knows the law  belly 1.000, first other thing right 1.000
+4 '=' who knows nothing  belly 0.999, first other thing right 0.514
+4 '!' who knows the law  belly 1.000, first other thing right 1.000
+4 '!' who knows nothing  belly 0.999, first other thing right 0.513
+4 '#' who knows the law  belly 1.000, first other thing right 1.000
+4 '#' who knows nothing  belly 0.997, first other thing right 0.346
+4 '%' who knows the law  belly 1.000, first other thing right 1.000, first time after the word 1.000
+4 '%' who knows nothing  belly 0.999, first other thing right 0.518, first time after the word 0.516
+5 '=' the child as it is, an hour and a half, 24 copies: belly 0.997, first other thing right in the second half 0.722 (standard error 0.022) | 127 s
+5 '!' the child as it is, an hour and a half, 24 copies: belly 0.997, first other thing right in the second half 0.744 (standard error 0.026) | 237 s
+5 '#' the child as it is, an hour and a half, 24 copies: belly 0.972, first other thing right in the second half 0.396 (standard error 0.028) | 288 s
+5 '%' the child as it is, an hour and a half, 24 copies: belly 0.997, first other thing right in the second half 0.465 (standard error 0.018), first time after the word 0.532 of 344 | 328 s

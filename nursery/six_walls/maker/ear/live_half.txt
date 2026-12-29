@@ -1,0 +1,5 @@
+2026-12-30 03:38:03 ['half', '120', '768', '1', 'one5_yIL892ADGHKNPRJm_4283_u300,one5_yIL892ADGHKNPRJm_4284_u300,one5_yIL892ADGHKNPRJm_4285_u300,one5_yIL892ADGHKNPRJm_4286_u300', 'eye_t21.pt', 'ear_1.pt'] step 0.00015 old 0.5 words to live with 223 in the exam 23 | card 0.04
+03:38:20    0 |     0.0 days of looks a brain | real 9 0.592 0.531 0.566 0.608 mean 0.574 | real 8 0.697 0.710 0.726 0.671 mean 0.701 | childhood 0.728 (+0.000), worst D+0.00 A+0.00 9+0.00 | 17 s
+03:41:28   10 |     5.7 days of looks a brain | real 9 0.617 0.545 0.579 0.650 mean 0.598 | real 8 0.720 0.724 0.731 0.702 mean 0.719 | childhood 0.730 (+0.002), worst 9-0.01 K-0.01 I-0.01 | 205 s
+03:45:06   20 |    11.4 days of looks a brain | real 9 0.619 0.545 0.578 0.650 mean 0.598 | real 8 0.723 0.725 0.730 0.711 mean 0.722 | childhood 0.726 (-0.002), worst K-0.02 9-0.01 2-0.01 | 423 s
+03:45:43

@@ -1,0 +1,16 @@
+mode 0 seed 2003 day 0.6 | familiar fancy 0.914 hand 0.724 | new fancy 0.985 hand 0.966 | never fancy 0.216 hand 0.122 | level 0.20 0.33 | quiet passed 0.000 loud 0.00 | fancysame 0.901 0.984
+wall seed 2003 day 0.6 familiar 0.663 new 0.903
+mode 0 seed 2003 day 1 | familiar fancy 0.969 hand 0.962 | new fancy 0.908 hand 0.917 | never fancy 0.057 hand -0.026 | level 0.21 0.28 | quiet passed 0.000 loud 0.00 | fancysame 0.964 0.898
+wall seed 2003 day 1 familiar 0.867 new 0.853
+mode 0 seed 2003 day 2.6 | familiar fancy 0.857 hand 0.584 | new fancy 0.968 hand 0.626 | never fancy 0.091 hand 0.047 | level 0.18 0.31 | quiet passed 0.000 loud 0.00 | fancysame 0.834 0.965
+wall seed 2003 day 2.6 familiar 0.538 new 0.578
+mode 0 seed 2003 day 3 | familiar fancy 0.936 hand 0.462 | new fancy 0.977 hand 0.510 | never fancy 0.187 hand 0.078 | level 0.20 0.32 | quiet passed 0.000 loud 0.00 | fancysame 0.926 0.974
+wall seed 2003 day 3 familiar 0.424 new 0.469
+mode 0 seed 2003 day 9.6 | familiar fancy 0.805 hand 0.091 | new fancy 0.980 hand 0.099 | never fancy 0.106 hand 0.007 | level 0.18 0.35 | quiet passed 0.000 loud 0.00 | fancysame 0.778 0.978
+wall seed 2003 day 9.6 familiar 0.045 new 0.126
+mode 0 seed 2003 day 10 | familiar fancy 0.874 hand 0.029 | new fancy 0.948 hand 0.031 | never fancy 0.159 hand 0.046 | level 0.22 0.29 | quiet passed 0.000 loud 0.00 | fancysame 0.857 0.943
+wall seed 2003 day 10 familiar 0.040 new 0.041
+mode 0 seed 2003 day 29.6 | familiar fancy 0.776 hand 0.002 | new fancy 0.954 hand 0.030 | never fancy 0.071 hand -0.004 | level 0.17 0.35 | quiet passed 0.000 loud 0.00 | fancysame 0.743 0.948
+wall seed 2003 day 29.6 familiar 0.083 new 0.093
+mode 0 seed 2003 day 30 | familiar fancy 0.865 hand 0.003 | new fancy 0.953 hand -0.020 | never fancy 0.201 hand -0.004 | level 0.23 0.29 | quiet passed 0.000 loud 0.00 | fancysame 0.858 0.948
+wall seed 2003 day 30 familiar 0.012 new 0.091

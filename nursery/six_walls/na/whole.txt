@@ -1,0 +1,3 @@
+03:35:31 food sheets 64 dice 7 lives 120
+  nine pairs 0.69 0.76 0.85 0.63 0.82 | place with thing 0.57 0.62 0.65 0.56 0.71 | shape x colour 0.66 0.83 0.79 0.74 0.83 | three at once 0.33 0.36 0.40 0.33 0.39 03:36:14
+  childhood 16 rooms 0.72 0.68 0.77 0.74 0.80 03:37:16

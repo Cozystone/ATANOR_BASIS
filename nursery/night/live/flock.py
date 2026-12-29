@@ -1,11 +1,12 @@
 """All copies of the child awake side by side in ONE process (12-30 02:15; walker2.py gave every copy a process of its own and filled the machine's memory).  Each copy lives its own uncut life, one look a second: its belly, quick memory and what it felt last go on from call to call.
 python night/live/flock.py PIPE COPIES DICE THREADS"""
-import os, sys, io; ARG = sys.argv[1:]; os.environ['CPU'] = '1'; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.argv = ['x', '-']
+import os, sys, io; ARG = sys.argv[1:]; os.environ['CPU'] = '1'; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.argv = ['x', '-']; FOOD = os.environ.get('FOOD') == '1'
+if FOOD: sys.path.append('../na_check'); import gift      # na's gift of 12-30: a memory sheet is trusted by how well it foretold food in this life
 import torch; torch.set_num_threads(int(ARG[3]))
 import numpy as np, plain_5 as J, infant2 as I, roomsS, roomM, roomsQ, roomW, roomX, room8n, roomR, roomN, roomL, roomT, roomF, roomO, roomE_field, roomE_craft, dreamroom
 for x in os.environ.get('ROOMFILES', '').split(','): x and __import__(x)
 from multiprocessing.connection import Client
-OP = 1901858568; DEV, A, K, D = I.DEV, I.A, I.K, I.D; c = Client(ARG[0], family='AF_PIPE'); M, DICE = int(ARG[1]), int(ARG[2]); g = torch.Generator(device=DEV).manual_seed(DICE); torch.manual_seed(DICE); st, store, felt = J.fresh(M, 1, opts=OP), torch.full((M,), .5), torch.zeros(M, 17); c.send('up')
+OP = gift.OP if FOOD else 1901858568; DEV, A, K, D = I.DEV, I.A, I.K, I.D; c = Client(ARG[0], family='AF_PIPE'); M, DICE = int(ARG[1]), int(ARG[2]); g = torch.Generator(device=DEV).manual_seed(DICE); torch.manual_seed(DICE); st, store, felt = J.fresh(M, 1, opts=OP), torch.full((M,), .5), torch.zeros(M, 17); c.send('up')
 with torch.no_grad():
     while True:
         got = c.recv()
@@ -25,6 +26,6 @@ with torch.no_grad():
                     if torch.is_tensor(w.lamp): lamp[ix] = w.lamp.float()
                 lg, v_, _, st = J.beat(p, look[:, None], sto[:, None], lamp[:, None], snd[:, None], felt[:, None], st, OP); lp = lg.reshape(M, A).log_softmax(1); a = torch.multinomial(lp.exp(), 1, generator=g)[:, 0]; x = torch.cat([look.flatten(1), snd, sto[:, None], lamp[:, None], felt], 1); r, s, ok, pr, e = torch.zeros(M), torch.zeros(M), torch.zeros(M), torch.zeros(M), torch.zeros(M, dtype=torch.long)
                 for ix, w in ws: r_, e_, ok_, pr_, _ = w.step(a[ix]); r[ix] = r_.float(); e[ix] = e_; ok[ix] = ok_.float(); pr[ix] = pr_.float(); s[ix] = (w.savour if hasattr(w, 'savour') else r_).float(); fed[ix] += (w.store <= .2001).float()
-                felt = J.felt_of(look, e, a, s, al); line.append(torch.cat([x, torch.stack([a.float(), r, s, lp.gather(1, a[:, None])[:, 0], letter, ok, pr, v_.reshape(M)], 1)], 1))
+                felt = J.felt_of(look, e, a, s, al); line.append(torch.cat([x, torch.stack([a.float(), r, s, lp.gather(1, a[:, None])[:, 0], letter, ok, pr, v_.reshape(M)], 1), *([st[5].reshape(M, -1)[:, J.GB:2 * J.GB]] if FOOD else [])], 1))
             for ix, w in ws: store[ix] = w.store.float()
         c.send((torch.stack(line, 1).numpy(), fed.numpy()))

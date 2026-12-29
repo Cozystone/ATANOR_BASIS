@@ -1,0 +1,14 @@
+WORK\maker\eye\eye.py:30: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  loss = all_ + near; opt.zero_grad(); loss.backward(); opt.step(); sch.step(); ok = (w.argmax(2).view(-1) == three).float().mean(); mean = [m * .98 + .02 * float(x) if u > 1 else float(x) for m, x in zip(mean, (all_, near, ok))]
+02:18:44 step 500 which of all 3.84 which of the three 0.34 right of three (learning films) 0.888 12 s
+02:18:55 step 1000 which of all 3.79 which of the three 0.34 right of three (learning films) 0.890 23 s
+02:19:06 step 1500 which of all 3.72 which of the three 0.33 right of three (learning films) 0.895 35 s
+02:19:18 step 2000 which of all 3.61 which of the three 0.32 right of three (learning films) 0.899 46 s
+02:19:29 step 2500 which of all 3.58 which of the three 0.32 right of three (learning films) 0.902 58 s
+02:19:41 step 3000 which of all 3.56 which of the three 0.32 right of three (learning films) 0.902 69 s
+02:19:52 step 3500 which of all 3.53 which of the three 0.32 right of three (learning films) 0.905 80 s
+02:20:04 step 4000 which of all 3.51 which of the three 0.31 right of three (learning films) 0.907 92 s
+02:20:17 step 4500 which of all 3.50 which of the three 0.32 right of three (learning films) 0.905 105 s
+02:20:29 step 5000 which of all 3.49 which of the three 0.31 right of three (learning films) 0.907 118 s
+GPU GB 0

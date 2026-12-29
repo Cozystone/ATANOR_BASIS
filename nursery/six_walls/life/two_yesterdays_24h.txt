@@ -1,0 +1,1 @@
+1 the room, one hour, 24 copies: belly 0.996, hurt 0.0302 a look, red 0.32 blue 0.32 yellow 0.32 rest 0.04, food moved 115 times | 22 s

@@ -1,0 +1,5 @@
+2026-12-30 01:25:21 copies 240 | true calls: 1st, 2nd, first 14
+one5_yIL892ADGHKNPRJm_4286_u300              right after the visit 0.90 0.92 0.95 | after 290 quiet looks 0.75 0.86 0.91
+mix2_yIL892ADGHKNPRJm_4286_u268              right after the visit 0.98 0.98 1.00 | after 290 quiet looks 0.92 0.97 0.98
+sib1_yIL892ADGHKNPRJm_4286_u24               right after the visit 0.58 0.70 0.90 | after 290 quiet looks 0.06 0.20 0.77
+01:26:41

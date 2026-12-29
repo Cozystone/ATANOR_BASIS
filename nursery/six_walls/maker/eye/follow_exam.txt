@@ -1,0 +1,7 @@
+02:12:59 clips looked at 320 kept 199 16 s
+02:13:14 clips looked at 640 kept 394 32 s
+END kept 500 of 832 looked at; next SKIP 832 | seconds followed: middle 10.0 mean 8.2 whole clip 0.65 | 41 s
+[h264 @ 000001e8228cf540] mmco: unref short failure
+[h264 @ 000001e837798dc0] mmco: unref short failure
+[h264 @ 000001e81f2a1200] mmco: unref short failure
+[h264 @ 000001e81f2a1200] mmco: unref short failure
