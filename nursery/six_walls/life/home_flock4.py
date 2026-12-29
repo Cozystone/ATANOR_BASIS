@@ -22,7 +22,8 @@ if GRID:
     for i_, x_ in enumerate(GRID):
         kv_ = {q.split('=')[0]: type(getattr(HL.Load, q.split('=')[0]))(float(q.split('=')[1])) for q in x_.split()}
         for j_ in range(2): k_ = chr(0xE000 + 2 * i_ + j_); I.WORLDS[k_] = type('Grid', (HL.Load,), dict(kv_, SPEAKS=not j_)); I.FLOOR[k_] = .5; LET += k_
-from multiprocessing.connection import Client; import importlib.util as U_; q_ = U_.spec_from_file_location('speech_mouth', S_ + 'mouth/speech_mouth.py'); Sp = U_.module_from_spec(q_); q_.loader.exec_module(Sp); CARD and (I.WORLDS['^'](1, torch.Generator(device=I.DEV).manual_seed(0), True), torch.set_default_device('cuda')); ECHO, HOLD = os.environ.get('ECHO', '1') == '1', os.environ.get('HOLD') == '1'      # HOLD=1: a learner that wants the memories too (home_life10.py)
+from multiprocessing.connection import Client; import importlib.util as U_; q_ = U_.spec_from_file_location('speech_mouth', S_ + 'mouth/speech_mouth.py'); Sp = U_.module_from_spec(q_); q_.loader.exec_module(Sp); CARD and (I.WORLDS['^'](1, torch.Generator(device=I.DEV).manual_seed(0), True), torch.set_default_device('cuda')); LAID = os.environ.get('LAID', '1') == '1'      # LAID=0: a word that comes with the lamp (somebody tells her where to go) is not laid as the name of what she has just touched (mend 1 of design_mesh.json)
+ECHO, HOLD = os.environ.get('ECHO', '1') == '1', os.environ.get('HOLD') == '1'      # HOLD=1: a learner that wants the memories too (home_life10.py)
 class Trial:      # a door of our own: one brain, nothing learnt but the mouth's six numbers
     def __init__(s):      # a birth: home, 4283.., a file, or  load1/d8.pt#3 : the fourth copy of a run of mine, with the memory of the child
         s.left = int(ARG[1]) // 64; one = lambda b_: {k: v.float().cpu() for k, v in J.load([b_ if b_.endswith('.pt') else f"out/snap/one5_yIL892ADGHKNPRJm_{'4286' if b_ in ('home', 'base') else b_}_u300.pt"]).items()}; all_ = []; base_ = one('base')
@@ -43,7 +44,7 @@ ROWS, t0_ = [], time.time()
 def tell_(): c_ = lambda x: x.view(NB, len(LET), LIV).clone().cpu(); ROWS.append(({k: c_(v).sum(2) for k, v in VT.items()}, {k: c_(v).sum(2) for k, v in T_.items()}, c_(T_['belly'] / T_['looks']))); [v.zero_() for v in VT.values()]
 def told_all():
     f_ = lambda x: '%.2f' % float(x); r_ = lambda a_, b_: f_(a_ / b_) if float(b_) > 10 else '-'; V_, L_, _ = ROWS[-1]; nm = lambda i: (GRID[i // 2] + (' mute' if i % 2 else '')) if GRID else LET[i]; six = VO.th.view(NB, len(LET), LIV, 6).mean(2).cpu()
-    print(time.strftime('%T'), '| lives a letter', LIV, '| looks a part', EACH * 64, '| dice', DICE, '|', os.environ.get('LOAD', ''), '| echo', int(ECHO), f'| {time.time() - t0_:.0f} s'); print('   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | the six numbers')
+    print(time.strftime('%T'), '| lives a letter', LIV, '| looks a part', EACH * 64, '| dice', DICE, '|', os.environ.get('LOAD', ''), '| echo', int(ECHO), '| told words laid', int(LAID), f'| {time.time() - t0_:.0f} s'); print('   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | the six numbers')
     for b in range(NB):
         q = torch.stack([R_[2][b] for R_ in ROWS[len(ROWS) // 3:]]).mean(0); print(' ', BIRTHS[b], 'with her memory' if BIRTHS[b] == 'home' or '#' in BIRTHS[b] else 'newborn memory', '| from a third on: ' + ' | '.join(f"{nm(i)} {f_(q[i].mean())} (+-{f_(q[i].std() / LIV ** .5)})" for i in range(len(LET))))
         for i in range(len(LET)): v = lambda q: V_[q][b, i]; print(f"   {nm(i)} | {' '.join(f_(R_[1]['belly'][b, i] / R_[1]['looks'][b, i]) for R_ in ROWS)} | {r_(v('said'), v('looks'))} | {r_(v('und'), v('said'))} | {r_(v('right'), v('said'))} | {r_(v('under'), v('looks'))} | {r_(v('undersaid'), v('under'))} {r_(v('underfood'), v('undersaid'))} | {r_(v('near'), v('looks'))} | {r_(v('openthere'), v('open'))} | {r_(L_['food'][b, i], L_['looks'][b, i])} | {r_(L_['rest'][b, i], L_['looks'][b, i])} | {' '.join('%.1f' % float(x) for x in six[b, i])}", flush=True)
@@ -70,7 +71,7 @@ with torch.no_grad():
                     w.sense(); look[ix] = w.look.float(); sto[ix] = w.store.float(); al[ix] = w.alive.float()
                     if torch.is_tensor(w.sound): snd[ix] = w.sound.float()
                     if torch.is_tensor(w.lamp): lamp[ix] = w.lamp.float()
-                echo = OWN * (snd.abs().sum(1) == 0).float()[:, None]; heard = snd + echo; quiet_ = torch.zeros(M, dtype=torch.bool) if DEAF is None else DEAF; heard, lamp = heard * ~quiet_[:, None], lamp * ~quiet_
+                lamp0 = lamp.clone(); echo = OWN * (snd.abs().sum(1) == 0).float()[:, None]; heard = snd + echo; quiet_ = torch.zeros(M, dtype=torch.bool) if DEAF is None else DEAF; heard, lamp = heard * ~quiet_[:, None], lamp * ~quiet_
                 if BLANK is not None: st = tuple(torch.where(BLANK.view(B1, B2, *[1] * (x.dim() - 2)), b_, x) for x, b_ in zip(st, born_))
                 lg, v_, _, st = J.beat(p, V1(look), V1(sto), V1(lamp), V1(heard), V1(felt), st, OP); lp = lg.reshape(M, A).log_softmax(1); a = torch.multinomial(lp.exp(), 1, generator=g)[:, 0]; x = torch.cat([look.flatten(1), heard, sto[:, None], lamp[:, None], felt], 1); r, s, ok, pr, e = torch.zeros(M), torch.zeros(M), torch.zeros(M), torch.zeros(M), torch.zeros(M, dtype=torch.long)
                 if LOT is not None: a = torch.where(LOT & (a < K), torch.randint(0, K, (M,), generator=gv), a)
@@ -78,7 +79,7 @@ with torch.no_grad():
                 for ix, w in ws:
                     if hasattr(w, 'hear'): on_[ix], arms_[ix], hush[ix] = True, w.held, w.mute
                 if on_.any():
-                    say_, sound_ = VO.look(st[0].reshape(M, -1).float(), p['gate.weight'][:, :2].float().repeat_interleave(B2, 0), p['gate.bias'][:, :2].float().repeat_interleave(B2, 0), lg.reshape(M, A).float(), look, felt, snd, sto, GAIN, gv, on_, hush); GAIN = torch.where(on_, 0., GAIN); OWN = sound_[:, 0].float() * say_[:, :1] * float(ECHO)
+                    say_, sound_ = VO.look(st[0].reshape(M, -1).float(), p['gate.weight'][:, :2].float().repeat_interleave(B2, 0), p['gate.bias'][:, :2].float().repeat_interleave(B2, 0), lg.reshape(M, A).float(), look, felt, snd if LAID else snd * (lamp0 == 0).float()[:, None], sto, GAIN, gv, on_, hush); GAIN = torch.where(on_, 0., GAIN); OWN = sound_[:, 0].float() * say_[:, :1] * float(ECHO)
                     for ix, w in ws:
                         if hasattr(w, 'hear'):
                             w.hear(say_[ix, 0], sound_[ix, 0])

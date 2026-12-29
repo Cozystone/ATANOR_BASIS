@@ -1878,6 +1878,30 @@ beside: minds without a mind: z, always the odd one out .69; l, a table of eight
 **What I think it means.**  On the kinds we practised on, a day gave +.07 to +.11.  Those were kinds in which the brain already had most of what is needed ; what we saw grow was an ability being sharpened, not a new one.  A room that needs a new way of putting things together takes this brain some thousands of steps (12-27: 5,000 steps on that room alone, z .84, l .97), and one life of two days does not give that many clean ones.  People do not learn such things by many small pushes either: what happened once is kept at once, and sleep hands it on.  Our quick memory has one place and writes over it.  So the next road to growth is not a stronger push.  It is a quick memory in which every scene has an address of its own, and the night, which already works, to carry what it holds into the links.
 
 
+## 12-30, 06:13 (Korean time ; 16:13 New York): beside the verdict.  The verdict stays NO ; my first reading of it was half wrong
+
+The five things to be laid beside the verdict had been fixed before it was read.  The first of them is the count "made to pick one", with rest told apart (na, same sheet 610002, 2,000 lives ; read again by the lead on another sheet, 515123, 1,000 lives, the same copy by copy):
+
+| copies | z: as done / made to pick | l: as done / made to pick | rests in l (when hungry) |
+|---|---|---|---|
+| the brain at birth | .70 / .70 | .69 / .70 | .04 (0) |
+| eight that lived l first, after two days | .68 / .68 | .70 / **.87** (.85 to .90, all eight) | .24 (0) |
+| eight that lived z first, after two days | .67 / .67 | .67 / .69 | .05 (0) |
+| eight that lived only old rooms | .70 / .70 | .67 / .70 | .10 (0) |
+| the eight of l after two more days in z | .63 / .64 | .70 / **.87** | .25 (0) |
+| eight that lived z, then l | .67 / .67 | .67 / **.82** (.77 to .84, all eight) | .24 (0) |
+| four that lived old rooms, then l | .70 / .70 | .80 / **.87** | .10 (0) |
+
+**In l the rule was learnt, by all twenty copies that lived there and by none of the twenty-eight that did not, and it was still there two days later.**  It did not show because a child that knows is full, a full child rests, and this exam counts a rest as a mistake: the exam punished the child that had learnt.  A table of eight cells without any mind has 1.00 there.
+
+**In z nothing was learnt, and it starved**: right .46 of the time on the first day, .24 on the second ; its belly at the floor .46, then .75 of the time.  Whether the rule is too weak or the child too hungry this test does not say.
+
+This does not turn the verdict, because the count was fixed beforehand as "what it did", and z had to stand first.  And the second question gets no yes either: l after z came to .82, l first to .87, l after old rooms to .87.  Nothing here grew easier.
+
+*What I wrote at 06:10, "a truly new ability was not learnt while living", is wrong for l and stands for z.*
+
+**A second strict test is being written** (na writes the line, the lead does not see which rooms): the count is "made to pick one", frozen now ; two kinds this brain never lived, drawn by lot from those in which the brain at birth can feed itself ; the child is the joined one.  It will be called the second attempt.
+
 ## 12-30, 05:40 to 06:10 (Korean time): one minute outside rubs the names of home out of the quick memory ; a quiet home pushes the brain almost only by a lesson no act listens to
 
 *All of this is practice on copies unless it says otherwise.  The home child's own links are unchanged.*

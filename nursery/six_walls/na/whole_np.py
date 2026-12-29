@@ -17,6 +17,12 @@ def codes(names, wide, few, seed=1):      # -> list of functions scene -> (n, 3,
                 h = 1.
                 for c in se: h = h * np.where(on[c], np.maximum(x[c] @ Rs[c].T, 0), 1.)
                 k = max(int(wide * few), 1); th = np.partition(h, -k - 1, -1)[..., -k - 1:-k]; return u(np.maximum(h - th, 0))
+        elif nm[0] == 'H':      # the product of its senses, folded by lot onto WIDE cells with signs drawn by lot (a sketch: keeps how alike two scenes are)
+            se = nm.split(':')[1]; tot = int(np.prod([NUM[c] for c in se])); at, sg = r.integers(0, wide, tot), r.choice([-1., 1.], tot); F_ = np.zeros((tot, wide)); F_[np.arange(tot), at] = sg
+            def f(x, se=se, F_=F_):
+                q = x[se[0]]
+                for c in se[1:]: q = (q[..., :, None] * x[c][..., None, :]).reshape(*q.shape[:-1], -1)
+                return q @ F_
         else:
             def f(x, nm=nm):
                 q = x[nm[0]]

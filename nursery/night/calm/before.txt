@@ -75,3 +75,18 @@ Arms: k p r w lived, no old room: 1-2 as c1 | 3-4 @kept@nofeel | 5-6 @still | 7-
 Lines: A the call (called2.py as always): 9-14 all six at .80 or more.  B learning: the mean rise of k p r w over birth in 5-6, and in 7-8, at least eight tenths of that in 1-2.  C @kept@nofeel does not cost learning: 3-4 at least nine tenths of 1-2.  D childhood: no copy under -.005.
 If A and B hold: the core stands still while living, and that goes into the joined child.  If A holds and B does not: the core is kept more tightly, not still.  If A fails: memory's place is not the whole of it.
 I expect A 7 in 10, B 5 in 10, C 6 in 10, D 8 in 10.
+
+c6 (lead, written 06:15, before it starts ; kept_life.py, dice 77, 16 parts = two days of 768 visits, sheet 515125 ; z and l were opened by the strict test at 06:04 and are practice rooms from now on)
+Why: 1. In the strict test the copies in z sat with an empty belly three quarters of the time and learnt nothing (made to pick: .70 -> .67).  Does a child that is fed a little by somebody (.02 a look, only while living) learn it?  2. Which day goes into the joined child?  k p r w are kinds it half knows ; l is a rule it does not know: twenty of twenty copies learnt it by the strict rule (.70 -> .82 to .90).  Does it still learn it without the lesson of feeling, and with a core that stands still?
+Arms: z: 1-2 as in the strict test | 3-4 the same, fed | 5-6 +news@kept@nofeel | 7-9 the same, fed.     l: 10-11 as in the strict test | 12-13 +news@kept@nofeel | 14-16 the same with the core still.
+Count: made to pick one (night/strict/two_counts.py), sheet 515126, 1,000 lives, after one and two days ; 'right' and rest beside it.
+Lines: z: 'an empty belly keeps it from learning' if all five fed copies are at least .05 above birth after two days and none of the four hungry ones is.  If the fed do not rise either, z is beyond two days of this brain, belly or not.
+       l: a day's rule may go into the joined child only if every copy of it stands at .80 or more after two days.  If 12-13 do and 14-16 do not: the core is not made to stand still, it is slowed.  If 12-13 do not: the lesson of feeling stays, only the reliving is mended.
+I expect: z fed 4 in 10 ; 12-13 6 in 10 ; 14-16 5 in 10.
+
+c7 (lead, written 06:20, before it starts ; kept_life.py, dice 79, 12 parts at home only, sheet 515127)
+Why: a home in which food goes round one set way ; does the day that keeps the call (@kept@nofeel, c4) also leave the day in the links, or did we take away the very lesson that wrote it?  One of the designers (checks/design_less.json) fears the second.
+Arms: < food goes round red yellow blue, [ the other way: 1-2 +news | 3-6 +news@kept@nofeel | 7-10 the same with the core still | 11-12 +news@still.  No outings, nobody calls.
+Lines: words: called2.py as always, polite from the second call on .80 or more, hungry .88 or more, in every one of 3-6 (and of 7-10).  Day: order.py, newborn memory: in 3-6 (and in 7-10) every [ above every <, and right on its own way .80 or more in every copy (birth .63 and .49).  Rest .15 or less ; childhood not under -.005.
+If 3-6 keep the words and lose the day: the night must bring the day (ga's law), or the four directions of design_less are closed instead of the whole lesson.
+I expect: words 3-6 8 in 10, day 3-6 5 in 10 ; words 7-10 9 in 10, day 7-10 4 in 10.

@@ -1,0 +1,13 @@
+links /one1/d32.pt#0 with the board of pairs [1]  child 4286, memory empty | 24 copies, dice 2, 3 looks a visit, named while she holds it | looks alike at most 0.39, words alike at most 0.78 (cos, their mean taken off)
+ 3 words, each named  1 times | comes when called 0.56 (last 0.81, early 0.47) | says by the mirror 0.74 (last 0.67, early 0.79; lot 0.33) | the hung sheet 1.00 (last 1.00, early 1.00) | 1 s
+ 3 words, each named  3 times | comes when called 0.48 (last 0.64, early 0.40) | says by the mirror 0.60 (last 0.71, early 0.54; lot 0.33) | the hung sheet 1.00 (last 1.00, early 1.00) | 1 s
+ 3 words, each named 10 times | comes when called 0.48 (last 0.56, early 0.45) | says by the mirror 0.61 (last 0.67, early 0.58; lot 0.33) | the hung sheet 1.00 (last 1.00, early 1.00) | 1 s
+ 3 words, each named 30 times | comes when called 0.53 (last 0.62, early 0.49) | says by the mirror 0.64 (last 0.75, early 0.54; lot 0.33) | the hung sheet 1.00 (last 1.00, early 1.00) | 3 s
+ 6 words, each named  1 times | comes when called 0.42 (last 0.53, early 0.36) | says by the mirror 0.26 (last 0.42, early 0.27; lot 0.17) | the hung sheet 1.00 (last 1.00, early 1.00) | 3 s
+ 6 words, each named  3 times | comes when called 0.42 (last 0.46, early 0.37) | says by the mirror 0.26 (last 0.21, early 0.27; lot 0.17) | the hung sheet 1.00 (last 1.00, early 1.00) | 4 s
+ 6 words, each named 10 times | comes when called 0.47 (last 0.54, early 0.44) | says by the mirror 0.35 (last 0.33, early 0.33; lot 0.17) | the hung sheet 1.00 (last 1.00, early 1.00) | 5 s
+ 6 words, each named 30 times | comes when called 0.37 (last 0.37, early 0.33) | says by the mirror 0.28 (last 0.17, early 0.29; lot 0.17) | the hung sheet 1.00 (last 1.00, early 1.00) | 8 s
+12 words, each named  1 times | comes when called 0.37 (last 0.39, early 0.38) | says by the mirror 0.13 (last 0.08, early 0.12; lot 0.08) | the hung sheet 0.98 (last 1.00, early 0.96) | 10 s
+12 words, each named  3 times | comes when called 0.37 (last 0.44, early 0.34) | says by the mirror 0.15 (last 0.25, early 0.17; lot 0.08) | the hung sheet 1.00 (last 1.00, early 1.00) | 12 s
+12 words, each named 10 times | comes when called 0.28 (last 0.22, early 0.29) | says by the mirror 0.14 (last 0.12, early 0.20; lot 0.08) | the hung sheet 1.00 (last 1.00, early 1.00) | 14 s
+12 words, each named 30 times | comes when called 0.26 (last 0.31, early 0.22) | says by the mirror 0.15 (last 0.25, early 0.14; lot 0.08) | the hung sheet 1.00 (last 1.00, early 1.00) | 20 s

@@ -1,5 +1,21 @@
-Traceback (most recent call last):
-  File "WORK\memory_seat\cell_back.py", line 13, in <module>
-    for i in ([int(c) for c in w.split(',')] if w else range(len(x))): t = E.one(E.widened(x[i])).to(DEV)[None]; rows += [t, torch.where(PUT, birth, t), torch.where(PUT, t, birth)]; names += [f'{os.path.basename(os.path.dirname(p))}/{os.path.basename(p)}#{i} whole', f'   {",".join(G)} as at birth', f'   only {",".join(G)} changed']
-                                                                                 ^^^^^^^^^
-AttributeError: module 'engine' has no attribute 'widened'
+06:14 sheet 515101 lives 200 800 | links put back 120912 of 281682
+birth                              childhood 0.750 (+0.000) worst D+0.00 A+0.00 9+0.00 | k 0.676 (+0.000) p 0.610 (+0.000) r 0.697 (+0.000) w 0.597 (+0.000)
+c1/d8.pt#0 whole                   childhood 0.749 (-0.001) worst y-0.01 L-0.01 H-0.01 | k 0.680 (+0.004) p 0.614 (+0.004) r 0.708 (+0.011) w 0.607 (+0.010)
+   cell as at birth                childhood 0.750 (+0.000) worst R-0.00 y-0.00 D-0.00 | k 0.676 (-0.000) p 0.613 (+0.003) r 0.703 (+0.006) w 0.603 (+0.006)
+   only cell changed               childhood 0.748 (-0.002) worst G-0.02 9-0.01 L-0.01 | k 0.679 (+0.003) p 0.612 (+0.001) r 0.701 (+0.004) w 0.603 (+0.006)
+c1/d8.pt#1 whole                   childhood 0.748 (-0.002) worst L-0.03 G-0.02 H-0.01 | k 0.684 (+0.008) p 0.620 (+0.010) r 0.714 (+0.017) w 0.612 (+0.014)
+   cell as at birth                childhood 0.750 (-0.000) worst K-0.01 y-0.00 H-0.00 | k 0.679 (+0.003) p 0.612 (+0.002) r 0.707 (+0.010) w 0.605 (+0.008)
+   only cell changed               childhood 0.747 (-0.003) worst L-0.03 G-0.02 H-0.01 | k 0.681 (+0.005) p 0.614 (+0.003) r 0.703 (+0.006) w 0.606 (+0.009)
+c1/d8.pt#2 whole                   childhood 0.749 (-0.001) worst G-0.02 y-0.01 L-0.00 | k 0.685 (+0.009) p 0.619 (+0.008) r 0.708 (+0.011) w 0.608 (+0.011)
+   cell as at birth                childhood 0.751 (+0.001) worst y-0.00 K-0.00 m-0.00 | k 0.677 (+0.001) p 0.612 (+0.002) r 0.701 (+0.004) w 0.603 (+0.005)
+   only cell changed               childhood 0.749 (-0.001) worst G-0.02 y-0.01 L-0.00 | k 0.682 (+0.006) p 0.617 (+0.007) r 0.703 (+0.006) w 0.607 (+0.010)
+c1/d8.pt#7 whole                   childhood 0.748 (-0.002) worst G-0.02 R-0.01 H-0.01 | k 0.775 (+0.099) p 0.703 (+0.092) r 0.783 (+0.086) w 0.698 (+0.101)
+   cell as at birth                childhood 0.748 (-0.002) worst G-0.02 K-0.01 P-0.00 | k 0.713 (+0.037) p 0.638 (+0.028) r 0.733 (+0.036) w 0.624 (+0.027)
+   only cell changed               childhood 0.752 (+0.002) worst R-0.01 K-0.00 y-0.00 | k 0.736 (+0.060) p 0.668 (+0.057) r 0.747 (+0.050) w 0.663 (+0.066)
+c1/d8.pt#8 whole                   childhood 0.747 (-0.003) worst G-0.02 A-0.01 K-0.01 | k 0.783 (+0.108) p 0.709 (+0.099) r 0.810 (+0.113) w 0.710 (+0.113)
+   cell as at birth                childhood 0.748 (-0.002) worst G-0.02 9-0.01 P-0.00 | k 0.719 (+0.043) p 0.646 (+0.035) r 0.745 (+0.048) w 0.635 (+0.037)
+   only cell changed               childhood 0.750 (-0.000) worst N-0.01 y-0.01 A-0.01 | k 0.743 (+0.067) p 0.671 (+0.061) r 0.747 (+0.050) w 0.658 (+0.061)
+c1/d8.pt#9 whole                   childhood 0.747 (-0.003) worst G-0.02 R-0.02 H-0.01 | k 0.786 (+0.111) p 0.713 (+0.102) r 0.800 (+0.103) w 0.704 (+0.107)
+   cell as at birth                childhood 0.749 (-0.001) worst P-0.01 K-0.00 R-0.00 | k 0.717 (+0.041) p 0.645 (+0.035) r 0.742 (+0.045) w 0.633 (+0.036)
+   only cell changed               childhood 0.751 (+0.001) worst N-0.01 H-0.00 y-0.00 | k 0.754 (+0.079) p 0.681 (+0.070) r 0.764 (+0.067) w 0.671 (+0.074)
+113 s

@@ -1,0 +1,4 @@
+2026-12-30 06:17:31 begins
+touched 145 of 3000; moved by, median 0.6 dots | 27 s
+touched 475 of 3000; moved by, median 0.9 dots | 54 s
+touched 550 of 3000; moved by, median 1.1 dots | 81 s

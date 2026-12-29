@@ -1,0 +1,15 @@
+06:11 lives 1200 sheet 515031 gift pair_learn patches 10 | 437 s
+one5_yIL892ADGHKNPRJm_4286_u300.pt#0 three together: had to take one, last half 0.353, looks 8-16 0.333, by the hand 0.307 | nine pairs: 0.937 0.585 0.824
+d32.pt#0               three together: had to take one, last half 0.349, looks 8-16 0.331, by the hand 0.308 | nine pairs: 0.943 0.594 0.835
+d32.pt#1               three together: had to take one, last half 0.352, looks 8-16 0.332, by the hand 0.311 | nine pairs: 0.945 0.592 0.833
+d32.pt#2               three together: had to take one, last half 0.350, looks 8-16 0.334, by the hand 0.312 | nine pairs: 0.950 0.595 0.848
+d32.pt#3               three together: had to take one, last half 0.353, looks 8-16 0.332, by the hand 0.310 | nine pairs: 0.945 0.597 0.836
+d32.pt#4               three together: had to take one, last half 0.352, looks 8-16 0.335, by the hand 0.307 | nine pairs: 0.945 0.592 0.831
+d32.pt#5               three together: had to take one, last half 0.353, looks 8-16 0.332, by the hand 0.309 | nine pairs: 0.945 0.591 0.834
+d32.pt#6               three together: had to take one, last half 0.355, looks 8-16 0.330, by the hand 0.310 | nine pairs: 0.946 0.593 0.835
+d32.pt#7               three together: had to take one, last half 0.356, looks 8-16 0.335, by the hand 0.313 | nine pairs: 0.944 0.592 0.833
+d32.pt#8               three together: had to take one, last half 0.353, looks 8-16 0.338, by the hand 0.310 | nine pairs: 0.945 0.593 0.838
+d8.pt#0                three together: had to take one, last half 0.355, looks 8-16 0.330, by the hand 0.305 | nine pairs: 0.933 0.587 0.819
+d8.pt#1                three together: had to take one, last half 0.354, looks 8-16 0.331, by the hand 0.305 | nine pairs: 0.938 0.587 0.824
+d8.pt#2                three together: had to take one, last half 0.357, looks 8-16 0.335, by the hand 0.271 | nine pairs: 0.909 0.574 0.775
+d8.pt#3                three together: had to take one, last half 0.358, looks 8-16 0.333, by the hand 0.286 | nine pairs: 0.922 0.576 0.797

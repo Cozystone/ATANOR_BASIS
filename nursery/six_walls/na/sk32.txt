@@ -1,0 +1,8 @@
+WORK\na_check\whole2_np.py:1: RuntimeWarning: Mean of empty slice
+  import whole_np as Wn, sys, itertools, time; n = Wn.n; f = lambda h: ' '.join('%.2f' % h[a:b].mean() for a, b in ((0, 8), (8, 16), (16, 32), (32, 64), *(((64, 128), (128, 256)) if len(h) > 64 else ())))
+HOME\AppData\Roaming\Python\Python313\site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+sketch32       SPN      0.32 0.38 0.51 0.66 0.77 nan | most believed: H:LPS 0.98 LS 0.01 P 0.00 LA 0.00 | 2 s
+sketch32       SCP      0.32 0.36 0.49 0.65 0.77 nan | most believed: H:LLP 1.00 L 0.00 LL 0.00 P 0.00 | 2 s
+sketch32       CAN      0.35 0.42 0.59 0.78 0.88 nan | most believed: H:LAS 0.80 LS 0.13 P 0.02 L 0.01 | 2 s
+sketch32       pair SP  0.37 0.64 0.95 1.00 1.00 nan | most believed: LP 0.58 H:LLP 0.14 P 0.08 L 0.07 | 2 s

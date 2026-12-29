@@ -1,0 +1,5 @@
+room: waiting, place 4 of 4 (89 of 116 GB committed, card 7.3 GB)
+room: in (102 of 116 GB committed, card 10.2 GB, need 3.5/3)
+06:18:53 START lives 16 orders 4 sheet 99551 kinds R9A8P2 12 days of 128 keeps [3.0] patches ['L', 'P', 'LL', 'LP', 'LA', 'LS', 'PA', 'PS', 'LE', 'PE'] food on cuda
+one table 2043663 numbers a child, for ever
+    06:19:12 look 100 of 1824
