@@ -1670,12 +1670,14 @@ When the world turns round after four days (what hurt now feeds), asked three ni
 | moments of the day kept until bedtime (seed 203) | 11 of 12, on the line ; hurt 1.9 times in the first 128 looks against 1.7 | −.016 after seven nights |
 | **nothing kept, dreamt rooms (seed 207)** | **6 of 12: missed** | −.013 |
 | the same with the push filtered by `turn` (seed 207 again, a second try, so practice) | 12 of 12 | −.005 |
+| **nothing kept, filtered by `turn`, a fresh seed (211), same line** | **12 of 12: passed** (one, two, three nights after the turn: 8, 12, 12) | +.001, twelve brains |
+| moments kept, filtered by `turn` (memory, seed 203 read again, practice) | 12 of 12 (7, 11, 12) | +.001 |
 
 Other births, nothing kept (seed 209): 4283 ten of twelve, one short of the line, 4284 and 4285 twelve of twelve ; childhood −.004 −.011 −.015.  life read twelve brains of the *first* form with its own ruler: still comes when called .82 to .90 (.88 before), still lives at home as before ; so the first form has two names, the second only ga's.
 
-What may be said: a day stays in the links.  It almost works without keeping anything of the day, but it still sways on the day the world changes.
+So the miss belonged mostly to the walker (Adam), not to the law.  What may be said: a day stays in the links, and with the push filtered it does so without keeping anything of the day, also when the world changes ; one name (ga) on that last form.
 
-What it is not.  It says what it learnt yesterday, not that it has grown fond of anything: a taste between two things that feed alike does not survive the night (−.03, −.07), because there is none left to carry over: half of it is gone in five minutes by day.  A mindless table of what fed would pass too.  By day the links were frozen ; day learning and night together are being tried now, and other births.  Given by us: that every night the empty self is taught by today's self ; *when* it sleeps (our clock, not its tiredness), *how much* (sixty steps of 1e-4, one value picked in practice), and in the second form *what it dreams* (ga mixes for it the three things it knows ; the first form remembers its own day instead and pays with a ledger).  Infants keep what they learnt if they sleep after it (Seehagen 2015, from memory).  Family: complementary learning systems (McClelland 1995), generative replay, context distillation (Snell 2022).
+What it is not.  It says what it learnt yesterday, not that it has grown fond of anything: *(mended 04:46)* a taste between two things that feed alike does cross the night: next morning, with nothing in memory, it goes .82 of the time where it leaned when it lay down (fourteen of sixteen pairs).  It is lost again during the next day.  But a twin that was *handed* the same day does the same (.81), so what this shows is that what was lived made it, not that it chose.  A mindless table of what fed would pass too.  By day the links were frozen ; day learning and night together are being tried now, and other births.  Given by us: that every night the empty self is taught by today's self ; *when* it sleeps (our clock, not its tiredness), *how much* (sixty steps of 1e-4, one value picked in practice), and in the second form *what it dreams* (ga mixes for it the three things it knows ; the first form remembers its own day instead and pays with a ledger).  Infants keep what they learnt if they sleep after it (Seehagen 2015, from memory).  Family: complementary learning systems (McClelland 1995), generative replay, context distillation (Snell 2022).
 
 ### Why a child that learns at home lies down: its belly is full (life)
 
@@ -1692,4 +1694,16 @@ Other dice (907), counted to the last digit as the exam counts, 23 rooms: the ho
 ### The home child
 
 Since 04:32 somebody at its door now and then (one move in ten) calls the true name of what has just been moved, while it has not yet found it.  127 moves of food since 02:58, all found again, median three looks, the latest six, belly never under .75.
+
+### Did it, or was it given? A ruler for the third wall (ga, 04:46)
+
+Two things of equal worth.  All day one comes only when the child itself reaches or calls, the other is put into its hand the same number of times while it keeps still ; which is which by lot, turned round for the twin ; half the days end on the one, half on the other.  A night, memory wiped, a full belly, a room never seen: which does it go to first?  Line: its own doing above .70 (chance .50), seven of eight pairs above .50.  A reckoning that remembers everything it did itself: 1.00.  One that counts touches: .56.  **The home child's copy today: .60, not passed** ; it goes to what it touched last (.78 when the day ended on its own, .42 when it ended on the given one) and hardly tells who did it.  In its world so far it made no difference who did.
+
+### The separate sheet of sounds can go (speech, alone so far)
+
+na's inborn board, read backwards, gives names if one foot is added: the sound heard *together with* a touch (as it stood the sheet tied a thing to the sound heard before the hand chose: .47, .56).  Nothing learnt.  In copies of the home child the first name called is that of what its hand wants .95 to 1.00 ; in 400 new lives .85 to .89, as much as the mouth that had been reared for it (.91, .85).  What is out of sight it still cannot call well (.60 ; .27 after another thing was put in its hand).  So the piece hung on from outside, the one breach of "one net, no separate organ", may be taken off again.  na is asked to break this.
+
+### A hole in the chosen rule: at home it forgets to come when called (life)
+
+`turn*5+grow` keeps the sixteen rooms (−.003) and the unmeasured ones, but thirteen copies that lived half a day at home with nobody calling come at once .04 to .72 of the time (.88 before), and asked to pick, .24 to .82.  At home the name of a thing sounds every time it is touched, so "name = go there" may be unlearnt as useless ; not measured yet.  Two mends race now: measuring the axes also in never-lived homes where somebody calls, or dreaming of such homes.  Until one holds, this rule does not go to the home child.  "The old is not lost" only ever means "what we measured is not lost".
 
