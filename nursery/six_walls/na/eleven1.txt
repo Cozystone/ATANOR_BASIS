@@ -1,3 +1,28 @@
 04:13:18 START lives 100 orders 4 sheet 99411 kinds R9A8P2 12 days of 256 keeps [3.0, 9.0] patches ['L', 'P', 'LL', 'LP', 'LA', 'LS', 'PA', 'PS', 'LE', 'PE'] food on cuda
     04:13:45 look 100 of 3360
     04:18:50 look 1536 of 3360
+keep +3 whole | back, looks 1-8: all 0.393 0.454 0.381 0.334 | older half 0.402 0.457 0.383 0.327 | never seen 0.396 0.463 0.387 0.345 | looks 9-16 0.535 0.566 0.472 0.417 never 0.526 0.586 0.471 0.411 | lead -0.003 -0.009 -0.006 -0.011 || if it had to take one: lead -0.009 -0.001 0.001 -0.008, older half -0.003 0.005 -0.001 -0.012
+      end of a day, first half 0.824 0.840 0.800 0.712 second 0.824 0.832 0.807 0.693 | alive at the end 1.000 1.000 1.000 1.000
+       R back 0.391 0.315 0.223 0.275 | never 0.376 0.360 0.221 0.263 | end of its days 0.997 0.996 0.993 0.929
+       9 back 0.407 0.522 0.449 0.348 | never 0.435 0.518 0.477 0.377 | end of its days 0.834 0.817 0.826 0.611
+       A back 0.342 0.474 0.345 0.341 | never 0.349 0.447 0.378 0.390 | end of its days 0.933 0.958 0.955 0.859
+       8 back 0.431 0.525 0.505 0.372 | never 0.409 0.527 0.447 0.344 | end of its days 0.742 0.762 0.618 0.518
+       P back 0.477 0.570 0.440 0.386 | never 0.502 0.592 0.496 0.428 | end of its days 0.867 0.917 0.806 0.779
+       2 back 0.311 0.319 0.322 0.283 | never 0.303 0.330 0.304 0.270 | end of its days 0.569 0.566 0.625 0.519
+       lead by how many days ago (as lived: day 1 .. last): -0.00 +0.01 -0.03 +0.03 -0.03 -0.01 -0.01 -0.05 -0.00 +0.02 -0.04 +0.02
+keep +3 blank | back, looks 1-8: all 0.391 0.448 0.382 0.336 | older half 0.409 0.455 0.387 0.336 | never seen 0.394 0.462 0.383 0.344 | looks 9-16 0.539 0.567 0.475 0.421 never 0.532 0.590 0.477 0.420 | lead -0.003 -0.015 -0.001 -0.008 || if it had to take one: lead -0.004 -0.011 0.003 -0.005, older half 0.014 -0.000 0.005 -0.001
+      end of a day, first half 0.824 0.840 0.800 0.712 second 0.824 0.832 0.807 0.693 | alive at the end 1.000 1.000 1.000 1.000
+keep +3 GATE 11 lines by birth [[False, False, False, False], [False, False, False, False], [True, True, True, True], [True, True, False, True]] | older half 0.006 -0.005 -0.003 -0.018 | later days less first 0.000 -0.007 0.007 -0.019 | all four births NOT
+keep +9 whole | back, looks 1-8: all 0.391 0.452 0.389 0.345 | older half 0.400 0.448 0.385 0.337 | never seen 0.389 0.456 0.390 0.339 | looks 9-16 0.541 0.562 0.470 0.421 never 0.530 0.578 0.467 0.412 | lead 0.002 -0.005 -0.002 0.006 || if it had to take one: lead 0.006 0.003 0.008 0.013, older half 0.012 0.001 0.003 0.011
+      end of a day, first half 0.827 0.838 0.799 0.712 second 0.823 0.834 0.802 0.692 | alive at the end 1.000 1.000 1.000 1.000
+       R back 0.375 0.313 0.225 0.302 | never 0.399 0.362 0.230 0.257 | end of its days 0.997 0.995 0.992 0.928
+       9 back 0.405 0.512 0.456 0.362 | never 0.427 0.513 0.467 0.365 | end of its days 0.834 0.818 0.820 0.607
+       A back 0.352 0.469 0.358 0.348 | never 0.349 0.443 0.388 0.394 | end of its days 0.938 0.956 0.951 0.861
+       8 back 0.435 0.530 0.502 0.379 | never 0.402 0.507 0.449 0.327 | end of its days 0.742 0.763 0.606 0.519
+       P back 0.478 0.564 0.447 0.393 | never 0.469 0.594 0.508 0.406 | end of its days 0.869 0.915 0.808 0.779
+       2 back 0.302 0.322 0.342 0.283 | never 0.288 0.319 0.300 0.283 | end of its days 0.571 0.569 0.627 0.518
+       lead by how many days ago (as lived: day 1 .. last): -0.00 +0.01 -0.03 +0.05 -0.03 -0.01 -0.01 -0.03 +0.01 +0.03 -0.02 +0.04
+keep +9 blank | back, looks 1-8: all 0.386 0.448 0.372 0.336 | older half 0.394 0.452 0.378 0.333 | never seen 0.388 0.456 0.377 0.342 | looks 9-16 0.536 0.564 0.466 0.422 never 0.530 0.586 0.473 0.423 | lead -0.002 -0.008 -0.005 -0.006 || if it had to take one: lead -0.000 0.003 0.003 0.001, older half 0.008 0.007 0.006 0.004
+      end of a day, first half 0.827 0.838 0.799 0.712 second 0.823 0.834 0.802 0.692 | alive at the end 1.000 1.000 1.000 1.000
+keep +9 GATE 11 lines by birth [[False, False, False, False], [False, False, False, False], [True, True, True, True], [True, True, True, True]] | older half 0.011 -0.008 -0.005 -0.001 | later days less first -0.004 -0.005 0.003 -0.020 | all four births NOT
+04:23:49 END 630 s

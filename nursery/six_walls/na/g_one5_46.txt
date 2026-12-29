@@ -1,0 +1,13 @@
+04:25:09
+4 C held  right 0.728 0.728 0.720 0.730 | wiped 0.261 0.133 0.221 0.176 | newborn 0.327 0.326 0.314 0.285 | line 0.490 0.490 0.490 0.490 [True, True, True, True]
+4 C alone right 0.728 0.728 0.720 0.730 | wiped 0.256 0.116 0.194 0.172 | newborn 0.278 0.311 0.412 0.259 | line 0.490 0.490 0.562 0.490 [True, True, True, True]
+4 E held  right 0.926 0.892 0.946 0.988 | wiped 0.202 0.301 0.229 0.281 | newborn 0.174 0.174 0.171 0.311 | line 0.670 0.670 0.670 0.670 [True, True, True, True]
+4 E alone right 0.927 0.893 0.946 0.988 | wiped 0.422 0.377 0.326 0.400 | newborn 0.370 0.252 0.307 0.449 | line 0.670 0.670 0.670 0.670 [True, True, True, True]
+4 S held  right 0.743 0.709 0.708 0.720 | wiped 0.276 0.202 0.200 0.241 | newborn 0.160 0.163 0.160 0.256 | line 0.690 0.690 0.690 0.690 [True, True, True, True]
+4 S alone right 0.758 0.741 0.724 0.762 | wiped 0.295 0.200 0.208 0.265 | newborn 0.165 0.160 0.172 0.335 | line 0.690 0.690 0.690 0.690 [True, True, True, True]
+GATE 4 [True, True, True, True]
+6 lived first bite when hungry 1.000 0.998 0.997 0.999 | touches before knowing 1.000 0.954 0.977 0.489 after 0.000 0.000 0.000 0.000 | of them the toy 0.000 0.008 0.001 0.000 after 0.000 0.000 0.000 0.000 | alive 1.000 0.998 0.997 0.999
+6 exam  first bite when hungry 1.000 0.999 0.996 0.999 | touches before knowing 1.000 0.959 0.989 0.489 after 0.000 0.000 0.000 0.000 | of them the toy 0.000 0.008 0.001 0.000 after 0.000 0.000 0.000 0.000 | alive 1.000 0.999 0.996 0.999
+6 wiped first bite when hungry 0.222 0.152 0.177 0.203 | touches before knowing 1.000 1.000 1.000 0.000 after 1.000 1.000 0.984 1.000 | of them the toy 0.000 0.121 0.001 0.600 after 0.017 0.107 0.273 0.310 | alive 0.182 0.127 0.026 0.125
+GATE 6 [True, True, True, True] [[True, True, True, True], [True, True, True, True], [True, True, True, True], [True, True, True, True]]
+04:26:14 END

@@ -1,3 +1,40 @@
 2026-12-30 04:20:59 ['night/live/f2/d8.pt#0,1,2,3'] copies {'at first': 1, '2e-5/plain': 2, '2e-5/dreamR*1': 2} lives 300 dice 901 lived kprw rooms BTMV()<>Xxoih0134567cdefjnqstvUO@+&
 B at first 0.478 (memory wiped 0.43): memory did not help here, left out
 T at first 0.705 (memory wiped 0.31) | -0.063 | -0.023 | 8 s
+M at first 0.516 (memory wiped 0.30) | +0.007 | +0.022 | 13 s
+V at first 0.743 (memory wiped 0.46) | -0.019 | +0.032 | 18 s
+( at first 0.612 (memory wiped 0.31) | -0.071 | -0.029 | 24 s
+) at first 0.678 (memory wiped 0.23) | -0.036 | -0.013 | 30 s
+< at first 0.672 (memory wiped 0.31) | -0.051 | -0.020 | 37 s
+> at first 0.683 (memory wiped 0.29) | -0.045 | +0.001 | 43 s
+X at first 0.510 (memory wiped 0.35) | +0.027 | +0.025 | 49 s
+x at first 0.302 (memory wiped 0.24): memory did not help here, left out
+o at first 0.448 (memory wiped 0.24) | -0.009 | +0.025 | 56 s
+i at first 0.756 (memory wiped 0.43) | -0.078 | -0.010 | 61 s
+h at first 0.577 (memory wiped 0.27) | -0.001 | +0.006 | 65 s
+0 at first 1.000 (memory wiped 0.36) | +0.000 | +0.000 | 68 s
+1 at first 0.966 (memory wiped 0.29) | +0.027 | +0.010 | 71 s
+3 at first 0.862 (memory wiped 0.29) | +0.074 | +0.020 | 76 s
+4 at first 0.888 (memory wiped 0.38) | +0.014 | +0.003 | 80 s
+5 at first 0.750 (memory wiped 0.29) | +0.107 | +0.025 | 84 s
+6 at first 0.999 (memory wiped 0.35) | -0.010 | -0.000 | 87 s
+7 at first 0.946 (memory wiped 0.23) | -0.007 | -0.011 | 93 s
+c at first 0.841 (memory wiped 0.35) | -0.034 | +0.002 | 101 s
+d at first 0.858 (memory wiped 0.35) | -0.080 | -0.040 | 108 s
+e at first 0.966 (memory wiped 0.36) | -0.063 | -0.008 | 114 s
+f at first 0.309 (memory wiped 0.22) | -0.022 | +0.008 | 120 s
+j at first 0.845 (memory wiped 0.37) | -0.021 | -0.001 | 126 s
+n at first 0.766 (memory wiped 0.37) | -0.001 | +0.004 | 132 s
+q at first 0.831 (memory wiped 0.40) | -0.033 | +0.001 | 138 s
+s at first 0.787 (memory wiped 0.40) | -0.026 | +0.001 | 143 s
+t at first 0.832 (memory wiped 0.29) | -0.106 | -0.045 | 156 s
+v at first 0.726 (memory wiped 0.40) | +0.007 | +0.001 | 160 s
+U at first 0.794 (memory wiped 0.29) | -0.042 | +0.013 | 165 s
+O at first 0.794 (memory wiped 0.29) | -0.042 | +0.013 | 170 s
+@ at first 0.813 (memory wiped 0.55) | -0.010 | +0.004 | 174 s
++ at first 0.514 (memory wiped 0.17) | -0.097 | +0.041 | 180 s
+& at first 0.664 (memory wiped 0.32) | -0.056 | -0.011 | 196 s
+mean over 33 rooms TMV()<>Xoih0134567cdefjnqstvUO@+& (~ over copies); worst rooms
+  2e-5/plain                 -0.0230~0.0114  copies -0.034 -0.012 | worst t-0.11 +-0.10 d-0.08 i-0.08 (-0.07
+  2e-5/dreamR*1              +0.0013~0.0024  copies +0.004 -0.001 | worst t-0.05 d-0.04 (-0.03 T-0.02 <-0.02
+196 s

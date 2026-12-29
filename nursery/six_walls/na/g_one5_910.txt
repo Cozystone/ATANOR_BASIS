@@ -1,0 +1,11 @@
+04:24:22
+one5_yIL892ADGHKNPRJm_4283_u300.pt held  | words 0.98 silent 0.50 shuffled 0.49 wiped 0.49 True | whom to trust 0.94 wiped 0.43 True | neither saw, he believes falsely 0.76, he knows nothing 0.87, only he saw 0.99, only I saw 0.62 (wiped 0.00 0.00 0.33 0.39) False
+one5_yIL892ADGHKNPRJm_4284_u300.pt held  | words 0.98 silent 0.49 shuffled 0.47 wiped 0.50 True | whom to trust 0.99 wiped 0.34 True | neither saw, he believes falsely 0.86, he knows nothing 0.88, only he saw 0.90, only I saw 0.99 (wiped 0.00 0.00 0.24 0.21) True
+one5_yIL892ADGHKNPRJm_4285_u300.pt held  | words 0.98 silent 0.50 shuffled 0.49 wiped 0.50 True | whom to trust 0.99 wiped 0.46 True | neither saw, he believes falsely 0.88, he knows nothing 0.96, only he saw 1.00, only I saw 1.00 (wiped 0.00 0.00 0.49 0.32) True
+one5_yIL892ADGHKNPRJm_4286_u300.pt held  | words 0.97 silent 0.51 shuffled 0.50 wiped 0.50 True | whom to trust 0.92 wiped 0.39 True | neither saw, he believes falsely 0.98, he knows nothing 0.97, only he saw 0.98, only I saw 0.98 (wiped 0.04 0.04 0.35 0.32) True
+one5_yIL892ADGHKNPRJm_4283_u300.pt alone | words 0.99 silent 0.50 shuffled 0.50 wiped 0.49 True | whom to trust 0.94 wiped 0.41 True | neither saw, he believes falsely 0.67, he knows nothing 0.76, only he saw 0.80, only I saw 0.50 (wiped 0.00 0.00 0.02 0.03) False
+one5_yIL892ADGHKNPRJm_4284_u300.pt alone | words 0.98 silent 0.50 shuffled 0.48 wiped 0.49 True | whom to trust 0.99 wiped 0.34 True | neither saw, he believes falsely 0.79, he knows nothing 0.83, only he saw 0.78, only I saw 0.86 (wiped 0.00 0.00 0.03 0.02) True
+one5_yIL892ADGHKNPRJm_4285_u300.pt alone | words 0.98 silent 0.51 shuffled 0.49 wiped 0.49 True | whom to trust 0.99 wiped 0.46 True | neither saw, he believes falsely 0.86, he knows nothing 0.93, only he saw 0.94, only I saw 0.93 (wiped 0.00 0.00 0.10 0.05) True
+one5_yIL892ADGHKNPRJm_4286_u300.pt alone | words 0.98 silent 0.51 shuffled 0.49 wiped 0.50 True | whom to trust 0.92 wiped 0.33 True | neither saw, he believes falsely 0.94, he knows nothing 0.95, only he saw 0.92, only I saw 0.93 (wiped 0.02 0.02 0.03 0.06) True
+GATE 9 [True, True, True, True] PASS | GATE 10 [False, True, True, True] NOT
+04:25:09 END

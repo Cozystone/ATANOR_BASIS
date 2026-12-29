@@ -9,8 +9,10 @@ python one_life.py ROOMS LIVES_A_BRAIN DICE BRAINS(,) EYE EAR TAG        one roo
 env LOT=1: the twin whose arm goes to a place by lot while it learns, not to the one the brain wishes (at the end it does what the brain wishes, as the other does)   STILL=1: the twin that never learns   AFTER=rooms of the last exam"""
 import sys, os, time, copy; ARG = sys.argv[1:]; HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/') + '/'; os.chdir(HERE + '../../nursery'); sys.path[:0] = ['fast9', '.', 'gates', 'body', HERE, HERE + '../eye', HERE + '../ear']; sys.argv = ['x', '-']
 import torch, numpy as np, cv2, torch.nn as nn, anyroom as Y, eye as Ey, arms as A, hand as Hd, find as Fd, changed as Ch, room_hear as RH; from torch.nn import functional as F
-torch.cuda.set_per_process_memory_fraction(3 / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30)); I, J, DEV = Y.I, Y.J, Y.DEV; OP = 1901858568; ROOMS, n, DICE, B, EYE, EAR, TAG = int(ARG[0]), int(ARG[1]), int(ARG[2]), ARG[3].split(','), ARG[4], ARG[5], ARG[6]; M = len(B); N = M * n; LOT, STILL = os.environ.get('LOT') == '1', os.environ.get('STILL') == '1'
-p = J.load([f'out/snap/{x}.pt' for x in B]); FILM = np.load(Ey.HERE + 'e2_pic.npy', mmap_mode='r'); LEN = np.load(Ey.HERE + 'e2_len.npy').astype(int); FILM = FILM[:len(LEN)]; GOOD = np.where(LEN.min(1) >= 12)[0]; torch.manual_seed(DICE); torch.set_num_threads(4)
+DUMMY = os.environ.get('DUMMY') == '1'      # no brain at all, only to try the program out on the processor: it chooses by lot
+if not DUMMY: torch.cuda.set_per_process_memory_fraction(3 / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30))
+I, J, DEV = Y.I, Y.J, Y.DEV; OP = 1901858568; ROOMS, n, DICE, B, EYE, EAR, TAG = int(ARG[0]), int(ARG[1]), int(ARG[2]), ARG[3].split(','), ARG[4], ARG[5], ARG[6]; M = len(B); N = M * n; LOT, STILL = os.environ.get('LOT') == '1', os.environ.get('STILL') == '1'
+p = None if DUMMY else J.load([f'out/snap/{x}.pt' for x in B]); FILM = np.load(Ey.HERE + 'e2_pic.npy', mmap_mode='r'); LEN = np.load(Ey.HERE + 'e2_len.npy').astype(int); FILM = FILM[:len(LEN)]; GOOD = np.where(LEN.min(1) >= 12)[0]; torch.manual_seed(DICE); torch.set_num_threads(4)
 SURE_AT, CAP, PAIRS = 15., 1200, 3000; ix = torch.arange(N, device=DEV)[:, None]
 class Lin(nn.Module):      # N separate layers side by side
     def __init__(s, i, o): super().__init__(); s.w, s.b = nn.Parameter((torch.rand(N, i, o) * 2 - 1) / i ** .5), nn.Parameter((torch.rand(N, 1, o) * 2 - 1) / i ** .5)
@@ -104,7 +106,11 @@ def day(k, wiped=False):
         def start(s): super().start(); made.append(s)
     old = I.WORLDS['9']; I.WORLDS['9'] = Kept; BODY.room = k
     try:
-        with torch.no_grad(): Y.lives(p, [('9', n)], OP, DICE * 10000 + k, True, reset=wiped, floors=(.2,))
+        with torch.no_grad():
+            if DUMMY:
+                g = torch.Generator(device=DEV).manual_seed(DICE * 10000 + k); w = Kept(N, g, True); w.floor, w.harm, w.room, w.wide = .2, 1., '9', n
+                for _ in range(64): w.sense(); w.lived = w.alive; w.step(torch.randint(0, 3, (N,), generator=g, device=DEV))
+            else: Y.lives(p, [('9', n)], OP, DICE * 10000 + k, True, reset=wiped, floors=(.2,))
     finally: I.WORLDS['9'] = old
     return made[0].c
 def tell(cs, head):

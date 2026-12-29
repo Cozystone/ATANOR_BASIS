@@ -41,6 +41,15 @@ R("        qb_ = torch.einsum('mng,mngqc,mnkgc->mnkq', tr_, seen_, torch.stack(a
             zero_ = torch.zeros_like(rested); aq_ = torch.stack([patches(look[:, :, k_], eye_[k_].expand(M, n, K), zero_, lampl, sound, tonew) for k_ in range(K)] + [patches(torch.zeros_like(look[:, :, 0]), torch.zeros(M, n, K, device=DEV, dtype=look.dtype), zero_ + 1, lampl, sound, tonew)], 2); qp_ = each(Sp_, aq_) * 3 ** .5 * LOUDP
         qb_ = torch.einsum('mng,mngqc,mnkgc->mnkq', tr_[..., :GB], seen_, torch.stack(askb, 2) * 3 ** .5); qb_ = qb_ + torch.einsum('mng,mngkq->mnkq', tr_[..., GB:], qp_) if VP else qb_;''')
 R("qg_ = torch.cat([qg_, torch.einsum('mng,mngkq->mnkq', own_, qg_[:, :, :16])[:, :, None]], 2) if own_ is not None else qg_;", "qg_ = torch.cat([qg_, *((qp_,) if VP else ()), torch.einsum('mng,mngkq->mnkq', own_, qg_[:, :, :16])[:, :, None]], 2) if own_ is not None else qg_;")
+# letting go (12-30 04:30): a life that goes on carries the board and the reckoning of the last room into the next, and believes them.  When what the voices together were SURE of comes out the other way, what lies on the board and the reckoning of who was right fade at once, by exp(-LETGO x how sure and how wrong).  LETGO=0: as before
+R("def patches(thing,", '''LETGO = float(os.environ.get('LETGO', 0))
+def belief(p, Fe):      # how much every voice is believed: sheets, patches, the old self as one
+    ln = torch.cat([p['bank.trust'][:, None, 1:], p['pair.trust'][:, None]], 2); s = p['bank.trust'][:, None, :1].exp(); return torch.cat([ln - s * Fe[..., :GV], ln.logsumexp(2, keepdim=True) + p['bank.old'][:, None, 1:] - s * Fe[..., GV:]], 2).softmax(2)
+def let_go(p, Fe, Pd, felt, did): sure = ((belief(p, Fe)[..., None] * Pd).sum(2) * felt[..., D + A:D + 2 * A]).sum(2, keepdim=True); return (-LETGO * (-sure * felt[..., 16:17]).clamp(min=0, max=1) * did).exp().detach()
+def patches(thing,''')
+R("        Lr = (LAMB ** one_[..., None] * Lr + did *", "        leave_ = let_go(p, Fe_, Pd_, felt, did) if VP and food_ and LETGO else None\n        Lr = (LAMB ** one_[..., None] * Lr + did *")
+R("tr_, own_ = as_one(p, Lr, Fe_) if food_ and WHOLE", "Fe_ = Fe_ * leave_ if leave_ is not None else Fe_; tr_, own_ = as_one(p, Lr, Fe_) if food_ and WHOLE")
+R("            sur_ = (post[:, :, None] - each(Sp_, tp_))", "            Sp_ = Sp_ * leave_[..., None] if leave_ is not None else Sp_\n            sur_ = (post[:, :, None] - each(Sp_, tp_))")
 R("*((tr_,) if GB > 16 else ())], 2)", "*((tr_,) if GV > 16 else ()), *((tonew, Sp_.flatten(2)) if VP else ())], 2)")
 open(OUT / 'plain_5.py', 'w', encoding='utf-8', newline='').write(s); print('written', OUT / 'plain_5.py')
 # ---------------------------------------------------------------- learning: the patches have no wires, so only what is laid on them (the thought after an act, the two gates) and what is read off them carries a push.  Written with inner products over time: a patch at look t is the sum of what was laid at every look before, so nothing of its size has to be kept
@@ -52,7 +61,10 @@ for a, b in WID: R(a, b)
 R("if GB > 16 else ()))", "if GV > 16 else ()))")
 R("e(M, N, GB) if FT is None else FT.reshape(M, N, GB).float().contiguous().clone()", "e(M, N, GB) if FT is None else FT[..., :GB].reshape(M, N, GB).float().contiguous().clone()")
 R("; q2 = torch.where((bk & ~bo)[..., None], qb, q2)", """
-            if VP: JL, PL = J[..., P:].detach().clone().requires_grad_(), p['pair.pace'].detach().clone().requires_grad_(); BO = board(JL, X, FT[..., GB:GV].float(), PL, EL); qb = qb + BO.detach()
+            if VP: JL, PL = J[..., P:].detach().clone().requires_grad_(), p['pair.pace'].detach().clone().requires_grad_()
+            if VP:
+                with torch.enable_grad(): BO = board(JL, X, FT[..., GB:GV].float(), PL, EL)
+                qb = qb + BO.detach()
             q2 = torch.where((bk & ~bo)[..., None], qb, q2)""")
 R("        if k_.startswith('bank.'): g[k_] = torch.zeros_like(p[k_])\n", "        if k_.startswith(('bank.', 'pair.')): g[k_] = torch.zeros_like(p[k_])\n")
 R("del SB; dJB[..., PB:PB + 2] = dGB.sum(2); on_ = bk.float()", """del SB; dJB[..., PB:PB + 2] = dGB.sum(2); on_ = bk.float()

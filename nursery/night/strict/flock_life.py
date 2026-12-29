@@ -44,7 +44,9 @@ if bool((turn_ > 0).any()):
     import turned; t_ = time.time(); LRA = torch.where(turn_ > 0, torch.zeros_like(LRA), LRA); dreamt = has('dreamt'); AX = int(os.environ.get('AX', 12)); c_, d_ = rooms_of([(k, AX) for k in CHILD], 910001, (.2,)), rooms_of([('~', 16 * AX)], 910002, (0., .2)) if bool(dreamt.any()) else None; who_ = [WHO[m] * 2 + int(dreamt[m]) for m in range(M)]; who_ = [sorted(set(who_)).index(x) for x in who_]
     TURN = turned.Turned(E, 16 * AX, c_ if d_ is None else (lambda j: torch.where(dreamt[:, None], d_(j), c_(j))), who_); print(f'turned rule: axes of {max(who_) + 1} kind(s) of brain or room, from {[16 * AX * who_.count(b) for b in range(max(who_) + 1)]} lives of 64 looks; kept for one brain {TURN.size} numbers beside {th.shape[1]} links; {time.time() - t_:.0f} s', flush=True); del c_, d_
 @torch.no_grad()
-def exam(n=150, nn=1000, sheet=None, reset=False): a = [Y.lives(E.named(th[m:m + 1]), [(k, n) for k in CHILD] + [(k, nn) for k in NEW], OP, sheet or SHEET, True, reset=reset, floors=(.2,)) for m in range(M)]; return torch.stack([torch.cat([x[k][0] for x in a]) for k in CHILD]), {k: torch.cat([x[k][0] for x in a]) for k in NEW}
+def exam(n=150, nn=1000, sheet=None, reset=False):      # the new kinds are asked by themselves, so every point of the curve asks the very same lives; childhood only where it is read (n > 0)
+    one = lambda m, plan: Y.lives(E.named(th[m:m + 1]), plan, OP, sheet or SHEET, True, reset=reset, floors=(.2,)); a = [one(m, [(k, nn) for k in NEW]) for m in range(M)]; b = [one(m, [(k, n) for k in CHILD]) for m in range(M)] if n else None
+    return torch.stack([torch.cat([x[k][0] for x in b]) for k in CHILD]) if n else torch.full((len(CHILD), M), float('nan'), device=DEV), {k: torch.cat([x[k][0] for x in a]) for k in NEW}
 @torch.no_grad()
 def word(p, X):      # what brains p would do, looking out of the dreamer's eyes
     m, T, n, _ = X.shape; st = J.fresh(m, n, opts=OP); L_, V_, F_ = [], [], []
@@ -81,7 +83,7 @@ brain = lambda: {k: v.contiguous().numpy() for k, v in E.named(th.cpu()).items()
 pipe = rf'\\.\pipe\{TAG}_{os.getpid()}'; hear = Listener(pipe, family='AF_PIPE'); ps = subprocess.Popen([sys.executable, 'night/strict/flock.py', pipe, str(M), str(DICE), os.environ.get('THREADS', '4')]); C = hear.accept(); assert C.recv() == 'up'
 SEE, EVE = [int(x) for x in os.environ.get('SEE', '1,2,4').split(',') if x], int(os.environ.get('EVE', 8)); base = None
 def tell(d, more=''):
-    full = d == 0 or (d - 1) % PER + 1 == PER; o, z = exam(300 if full else 20); dn = o - base[0] if base else None; print(time.strftime('%m-%d %H:%M'), TAG, 'part', d, more, '| broken', int(opt.bad.sum()), flush=True)
+    full = d == 0 or (d - 1) % PER + 1 == PER; o, z = exam(300 if full else 0); dn = o - base[0] if base else None; print(time.strftime('%m-%d %H:%M'), TAG, 'part', d, more, '| broken', int(opt.bad.sum()), flush=True)
     for m in range(M): print(f'   {ARMS[m]:34s}', f'childhood {o[:, m].mean():.3f}' if full else 'childhood not read', '' if dn is None or not full else f'({dn[:, m].mean():+.3f}) worst {" ".join("%s%+.2f" % (CHILD[i], dn[i, m]) for i in dn[:, m].argsort()[:3])}', '|', ' '.join(f'{k} {float(z[k][m]):.3f}' for k in NEW), flush=True)
     torch.save((o.cpu(), {k: v.cpu() for k, v in z.items()}), f'{W}/x{d}.pt'); return o, z
 print(time.strftime('%Y-%m-%d %H:%M'), 'START', ARG, 'PER', PER, 'PART', PART, 'EP', EP, 'CHAIN', T1, C2, T2, C3, 'ND', ND, 'NB', NB, 'sheet', SHEET, 'files', FILES, flush=True); base = tell(0); assert all(float((base[0][:, m] - base[0][:, WHO.index(WHO[m])]).abs().max()) < 1e-6 for m in range(M)), 'the copies of one brain are not alike on day 0: the exam is broken'

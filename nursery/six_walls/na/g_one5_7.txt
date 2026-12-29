@@ -1,0 +1,11 @@
+04:26:14
+one5_yIL892ADGHKNPRJm_4283_u300.pt held  | swapped early 0.993 mended 0.609 world 0.999 | stuck early 0.993 mended 0.013 world 0.993 | wiped early 0.240 mended 0.307 world 0.154 | same early 0.993 mended 1.000 world 0.999 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4283_u300.pt alone | swapped early 0.871 mended 0.534 world 0.874 | stuck early 0.871 mended 0.010 world 0.807 | wiped early 0.096 mended 0.007 world 0.028 | same early 0.871 mended 0.884 world 0.873 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4284_u300.pt held  | swapped early 0.985 mended 0.613 world 0.997 | stuck early 0.985 mended 0.011 world 0.984 | wiped early 0.296 mended 0.329 world 0.180 | same early 0.985 mended 1.000 world 0.997 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4284_u300.pt alone | swapped early 0.871 mended 0.532 world 0.882 | stuck early 0.871 mended 0.009 world 0.805 | wiped early 0.129 mended 0.011 world 0.047 | same early 0.871 mended 0.887 world 0.882 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4285_u300.pt held  | swapped early 0.994 mended 0.610 world 0.999 | stuck early 0.994 mended 0.038 world 0.978 | wiped early 0.290 mended 0.350 world 0.195 | same early 0.994 mended 1.000 world 0.999 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4285_u300.pt alone | swapped early 0.879 mended 0.522 world 0.883 | stuck early 0.879 mended 0.013 world 0.807 | wiped early 0.097 mended 0.007 world 0.037 | same early 0.879 mended 0.887 world 0.884 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4286_u300.pt held  | swapped early 0.986 mended 0.608 world 0.998 | stuck early 0.986 mended 0.065 world 0.965 | wiped early 0.296 mended 0.371 world 0.205 | same early 0.986 mended 0.997 world 0.997 | mends itself, keeps the world: [True, True]
+one5_yIL892ADGHKNPRJm_4286_u300.pt alone | swapped early 0.880 mended 0.527 world 0.890 | stuck early 0.880 mended 0.019 world 0.812 | wiped early 0.120 mended 0.013 world 0.051 | same early 0.880 mended 0.892 world 0.890 | mends itself, keeps the world: [True, True]
+all pass | first three PASS
+04:28:11 END

@@ -3,7 +3,7 @@ Why it goes out: a copy that learnt at home alone lay down more every hour (rest
 Why it is called: a word nobody uses is forgotten.  TELL is the share of the moves of food that must be told: people's own calls first, and what is missing the keeper calls, only when food has moved of itself, at once and truly.
 A day:  OUT of all looks outside, 64 at a time: a room of childhood with its own things; belly, memory and hand are its own; things at home stand still meanwhile.  Whoever opens the page or comes to the door finds it home at that very look; it goes out again after QUIET looks in which nobody came, and lives what it owes, never more than every other minute.
 Hand:   it lives by the die of its own leaning; for POLITE looks after a person's word or call it does what it leans to most.
-Links:  change every LEARN looks from the last minutes, at home or out, by the rule named in RULE: a file whose Learner(brain file, STEP, LAM) has  th (1 x links), p (the same by name), birth, older, on, n, days, g, seed;  lived(row), learn(), keep() -> what to save, back(what was saved), again().
+Links:  change every LEARN looks from the last minutes, at home or out, by the rule named in RULE: a file whose Learner(brain file, STEP, LAM) has  th (1 x links), p (the same by name), birth, older, on, n, days, g, seed;  lived(row), learn(), keep() -> what to save, back(what was saved), again();  and, if it wants them, axes(file) before anything else (a file of its own beside the life), hour(), night(whether this evening's brain may stay).
 Gate:   what makes it go back to the brain of the evening before, and stop learning until somebody looks (AGAIN=1 lets it begin again):
         after every learning   a link that is no number any more, or a learning that broke off
         every hour             at home it lay still more than RESTH of the last two hours
@@ -12,7 +12,7 @@ Gate:   what makes it go back to the brain of the evening before, and stop learn
 python home3.py BRAIN LIFE PORT        env: FAST=1 no waiting, STOP=N looks and out, SEED, and every name in capitals below
 GET / the page   GET /state?since=N   POST /do {"who":"claude","act":"name|call|feed|swap|habit","thing":"red"}"""
 import sys, os, json, time, threading, traceback; ENV = lambda k, d: type(d)(os.environ.get(k, d)); BRAIN, LIFE, PORT = sys.argv[1], os.path.abspath(sys.argv[2]), int(sys.argv[3]); assert os.path.basename(LIFE) != 'life.pt' and PORT != 8786, 'this program is for copies until the door is opened on purpose'
-FAST, STOP, SEED, STEP, LAM, LEARN, HAZ, RULE, AGAIN, GB = ENV('FAST', 0), ENV('STOP', 0), ENV('SEED', int(time.time())), ENV('STEP', 2e-5), ENV('LAM', 1.), ENV('LEARN', 512), ENV('HAZ', 1 / 30), ENV('RULE', 'rule_dream'), ENV('AGAIN', 0), ENV('GB', 1.5)
+FAST, STOP, SEED, STEP, LAM, LEARN, HAZ, RULE, AGAIN, GB = ENV('FAST', 0), ENV('STOP', 0), ENV('SEED', int(time.time())), ENV('STEP', 2e-5), ENV('LAM', 1.), ENV('LEARN', 512), ENV('HAZ', 1 / 30), ENV('RULE', 'rule_turn'), ENV('AGAIN', 0), ENV('GB', 1.5)
 OUT, QUIET, POLITE, EVENING, TELL, HOUR = ENV('OUT', .25), ENV('QUIET', 120), ENV('POLITE', 10), ENV('EVENING', 86016), ENV('TELL', .2), ENV('HOUR', 3600); LIVES, LOSS, WORST, CALL, RESTS, RESTH = ENV('LIVES', 200), ENV('LOSS', .03), ENV('WORST', .05), ENV('CALL', .05), ENV('RESTS', .2), ENV('RESTH', .35)
 DAYS = LIFE + '.days'; os.makedirs(DAYS, exist_ok=True); NUR = os.environ.get('NURSERY', 'WORK/nursery'); HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(NUR); sys.path[:0] = ['fast9', '.', 'body', 'gates', 'night/live']; sys.path.append(HERE + '/rules'); sys.argv = ['x', '-']
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler; from urllib.parse import urlparse, parse_qs
@@ -66,10 +66,11 @@ class Gate:
         b.days += 1; torch.save({k: q[0].clone().cpu() for k, q in E.named(b.th).items()}, f'{DAYS}/d{b.days}.pt'); torch.save({**life, 'looks': looks}, f'{DAYS}/life{b.days}.pt'); was = b.on
         if b.on and why: s.back('; '.join(why), looks)
         elif b.on: b.older.copy_(b.th)
+        if hasattr(b, 'night') and was: b.night(b.on)
         note('evening', evening=b.days, looks=looks, learnt=b.n, childhood=round(float(x[1].mean()), 3), change=round(float(d.mean()), 3), worst=CHILD[i], by=round(float(d[i]), 3), called=[round(float(q), 2) for q in c[1]], came_with=[round(float(q), 2) for q in c[0]], rested=round(r, 3), learnt_today=was, learning=b.on, **calls); s.day = [0, 0]
 @torch.no_grad()
 def live():
-    torch.manual_seed(SEED); brain = Rule(BRAIN, STEP, LAM); brain.g.manual_seed(SEED + 2); brain.seed = SEED % 10 ** 6; g = torch.Generator(device=DEV).manual_seed(SEED); home = R8.W8(1, g, True); home.base = eye8.look(torch.tensor([[[1., .1, .1], [.1, .2, 1.], [1., .9, .1]]], device=DEV)); home.slip[:] = 0; home.haz[:] = HAZ; home.know[:] = 1; home.stay[:] = True; home.o[:] = torch.arange(3, device=DEV); home.drain[:] = .05; home.floor = .2; home.harm = 1.
+    torch.manual_seed(SEED); brain = Rule(BRAIN, STEP, LAM); brain.g.manual_seed(SEED + 2); brain.seed = SEED % 10 ** 6; hasattr(brain, 'axes') and brain.axes(LIFE + '.axes'); g = torch.Generator(device=DEV).manual_seed(SEED); home = R8.W8(1, g, True); home.base = eye8.look(torch.tensor([[[1., .1, .1], [.1, .2, 1.], [1., .9, .1]]], device=DEV)); home.slip[:] = 0; home.haz[:] = HAZ; home.know[:] = 1; home.stay[:] = True; home.o[:] = torch.arange(3, device=DEV); home.drain[:] = .05; home.floor = .2; home.harm = 1.
     st = J.fresh(1, 1, opts=OP); felt = torch.zeros(1, 17, device=DEV); V = talk.voices()[1]; mean = torch.zeros(3, 8, device=DEV); heard = [0, 0, 0]; M0 = torch.load('body/ear/mean0.pt').to(DEV); met, looks, habit = None, 0, True; ev = lambda x: x.view(1, 1, *x.shape[1:]).float(); gate = Gate(brain)
     polite, alone, since, owes, place, stay, bag, told, moves, moved, z = 0, QUIET, 0, 0., None, 0, [], [0, 0, 0], 0, None, {}      # alone: looks since somebody was at the door; since: looks since it came home; owes: looks it should have been outside; place: the room outside, None at home; told: calls of this day by people, by the keeper, the keeper's that were right at once; moves: how often food moved of itself; moved: where to, just now
     if os.path.exists(LIFE):
@@ -115,7 +116,7 @@ def live():
                 if brain.on and not bool(torch.isfinite(brain.th).all()): gate.back('a link is no number any more', looks)
             except Exception as x: note('went wrong', what=repr(x)[:300]); gate.back('a learning broke off', looks)
         here = lambda: dict(st=st, felt=felt, mean=mean, heard=heard, role=home.role, o=home.o, store=home.store if place is None else place.store)
-        if (looks - begun) % HOUR == 0: r_ = gate.hour(looks); note('hour', looks=looks, still=round(r_, 3), owes=round(owes), learnt=brain.n)
+        if (looks - begun) % HOUR == 0: r_ = gate.hour(looks); hasattr(brain, 'hour') and brain.hour(); note('hour', looks=looks, still=round(r_, 3), owes=round(owes), learnt=brain.n)
         due = due or (looks - begun) % EVENING == 0
         if (looks - begun) % (EVENING // 4) == EVENING // 8 and place is None: gate.moments.append({k: v.clone() if torch.is_tensor(v) else tuple(x.clone() for x in v) if isinstance(v, tuple) else list(v) for k, v in here().items()})
         if due and place is None:

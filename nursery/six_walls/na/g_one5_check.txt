@@ -1,0 +1,27 @@
+04:23:52
+sheets 16 16 numbers of a brain 281714
+Traceback (most recent call last):
+  File "WORK\na_check\check_sheets.py", line 7, in <module>
+    with torch.no_grad(): mine = E.named(E.push(th_, X, a, lp0, adv, ret, FE, mk, hand, torch.zeros(M, T, n, 24, device=DEV), EL, EW, opts, FT=FT))
+                                         ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK\nursery\fast9\engine.py", line 257, in push
+    s, ch = 0, []
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\autograd\__init__.py", line 381, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\autograd\graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+RuntimeError: element 0 of tensors does not require grad and does not have a grad_fn
+04:24:03 END

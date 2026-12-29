@@ -1,0 +1,19 @@
+turned rule: axes of 1 kind(s) of brain or room, from [3072] lives of 64 looks; kept for one brain 1938720 numbers beside 281682 links; 47 s
+2026-12-30 04:21 START ['out3', '28', '65', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt'] PER 100 PART 6144 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515011 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt']
+12-30 04:24 out3 part 0  | broken 0
+   </.25/2e-5/turn*5+grow             childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   [/.25/2e-5/turn*5+grow             childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   ]/.25/2e-5/turn*5+grow             childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   {/.25/2e-5/turn*5+grow             childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   </.25/2e-5/turn*5+grow             childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   [/.25/2e-5/turn*5+grow             childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   ]/.25/2e-5/turn*5+grow             childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   {/.25/2e-5/turn*5+grow             childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   </.25/4e-5/dreamF*4                childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   [/.25/4e-5/dreamF*4                childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   ^/0/2e-5/turn*5+grow               childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   ^/0/2e-5/turn*5+grow               childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   ^/0/2e-5/turn*5+grow               childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   ^/.25/2e-5/turn*5+grow             childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   ^/.25/2e-5/turn*5+grow             childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678
+   ^/.25/2e-5/dreamC*1                childhood 0.756  | < 0.698 [ 0.688 ] 0.688 ^ 0.733 { 0.678

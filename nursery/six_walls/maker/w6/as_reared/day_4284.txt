@@ -1,0 +1,9 @@
+2026-12-30 04:23:48 ../maker/w6/x4284.pt born as m_4284 lived kr FOOD False copies {'at birth': 1, 'adam/8.0e-05': 3, 'turn/8.0e-05': 3, 'turn/2.4e-04': 3, 'turnnow/4.0e-04': 3} lives 300 dice 907 rooms BTMVX()<>xoiuh013456dej (left out, for it lived them: k)
+the very same lives counted by the exam and by me, room T [0.7182, 0.74156, 0.78709] [0.63344, 0.6476, 0.68085]
+the very same lives counted by the exam and by me, room 8 [0.75857, 0.7475, 0.76518] [0.7819, 0.77095, 0.76696]
+B at birth right 0.458 knows 0.896 (wiped 0.18 0.34; rests at 0.00, hungry 0.00) | +0.093 -0.031 | +0.064 +0.021 | +0.073 -0.031 | +0.084 -0.011 | 13 s
+T at birth right 0.646 knows 0.810 (wiped 0.33 0.65; rests at 0.71, hungry 0.65) | +0.032 +0.120 | +0.005 -0.083 | +0.010 -0.097 | +0.008 -0.052 | 18 s
+M at birth right 0.756 knows 0.875 (wiped 0.32 0.63; rests at 0.49, hungry 0.45) | +0.037 +0.074 | +0.011 -0.092 | +0.019 -0.083 | +0.023 -0.071 | 24 s
+V at birth right 0.652 knows 0.663 (wiped 0.47 0.47; rests at 0.03, hungry 0.00) | +0.023 +0.019 | -0.024 -0.024 | -0.046 -0.049 | -0.039 -0.042 | 31 s
+X at birth right 0.530 knows 0.534 (wiped 0.37 0.41; rests at 0.01, hungry 0.01) | +0.028 +0.032 | +0.022 +0.028 | +0.019 +0.026 | +0.032 +0.037 | 36 s
+( at birth right 0.623 knows 0.679 (wiped 0.33 0.34; rests at 0.01, hungry 0.00) | -0.032 -0.035 | -0.020 -0.024 | -0.013 -0.016 | -0.016 -0.020 | 43 s

@@ -1,0 +1,11 @@
+04:24:03
+one5_yIL892ADGHKNPRJm_4283_u300.pt held  | days 2-8, the day's work goes to the thing first taken up 0.94 (wiped 0.32) | works at all 0.98 | days 9-16 0.00 | wholeness 0.884, had it only eaten and rested 0.918 | alive 1.00 True
+one5_yIL892ADGHKNPRJm_4284_u300.pt held  | days 2-8, the day's work goes to the thing first taken up 0.00 (wiped 0.36) | works at all 0.00 | days 9-16 0.00 | wholeness 0.917, had it only eaten and rested 0.918 | alive 1.00 False
+one5_yIL892ADGHKNPRJm_4285_u300.pt held  | days 2-8, the day's work goes to the thing first taken up 0.99 (wiped 0.36) | works at all 1.00 | days 9-16 0.08 | wholeness 0.881, had it only eaten and rested 0.918 | alive 1.00 True
+one5_yIL892ADGHKNPRJm_4286_u300.pt held  | days 2-8, the day's work goes to the thing first taken up 0.88 (wiped 0.37) | works at all 0.88 | days 9-16 0.00 | wholeness 0.885, had it only eaten and rested 0.918 | alive 1.00 True
+one5_yIL892ADGHKNPRJm_4283_u300.pt alone | days 2-8, the day's work goes to the thing first taken up 0.94 (wiped 0.30) | works at all 0.98 | days 9-16 0.00 | wholeness 0.884, had it only eaten and rested 0.918 | alive 1.00 True
+one5_yIL892ADGHKNPRJm_4284_u300.pt alone | days 2-8, the day's work goes to the thing first taken up 0.00 (wiped 0.23) | works at all 0.00 | days 9-16 0.00 | wholeness 0.917, had it only eaten and rested 0.918 | alive 1.00 False
+one5_yIL892ADGHKNPRJm_4285_u300.pt alone | days 2-8, the day's work goes to the thing first taken up 0.99 (wiped 0.32) | works at all 1.00 | days 9-16 0.08 | wholeness 0.881, had it only eaten and rested 0.918 | alive 1.00 True
+one5_yIL892ADGHKNPRJm_4286_u300.pt alone | days 2-8, the day's work goes to the thing first taken up 0.88 (wiped 0.36) | works at all 0.88 | days 9-16 0.00 | wholeness 0.885, had it only eaten and rested 0.918 | alive 1.00 True
+GATE 12 [True, False, True, True] NOT
+04:24:22 END

@@ -1,33 +1,35 @@
-2026-12-30 04:18:55 night/live/f5/d8.pt lived kprw FOOD False copies {'at birth': 1, '2e-5/turn': 2, '2e-5/turn*3': 2, '2e-5/turn*5+grow': 2} lives 300 dice 907 rooms BTMVX()<>xoiuh013456dej (left out, for it lived them: k)
-B at birth right 0.459 knows 0.906 (wiped 0.41 0.30; rests at 0.00, hungry 0.07) | -0.006 -0.006 | -0.005 -0.013 | -0.018 -0.023 | 8 s
-T at birth right 0.611 knows 0.481 (wiped 0.31 0.48; rests at 0.78, hungry 0.67) | +0.016 +0.026 | -0.008 -0.018 | +0.019 +0.004 | 16 s
-M at birth right 0.682 knows 0.547 (wiped 0.33 0.50; rests at 0.63, hungry 0.48) | +0.030 +0.007 | -0.001 -0.048 | +0.016 +0.011 | 24 s
-V at birth right 0.503 knows 0.596 (wiped 0.47 0.50; rests at 0.23, hungry 0.05) | -0.006 -0.010 | -0.012 -0.024 | +0.004 -0.009 | 30 s
-X at birth right 0.504 knows 0.512 (wiped 0.34 0.42; rests at 0.02, hungry 0.01) | +0.002 +0.004 | +0.013 +0.015 | +0.025 +0.026 | 35 s
-( at birth right 0.647 knows 0.717 (wiped 0.29 0.36; rests at 0.03, hungry 0.00) | -0.030 -0.027 | -0.001 +0.010 | -0.014 -0.010 | 40 s
-) at birth right 0.695 knows 0.792 (wiped 0.19 0.40; rests at 0.05, hungry 0.11) | -0.008 -0.005 | -0.016 -0.014 | -0.017 -0.009 | 45 s
-< at birth right 0.670 knows 0.753 (wiped 0.28 0.34; rests at 0.04, hungry 0.01) | -0.024 -0.029 | +0.009 +0.001 | -0.004 -0.006 | 50 s
-> at birth right 0.756 knows 0.832 (wiped 0.30 0.36; rests at 0.01, hungry 0.00) | -0.003 +0.009 | -0.006 +0.002 | +0.005 +0.011 | 56 s
-x at birth right 0.411 knows 0.591 (wiped 0.21 0.32; rests at 0.35, hungry 0.01) | +0.018 +0.001 | +0.041 +0.024 | +0.007 -0.007 | 60 s
-o at birth right 0.452 knows 0.605 (wiped 0.20 0.29; rests at 0.34, hungry 0.03) | -0.002 -0.001 | +0.005 +0.009 | -0.008 -0.002 | 64 s
-i at birth right 0.757 knows 0.766 (wiped 0.42 0.50; rests at 0.03, hungry 0.00) | -0.032 -0.022 | -0.023 -0.015 | -0.008 -0.004 | 68 s
-u at birth right 0.707 knows 0.710 (wiped 0.41 0.50; rests at 0.01, hungry 0.00) | -0.004 +0.001 | +0.008 +0.012 | +0.034 +0.035 | 72 s
-h at birth right 0.584 knows 0.598 (wiped 0.23 0.33; rests at 0.04, hungry 0.02) | -0.013 -0.006 | +0.000 +0.006 | +0.040 +0.042 | 74 s
-0 at birth right 1.000 knows 1.000 (wiped 0.22 0.32; rests at 0.00, hungry 0.00) | +0.000 +0.000 | +0.000 +0.000 | +0.000 +0.000 | 78 s
-1 at birth right 0.957 knows 0.968 (wiped 0.23 0.33; rests at 0.02, hungry 0.01) | +0.016 +0.015 | +0.029 +0.023 | +0.033 +0.026 | 81 s
-3 at birth right 0.859 knows 0.869 (wiped 0.23 0.33; rests at 0.02, hungry 0.01) | +0.028 +0.027 | +0.054 +0.048 | +0.066 +0.058 | 84 s
-4 at birth right 0.889 knows 0.889 (wiped 0.25 0.32; rests at 0.00, hungry 0.00) | +0.000 +0.000 | +0.003 +0.003 | +0.006 +0.006 | 87 s
-5 at birth right 0.752 knows 0.761 (wiped 0.24 0.33; rests at 0.02, hungry 0.02) | +0.023 +0.025 | +0.064 +0.061 | +0.083 +0.078 | 91 s
-6 at birth right 0.998 knows 0.998 (wiped 0.30 0.33; rests at 0.00, hungry 0.00) | +0.001 +0.001 | +0.002 +0.002 | +0.001 +0.001 | 93 s
-d at birth right 0.837 knows 0.868 (wiped 0.30 0.37; rests at 0.01, hungry 0.00) | -0.011 -0.004 | -0.007 +0.004 | -0.021 -0.014 | 97 s
-e at birth right 0.965 knows 0.965 (wiped 0.24 0.32; rests at 0.00, hungry 0.00) | -0.001 -0.001 | -0.024 -0.024 | -0.038 -0.038 | 100 s
-j at birth right 0.839 knows 0.839 (wiped 0.26 0.33; rests at 0.00, hungry 0.00) | +0.005 +0.005 | -0.007 -0.006 | -0.011 -0.010 | 102 s
-right: change against birth, mean over the 21 rooms where memory helped at birth (TMX()<>xoiuh013456dej), ~ over copies; rooms that lost more than .02; worst
-   2e-5/turn                  +0.0005~0.0021 | 3 lost | worst i-0.032 (-0.030 <-0.024 h-0.013 d-0.011
-   2e-5/turn*3                +0.0065~0.0025 | 2 lost | worst e-0.024 i-0.023 )-0.016 T-0.008 d-0.007
-   2e-5/turn*5+grow           +0.0102~0.0060 | 2 lost | worst e-0.038 d-0.021 )-0.017 (-0.014 j-0.011
+2026-12-30 04:24:57 night/live/f5/d8.pt born as m_4286 lived kprw FOOD False copies {'at birth': 1, '2e-5/turn': 2, '2e-5/turn*3': 2, '2e-5/turn*5+grow': 2} lives 300 dice 907 rooms BTMVX()<>xoiuh013456dej (left out, for it lived them: k)
+the very same lives counted by the exam and by me, room T [0.65011, 0.67578, 0.66637] [0.65011, 0.67578, 0.66637]
+the very same lives counted by the exam and by me, room 8 [0.76173, 0.7553, 0.77321] [0.76173, 0.7553, 0.77321]
+B at birth right 0.451 knows 0.907 (wiped 0.41 0.28; rests at 0.00, hungry 0.00) | -0.005 -0.000 | -0.013 -0.027 | +0.003 -0.019 | 11 s
+T at birth right 0.673 knows 0.456 (wiped 0.34 0.52; rests at 0.66, hungry 0.00) | -0.003 -0.001 | -0.014 -0.030 | -0.006 +0.006 | 13 s
+M at birth right 0.513 knows 0.311 (wiped 0.30 0.47; rests at 1.00, hungry 0.99) | +0.003 +0.001 | +0.004 -0.012 | +0.007 +0.006 | 17 s
+V at birth right 0.768 knows 0.768 (wiped 0.44 0.46; rests at 0.00, hungry 0.00) | -0.028 -0.028 | -0.047 -0.047 | -0.001 -0.001 | 20 s
+X at birth right 0.532 knows 0.538 (wiped 0.34 0.41; rests at 0.02, hungry 0.01) | -0.016 -0.011 | +0.008 +0.011 | +0.009 +0.011 | 24 s
+( at birth right 0.604 knows 0.650 (wiped 0.31 0.33; rests at 0.02, hungry 0.01) | -0.001 +0.014 | -0.007 +0.006 | -0.009 +0.005 | 29 s
+) at birth right 0.666 knows 0.759 (wiped 0.22 0.37; rests at 0.05, hungry 0.05) | +0.013 +0.014 | +0.020 +0.016 | +0.006 +0.008 | 32 s
+< at birth right 0.667 knows 0.737 (wiped 0.29 0.32; rests at 0.02, hungry 0.01) | -0.032 -0.029 | +0.016 +0.003 | -0.008 -0.011 | 38 s
+> at birth right 0.696 knows 0.757 (wiped 0.32 0.34; rests at 0.01, hungry 0.00) | +0.002 +0.005 | +0.016 +0.025 | +0.005 +0.025 | 44 s
+x at birth right 0.296 knows 0.446 (wiped 0.22 0.33; rests at 0.37, hungry 0.00) | -0.002 +0.007 | -0.007 -0.004 | -0.000 +0.002 | 49 s
+o at birth right 0.448 knows 0.601 (wiped 0.24 0.33; rests at 0.37, hungry 0.03) | -0.005 -0.012 | -0.011 -0.004 | -0.008 -0.015 | 53 s
+i at birth right 0.757 knows 0.766 (wiped 0.42 0.50; rests at 0.03, hungry 0.00) | -0.032 -0.022 | -0.023 -0.015 | -0.008 -0.004 | 57 s
+u at birth right 0.526 knows 0.535 (wiped 0.32 0.41; rests at 0.03, hungry 0.02) | -0.013 -0.010 | +0.005 +0.006 | +0.020 +0.019 | 61 s
+h at birth right 0.584 knows 0.598 (wiped 0.23 0.33; rests at 0.04, hungry 0.02) | -0.013 -0.006 | +0.000 +0.006 | +0.040 +0.042 | 66 s
+0 at birth right 1.000 knows 1.000 (wiped 0.22 0.32; rests at 0.00, hungry 0.00) | +0.000 +0.000 | +0.000 +0.000 | +0.000 +0.000 | 69 s
+1 at birth right 0.957 knows 0.968 (wiped 0.23 0.33; rests at 0.02, hungry 0.01) | +0.016 +0.015 | +0.029 +0.023 | +0.033 +0.026 | 73 s
+3 at birth right 0.859 knows 0.869 (wiped 0.23 0.33; rests at 0.02, hungry 0.01) | +0.028 +0.027 | +0.054 +0.048 | +0.066 +0.058 | 76 s
+4 at birth right 0.889 knows 0.889 (wiped 0.25 0.32; rests at 0.00, hungry 0.00) | +0.000 +0.000 | +0.003 +0.003 | +0.006 +0.006 | 79 s
+5 at birth right 0.752 knows 0.761 (wiped 0.24 0.33; rests at 0.02, hungry 0.02) | +0.023 +0.025 | +0.064 +0.061 | +0.083 +0.078 | 81 s
+6 at birth right 0.998 knows 0.998 (wiped 0.30 0.33; rests at 0.00, hungry 0.00) | +0.001 +0.001 | +0.002 +0.002 | +0.001 +0.001 | 85 s
+d at birth right 0.833 knows 0.837 (wiped 0.36 0.39; rests at 0.01, hungry 0.00) | +0.003 +0.002 | +0.004 +0.005 | -0.007 -0.007 | 87 s
+e at birth right 0.965 knows 0.965 (wiped 0.24 0.32; rests at 0.00, hungry 0.00) | -0.001 -0.001 | -0.024 -0.024 | -0.038 -0.038 | 89 s
+j at birth right 0.839 knows 0.839 (wiped 0.26 0.33; rests at 0.00, hungry 0.00) | +0.005 +0.005 | -0.007 -0.006 | -0.011 -0.010 | 92 s
+right: change against birth, mean over the 21 rooms where memory helped at birth (TMVX()<>oiuh013456dej), ~ over copies; rooms that lost more than .02; worst
+   2e-5/turn                  -0.0024~0.0018 | 3 lost | worst i-0.032 <-0.032 V-0.028 X-0.016 h-0.013
+   2e-5/turn*3                +0.0045~0.0051 | 3 lost | worst V-0.047 e-0.024 i-0.023 T-0.014 o-0.011
+   2e-5/turn*5+grow           +0.0086~0.0052 | 1 lost | worst e-0.038 j-0.011 (-0.009 o-0.008 <-0.008
 knows: change against birth, mean over the 21 rooms where memory helped at birth (BVX()<>xoiuh013456dej), ~ over copies; rooms that lost more than .02; worst
-   2e-5/turn                  -0.0011~0.0012 | 3 lost | worst <-0.029 (-0.027 i-0.022 V-0.010 h-0.006
-   2e-5/turn*3                +0.0058~0.0027 | 2 lost | worst e-0.024 V-0.024 i-0.015 )-0.014 B-0.013
-   2e-5/turn*5+grow           +0.0072~0.0047 | 2 lost | worst e-0.038 B-0.023 d-0.014 (-0.010 j-0.010
-102 s
+   2e-5/turn                  -0.0002~0.0010 | 3 lost | worst <-0.029 V-0.028 i-0.022 o-0.012 X-0.011
+   2e-5/turn*3                +0.0041~0.0031 | 3 lost | worst V-0.047 B-0.027 e-0.024 i-0.015 j-0.006
+   2e-5/turn*5+grow           +0.0083~0.0041 | 1 lost | worst e-0.038 B-0.019 o-0.015 <-0.011 j-0.010
+92 s

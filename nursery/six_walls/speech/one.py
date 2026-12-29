@@ -9,7 +9,12 @@ if HOME: sys.argv = ['x', 'c', ARG[2] if len(ARG) > 2 else '192']; import home_m
 sys.argv = ['x', 'none']; import torch, talker as A, pairs as Q, mouth as M, absent as Ab; from torch import nn; from torch.nn import functional as F
 DEV, HZ, PAY, two = A.DEV, A.HZ, A.Q.PAY, A.two; BR = .02
 class Voice(A.Talker):
-    def __init__(s): super().__init__(); s.val = nn.Sequential(nn.Linear(HZ + 18 + 14, 64), nn.Tanh(), nn.Linear(64, 1))
+    def __init__(s): super().__init__(); s.val = nn.Sequential(nn.Linear(HZ + 18 + 14, 64), nn.Tanh(), nn.Linear(64, 1)); s.when = nn.Sequential(nn.Linear(HZ + 19, 64), nn.Tanh(), nn.Linear(64, 4)); nn.init.zeros_(s.when[2].bias); s.when[2].bias.data[0] = -1.
+    def out(s, z, m, priv): size = two(m).square().sum(-1).add(1e-6).sqrt(); wh = s.when(torch.cat([z, m, 4 * (size - .5), 4 * (priv[..., :1] - .5)], -1)); return s.throat(two(m)).flatten(-2) + s.own(z), wh, s.val(torch.cat([z, m, size, priv], -1))[..., 0]      # when to speak hears: her state, the two words as they sound in her mind and how loud each is, her belly
+    def older(s, w):      # wires of the version before (no belly, loudness unscaled): the same mouth in the new form
+        a = w['when.0.weight']
+        if a.shape[1] == HZ + 18: n = torch.zeros(64, HZ + 19, device=a.device); n[:, :HZ + 16] = a[:, :HZ + 16]; n[:, HZ + 16:HZ + 18] = a[:, HZ + 16:] / 4; w = {**w, 'when.0.weight': n, 'when.0.bias': w['when.0.bias'] + a[:, HZ + 16:].sum(1) * .5}
+        s.load_state_dict(w); return s
     def take(s, z, c): return (5 * s.hold(torch.cat([z, c['x'][..., 16:33]], -1))).sigmoid()[..., 0] * c['tch']
 def put(s, k):      # somebody puts thing k into the hand of the lives sel: it is seen, felt and named like anything touched
     pos = (s.o == k[:, None]).long().argmax(1); one = F.one_hot(pos, 4).float(); return torch.cat([s.true[s.i, pos], one, one, PAY[(k - s.food) % 3][:, None] * 10], 1)
@@ -74,22 +79,22 @@ def listen(net, g, n=2048, steps=450):
         if u % 100 < 2 or u == steps: tk = net.take(z, c); fd = c['x'][..., 32] > 0; print('listening', u, f'{time.time() - t0:.0f}s', ('one ', 'two ')[u % 2], 'words guessed: error', round(float(gl), 3), '| what feeds pictured: error', round(float(il), 3), '| the gate: fed', round(float(tk[fd & (c['tch'] > 0)].mean()), 2), 'touched, not fed', round(float(tk[~fd & (c['tch'] > 0)].mean()), 2), flush=True)
 def grow(tag, seed, ups, frm=None, n=2048):
     torch.manual_seed(seed); g = torch.Generator(device=DEV).manual_seed(seed); net = Voice().to(DEV); f0, f6 = os.path.join(HERE, f'heard7_{seed}.pt'), os.path.join(HERE, f'heard6_{seed}.pt'); mine = net.state_dict()
-    if frm: net.load_state_dict(torch.load(os.path.join(HERE, frm), map_location=DEV))
-    elif os.path.exists(f0): net.load_state_dict(torch.load(f0, map_location=DEV))
+    if frm: net.older(torch.load(os.path.join(HERE, frm), map_location=DEV))
+    elif os.path.exists(f0): net.older(torch.load(f0, map_location=DEV))
     else:
         if os.path.exists(f6): net.load_state_dict({k: v for k, v in torch.load(f6, map_location=DEV).items() if v.shape == mine[k].shape and k.split('.')[0] in ('cell', 'key', 'gate', 'keep', 'throat')}, strict=False)
         listen(net, g); torch.save(net.state_dict(), f0)
     [print('never having spoken, two words would be:', k, exam2(net, way=k, mute=True), flush=True) for k in ('new', 'old')]; opt = torch.optim.Adam(net.parameters(), 1e-3); t0 = time.time(); H = []; print(tag, 'wires', sum(p.numel() for p in net.parameters()), flush=True)
     for u in range(1, ups + 1):
-        R = (One, Two)[u % 2]; One.breath = Two.breath = min(BR, .003 + (BR - .003) * max(0, u - 15) / 45); Two.mobs, Two.kin = .6, .75; Z, w = live(net, n, g, room=R); L = A.learn(net, opt, {k: Z[k] for k in LK}, g); One.breath = Two.breath = BR
-        if u % 10 in (1, 2): hl, hn = Z['held'] & Z['list'], Z['held'] & ~Z['list']; W = Z['v'].sum(2); c = lambda m: round(float(W[m].mean()), 3); vh = (W > 0) & hl; q = lambda m: round(float(m[vh].float().mean()), 3); print(u, f'{time.time() - t0:.0f}s', R.__name__, 'words a look: listened', c(hl), 'nobody', c(hn), 'reach', c(~Z['held']), '| words in a call', round(float(W[vh].mean()), 2), '| the food', q(Z['heard'] == Z['food']), 'another', q((Z['heard'] >= 0) & (Z['heard'] != Z['food'])), 'which one?', q(Z['heard'] == -2), 'nothing', q(Z['heard'] == -1), '| guess', round(L[0], 3), 'picture', round(L[1], 3), 'noise', round(float(net.noise), 2), flush=True)
+        R = (One, Two)[u % 3 > 0]; One.breath = Two.breath = min(BR, .008 + (BR - .008) * max(0, u - 30) / 40); Two.mobs, Two.kin = .6, .75; Z, w = live(net, n, g, room=R); L = A.learn(net, opt, {k: Z[k] for k in LK}, g); One.breath = Two.breath = BR
+        if u % 9 in (0, 1): hl, hn = Z['held'] & Z['list'], Z['held'] & ~Z['list']; W = Z['v'].sum(2); c = lambda m: round(float(W[m].mean()), 3); vh = (W > 0) & hl; q = lambda m: round(float(m[vh].float().mean()), 3); print(u, f'{time.time() - t0:.0f}s', R.__name__, 'words a look: listened', c(hl), 'nobody', c(hn), 'reach', c(~Z['held']), '| words in a call', round(float(W[vh].mean()), 2), '| the food', q(Z['heard'] == Z['food']), 'another', q((Z['heard'] >= 0) & (Z['heard'] != Z['food'])), 'which one?', q(Z['heard'] == -2), 'nothing', q(Z['heard'] == -1), '| guess', round(L[0], 3), 'picture', round(L[1], 3), 'noise', round(float(net.noise), 2), flush=True)
         if u % 25 == 0 or u == ups:
             e = dict(u=u, hidden=exam1(net), hand=exam1(net, hand=True), nobody=exam1(net, way='nobody', more=48), new=exam2(net, way='new'), old=exam2(net, way='old'), apart=exam2(net, way='apart')); H.append(e); torch.save(net.state_dict(), os.path.join(HERE, f'one_{tag}.pt')); [print('   ', k, short1(e[k]), flush=True) for k in ('hidden', 'hand', 'nobody')]; [print('   ', k, short2(e[k]), flush=True) for k in ('new', 'old', 'apart')]
     json.dump(H, open(os.path.join(HERE, f'one_{tag}.json'), 'w'), indent=1)
 if __name__ == '__main__':
     net = Voice().to(DEV); One.breath = Two.breath = BR
     if ARG[0] == 'grow': grow(ARG[1], int(ARG[2]), int(ARG[3]), ARG[4] if len(ARG) > 4 else None); sys.exit()
-    net.load_state_dict(torch.load(ARG[1] if ARG[1].endswith('.pt') else os.path.join(HERE, f'one_{ARG[1]}.pt'), map_location=DEV)); n = int(ARG[2]) if len(ARG) > 2 else (192 if HOME else 2048); R = {}
+    net.older(torch.load(ARG[1] if ARG[1].endswith('.pt') else os.path.join(HERE, f'one_{ARG[1]}.pt'), map_location=DEV)); n = int(ARG[2]) if len(ARG) > 2 else (192 if HOME else 2048); R = {}
     if HOME:
         class HomeOne(One, H.Home): pass
         room, name = HomeOne, f'home_one_{ARG[1]}.json'; torch.set_num_threads(4)

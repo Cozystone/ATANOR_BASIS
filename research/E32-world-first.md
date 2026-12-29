@@ -1616,8 +1616,10 @@ na found it, the lead read it again (`nursery/night/strict/two_counts.py`, home 
 
 | | y | I | L | 8 | 9 | 2 | A | D | G | H | K | N | P | R | J | m | mean of 16 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| done | .73 | .91 | .90 | .78 | .75 | .39 | .89 | 1.00 | .79 | .95 | .70 | 1.00 | .73 | 1.00 | .00 | .75 | .755 |
-| known | .95 | .91 | .92 | .86 | .85 | .51 | .89 | 1.00 | .79 | .95 | .89 | 1.00 | .74 | 1.00 | .98 | .96 | .862 |
+| done | .96 | .91 | .99 | .76 | .78 | .37 | .90 | 1.00 | .80 | .79 | .66 | .96 | .73 | .98 | .00 | .41 | .750 |
+| known | .96 | .91 | 1.00 | .84 | .85 | .54 | .90 | 1.00 | .80 | .80 | .85 | 1.00 | .73 | .99 | .98 | .96 | .882 |
+
+It matters in four rooms (2, K, J, m), not everywhere.  *(Mended at 04:28: the first table here, .755 / .862, came from rooms opened the way they are in rearing and not in the hidden form of the exam ; maker found it by getting the exam's own numbers to the last digit.)*
 
 In the drawn kinds (k p r w, z, l) it rests only .02 to .05 of the time, so what was said about learning and losing there stands.  Bars already set stay as they were set ; the second count only stands beside them.
 
@@ -1625,7 +1627,7 @@ Room J (and Q), the nought in the table: the exam asks at the very beat in which
 
 ### Rooms nobody had measured
 
-maker asked what the new rule does to rooms that are not among the sixteen.  On a taught brain after two new kinds a five times bigger step cost −.028 there (24 rooms, the closed ones left out), while the sixteen looked almost whole.  On the home brain after a day of four new kinds it does not:
+maker asked what the new rule does to rooms that are not among the sixteen.  On a taught brain after two new kinds a big step (4e-4) cost −.028 there (24 rooms, the closed ones left out), while the sixteen looked almost whole.  "Five times" in the uncut life below is 1e-4, a quarter of that.  On the home brain after a day of four new kinds it does not:
 
 | home brain, one day of k p r w, nothing old lived, two copies each | sixteen childhood rooms | rooms nobody measured | k p r w |
 |---|---|---|---|
@@ -1635,7 +1637,7 @@ maker asked what the new rule does to rooms that are not among the sixteen.  On 
 | present listening (f5), `turn` | −.002 +.001 | +.004 (33 rooms) | .70/.71 .62/.63 .73/.72 .63/.62 |
 | present listening, `turn*3` | −.001 −.002 | +.010 | .73/.77 .66/.68 .77/.74 .68/.66 |
 | **present listening, `turn*5+grow`** | −.003 −.003 | +.011 | .74/.81 .67/.72 .78/.78 .69/.69 |
-| for comparison, links as they are (f3, f2) | −.092 −.118 ; −.102 −.057 | not read yet | .82/.85 .74/.76 .76/.76 .68/.68 ; .77/.81 .70/.72 .77/.74 .69/.67 |
+| for comparison, links as they are (f3, f2) | −.092 −.118 ; −.102 −.057 | f2: **−.023** (−.034 −.012), fifteen rooms lost more than .03 | .82/.85 .74/.76 .76/.76 .68/.68 ; .77/.81 .70/.72 .77/.74 .69/.67 |
 
 Day 0: new listening k .76 p .66 r .74 w .62 ; present listening .67 .60 .70 .60.  Worst single rooms −.03 to −.04 (real things on the table among them).
 

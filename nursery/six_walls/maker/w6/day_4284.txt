@@ -1,0 +1,22 @@
+2026-12-30 04:26:34 ../maker/w6/x4284.pt born as m_4284 lived kr FOOD False copies {'at birth': 1, 'adam/8.0e-05': 3, 'turn/8.0e-05': 3, 'turn/2.4e-04': 3, 'turnnow/4.0e-04': 3} lives 300 dice 907 rooms BTMVX()<>xoiuh013456dej (left out, for it lived them: k)
+the very same lives counted by the exam and by me, room T [0.7182, 0.74156, 0.78709] [0.7182, 0.74156, 0.78709]
+the very same lives counted by the exam and by me, room 8 [0.75857, 0.7475, 0.76518] [0.75857, 0.7475, 0.76518]
+B at birth right 0.451 knows 0.901 (wiped 0.17 0.32; rests at 0.00, hungry 0.00) | +0.047 -0.029 | +0.055 +0.022 | +0.005 -0.042 | +0.032 -0.021 | 20 s
+T at birth right 0.743 knows 0.810 (wiped 0.31 0.62; rests at 0.52, hungry 0.95) | +0.025 +0.144 | +0.014 -0.000 | +0.011 -0.039 | +0.009 -0.022 | 29 s
+M at birth right 0.517 knows 0.738 (wiped 0.33 0.64; rests at 0.98, hungry 0.99) | +0.010 +0.182 | -0.001 -0.061 | +0.005 -0.096 | +0.002 -0.070 | 37 s
+V at birth right 0.842 knows 0.842 (wiped 0.49 0.51; rests at 0.00, hungry 0.00) | -0.087 -0.087 | -0.007 -0.007 | -0.065 -0.061 | -0.068 -0.068 | 43 s
+X at birth right 0.526 knows 0.530 (wiped 0.37 0.41; rests at 0.01, hungry 0.02) | +0.029 +0.032 | +0.029 +0.032 | +0.029 +0.033 | +0.025 +0.032 | 50 s
+( at birth right 0.565 knows 0.603 (wiped 0.34 0.35; rests at 0.02, hungry 0.03) | -0.104 -0.099 | -0.027 -0.022 | -0.050 -0.049 | -0.039 -0.035 | 57 s
+) at birth right 0.692 knows 0.758 (wiped 0.32 0.33; rests at 0.01, hungry 0.03) | +0.010 +0.014 | +0.010 +0.010 | +0.007 +0.008 | +0.019 +0.019 | 62 s
+< at birth right 0.539 knows 0.595 (wiped 0.36 0.36; rests at 0.01, hungry 0.03) | -0.046 -0.056 | +0.021 +0.011 | -0.002 -0.011 | +0.009 -0.005 | 71 s
+> at birth right 0.644 knows 0.684 (wiped 0.36 0.36; rests at 0.00, hungry 0.00) | -0.048 -0.040 | -0.012 +0.002 | -0.001 +0.006 | +0.000 +0.013 | 80 s
+x at birth right 0.350 knows 0.449 (wiped 0.30 0.33; rests at 0.21, hungry 0.00) | +0.027 -0.000 | +0.001 -0.010 | +0.007 -0.004 | +0.001 -0.012 | 88 s
+o at birth right 0.500 knows 0.606 (wiped 0.31 0.33; rests at 0.23, hungry 0.00) | +0.003 -0.004 | -0.001 +0.004 | -0.004 +0.000 | -0.005 -0.004 | 96 s
+i at birth right 0.827 knows 0.827 (wiped 0.50 0.50; rests at 0.00, hungry 0.00) | -0.032 -0.025 | -0.028 -0.020 | -0.014 -0.007 | -0.009 -0.001 | 103 s
+u at birth right 0.505 knows 0.511 (wiped 0.36 0.40; rests at 0.02, hungry 0.03) | +0.037 +0.039 | +0.051 +0.053 | +0.040 +0.043 | +0.049 +0.051 | 111 s
+h at birth right 0.559 knows 0.565 (wiped 0.24 0.33; rests at 0.02, hungry 0.03) | +0.078 +0.078 | +0.075 +0.073 | +0.133 +0.131 | +0.138 +0.138 | 118 s
+0 at birth right 1.000 knows 1.000 (wiped 0.34 0.35; rests at 0.00, hungry 0.00) | +0.000 +0.000 | +0.000 +0.000 | +0.000 +0.000 | +0.000 +0.000 | 125 s
+1 at birth right 0.905 knows 0.911 (wiped 0.23 0.32; rests at 0.02, hungry 0.02) | +0.095 +0.089 | +0.093 +0.088 | +0.094 +0.088 | +0.092 +0.086 | 130 s
+3 at birth right 0.836 knows 0.841 (wiped 0.23 0.32; rests at 0.02, hungry 0.05) | +0.119 +0.114 | +0.115 +0.110 | +0.119 +0.114 | +0.117 +0.113 | 135 s
+4 at birth right 0.888 knows 0.888 (wiped 0.31 0.31; rests at 0.00, hungry 0.00) | -0.006 -0.004 | -0.013 -0.011 | -0.005 -0.004 | -0.009 -0.008 | 138 s
+5 at birth right 0.759 knows 0.762 (wiped 0.25 0.33; rests at 0.01, hungry 0.03) | +0.119 +0.116 | +0.119 +0.117 | +0.122 +0.119 | +0.119 +0.117 | 142 s
