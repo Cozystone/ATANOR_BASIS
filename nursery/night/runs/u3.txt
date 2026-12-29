@@ -1,0 +1,15 @@
+2026-12-30 00:03 life 731000 | lives a kind 10 | rooms 32 a night after every 4 | cells 4096 winners 26 | stays 0 | out/snap/sib1_yIL892ADGHKNPRJm_SEED_u24.pt
+empty                        rooms 1-4: 0.721 0.708 0.696 0.762 mean 0.722 | rooms 5-16: 0.702 0.711 0.682 0.764 mean 0.715 | rooms 17-32: 0.694 0.722 0.686 0.768 mean 0.717
+night:what=1,ctx=1,pool=3,step=.2 rooms 1-4: 0.707 0.720 0.718 0.771 mean 0.729 | rooms 5-16: 0.696 0.717 0.688 0.759 mean 0.715 | rooms 17-32: 0.678 0.701 0.684 0.748 mean 0.703
+night:what=1,ctx=1,bind=1    rooms 1-4: 0.698 0.735 0.710 0.788 mean 0.733 | rooms 5-16: 0.681 0.690 0.678 0.725 mean 0.694 | rooms 17-32: 0.646 0.619 0.625 0.685 mean 0.644
+night:what=1,ctx=1,bind=1,pool=3,step=.2 rooms 1-4: 0.696 0.719 0.682 0.765 mean 0.716 | rooms 5-16: 0.696 0.719 0.702 0.759 mean 0.719 | rooms 17-32: 0.690 0.700 0.689 0.758 mean 0.709
+night:what=1,ctx=1,bind=1,tone=1,pool=3,step=.2 rooms 1-4: 0.700 0.735 0.706 0.777 mean 0.729 | rooms 5-16: 0.686 0.714 0.695 0.759 mean 0.714 | rooms 17-32: 0.681 0.704 0.688 0.760 mean 0.708
+night:what=1,ctx=1,bind=1,tone=1,light=1,pool=3,step=.2 rooms 1-4: 0.712 0.725 0.720 0.766 mean 0.731 | rooms 5-16: 0.674 0.707 0.691 0.755 mean 0.706 | rooms 17-32: 0.657 0.687 0.680 0.723 mean 0.687
+second half by kind        y     I     L     8     9     2     A     D     G     H     K     N     P     R     J     m
+empty                   0.81  0.76  0.92  0.76  0.67  0.44  0.89  0.98  0.83  0.75  0.63  0.64  0.69  0.96  0.00  0.74
+night:what=1,ctx=1,pool=3,step=.2 -0.02  0.01 -0.01 -0.01 -0.03  0.04  0.00  0.00 -0.06 -0.09 -0.04  0.01 -0.01 -0.02  0.01 -0.01
+night:what=1,ctx=1,bind=1 -0.11 -0.06 -0.15 -0.02 -0.10 -0.01 -0.04 -0.01 -0.13 -0.16 -0.12 -0.02 -0.03 -0.08  0.04 -0.20
+night:what=1,ctx=1,bind=1,pool=3,step=.2 -0.00 -0.00 -0.02 -0.00 -0.03  0.02  0.01 -0.00 -0.02 -0.05 -0.02 -0.00  0.00 -0.00  0.00 -0.02
+night:what=1,ctx=1,bind=1,tone=1,pool=3,step=.2 -0.01  0.01 -0.01  0.00 -0.02  0.02  0.01 -0.00 -0.07  0.00 -0.04  0.00  0.00 -0.01  0.00 -0.03
+night:what=1,ctx=1,bind=1,tone=1,light=1,pool=3,step=.2 -0.04 -0.01 -0.05 -0.01 -0.02  0.02  0.00 -0.01 -0.08 -0.04 -0.09 -0.01 -0.02 -0.03  0.01 -0.12
+seconds 215 GPU GB 6.5

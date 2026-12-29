@@ -1458,3 +1458,61 @@ So 4286 crosses 3, 4, 6, 9, 10 and 12 with one brain on practice sheets.
 **What this is and is not.**  It gathers what some sibling already had ; no ability is new, so it is not called emergence.  Nobody among the siblings can teach gate 11 or 14.  Practice sheets, one die, no control yet (the twin that hears only its own old self is next), no watcher.  It counts as something given before birth and goes on the list of what was given.  The child at home is unchanged.
 
 **Gate 8** (4286 misses one of five lines): the line that it misses counts only meals eaten when very hungry, so the better a child eats the less it scores ; written down on 12-26 06:07 and left standing because the result was already known.  To be asked again with a fair count for the old lineage too, the line written first.
+
+## 2026-12-29 22:37 to 12-30 01:50 (Korean time ; New York is fourteen hours behind)
+
+### 22:37 The founder's proposal, tried on copies: a day handed over in the evening
+
+The founder's text of 12-29 09:41 (quick changes in the hippocampus, slow ones in the cortex, handed over in sleep) and at 22:37 «고질적 병목쪽은 어제 제안 줬잖아. 인간 모방해서. 그게 실패한거임?».  It had not been tried.  Tried now on copies of 4286 and its siblings (`nursery/night/night.py`): in the evening the quick sheets are not emptied but what was learnt by day is written once, more softly, into them again, by the same rule and in the same overlaid sheets (no places, no copies, nothing chosen by a clock but "evening").
+
+- **It keeps yesterday.** Lead of a room lived the day before over a never-seen one, 4283 to 4286: as is .010 .010 .058 .032 ; with the evening .217 .201 .229 .217 (line .15 ; practice, about 45 forms tried on these sheets, so on the kind side).
+- **It does not make new things easier.** See the mended test below.  All seven agree that its present form does not go into the child.
+- Two copies that lived different days, added up in the evening: each keeps .10 to .14 of what the other lived.  Keeping, not growing ; set aside for now.
+
+**The old gates asked in the middle of a long life** (promised for New York noon ; taught brains, 32 rooms and 8 nights lived before, 400 lives, sheet 99432 ; order 4283 to 4286, T met, F not): as is 4 FFFT, 6 FFFF (by a hair), 12 FFTT, 9 TTFT, 10 FTFT, 3 FFTT, 7 all.  So 4286 keeps 3, 4, 7, 9, 10, 12 after a long life and misses 6 by a hair.  With the evening memory 4 falls to FFFF ; about .03 of that is its own share, the rest falls without it too.
+
+### 00:25 «감시자가 아니라 다 동등한 협업자야»
+
+«아니 그렇게 한시적으로 보지말고 전체적으로 보라고. 상호피드백 애들도 의견 협의되지? 감시자가 아니라 다 동등한 협업자야».  True answer: until then they had not conferred ; two judged apart and could not read each other.  Since then a table of seven equals, one vote each (ga the founder's words and the list, na doubt, and memory, speech, life, making, the lead): first alone and blind, then all read all, then one page signed or a dissent in one's own words ([agreement](table-1230/agreement.md), [names](table-1230/names.md), [tally](table-1230/tally.md)).  They are most likely the same model, so agreement is no proof.  [RULES](watch/RULES.md) says it now.
+
+What the conferring changed in ninety minutes: three of four facts I had written were wrong or half told ; my test of growth was broken (na) ; three colleagues took back the way they had proposed because it breaks the list ; the taught brain turned out unfit to be moved into the child (maker) ; the home turned out to be frozen (life) ; ga's names were measured again by speech with its own program and stand.
+
+### 00:38 «뚫리면 완성되는 병목들이 지금 얼마나 있지?»
+
+Counted apart 5 5 5 5 5 6 and "at least 5", matched to **six**, none broken, no single one completes it: growing over days ; finding by itself which two clues mean something together ; choosing for its own reasons ; real senses and body ; speech ; mending its own way of learning.  The second stood in the roadmap only as "not explained by it" since 12-29 and had been laid down on 12-26 ; I had left it out of my own count.
+
+### The growth test was broken, and what the mended one says
+
+`night/grow.py` copied the rooms' row counter from one arm to the next, so from the second arm on a child was paid from another child's room.  Newborn scores differed between arms, which cannot be, and I had overlooked it.  Found by na, seen also by memory and ga.  Mended, asked again: first eight looks in a never-seen room after five days in rooms of its kind, gain over the newborn (kinds C E S R, taught brains, sheet 99502, 100 lives): as is +.026 +.021 +.027 +.010 ; only wiped at night +.009 +.050 +.023 +.040 ; evening memory +.023 +.047 +.035 +.042.  The evening memory does not make it grow beyond a wiped twin.  After five days in *other* kinds the first looks are worse than a newborn's in every arm (E, R by .13 to .18).  From now on every exam holds one number that must agree.
+
+### 00:52 to 01:41 At the home child's door
+
+Nobody had spoken to the home child from 12-26 23:40 until now ; the nurture is mine, so the neglect is mine.  At 00:52 I called three names at random: eighteen calls, twelve of them for things that were not the food.  In its childhood a call means "the food is this now", so I had taught it that words are empty.  Then the food was moved twenty-four times, twelve times with its true name at the same look: **it went there at that very look 8 of 12 times, 0 of 12 when moved silently.**
+
+Speech wrote its own program before reading ga's and relived the same calls in 960 copies: 7.8 of 12 (4.4 had the word been one never heard) ; without my eighteen false calls the copies would have come 10.3 times.  Ninety-six copies: red .73, blue .96, yellow .99 ; a word never heard .14 .30 .42 ; silent .03 to .05 ([check](table-1230/names-check.md)).  Narrowed by na: after three days the *first* call is a guess ; after one call it is right seven or eight times in ten, while the same brain with an empty memory needs four or five calls.  It forgets, and gets back quickly.  A table that pairs three sounds with three things would do as well ; this is not language.
+
+**The home is frozen** (life): there the food never changes, and a copy touches only the yellow thing for a whole hour.  Letting food run out now and then (the law of rooms 8 and 9, which it lived in childhood) makes copies touch all three and find the new food within three looks.  To be lived by copies for a day before the home is touched.
+
+**The brain taught by its siblings may not be moved in yet** (maker ; na checked the five minutes): five minutes after a visit the second call finds the home brain right .87, the taught one .18.  The long boring day of 12-26 had given the hold ; later rearing without that day wore it away.  Our chronic illness once more, in our own hands.
+
+### 01:14 to 01:50 Links that change while it lives (practice, copies only)
+
+`nursery/night/live/twenty3.py`: every copy is awake in a process of its own, 51,200 looks a day, half of them in rooms of its childhood (given by us, the home has no such thing), half in one kind it never lived.  Teacher as in rearing: its own wholeness.  It holds the last 13 minutes (512 looks and the 256 before them), the links change by a small step, the looks are dropped, and it lives on meanwhile.  No notebooks, no store of the day.  Family: streaming reinforcement learning ([2024](https://arxiv.org/abs/2410.14606)).  Kinds for choosing: c and 7.  Exam every evening with an empty memory in never-seen rooms ; on day 0 all copies must read the same, and do.
+
+| three days | c | 7 | childhood, mean | worst room of childhood |
+|---|---|---|---|---|
+| day 0 | .77 | .74 | .79 | |
+| step .00003 | .89 .89 | .98 .97 | .77 .78 (.77 .79) | −.09 −.08 (−.16 −.10) |
+| step .0001 | .90 .89 | .96 .96 | .74 .74 (.75 .76) | −.23 −.22 |
+| step .0004 | .91 .90 | .90 .96 | .63 .61 | −.58 −.59 |
+| ruler only: the whole day held, gone through at night, step .001 | .85 | .94 | .79 .78 | −.07 −.14 |
+
+(First figure: surprises weighed against a slow running mean, asked for by memory ; second, in brackets for childhood: against those minutes only.)  On a fresh sheet (515003, 2000 lives) the two copies of step .00003 read c .883 (day 0 .766) and 7 .972 (.741) ; with the memory wiped at every look .37 and .25, as on day 0.  So it is not a mere habit: what changed is how it learns within a visit.
+
+**Do names still stay after such days?** (asked for by maker: 240 copies of the home child's saved life, the same visit, then nobody comes ; second true call, went to the named thing) at once, after 5 and after 25 minutes: home brain .94 .87 .87 ; the same brain after one day with changing links, one copy with kind c .90 .83 .81, one with kind 7 .99 .96 .92 ; taught brain .77 .18 .23 ; after three such days, copy with c .77 .42 .51, copy with 7 .78 .07 .28.  So a day of changing links did not cost the home child's own brain its names ; it did not give them back to the taught one.  One copy each: a hint, not a finding.
+
+**What this is not.**  Learning a new kind by living, on copies, one or two copies a cell, kinds used for choosing.  Not yet growth (is the *second* new kind easier?), not at home, not with real senses, and half of every day is childhood given by us.  Nobody has tried to break it yet.
+
+**A fault of mine found on the way:** the learning step takes the last look of every stretch for the last look of life.  Its share is small (squares of surprise in the last 40 looks .08 with it, .06 without) ; mended before the strict run.
+
+**The line for the strict run** was written by na before any result on z and l, and mended by na at 01:38, still before any, because practice showed that a kind fills up within a day ([line](table-1230/line.md)).

@@ -1,4 +1,4 @@
-"""The door: no rearing longer than half an hour begins unless the watcher of the forbidden list (ga) has passed this very design sheet. The doubter (na) no longer bars a start: its doubts are mended on the way. Nothing may be called a breakthrough unless both have passed.
+"""The door that the seven colleagues of the table keep together (RULES.md; 12-30: equals who confer, not watchers).  No rearing longer than half an hour begins unless the colleague who holds the founder's words (ga) has read this very design sheet against the list and passed it.  Doubts (na) do not bar a start: they are mended on the way.  Nothing may be called a breakthrough unless both have passed.
 python gate.py SHEET            says whether the door is open
 from gate import door, claim; door(SHEET) stops a rearing whose sheet breaks the list; claim(SHEET) stops a claim that both have not passed
 A verdict is watch/verdicts/<first 12 of the sheet's sha256>_ga.md or _na.md, and its first line is PASS or STOP.
@@ -15,5 +15,5 @@ def door(sheet):
 def claim(sheet):
     h,r=look(sheet,'result_')
     if any(x!='PASS' for x in r.values()): raise SystemExit(f'Not to be called a breakthrough: {sheet} ({h}): {r}')
-    print('both watchers passed',h,flush=True)
+    print('both colleagues passed',h,flush=True)
 if __name__=='__main__': h,r=look(sys.argv[1]); print(h,r,'| what came out:',look(sys.argv[1],'result_')[1])

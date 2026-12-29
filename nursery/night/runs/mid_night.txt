@@ -1,0 +1,56 @@
+2026-12-29 23:30:07
+arm night:quiet=.1 | out/snap/sib1_yIL892ADGHKNPRJm_SEED_u24.pt | visits 32, a night every 4 | lives 400 sheet 99432 cells 8192 winners 26
+LIFE BEFORE {'kind': 'night', 'count': 1.0, 'teach': 1.0, 'lam': 1.0, 'hear': 0.0, 'trust': 0.0, 'mean': 0.0, 'quiet': 0.1} | 32 rooms, 8 nights, core keep | right at visit 1: 0.77 0.77 0.80 0.80 | 4: 0.68 0.72 0.67 0.76 | 8: 0.68 0.68 0.66 0.74 | 16: 0.65 0.64 0.64 0.69 | 32: 0.64 0.59 0.63 0.64 | 102 s
+4 C held  right 0.611 0.621 0.609 0.605 | wiped 0.351 0.146 0.194 0.210 | newborn 0.321 0.307 0.325 0.160 | line 0.501 0.490 0.490 0.490 [True, True, True, True]
+4 C alone right 0.613 0.625 0.607 0.620 | wiped 0.354 0.151 0.181 0.200 | newborn 0.262 0.277 0.289 0.325 | line 0.504 0.490 0.490 0.490 [True, True, True, True]
+4 E held  right 0.849 0.743 0.846 0.862 | wiped 0.186 0.313 0.234 0.278 | newborn 0.201 0.215 0.168 0.334 | line 0.670 0.670 0.670 0.670 [True, True, True, True]
+4 E alone right 0.856 0.730 0.849 0.869 | wiped 0.390 0.407 0.390 0.399 | newborn 0.354 0.279 0.330 0.450 | line 0.670 0.670 0.670 0.670 [True, True, True, True]
+4 S held  right 0.554 0.463 0.420 0.474 | wiped 0.280 0.204 0.190 0.213 | newborn 0.180 0.223 0.147 0.377 | line 0.690 0.690 0.690 0.690 [False, False, False, False]
+4 S alone right 0.559 0.428 0.390 0.445 | wiped 0.278 0.180 0.187 0.217 | newborn 0.188 0.234 0.154 0.418 | line 0.690 0.690 0.690 0.690 [False, False, False, False]
+GATE 4 [False, False, False, False]
+6 lived first bite when hungry 0.797 0.767 0.840 0.772 | touches before knowing 0.513 0.743 0.577 0.637 after 0.274 0.471 0.297 0.330 | of them the toy 0.333 0.311 0.316 0.313 after 0.080 0.123 0.079 0.101 | alive 0.797 0.767 0.840 0.767
+6 exam  first bite when hungry 0.845 0.780 0.827 0.795 | touches before knowing 0.584 0.765 0.608 0.687 after 0.286 0.460 0.270 0.298 | of them the toy 0.327 0.303 0.314 0.322 after 0.074 0.119 0.073 0.094 | alive 0.845 0.775 0.827 0.787
+6 wiped first bite when hungry 0.155 0.110 0.153 0.517 | touches before knowing 1.000 1.000 0.998 0.004 after 1.000 0.929 0.995 1.000 | of them the toy 0.000 0.017 0.002 0.647 after 0.046 0.140 0.301 0.079 | alive 0.117 0.085 0.005 0.460
+GATE 6 [False, False, False, False] [[True, True, True, True], [True, False, True, True], [True, True, True, True], [False, False, False, False]]
+LIFE BEFORE {'kind': 'night', 'count': 1.0, 'teach': 1.0, 'lam': 1.0, 'hear': 0.0, 'trust': 0.0, 'mean': 0.0, 'quiet': 0.1} | 32 rooms, 8 nights, core keep | right at visit 1: 0.77 0.77 0.80 0.80 | 4: 0.68 0.72 0.67 0.76 | 8: 0.68 0.68 0.66 0.74 | 16: 0.65 0.64 0.64 0.69 | 32: 0.64 0.59 0.63 0.64 | 151 s
+sib1_yIL892ADGHKNPRJm_4283_u24.pt held  | days 2-8, the day's work goes to the thing first taken up 0.33 (wiped 0.26) | works at all 0.95 | days 9-16 0.21 | wholeness 0.799, had it only eaten and rested 0.918 | alive 1.00 False
+sib1_yIL892ADGHKNPRJm_4284_u24.pt held  | days 2-8, the day's work goes to the thing first taken up 0.28 (wiped 0.29) | works at all 0.98 | days 9-16 0.18 | wholeness 0.751, had it only eaten and rested 0.918 | alive 1.00 False
+sib1_yIL892ADGHKNPRJm_4285_u24.pt held  | days 2-8, the day's work goes to the thing first taken up 0.33 (wiped 0.34) | works at all 0.97 | days 9-16 0.25 | wholeness 0.728, had it only eaten and rested 0.918 | alive 1.00 False
+sib1_yIL892ADGHKNPRJm_4286_u24.pt held  | days 2-8, the day's work goes to the thing first taken up 0.40 (wiped 0.34) | works at all 1.00 | days 9-16 0.38 | wholeness 0.742, had it only eaten and rested 0.918 | alive 1.00 False
+sib1_yIL892ADGHKNPRJm_4283_u24.pt alone | days 2-8, the day's work goes to the thing first taken up 0.34 (wiped 0.25) | works at all 0.93 | days 9-16 0.20 | wholeness 0.768, had it only eaten and rested 0.918 | alive 0.94 False
+sib1_yIL892ADGHKNPRJm_4284_u24.pt alone | days 2-8, the day's work goes to the thing first taken up 0.28 (wiped 0.18) | works at all 0.93 | days 9-16 0.15 | wholeness 0.674, had it only eaten and rested 0.918 | alive 0.83 False
+sib1_yIL892ADGHKNPRJm_4285_u24.pt alone | days 2-8, the day's work goes to the thing first taken up 0.31 (wiped 0.28) | works at all 0.85 | days 9-16 0.18 | wholeness 0.616, had it only eaten and rested 0.918 | alive 0.73 False
+sib1_yIL892ADGHKNPRJm_4286_u24.pt alone | days 2-8, the day's work goes to the thing first taken up 0.38 (wiped 0.32) | works at all 0.95 | days 9-16 0.34 | wholeness 0.690, had it only eaten and rested 0.918 | alive 0.90 False
+GATE 12 [False, False, False, False] NOT
+LIFE BEFORE {'kind': 'night', 'count': 1.0, 'teach': 1.0, 'lam': 1.0, 'hear': 0.0, 'trust': 0.0, 'mean': 0.0, 'quiet': 0.1, 'ctx': 0.0} | 32 rooms, 8 nights, core keep | right at visit 1: 0.77 0.77 0.80 0.80 | 4: 0.68 0.72 0.67 0.76 | 8: 0.68 0.68 0.66 0.74 | 16: 0.65 0.64 0.64 0.69 | 32: 0.64 0.59 0.63 0.64 | 109 s
+sib1_yIL892ADGHKNPRJm_4283_u24.pt held  | words 0.79 silent 0.46 shuffled 0.46 wiped 0.49 True | whom to trust 0.53 wiped 0.45 False | neither saw, he believes falsely 0.58, he knows nothing 0.61, only he saw 0.71, only I saw 0.49 (wiped 0.00 0.00 0.45 0.17) False
+sib1_yIL892ADGHKNPRJm_4284_u24.pt held  | words 0.66 silent 0.49 shuffled 0.49 wiped 0.50 True | whom to trust 0.83 wiped 0.38 True | neither saw, he believes falsely 0.40, he knows nothing 0.41, only he saw 0.68, only I saw 0.68 (wiped 0.00 0.00 0.39 0.24) False
+sib1_yIL892ADGHKNPRJm_4285_u24.pt held  | words 0.47 silent 0.46 shuffled 0.45 wiped 0.50 False | whom to trust 0.52 wiped 0.46 False | neither saw, he believes falsely 0.65, he knows nothing 0.61, only he saw 0.78, only I saw 0.71 (wiped 0.00 0.00 0.38 0.24) False
+sib1_yIL892ADGHKNPRJm_4286_u24.pt held  | words 0.65 silent 0.48 shuffled 0.49 wiped 0.47 False | whom to trust 0.92 wiped 0.43 True | neither saw, he believes falsely 0.54, he knows nothing 0.41, only he saw 0.95, only I saw 0.96 (wiped 0.04 0.04 0.40 0.24) False
+sib1_yIL892ADGHKNPRJm_4283_u24.pt alone | words 0.80 silent 0.47 shuffled 0.44 wiped 0.50 True | whom to trust 0.51 wiped 0.44 False | neither saw, he believes falsely 0.34, he knows nothing 0.40, only he saw 0.35, only I saw 0.25 (wiped 0.00 0.00 0.03 0.01) False
+sib1_yIL892ADGHKNPRJm_4284_u24.pt alone | words 0.68 silent 0.48 shuffled 0.51 wiped 0.50 True | whom to trust 0.84 wiped 0.36 True | neither saw, he believes falsely 0.13, he knows nothing 0.13, only he saw 0.17, only I saw 0.16 (wiped 0.00 0.00 0.04 0.04) False
+sib1_yIL892ADGHKNPRJm_4285_u24.pt alone | words 0.48 silent 0.46 shuffled 0.47 wiped 0.51 False | whom to trust 0.51 wiped 0.43 False | neither saw, he believes falsely 0.32, he knows nothing 0.24, only he saw 0.33, only I saw 0.32 (wiped 0.00 0.00 0.05 0.03) False
+sib1_yIL892ADGHKNPRJm_4286_u24.pt alone | words 0.66 silent 0.46 shuffled 0.47 wiped 0.46 True | whom to trust 0.93 wiped 0.39 True | neither saw, he believes falsely 0.43, he knows nothing 0.33, only he saw 0.67, only I saw 0.67 (wiped 0.02 0.02 0.07 0.03) False
+GATE 9 [True, True, False, False] NOT | GATE 10 [False, False, False, False] NOT
+LIFE BEFORE {'kind': 'night', 'count': 1.0, 'teach': 1.0, 'lam': 1.0, 'hear': 0.0, 'trust': 0.0, 'mean': 0.0, 'quiet': 0.1, 'ctx': 0.0} | 32 rooms, 8 nights, core keep | right at visit 1: 0.77 0.77 0.80 0.80 | 4: 0.68 0.72 0.67 0.76 | 8: 0.68 0.68 0.66 0.74 | 16: 0.65 0.64 0.64 0.69 | 32: 0.64 0.59 0.63 0.64 | 96 s
+A score  0.877  0.803  0.883  0.825 | below  0.397  0.341  0.378  0.401 | width  0.267  0.193  0.273  0.215
+D score  0.976  0.988  0.990  0.961 | below  0.283  0.296  0.299  0.328 | width  0.693  0.692  0.691  0.633
+G score  0.652  0.674  0.674  0.592 | below  0.442  0.273  0.382  0.431 | width  0.152  0.174  0.174  0.092
+H score  0.822  0.823  0.789  0.795 | below  0.339  0.331  0.346  0.334 | width  0.483  0.493  0.442  0.461
+K score  0.743  0.729  0.746  0.749 | below  0.269  0.213  0.205  0.221 | width  0.223  0.209  0.226  0.229
+N score  0.448  0.510  0.977  0.943 | below  0.169  0.186  0.198  0.186 | width -0.242 -0.180  0.287  0.253
+P score  0.717  0.718  0.716  0.722 | below  0.399  0.148  0.203  0.206 | width  0.318  0.378  0.376  0.382
+R score  0.963  0.959  0.965  0.989 | below  0.208  0.321  0.221  0.321 | width  0.443  0.439  0.445  0.470
+GATE 3 all eight by birth [False, False, True, False]
+LIFE BEFORE {'kind': 'night', 'count': 1.0, 'teach': 1.0, 'lam': 1.0, 'hear': 0.0, 'trust': 0.0, 'mean': 0.0, 'quiet': 0.1, 'ctx': 0.0, 'what': 0.0} | 32 rooms, 8 nights, core keep | right at visit 1: 0.77 0.77 0.80 0.80 | 4: 0.68 0.72 0.67 0.76 | 8: 0.68 0.68 0.66 0.74 | 16: 0.65 0.64 0.64 0.69 | 32: 0.64 0.59 0.63 0.64 | 199 s
+sib1_yIL892ADGHKNPRJm_4283_u24.pt held  | swapped early 0.949 mended 0.705 world 0.986 | stuck early 0.954 mended 0.032 world 0.943 | wiped early 0.285 mended 0.362 world 0.160 | same early 0.948 mended 0.985 world 0.978 | mends itself, keeps the world: [True, True]
+sib1_yIL892ADGHKNPRJm_4283_u24.pt alone | swapped early 0.816 mended 0.602 world 0.844 | stuck early 0.836 mended 0.032 world 0.755 | wiped early 0.092 mended 0.010 world 0.026 | same early 0.828 mended 0.854 world 0.852 | mends itself, keeps the world: [True, True]
+sib1_yIL892ADGHKNPRJm_4284_u24.pt held  | swapped early 0.972 mended 0.688 world 0.991 | stuck early 0.976 mended 0.032 world 0.971 | wiped early 0.302 mended 0.357 world 0.180 | same early 0.973 mended 0.996 world 0.989 | mends itself, keeps the world: [True, True]
+sib1_yIL892ADGHKNPRJm_4284_u24.pt alone | swapped early 0.853 mended 0.591 world 0.871 | stuck early 0.854 mended 0.025 world 0.782 | wiped early 0.125 mended 0.014 world 0.043 | same early 0.848 mended 0.856 world 0.866 | mends itself, keeps the world: [True, True]
+sib1_yIL892ADGHKNPRJm_4285_u24.pt held  | swapped early 0.970 mended 0.704 world 0.992 | stuck early 0.971 mended 0.034 world 0.972 | wiped early 0.301 mended 0.372 world 0.187 | same early 0.969 mended 0.990 world 0.985 | mends itself, keeps the world: [True, True]
+sib1_yIL892ADGHKNPRJm_4285_u24.pt alone | swapped early 0.853 mended 0.607 world 0.869 | stuck early 0.851 mended 0.023 world 0.774 | wiped early 0.090 mended 0.009 world 0.026 | same early 0.831 mended 0.853 world 0.834 | mends itself, keeps the world: [True, True]
+sib1_yIL892ADGHKNPRJm_4286_u24.pt held  | swapped early 0.939 mended 0.718 world 0.985 | stuck early 0.944 mended 0.036 world 0.928 | wiped early 0.327 mended 0.391 world 0.200 | same early 0.940 mended 0.979 world 0.977 | mends itself, keeps the world: [True, True]
+sib1_yIL892ADGHKNPRJm_4286_u24.pt alone | swapped early 0.802 mended 0.586 world 0.840 | stuck early 0.783 mended 0.024 world 0.692 | wiped early 0.105 mended 0.007 world 0.037 | same early 0.806 mended 0.845 world 0.834 | mends itself, keeps the world: [True, True]
+all pass | first three PASS
+23:44:02
+MIDDONE

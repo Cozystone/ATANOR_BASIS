@@ -1,0 +1,19 @@
+2026-12-29 23:12 sheets 99001 x 2 | lives 100 | days 12 of 256 | cells 4096 winners 20 mix 1 | out/snap/one5_yIL892ADGHKNPRJm_SEED_u300.pt
+night                    back  0.638  0.601  0.641  0.535 | never  0.431  0.402  0.427  0.355 | LEAD  0.207  0.199  0.214  0.180 mean 0.200 | oldest  0.230  0.184  0.209  0.177 | later-first -0.039 -0.066 -0.012 -0.105 | day end  0.759  0.742  0.779  0.604 | looks 9-16  0.686  0.657  0.685  0.547 never  0.531  0.479  0.519  0.410
+      by kind back/never/day end (mean of four births): R 0.58/0.26/0.92  9 0.63/0.47/0.75  A 0.76/0.40/0.87  8 0.57/0.45/0.68  P 0.64/0.52/0.83  2 0.44/0.31/0.46
+night:quiet=.1           back  0.638  0.627  0.645  0.538 | never  0.456  0.413  0.452  0.368 | LEAD  0.182  0.214  0.193  0.170 mean 0.190 | oldest  0.195  0.198  0.182  0.167 | later-first -0.001 -0.033 -0.002 -0.062 | day end  0.794  0.793  0.798  0.651 | looks 9-16  0.686  0.682  0.675  0.567 never  0.560  0.509  0.541  0.417
+      by kind back/never/day end (mean of four births): R 0.55/0.27/0.95  9 0.65/0.47/0.76  A 0.77/0.44/0.91  8 0.58/0.48/0.68  P 0.68/0.55/0.85  2 0.44/0.33/0.47
+seconds 89 GPU GB 1.38
+2026-12-29 23:14 sheets 99001 x 2 | lives 100 | days 12 of 256 | cells 8192 winners 26 mix 1 | out/snap/one5_yIL892ADGHKNPRJm_SEED_u300.pt
+night                    back  0.662  0.635  0.657  0.549 | never  0.450  0.418  0.447  0.347 | LEAD  0.212  0.216  0.210  0.202 mean 0.210 | oldest  0.232  0.197  0.199  0.197 | later-first -0.033 -0.053 -0.004 -0.071 | day end  0.767  0.763  0.790  0.625 | looks 9-16  0.694  0.681  0.697  0.566 never  0.551  0.491  0.554  0.424
+      by kind back/never/day end (mean of four births): R 0.61/0.26/0.94  9 0.65/0.50/0.75  A 0.80/0.43/0.88  8 0.56/0.46/0.67  P 0.68/0.53/0.83  2 0.46/0.33/0.47
+night:quiet=.1           back  0.655  0.652  0.655  0.548 | never  0.458  0.427  0.465  0.361 | LEAD  0.197  0.224  0.191  0.187 mean 0.200 | oldest  0.204  0.214  0.184  0.181 | later-first  0.004 -0.021  0.013 -0.040 | day end  0.801  0.803  0.806  0.660 | looks 9-16  0.698  0.703  0.694  0.569 never  0.571  0.524  0.558  0.423
+      by kind back/never/day end (mean of four births): R 0.57/0.26/0.96  9 0.66/0.49/0.77  A 0.80/0.43/0.92  8 0.59/0.48/0.67  P 0.70/0.58/0.85  2 0.45/0.32/0.47
+seconds 94 GPU GB 2.7
+2026-12-29 23:16 sheets 99001 x 2 | lives 100 | days 12 of 256 | cells 8192 winners 51 mix 1 | out/snap/one5_yIL892ADGHKNPRJm_SEED_u300.pt
+night                    back  0.667  0.647  0.671  0.559 | never  0.470  0.420  0.453  0.362 | LEAD  0.197  0.227  0.219  0.197 mean 0.210 | oldest  0.216  0.210  0.210  0.194 | later-first -0.031 -0.048 -0.005 -0.071 | day end  0.770  0.772  0.794  0.633 | looks 9-16  0.703  0.694  0.704  0.572 never  0.564  0.512  0.551  0.432
+      by kind back/never/day end (mean of four births): R 0.61/0.27/0.94  9 0.67/0.50/0.75  A 0.80/0.45/0.88  8 0.56/0.47/0.68  P 0.71/0.54/0.84  2 0.48/0.33/0.48
+night:quiet=.1           back  0.659  0.669  0.668  0.564 | never  0.482  0.445  0.482  0.381 | LEAD  0.178  0.223  0.186  0.183 mean 0.193 | oldest  0.189  0.213  0.175  0.174 | later-first  0.001 -0.014  0.007 -0.032 | day end  0.801  0.815  0.811  0.674 | looks 9-16  0.706  0.720  0.703  0.588 never  0.593  0.554  0.573  0.453
+      by kind back/never/day end (mean of four births): R 0.56/0.28/0.96  9 0.68/0.51/0.77  A 0.81/0.45/0.92  8 0.60/0.51/0.68  P 0.73/0.61/0.86  2 0.46/0.32/0.49
+seconds 124 GPU GB 2.7
+done

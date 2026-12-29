@@ -1,0 +1,6 @@
+2026-12-30 00:37 copies 2 each keeps its own | arm night:what=1,ctx=1,bind=1,pool=3,step=.2,count=0 | sheets 99001 x 2 | lives 100
+  rooms it lived itself 0.690 0.712 0.676 0.619 | rooms only another copy lived 0.447 0.487 0.515 0.399 | rooms nobody lived 0.484 0.477 0.491 0.413 | LEAD own 0.206 0.236 0.185 0.206 | LEAD of what others lived -0.038 0.011 0.024 -0.015 | seconds 129
+2026-12-30 00:39 copies 2 added in the evening | arm night:what=1,ctx=1,bind=1,pool=3,step=.2,count=0 | sheets 99001 x 2 | lives 100
+  rooms it lived itself 0.703 0.698 0.670 0.619 | rooms only another copy lived 0.562 0.584 0.591 0.501 | rooms nobody lived 0.487 0.481 0.491 0.411 | LEAD own 0.216 0.217 0.179 0.208 | LEAD of what others lived 0.075 0.103 0.100 0.090 | seconds 109
+2026-12-30 00:42 copies 4 added in the evening | arm night:what=1,ctx=1,bind=1,pool=3,step=.2,count=0 | sheets 99001 x 2 | lives 100
+  rooms it lived itself 0.669 0.686 0.701 0.640 | rooms only another copy lived 0.612 0.623 0.614 0.550 | rooms nobody lived 0.489 0.482 0.486 0.406 | LEAD own 0.180 0.204 0.214 0.233 | LEAD of what others lived 0.123 0.141 0.128 0.143 | seconds 161

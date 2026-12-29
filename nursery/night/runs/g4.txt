@@ -1,0 +1,24 @@
+2026-12-30 00:56 lives 100 sheet 99502 days 5 of 128 looks | out/snap/sib1_yIL892ADGHKNPRJm_SEED_u24.pt
+C asis                                           looks 1-8: newborn 0.79 0.76 0.79 0.78 | after 5 of its kind 0.81 0.81 0.81 0.81 | after 5 of others 0.76 0.77 0.75 0.75 | KIND +0.026 AGE -0.024 || looks 9-24: KIND -0.009 AGE -0.009
+C empty                                          looks 1-8: newborn 0.81 0.78 0.76 0.76 | after 5 of its kind 0.78 0.77 0.78 0.80 | after 5 of others 0.78 0.75 0.78 0.77 | KIND +0.009 AGE -0.005 || looks 9-24: KIND -0.012 AGE -0.014
+C night:what=1,ctx=1,bind=1,pool=3,step=.2,count looks 1-8: newborn 0.76 0.77 0.78 0.79 | after 5 of its kind 0.79 0.80 0.80 0.81 | after 5 of others 0.80 0.76 0.77 0.78 | KIND +0.023 AGE +0.004 || looks 9-24: KIND +0.006 AGE +0.005
+E asis                                           looks 1-8: newborn 0.63 0.61 0.62 0.64 | after 5 of its kind 0.64 0.69 0.60 0.65 | after 5 of others 0.56 0.46 0.51 0.41 | KIND +0.021 AGE -0.140 || looks 9-24: KIND -0.022 AGE -0.051
+E empty                                          looks 1-8: newborn 0.59 0.62 0.59 0.66 | after 5 of its kind 0.68 0.66 0.65 0.68 | after 5 of others 0.54 0.45 0.44 0.49 | KIND +0.050 AGE -0.135 || looks 9-24: KIND -0.007 AGE -0.038
+E night:what=1,ctx=1,bind=1,pool=3,step=.2,count looks 1-8: newborn 0.64 0.63 0.64 0.67 | after 5 of its kind 0.71 0.70 0.66 0.70 | after 5 of others 0.57 0.48 0.46 0.50 | KIND +0.047 AGE -0.142 || looks 9-24: KIND -0.019 AGE -0.043
+S asis                                           looks 1-8: newborn 0.31 0.26 0.31 0.30 | after 5 of its kind 0.34 0.31 0.33 0.28 | after 5 of others 0.26 0.30 0.32 0.30 | KIND +0.027 AGE +0.003 || looks 9-24: KIND -0.031 AGE -0.014
+S empty                                          looks 1-8: newborn 0.30 0.29 0.28 0.29 | after 5 of its kind 0.32 0.32 0.34 0.28 | after 5 of others 0.25 0.31 0.36 0.31 | KIND +0.023 AGE +0.017 || looks 9-24: KIND -0.001 AGE -0.020
+S night:what=1,ctx=1,bind=1,pool=3,step=.2,count looks 1-8: newborn 0.31 0.27 0.28 0.29 | after 5 of its kind 0.33 0.34 0.34 0.29 | after 5 of others 0.26 0.31 0.35 0.32 | KIND +0.035 AGE +0.025 || looks 9-24: KIND +0.013 AGE -0.024
+R asis                                           looks 1-8: newborn 0.63 0.63 0.61 0.67 | after 5 of its kind 0.64 0.68 0.61 0.64 | after 5 of others 0.51 0.42 0.48 0.40 | KIND +0.010 AGE -0.182 || looks 9-24: KIND -0.019 AGE -0.042
+R empty                                          looks 1-8: newborn 0.64 0.62 0.62 0.64 | after 5 of its kind 0.65 0.68 0.68 0.67 | after 5 of others 0.55 0.46 0.50 0.47 | KIND +0.040 AGE -0.134 || looks 9-24: KIND -0.013 AGE -0.028
+R night:what=1,ctx=1,bind=1,pool=3,step=.2,count looks 1-8: newborn 0.59 0.69 0.64 0.65 | after 5 of its kind 0.66 0.71 0.68 0.69 | after 5 of others 0.52 0.48 0.42 0.51 | KIND +0.042 AGE -0.159 || looks 9-24: KIND -0.008 AGE -0.034
+9 asis                                           looks 1-8: newborn 0.65 0.63 0.66 0.66 | after 5 of its kind 0.63 0.61 0.63 0.63 | after 5 of others 0.64 0.60 0.63 0.63 | KIND -0.022 AGE -0.023 || looks 9-24: KIND +0.006 AGE -0.010
+9 empty                                          looks 1-8: newborn 0.65 0.62 0.65 0.68 | after 5 of its kind 0.68 0.59 0.66 0.63 | after 5 of others 0.64 0.61 0.65 0.62 | KIND -0.011 AGE -0.018 || looks 9-24: KIND -0.007 AGE -0.009
+9 night:what=1,ctx=1,bind=1,pool=3,step=.2,count looks 1-8: newborn 0.68 0.64 0.67 0.65 | after 5 of its kind 0.60 0.59 0.62 0.61 | after 5 of others 0.60 0.61 0.61 0.63 | KIND -0.059 AGE -0.050 || looks 9-24: KIND -0.014 AGE -0.006
+A asis                                           looks 1-8: newborn 0.63 0.57 0.57 0.63 | after 5 of its kind 0.54 0.56 0.56 0.58 | after 5 of others 0.55 0.52 0.56 0.55 | KIND -0.041 AGE -0.055 || looks 9-24: KIND -0.033 AGE -0.036
+A empty                                          looks 1-8: newborn 0.56 0.59 0.61 0.58 | after 5 of its kind 0.54 0.63 0.56 0.54 | after 5 of others 0.51 0.59 0.54 0.53 | KIND -0.015 AGE -0.039 || looks 9-24: KIND -0.011 AGE -0.024
+A night:what=1,ctx=1,bind=1,pool=3,step=.2,count looks 1-8: newborn 0.60 0.58 0.56 0.57 | after 5 of its kind 0.59 0.54 0.59 0.63 | after 5 of others 0.58 0.56 0.52 0.60 | KIND +0.011 AGE -0.010 || looks 9-24: KIND -0.005 AGE -0.010
+== asis                                           kind over mere age, never-lived kinds: looks 1-8 +0.078, 9-24 +0.004 | all kinds +0.074 +0.009
+== empty                                          kind over mere age, never-lived kinds: looks 1-8 +0.069, 9-24 +0.017 | all kinds +0.069 +0.014
+== night:what=1,ctx=1,bind=1,pool=3,step=.2,count kind over mere age, never-lived kinds: looks 1-8 +0.072, 9-24 +0.021 | all kinds +0.071 +0.014
+seconds 255 GPU GB 2.04
+GROWDONE
