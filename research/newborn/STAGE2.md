@@ -36,8 +36,23 @@ Our own fault that night: the frame was changed about five times in five hours.
 | given hand, wishes by lot, no dreaming | 64 | 655 ± 50 (middle 456) |
 | given hand, dreaming strides, 96 futures 340 deep | 12 | 1,052 ± 177 (middle 751; 3 still living when stopped at 2,000) |
 | the same, but as many futures lost by lot | 12 | 624 ± 89 (middle 478) |
+| the same dreaming, but land and cows the body never saw are taken from another world (cows leaked in a first run, 1,449, struck out) | 20 | 1,315 ± 138 (middle 1,205; 6 still living at 2,000) |
 
-Choosing does the work, not the dreaming by itself. But the dreamer copied the whole land, also what the body never saw, and few bodies were read: this can kill the road, not support it. The arm where the unseen land is taken from another world is the one that counts for a child.
+Choosing does the work, not the dreaming by itself, and a dream need only be true of what has been seen. The hand and the world inside the head were given here: a ceiling, not a child.
+
+### The hand after the first days: three forms, three misses
+Lands never seen, 100 doings, begun dry (or hungry). Share of days on which the body, alone, drinks (or eats).
+
+| | water | cow |
+|---|---|---|
+| doings by lot | 1.0 | 0.0 |
+| the best habit with its eyes shut | 47.7 | 7.9 |
+| the parent | 88.3 | 88.4 |
+| firstdays: successor features over 21 coarse impressions, right wish / wish by lot | 0.0 / 4.7 | 0.0 / 1.8 |
+| days (y1b): contrastive law on real looks, then 1 M doings of its own life, right wish / by lot | 7.6 / 1.0 | 5.2 / 3.6 |
+| days2 (y2): the same law, gone over ten times as often, a leak of the parent's habit closed, right wish / the other need's wish / by lot / a stranger's eyes | 8.1 / 4.3 / 2.7 / 5.4 | 0.0 / 0.0 / 0.0 / 0.0 |
+
+y2 was called the last excuse for this law on these days before it was run. It missed. Why, as measured: asked which doing it was, it was 1.65 nats better than the known odds on days it had gone over, and 3.40 nats WORSE on days it had never gone over (at the start -0.10). Going over the same days more often made it know them by heart and know nothing of the next day. The law is dropped for these days.
 
 ### Given by us, to be told with every result
 The list and the order of the first days; the lack set at daybreak; the parent knows the land; three doings in ten are the body's own; that futures which end are struck out ("nobody says live" is true of the world, not of the head).
@@ -47,3 +62,6 @@ Evolution inside the brain (Fernando, Szathmáry), occupying future paths withou
 
 ### The day of giving up
 Night of January 4, New York. By then one child must, in lands it never saw, outlive the habit with its eyes shut (over 485, calm land), and lose that lead with another body's pictures. Otherwise this road is said to be wrong.
+
+### 12-31, 07:55 (Korea): where it stands
+Eight forms are counted as missed or dropped on this page. The lead has told the founder that the road needs a new architecture, not another mend, and waits for a word. Nothing of it is built.

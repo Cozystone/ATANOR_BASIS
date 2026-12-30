@@ -36,7 +36,7 @@ def born(k): return jax.vmap(lambda k: env.reset(k,par)[1])(jax.random.split(k,M
 @jax.jit
 def step(k,s,a,pool,at,land):      # everyone does one thing ; who ends leaves the place to a newborn in another world ; one drawing for all
     def one(k,s,a,kind):
-        k,q1,q2,q3=jax.random.split(k,4); want=parent(q1,s,kind); lot=jax.random.randint(q2,(),0,43); made=jnp.where(a==99,jnp.where((want<0)|(jax.random.uniform(q3)<MIX),lot,want),jnp.where(a>=200,0,a)); h=s.player_health; _,n,_,d,_=env.step(k,s,made,par); n=G.calm(n)
+        k,q1,q2,q3=jax.random.split(k,4); want=parent(q1,s,kind); lot=jax.random.randint(q2,(),0,43); made=jnp.where((a==99)|(a==98),jnp.where((want<0)|((a==99)&(jax.random.uniform(q3)<MIX)),lot,want),jnp.where(a>=200,0,a)); h=s.player_health; _,n,_,d,_=env.step(k,s,made,par); n=G.calm(n)
         n=n.replace(player_health=jnp.where((kind==3)&(n.timestep==4),n.player_health-4,n.player_health).astype(n.player_health.dtype)); d=d|(n.timestep>=DAY)|(a>=200); return n,d,(n.player_health<h-.5).astype(jnp.float32),jnp.concatenate([ours(n),jnp.stack([made,want,kind]).astype(jnp.float32)])
     k,q=jax.random.split(k); n,d,hurt,our=jax.vmap(one)(jax.random.split(k,N),s,a,land); land=jnp.where(a==205,jnp.arange(N)%5,jnp.where(a>=200,a-200,jnp.where(d,(land+1)%5,land))); src=(at+jnp.cumsum(d)-1)%M; new=jax.vmap(daybreak)(jax.random.split(q,N),jax.tree.map(lambda b:b[src],pool),land); n=jax.tree.map(lambda a,b: jnp.where(d.reshape((-1,)+(1,)*(a.ndim-1)),b,a),n,new)
     return n,jnp.where(d&(our[:,0]<=0),1,jnp.where(d,2,0)),jax.vmap(feel)(n,hurt*(1-d)),our,at+d.sum(),land
@@ -46,7 +46,7 @@ def moment(key,s,a,pool,at,land): key,k=jax.random.split(key); s,d,pic,our,at,la
 first=jax.jit(jax.vmap(lambda s: (feel(s,0.),jnp.concatenate([ours(s),jnp.array([0.,-1.,0.])])))); bigone=jax.jit(lambda s: jnp.clip(big(jax.tree.map(lambda a:a[0],s)),0,255)) if BIG else None
 def house(PORT,SEED):
     key=jax.random.PRNGKey(SEED); key,k=jax.random.split(key); state=jax.tree.map(lambda a:a[:N],born(k)); key,k=jax.random.split(key); pool=born(k); at=jnp.int32(0); used=0; land=jnp.arange(N,dtype=jnp.int32)%5; state=jax.vmap(daybreak)(jax.random.split(k,N),state,land); pic,our=first(state); died=np.zeros(N,np.uint8); np_=int(np.prod(pic.shape)); shape_=pic.shape; all_=np.asarray(pack(pic,jnp.asarray(died),our))
-    LANES=4
+    LANES=4; kept=None
     def listen(ip,port,n): S=socket.socket(); S.setsockopt(socket.SOL_SOCKET,socket.SO_REUSEADDR,1); S.setsockopt(socket.SOL_SOCKET,socket.SO_SNDBUF,8<<20) if n>1 else None; S.bind((ip,port)); S.listen(n); return S
     S=listen('127.0.0.1',PORT,1); IP=subprocess.run(['hostname','-I'],capture_output=True,text=True).stdout.split()[0]; W=listen(IP,PORT,LANES); open(f'{HERE}/world_{PORT}.ip','w').write(IP)
     print('ready',PORT,N,'THE FIRST DAYS, a day',DAY,'wriggling',MIX,'free of',FREE or 'nothing','beasts',BEASTS,'land',(LAND+f' {COWS} cows') if LAND else 'as it was','pictures',pic.shape,'ours',our.shape,'big',bigone(state).shape if BIG else 0,jax.devices(),flush=True)
@@ -71,6 +71,8 @@ def house(PORT,SEED):
                     if not z: raise ConnectionError
                     b+=z
                 a=np.frombuffer(b,np.int32); then=None
+                if a[0]>=1000: kept=key if kept is None else kept; j,q=divmod(int(a[0])-1000,10); key,z=jax.random.split(jax.random.PRNGKey(770000+10*j+q)); pool=born(z); at=jnp.int32(0); used=0; a=np.full(N,200+q,np.int32)
+                elif a[0]==205 and kept is not None: key,z=jax.random.split(kept); kept=None; pool=born(z); at=jnp.int32(0); used=0
                 if used+N>M: then,q=jax.random.split(jax.random.split(key)[0]); pool=born(q); at=jnp.int32(0); used=0      # never two lives in the same world
                 key,state,blob,at,land=moment(key,state,a,pool,at,land); all_=np.asarray(blob); key=key if then is None else then; used+=int((all_[np_:np_+N]>0).sum())
                 send(c)

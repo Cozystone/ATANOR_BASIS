@@ -17,7 +17,10 @@ def hand(k,s,w,g):      # the given hand
 def act(k,s,g,left,go):      # one doing toward the wish ; a new wish when it has stayed long enough, has lost it, or has walked too long
     k1,k2,k3,k4=jax.random.split(k,4); w=sight(s); g2,l2=wish(k1,w); new=(left<=0)|(go>25); g,left,go=jnp.where(new,g2,g),jnp.where(new,l2,left),jnp.where(new,0,go); a,at,seen=hand(k2,s,w,g); s=one(k3,s,a); return s,g,jnp.where(seen,left-at,0),go+1
 def dream(k,s,g,left,go,other,seen):
-    if RULE=='swap': s=s.replace(map=jnp.where(seen,s.map,other.map),item_map=jnp.where(seen,s.item_map,other.item_map))
+    if RULE=='swap':      # 06:55: until then the cows' true places leaked into the dream (first swap run); now a cow is known only while it is in sight, the rest are the other land's
+        c,o=s.passive_mobs,other.passive_mobs; near=lambda q: (jnp.abs(q[...,0]-s.player_position[0])<=4)&(jnp.abs(q[...,1]-s.player_position[1])<=5); mine=near(c.position); lev=jnp.arange(c.mask.shape[0])[:,None]
+        c=jax.tree.map(lambda a,b: jnp.where(mine.reshape(mine.shape+(1,)*(a.ndim-2)),a,b),c,o); c=c.replace(mask=jnp.where(mine,c.mask,c.mask&~near(c.position))); mm=(s.mob_map&False).at[lev,c.position[...,0],c.position[...,1]].max(c.mask)
+        s=s.replace(map=jnp.where(seen,s.map,other.map),item_map=jnp.where(seen,s.item_map,other.item_map),passive_mobs=c,mob_map=mm)
     S=jax.tree.map(lambda a: jnp.broadcast_to(a,(P,)+a.shape),s); keep=jax.random.uniform(k,(P,))<.5; g,left,go=[jnp.broadcast_to(v,(P,)) for v in(g,left,go)]; left=jnp.where(keep,left,0); first=jnp.zeros((P,3),jnp.int32)
     def step(c,t):
         S,g,left,go,first,k=c; k,a_,b_=jax.random.split(k,3); S,g,left,go=jax.vmap(act)(jax.random.split(a_,P),S,g,left,go); first=jnp.where(t==0,jnp.stack([g,left,go],1),first); alive=S.player_health>0; empty=~alive&alive.any()
