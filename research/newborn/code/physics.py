@@ -3,7 +3,7 @@
   python physics.py practice NAME[,NAME..]    NAME: a brain in out/, or unborn0, unborn1 ..
   python physics.py freeze READING NAME NAME  the method is frozen: which reading counts, which two births
   python physics.py closed                    only after freeze, only if both births have 18 of 30 in that reading, and six in ten of those that hide the thing; once
-A film of 100 pictures at 15 a second is seen at 5 looks a second through the same round view and the same newborn eye; silence for the ear.  Surprise at a look = how far what is seen, at a place fixed before, lies from what was foreseen there 1, 2 and 4 looks earlier.  The four films of a scene get the same chance jumps.  A scene is right when the two impossible films together surprise more than the two possible ones; the same = half.
+A film of 100 pictures at 15 a second is seen at 5 looks a second through the same round view and the same newborn eye; silence for the ear.  Surprise at a look = how far what is seen, at a place fixed before, lies from what was foreseen there 1, 2 and 4 looks earlier.  The four films of a scene get the same chance jumps.  A scene is right when the two impossible films together surprise more than the two possible ones; the same, or apart by less than .01 % of the surprise (FLOOR), = half.
 Two readings may count, both named before any brain was read (12-30): the MEAN surprise of a film over all places, in its own terms (OWN) or as drawn (DRAWN).  Mean because the only precedent (V-JEPA, arXiv 2502.11831, A.7) uses the mean for pairs.  All other numbers are for looking only."""
 import sys, os, io, json, time, inspect, hashlib, tarfile, numpy as np
 R='D:/ATANOR-experiments/newborn/'; X_=os.environ.get('EXAM',R+'exam/'); TAR=X_+'dev.tar.gz'; MD5='6a72715007f2f3b0e9546bfa8d8fc39b'; DEV=os.environ.get('DEV','cuda'); RUNS=int(os.environ.get('RUNS','3'))
@@ -37,9 +37,10 @@ def pack(which='practice'):
             elif p[4]=='status.json': y[i]=bool(json.loads(t.extractfile(m).read())['header']['is_possible'])
     assert got.all(),f'{int((~got).sum())} pictures missing'; assert all(sum(y[i:i+4])==2 for i in range(0,len(y),4)),'not two and two in every scene'
     X.flush(); del X; os.replace(f+'.part',f); json.dump([ks,y],open(f'{X_}{which}.json','w')); say(which,'packed and whole:',len(ks)//4,'scenes')
+FLOOR=.0001      # a scene whose impossible pair surprises more or less by under .01 % of the whole says nothing: half.  Why (12-31 00:08, before any brain that had lived was read): every film was drawn anew by the makers' machine and differs from its twin in half of its dots by 1 of 255; an impossible film is two drawings joined, so at the joint that grain changes too, and ONLY there.  Without a floor plain change reads 25 to 26 of 30 from it (22 of 26 where the thing is hidden), with leans under .002 %; with a floor anywhere from .001 % to .1 % it stands at 16 to 18, where it belongs
 def score(v,y):
     """v: surprise per film, four films a scene -> each scene 1, 0 or .5, and how far apart"""
-    v,y=np.asarray(v,float).reshape(-1,4),np.asarray(y).reshape(-1,4); imp,pos=(v*~y).sum(1),(v*y).sum(1); return np.where(imp>pos,1.,np.where(imp==pos,.5,0.)),(imp-pos)/(imp+pos+1e-12)
+    v,y=np.asarray(v,float).reshape(-1,4),np.asarray(y).reshape(-1,4); imp,pos=(v*~y).sum(1),(v*y).sum(1); d=(imp-pos)/(imp+pos+1e-12); return np.where(np.abs(d)<FLOOR,.5,np.where(d>0,1.,0.)),d
 HID=None      # which scenes hide the thing: plain change of the picture leans there by less than 1 % (practice: 26 of 30; the other four leap in plain view, and there no memory is needed)
 def hidden(X,y):
     v=[((np.diff(np.asarray(X[i])[::3].astype(np.float32),axis=0)/127.5)**2).mean() for i in range(len(X))]; return np.abs(score(v,y)[1])<.01
