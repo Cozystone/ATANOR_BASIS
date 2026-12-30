@@ -1,6 +1,6 @@
 """python live.py NAME BIRTH HOURS [FROM]      the new child lives: 64 lives side by side, each in order; the only teacher is what comes next.
 Settings by word: LIVES T PAIRS LR.  Writes out/NAME.pt (brain, mood, how far) every ten minutes and out/NAME.log.
-Read every so often on days nobody lived: how much of what changes was foreseen, beside the strongest mindless answers (the same picture stays; the usual loudness)."""
+Read every so often on days nobody lived: how much of what changes was foreseen, beside the strongest mindless answers (the world stays and only the eye has moved; the usual loudness)."""
 import os, sys, time, queue, threading, torch, torch.nn.functional as F
 from brain import *; from lives import Apart, HZ; from torch.utils.checkpoint import checkpoint
 R='D:/ATANOR-experiments/newborn/'; dev='cuda'; E=lambda k,d: type(d)(os.environ.get(k,d))
@@ -39,7 +39,7 @@ def held(m,W,rounds=12,wipe=False):
                 t=W.T-1-k; mt=M[:,t]
                 if wipe: mt=m.live(m.sense(x[:,t],a[:,t],g[:,t]),m.fresh(W.n,dev))
                 p,q,_,_=m.foresee(mt,g[:,t],g[:,t+k],j,x[:,t]); w=ok_(c,t,k); e,b=errs(p,q,x[:,t+k],a[:,t+k],None,w); n=w.float().sum(); num[:5,j]+=e*n; num[5:,j]+=b*n
-                d=(((x[:,t+k,:,:48]-x[:,t,:,:48])*2)**2).mean(2)*w[:,None]; den[:5,j]+=d.view(-1,5,16).sum((0,2))/16; u=((a[:,t+k]-S.m)**2).mean(2)*w[:,None]; den[5:,j]+=u.view(-1,2,4).sum((0,2))/4
+                d=(((x[:,t+k,:,:48]-restage(x[:,t,:,:48],g[:,t],g[:,t+k]))*2)**2).mean(2)*w[:,None]; den[:5,j]+=d.view(-1,5,16).sum((0,2))/16; u=((a[:,t+k]-S.m)**2).mean(2)*w[:,None]; den[5:,j]+=u.view(-1,2,4).sum((0,2))/4
     m.train(); return 1-num/den
 def show(h): return ' | '.join('+'+format(k/HZ,'.1f')+'s middle %.2f rings %.2f %.2f %.2f %.2f sound %.2f %.2f'%tuple(h[:,j].tolist()) for j,k in enumerate(AHEAD))
 def main():
@@ -58,7 +58,7 @@ def main():
             M,z=run(m,mood,W,x,a,g,c,shut,deaf)
             for i in range(P):
                 j=int(torch.randint(len(AHEAD),(1,))); k=AHEAD[j]; t=int(torch.randint(0,T-k,(1,))); w=ok_(c,t,k); hint=0 if i%2==0 else int(torch.randint(2,13,(1,))); p,q,f,see=m.foresee(M[:,t],g[:,t],g[:,t+k],j,x[:,t],x[:,t+k],a[:,t+k],hint)
-                S.add(j,x[:,t],x[:,t+k],a[:,t+k],w); e,b=errs(p,q,x[:,t+k],a[:,t+k],see,w); se,sa=e/(S.e[:,j]+1e-4),b/(S.a+1e-3); own=F.mse_loss(F.layer_norm(m.own(f.detach()).float(),(D,)),F.layer_norm(z[:,t+k,:NS].detach().float(),(D,)),reduction='none').mean((1,2)); l=l+(se.mean()+sa.mean()+(own*w).sum()/(w.sum()+1e-6))/P
+                S.add(j,restage(x[:,t,:,:48],g[:,t],g[:,t+k]),x[:,t+k],a[:,t+k],w); e,b=errs(p,q,x[:,t+k],a[:,t+k],see,w); se,sa=e/(S.e[:,j]+1e-4),b/(S.a+1e-3); own=F.mse_loss(F.layer_norm(m.own(f.detach()).float(),(D,)),F.layer_norm(z[:,t+k,:NS].detach().float(),(D,)),reduction='none').mean((1,2)); l=l+(se.mean()+sa.mean()+(own*w).sum()/(w.sum()+1e-6))/P
                 if not hint: rec.append(torch.stack([se.mean().detach(),sa.mean().detach(),own.mean().detach()]))
         opt.zero_grad(set_to_none=True); l.backward(); n=torch.nn.utils.clip_grad_norm_(m.parameters(),1.)
         if torch.isfinite(n): opt.step(); mood=M[:,-1].detach().float()

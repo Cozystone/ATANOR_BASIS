@@ -35,7 +35,7 @@ class Brain(nn.Module):
         s.core=nn.ModuleList(Block(D,True) for _ in range(core)); s.hn,s.sn=Norm(D),Norm(D); s.gu,s.gr=nn.Linear(2*D,D),nn.Linear(2*D,D)
         s.blank=nn.Parameter(torch.randn(NS,D)*.02); s.when=nn.Linear(16,D); s.fore=nn.ModuleList(Block(D,True) for _ in range(fore)); s.fn,s.kn=Norm(D),Norm(D)
         s.stay=nn.Parameter(torch.ones(5,len(AHEAD))); s.see=nn.ModuleList(nn.Linear(D,48) for _ in range(5)); s.hear=nn.ModuleList(nn.Linear(D,160) for _ in range(2)); s.own=nn.Sequential(nn.Linear(D,2*D),nn.GELU(),nn.Linear(2*D,D))
-        nn.init.constant_(s.gu.bias,-1.)
+        nn.init.constant_(s.gu.bias,-1.); [nn.init.zeros_(q) for f in (*s.see,*s.hear) for q in f.parameters()]      # newly born, it expects that things stay
     # -- what the senses hand over, cut into places
     @staticmethod
     def cut_eye(r):      # B 27 16 16 -> B 80 96  (colours 48, then the strongest colour of the ring 48)
@@ -62,7 +62,18 @@ class Brain(nn.Module):
         else: see=None
         q=q+s.pos[:NS]+s.when(torch.cat([wave(k[:,None]/16,4),wave(k[:,None].log2()/4,4)],1))[:,None]+s.gaze(wave(g2,4))[:,None]; y=torch.cat([s.kn(m),s.gaze(wave(g,4))[:,None].to(m.dtype)],1)
         for b in s.fore: q=b(q,y)
-        q=s.fn(q); return torch.cat([f(q[:,16*i:16*i+16]) for i,f in enumerate(s.see)],1).float()+(e1[...,:48]*2-1)*s.stay[:,j].repeat_interleave(16)[:,None],torch.cat([f(q[:,NE+4*i:NE+4*i+4]) for i,f in enumerate(s.hear)],1),q,see
+        q=s.fn(q); return torch.cat([f(q[:,16*i:16*i+16]) for i,f in enumerate(s.see)],1).float()+(restage(e1[...,:48],g,g2)*2-1)*s.stay[:,j].repeat_interleave(16)[:,None],torch.cat([f(q[:,NE+4*i:NE+4*i+4]) for i,f in enumerate(s.hear)],1),q,see
+def boxes(g,r,H=256): w=16*2**r; return (g*H-w/2).clamp(0,H-w).floor(),w      # where ring r lies when the eye is at g (as the founder's eye cuts it)
+def restage(x,g,g2):
+    """what the eye would have if nothing in the world changed and only the eye went from g to g2: B 80 48 (0..1) -> the same.
+    Every place of the new look is taken from the sharpest old ring, not sharper than its own, that covered it.  Born with: the world stays when I move my eye."""
+    B=len(x); p=x.float().view(B,5,4,4,3,4,4).permute(0,1,4,2,5,3,6).reshape(B,5,3,16,16); o=[]
+    for r in range(5):
+        a,w=boxes(g2,r); c=(torch.arange(16,device=x.device)+.5)*w/16; X=a[:,:1]+c; Y=a[:,1:]+c; out=None
+        for q in range(4,r-1,-1):
+            b,u=boxes(g,q); gx,gy=(X-b[:,:1])/u*2-1,(Y-b[:,1:])/u*2-1; G=torch.stack([gx[:,None].expand(B,16,16),gy[:,:,None].expand(B,16,16)],3); v=F.grid_sample(p[:,q],G,mode='bilinear',padding_mode='border',align_corners=False); i=((G.abs()<=1).all(3))[:,None]; out=v if out is None else torch.where(i,v,out)
+        o.append(out)
+    c=torch.stack(o,1); return c.unfold(3,4,4).unfold(4,4,4).permute(0,1,3,4,2,5,6).reshape(B,80,48)
 class Ear:
     """64 bands of a cochlea-like scale, 100 slices a second, loudness in logs, about -1..1"""
     def __init__(s,dev):

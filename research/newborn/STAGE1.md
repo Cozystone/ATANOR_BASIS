@@ -21,6 +21,8 @@ Film: EgoLife (huggingface.co/datasets/lmms-lab/EgoLife, MIT licence, open; face
 3. From the mood it draws what will be seen and heard .2 to 2.8 seconds on. It is told where its own eye will be, because that jump is its own act: its first "I did this".
 4. Each sense is weighed by how much it changes by itself, so that the picture does not drown the ear (seen on 12-28).
 5. No food, no names, no reward, no right answers.
+
+Given by the designer, to be told every time: the eye, the ear's scale, the places, the whiles (.2 to 2.8 s), the size, and that the world stays when its own eye moves (humans remap across their own eye movements; the founder allowed an inborn sense of own motion earlier).
 Precedents: learning from one child's 132 h of head camera (arXiv 2604.10333), a recurrent small brain that foresees pictures (arXiv 2512.13684). New here: the order of lives kept, the eye's own jumps as acts, sound beside sight, room for a body.
 
 ## Fixed before any exam is read
@@ -28,7 +30,7 @@ Precedents: learning from one child's 132 h of head camera (arXiv 2604.10333), a
 - A scene counts as right when the two impossible films together surprise it more than the two possible ones (the exam's own relative score). Chance is half.
 - **Line: two births, each at least 36 of 60, together at least 80 of 120**; at least 10 of 60 above the same brain unborn (never lived), and above the best mindless answer (how much the picture changes).
 - For comparison: V-JEPA with 128 hours of film stays above .70, with far more .98; pixel-only models and untrained ones near .50 (arXiv 2502.11831). It is a far larger brain.
-- Inside measure, never a pass by itself: on two whole days nobody lived (A6 day 5, A2 day 7), the share of the change foreseen, beside "nothing changes" and beside the same brain with its mood wiped.
+- Inside measure, never a pass by itself: on two whole days nobody lived (A6 day 5, A2 day 7), the share of the change foreseen, beside "the world stays and only my eye has moved" and beside the same brain with its mood wiped.
 - **Give-up day: 2027-01-02 24:00 New York.** If the line is not met by then, this stage's way of learning is given up, not mended. One other way is named now and only that one is tried, to 01-04 24:00: foreseeing in its own terms instead of drawing (LeWorldModel, arXiv 2603.19312). If that fails too, the founder is told that film at this size of brain does not give it, before anything new starts.
 - No new part, eye or exam may be added inside this stage.
 
@@ -39,4 +41,5 @@ Film gives a feel, not a life. A pass here would mean: it expects how things go.
 | when (KST) | what | result |
 |---|---|---|
 | 12-30 22:25 | try0, 5 minutes: drew the next look from nothing | worked end to end; the widest ring worse than "nothing changes" |
-| 12-30 22:30 | try1: starts from "it stays", learns how far to trust that | running |
+| 12-30 22:30 | try1: starts from "it stays", learns how far to trust that; 53 h of life in 12 minutes | stopped: the drawings showed that after a jump of its eye it put the old middle at the new place. Its own shares were flattered by the same fault, because "nothing changes" was held against a moved eye |
+| 12-30 22:42 | try2: born with "the world stays when I move my eye" (the last look read again at the new place; error of that 20-50 times smaller than plain copying). The mindless answer is now the same thing, so the shares are honest | running, one hour |
