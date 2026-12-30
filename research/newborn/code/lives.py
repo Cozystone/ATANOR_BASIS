@@ -1,7 +1,7 @@
 """Many lives at once, each one lived in order: 64 streams of real first-person days (six people, one house, one week), every stream going on from where it was.
 A stream never skips about: it walks through one person's week piece by piece and, at the end, begins that week again.  What it hands over is what a head receives: a round view (256x256, 5 looks a second) and the sound at that head (16 kHz).
 Held out and never lived by any of the six: the seventh day (HELD).  (Until 12-30 22:50 two single days were held out, which housemates had lived: found by the breaker.)"""
-import os, glob, threading, queue, time, numpy as np
+import os, sys, glob, threading, queue, time, numpy as np
 from concurrent.futures import ThreadPoolExecutor
 R='D:/ATANOR-experiments/newborn/lives/'; HZ=5; SR=16000; PER=SR//HZ; HELD='DAY7'; WHO=['A1_JAKE','A2_ALICE','A3_TASHA','A4_LUCIA','A5_KATRINA','A6_SHURE']
 def clock(f): h=os.path.basename(f)[:-4].split('_')[-1]; d=int(os.path.basename(f)[3]); return d*86400+int(h[:2])*3600+int(h[2:4])*60+int(h[4:6])+int(h[6:8])/20
@@ -37,7 +37,7 @@ class Lives:
         for _ in range(3):
             try: e,a=piece(f); return e,a,go
             except Exception as x: err=x; time.sleep(.5)
-        print('unread',f,repr(err)[:100],flush=True); return None
+        print('unread',f,repr(err)[:100],flush=True,file=sys.stderr); return None
     def stretch(s,i):
         need=s.T; E,A,C=[],[],[]
         while need:
@@ -51,28 +51,52 @@ class Lives:
         try: s.go_()
         except RuntimeError: pass      # the house is closing
     def go_(s):
-        import torch
         while True:
-            o=[s.stretch(i) for i in s.mine]; e,a,c=[np.stack(x) for x in zip(*o)]; s.q.put([torch.from_numpy(x) for x in (e,a,c)])      # looks N T 384 256 | sound N T*3200 | cut: this look does not follow the one before
-    def next(s): s.lived+=s.n*s.T; return s.q.get()
-def _house(q,w,part):
-    import torch, multiprocessing as mp
-    def gone():
-        mp.parent_process().join(); os._exit(0)      # when the brain's process ends, so does the reading
-    threading.Thread(target=gone,daemon=True).start(); L=Lives(*w,part=part)
-    while True: q.put(L.q.get())
+            o=[s.stretch(i) for i in s.mine]; s.q.put([np.stack(x) for x in zip(*o)])      # looks N T 384 256 | sound N T*3200 | cut: this look does not follow the one before
+    def next(s):
+        import torch
+        s.lived+=s.n*s.T; return [torch.from_numpy(x) for x in s.q.get()]
+def _slots(name,m,T,new,S=3):      # S stretches side by side in memory that two programs see
+    from multiprocessing.shared_memory import SharedMemory
+    F=[((m,T,384,256),np.uint8),((m,T*PER),np.int16),((m,T),np.bool_)]; b=[int(np.prod(f))*np.dtype(d).itemsize for f,d in F]; M=SharedMemory(name,create=new,size=S*sum(b)) if new else SharedMemory(name); o=[]
+    for k in range(S):
+        p=k*sum(b); o.append([np.ndarray(f,d,M.buf,p+sum(b[:j])) for j,(f,d) in enumerate(F)])
+    return M,o
+def house(n,T,seed,held,k,K,name):      # a reader by itself: no torch in it (that alone promised 2.5 GB a reader); it ends when the brain's program closes the line
+    free=queue.Queue(); m=len(range(n)[k::K]); M,S=_slots(name,m,T,False)
+    def hear():
+        for l in sys.stdin: free.put(int(l))
+        os._exit(0)
+    threading.Thread(target=hear,daemon=True).start(); L=Lives(n,T,seed,held,part=(k,K))
+    while True:
+        o=L.q.get(); i=free.get()
+        for x,y in zip(S[i],o): x[:]=y
+        print(i,flush=True)
 class Apart:
     """the same, read in K houses of their own, so that reading does not hold up the brain"""
     def __init__(s,n,T,seed,held=False,K=4):
-        import torch.multiprocessing as mp
-        c=mp.get_context('spawn'); s.K=K; s.q=[c.Queue(3) for _ in range(K)]; s.p=[c.Process(target=_house,args=(s.q[k],(n,T,seed,held),(k,K)),daemon=True) for k in range(K)]; [p.start() for p in s.p]; s.r=queue.Queue(3); s.n,s.T=n,T; threading.Thread(target=s.go,daemon=True).start()
+        import subprocess; s.K=K; s.r=queue.Queue(3); s.n,s.T=n,T; s.h=[]
+        for k in range(K):
+            name=f'lives_{os.getpid()}_{id(s)}_{k}'; M,S=_slots(name,len(range(n)[k::K]),T,True); p=subprocess.Popen([sys.executable,'-B',os.path.abspath(__file__),'house',*map(str,(n,T,seed,int(held),k,K,name))],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,bufsize=1,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0)); [p.stdin.write(f'{i}\n') for i in range(len(S))]; p.stdin.flush(); s.h.append((M,S,p))
+        threading.Thread(target=s.go,daemon=True).start()
     def go(s):
-        import torch
+        import torch; pin=torch.cuda.is_available()
         while True:
-            o=[q.get() for q in s.q]; h=[]
-            for j in range(3):
-                x=torch.empty((s.n,*o[0][j].shape[1:]),dtype=o[0][j].dtype,pin_memory=True)
-                for k in range(s.K): x[k::s.K]=o[k][j]
-                h.append(x)
+            h=None
+            for k,(M,S,p) in enumerate(s.h):
+                l=p.stdout.readline()
+                if not l: s.r.put(None); return
+                i=int(l)
+                if h is None: h=[torch.empty((s.n,*x.shape[1:]),dtype=torch.from_numpy(x[:1].copy()).dtype,pin_memory=pin) for x in S[i]]
+                for x,y in zip(h,S[i]): x[k::s.K]=torch.from_numpy(y)
+                p.stdin.write(f'{i}\n'); p.stdin.flush()
             s.r.put(h)
-    def next(s): return s.r.get()
+    def next(s):
+        o=s.r.get()
+        if o is None:
+            if s.shut: threading.Event().wait()      # closed on purpose: whoever still asks just waits
+            raise RuntimeError('a reader has ended')
+        return o
+    shut=False
+    def close(s): s.shut=True; [p.kill() for _,_,p in s.h]      # when nothing more is to be read
+if __name__=='__main__' and sys.argv[1]=='house': house(*map(int,sys.argv[2:8]),sys.argv[8])

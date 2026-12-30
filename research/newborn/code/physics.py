@@ -3,11 +3,11 @@
   python physics.py practice NAME[,NAME..]    NAME: a brain in out/, or unborn0, unborn1 ..
   python physics.py freeze READING NAME NAME  the method is frozen: which reading counts, which two births
   python physics.py closed                    only after freeze, only if both births have 18 of 30 in that reading, and six in ten of those that hide the thing; once
-A film of 100 pictures at 15 a second is seen at 5 looks a second through the same round view and the same newborn eye; silence for the ear.  Surprise at a look = how far what is seen, at a place fixed before, lies from what was foreseen there 1, 2 and 4 looks earlier.  The four films of a scene get the same chance jumps.  A scene is right when the two impossible films together surprise more than the two possible ones; the same, or apart by less than .01 % of the surprise (FLOOR), = half.
+A film of 100 pictures at 15 a second is seen at 5 looks a second through the same round view and the same newborn eye; silence for the ear.  Surprise at a look = how far what is seen, at a place fixed before, lies from what was foreseen there 1, 2 and 4 looks earlier.  The four films of a scene get the same chance jumps.  A scene is right when the two impossible films together surprise more than the two possible ones; the same, or apart by less than .01 % of the surprise (FLOOR), = half.  Everything is read twice, as it is and with the makers' grain washed out (washed): both must hold and agree.
 Two readings may count, both named before any brain was read (12-30): the MEAN surprise of a film over all places, in its own terms (OWN) or as drawn (DRAWN).  Mean because the only precedent (V-JEPA, arXiv 2502.11831, A.7) uses the mean for pairs.  All other numbers are for looking only."""
 import sys, os, io, json, time, inspect, hashlib, tarfile, numpy as np
 R='D:/ATANOR-experiments/newborn/'; X_=os.environ.get('EXAM',R+'exam/'); TAR=X_+'dev.tar.gz'; MD5='6a72715007f2f3b0e9546bfa8d8fc39b'; DEV=os.environ.get('DEV','cuda'); RUNS=int(os.environ.get('RUNS','3'))
-COUNTS={'OWN':'own terms, whole, mean','DRAWN':'drawn, whole, mean'}; KINDS=('O1','O2','O3'); PLACES=[(x,y) for y in (.2,.5,.8) for x in (.2,.5,.8)]
+WASHED=' (washed)'; COUNTS={'OWN':'own terms, whole, mean','DRAWN':'drawn, whole, mean'}; KINDS=('O1','O2','O3'); PLACES=[(x,y) for y in (.2,.5,.8) for x in (.2,.5,.8)]
 say=lambda *x:print(*x,flush=True)
 def sha(f,h=hashlib.sha256):
     h=h()
@@ -18,7 +18,9 @@ def frozen():
     """the two births may sit the closed scenes only if the method was frozen and practice was good enough"""
     z=json.load(open(X_+'frozen.json')); assert len(set(z['births']))==2 and z['reading'] in COUNTS
     for n in z['births']:
-        p=json.load(open(f'{X_}practice_{n}.json')); assert sha(f'{R}out/{n}.pt')==z['sha'][n]==p['sha'],f'{n} is not the brain that was frozen'; a,h=p['right'][COUNTS[z['reading']]]; assert a>=18 and h>=.6*p['hidden'],f'{n} has not reached 18 of 30 with six in ten of the scenes that hide the thing: {a}, {h} of {p["hidden"]}'
+        p=json.load(open(f'{X_}practice_{n}.json')); assert sha(f'{R}out/{n}.pt')==z['sha'][n]==p['sha'],f'{n} is not the brain that was frozen'; k=COUNTS[z['reading']]; both=[p['right'][k],p['right'][k+WASHED]]
+        for a,h in both: assert a>=18 and h>=.6*p['hidden'],f'{n} has not reached 18 of 30 with six in ten of the scenes that hide the thing, both ways: {both} of {p["scenes"]}, {p["hidden"]}'
+        assert abs(both[0][0]-both[1][0])<=2,f'{n}: with and without grain differ by more than two scenes: {both}'
     return z
 def pack(which='practice'):
     """pictures -> one file.  Says nothing about what is in them"""
@@ -46,15 +48,21 @@ def hidden(X,y):
     v=[((np.diff(np.asarray(X[i])[::3].astype(np.float32),axis=0)/127.5)**2).mean() for i in range(len(X))]; return np.abs(score(v,y)[1])<.01
 def line(n,v,ks,y,mark=''):
     r,d=score(v,y); b=np.array([k[0] for k in ks[::4]]); se=d.std(ddof=1)/len(d)**.5 if len(d)>1 else 0; say(f'{mark:2s}{n:56s} {r.sum():5.1f} of {len(r)}  ',' '.join(f'{k} {r[b==k].sum():4.1f}' for k in KINDS if (b==k).any()),f'  hidden {r[HID].sum():4.1f} of {int(HID.sum())}  middle lean {np.median(d)*100:+.3f}%'); return float(r.sum()),float(r[HID].sum())
-def watch(m,slow,X,runs=RUNS,rv=None):
+def washed(A,lim=12):
+    """A: scenes, 4 films, looks, h, w, 3 (torch, 0..255).  Wherever the four films of a scene differ by no more than lim, all four get their mean: the makers' grain is gone from all alike, and at the joint of an impossible film nothing changes but the thing itself.  Knows nothing of which film is possible.
+    (Fresh grain laid over the films does not do it: plain change still reads 23 to 26 of 30 through it, measured 12-31 00:14)"""
+    return torch_where((A.amax(1,keepdim=True)-A.amin(1,keepdim=True)).amax(-1,keepdim=True)<=lim,A.mean(1,keepdim=True).round(),A)
+def torch_where(a,b,c): import torch; return torch.where(a,b,c)
+def watch(m,slow,X,runs=RUNS,rv=None,wash=False):
     """a brain sees every film with its own eye, and is asked at every look about the same nine places of the view -> run, film, look, while, reading (mean over all / strongest place): own terms, as drawn, plain change of the picture there, plain change there in its own terms.
     Nine fixed places, not where its eye happened to be: the reflex runs after whatever moves, so its path differs from film to film, and that alone drowned a leap in plain view (made-up films, 12-30: 3 to 4 of 6; nine places: see board)"""
     import torch, torch.nn.functional as FF; from brain import Brain, View, Ear, AHEAD, NE, D, restage; from live import full
     N=len(X); P=len(PLACES); O=np.zeros((runs,N,29,3,10),np.float32); ln=lambda z:FF.layer_norm(z.float(),(D,)); before='was' in inspect.signature(m.foresee).parameters      # does its drawing start from the last two looks?
     for r in range(runs):
         for b in range(0,N//4,10):      # ten scenes at once, always ten: small enough to slip in beside a running life, and the chance jumps stay the same for every brain
+            if wash: s4=np.arange(b,min(b+10,N//4)); W4=np.stack([washed(torch.from_numpy(np.stack([np.array(X[4*s+f][r%3::3][:33]) for f in range(4)])[None]).to(DEV).float())[0].byte().cpu().numpy() for s in s4])
             for film in range(4):      # the same film number of ten scenes together, so that chance is the same for a scene's four films
-                ix=np.arange(b,min(b+10,N//4))*4+film; torch.manual_seed(100+r+1000*b); q=torch.from_numpy(np.array(X[ix])[:,r%3::3][:,:33]).to(DEV).float(); B,T=q.shape[:2]; v,far=View(B,DEV),View(B*P,DEV); quiet=Brain.cut_ear(Ear(DEV)(torch.zeros(1,3200,device=DEV)).flatten(0,1)); at=torch.tensor(PLACES,device=DEV).repeat(B,1); nine=lambda z:z.repeat_interleave(P,0); hush=lambda n:quiet.expand(n,-1,-1)
+                ix=np.arange(b,min(b+10,N//4))*4+film; torch.manual_seed(100+r+1000*b); q=torch.from_numpy(W4[:,film] if wash else np.array(X[ix])[:,r%3::3][:,:33]).to(DEV).float(); B,T=q.shape[:2]; v,far=View(B,DEV),View(B*P,DEV); quiet=Brain.cut_ear(Ear(DEV)(torch.zeros(1,3200,device=DEV)).flatten(0,1)); at=torch.tensor(PLACES,device=DEV).repeat(B,1); nine=lambda z:z.repeat_interleave(P,0); hush=lambda n:quiet.expand(n,-1,-1)
                 with torch.no_grad(),torch.autocast(DEV,torch.bfloat16):
                     mood=m.fresh(B,DEV); keep=[]
                     for t in range(-5,T):      # it looks at the first picture for a second before the film goes on
@@ -82,13 +90,15 @@ def read(which,names,only=None):
     global HID; X=np.load(f'{X_}{which}.npy',mmap_mode='r'); ks,y=json.load(open(f'{X_}{which}.json')); out={}; HID=hidden(X,y)
     P={k:line('mindless, '+k,v,ks,y) for k,v in mindless(X,ks,y).items()}
     for q,n in enumerate(names):
-        t0=time.time(); m,slow,rv=born(n); O=watch(m,slow,X,rv=rv); which=='practice' and np.save(f'{X_}practice_{n}.npy',O); o=readings(O); r={}
-        for k,v in o.items():
-            if k.startswith('plain change of'):
-                if q==0: P[k]=line('mindless, '+k,v,ks,y)
-            elif k.startswith('the small'): rv is None or r.update({k:line(f'{n}, mindless: {k}',v,ks,y)})
-            elif k.startswith('plain'): r[k]=line(f'{n}, mindless: {k}',v,ks,y)
-            elif only is None or k==only: r[k]=line(f'{n}: {k}',v,ks,y,'>>' if k in COUNTS.values() else '')
+        t0=time.time(); m,slow,rv=born(n); r={}
+        for wash in (False,True):      # every number twice: the films as they are, and with the makers' grain washed out
+            O=watch(m,slow,X,1 if n.startswith('unborn') else RUNS,rv,wash); w=WASHED*wash; which=='practice' and np.save(f'{X_}practice_{n}{"_washed"*wash}.npy',O)
+            for k,v in readings(O).items():
+                mind='' if k.startswith(('own','drawn')) else 'mindless: '
+                if (k.startswith('the small') and rv is None) or (not mind and only is not None and k!=only) or (k.startswith('plain change of') and q) or (wash and not k.endswith('whole, mean')): continue
+                a=line(f'{"" if k.startswith("plain change of") else n+", "}{mind}{k}{w}',v,ks,y,'>>' if k in COUNTS.values() else '')
+                if k.startswith('plain change of'): P[k+w]=a
+                else: r[k+w]=a
         out[n]=r; say(f'   {time.time()-t0:.0f} s')
         if which=='practice' and not n.startswith('unborn'): json.dump(dict(sha=sha(f'{R}out/{n}.pt'),scenes=len(HID),hidden=int(HID.sum()),right=r,mindless=P,when=time.strftime('%m-%d %H:%M')),open(f'{X_}practice_{n}.json','w'))
     return out,P
@@ -104,6 +114,9 @@ def main():
     elif a[0]=='closed':
         z=frozen(); f=X_+'closed_read.json'; assert not os.path.exists(f),'the closed scenes were read already'
         if not os.path.exists(X_+'closed.npy'): pack('closed')
-        json.dump(dict(begun=time.strftime('%m-%d %H:%M')),open(f,'w')); k=COUNTS[z['reading']]; o,P=read('closed',z['births']+[f'unborn{i}' for i in range(8)],k); two=[o[n][k][0] for n in z['births']]; bar=max([o[f'unborn{i}'][k][0] for i in range(8)]+[v[0] for v in P.values()]+[v[0] for n in z['births'] for q,v in o[n].items() if q.startswith(('plain','the small'))])      # every mindless answer: of the picture, in each birth's own terms, and the small rival that learnt beside it
-        say('of the scenes that hide the thing:',[o[n][k][1] for n in z['births']],'of',int(HID.sum())); say('THE LINE:',two,'each at least 36, together at least 80, each at least 6 above',bar,'->',min(two)>=36 and sum(two)>=80 and min(two)>=bar+6); json.dump(dict(z,two=two,all=o,mindless=P),open(f,'w'))
+        json.dump(dict(begun=time.strftime('%m-%d %H:%M')),open(f,'w')); k=COUNTS[z['reading']]; o,P=read('closed',z['births']+[f'unborn{i}' for i in range(8)],k); ok,two=[],{}
+        for w in ('',WASHED):
+            t=[o[n][k+w][0] for n in z['births']]; bar=max([o[f'unborn{i}'][k+w][0] for i in range(8)]+[v[0] for q,v in P.items() if q.endswith(WASHED)==bool(w)]+[v[0] for n in z['births'] for q,v in o[n].items() if 'plain' in q+'' and q.endswith(WASHED)==bool(w) or q.startswith('the small') and q.endswith(WASHED)==bool(w)])      # every mindless answer: of the picture, in each birth's own terms, and the small rival that learnt beside it
+            ok.append(min(t)>=36 and sum(t)>=80 and min(t)>=bar+6); two[w or 'as it is']=t; say('THE LINE',w or '(as it is)',t,'each at least 36, together at least 80, each at least 6 above',bar,'->',ok[-1],'| of the scenes that hide the thing:',[o[n][k+w][1] for n in z['births']],'of',int(HID.sum()))
+        same=all(abs(a-b)<=4 for a,b in zip(*two.values())); say('with and without grain agree to within four of 60:',same); say('PASSED' if all(ok) and same else 'NOT PASSED'); json.dump(dict(z,two=two,passed=all(ok) and same,all=o,mindless=P),open(f,'w'))
 if __name__=='__main__': main()
