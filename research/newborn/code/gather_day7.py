@@ -1,7 +1,6 @@
-"""the two days nobody will live (lives.HELD), fetched first so that they can be asked about"""
+"""the seventh day, which nobody will live (lives.HELD), fetched first so that they can be asked about"""
 import gather, json, collections, queue, threading
-s=[f for f in json.load(open(gather.LIST,encoding='utf-8'))['siblings'] if f['rfilename'].endswith('.mp4') and f['rfilename'].startswith(('A6_SHURE/DAY5','A2_ALICE/DAY7'))]
-import random; random.Random(3).shuffle(s); s=sorted(s,key=lambda f:(int(f['rfilename'][-10:-8])//1)) if False else s
+s=[f for f in json.load(open(gather.LIST,encoding='utf-8'))['siblings'] if f['rfilename'].endswith('.mp4') and '/DAY7/' in f['rfilename']]
 d=collections.defaultdict(list); [d[f['rfilename'].split('/')[0]].append(f) for f in sorted(s,key=lambda f:f['rfilename'])]; q=queue.Queue(); L=list(d.values())
 for i in range(max(map(len,L))): [q.put(l[i]) for l in L if i<len(l)]
 def w():

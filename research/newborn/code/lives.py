@@ -1,14 +1,14 @@
 """Many lives at once, each one lived in order: 64 streams of real first-person days (six people, one house, one week), every stream going on from where it was.
 A stream never skips about: it walks through one person's week piece by piece and, at the end, begins that week again.  What it hands over is what a head receives: a round view (256x256, 5 looks a second) and the sound at that head (16 kHz).
-Held out and never lived: DAY5 of A6 and DAY7 of A2 (HELD), for asking whether what is learnt holds in days nobody lived."""
+Held out and never lived by any of the six: the seventh day (HELD).  (Until 12-30 22:50 two single days were held out, which housemates had lived: found by the breaker.)"""
 import os, glob, threading, queue, time, numpy as np
 from concurrent.futures import ThreadPoolExecutor
-R='D:/ATANOR-experiments/newborn/lives/'; HZ=5; SR=16000; PER=SR//HZ; HELD={('A6_SHURE','DAY5'),('A2_ALICE','DAY7')}; WHO=['A1_JAKE','A2_ALICE','A3_TASHA','A4_LUCIA','A5_KATRINA','A6_SHURE']
+R='D:/ATANOR-experiments/newborn/lives/'; HZ=5; SR=16000; PER=SR//HZ; HELD='DAY7'; WHO=['A1_JAKE','A2_ALICE','A3_TASHA','A4_LUCIA','A5_KATRINA','A6_SHURE']
 def clock(f): h=os.path.basename(f)[:-4].split('_')[-1]; d=int(os.path.basename(f)[3]); return d*86400+int(h[:2])*3600+int(h[2:4])*60+int(h[4:6])+int(h[6:8])/20
 def week(who,held=False):
     o=[]
     for d in sorted(glob.glob(R+who+'/DAY*')):
-        if ((who,os.path.basename(d)) in HELD)==held: o+=sorted(glob.glob(d+'/*.mkv'))
+        if (os.path.basename(d)==HELD)==held and (held or os.path.basename(d) in os.environ.get('DAYS',os.path.basename(d))): o+=sorted(glob.glob(d+'/*.mkv'))
     return o
 def piece(f,phase=0):
     """one piece -> looks [L,384,256] (yuv420), sound [L*3200] int16"""
@@ -22,7 +22,7 @@ def piece(f,phase=0):
     c.close(); L=len(e); s=np.concatenate(s) if s else np.zeros(0,np.int16); s=np.pad(s[:L*PER],(0,max(0,L*PER-len(s)))); return np.stack(e),s
 class Lives:
     def __init__(s,n=64,T=15,seed=0,held=False,threads=1,ahead=2,part=(0,1)):
-        s.n,s.T,s.held=n,T,held; s.r=np.random.default_rng(seed); s.who=[WHO[i%6] for i in range(n)] if not held else [('A6_SHURE','A2_ALICE')[i%2] for i in range(n)]
+        s.n,s.T,s.held=n,T,held; s.r=np.random.default_rng(seed); s.who=[w for w in WHO if week(w,held)]; s.who=[s.who[i%len(s.who)] for i in range(n)]
         s.weeks={w:week(w,held) for w in set(s.who)}; s.at=[]; same={}
         for i,w in enumerate(s.who): k=same.setdefault(w,0); same[w]+=1; s.at.append((k,s.who.count(w)))      # spread evenly over the week
         s.at=[int(len(s.weeks[w])*(k+s.r.random())/m) for w,(k,m) in zip(s.who,s.at)]; s.last=[None]*n; s.lived=0; s.mine=range(n)[part[0]::part[1]]

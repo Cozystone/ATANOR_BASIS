@@ -18,7 +18,7 @@ Film: EgoLife (huggingface.co/datasets/lmms-lab/EgoLife, MIT licence, open; face
 ## The brain in five lines
 1. Eye and ear hand over 88 places (five picture sizes of 4x4 places, eight places of sound); four places are kept free for a body from the first day.
 2. The mood: every place has its own activity that goes on from look to look and is never emptied. It is activity, not a store.
-3. From the mood it draws what will be seen and heard .2 to 2.8 seconds on. It is told where its own eye will be, because that jump is its own act: its first "I did this".
+3. From the mood it draws what will be seen and heard .2 to 2.8 seconds on. It is asked "what if I look here, or there"; the place is fixed before anything of what comes is known. The eye's jumps are inborn reflexes, not yet its choice.
 4. Each sense is weighed by how much it changes by itself, so that the picture does not drown the ear (seen on 12-28).
 5. No food, no names, no reward, no right answers.
 
@@ -27,19 +27,26 @@ Precedents: learning from one child's 132 h of head camera (arXiv 2604.10333), a
 
 ## Fixed before any exam is read
 - **Closed exam: IntPhys dev** (intphys.cognitive-ml.fr, CC BY 4.0), made for the question infants are asked: is what cannot be more surprising than what can? No training on it. 90 scenes in three kinds; scenes 1-10 of each kind are for practice, **11-30 of each (60 scenes) stay closed** and are read once, after the method is frozen.
-- A scene counts as right when the two impossible films together surprise it more than the two possible ones (the exam's own relative score). Chance is half.
-- **Line: two births, each at least 36 of 60, together at least 80 of 120**; at least 10 of 60 above the same brain unborn (never lived), and above the best mindless answer (how much the picture changes).
+- A scene counts as right when the two impossible films together surprise it more than the two possible ones (the exam's own relative score). Chance is half. The four films of a scene get the same chance jumps of the eye.
+- **Which reading counts** is chosen on the practice scenes among those `physics.py` prints, and written here before the closed scenes are opened. *Chosen: not yet.*
+- **The closed scenes are opened only if practice reaches 18 of 30** with both births. So a failed way does not burn the exam for the second way.
+- **Line: two births, each at least 36 of 60, together at least 80 of 120** (by chance .007 at worst), and each at least 6 of 60 above the strongest of: the same brain unborn, and every mindless answer, those through the same eye included.
 - For comparison: V-JEPA with 128 hours of film stays above .70, with far more .98; pixel-only models and untrained ones near .50 (arXiv 2502.11831). It is a far larger brain.
-- Inside measure, never a pass by itself: on two whole days nobody lived (A6 day 5, A2 day 7), the share of the change foreseen, beside "the world stays and only my eye has moved" and beside the same brain with its mood wiped.
-- **Give-up day: 2027-01-02 24:00 New York.** If the line is not met by then, this stage's way of learning is given up, not mended. One other way is named now and only that one is tried, to 01-04 24:00: foreseeing in its own terms instead of drawing (LeWorldModel, arXiv 2603.19312). If that fails too, the founder is told that film at this size of brain does not give it, before anything new starts.
-- No new part, eye or exam may be added inside this stage.
+- Inside measure, never a pass by itself: on the seventh day, which nobody lived (held out for all six people), how much is foreseen of what the strongest mindless answer leaves open. That answer: the world stays and only the eye moves, faded toward the usual picture as fits best; the last sound goes on, faded the same way.
+- **Give-up day: 2027-01-02 24:00 New York.** If the line is not met by then, this stage's way of learning is given up, not mended. One other way is named now and only that one is tried, to 01-04 24:00: foreseeing in its own terms with nothing drawn at all (LeWorldModel, arXiv 2603.19312). If that fails too, the founder is told that film at this size of brain does not give it, before anything new starts.
+- Two forms are put side by side for an hour each on the practice scenes before freezing: the drawing alone teaches; the drawing and foresight in its own terms teach together. Then no new part, eye or exam inside this stage.
 
 ## What this stage is not
 Film gives a feel, not a life. A pass here would mean: it expects how things go. It would not mean that it knows itself, wants anything, or speaks. The body comes next (stage 2) and does not wait for a perfect score.
+
+## What the breaker found (12-30 22:50), all taken
+The eye's real place gave the future away; the two held-out days had been lived by housemates; fading toward the usual picture earned a share for nothing; the exam named no reading and no way back. So the shares of try0, try1 and try2 mean nothing. Text: `breaker_1.md`.
 
 ## Count of tries
 | when (KST) | what | result |
 |---|---|---|
 | 12-30 22:25 | try0, 5 minutes: drew the next look from nothing | worked end to end; the widest ring worse than "nothing changes" |
 | 12-30 22:30 | try1: starts from "it stays", learns how far to trust that; 53 h of life in 12 minutes | stopped: the drawings showed that after a jump of its eye it put the old middle at the new place. Its own shares were flattered by the same fault, because "nothing changes" was held against a moved eye |
-| 12-30 22:42 | try2: born with "the world stays when I move my eye" (the last look read again at the new place; error of that 20-50 times smaller than plain copying). The mindless answer is now the same thing, so the shares are honest | running, one hour |
+| 12-30 22:42 | try2: born with "the world stays when I move my eye" (the last look read again at the new place; error of that 20-50 times smaller than plain copying). The mindless answer is now the same thing, so the shares were thought honest | stopped after 6 minutes: the breaker's findings |
+| 12-30 22:48 | try3: all of that mended, two minutes | runs |
+| 12-30 22:51 | own1 and draw1: the two forms, an hour each, both on the first day of six people | running, practice scenes about 01:10 KST |

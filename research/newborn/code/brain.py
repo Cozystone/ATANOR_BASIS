@@ -1,14 +1,14 @@
 """The new child's brain, first form (2026-12-30).  One net, everything from chance, nothing learnt elsewhere.
 Principle from life: foresee what will be seen and heard next, and mend by what came.  One mood goes on from look to look and is never emptied.
 Manner of an AI: one brain, many lives side by side.
-  eye    the founder's newborn eye as it is (RetinaGPU, newborn=True): a sharp middle and four wider, coarser rings, each a picture that keeps its places; its jumps are the child's own first acts, so foresight is told where its own eye will be.
+  eye    the founder's newborn eye as it is (RetinaGPU, newborn=True): a sharp middle and four wider, coarser rings, each a picture that keeps its places; its jumps are inborn reflexes, not yet chosen by the brain.
   ear    64 bands of a cochlea-like scale, 20 slices a look, kept in eight places (when x low/high).
   body   four places kept free from the first day for its own joints, touch, insides (empty in film).
   inner  twelve places tied to no sense, whose activity only goes on.
   mood   every place has its own activity, carried by gates (the recurrent form of RVM, arXiv 2512.13684); this is activity, not a store: what is kept is only in the links.
-  foresight  from the mood alone, a chosen while ahead (.2 to 2.8 s), draw the next look and sound; half of the time a few places of what comes are shown (ZWM, arXiv 2604.10333).
+  foresight  from the mood and the last look, a chosen while ahead (.2 to 2.8 s): what will be seen if the eye then looks here, or there, and what will be heard.  The place asked about is fixed before anything of what comes is known (the breaker found that the eye's real place gave the future away).  It draws it, and says it in its own terms (the target is a slow copy of its own senses).  Half of the time a few places of what comes are shown (ZWM, arXiv 2604.10333).
 Each sense is weighed by how much it changes by itself, so that no sense drowns another (12-28).
-Given by the designer: the eye, the ear's scale, the places, the whiles, the size.  Not given: any name, any thing, any right answer."""
+Given by the designer: the eye, the ear's scale, the places, the whiles, the size, and that the world stays when its own eye moves (stay, restage).  Not given: any name, any thing, any right answer."""
 import sys, torch, torch.nn as nn, torch.nn.functional as F
 sys.path.insert(0,'D:/ATANOR-experiments/2026-09-19/developmental-research/atanor_os/emerge')
 D=384; NE,NA,NB,NI=80,8,4,12; NS=NE+NA; AHEAD=(1,2,4,8,14)
@@ -94,10 +94,16 @@ class View:
                         x0,y0=min(max(x-h,0),q.W-z),min(max(y-h,0),q.H-z); m=torch.zeros(2,q.H,q.W,device=q.dev); m[0,y0:y0+h,x0:x0+z]=1/(h*z); m[1,y0+h:y0+z,x0:x0+z]=1/(h*z); q.ups[...,j]=m.flatten(1)
                 up,dn=e@q.ups[0],e@q.ups[1]; return ((up-dn)/(up+dn+1e-6)).clamp(min=0)
         s.n,s.dev=n,dev; s.eye=Quick(n,H,H,device=dev,newborn=True,fov_deg=(110.,110.)); y,x=torch.meshgrid(torch.arange(H,device=dev)-H/2+.5,torch.arange(H,device=dev)-H/2+.5,indexing='ij'); s.round=((x*x+y*y)<(H/2-1)**2).float()[None,...,None]; s.t=0.; s.old=None
+    @torch.no_grad()
+    def peek(s,rgb,g):      # what the eye would get at g, without going there: B 256 256 3 (0..255) -> B 80 48 (0..1)
+        o=[]
+        for r in range(5):
+            a,w=boxes(g,r); a=a.long(); o.append(s.eye._area(s.eye._crop(rgb,a[:,0],a[:,1],w,w).float(),16,16)/255)
+        c=torch.stack(o,1); return c.unfold(3,4,4).unfold(4,4,4).permute(0,1,3,4,2,5,6).reshape(len(rgb),80,48)
     @staticmethod
     def colour(z):      # yuv420 N 384 256 -> N 256 256 3, 0..255
         y=z[:,:256].float(); u,v=[F.interpolate(z[:,k:k+64].reshape(-1,1,128,128).float(),scale_factor=2)[:,0]-128 for k in (256,320)]; y=(y-16)*1.164; return torch.stack([y+1.596*v,y-.392*u-.813*v,y+2.017*u],3).clamp(0,255)
     def look(s,rgb):
         rgb=rgb*s.round; g=F.avg_pool2d(rgb.mean(3)[:,None],4)[:,0]
         if s.old is not None: s.eye.follow_slide(s.old,g)
-        s.old=g; at=torch.stack([s.eye.cx,s.eye.cy],1).clone(); r=s.eye.look(rgb,t=s.t); s.eye.choose(None,rgb=rgb,t=s.t); s.eye._clamp(); s.t+=.2; return r,at
+        s.now=rgb; s.old=g; at=torch.stack([s.eye.cx,s.eye.cy],1).clone(); r=s.eye.look(rgb,t=s.t); s.eye.choose(None,rgb=rgb,t=s.t); s.eye._clamp(); s.t+=.2; return r,at

@@ -1,5 +1,5 @@
 """The infant physics exam made by others (IntPhys dev).  python physics.py practice|closed NAME[,NAME..] [RUNS]
-A film of 100 pictures at 15 a second is seen at 5 looks a second through the same round view and the same newborn eye; silence for the ear.  Surprise at a look = how far, in its own terms, what came lies from what it foresaw 1, 2 and 4 looks before.  Of a film: its strongest look, and also its mean.  A scene is right when the two impossible films together surprise more than the two possible ones.
+A film of 100 pictures at 15 a second is seen at 5 looks a second through the same round view and the same newborn eye; silence for the ear.  Surprise at a look = how far what is seen where the eye was looking lies from what it foresaw there 1, 2 and 4 looks before.  Of a film: its strongest look, and also its mean.  The four films of a scene get the same chance jumps.  The mindless answers go through the same eye.  A scene is right when the two impossible films together surprise more than the two possible ones.
 'closed' refuses to run twice for the same brain."""
 import sys, os, io, json, tarfile, pickle, numpy as np
 R='D:/ATANOR-experiments/newborn/'; TAR=R+'exam/dev.tar.gz'
@@ -23,34 +23,34 @@ def score(v,ks,y):
     for (b,_),(imp,pos) in d.items(): o.setdefault(b,[]).append(1. if imp>pos else .5 if imp==pos else 0.)
     return {b:(sum(x),len(x)) for b,x in sorted(o.items())}
 def main():
-    import torch; from brain import Brain, View, Ear, AHEAD, NS, D; import torch.nn.functional as FF
+    import torch; from brain import Brain, View, Ear, AHEAD, NS, NE, D, restage; import torch.nn.functional as FF; from live import full
     which,names=sys.argv[1],sys.argv[2].split(','); runs=int(sys.argv[3]) if len(sys.argv)>3 else 4; dev='cuda'; X=np.load(f'{R}exam/{which}.npy',mmap_mode='r'); ks,y=pickle.load(open(f'{R}exam/{which}.pkl','rb')); N=len(X); say=lambda *x:print(*x,flush=True)
-    ch=np.zeros(N)      # the mindless answer: how much the picture changes, strongest and mean
-    df=np.stack([np.abs(np.diff(X[i][::3].astype(np.float32),axis=0)).mean((1,2,3)) for i in range(N)]); say('mindless, strongest change:',score(df.max(1),ks,y),'| mean change:',score(df.mean(1),ks,y),'| second change:',score(np.abs(np.diff(df,axis=1)).max(1),ks,y))
-    for n in names:
+    def tell(n,v): s=score(v,ks,y); say(f'{n:46s} {sum(a for a,_ in s.values()):5.1f} of {sum(c for _,c in s.values())}',{k:v[0] for k,v in s.items()})
+    df=np.stack([np.abs(np.diff(X[i][::3].astype(np.float32),axis=0)).mean((1,2,3)) for i in range(N)]); tell('mindless: strongest change of the picture',df.max(1)); tell('mindless: mean change',df.mean(1))
+    for q,n in enumerate(names):
         if which=='closed':
             f=f'{R}exam/read_{n}.txt'
             if os.path.exists(f): say(n,'was read already'); continue
             open(f,'w').write('read once')
-        torch.manual_seed(11); m=Brain().to(dev)
-        if not n.startswith('unborn'): m.load_state_dict(torch.load(f'{R}out/{n}.pt',weights_only=True,map_location=dev)['m'])
-        else: torch.manual_seed(int(n[6:] or 0)); m=Brain().to(dev)
+        torch.manual_seed(int(n[6:] or 0) if n.startswith('unborn') else 0); m=Brain().to(dev); slow=m
+        if not n.startswith('unborn'): o=torch.load(f'{R}out/{n}.pt',weights_only=True,map_location=dev); m.load_state_dict(o['m']); slow=Brain().to(dev); slow.load_state_dict(o['slow']); slow.eval()
         m.eval(); tot={}
         for r in range(runs):
-            torch.manual_seed(100+r); Z=[]
-            for b in range(0,N,40):
-                q=torch.from_numpy(np.array(X[b:b+40])[:,r%3::3]).to(dev).float(); B,T=q.shape[:2]; v=View(B,dev); ear=Ear(dev); quiet=Brain.cut_ear(ear(torch.zeros(B,3200,device=dev)).flatten(0,1))
-                with torch.no_grad(),torch.autocast('cuda',torch.bfloat16):
-                    mood=m.fresh(B,dev); keep=[]; S=torch.zeros(B,T,3,4,device=dev)
-                    for t in range(-5,T):      # it looks at the first picture for a second before the film goes on
-                        e,g=v.look(q[:,max(t,0)]); x=Brain.cut_eye(e); z=m.sense(x,quiet,g); tz=FF.layer_norm(z[:,:80].float(),(D,)); tx=x[...,:48]*2-1
-                        for j,k in enumerate(AHEAD[:3]):
-                            if t>=0 and len(keep)>=k:
-                                M,x0,g0=keep[-k]; p,_,f,_=m.foresee(M,g0,g,j,x0); o=FF.layer_norm(m.own(f).float(),(D,))[:,:80]; a=((o-tz)**2).mean(2); d=((p-tx)**2).mean(2); S[:,t,j]=torch.stack([a.mean(1),a.amax(1),d.mean(1),d.amax(1)],1)
-                        mood=m.live(z,mood).float(); keep=(keep+[(mood,x,g)])[-4:]
-                Z.append(S)
-            Z=torch.cat(Z).cpu().numpy()      # film, look, while, (own mean, own strongest place, drawn mean, drawn strongest place)
-            for a,an in enumerate(('own terms, whole','own terms, one place','drawn, whole','drawn, one place')):
-                for h,hn in ((lambda z:z.max(1),'strongest look'),(lambda z:z.mean(1),'mean')): tot[an+', '+hn]=tot.get(an+', '+hn,0)+h(Z[...,a].mean(2)[:,4:])
-        for k,v_ in tot.items(): s=score(v_,ks,y); say(f'{n:10s} {k:38s} {sum(a for a,_ in s.values()):.1f} of {sum(c for _,c in s.values())}',s)
+            Z=np.zeros((N,34,3,6),np.float32)
+            for b in range(0,N//4,30):
+                for film in range(4):      # the same film number of thirty scenes together, so that chance is the same for a scene's four films
+                    ix=np.arange(b,min(b+30,N//4))*4+film; torch.manual_seed(100+r+1000*b); q_=torch.from_numpy(np.array(X[ix])[:,r%3::3]).to(dev).float(); B,T=q_.shape[:2]; v=View(B,dev); quiet=Brain.cut_ear(Ear(dev)(torch.zeros(B,3200,device=dev)).flatten(0,1))
+                    with torch.no_grad(),torch.autocast('cuda',torch.bfloat16):
+                        mood=m.fresh(B,dev); keep=[]
+                        for t in range(-5,T):      # it looks at the first picture for a second before the film goes on
+                            e,g=v.look(q_[:,max(t,0)]); x=Brain.cut_eye(e)
+                            for j,k in enumerate(AHEAD[:3]):
+                                if t>=k:
+                                    M,x0,g0=keep[-k]; p,_,f,_=m.foresee(M,g0,g0,j,x0); y1=v.peek(v.now,g0); tz=FF.layer_norm(slow.sense(full(y1),quiet,g0)[:,:NE].float(),(D,)); o_=FF.layer_norm(m.own(f).float(),(D,))[:,:NE]; a=((o_-tz)**2).mean(2); d=((p.float()-(y1*2-1))**2).mean(2); h=((restage(x0[...,:48],g0,g0)-y1)**2).mean(2)*4
+                                    Z[ix,t,j]=torch.stack([a.mean(1),a.amax(1),d.mean(1),d.amax(1),h.mean(1),h.amax(1)],1).float().cpu().numpy()
+                            mood=m.live(m.sense(x,quiet,g),mood).float(); keep=(keep+[(mood,x,g)])[-4:]
+            for a,an in enumerate(('own terms, whole','own terms, one place','drawn, whole','drawn, one place','(mindless, through the eye) whole','(mindless, through the eye) one place')):
+                for h,hn in ((lambda z:z.max(1),'strongest look'),(lambda z:z.mean(1),'mean')): tot[an+', '+hn]=tot.get(an+', '+hn,0)+h(Z[...,a].mean(2)[:,4:33])
+        for k,v_ in tot.items():
+            if k[0]!='(' or q==0: tell(f'{n}: {k}',v_)
 if __name__=='__main__': pack() if sys.argv[1]=='pack' else main()
