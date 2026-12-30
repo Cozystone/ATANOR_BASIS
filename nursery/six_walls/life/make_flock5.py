@@ -68,4 +68,7 @@ put("def told_all():\n", """def goes_on(b, i):
 def told_all():
 """)
 put("for R_ in ROWS[len(ROWS) // 3:]))})\", flush=True)", "for R_ in ROWS[len(ROWS) // 3:]))}) | {goes_on(b, i)}\", flush=True)")
+# 12-30 09:11 (the lead, after a fresh reader): the six cuts for a hand without a brain too.  HAND=5: every life in every letter has this hand (3 one line, 4 knows the order, 5 the last one left, 6 and a glass is no emptiness)
+put("me.dull = None if me.dull is None else me.dull.to(me.dev)", "me.dull = torch.full((M,), int(os.environ['HAND'])) if TRY and os.environ.get('HAND') else me.dull; me.dull = None if me.dull is None else me.dull.to(me.dev)")
+put("{nm(i)} {f_(q[i].mean())} (+-{f_(q[i].std() / LIV ** .5)})", "{nm(i)} {float(q[i].mean()):.3f} (+-{float(q[i].std()) / LIV ** .5:.3f})")      # 09:09: one digit more, a line of .03 cannot be read from two
 compile(s, 'home_flock5.py', 'exec'); open(D + 'home_flock5.py', 'w', encoding='utf-8', newline='\n').write(s); print('home_flock5.py written', len(s))

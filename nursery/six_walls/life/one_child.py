@@ -29,6 +29,7 @@ class Being:
         L.heard, lamp = tidy + s.own * (L.snd.abs().sum(1) == 0).float()[:, None], L.lamp
         if s.deaf is not None: L.heard, lamp = L.heard * ~s.deaf[:, None], lamp * ~s.deaf
         if s.blank is not None: s.st = tuple(torch.where(s.blank.view(s.M, s.n, *[1] * (x.dim() - 2)), b, x) for x, b in zip(s.st, J.fresh(s.M, s.n, opts=s.OP)))
+        if s.blank is not None and s.dull is not None: q = s.blank; s.last, s.know, s.hurt = (torch.where(q, -1, x) for x in (s.last, s.know, s.hurt)); s.lastf, s.words, s.taps = (torch.where(q, 0., x) for x in (s.lastf, s.words, s.taps)); s.empt, s.fed = s.empt & ~q[:, None], s.fed * ~q[:, None]      # a hand without a brain forgets its own tally too
         # she thinks, once
         if s.places is not None: s.st = s.places.enter(s.st, V(L.look))
         lg, v, _, s.st = J.beat(s.p, V(L.look), V(L.belly), V(lamp), V(L.heard), V(s.felt), s.st, s.OP, **({} if el is None else {'el': V(el)}))

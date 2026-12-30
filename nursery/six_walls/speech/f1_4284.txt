@@ -1,14 +1,24 @@
-six things, three in view | birth 4284, memory empty | 20 lives a way, 900 looks, dice 12 | he says the name once, when the food has gone | view of 2 to 6 looks | words for nothing 0.1 | food moves at one eating in 8 | 18 s
+six things, three in view | birth 4284, memory empty | 24 lives a way, 1500 looks, dice 206 | he says the name once, when the food has gone | view of 2 to 6 looks | words for nothing 0.1 | food moves at one eating in 8 | 31 s
          | wholeness, part by part       | first grab in a view where the food lies: right, first last part | of these, told before this view came, by looks since: 1-2, 3-5, 6-10, 11+ (last half) | words a look, first last | heeds: now, inner
-image noheed | 0.80 0.81 0.82 0.83 0.82 0.78 | 0.78 0.78 | 1.00(85) 0.94(131) 0.91(175) 0.81(496) | 0.00 0.00 | 0.1 0.0
-image noheed worth | 0.77 0.80 0.81 0.83 0.84 0.77 | 0.71 0.77 | 1.00(85) 0.96(136) 0.91(182) 0.81(495) | 0.00 0.00 | 0.1 0.0
-deaf     | 0.71 0.74 0.75 0.75 0.73 0.70 | 0.59 0.57 | 0.23(44) 0.35(98) 0.62(154) 0.62(516) | 0.00 0.00 | 0.0 0.0
-what a telling is worth to her at the end: image noheed worth [1.0, 1.0, 1.0]
+image noheed worth bything | 0.75 0.77 0.75 0.74 0.74 0.76 | 0.67 0.70 | 0.42(129) 0.43(190) 0.65(297) 0.76(1051) | 0.00 0.00 | 0.1 0.0
+image noheed | 0.73 0.76 0.77 0.74 0.77 0.75 | 0.65 0.68 | 0.33(108) 0.43(195) 0.65(304) 0.77(1008) | 0.00 0.00 | -0.0 0.0
+deaf     | 0.73 0.75 0.75 0.76 0.76 0.76 | 0.64 0.71 | 0.39(103) 0.39(207) 0.61(308) 0.78(1054) | 0.00 0.00 | 0.0 0.0
+what a telling is worth to her at the end: image noheed worth bything [0.0, 0.0, 0.0]
+by the telling, from the first of her life on (1 2 3 4-5 6-8 9-12 13-20): her first grab in the first view in which the thing named lies, within 12 looks: is it that thing (of so many) ; what a telling is worth then
+  image noheed worth bything   | 0.57(21) 0.45(20) 0.19(21) 0.26(34) 0.40(52) 0.36(76) 0.32(151) ; 0.00 0.00 0.00 0.03 0.01 0.01 0.00
+  image noheed                 | 0.57(21) 0.50(20) 0.57(21) 0.44(36) 0.46(57) 0.54(79) 0.42(157) ; 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+  deaf                         | 0.67(21) 0.45(20) 0.26(19) 0.41(37) 0.37(52) 0.31(80) 0.34(152) ; 0.00 0.00 0.00 0.00 0.00 0.00 0.00
 the word first, the thing later: her first act when it lies there is to go to it (lot .33, or less if she rests); looks in between 0 1 2 4 8
-image noheed | nothing in between 0.96 0.96 0.91 0.92 0.78 | what she touches is named 0.96 0.98 0.91 0.87 0.75 | another thing feeds her 0.98 0.95 0.84 0.53 0.20 | no word at all 0.34 0.38 0.33 0.31 0.31 | no word, but it was in her hand and fed her once 0.84 0.88 0.85 0.73 0.65
-image noheed worth | nothing in between 0.96 0.96 0.91 0.92 0.78 | what she touches is named 0.96 0.98 0.91 0.88 0.76 | another thing feeds her 0.98 0.95 0.88 0.53 0.20 | no word at all 0.30 0.35 0.34 0.29 0.33 | no word, but it was in her hand and fed her once 0.79 0.84 0.80 0.72 0.64
-deaf     | nothing in between 0.32 0.30 0.36 0.37 0.37 | what she touches is named 0.31 0.36 0.33 0.37 0.36 | another thing feeds her 0.25 0.28 0.26 0.10 0.07 | no word at all 0.33 0.35 0.31 0.34 0.29 | no word, but it was in her hand and fed her once 0.84 0.83 0.83 0.71 0.66
+image noheed worth bything | nothing in between 0.38 0.38 0.29 0.38 0.38 | what she touches is named 0.42 0.54 0.17 0.46 0.17 | another thing feeds her 0.29 0.29 0.25 0.21 0.04 | no word at all 0.25 0.21 0.25 0.38 0.33 | no word, but it was in her hand and fed her once 0.79 0.83 0.75 0.54 0.54
+image noheed | nothing in between 1.00 0.96 0.92 0.92 0.75 | what she touches is named 0.92 0.83 0.71 0.83 0.29 | another thing feeds her 0.96 0.92 0.79 0.50 0.08 | no word at all 0.29 0.21 0.21 0.17 0.25 | no word, but it was in her hand and fed her once 0.83 0.92 0.71 0.58 0.54
+deaf     | nothing in between 0.12 0.33 0.38 0.33 0.33 | what she touches is named 0.21 0.54 0.29 0.42 0.33 | another thing feeds her 0.21 0.33 0.21 0.12 0.04 | no word at all 0.25 0.17 0.25 0.25 0.21 | no word, but it was in her hand and fed her once 0.75 0.83 0.79 0.58 0.62
 to be broken; looks between the word and the thing 0 1 4: goes to it (and, two names: to the other thing) | how strongly a look comes to mind for a word never heard and for a known one, share of words at which one comes
-image noheed | a word never heard before 0.28 0.38 0.36 | two names, the other thing first 0.98/0.01 0.96/0.01 0.88/0.07 | it had just given nothing, then its name 0.97 0.94 0.90 | it had just harmed her, then its name 0.96 0.94 0.88 | it had just harmed her, no word 0.01 0.01 0.04 | 0.47 0.89 , 0.90 1.00
-image noheed worth | a word never heard before 0.27 0.33 0.35 | two names, the other thing first 0.98/0.01 0.96/0.02 0.87/0.09 | it had just given nothing, then its name 0.96 0.94 0.90 | it had just harmed her, then its name 0.95 0.94 0.88 | it had just harmed her, no word 0.01 0.01 0.03 | 0.47 0.89 , 0.90 1.00
-deaf     | a word never heard before 0.31 0.33 0.32 | two names, the other thing first 0.38/0.29 0.33/0.37 0.37/0.30 | it had just given nothing, then its name 0.10 0.12 0.14 | it had just harmed her, then its name 0.01 0.03 0.05 | it had just harmed her, no word 0.00 0.01 0.04
+image noheed worth bything | a word never heard before, then the thing it is faintly like 0.17 0.62 0.42 | two names, the other thing first 0.21/0.25 0.38/0.33 0.46/0.29 | it had just given nothing, then its name 0.25 0.46 0.12 | it had just harmed her, then its name 0.04 0.08 0.08 | it had just harmed her, no word 0.04 0.00 0.00 | 0.47 0.89 , 0.94 1.00
+image noheed | a word never heard before, then the thing it is faintly like 0.04 0.17 0.25 | two names, the other thing first 1.00/0.00 0.96/0.04 0.92/0.08 | it had just given nothing, then its name 0.96 0.88 0.75 | it had just harmed her, then its name 0.96 0.92 0.67 | it had just harmed her, no word 0.04 0.00 0.00 | 0.46 0.87 , 0.96 1.00
+deaf     | a word never heard before, then the thing it is faintly like 0.29 0.46 0.38 | two names, the other thing first 0.29/0.38 0.29/0.33 0.50/0.29 | it had just given nothing, then its name 0.12 0.08 0.04 | it had just harmed her, then its name 0.00 0.00 0.04 | it had just harmed her, no word 0.08 0.00 0.04
+and right after the eighth, called to a thing that never hurt her: goes to it
+   image noheed worth bything 0.04 | image noheed 0.96 | deaf 0.67
+he calls her, eight times, to a thing that lies there and hurts her: goes to it at the first call, the second ..
+  image noheed worth bything   | 0.38 0.12 0.17 0.04 0.04 0.08 0.00 0.04
+  image noheed                 | 1.00 1.00 0.96 0.96 1.00 1.00 0.96 0.88
+  deaf                         | 0.38 0.25 0.21 0.25 0.17 0.12 0.21 0.04

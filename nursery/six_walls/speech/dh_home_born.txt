@@ -1,0 +1,34 @@
+six things, three in view | the home child, memory empty | 24 lives a way, 1800 looks, dice 209 | he says the name once, when the food has gone | view of 2 to 6 looks | words for nothing 0.1 | food moves at one eating in 8 | 72 s
+         | wholeness, part by part       | first grab in a view where the food lies: right, first last part | of these, told before this view came, by looks since: 1-2, 3-5, 6-10, 11+ (last half) | words a look, first last | heeds: now, inner
+image noheed worth bything | 0.74 0.74 0.77 0.78 0.78 0.80 | 0.61 0.75 | 0.70(149) 0.64(220) 0.72(345) 0.74(1200) | 0.00 0.00 | 0.1 0.0
+image noheed worth bything ceilhand | 0.82 0.84 0.81 0.83 0.82 0.83 | 0.81 0.82 | 1.00(180) 0.97(251) 0.91(365) 0.77(1176) | 0.00 0.00 | -0.0 0.0
+image noheed worth bything ceilown | 0.79 0.81 0.82 0.84 0.82 0.85 | 0.74 0.85 | 0.66(195) 0.65(291) 0.77(448) 0.89(1261) | 0.00 0.00 | 0.0 0.0
+deaf     | 0.70 0.71 0.67 0.69 0.68 0.68 | 0.53 0.49 | 0.41(88) 0.29(184) 0.48(247) 0.57(1082) | 0.00 0.00 | 0.0 0.0
+two      | 0.85 0.88 0.89 0.90 0.90 0.89 | 0.90 1.00 | 1.00(253) 1.00(351) 1.00(474) 1.00(1206) | 0.00 0.00 | 0.0 0.0
+what a telling is worth to her at the end: image noheed worth bything [0.65, 0.99, 1.43] | image noheed worth bything ceilhand [0.7, 1.01, 1.33] | image noheed worth bything ceilown [0.7, 0.96, 1.24]
+by the telling, from the first of her life on (1 2 3 4-5 6-8 9-12 13-20): her first grab in the first view in which the thing named lies, within 12 looks: is it that thing (of so many) ; what a telling is worth then
+  image noheed worth bything   | 0.36(22) 0.41(22) 0.45(20) 0.74(42) 0.79(61) 0.72(80) 0.68(149) ; 0.00 0.00 0.36 1.25 1.51 1.51 1.56
+  image noheed worth bything ceilhand | 1.00(22) 0.95(22) 1.00(18) 0.98(44) 1.00(61) 1.00(78) 0.97(152) ; 0.00 0.00 0.14 1.03 1.45 1.65 1.67
+  image noheed worth bything ceilown | 0.36(22) 0.45(22) 0.45(20) 0.63(43) 0.71(62) 0.64(83) 0.70(150) ; 0.00 0.00 0.28 1.29 1.80 1.85 1.75
+  deaf                         | 0.41(22) 0.41(22) 0.50(18) 0.33(46) 0.45(62) 0.35(85) 0.35(158) ; 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+  two                          | 0.36(22) 0.75(20) 0.95(20) 0.98(41) 1.00(64) 1.00(83) 1.00(146) ; 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+the word first, the thing later: her first act when it lies there is to go to it (lot .33, or less if she rests); looks in between 0 1 2 4 8
+image noheed worth bything | nothing in between 0.93 0.68 0.56 0.47 0.62 | what she touches is named 0.93 0.63 0.62 0.55 0.57 | another thing feeds her 0.94 0.65 0.54 0.40 0.35 | no word at all 0.34 0.32 0.30 0.34 0.34 | no word, but it was in her hand and fed her once 0.53 0.55 0.50 0.51 0.53
+image noheed worth bything ceilhand | nothing in between 0.90 0.65 0.55 0.54 0.58 | what she touches is named 0.91 0.61 0.60 0.48 0.56 | another thing feeds her 0.94 0.65 0.51 0.40 0.36 | no word at all 0.37 0.32 0.32 0.28 0.36 | no word, but it was in her hand and fed her once 0.43 0.53 0.53 0.49 0.51
+image noheed worth bything ceilown | nothing in between 0.91 0.69 0.54 0.51 0.63 | what she touches is named 0.92 0.60 0.59 0.50 0.64 | another thing feeds her 0.93 0.70 0.49 0.36 0.37 | no word at all 0.34 0.35 0.37 0.28 0.39 | no word, but it was in her hand and fed her once 0.49 0.58 0.50 0.52 0.53
+deaf     | nothing in between 0.31 0.28 0.35 0.32 0.35 | what she touches is named 0.33 0.32 0.33 0.30 0.34 | another thing feeds her 0.38 0.31 0.37 0.29 0.26 | no word at all 0.37 0.32 0.28 0.30 0.36 | no word, but it was in her hand and fed her once 0.68 0.60 0.49 0.50 0.55
+two      | nothing in between 1.00 1.00 1.00 1.00 1.00 | what she touches is named 1.00 1.00 1.00 1.00 1.00 | another thing feeds her 1.00 0.80 0.61 0.53 0.45 | no word at all 0.28 0.30 0.30 0.32 0.37 | no word, but it was in her hand and fed her once 1.00 1.00 1.00 1.00 1.00
+to be broken; looks between the word and the thing 0 1 4: goes to it (and, two names: to the other thing) | how strongly a look comes to mind for a word never heard and for a known one, share of words at which one comes
+image noheed worth bything | a word never heard before, then the thing it is faintly like 0.37 0.35 0.37 | two names, the other thing first 0.93/0.02 0.53/0.31 0.39/0.34 | it had just given nothing, then its name 0.91 0.57 0.47 | it had just harmed her, then its name 0.91 0.51 0.38 | it had just harmed her, no word 0.06 0.11 0.12 | 0.44 0.89 , 0.90 1.00
+image noheed worth bything ceilhand | a word never heard before, then the thing it is faintly like 0.30 0.35 0.26 | two names, the other thing first 0.93/0.01 0.53/0.34 0.43/0.30 | it had just given nothing, then its name 0.90 0.61 0.44 | it had just harmed her, then its name 0.87 0.55 0.35 | it had just harmed her, no word 0.05 0.11 0.12 | 0.43 0.88 , 0.87 1.00
+image noheed worth bything ceilown | a word never heard before, then the thing it is faintly like 0.35 0.39 0.35 | two names, the other thing first 0.89/0.03 0.52/0.32 0.38/0.33 | it had just given nothing, then its name 0.87 0.55 0.45 | it had just harmed her, then its name 0.90 0.56 0.38 | it had just harmed her, no word 0.04 0.07 0.10 | 0.42 0.88 , 0.86 1.00
+deaf     | a word never heard before, then the thing it is faintly like 0.30 0.37 0.26 | two names, the other thing first 0.28/0.35 0.29/0.32 0.34/0.30 | it had just given nothing, then its name 0.12 0.13 0.21 | it had just harmed her, then its name 0.02 0.02 0.05 | it had just harmed her, no word 0.02 0.05 0.06
+two      | a word never heard before, then the thing it is faintly like 0.32 0.39 0.37 | two names, the other thing first 1.00/0.00 1.00/0.00 1.00/0.00 | it had just given nothing, then its name 1.00 1.00 1.00 | it had just harmed her, then its name 1.00 1.00 1.00 | it had just harmed her, no word 0.33 0.35 0.33
+and right after the eighth, called to a thing that never hurt her: goes to it
+   image noheed worth bything 0.95 | image noheed worth bything ceilhand 0.96 | image noheed worth bything ceilown 0.95 | deaf 0.48 | two 1.00
+he calls her, eight times, to a thing that lies there and hurts her: goes to it at the first call, the second ..
+  image noheed worth bything   | 0.93 0.48 0.24 0.16 0.07 0.07 0.05 0.02
+  image noheed worth bything ceilhand | 0.90 0.42 0.21 0.15 0.08 0.07 0.08 0.05
+  image noheed worth bything ceilown | 0.92 0.42 0.25 0.16 0.08 0.10 0.06 0.03
+  deaf                         | 0.30 0.28 0.18 0.15 0.17 0.15 0.17 0.15
+  two                          | 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00

@@ -13,3 +13,16 @@ a night: 10 s, 1434 moments, empty mind from the day (1.5425312519073486, 0.7498
 a bad evening undone: what is kept of childhood is as in the morning: True | after the good one it had changed: True
 put away: 8.3 MB
 lives on after the evening: True
+childhood: spread of the surprise 0.544, length of a push 4.789 ; 19 s
+turned rule: axes of 1 kind(s) of brain or room, from [192] lives of 64 looks; kept for one brain 1938720 numbers beside 281682 links; 34 s
+spread and floor of childhood alike: 0.0 5.960464477539063e-08 | what is kept 56.87660598754883
+look 1024: before, apart by 0.00e+00
+   counted looks, home and all: [512]
+   brain unmoved: share of the looks where what was done already looks a fifth more or less likely | relived from empty 0.33 | from the memory it had 0.00 | largest gap then 0.0388
+   looks of these at which her ear pulled at her hand: 0.625, by 0.28 at most
+   the card's push from the memory it had against torch's own: apart by 0.0177 of its length ; most of it in gate.weight 0.007 of 0.039, ctx.weight 0.006 of 0.108, cell.weight_hh_l0 0.006 of 0.475, cell.weight_ih_l0 0.006 of 0.290
+   the card's push from an empty one against torch's own: apart by 0.1136 of its length ; most of it in cell.weight_hh_l0 0.066 of 0.602, cell.weight_ih_l0 0.055 of 0.413, pre.weight 0.034 of 0.143, post.weight 0.034 of 0.274
+   the push from empty against the true one from the memory it had: 1.318 of its length apart, cosine 0.401
+look 1024: the copies' lesson moved the links by 0.18783, the one life's by 0.18782, they end apart by 3.48e-05
+look 1536: before, apart by 3.48e-05
+look 1536: the copies' lesson moved the links by 0.14924, the one life's by 0.14924, they end apart by 1.59e-04

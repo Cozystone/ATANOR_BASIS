@@ -1,0 +1,6 @@
+2026-12-30 09:12:05 begins
+caller right 1.00 | fed at a call: first ten 0.97, last twenty 1.00 | by herself 0.80 | the called one 1.00 | trust 1.54 base 0.29
+caller right 0.80 | fed at a call: first ten 0.75, last twenty 0.80 | by herself 0.80 | the called one 0.80 | trust 1.12 base 0.28
+caller right 0.33 | fed at a call: first ten 0.60, last twenty 0.59 | by herself 0.80 | the called one 0.33 | trust -0.99 base 0.34
+caller right 0.00 | fed at a call: first ten 0.83, last twenty 0.84 | by herself 0.79 | the called one 0.00 | trust -2.04 base 0.37
+2026-12-30 09:12:06 ends after 0 s

@@ -1,4 +1,4 @@
-08:24:18 | lives a letter 2 | looks a part 64 | dice 6 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 | echo 1 | told words laid 1 | 8 s
+08:35:49 | lives a letter 2 | looks a part 64 | dice 6 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 | echo 1 | told words laid 1 | 7 s
    letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
   homen newborn memory | from a third on: ㄷ 0.89 (+-0.04) | ㅏ 0.76 (+-0.13) | ㅑ 0.55 (+-0.11)
    ㄷ | 0.69 0.90 0.88 | 0.05 | - | - | 0.33 | 0.10 - | 1.00 | 0.82 | 0.62 | 0.12 | 2.9 0.0 | 1.00 1.00 ; 1.00 0.94 | 0.76 | - (of 6) | goes on red-yellow-blue: from red 0.00 yellow 1.00 blue 0.75, order with the liking taken out +0.28 (+-0.84)

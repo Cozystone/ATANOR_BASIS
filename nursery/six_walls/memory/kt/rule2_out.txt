@@ -1,0 +1,26 @@
+room: waiting, place 11 of 11 (98 of 116 GB committed, card 6.9 GB)
+room: in (96 of 116 GB committed, card 6.3 GB, need 4.5/1.7)
+again 0 09:12:21
+   w/0/2e-5/turn*9+grow+news+relive*1@kept childhood 0.759  | w 0.642
+   w/0/2e-5/turn*9+grow+news+relive*2 childhood 0.759  | w 0.642
+   w/0/2e-5/turn*9+grow+news+relive*2@mixed childhood 0.759  | w 0.642
+      at home with an empty mind, before the day is lived again: of the touches on what hurts here 0.34 0.27 0.39 | on what hurts at the next one's 0.27 0.39 0.34 (lot .33) | rests 0.98 0.98 0.98, with the belly at .3 0.00 0.00 0.00
+      the day lived again (32 visits, 34 s): how much of what she did she would do so, first round 0.99 0.73 0.89 last 0.93 0.73 0.84 | spread of the surprise 0.94 0.47 0.72 last 0.77 0.45 0.61 | largest gap to the chances of the day where her memory was kept 0.8177 | way 0.75 0.89 1.03
+      at home with an empty mind, before the day is lived again: of the touches on what hurts here 0.34 0.27 0.39 | on what hurts at the next one's 0.27 0.39 0.34 (lot .33) | rests 0.98 0.98 0.98, with the belly at .3 0.00 0.00 0.00
+      the day lived again (32 visits, 10 s): how much of what she did she would do so, first round 0.99 0.74 0.87 last 0.94 0.74 0.89 | spread of the surprise 0.91 0.42 0.62 last 0.71 0.40 0.57 | largest gap to the chances of the day where her memory was kept 1.0557 | way 1.23 1.10 1.49
+12-30 08:35 life3b part 4 | while living, right in the new 0.51 0.61 0.57 in the old 0.00 0.00 0.00 at home fed 0.86 0.81 0.83 rests 0.13 0.17 0.14 | belly empty 0.13 0.06 0.07 | 22 s, learning 0 s, dreaming 0 s | broken 0
+   w/0/2e-5/turn*9+grow+news+relive*1@kept childhood 0.761 (+0.002) worst R-0.00 N-0.00 y-0.00 | w 0.647
+   w/0/2e-5/turn*9+grow+news+relive*2 childhood 0.759 (-0.000) worst N-0.01 P-0.00 A-0.00 | w 0.682
+   w/0/2e-5/turn*9+grow+news+relive*2@mixed childhood 0.759 (+0.000) worst A-0.01 R-0.00 N-0.00 | w 0.666
+--- now
+   w/0/2e-5/turn*9+grow+news+relive*1@kept childhood 0.759  | w 0.642
+   w/0/2e-5/turn*9+grow+news+relive*2 childhood 0.759  | w 0.642
+   w/0/2e-5/turn*9+grow+news+relive*2@mixed childhood 0.759  | w 0.642
+      at home with an empty mind, before the day is lived again: of the touches on what hurts here 0.34 0.27 0.39 | on what hurts at the next one's 0.27 0.39 0.34 (lot .33) | rests 0.98 0.98 0.98, with the belly at .3 0.00 0.00 0.00
+      the day lived again (32 x 64 looks, 45 s): how much of what she did she would do so, first round 0.99 0.73 0.89 last 0.93 0.73 0.84 | spread of the surprise 0.94 0.47 0.72 last 0.77 0.45 0.61 | largest gap to the chances of the day where her memory was kept 0.8177 | way 0.75 0.89 1.03
+      at home with an empty mind, before the day is lived again: of the touches on what hurts here 0.34 0.27 0.39 | on what hurts at the next one's 0.27 0.39 0.34 (lot .33) | rests 0.98 0.98 0.98, with the belly at .3 0.00 0.00 0.00
+      the day lived again (32 x 64 looks, 17 s): how much of what she did she would do so, first round 0.99 0.74 0.87 last 0.94 0.74 0.89 | spread of the surprise 0.91 0.42 0.62 last 0.71 0.40 0.57 | largest gap to the chances of the day where her memory was kept 1.0557 | way 1.23 1.10 1.49
+12-30 09:12 life3c part 4 | while living, right in the new 0.51 0.61 0.57 in the old 0.00 0.00 0.00 at home fed 0.86 0.81 0.83 rests 0.13 0.17 0.14 | belly empty 0.13 0.06 0.07 | 32 s, learning 0 s, dreaming 0 s | broken 0
+   w/0/2e-5/turn*9+grow+news+relive*1@kept childhood 0.761 (+0.002) worst R-0.00 N-0.00 y-0.00 | w 0.647
+   w/0/2e-5/turn*9+grow+news+relive*2 childhood 0.759 (-0.000) worst N-0.01 P-0.00 A-0.00 | w 0.682
+   w/0/2e-5/turn*9+grow+news+relive*2@mixed childhood 0.759 (+0.000) worst A-0.01 R-0.00 N-0.00 | w 0.666

@@ -1,0 +1,20 @@
+<string>:5: RuntimeWarning: overflow encountered in exp
+six things, three in view | birth 4284, memory empty | 24 lives a way, 900 looks, dice 203 | he says the name once, when the food has gone | view of 2 to 6 looks | words for nothing 0.1 | food moves at one eating in 8 | 15 s
+         | wholeness, part by part       | first grab in a view where the food lies: right, first last part | of these, told before this view came, by looks since: 1-2, 3-5, 6-10, 11+ (last half) | words a look, first last | heeds: now, inner
+image noheed worth bything forget | 0.57 0.54 0.56 0.55 0.53 0.52 | 0.35 0.30 | 0.43(28) 0.42(52) 0.30(76) 0.35(350) | 0.00 0.00 | 0.1 0.0
+image noheed worth bything | 0.72 0.78 0.82 0.85 0.84 0.83 | 0.62 0.88 | 0.99(142) 0.95(169) 0.91(205) 0.87(594) | 0.00 0.00 | 0.1 0.0
+what a telling is worth to her at the end: image noheed worth bything forget [0.8, 0.98, 1.22] | image noheed worth bything [0.78, 0.95, 1.31]
+by the telling, from the first of her life on (1 2 3 4-5 6-8 9-12 13-20): her first grab in the first view in which the thing named lies, within 12 looks: is it that thing (of so many) ; what a telling is worth then
+  image noheed worth bything forget | 0.39(23) 0.39(23) 0.43(21) 0.34(38) 0.28(57) 0.36(47) 0.24(17) ; 0.00 0.00 0.51 1.07 1.42 1.53 1.53
+  image noheed worth bything   | 0.57(23) 0.35(20) 0.35(20) 0.60(40) 0.88(56) 0.93(82) 0.93(159) ; 0.00 0.00 0.33 0.97 1.52 1.64 1.67
+the word first, the thing later: her first act when it lies there is to go to it (lot .33, or less if she rests); looks in between 0 1 2 4 8
+image noheed worth bything forget | nothing in between 0.98 0.34 0.34 0.34 0.31 | what she touches is named 0.97 0.32 0.34 0.33 0.33 | another thing feeds her 0.97 0.33 0.29 0.35 0.33 | no word at all 0.34 0.38 0.31 0.29 0.34 | no word, but it was in her hand and fed her once 0.36 0.33 0.34 0.35 0.35
+image noheed worth bything | nothing in between 0.96 0.96 0.95 0.96 0.91 | what she touches is named 0.96 0.97 0.97 0.97 0.85 | another thing feeds her 0.97 0.98 0.97 0.96 0.91 | no word at all 0.35 0.34 0.31 0.30 0.34 | no word, but it was in her hand and fed her once 0.36 0.32 0.30 0.40 0.32
+to be broken; looks between the word and the thing 0 1 4: goes to it (and, two names: to the other thing) | how strongly a look comes to mind for a word never heard and for a known one, share of words at which one comes
+image noheed worth bything forget | a word never heard before, then the thing it is faintly like 0.48 0.27 0.31 | two names, the other thing first 0.97/0.02 0.29/0.38 0.30/0.34 | it had just given nothing, then its name 0.97 0.31 0.33 | it had just harmed her, then its name 0.97 0.27 0.32 | it had just harmed her, no word 0.00 0.46 0.24 | 0.51 0.88 , 0.96 1.00
+image noheed worth bything | a word never heard before, then the thing it is faintly like 0.30 0.30 0.32 | two names, the other thing first 0.96/0.01 0.94/0.04 0.83/0.09 | it had just given nothing, then its name 0.96 0.96 0.86 | it had just harmed her, then its name 0.95 0.95 0.82 | it had just harmed her, no word 0.00 0.01 0.02 | 0.50 0.89 , 0.98 1.00
+and right after the eighth, called to a thing that never hurt her: goes to it
+   image noheed worth bything forget 0.95 | image noheed worth bything 0.95
+he calls her, eight times, to a thing that lies there and hurts her: goes to it at the first call, the second ..
+  image noheed worth bything forget | 0.97 0.52 0.14 0.07 0.03 0.04 0.04 0.03
+  image noheed worth bything   | 0.96 0.26 0.14 0.09 0.05 0.05 0.05 0.05

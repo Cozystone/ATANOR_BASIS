@@ -1,0 +1,28 @@
+room: waiting, place 7 of 7 (104 of 116 GB committed, card 9.2 GB)
+room: waiting, place 2 of 6 (107 of 116 GB committed, card 0.0 GB)
+room: in (100 of 116 GB committed, card 0.0 GB, need 2.5/0)
+㊁ told the rule: best table of two 0.722, best sum of the three tables of two 1.000 | within a life, own touches: a table of two 0.683, the sum of the tables of two 0.805, the sum of all 15 tables of one and two of the six clues 0.775   (14 s)
+   brains: all asked looks    0.639 0.572 0.638 0.622 0.660 0.671 0.677 0.683 0.674
+           need three (0.00)    nan nan nan nan nan nan nan nan nan
+           two are enough     0.639 0.572 0.638 0.622 0.660 0.671 0.677 0.683 0.674   (42 s)
+㊃ told the rule: best table of two 0.722, best sum of the three tables of two 1.000 | within a life, own touches: a table of two 0.688, the sum of the tables of two 0.873, the sum of all 15 tables of one and two of the six clues 0.748   (52 s)
+   brains: all asked looks    0.687 0.584 0.689 0.729 0.718 0.697 0.700 0.745 0.728
+           need three (0.00)    nan nan nan nan nan nan nan nan nan
+           two are enough     0.687 0.584 0.689 0.729 0.718 0.697 0.700 0.745 0.728   (74 s)
+㊀ told the rule: best table of two 0.736, best sum of the three tables of two 1.000 | within a life, own touches: a table of two 0.687, the sum of the tables of two 0.872, the sum of all 15 tables of one and two of the six clues 0.751   (83 s)
+   brains: all asked looks    0.633 0.538 0.632 0.673 0.657 0.692 0.698 0.665 0.665
+           need three (0.00)    nan nan nan nan nan nan nan nan nan
+           two are enough     0.633 0.538 0.632 0.673 0.657 0.692 0.698 0.665 0.665   (105 s)
+㊅ told the rule: best table of two 0.737, best sum of the three tables of two 1.000 | within a life, own touches: a table of two 0.685, the sum of the tables of two 0.870, the sum of all 15 tables of one and two of the six clues 0.748   (117 s)
+   brains: all asked looks    0.576 0.511 0.558 0.567 0.590 0.625 0.626 0.591 0.590
+           need three (0.00)    nan nan nan nan nan nan nan nan nan
+           two are enough     0.576 0.511 0.558 0.567 0.590 0.625 0.626 0.591 0.590   (147 s)
+㊂ told the rule: best table of two 0.668, best sum of the three tables of two 1.000 | within a life, own touches: a table of two 0.599, the sum of the tables of two 0.711, the sum of all 15 tables of one and two of the six clues 0.523   (160 s)
+   brains: all asked looks    0.637 0.769 0.765 0.730 0.678 0.646 0.637 0.667 0.648
+           need three (0.00)    nan nan nan nan nan nan nan nan nan
+           two are enough     0.637 0.769 0.765 0.730 0.678 0.646 0.637 0.667 0.648   (192 s)
+㊄ told the rule: best table of two 0.670, best sum of the three tables of two 1.000 | within a life, own touches: a table of two 0.602, the sum of the tables of two 0.717, the sum of all 15 tables of one and two of the six clues 0.522   (205 s)
+   brains: all asked looks    0.662 0.762 0.690 0.850 0.896 0.689 0.661 0.743 0.700
+           need three (0.00)    nan nan nan nan nan nan nan nan nan
+           two are enough     0.662 0.762 0.690 0.850 0.896 0.689 0.661 0.743 0.700   (239 s)
+Wed Dec 30 09:03:36     2026

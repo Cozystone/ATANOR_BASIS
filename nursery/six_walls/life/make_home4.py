@@ -74,4 +74,18 @@ put("alive=bool(w.alive[0])", "alive=bool((home if place is None else place).ali
 put("gate.back('a link is no number any more', looks)", "gate.back('a link is no number any more', looks); me.p = brain.p")
 put("gate.back('a learning broke off', looks)", "gate.back('a learning broke off', looks); me.p = brain.p")
 put("r_ = gate.hour(looks);", "r_ = gate.hour(looks); me.p = brain.p;")
+# 12-30 08:50: the guard that sends her back to yesterday's brain counted every look at which her hand touched nothing as lying still.  Under a glass the hand slides off, and it is hungry nearly only while the food is covered, when leaving it alone is right (joined1, 08:42: .39 of the hungry looks, the brain of birth .34).  So: lying still is a rest she chose, and hungry is a belly below half while the food stands open.  Without glasses it is the same count as before
+put("order, feeds = home.o[0].tolist(), int(home.role[0].argmin())", "order, feeds = home.o[0].tolist(), int(home.role[0].argmin()); shut = bool(LOADED) and bool(home.under[0, feeds])")
+put("gate.look(met is None, float(L.belly) < .5)", "gate.look(int(L.a[0]) == 3, float(L.belly) < .5 and not shut)")
+# 12-30 08:52 (the lead): for the diary only, never a reason to go back: of the looks at which the food is covered and the belly below half, how many she let go by without a word.  If something sickens in this home it will be the mouth before the hand
+put("begun, due = z.get('begun', looks), z.get('due', False)", "begun, due, hush_ = z.get('begun', looks), z.get('due', False), [[0, 0], [0, 0]]")
+put("float(L.belly) < .5 and not shut); ", "float(L.belly) < .5 and not shut); hush_ = [[a_ + 1, b_ + (float(L.say[0]) == 0)] for a_, b_ in hush_] if shut and float(L.belly) < .5 else hush_; ")
+put("still_hungry=round(r_[1], 3), ", "still_hungry=round(r_[1], 3), silent_over_glass=round(hush_[0][1] / max(1, hush_[0][0]), 3), hungry_over_glass=hush_[0][0], ")
+put("if hasattr(brain, 'tell') else {}))", "if hasattr(brain, 'tell') else {})); hush_[0] = [0, 0]")
+put("told_by_keeper=told[1], ", "told_by_keeper=told[1], silent_over_glass=round(hush_[1][1] / max(1, hush_[1][0]), 3), hungry_over_glass=hush_[1][0], ")
+put("me.p = brain.p; due, told, moves = False, [0, 0, 0], 0", "me.p = brain.p; due, told, moves = False, [0, 0, 0], 0; hush_[1] = [0, 0]")
+# 12-30 08:58: what the page must show of the home with a load: which things stand under a glass, what she says (the name a listener hears in it, or ? if he cannot make it out), whether somebody is there ; and that she is asleep while the evening is judged (minutes, in which nobody at the door gets an answer)
+put("alive=bool((home if place is None else place).alive[0]), ", "alive=bool((home if place is None else place).alive[0]), asleep=False, **(dict(glass=[COL[j] for j in range(3) if bool(home.under[0, j])], says='' if float(L.say[0]) == 0 else WORD[int(home.named[0])] if bool(home.und[0]) else '?', there=int(home.near[0]) > 0) if LOADED and place is None else dict(glass=[], says='', there=False)), ")
+put("            try: gate.evening(looks, here(), ", "            with LOCK: NOW['asleep'] = True\n            try: gate.evening(looks, here(), ")
+put("'/home3.html'", "'/home4.html'")
 compile(s, 'home4.py', 'exec'); open(D + 'home4.py', 'w', encoding='utf-8', newline='\n').write(s); print('home4.py written', len(s))

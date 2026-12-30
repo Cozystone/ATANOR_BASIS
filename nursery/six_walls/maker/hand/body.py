@@ -15,11 +15,14 @@ IN VAIN (08:10): at the exam tables one reach in four went to a place where noth
     B.wear   the place my hand has just gone to stands out less for a while, and slowly comes back; what I felt something at stands out again at once (looking back is held off, from the first months on)
     B.tire   the same mark on the arm: where this arm went and nothing came of it, it is less sure for a while, so that the other one may go
     B.retry  two rules written by hand, as a ceiling only: the other arm or a little beside where I reached in vain; after three ways in vain nothing is there
+  Both laws are things people are born with (mending a reach by what it missed by; looking back held off).  WE picked their strengths: .6 of the miss, .94 a look (B.laws lets them differ from life to life: d4_shaken.py asks whether that matters).
+  Measured (d2_laws.py, 08:19, dice 43, 16 lives a way, two tables): reaches in vain .215 as it was, .150 with the two rules, .191 mending alone, .138 wearing alone, .152 with both laws: the laws do what the rules did.  What a look brought the belly: .353 as it was, .460 with the rules, .410 with the laws, each sure only to about .035: not decided there, d3_laws.py asks again.
+  Fingers that came down beside a thing that truly stood there were 25 dots off (median); misses of 60 dots and more hardly get smaller by mending (the arm is at the end of its way).
 Of its touch it is told nothing (05:00; a true arm that presses on meets the table every time, feel.py), and nobody tells it which thing is which (05:35).
 The table (05:35, after the reader): things STAY where they are.  Only its own arm pushes them, out and on the way back, and now and then somebody moves one (up to one look in five, drawn anew for every visit), or lays a fallen or lost one back.  body_v1.py: before, they lay anew at every look.
 Any part of the lives may sit at the table at one time: w.bodies(ix) right after the room is made says whose bodies these are (without it: all of them, in their order); so a flock of copies can use one body file for all.
 A room tells its home two things more:  w.took  seconds this look lasts (give them to J.beat as el),  w.unsure  for every life: its hands do not yet get where they mean to (then the brain should not learn from what it did at this look; its memory and belly go on): step() says so too, right = -1 and nothing asked at such a look.
-GIVEN by us: the arms and their three free joints, a stretch of .6 s there and .6 s back (one look at the table is 1.24 s of its life), at most three places, that the arms of one who is not sure move by themselves while it rests, who lays the things there and says their names.  The eye comes from before: films, nobody's brain; it does not go on learning at the table (06:05: what it learnt there was worth nothing, .97 .92 .84 .73 against .97 .93 .86 .70 after 1, 4, 16, 40 looks, and a memory full of what it saw does not like an eye that drifts; eye_grows=True to try again).  The ear: one_ear.py, nothing learnt; the voices are 160 people who each said each word once (Google Speech Commands v2), nobody cut them."""
+GIVEN by us: the arms and their three free joints, a stretch of .6 s there and .6 s back (one look at the table is 1.24 s of its life), at most three places, that the arms of one who is not sure move by themselves while it rests, who lays the things there and says their names.  The eye comes from before: films, nobody's brain; it does not go on learning at the table (06:05: what it learnt there was worth nothing, .97 .92 .84 .73 against .97 .93 .86 .70 after 1, 4, 16, 40 looks, and a memory full of what it saw does not like an eye that drifts; eye_grows=True to try again).  TAUGHT (08:00, not found by itself): eye_3.pt went to other tables first (other films, other words) and was told there that what stands where it stood, and what I pushed, is the same thing, also when it is turned: the same thing again .697 -> .807 (told by the simulator .854).  The ear: one_ear.py, nothing learnt; the voices are 160 people who each said each word once (Google Speech Commands v2), nobody cut them."""
 import os, sys, copy, importlib, numpy as np, torch, torch.nn as nn, cv2, infant2 as I; from torch.nn import functional as F
 HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/') + '/'; NAMES = ('arms', 'hand', 'find', 'changed', 'eye')
 def mine():      # my own five files, whatever else is called so in the program that borrows the body (there is another eye.py on the home's road); the names are left as they were found
@@ -64,7 +67,7 @@ def act(a, z, arm, goal, out=False):      # (out: and how all stood while the ar
 class Body:
     def __init__(s, n=1, seed=0, eye='eye_2.pt', ear=True, grown=None, who=None, cap=200, pairs=400, dev=None, live='l2_', exam='e2_', threads=3, eye_grows=False):
         s.n, s.dev, s.cap, s.pairs, s.r, s.eye_grows = n, dev or I.DEV, cap, pairs if eye_grows else 1, np.random.default_rng(seed), eye_grows; s.arms = A.Arms(n, seed, threads=min(threads, max(1, n)), cloth=True); torch.manual_seed(seed); d = s.dev; s.find, s.hand, s.eye = finder(n).to(d), Hands(n).to(d), Eyes(n, torch.load(Ey.HERE + eye, weights_only=True, map_location='cpu')).to(d); s.eye.eval(); s.cf, s.ch = copy.deepcopy(s.find).requires_grad_(False), copy.deepcopy(s.hand).requires_grad_(False)
-        s.nx, s.ne, s.tried, s.visits, s.frozen, s.lot, s.calm = np.zeros(n, int), np.zeros(n, int), [[] for _ in range(n)], 0, False, False, False; s.mend, s.wear, s.tire, s.retry, s.off, s.weary, s.worn, s.vain = False, False, False, False, np.zeros((n, 2, 10, 16, 2), np.float32), np.zeros((n, 2, 10, 16), np.float32), np.zeros((n, 100, 160), np.float32), np.zeros((n, 100, 160), np.float32)      # lot: the arm goes to a place by lot, not to the one wished for (a twin); calm: the arms never move by themselves (a twin); either may be told for every life apart
+        s.nx, s.ne, s.tried, s.visits, s.frozen, s.lot, s.calm = np.zeros(n, int), np.zeros(n, int), [[] for _ in range(n)], 0, False, False, False; s.laws, s.steady, s.traces = {}, False, [(0, [])] * n; s.mend, s.wear, s.tire, s.retry, s.off, s.weary, s.worn, s.vain = False, False, False, False, np.zeros((n, 2, 10, 16, 2), np.float32), np.zeros((n, 2, 10, 16), np.float32), np.zeros((n, 100, 160), np.float32), np.zeros((n, 100, 160), np.float32)      # lot: the arm goes to a place by lot, not to the one wished for (a twin); calm: the arms never move by themselves (a twin); either may be told for every life apart
         s.X = torch.zeros(n, cap, 3, 100, 160, dtype=torch.uint8, device=d); s.lab = torch.full((n, cap, 25, 40), -1, dtype=torch.int8, device=d); s.cl = np.zeros((n, 100, 160, 3), np.int16); s.kn = np.zeros((n, 100, 160), np.float32); s.at_table = np.full(n, -1); s.stand = [[] for _ in range(n)]; s.nt, s.nh = np.zeros(n, int), np.zeros(n, int); s.T, s.Hh = (torch.zeros(n, TOUCHES, 6, device=d) for _ in range(2)); s.pair = [[] for _ in range(n)]; s.lie = np.zeros((n, 2, 3, 2), np.float32); s.E = torch.zeros(n, pairs, 2, 24, 24, 3, dtype=torch.uint8, device=d); s.whose = torch.zeros(n, pairs, 2, dtype=torch.long, device=d)
         s.ix = torch.arange(n, device=d)[:, None]; s.mid, s.wid = Hd.MID.to(d), Hd.WID.to(d); gy, gx = torch.meshgrid(torch.arange(A.H // 4, device=d) * 4 + 1.5, torch.arange(A.W // 4, device=d) * 4 + 1.5, indexing='ij'); s.grid = torch.stack([gx, gy], 2).view(-1, 2); s.out = (s.grid[:, 1] < Fd.TOP) | (s.grid[:, 1] > Fd.BOT) | (s.grid[:, 0] < Fd.LEFT) | (s.grid[:, 0] > Fd.RIGHT); s.seen_ = ((torch.arange(25, device=d)[:, None] * 8 + 3.5 > Fd.TOP - 6) & (torch.arange(25, device=d)[:, None] * 8 + 3.5 < Fd.BOT + 6) & (torch.arange(40, device=d)[None] * 8 + 3.5 > Fd.LEFT - 6) & (torch.arange(40, device=d)[None] * 8 + 3.5 < Fd.RIGHT + 6)).float(); s.cell = torch.stack([torch.arange(40, device=d).repeat(25) * 8 + 3.5, torch.arange(25, device=d).repeat_interleave(40) * 8 + 3.5], 1)
         s.least = np.tile([[2], [64]], n)      # how many pictures, how many followed pairs one must have lived before its finder and its eye practise
@@ -115,7 +118,7 @@ class Body:
     def sit(s, i, visit):      # a new table: nothing known of its cloth, nothing pushed yet
         if s.at_table[i] != visit: s.at_table[i] = visit; s.kn[i] = 0; s.vain[i] = 0; s.worn[i] = 0; s.weary[i] = 0; s.lately[i] = [0, []]; s.stand[i] = []
     def still(s, i, h):      # what I left standing: does its place still look so?
-        s.worn[i] *= FADE; s.weary[i] *= FADE ** .5
+        s.worn[i] *= s.law(i, 'FADE', FADE); s.weary[i] *= FADE ** .5
         for e in s.stand[i]: m = s.disc(e[0], 8); x = h[m]; e[2] += 9 * int((np.abs(x.astype(np.int16) - e[1]).max(1) > 30).mean() > .5); e[1] = x.astype(np.int16)
         s.stand[i] = [e for e in s.stand[i] if e[2] < 2]
     def known(s, i, h):      # before any guess: how likely something stands here, by the cloth I know and by what I left; nan where I know nothing (50 x 80)
@@ -142,12 +145,13 @@ class Body:
         d = s.disc(p, 9); s.kn[i][d] = np.where(s.kn[i][d] >= 1, .5, s.kn[i][d] + .5); s.cl[i][d] = h[d]; near = [e for e in s.stand[i] if np.hypot(*(e[0] - p)) < 14]      # and where it held something to stand on a cloth it knew, it knows it no more
         for e in near: e[2] += 1
         if not s.frozen: [s.told(i, e) for e in s.lately[i][1]]
+    def law(s, i, name, usual): return usual if name not in s.laws else float(s.laws[name][i])      # the strengths of the two laws, for every life apart (only to see whether the picked numbers matter)
     def so(s, i, h, p, q, to, seen, arm):      # what came of reaching for p: nothing (q none), or something was gone from q and stands at `to` now; seen: where a thing would be that my fingers, seen on something hard, touch
         on = lambda x: np.broadcast_to(x, s.n)[i]
-        if on(s.mend) and q is None and seen is not None and np.hypot(*(p - seen)) < 60: s.off[i, arm] += MEND * np.exp(-((CENTRE - p) ** 2).sum(2) / 2 / 25. ** 2)[..., None] * (p - seen)
+        if on(s.mend) and q is None and seen is not None and np.hypot(*(p - seen)) < 60: s.off[i, arm] += s.law(i, 'MEND', MEND) * np.exp(-((CENTRE - p) ** 2).sum(2) / 2 / 25. ** 2)[..., None] * (p - seen)
         if on(s.tire): f_ = np.exp(-((CENTRE - p) ** 2).sum(2) / 2 / 25. ** 2); s.weary[i, arm] = s.weary[i, arm] + f_ if q is None else s.weary[i, arm] * (1 - f_)
         if on(s.wear):
-            s.worn[i][s.disc(p, 9)] += WEAR
+            s.worn[i][s.disc(p, 9)] += s.law(i, 'WEAR', WEAR)
             for x in (q, to): x is None or np.put(s.worn[i], np.flatnonzero(s.disc(x, 9)), 0)
         if on(s.retry) and q is None:
             s.vain[i][s.disc(p, 7)] += 1
@@ -171,7 +175,21 @@ class Body:
                 was = old[a][1]; told.add(a); new[b][1] = (was + new[b][1])[-8:]
                 if store: j = s.ne[i] % s.pairs; s.E[i, j, 0], s.E[i, j, 1] = torch.from_numpy(was[s.r.integers(len(was))]).to(s.dev), torch.from_numpy(C[b].copy()).to(s.dev); s.whose[i, j, 0], s.whose[i, j, 1] = s.clock, visit; s.ne[i] += 1
         s.track[i] = (visit, new + [t for a, t in enumerate(old) if a not in told and s.clock - t[2] <= 2])
+    def steadied(s, me, visit, XY, nb, z):      # B.steady (08:57, eye/trace_np.py): what stands where it stood, or where I pushed it, is seen as one thing with what I saw of it before: the eight numbers of a place are a running mean along it, not those of this glance alone.  A glance that looks quite another way begins anew ; what has not been seen for six looks is forgotten
+        z = z.clone(); on = np.broadcast_to(s.steady, s.n)
+        for m, i in enumerate(me):
+            if not on[i]: continue
+            v, th = s.traces[i]; th = [h for h in th if s.clock - h[3] <= 6] if v == visit else []; P = np.asarray(XY[m][:nb[m]], float); new = []; d = np.linalg.norm(P[:, None] - np.array([h[0] for h in th])[None], axis=2) if len(P) and th else None
+            for j in range(len(P)):
+                c = z[m, j].cpu().numpy().astype(float); h = None if d is None else int(d[j].argmin()); q = None if h is None else th[h]
+                if q is not None and d[j, h] < SURE_AT and int(d[:, h].argmin()) == j and q[1] @ c > .3 * np.linalg.norm(q[1]) * np.linalg.norm(c): q[2] += 1; q[1] = q[1] + max(.15, 1 / q[2]) * (c - q[1]); q[0], q[3] = P[j].copy(), s.clock; z[m, j] = torch.from_numpy(q[1] / max(np.linalg.norm(q[1]), 1e-9) * np.linalg.norm(c)).to(z)
+                else: new.append([P[j].copy(), c, 1, s.clock])
+            s.traces[i] = (visit, th + new)
+        return z
     def went(s, i, visit, a, b):      # I pushed it from a to b: it is still the same thing
+        if s.traces[i][0] == visit and s.traces[i][1] and b is not None:
+            d = [np.linalg.norm(h[0] - a) for h in s.traces[i][1]]
+            if min(d) < SURE_AT: s.traces[i][1][int(np.argmin(d))][0] = np.asarray(b, float).copy()
         if s.track[i][0] == visit and s.track[i][1]:
             d = [np.linalg.norm(t[0] - a) for t in s.track[i][1]]; t = s.track[i][1][int(np.argmin(d))]
             if min(d) < SURE_AT and b is not None: t[0] = np.asarray(b, float)
@@ -226,7 +244,7 @@ class Body:
                     B.follow(s.me[i], s.visit, s.XY[i, :s.nb[i]], s.C[i, :s.nb[i]])
                 s.count['there'] += there.sum(1); s.count['found'] += (s.near >= 0).sum(1); s.count['taken'] += s.nb; return torch.tensor(out, device=I.DEV)
             def sense(s):
-                s.took, s.unsure = TOOK, torch.tensor(~B.ready[s.me], device=I.DEV); x = np.abs(s.fr + B.r.integers(-s.near_by, s.near_by + 1, (s.n, 3))); s.fr = np.maximum(np.where(x > s.end, 2 * s.end - x, x), 0); met = s.met.clone() if k == '9' else None; super().sense(); on = torch.tensor(np.arange(3)[None] < s.nb[:, None], device=I.DEV).float()[..., None]; s.look = B.codes(s.C, s.me).to(I.DEV) * on
+                s.took, s.unsure = TOOK, torch.tensor(~B.ready[s.me], device=I.DEV); x = np.abs(s.fr + B.r.integers(-s.near_by, s.near_by + 1, (s.n, 3))); s.fr = np.maximum(np.where(x > s.end, 2 * s.end - x, x), 0); met = s.met.clone() if k == '9' else None; super().sense(); on = torch.tensor(np.arange(3)[None] < s.nb[:, None], device=I.DEV).float()[..., None]; z8 = B.codes(s.C, s.me); s.look = (B.steadied(s.me, s.visit, s.XY, s.nb, z8) if np.any(B.steady) else z8).to(I.DEV) * on
                 if B.talk and k == '9': on = (s.sound.abs().sum(1) > 0).float(); said = torch.where(s.lamp > 0, (s.role == 0).float().argmax(1), met).clamp(min=0); w = s.word[s.i, said]; s.sound = 1.4 * s.C8[w, (s.r(s.n) * s.nC[w]).long()] * on[:, None]
             def eff(s, a):      # the arm goes; what it met first is what happened, whatever was wished for
                 r, n = B.r, s.n; i = np.arange(n); a_ = a.cpu().numpy().copy(); wish = a_.copy()

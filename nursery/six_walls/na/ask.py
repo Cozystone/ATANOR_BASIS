@@ -1,0 +1,8 @@
+"""The plain ruler for many copies and many kinds at once (12-30 08:55, seat na): an empty mind, one visit, the looks the exam asks about, had she to take one of the three.  The first brain is the one the others are held against.
+   python ../na_check/ask.py KINDS LIVES SHEET BIRTH FILE[:copies]..     from nursery, ROOMFILES set ; CPU=1 for the processor.  Every row: birth, then the gain of every copy ; and how often each rests"""
+import sys, os, math, time; ARG = sys.argv[1:]; sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/strict', 'night/live', '../na_check']; sys.argv = ['x', '-']; os.environ['FOOD'] = '1'; import torch, own_cpu, two_counts as T2, same_lives as SL; own_cpu.mend(T2); torch.set_num_threads(int(os.environ.get('TH', 8))); [__import__(x) for x in os.environ.get('ROOMFILES', '').split(',') if x]; t0 = time.time()
+if str(T2.DEV) != 'cpu': torch.cuda.set_per_process_memory_fraction(3 / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30))
+n, th = int(ARG[1]), []
+for x in ARG[3:]: x, *c = x.split(':'); z = torch.load(x, map_location='cpu', weights_only=False); z = T2.flat(z) if isinstance(z, list) else T2.E.load([x]); th.append(z[[int(i) for i in c[0].split(',')]] if c else z)
+th = torch.cat(th); th[:, T2.E.OFF['bank.trust'][0]] = math.log(.3); print(f'{len(th)} brains, {n} lives a kind, sheet {ARG[2]} ; birth | the gain of the others | rests: birth | others', flush=True)
+for k in ARG[0]: v = SL.count(T2, T2.E.named(th), [(k, n)], int(ARG[2]), together=max(1, 6000 // n))[k]; print(f"{k} {float(v[1, 0]):.3f} | {' '.join('%+.3f' % float(x - v[1, 0]) for x in v[1, 1:])} | {float(v[2, 0]):.2f} | {' '.join('%.2f' % float(x) for x in v[2, 1:])}   ({time.time() - t0:.0f} s)", flush=True)

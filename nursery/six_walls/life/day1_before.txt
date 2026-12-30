@@ -47,3 +47,74 @@ THE ORDER, EACH COPY AGAINST ITSELF (written 08:35, before anything of part 12 b
 WHAT DID THE DAY TEACH?  THE GLASS (written 08:42, after ga's finding of 08:40 on the child's own brain: with two things emptied and the food under the glass, the one she wants most is that food, birth .42, after a day .77 ; before anything of slip.py on the learnt brains)
   At 06:45 slip.py said of all four births: a glass is read as 'it is not here' (what has just begun to feed and is covered: leans to it again .01 to .41, an empty one .01 to .08), and I wrote: they have never met one, so it is a thing to be learnt by living.  Now the same test, newborn memory, for the brains after a day in the home with glasses.
   LINE  food has just gone to X, nobody has told her, and her hand slides off the glass over X: how much she leans to X at the next look MINUS the same when X is empty, after the day minus at birth: more than +.15 in three births of four, for the whole copies and for the still cores (the lot twins too: glasses stood there as well).  And X empty itself stays read as empty: not more than .10 up.  I expect 8 in 10.
+
+THE MINDLESS RULE, RAISED (the lead, 08:37 ; built 08:42 ; small trial of 24 lives and 450 looks read: .941 and .952)
+  Until now the hand without a brain was ga's one line: stays with what feeds, leaves what does not (.88).  What ga found in the child after a day is 'two are empty, so the third'.  So the rule gets as much: it leaves out what it has found empty since its last meal, and of two that are left not the one that hurt last ; what a glass tells it: nothing (T) ; and once more with 'what my hand slides off is what feeds', which in this home is always true (U).  The mouth and the ear are as before.  24 lives, 3,840 looks, dice 931, last two thirds, both orders.
+  How it is read: if the child after a day lies more than .02 above T, she lives better than that rule ; within .02, she has learnt by living as much as that rule says ; below, less.  The same against U.
+
+THE HOURS IN THIS FILE  I wrote several of them by guess, up to ten minutes fast.  By the clock (the machine's, printed when each was put in): the ring after the day 08:11:58 ; the order with the liking taken out 08:18:09 ; each copy against itself 08:30:48 ; what did the day teach 08:32:15 ; the rule raised 08:34:26.  What had been read before each is as it says there.  From here on the hour is the clock's.
+
+READ 08:41  THE GLASS: MY LINE FELL.  At the very next look nobody leans to what her hand slid off, neither at birth nor after a day (.01 and .01 ; empty .01 and .01), in no birth.  (day1_glass_d8.txt.  Afterthought, not a line: that look is the wrong place to ask.  The old thing had fed her until this very look, so going back to it is right whatever the glass is.  Three looks later, glass less empty, the child: .04 at birth, whole .26, still core .20, lot .25, deaf .18 ; 4283 -.07: .00 .15 -.04 -.02 ; 4284 .28: .36 .35 .60 .19 ; 4285 .03: -.07 .02 -.28 -.08.  Not in four births either.)
+FOUND, not foretold (four tables that were finished before anybody asked, other dice each: day1_ring_d8, day1_order_d8, day1_evening_d8, day1_evening_d82 ; read_glass.py, glass_and_whole.py):  while the food stands covered, how much of what she says is the food's own name.  At birth .45 .37 .40 .41 ; after the day whole .73 .32 .66 .73 (child 4283 4284 4285), still cores .72 .68 .71 .63, lot .72 .71 .68 .47, deaf .70 .55 .36 .40.  And living well goes with it over all twenty brains, r = .91 to .94 in every table: under .46 a wholeness of .87 to .94, .60 and more .95 to .98.  The copies that did not learn it (4283 whole, 4284 and 4285 raised deaf) are the copies whose wholeness did not rise.  How OFTEN she says something goes with it much less (r .50 to .64).
+THE FOUNDER'S QUESTION (lead, 08:40: does she make up for what is lost ; line: raised deaf better than suddenly deaf by more than .05 in three births: she does).  From day1_evening_d8: suddenly deaf .83 .73 .63 .60, raised deaf .94 .95 .95 .61.  Three of four.  After the night .84 .72 .64 .63 and .96 .95 .93 .61.  The table was there before the line.  To be asked again with new dice.
+
+IS IT THE CAUSE?  (the lead's question of 08:43 ; written 08:45, before anything but two trials of 4 lives and 240 looks, .83 and .82, whether the program runs)
+  swap_word.py: at the looks at which the food stands covered, WHICH thing her word names is exchanged, and nothing else (whether she speaks, her hand, her memory, the dice of her voice stay her own).  New dice (977), 32 lives a row, 3,600 looks, from a third on, newborn memory, each birth in the order it was raised in.
+  B: the brain at birth.  D: after the day (child, 4284, 4285: whole ; 4283: still core, since its whole copy did not learn it).
+    up      B, but its word at a covered look is the right name                 (B+right - B) / (D - B)
+    up2     B, but the word is what D would have named, D living through the same life beside it        (B+D - B) / (D - B)
+    down    D, but the word is what B would have named                          (D - D+B) / (D - B)
+    and 4283's whole copy, with the right name and with its still twin's
+  LINE (the lead's)  more than .7 of what learning gave: this is the cause ; less than .3: it only comes along ; between: half.  Said of 'up' and of 'down' each when it holds in three births of four.
+  My guess: up .9 or more (it is always right there, D only in 7 of 10), up2 .7, down .8 ; seven in ten that both clear .7.  What could be missing: a brain after the day also keeps its hand off when nothing can be done and stays longer with what feeds (ga, 08:31).
+
+READ 08:46  THE MINDLESS RULE, RAISED (home ㅏ, 24 lives, her memory, from a third on): two empty so the third .97 (called the covered food rightly .88), and a glass stands over the food .99 (.96), the old one line .85 (.49), the order hand .98 (.98).  The small trial (.94 .95) had the first looks of a life in it.  So by the reading written at 08:34: the child, 4284 and 4285 (.98 .96 .98) have learnt by living as much as that rule says, and have not beaten it ; 4283's whole copy (.91) has not.
+
+BEFORE d12 IS READ (08:51 ; ga's advice of 08:49, taken): each copy against itself stays as written at 08:30 (toward the NEW order by more than 2 errors in three births of four, whole and still core), and more: the turn has to be larger than the largest turn, either way, that any lot twin made in the same half day.  Until then: 'the order is not shown to be in the links'.
+
+ONCE MORE WITH NEW DICE: DOES SHE MAKE UP FOR A LOST EAR?  (the lead's line of 08:40, written 08:51)  d8.pt, newborn memory, every brain in the home it was raised in, both kinds with the ear stopped (cut D): raised deaf (#3 #7 #11 #15) less raised hearing (#0 #4 #8 #12), 16 lives, 3,600 looks, from a third on, dice 983.  More than .05 in three births of four: she does.  Ga measures the same with his own program and dice.
+
+READ 08:51  EACH COPY AGAINST ITSELF, d12 less d8 (half a day in the order turned round ; newborn memory, home by lot, 16 lives, dice as in d8 ; in brackets the mean over the three homes), toward the NEW order, +-.11 each, child 4283 4284 4285:
+    whole      +.35 +.68 +.64 +.30   (+.24 +.53 +.72 +.26)
+    still core +.42 +.66 +.41 +.10   (+.29 +.65 +.29 +.03)
+    by lot     +.06 +.25 -.62 -.15   (-.02 +.32 -.60 -.29)
+    deaf       -.07 +.07 -.19 +.06   (-.03 +.05 -.07 -.02)
+  The line of 08:30: the first two parts hold (whole 4 of 4, still core 3 of 4), the third does not: the lot twins were to move by more than twice their error in one of four at most, and two did (+.25, -.62).  So the line FALLS.  The harder one (ga, 08:51: larger than the largest turn of any lot twin, .62) falls too: whole 2 of 4, still core 1 of 4.  So as written: IT IS NOT SHOWN THAT THE ORDER IS IN THE LINKS.  All eight that lived in an order and heard turned toward the new one, by .45 on the mean ; one that lived by lot turned by as much for nothing.  The deaf ones, in the same order, did not turn at all.
+FOUND IN THE SAME TABLE: 4283's WHOLE COPY, THE ONE THAT HAD NOT LEARNT TO CALL THE COVERED FOOD, HAS LEARNT IT IN THE HALF DAY MORE: its word there is the food .35 .38 .31 (homes ㅑ ㅏ ㄷ) after the day, .45 .58 .47 now, its wholeness .92 .92 .92, now .95 .97 .95.  After a day and a half all four whole copies: .98 .97 .97 .97 in the order they live in now.  4285 raised by lot too: .60 to .68, .96 to .97.
+
+SOMEBODY ELSE'S HOME  (the lead's question of 08:53, written 08:56 before anything of it ; ga alone has measured it, with his own program: birth .79 .83 .78 .78, after the day .88 .85 .83 .90, his long rule .92)
+  The same in my home: LOAD='SHARE=.6 LONG=20 SHUT=0 ONCE=0 BUSY=2 BELLY=.07 HAZ=.25 COLOURS=1', food by lot: three colours of its own for every life, food moves twice as often, a glass at six moves in ten that stands twenty looks, a quicker belly, she may take as often as she likes, he is busy for two looks.  Newborn memory, 24 lives, 3,600 looks, from a third on, dice 991.
+  LINE (the lead's)  the whole copy after the day (d8) more than .03 above its brain of birth in three births of four.  Beside it, not in the line: after a day and a half (d12), and the three mindless hands.
+
+READ 08:59: is the right name the CAUSE (day1_swap.txt ; dice 977, 32 lives, the line of the lead, 08:43: over .7 of the gain = cause, under .3 = goes along)
+  homen  birth 0.892, after the day 0.971 | up2 (the name the learnt brain would say) +0.11 | up (always the right name) +0.33 | down (the learnt one with the name its birth would say) +3.25 | the learnt one, always right: +0.007
+  4283   birth 0.895, after the day 0.969 | up2 (the name the learnt brain would say) +0.14 | up (always the right name) +0.46 | down (the learnt one with the name its birth would say) +2.47 | the learnt one, always right: +0.007
+  4284   birth 0.896, after the day 0.955 | up2 (the name the learnt brain would say) +0.07 | up (always the right name) +0.50 | down (the learnt one with the name its birth would say) +2.16 | the learnt one, always right: +0.002
+  4285   birth 0.899, after the day 0.980 | up2 (the name the learnt brain would say) +0.42 | up (always the right name) +0.34 | down (the learnt one with the name its birth would say) +3.40 | the learnt one, always right: +0.002
+  up2, the one to be read first: under .3 in three births of four: the name alone GOES ALONG.  A perfect name at every covered look gives back a third to a half.  Taken away from a learnt one it costs two to three times all she had gained.
+  So the name is needed and is not enough.  Why: whoever names rightly and whose hand then turns away shuts the glass again (ONCE).  What the day changed must be what moves hand and mouth together: the wish that no longer wears away (ga, 08:49).
+  (down is no clean mirror: the brain of birth, looking on while the learnt hand is stopped again and again, loses its wish faster than in a life of its own: it names the food at .15 of its words there, .36 to .44 at home.)
+
+THE HAND TOO  (written 09:00, before anything of it ; swap_word.py hand= both= ; dice 978, 32 lives, 3,600 looks)
+  At covered looks only, the brain of birth is given: the learnt one's word (again) ; its hand ; both.  And the learnt one: hand and word of its birth.  Everywhere else each lives as itself.
+  LINE  both gives back more than .7 of the gain in three births of four: then what the day taught sits at the covered looks, and it is one thing for hand and mouth.  Under .3: it sits elsewhere.
+        word alone under .3 in three of four, once more.  The hand alone: I guess between .3 and .7.
+
+THE EAR, A SECOND NAME  (ga, 08:58, his own program, dice 1121, 24 lives, both deafened, written before it ran): grown up hearing .841 .695 .612 .585, grown up deaf .942 .912 .913 .605 ; the same three make up for it and the same one does not.  With the ear given back the hearing one is better in three (.972/.950 .943/.893 .974/.909 ; 4283 .912/.951): 'made up for', not 'has no need of it'.
+
+READ 09:03: the ear once more with new dice (day1_deaf_d8.txt ; dice 983, 16 lives, 3,600 looks, newborn memory, from a third on)
+  both deafened:        birth .72 .65 .69 .53 (child 4283 4284 4285) | grown up a day hearing .84 .71 .61 .64 | grown up a day deaf .95 .95 .94 .61 : +.11 +.24 +.33 -.03.  Over .05 in three births of four: THE LINE STANDS (written 08:41), with ga's .841 .695 .612 .585 / .942 .912 .913 .605 beside it.
+  the ear given back:   hearing .98 .93 .95 .97 | deaf .95 .95 .88 .88 : the hearing one better in three, 4283 not ; so with ga too.
+
+THE LOT IS ONLY HALF A LOT  (09:07 ; found by one of five fresh readers, brought by the lead ; checked in the code and in my own tables)
+  In the home by lot the three parts (feeds, nothing, harms) turn together as one wheel, always the same way about.  So the place that is gone tells by its taste where the food went: nothing there: to where it harmed ; harm there: to where there was nothing.
+  First other thing is the food, in that home (birth, d8, d12 ; +-.017):   raised by lot .47 .43 .44 | .37 .52 .64 | .50 .59 .57 | .47 .57 .59 ;  raised in an order .47 .44 .46 | .37 .52 .55 | .50 .40 .46 | .47 .55 .56  (child 4283 4284 4285).
+  Half of the rise is in those who never lived there.  Beyond it: 4283 and 4284.
+  So: 'the twins by lot swung for no reason' is withdrawn (they too had something to learn) ; 'the order is not shown to be in the links' stands.  'They rose as much without the order' stands ; 'in a home without any law' would be wrong.
+  Every new twin lives by a true lot (ORD=3 in rooms/home_load.py: where to by lot, and which of the other two harms by lot).
+
+THE SIX CUTS FOR A HAND WITHOUT A BRAIN  (09:07, asked by the lead ; cut_rules.sh, dice 932, 24 lives, 3,840 looks, three hands ; its own tally is wiped too where memory is cut)     no line: a price list, to stand beside the child's.
+
+THROWN OUT 09:10: day1_other.txt (09:05) is NOT somebody else's home.  My home forgot the colours of its things from one visit to the next: every 64 looks three new ones.  Found by the hands without a brain, which should have lived well there and did not (.75 where ga has .91 ; the name they say is the thing they go to at .28).
+  Mended (the colours are kept, rooms/home_load.py 09:10).  The same question, the same line and the same dice go again: day1_other2.txt, first block (new colours, raw ear).  Beside it: the same home with an ear that is told the word, and the colours of home with the same quick rhythm.
+  For what it is worth, in a home whose things change colour every minute: birth .73 .71 .71 .67, d8 .74 .74 .74 .75, d12 .75 .77 .76 .76, hands .72 .75 .74.

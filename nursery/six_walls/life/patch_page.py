@@ -1,0 +1,16 @@
+D = 'WORK/life_home/'; p = D + 'make_home4.py'; s = open(p, encoding='utf-8').read(); a = "compile(s, 'home4.py', 'exec');"; assert s.count(a) == 1
+s = s.replace(a, '''# 12-30 08:58: what the page must show of the home with a load: which things stand under a glass, what she says (the name a listener hears in it, or ? if he cannot make it out), whether somebody is there ; and that she is asleep while the evening is judged (minutes, in which nobody at the door gets an answer)
+put("alive=bool((home if place is None else place).alive[0]), ", "alive=bool((home if place is None else place).alive[0]), asleep=False, **(dict(glass=[COL[j] for j in range(3) if bool(home.under[0, j])], says='' if float(L.say[0]) == 0 else WORD[int(home.named[0])] if bool(home.und[0]) else '?', there=int(home.near[0]) > 0) if LOADED and place is None else dict(glass=[], says='', there=False)), ")
+put("            try: gate.evening(looks, here(), ", "            with LOCK: NOW['asleep'] = True\\n            try: gate.evening(looks, here(), ")
+put("'/home3.html'", "'/home4.html'")
+''' + a)
+open(p, 'w', encoding='utf-8', newline='\n').write(s)
+h = open(D + 'home3.html', encoding='utf-8').read()
+def put(x, y):
+    global h; assert h.count(x) == 1, (h.count(x), x[:80]); h = h.replace(x, y)
+put('<g id="things"></g><path id="arm"', '<g id="things"></g><g id="friend" visibility="hidden"><circle cx="648" cy="236" r="26" fill="#c9b7e0"/><path d="M612 300 Q648 258 684 300" fill="#c9b7e0"/><text x="648" y="322" font-size="13" text-anchor="middle" fill="currentColor">곁에 있는 사람</text></g><path id="arm"')
+put('<text id="said" x="360" y="40" font-size="24" text-anchor="middle" fill="currentColor"></text></svg>', '<text id="said" x="360" y="40" font-size="24" text-anchor="middle" fill="currentColor"></text><text id="says" x="424" y="246" font-size="22" fill="currentColor"></text><text id="zz" x="424" y="222" font-size="26" fill="currentColor"></text></svg>')
+put('먹을 것을 옮긴 뒤 그 이름을 불러 보세요. 아이는 이름 소리만 듣고, 부름을 따른다고 상을 받지는 않습니다. 얼굴은 알아보기 쉬우라고 그린 그림이라 표정이 없습니다. 아이가 스스로 하는 것은 손이 어디로 가는지뿐입니다.', '먹을 것을 옮긴 뒤 그 이름을 불러 보세요. 아이는 소리만 듣고, 부름을 따른다고 상을 받지는 않습니다. 유리가 덮인 것에는 아이 손이 미끄러집니다. 아이가 알아들을 이름을 말하면 사람이 와서 그 이름의 유리를 엽니다. 얼굴은 알아보기 쉬우라고 그린 그림이라 표정이 없습니다. 아이가 스스로 하는 것은 손이 어디로 가는지와 무슨 이름을 말하는지입니다. 점선은 지금 배를 채워 주는 것인데 아이 눈에는 보이지 않습니다.')
+put("`<circle cx=\"${X[i]}\" cy=\"120\" r=\"41\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 5\"/>`:''}`).join('')", "`<circle cx=\"${X[i]}\" cy=\"120\" r=\"41\" fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"4 5\"/>`:''}${(s.glass||[]).includes(c)?`<path d=\"M${X[i]-52} 168 V112 a52 52 0 0 1 104 0 V168 Z\" fill=\"#9fc6e033\" stroke=\"#6f9fc4\" stroke-width=\"3\"/>`:''}`).join('');$('friend').setAttribute('visibility',s.there?'visible':'hidden');$('says').textContent=s.says?(s.says=='?'?'“…”':`“${s.says}”`):'';$('zz').textContent=s.asleep?'쿨쿨':''")
+put("$('age').textContent=`이 방에서 ${Math.floor(s.looks/60)}분 ${s.looks%60}초째`", "$('age').textContent=s.asleep?'자고 있어요. 하루를 돌아보는 몇 분 동안은 대답하지 못합니다':`이 방에서 ${Math.floor(s.looks/60)}분 ${s.looks%60}초째`")
+open(D + 'home4.html', 'w', encoding='utf-8', newline='\n').write(h); print('page', len(h))

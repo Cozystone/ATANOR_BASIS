@@ -15,7 +15,7 @@ roll = (torch.arange(N).view(M, n).roll(1, 1)).flatten()
 ROOM, EAT = Caller, []
 def go(rule, visits=4, seed=11, own=False, brain=True, frozen=False, neigh='', late=None, only=None, keep='heard', **kw):
     EAT[:] = [torch.zeros(2), torch.zeros(2)]
-    g = torch.Generator().manual_seed(seed); R = type('R', (ROOM,), dict(V=V8, **kw)); W = lambda x: x.view(M, n, *x.shape[1:]).float(); st = J.fresh(M, n, opts=OP); felt = torch.zeros(N, 17); store = None; E = Sh.Sheet(N); two = rule[0] == 'two'; learn = rule[0] in ('learn', 'two'); G = rule[1]; w2 = torch.full((N,), .5); w1 = torch.full((N,), rule[2] if learn else 1.); w0 = torch.full((N,), .3); T = torch.zeros(visits, 2, 2, 3, 2); BY = torch.zeros(visits, M, 2); got = torch.zeros(visits, 2); belly = torch.zeros(visits); tr = []
+    g = torch.Generator().manual_seed(seed); R = type('R', (ROOM,), dict(V=V8, **kw)); W = lambda x: x.view(M, n, *x.shape[1:]).float(); st = J.fresh(M, n, opts=OP); felt = torch.zeros(N, 17); store = None; E = Sh.Sheet(N); two = rule[0] == 'two'; learn = rule[0] in ('learn', 'two'); G = rule[1]; w2 = torch.full((N,), .5); w1 = torch.full((N,), rule[2] if learn else 1.); w0 = torch.full((N,), rule[5] if len(rule) > 5 else .3); T = torch.zeros(visits, 2, 2, 3, 2); BY = torch.zeros(visits, M, 2); got = torch.zeros(visits, 2); belly = torch.zeros(visits); tr = []
     for v in range(visits):
         ROOM.visit = v; since = torch.full((N,), 99)
         w = R(N, g, True) if late is None or v < visits // 2 else type('R', (ROOM,), dict(V=V8, **late))(N, g, True); w.floor, w.harm, w.room, w.wide = .2, 1., '9', n

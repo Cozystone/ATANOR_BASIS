@@ -1,0 +1,44 @@
+room: waiting, place 2 of 2 (104 of 116 GB committed, card 0.0 GB)
+room: waiting, place 2 of 5 (100 of 116 GB committed, card 0.0 GB)
+room: in (101 of 116 GB committed, card 0.0 GB, need 1.7/0)
+== the strict judge on made-up curves
+nothing changes                            wanted ('NO', 'NOT KNOWN (nothing') | 40 of 40 | ('NO', 'NOT KNOWN (nothing learnt to be faster at)'):40
+learns, no faster                          wanted ('YES', 'NO') | 40 of 40 | ('YES', 'NO'):20 ('YES', 'NOT KNOWN'):20
+learns, twice as fast                      wanted ('YES', 'FASTER') | 35 of 40 | ('YES', 'FASTER'):35 ('YES', 'NOT KNOWN'):1 ('YES', 'ONLY AGE'):4
+faster, but so are the twins               wanted ('YES', 'ONLY AGE') | 39 of 40 | ('YES', 'NOT KNOWN'):1 ('YES', 'ONLY AGE'):39
+it knew a little                           wanted ('YES', 'IT KNEW') | 40 of 40 | ('YES', 'IT KNEW A LITTLE BEFORE IT BEGAN'):40
+full at the first point                    wanted ('YES', 'NOT KNOWN (ruler') | 40 of 40 | ('YES', 'NOT KNOWN (ruler too short)'):40
+learns, loses the old                      wanted ('NO', '') | 40 of 40 | ('NO', 'NO'):26 ('NO', 'NOT KNOWN'):14
+one old room badly hurt in four copies     wanted ('NO', '') | 40 of 40 | ('NO', 'NO'):20 ('NO', 'NOT KNOWN'):20
+a little                                   wanted ('NOT KNOWN', '') | 40 of 40 | ('NOT KNOWN', 'NO'):11 ('NOT KNOWN', 'NOT KNOWN'):29
+a habit                                    wanted ('ONLY A HABIT', '') | 40 of 40 | ('ONLY A HABIT', 'NO'):17 ('ONLY A HABIT', 'NOT KNOWN'):23
+living on: nothing changes                     wanted NO | 40 of 40
+living on: learns                              wanted YES | 40 of 40
+living on: all got better, whatever they lived wanted NO | 40 of 40
+living on: a little                            wanted NOT KNOWN | 40 of 40
+three: only what was lived                     wanted NO | 40 of 40 | NO:40
+three: the family                              wanted ONLY IN ITS OWN FAMILY | 40 of 40 | ONLY IN ITS OWN FAMILY:40
+three: everywhere                              wanted YES, IN A STRANGER TOO | 40 of 40 | YES, IN A STRANGER TOO:40
+three: age lifts all                           wanted NO | 37 of 40 | NO:37 NOT KNOWN:3
+three: a little                                wanted NOT KNOWN | 40 of 40 | NOT KNOWN:40
+== the same judge for the dress rehearsal
+nothing changes                            wanted ('NO', 'NOT KNOWN (nothing') | 40 of 40 | ('NO', 'NOT KNOWN (nothing learnt to be faster at)'):40
+learns, no faster                          wanted ('YES', 'NO') | 40 of 40 | ('YES', 'NO'):14 ('YES', 'NOT KNOWN'):26
+learns, twice as fast                      wanted ('YES', 'FASTER') | 35 of 40 | ('YES', 'FASTER (no twins here: age is not told apart)'):35 ('YES', 'NOT KNOWN'):5
+faster, but so are the twins               wanted ('YES', 'ONLY AGE') | 0 of 40 | ('YES', 'FASTER (no twins here: age is not told apart)'):38 ('YES', 'NOT KNOWN'):2
+it knew a little                           wanted ('YES', 'IT KNEW') | 40 of 40 | ('YES', 'IT KNEW A LITTLE BEFORE IT BEGAN'):40
+full at the first point                    wanted ('YES', 'NOT KNOWN (ruler') | 40 of 40 | ('YES', 'NOT KNOWN (ruler too short)'):40
+learns, loses the old                      wanted ('NO', '') | 40 of 40 | ('NO', 'NO'):18 ('NO', 'NOT KNOWN'):22
+one old room badly hurt in four copies     wanted ('NO', '') | 40 of 40 | ('NO', 'NO'):16 ('NO', 'NOT KNOWN'):24
+a little                                   wanted ('NOT KNOWN', '') | 40 of 40 | ('NOT KNOWN', 'NO'):12 ('NOT KNOWN', 'NOT KNOWN'):28
+a habit                                    wanted ('ONLY A HABIT', '') | 40 of 40 | ('ONLY A HABIT', 'NO'):15 ('ONLY A HABIT', 'NOT KNOWN'):25
+living on: nothing changes                     wanted NO | 40 of 40
+living on: learns                              wanted YES | 40 of 40
+living on: all got better, whatever they lived wanted NO | 40 of 40
+living on: a little                            wanted NOT KNOWN | 40 of 40
+three: only what was lived                     wanted NO | 40 of 40 | NO:40
+three: the family                              wanted ONLY IN ITS OWN FAMILY | 40 of 40 | ONLY IN ITS OWN FAMILY:40
+three: everywhere                              wanted YES, IN A STRANGER TOO | 40 of 40 | YES, IN A STRANGER TOO:40
+three: age lifts all                           wanted YES, IN A STRANGER TOO | 40 of 40 | YES, IN A STRANGER TOO:40
+three: a little                                wanted NOT KNOWN | 39 of 40 | IN ITS OWN FAMILY, THE STRANGER NOT KNOWN:1 NOT KNOWN:39
+Wed Dec 30 08:46:45     2026

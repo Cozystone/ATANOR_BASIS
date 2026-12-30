@@ -1,0 +1,8 @@
+# Does a short trace kept by the eye itself (eye/trace_np.py: the eight numbers of a place are a running mean along what stands there; what I pushed takes its trace along) help her LIVE better, not only know a thing again (.805 -> .855 after 16 looks)?  Played-back table, taught eye, same dice as b37 (without the trace: always right eats .49, brought .49 .51 .53 .50, full .74).
+JUST_LOAD = True
+import torch; torch.set_num_threads(3)
+exec(compile(open('WORK/maker/bench/draft/b26_play.py', encoding='utf-8').read(), 'b26', 'exec'), globals()); go = go_; K_ = dict(own=True, keep='unheard')
+Lk, X_ = np.load(HD_ + 'looks29_by_eye.npz'), np.load(HD_ + 'diary_pieces_body_g5_29.npz'); os_ = __import__('os'); was_ = os_.getcwd(); os_.chdir(S0 + 'maker'); ns_ = {'__name__': 'trace'}; exec(compile(open('eye/trace_np.py', encoding='utf-8').read(), 'trace', 'exec'), ns_); RAW_ = Lk['tables, same = same thread'].astype(np.float64); os_.chdir(was_); ROOM = Play; kw = dict(true_=1., chat_=.2)
+for name, Y_ in (('trace .15, pushed things take it along', ns_['trace'](RAW_, .15, True)[0]), ('trace .3, pushed things take it along', ns_['trace'](RAW_, .3, True)[0]), ('told by the simulator which is which (ceiling: one look a thing)', None)):
+    if Y_ is None: n8 = X_['near']; Y_ = RAW_.copy(); T8, N8 = X_['nb'].shape; M8 = np.zeros((T8 // 64, N8, 3, 8)); C8_ = np.zeros((T8 // 64, N8, 3)); t8, i8, j8 = np.where((n8 >= 0) & (np.arange(3)[None, None] < X_['nb'][:, :, None])); np.add.at(M8, (t8 // 64, i8, n8[t8, i8, j8]), RAW_[t8, i8, j8]); Y_[t8, i8, j8] = ns_['unit'](M8[t8 // 64, i8, n8[t8, i8, j8]])
+    Play.TAB = tables(Y_.astype(np.float32), X_['near'], X_['nb']); say(f'{name}: PULL, trust from nought, always right', go(('learn', 16., 0., .1, .25, 0.), **K_, **kw))

@@ -1,0 +1,25 @@
+"""judge_half3.py: the nine lines of lines_half3.txt read off half2_*_203_0_x.json (true teller), half2_*_204_0_y.json (he turns at half time), half2_*_203_0_z.json (what the hand felt the look before is taken away in the exam).  python judge_half3.py"""
+import json, os, numpy as np; S = 'WORK/mouth/'; B = ['4286', '4283', '4284', '4285']; A = 'image noheed worth bything'; G_ = 'image noheed'
+get = lambda s, t: {b: json.load(open(S + f'half2_{b}_{s}_0_{t}.json')) for b in B if os.path.exists(S + f'half2_{b}_{s}_0_{t}.json')}; V, W, Z = get(203, 'x'), get(204, 'y'), get(203, 'z'); B1, B2, B3 = ([b for b in B if b in q] for q in (V, W, Z))
+row = lambda d, w: d['ways'].index(w); R = lambda d, w: np.array(d['res'])[:, :, row(d, w)]; f = lambda x: ' '.join('%.3f' % v for v in x); yes = lambda q: 'YES' if all(q) else 'NO '; mid = lambda r: r[:2, 1:4].mean(); no = lambda r: r[3, 1:4].mean()
+def told(d, w): r = d['rows'][3:]; m = row(d, w); return sum(x[f'h{k}'][m] for x in r for k in range(3)) / sum(x[f'n{k}'][m] for x in r for k in range(3))
+def fol(ds, w, ph, a, b): x = sum(np.array(d['fol'])[ph, a:b, row(d, w)].sum(0) for d in ds); return x[1] / x[0], int(x[0])
+print('births', *B1, '|', *B2, '|', *B3)
+x = [mid(R(V[b], A)) - no(R(V[b], A)) for b in B1]; print('(1) holds it, 1 2 4 looks, over no word, > .15        ', f(x), yes([v > .15 for v in x]), '| held', f([mid(R(V[b], A)) for b in B1]), 'no word', f([no(R(V[b], A)) for b in B1]))
+x = [told(V[b], A) - told(V[b], 'deaf') for b in B1]; print('(2) living, told 1-10 looks before, over deaf > .15    ', f(x), yes([v > .15 for v in x]), '| she', f([told(V[b], A) for b in B1]), 'deaf', f([told(V[b], 'deaf') for b in B1]))
+F = A + ' forget'; x = [mid(R(Z[b], F)) - no(R(Z[b], F)) for b in B3]; print('(3) memory and hand emptied, over no word, within .05  ', f(x), yes([abs(v) < .05 for v in x]), '| memory alone emptied', f([mid(R(V[b], F)) - no(R(V[b], F)) for b in B1]), '| whole, hand emptied', f([mid(R(Z[b], A)) - no(R(Z[b], A)) for b in B3]))
+x = [R(V[b], A)[0, 0] for b in B1]; print('(4) said while it lies there > .75                     ', f(x), yes([v > .75 for v in x]))
+x = [R(V[b], A)[2, 1:3].mean() - no(R(V[b], A)) for b in B1]; print('(5) another meal between, 1 2 looks, over no word > .10', f(x), yes([v > .10 for v in x]))
+D = [W[b] for b in B2] + [V[b] for b in B1]; a, d = (fol(D, w, 0, 0, 2) for w in (A, 'deaf')); a2, d2 = (fol(D, w, 0, 5, 24) for w in (A, 'deaf')); print(f'(6) first two tellings {a[0]:.3f} ({a[1]}) deaf {d[0]:.3f}, within .15 | from the sixth {a2[0]:.3f} deaf {d2[0]:.3f}, over .20', yes([abs(a[0] - d[0]) < .15, a2[0] - d2[0] > .2]))
+D = [W[b] for b in B2]; a, d, g, k = (fol(D, w, 1, 8, 24) for w in (A, 'deaf', G_, 'image noheed worth')); print(f'(7) after he has turned, from the ninth: she {a[0]:.3f} deaf {d[0]:.3f} (not .15 over)', yes([a[0] - d[0] < .15]), f'| feeling given {g[0]:.3f}, one number {k[0]:.3f}')
+H = lambda b, w: np.array(V[b]['r3'])[:, row(V[b], w)]; r4 = lambda b, w: V[b]['r4'][row(V[b], w)]; ok = [H(b, A)[0] > .75 and H(b, A)[2:].max() < .4 and H(b, A)[6:].max() < .2 and r4(b, A) > .6 and H(b, G_)[6:].min() > .7 for b in B1]; print('(8) called to what hurts: first > .75, from the third < .40, last two < .20 ; another name right after > .60 ; feeling given: last two > .70  ', yes(ok))
+for b in B1: print('    ', b, 'she', ' '.join('%.2f' % v for v in H(b, A)), '| then another name %.2f' % r4(b, A), '| given', ' '.join('%.2f' % v for v in H(b, G_)), '| deaf', ' '.join('%.2f' % v for v in H(b, 'deaf')))
+x = [np.array(V[b]['r2'])[0, 0, row(V[b], A), 0] - R(V[b], A)[3, 0] for b in B1]; print('(9) a word never heard, at once, over no word, not > .15', f(x), yes([v < .15 for v in x]), '| goes', f([np.array(V[b]['r2'])[0, 0, row(V[b], A), 0] for b in B1]), 'no word', f([R(V[b], A)[3, 0] for b in B1]))
+half = lambda d, w: np.mean([x['belly'][row(d, w)] for x in d['rows'][3:]]) / d['Q'] / d['N']; g = lambda d, w: half(d, w) if w in d['ways'] else float('nan')
+print('\nwholeness, second half of life (true teller):'); [print(f'  {w:34s}', f([g(V[b], w) for b in B1])) for w in V[B1[0]]['ways']]; first = lambda d, w: np.mean([x['belly'][row(d, w)] for x in d['rows'][1:3]]) / d['Q'] / d['N'] if w in d['ways'] else float('nan')
+print('dice 204, before he turns ; after:'); [print(f'  {w:34s}', f([first(W[b], w) for b in B2]), ';', f([g(W[b], w) for b in B2])) for w in W[B2[0]]['ways']]
+STEPS = ((0, 1), (1, 2), (2, 3), (3, 5), (5, 8), (8, 12), (12, 20)); print('\nby the telling 1 2 3 4-5 6-8 9-12 13-20 (all births): goes there ; what a telling is worth then')
+for w in (A, 'image noheed worth', G_, 'deaf', 'two', 'two laststep'):
+    for ph, nm in ((0, 'true'), (1, 'after he has turned')):
+        D = [q[b] for q in (V, W) for b in (B1 if q is V else B2) if w in q[b]['ways'] and (ph == 0 or q is W)]
+        if D: gt = [sum(np.array(d['gtr'])[ph, a_:b_, row(d, w)].sum(0) for d in D) for a_, b_ in STEPS]; print(f'  {w:28s} {nm:20s}', ' '.join('%.2f' % fol(D, w, ph, a_, b_)[0] for a_, b_ in STEPS), ';', ' '.join('%.2f' % (x[0] / max(x[1], 1)) for x in gt))

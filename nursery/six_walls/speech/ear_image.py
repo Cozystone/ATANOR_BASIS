@@ -1,0 +1,40 @@
+"""ear_image.py: THE EAR THAT CALLS TO MIND (12-30 08:45, seat speech).  It stands on ear_memory.py, which is not changed; one_child.py is not changed either:
+    import importlib.util as U; q = U.spec_from_file_location('ear_image', '.../mouth/ear_image.py'); Ei = U.module_from_spec(q); q.loader.exec_module(Ei)
+    me = OC.Being(J, OP, P, M, n, dev, seed); me.ear = Ei.Ear(me, raw=True)      and nothing else.  3 KB a life more than ear_memory.Ear
+WHAT IT DOES    a word that is said to her calls up the look of the thing it belongs to.  Her brain then lives through it: her own hand reaches that thing, and it gives as much food as being told of THAT THING has been worth to her so far.  It is felt where the thing is seen, or, if it is nowhere in view, once at each of the three places (three thoughts).
+    Then she acts: from that very thought if the thing lies before her, else after one more look at what is there.  Nothing leans on her hand and nothing is held for her: if she goes to the thing looks later, when it comes into view, her brain's own memory did it.
+TWO SHEETS, one law   ear_memory's sheet, look -> sound, and at the same touches the other way, sound -> look (R, 81 cells that carry 8 numbers of a look)
+WHAT A TELLING IS WORTH   nothing at birth.  It is laid over the look of the thing told of (81 cells like the other sheets, the ninth of a look is one, so that every thing shares a quarter with every other): when her hand next touches the thing she was told of, that goes .8 of the way to what she then really got.  So a thing to which she was called and which hurt her makes her doubt this name at once,
+    and the names of other things hardly.  While it is under .05 only the look comes, nothing is felt.  A faint picture is felt as much less as it is faint (to the fourth power: a word she knows comes at .9, one she never heard at .45, that is a sixteenth as strongly)
+  feel='learnt' this    'given' it always feels like a meal (what we used to give; for comparing)    'seen' only the look comes, for ever (what a day of learning would have to give a meaning to)    'none' no thought at all
+  pull=True     the older way goes on beside it (the sheet leans her hand)      lamp='hers'  nothing is told of the lamp: every sound of somebody else calls up its thing, unless that is what lies in her hand just now
+Whose is what   HERS: which sound calls up what; what a telling is worth; holding it; whether she goes (a full belly lets it be).      OURS: that a word calls up a look and that this is lived through as a touch of her own hand; three places; the steps .8, a fifth, .999; .8 for 'the same thing'; .3 below which nothing comes to mind
+NOTE for whoever learns by day from what was lived: these thoughts are looks of her brain that stand in no row of the day"""
+import importlib.util as U, os, torch
+q_ = U.spec_from_file_location('ear_memory', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ear_memory.py')); Em = U.module_from_spec(q_); q_.loader.exec_module(Em); K, A, D, W = 3, 4, 8, 8
+def tree(f, *x): return {k: tree(f, *(y[k] for y in x)) for k in x[0]} if isinstance(x[0], dict) else tuple(tree(f, *y) for y in zip(*x)) if isinstance(x[0], tuple) else f(*x)      # what a brain holds may be a tuple or a dict of numbers
+mix = lambda m, x, y: tree(lambda a, b: torch.where(m.view(*m.shape, *[1] * (a.dim() - 2)), a, b), x, y)      # the lives in m (M x n) take x, the others y
+class Ear(Em.Ear):
+    MIND = (*Em.Ear.MIND, 'R', 'worth', 'told', 'wait', 'firm'); THOUGHTS, FAINT, LEAST, SAME, STEPW, NIL = 3, 4, .3, .8, .8, .05
+    def __init__(s, being, raw=False, lamp='ours', feel='learnt', pull=False, seed=0):
+        super().__init__(being.N, being.dev, raw, lamp); z = lambda *k: torch.zeros(s.n, *k, device=s.dev); s.b, s.feel, s.pull, s.R, s.worth, s.told, s.wait, s.firm, s.gi, s.start, s.came = being, feel, pull, z(D, 81), z(81), z(D), z().bool(), z() + 1, torch.Generator(device=s.dev).manual_seed(seed + 31), None, z(); s.val = z()
+    def over(s, x): c = torch.cat([s.near1(x), torch.ones_like(x[..., :1])], -1) / 2 ** .5; return (c[..., :, None] * c[..., None, :]).flatten(-2)
+    def value(s, x): return (s.worth * s.over(x)).sum(1)      # what being told of a thing that looks like x is worth to her
+    @torch.no_grad()
+    def hear(s, lg, look, felt, snd, lamp, on=None, deaf=None):
+        on = torch.ones(s.n, dtype=torch.bool, device=s.dev) if on is None else on; look, felt, snd, lg = look.float(), felt.float(), snd.float(), lg.float(); hand, sounds = felt[:, :D].abs().sum(1) > 0, snd.abs().sum(1) > 0; y, U_ = s.tidy(look, snd), s.usual(look); there = (sounds & hand & ((lamp <= 0) | s.LITLAID | s.hers) & on).float(); k = s.cells(y)
+        if s.hers: there = there * (1 - (s.fit(look, y, U_).amax(1) - s.fit(felt[:, None, :D], y, U_)[:, 0]).clamp(min=0))
+        s.R = torch.where(on[:, None, None], s.R * s.KEEPS + ((felt[:, :D] - (s.R @ k[..., None])[..., 0]) * (s.FIFTH * there)[:, None])[..., None] * k[:, None], s.R); bare = getattr(s.b, 'bare', None)
+        if bare is not None: s.R = s.R * ~bare[:, None, None]
+        out = super().hear(lg, look, felt, snd, lamp, on, deaf)      # writes the sheet look -> sound
+        if not s.pull: s.hk, out = torch.zeros_like(s.hk), lg; s.lg = lg
+        same = lambda x, y_: (s.near1(x) * s.near1(y_)).sum(-1) > s.SAME; got = hand & s.wait & on & same(felt[:, :D], s.told); e = felt[:, 16] / 3 - s.value(s.told) * s.firm; s.worth, s.wait = s.worth + (s.STEPW * e * s.firm / (.05 + s.firm.square()) * got)[:, None] * s.over(s.told), s.wait & ~got
+        pic = (s.R @ k[..., None])[..., 0]; big, s.val = pic.norm(dim=1), s.value(pic); im = on & sounds & (big > s.LEAST) & ((lamp > 0) | s.hers); pic = pic / big.clamp(min=1e-6)[:, None]; im = im & ~(hand & same(felt[:, :D], pic)) if s.hers else im; dull = getattr(s.b, 'dull', None); im = im & ~deaf if deaf is not None else im; im = im & (dull == 0) if dull is not None else im; s.came = big * im
+        if s.feel == 'none' or not bool(im.any()): return out
+        s.told, s.wait, s.firm = torch.where(im[:, None], pic, s.told), s.wait | im, torch.where(im, big.clamp(max=1) ** s.FAINT, s.firm); b = s.b; hot = lambda p, m: torch.nn.functional.one_hot(p, m).float(); near = (s.near1(look) * s.near1(pic)[:, None]).sum(2); first = torch.randint(0, K, (s.n,), generator=s.gi, device=s.dev) if s.start is None else s.start
+        m = im.view(b.M, b.n); k = int(m.sum(1).max()); ix = m.float().argsort(1, descending=True, stable=True)[:, :k]; who = m.gather(1, ix); at_ = lambda x: ix.view(b.M, k, *[1] * (x.dim() - 2)).expand(b.M, k, *x.shape[2:]); pick = lambda x: x.gather(1, at_(x)); V = lambda x: pick(x.reshape(b.M, b.n, *x.shape[1:]))      # only those who have been told something think on
+        much = 3 * (s.val if s.feel == 'learnt' else torch.ones_like(s.val)) * big.clamp(max=1) ** s.FAINT; only = V(torch.full_like(im, s.feel == 'seen') if s.feel != 'learnt' else s.val.abs() < s.NIL); lk, pc, mu, bl, sees, spot, fst = (V(x) for x in (look, pic, much, b.belly, near.amax(1) > s.SAME, near.argmax(1), first)); dark, still = torch.zeros_like(bl), torch.zeros(b.M, k, 17, device=s.dev); still[..., D + K] = still[..., D + A + K] = 1.; st = tree(pick, b.st)
+        think = lambda see, fl, st: (lambda r: (r[0].float(), r[3]))(b.J.beat(b.p, see, bl, dark, torch.zeros(b.M, k, W, device=s.dev), fl, st, b.OP))
+        for t in range(s.THOUGHTS): p = torch.where(sees, spot, (fst + t) % K); lh, st = think(torch.where((only[..., None] & (hot(p, K) > 0))[..., None], pc[:, :, None], lk), torch.where(only[..., None], still, torch.cat([pc, hot(p, A), hot(p, A), mu[..., None]], 2)), st)
+        l3, s4 = think(lk, still, st); own = sees & ~only; l3 = torch.where(own[..., None], lh, l3); put = lambda new, old: old.scatter(1, at_(old), torch.where(who.view(b.M, k, *[1] * (old.dim() - 2)), new, pick(old)).to(old.dtype)); b.st = tree(put, mix(own, st, s4), b.st)
+        s.lg = put(l3, lg.reshape(b.M, b.n, A)).reshape(s.n, A) + (out - lg if s.pull else 0.); return s.lg

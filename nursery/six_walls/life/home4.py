@@ -113,7 +113,7 @@ def live():
         if AGAIN and not brain.on: brain.again(); gate.why, gate.bad, gate.wait = '', 0, False; note('learns again', looks=looks)
         note('woke', looks=looks, learning=brain.on, rule=RULE)
     else: note('born', brain=os.path.basename(BRAIN), rule=RULE)
-    begun, due = z.get('begun', looks), z.get('due', False)      # evenings are counted from the look at which this way of living began
+    begun, due, hush_ = z.get('begun', looks), z.get('due', False), [[0, 0], [0, 0]]      # evenings are counted from the look at which this way of living began
     while True:
         t0 = time.time(); said = by = None; call = False
         with LOCK: todo, ASK[:] = ASK[:], []; came, COMES[0] = COMES[0] or bool(todo), 0
@@ -130,10 +130,10 @@ def live():
             if said is None and moved is not None and moves * TELL - told[0] - told[1] >= 1: said, call, by = moved, True, 'keeper'; told[1] += 1; home.do('call', moved)
             moved = None
             if said is None and habit and int(home.met) >= 0: said, by = int(home.met), 'habit'
-        order, feeds = home.o[0].tolist(), int(home.role[0].argmin())
+        order, feeds = home.o[0].tolist(), int(home.role[0].argmin()); shut = bool(LOADED) and bool(home.under[0, feeds])
         L = me.look([(ONE, home if place is None else place)], polite=polite > 0 and place is None); polite = max(0, polite - 1); looks += 1; stay -= place is not None; pr = L.lg[0].softmax(0).tolist()
         if place is None:
-            met = int(home.met) if int(home.met) >= 0 else None; gate.look(met is None, float(L.belly) < .5); turned = int(home.role[0].argmin())
+            met = int(home.met) if int(home.met) >= 0 else None; gate.look(int(L.a[0]) == 3, float(L.belly) < .5 and not shut); hush_ = [[a_ + 1, b_ + (float(L.say[0]) == 0)] for a_, b_ in hush_] if shut and float(L.belly) < .5 else hush_; turned = int(home.role[0].argmin())
             if turned != feeds: moved = turned; moves += 1; note('ran out', was=COL[feeds], now=COL[turned])
             if call and by == 'keeper': told[2] += met == said
         if looks % LEARN == 0:
@@ -142,17 +142,18 @@ def live():
                 if brain.on and not bool(torch.isfinite(brain.th).all()): gate.back('a link is no number any more', looks); me.p = brain.p
             except Exception as x: note('went wrong', what=repr(x)[:300]); gate.back('a learning broke off', looks); me.p = brain.p
         here = lambda: dict(st=me.st, felt=me.felt, mean=home.mean[0], heard=home.heard[0].tolist(), role=home.role, o=home.o, base=home.base, store=home.store if place is None else place.store, her={k: v for k, v in me.keep().items() if k not in ('st', 'felt')}, house={k: getattr(home, k) for k in home.KEEP if k not in ('role', 'o', 'mean', 'heard', 'met')})
-        if (looks - begun) % HOUR == 0: r_ = gate.hour(looks); me.p = brain.p; hasattr(brain, 'hour') and brain.hour(); note('hour', looks=looks, still=round(r_[0], 3), still_hungry=round(r_[1], 3), owes=round(owes), learnt=brain.n, **({'surprise_push_way': brain.tell()} if hasattr(brain, 'tell') else {}))
+        if (looks - begun) % HOUR == 0: r_ = gate.hour(looks); me.p = brain.p; hasattr(brain, 'hour') and brain.hour(); note('hour', looks=looks, still=round(r_[0], 3), still_hungry=round(r_[1], 3), silent_over_glass=round(hush_[0][1] / max(1, hush_[0][0]), 3), hungry_over_glass=hush_[0][0], owes=round(owes), learnt=brain.n, **({'surprise_push_way': brain.tell()} if hasattr(brain, 'tell') else {})); hush_[0] = [0, 0]
         due = due or (looks - begun) % EVENING == 0
         if (looks - begun) % (EVENING // 4) == EVENING // 8 and place is None: gate.moments.append(copy.deepcopy(here()))
         if due and place is None:
-            try: gate.evening(looks, here(), dict(moves=moves, told_by_people=told[0], told_by_keeper=told[1], came_at_once=round(told[2] / max(1, told[1]), 2)))
+            with LOCK: NOW['asleep'] = True
+            try: gate.evening(looks, here(), dict(moves=moves, told_by_people=told[0], told_by_keeper=told[1], silent_over_glass=round(hush_[1][1] / max(1, hush_[1][0]), 3), hungry_over_glass=hush_[1][0], came_at_once=round(told[2] / max(1, told[1]), 2)))
             except Exception as x: note('went wrong', what=repr(x)[:300], where=traceback.format_exc()[-400:]); brain.on and gate.stop('the evening could not be judged', looks)
-            me.p = brain.p; due, told, moves = False, [0, 0, 0], 0
+            me.p = brain.p; due, told, moves = False, [0, 0, 0], 0; hush_[1] = [0, 0]
         if call and by != 'keeper': note('call', who=by, word=WORD[said], thing=COL[said], went=COL[met] if met is not None else 'rest', right=met == said)
         elif said is not None and by not in ('habit', 'keeper'): note('name', who=by, word=WORD[said], thing=COL[said])
         went = 'out' if place is not None else COL[met] if met is not None else 'rest'
-        with LOCK: NOW.update(looks=looks, belly=round(float(home.store if place is None else place.store), 2), order=[COL[j] for j in order], lean=[round(x, 2) for x in pr], went=went, ate=place is None and met == feeds, feeds=COL[feeds], said=WORD[said] if said is not None else '', by=by if said is not None else '', call=call, alive=bool((home if place is None else place).alive[0]), habit=habit, heard=dict(zip(WORD, home.heard[0].tolist())), away=place is not None, room=place.room if place is not None else '', owes=round(owes), learnt=brain.n, days=brain.days, learning=brain.on, went_back=gate.why, bad_days=gate.bad, tries=TRIES, tomorrow=gate.wait, told=told[:], moves=moves, at=time.strftime('%H:%M:%S'), took=round(time.time() - t0, 3))
+        with LOCK: NOW.update(looks=looks, belly=round(float(home.store if place is None else place.store), 2), order=[COL[j] for j in order], lean=[round(x, 2) for x in pr], went=went, ate=place is None and met == feeds, feeds=COL[feeds], said=WORD[said] if said is not None else '', by=by if said is not None else '', call=call, alive=bool((home if place is None else place).alive[0]), asleep=False, **(dict(glass=[COL[j] for j in range(3) if bool(home.under[0, j])], says='' if float(L.say[0]) == 0 else WORD[int(home.named[0])] if bool(home.und[0]) else '?', there=int(home.near[0]) > 0) if LOADED and place is None else dict(glass=[], says='', there=False)), habit=habit, heard=dict(zip(WORD, home.heard[0].tolist())), away=place is not None, room=place.room if place is not None else '', owes=round(owes), learnt=brain.n, days=brain.days, learning=brain.on, went_back=gate.why, bad_days=gate.bad, tries=TRIES, tomorrow=gate.wait, told=told[:], moves=moves, at=time.strftime('%H:%M:%S'), took=round(time.time() - t0, 3))
         if looks % 60 == 0 or looks == STOP: put(dict(brain=BRAIN, looks=looks, begun=begun, due=due, rule=RULE, learner=brain.keep(), owes=owes, bag=bag, met=(int(home.met) if int(home.met) >= 0 else None) if place is None else None, told=told, moves=moves, gate=(gate.day, gate.hours, gate.why, gate.moments, gate.bad, gate.wait), **here()), LIFE)
         if STOP and looks >= STOP: os._exit(0)
         FAST or time.sleep(max(0, 1 - (time.time() - t0)))
@@ -165,7 +166,7 @@ class Door(BaseHTTPRequestHandler):
     def do_GET(s):
         u = urlparse(s.path)
         if u.path == '/state': n = int(parse_qs(u.query).get('since', ['0'])[0]); LOCK.acquire(); d = {**NOW, 'log': LOG[n:][-40:], 'next': len(LOG)}; LOCK.release(); return s.out(d)
-        COMES[0] = 1; s.out(open(HERE + '/home3.html', 'rb').read(), 'text/html')      # whoever opens the page finds it at home
+        COMES[0] = 1; s.out(open(HERE + '/home4.html', 'rb').read(), 'text/html')      # whoever opens the page finds it at home
     def do_POST(s):
         if s.headers.get('Origin') not in (None, f'http://localhost:{PORT}', f'http://127.0.0.1:{PORT}') or 'json' not in s.headers.get('Content-Type', ''): return s.send_error(403)
         try: q = json.loads(s.rfile.read(min(int(s.headers.get('Content-Length', 0)), 2000))); q = {'who': 'claude' if q.get('who') == 'claude' else 'founder', 'act': str(q.get('act')), 'thing': q.get('thing'), 'on': q.get('on')}
