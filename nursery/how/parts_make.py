@@ -1,7 +1,7 @@
 """(lead, 12-30 11:39)  THE LEDGER OF PARTS.  The founder (11:22, 11:32): parts are not emergence ; do not stuff parts in to make a thing work and forget to take them out.   parts.json is the truth ; this program writes the page from it ; the door (room.py) reads it whenever anybody goes in and says which part is past its day.
   python -X utf8 parts_make.py            write the page
 Fields: name, side (home = works in the home child ; copy = tried on copies only ; ruler = used to measure, never put in ; out = taken out), kind (brain, body, way), by, why, cut (what happened when it was silenced or left out), day (it comes out then unless twins reared without it fail ; empty for the home child's own)"""
-import json, time, os; H = os.path.dirname(os.path.abspath(__file__)); L = json.load(open(H + '/parts.json', encoding='utf-8')); P = os.environ.get('PARTS_PAGE', 'parts.md')
+import json, time, os; H = os.path.dirname(os.path.abspath(__file__)); L = json.load(open(H + '/parts.json', encoding='utf-8')); P = 'D:/ATANOR-experiments/world-first/core/next/papers/walls/parts.md'
 of = lambda s: [x for x in L if x['side'] == s]; esc = lambda s: s.replace('|', '/')
 t = f"""# 부품 장부 ({time.strftime('%m-%d %H:%M')} 한국 시각)
 
@@ -12,7 +12,7 @@ t = f"""# 부품 장부 ({time.strftime('%m-%d %H:%M')} 한국 시각)
 ## 규칙
 
 1. **부품보다 먼저** 사는 집, 때, 부모의 버릇을 바꿔 본다. 그것이 다 진 뒤에만 부품을 생각한다.
-2. **열둘을 넘지 않는다.** 막내도, 사본 한 마리도. 하나 넣으려면 하나 뺀다. 줄어드는 쪽으로만 간다.
+2. **열둘을 넘지 않는다.** 막내도, 사본 한 마리도. 하나 넣으려면 하나 뺀다. 줄어드는 쪽으로만 간다. **사본에서 시험 중인 것도 모두 합쳐 열둘까지**(12-30 12:09, 가가 프로그램에 걺).
 3. **한 재주만을 위한 부품은 넣지 않는다.** 수가 남아도.
 4. 새로 달아 보는 것은 **달기 전에 장부에 적고 떼는 날을 함께 적는다.** 그날까지 "그것 없이 기른 쌍둥이는 못 한다"가 서지 않으면 뗀다. 미루려면 까닭과 새 날을 적고 두 이름이 서명한다. 한 번만.
 5. 뗀 뒤 재주가 남는지 적는다. **남으면 아이의 것, 없어지면 부품의 것**이고, 부품의 것은 창발이라 부르지 않는다.
