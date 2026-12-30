@@ -5,6 +5,8 @@ S_ = one_(S_, "if TURN: TURN.step(th, d, turn_ * LR, count=e_ == 0, floor=V0)", 
 S_ = one_(S_, "opt.step(th, d, LRA)", "opt.step(th, d, LRA); th.masked_fill_(SILENT, 0.)")
 '''
 import os
+if os.environ.get('FOOD') != '1':      # (11:58) the engine that keeps the board of pairs refuses a body without it: life's gift-free one takes its place in this process only
+    sys.path[:0] = ['night/live', 'night/calm', 'fast9', '.', 'gates', 'body', '../life_home']; import kept_pull as KP_, kept_board as KB_; KB_.use = lambda E, J, pull=False: KP_.use(E, E._four); KB_.pack = lambda st, J=None: KP_.pack(st)
 if os.environ.get('FOOD') != '1':      # (11:47) the home child's own body, twelve parts and not one more: the door of the leading hand is opened in fast9's own file, nothing of the gifts is loaded
-    c_ = 'import how_gap as GP_, gift as GI_; GP_.open_the_door(Y, GI_.G);'; assert T_.count(c_) == 1; T_ = T_.replace(c_, "import how_gap as GP_; from pathlib import Path as P_; GP_.open_the_door(Y, P_('fast9'));")
+    c_ = 'import how_gap as GP_, gift as GI_; GP_.open_the_door(Y, GI_.G);'; assert T_.count(c_) == 1; T_ = T_.replace(c_, "import how_gap as GP_; from pathlib import Path as P_; GP_.open_the_door(Y, P_(\"fast9\")); ")
 exec(compile(T_.replace(a_, b_ + a_), 'night/calm/dose_led.py+less', 'exec'), globals())
