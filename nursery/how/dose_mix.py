@@ -11,7 +11,7 @@ if CUTS:
         if not SAIDCUT: SAIDCUT = True; print('looks that teach', [round(float(x), 3) for x in (s2(w_) / s2(m_)).flatten()], 'louder by', [round(float(x), 1) for x in loud.flatten()], '| lives in the old rooms', MIX, 'of', LIVES, flush=True)
         return (X, a, LP, ((adv - mu) * w_ * loud / (torch.maximum(sd, S0[ix]) + 1e-6) + (adv - muo) * mo_ / (torch.maximum(sdo, S0[ix]) + 1e-6)).contiguous(), told.contiguous(), FE, mk, hd, last, EL, EW, *FT)
     return (X, a, LP, ((adv - mu)""")
-    S_ = one_(S_, '[(k, LIVES)]', '[(k, LIVES - MIX)] + [(c_, MIX // len(CHILD)) for c_ in CHILD if MIX]'); S_ = one_(S_, 'UPS, LIVES, EVERY, PARTS_ = PARTS,', "MIX = int(os.environ.get('MIX', 0)); assert MIX % 16 == 0; CUTS_, SAIDCUT = %r, False; UPS, LIVES, EVERY, PARTS_ = PARTS," % CUTS)
+    S_ = one_(S_, "[(x_, LIVES // len(CHILD if k == '-' else k)) for x_ in (CHILD if k == '-' else k)], OP, seed", "[(x_, (LIVES - MIX) // len(k)) for x_ in k] + [(c_, MIX // len(CHILD)) for c_ in CHILD if MIX], OP, seed"); S_ = one_(S_, 'UPS, LIVES, EVERY, PARTS_ = PARTS,', "MIX = int(os.environ.get('MIX', 0)); assert not MIX & 15; CUTS_, SAIDCUT = %r, False; UPS, LIVES, EVERY, PARTS_ = PARTS," % CUTS)
 S_ = one_(S_, "opt.step(th, d, LRA)", "opt.step(th, d, LRA); th.masked_fill_(SILENT, 0.)")
 '''
 import os
