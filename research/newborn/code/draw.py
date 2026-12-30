@@ -17,7 +17,7 @@ def main():
             for i in range(0,n,2):
                 t=5; P=[paint(x[i,t,:,:48]*2-1,g[i,t])]
                 for j,k in ((2,4),(3,8)):
-                    with torch.autocast('cuda',torch.bfloat16): p,*_=m.foresee(M[i:i+1,t],g[i:i+1,t],g[i:i+1,t+k],j,x[i:i+1,t])
+                    with torch.autocast('cuda',torch.bfloat16): p,*_=m.foresee(M[i:i+1,t],g[i:i+1,t],g[i:i+1,t+k],j,x[i:i+1,t],a[i:i+1,t])
                     P+=[paint(p[0],g[i,t+k]),paint(x[i,t+k,:,:48]*2-1,g[i,t+k])]
                 rows.append(np.concatenate([np.pad(q,((4,4),(4,4),(0,0)),constant_values=255) for q in P],1))
     cv2.imwrite(sys.argv[2],np.concatenate(rows,0)[...,::-1]); print('drawn'); import os; sys.stdout.flush(); os._exit(0)

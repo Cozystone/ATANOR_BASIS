@@ -34,7 +34,7 @@ class Brain(nn.Module):
         s.enc=nn.ModuleList(Block(D) for _ in range(enc)); s.en=Norm(D)
         s.core=nn.ModuleList(Block(D,True) for _ in range(core)); s.hn,s.sn=Norm(D),Norm(D); s.gu,s.gr=nn.Linear(2*D,D),nn.Linear(2*D,D)
         s.blank=nn.Parameter(torch.randn(NS,D)*.02); s.when=nn.Linear(16,D); s.fore=nn.ModuleList(Block(D,True) for _ in range(fore)); s.fn,s.kn=Norm(D),Norm(D)
-        s.stay=nn.Parameter(torch.ones(5,len(AHEAD))); s.see=nn.ModuleList(nn.Linear(D,48) for _ in range(5)); s.hear=nn.ModuleList(nn.Linear(D,160) for _ in range(2)); s.own=nn.Sequential(nn.Linear(D,2*D),nn.GELU(),nn.Linear(2*D,D))
+        s.stay=nn.Parameter(torch.ones(7,len(AHEAD))*.8); s.usual=nn.Parameter(torch.zeros(NE,48)); s.hum=nn.Parameter(torch.zeros(NA,160)); s.see=nn.ModuleList(nn.Linear(D,48) for _ in range(5)); s.hear=nn.ModuleList(nn.Linear(D,160) for _ in range(2)); s.own=nn.Sequential(nn.Linear(D,2*D),nn.GELU(),nn.Linear(2*D,D))
         nn.init.constant_(s.gu.bias,-1.); [nn.init.zeros_(q) for f in (*s.see,*s.hear) for q in f.parameters()]      # newly born, it expects that things stay
     # -- what the senses hand over, cut into places
     @staticmethod
@@ -54,15 +54,17 @@ class Brain(nn.Module):
         x=torch.cat([x,s.inner.expand(len(x),-1,-1).to(x.dtype)],1); y=s.sn(m.to(x.dtype)); z=torch.cat([x,y],2); r,u=s.gr(z).sigmoid(),s.gu(z).sigmoid(); h=x; y=r*y
         for b in s.core: h=b(h,y)
         return (1-u)*m.to(x.dtype)+u*s.hn(h)
-    def foresee(s,m,g,g2,j,e1,e2=None,a2=None,hint=0):
-        """from the mood m: what will be there AHEAD[j] looks on, its eye then being at g2; e1: the look now, from which the drawing starts (how far it trusts that things stay is learnt).  hint: how many places of what comes are shown"""
-        B=len(m); k=torch.full((B,),float(AHEAD[j]),device=m.device); q=s.blank.expand(B,-1,-1)
+    def foresee(s,m,g,g2,j,e1,a1,e2=None,a2=None,hint=0):
+        """from the mood m: what will be there AHEAD[j] looks on, if its eye is then at g2; e1, a1: the look and sound now, from which the drawing starts (the usual picture and how far it trusts that things stay are learnt).  hint: how many places of what comes are shown"""
+        B=len(m); j=torch.as_tensor(j,device=m.device).expand(B); k=torch.tensor(AHEAD,device=m.device,dtype=torch.float32)[j]; q=s.blank.expand(B,-1,-1)
         if hint:
             x=s.lay(e2*2-1,a2); w=torch.rand(B,NS,device=m.device).argsort(1)[:,:hint]; see=torch.zeros(B,NS,dtype=torch.bool,device=m.device).scatter_(1,w,True); q=torch.where(see[...,None],x.to(q.dtype),q)
         else: see=None
         q=q+s.pos[:NS]+s.when(torch.cat([wave(k[:,None]/16,4),wave(k[:,None].log2()/4,4)],1))[:,None]+s.gaze(wave(g2,4))[:,None]; y=torch.cat([s.kn(m),s.gaze(wave(g,4))[:,None].to(m.dtype)],1)
         for b in s.fore: q=b(q,y)
-        q=s.fn(q); return torch.cat([f(q[:,16*i:16*i+16]) for i,f in enumerate(s.see)],1).float()+(restage(e1[...,:48],g,g2)*2-1)*s.stay[:,j].repeat_interleave(16)[:,None],torch.cat([f(q[:,NE+4*i:NE+4*i+4]) for i,f in enumerate(s.hear)],1),q,see
+        q=s.fn(q); st=s.stay.t()[j]; b=s.usual+(restage(e1[...,:48],g,g2)*2-1-s.usual)*st[:,:5].repeat_interleave(16,1)[...,None]; c=s.hum+(goes(a1)-s.hum)*st[:,5:].repeat_interleave(4,1)[...,None]
+        return torch.cat([f(q[:,16*i:16*i+16]) for i,f in enumerate(s.see)],1).float()+b,torch.cat([f(q[:,NE+4*i:NE+4*i+4]) for i,f in enumerate(s.hear)],1).float()+c,q,see
+def goes(a): return a.view(-1,2,4,160).mean(2,keepdim=True).expand(-1,2,4,160).reshape(-1,8,160)      # the last sound goes on
 def boxes(g,r,H=256): w=16*2**r; return (g*H-w/2).clamp(0,H-w).floor(),w      # where ring r lies when the eye is at g (as the founder's eye cuts it)
 def restage(x,g,g2):
     """what the eye would have if nothing in the world changed and only the eye went from g to g2: B 80 48 (0..1) -> the same.

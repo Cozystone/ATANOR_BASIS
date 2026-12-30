@@ -16,7 +16,6 @@ class World:
 def there(g):      # a place to ask about, fixed without knowing what comes: here, or a jump of the usual size
     j=(g+torch.randn_like(g)*.15).clamp(.05,.95); return torch.where(torch.rand(len(g),1,device=g.device)<.5,g,j)
 def full(x): return torch.cat([x,torch.zeros_like(x)],-1)      # a peeked look has colours only
-def goes(a): return a.view(-1,2,4,160).mean(2,keepdim=True).expand(-1,2,4,160).reshape(-1,8,160)      # the last sound goes on
 class Scale:
     """the strongest mindless answer, fitted to what was lived, and what it leaves open"""
     def __init__(s): s.me=torch.full((80,48),.3,device=dev); s.ma=torch.zeros(8,160,device=dev); s.v=torch.zeros(3,7,K,device=dev); s.w=0
@@ -53,37 +52,44 @@ class Asked:
                 M2,_=run(m,m.fresh(W.n,dev),x,a,g)
                 for j,k in enumerate(AHEAD):
                     t=W.T-1-k if k<14 else 0; q=there(g[:,t]); w=ok_(c,t,k); y=W.v.peek(P[:,t+k],q); b=restage(x[:,t,:,:48],g[:,t],q); n=w.float().sum(); other=m.live(z[:,t],(M[:,t-1] if t else last).roll(1,0))
-                    for i,mt in enumerate((M[:,t],M2[:,t],other)): p,h,_,_=m.foresee(mt,g[:,t],q,j,x[:,t]); num[i,:,j]+=errs(p,h,y,a[:,t+k],None,w)*n
+                    for i,mt in enumerate((M[:,t],M2[:,t],other)): p,h,_,_=m.foresee(mt,g[:,t],q,j,x[:,t],a[:,t]); num[i,:,j]+=errs(p,h,y,a[:,t+k],None,w)*n
                     u=S.parts(b,y,goes(a[:,t]),a[:,t+k],w); den[:,j]+=(u[2]-2*al[:,j]*u[0]+al[:,j]**2*u[1])*n
         m.train(); torch.seed(); return 1-num/den
 def show(h): return ' | '.join('+'+format(k/HZ,'.1f')+'s middle %.2f rings %.2f %.2f %.2f %.2f sound %.2f %.2f'%tuple(h[:,j].tolist()) for j,k in enumerate(AHEAD))
 def main():
-    NAME,BIRTH,HOURS=sys.argv[1],int(sys.argv[2]),float(sys.argv[3]); FROM=sys.argv[4] if len(sys.argv)>4 else None; N,T,P,LR,OWN=E('LIVES',64),E('T',15),E('PAIRS',6),E('LR',3e-4),E('OWN',1)
+    NAME,BIRTH,HOURS=sys.argv[1],int(sys.argv[2]),float(sys.argv[3]); FROM=sys.argv[4] if len(sys.argv)>4 else None; N,T,P,LR,OWN=E('LIVES',64),E('T',15),E('PAIRS',24),E('LR',3e-4),E('OWN',1)
     log=open(f'{R}out/{NAME}.log','a',encoding='utf-8'); say=lambda *x:[print(time.strftime('%m-%d %H:%M:%S'),*x,flush=True,file=f) for f in (sys.stdout,log)]
     torch.manual_seed(BIRTH); torch.backends.cuda.matmul.allow_tf32=True; m=Brain().to(dev); S=Scale(); mood=m.fresh(N,dev); u=0; age=0.; slow=copy.deepcopy(m).requires_grad_(False)
-    opt=torch.optim.AdamW([{'params':[p for p in m.parameters() if p.ndim>1],'weight_decay':.02},{'params':[p for p in m.parameters() if p.ndim<2],'weight_decay':0}],lr=LR,betas=(.9,.98),fused=True)
+    quick={'stay','usual','hum'}; opt=torch.optim.AdamW([{'params':[p for n,p in m.named_parameters() if p.ndim>1 and n not in quick],'weight_decay':.02},{'params':[p for n,p in m.named_parameters() if p.ndim<2],'weight_decay':0},{'params':[p for n,p in m.named_parameters() if n in quick],'weight_decay':0,'quick':1}],lr=LR,betas=(.9,.98),fused=True)      # the plainest habits are learnt first
     if FROM:
         o=torch.load(f'{R}out/{FROM}.pt',weights_only=True,map_location=dev); m.load_state_dict(o['m']); slow.load_state_dict(o['slow']); opt.load_state_dict(o['opt']); S.load(o['S']); u,age=o['u'],o['age']
         if o['mood'].shape==mood.shape: mood=o['mood']
     def keep(): torch.save(dict(m=m.state_dict(),slow=slow.state_dict(),opt=opt.state_dict(),mood=mood,S=S.state(),u=u,age=age),f'{R}out/{NAME}.part'); os.replace(f'{R}out/{NAME}.part',f'{R}out/{NAME}.pt')
-    W=World(N,T,BIRTH+u); H=Asked(); say('BORN' if not FROM else 'GOES ON',sys.argv,f'own terms teach: {bool(OWN)}; {sum(p.numel() for p in m.parameters())/1e6:.1f}M links, {N} lives, stretches of {T} looks; lived so far {age/3600:.1f} h of life'); t0=time.time(); A=[]; saved=t0; u0=u; fast=[p for n,p in m.named_parameters()]; slo=[p for n,p in slow.named_parameters()]
+    W=World(N,T,BIRTH+u); H=Asked(); say('BORN' if not FROM else 'GOES ON',sys.argv,f'own terms teach: {bool(OWN)}; {sum(p.numel() for p in m.parameters())/1e6:.1f}M links, {N} lives, stretches of {T} looks; lived so far {age/3600:.1f} h of life'); t0=time.time(); A=[]; saved=t0; u0=u; wait=0.; fast=[p for n,p in m.named_parameters()]; slo=[p for n,p in slow.named_parameters()]
     while time.time()-t0<HOURS*3600:
-        lr=LR*min(1,(u+1)/1000); [x.update(lr=lr) for x in opt.param_groups]; x,a,g,c,V=W.next(); r=torch.rand(N,device=dev); shut,deaf=r<.05,(r>=.05)&(r<.15); l=0.; rec=[]
-        with torch.autocast('cuda',torch.bfloat16):
-            M,z=run(m,mood,x,a,g,shut,deaf)
-            for i in range(P):
-                j=int(torch.randint(K,(1,))); k=AHEAD[j]; t=int(torch.randint(0,T-k,(1,))); w=ok_(c,t,k); hint=0 if i%2==0 else int(torch.randint(2,13,(1,))); q=there(g[:,t]); y=W.v.peek(V[:,t+k],q); ya=a[:,t+k]
-                p,h,f,see=m.foresee(M[:,t],g[:,t],q,j,x[:,t],full(y),ya,hint); S.add(j,restage(x[:,t,:,:48],g[:,t],q),y,goes(a[:,t]),ya,w); e=errs(p,h,y,ya,see,w)/S.left()[:,j]; l=l+(e[:5].mean()+e[5:].mean())/P
+        lr=LR*min(1,(u+1)/1000); [x.update(lr=3e-3 if x.get('quick') else lr) for x in opt.param_groups]; tw=time.time(); x,a,g,c,V=W.next(); wait+=time.time()-tw; r=torch.rand(N,device=dev); shut,deaf=r<.05,(r>=.05)&(r<.15); l=0.; rec=[]
+        opt.zero_grad(set_to_none=True)
+        with torch.autocast('cuda',torch.bfloat16): M,z=run(m,mood,x,a,g,shut,deaf)
+        Md=M.detach().requires_grad_(); C=4      # questions are asked four at a time; what each teaches is gathered at the mood and goes back through the life once
+        for i in range(P//C):
+            hint=0 if i%2==0 else int(torch.randint(2,13,(1,))); Q=[]
+            for _ in range(C): j=int(torch.randint(K,(1,))); k=AHEAD[j]; t=int(torch.randint(0,T-k,(1,))); q=there(g[:,t]); w=ok_(c,t,k); y=W.v.peek(V[:,t+k],q); S.add(j,restage(x[:,t,:,:48],g[:,t],q),y,goes(a[:,t]),a[:,t+k],w); Q.append((torch.full((N,),j,device=dev),Md[:,t],g[:,t],q,x[:,t],a[:,t],y,a[:,t+k],w))
+            jj,mt,g1,q,x1,a1,y,ya,w=[torch.cat(o) for o in zip(*Q)]
+            with torch.autocast('cuda',torch.bfloat16):
+                p,h,f,see=m.foresee(mt,g1,q,jj,x1,a1,full(y),ya,hint); lf=S.left(); v=w.float()/(w.sum()+1e-6); vis=torch.ones(len(w),NS,device=dev) if see is None else (~see).float(); de=((p-(y*2-1))**2).mean(2)*vis[:,:NE]; da=((h-ya)**2).mean(2)*vis[:,NE:]
+                es=(de.view(-1,5,16).sum(2)/(vis[:,:NE].reshape(-1,5,16).sum(2)+1e-6)/lf[:5].t()[jj]).mean(1); ea=(da.view(-1,2,4).sum(2)/(vis[:,NE:].reshape(-1,2,4).sum(2)+1e-6)/lf[5:].t()[jj]).mean(1); es,ea=(es*v).sum(),(ea*v).sum(); l=es+ea
                 if not hint:
                     with torch.no_grad(): tz=F.layer_norm(slow.sense(full(y),ya,q)[:,:NS].float(),(D,))
-                    d=((F.layer_norm(m.own(f if OWN else f.detach()).float(),(D,))-tz)**2).mean(2); own=((d[:,:NE].mean(1)+d[:,NE:].mean(1))*w).sum()/(w.sum()+1e-6); l=l+2*own/P; rec.append(torch.stack([e[:5].mean().detach(),e[5:].mean().detach(),own.detach(),tz.std(0).mean()]))
-        opt.zero_grad(set_to_none=True); l.backward(); n=torch.nn.utils.clip_grad_norm_(m.parameters(),1.)
+                    d=((F.layer_norm(m.own(f if OWN else f.detach()).float(),(D,))-tz)**2).mean(2); own=((d[:,:NE].mean(1)+d[:,NE:].mean(1))/2*v).sum(); l=l+2*own; rec.append(torch.stack([es.detach(),ea.detach(),own.detach(),tz.std(0).mean()]))
+            (l*C/P).backward()
+        M.backward(Md.grad)
+        n=torch.nn.utils.clip_grad_norm_(m.parameters(),1.)
         if torch.isfinite(n):
             opt.step(); mood=M[:,-1].detach().float()
             with torch.no_grad(): torch._foreach_lerp_(slo,fast,.004)
         else: say('a broken push thrown away'); mood=m.fresh(N,dev)
         u+=1; age+=N*T/HZ; A.append(torch.cat([torch.stack(rec).mean(0),n[None],mood.abs().mean()[None]]))
-        if u%200==0 or u-u0 in(10,50): y=torch.stack(A).mean(0).tolist(); A=[]; say(f'{u} | {age/3600:.0f} h lived, {N*T/HZ*(u-u0)/(time.time()-t0):.0f} times real time | of what the mindless answer leaves open, still open: sight {y[0]:.3f} sound {y[1]:.3f} | own terms {y[2]:.3f} (spread {y[3]:.2f}) | push {y[4]:.2f} mood {y[5]:.2f} | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')
+        if u%200==0 or u-u0 in(10,50): y=torch.stack(A).mean(0).tolist(); A=[]; say(f'{u} | {age/3600:.0f} h lived, {N*T/HZ*(u-u0)/(time.time()-t0):.0f} times real time (waiting for the world {wait/(time.time()-t0):.0%}) | of what the mindless answer leaves open, still open: sight {y[0]:.3f} sound {y[1]:.3f} | own terms {y[2]:.3f} (spread {y[3]:.2f}) | push {y[4]:.2f} mood {y[5]:.2f} | GB {torch.cuda.max_memory_allocated()/1e9:.1f}')
         if u%1000==0 or u==200:
             h=H(m,S); [say(f'   {n}:',show(h[i])) for i,n in enumerate(('A DAY NOBODY LIVED, foreseen beyond the mindless answer','   mood begun anew this stretch  ',"   another life's mood, one look on"))]
         if time.time()-saved>600: saved=time.time(); keep()

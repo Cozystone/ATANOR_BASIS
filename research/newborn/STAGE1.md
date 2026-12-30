@@ -49,4 +49,7 @@ The eye's real place gave the future away; the two held-out days had been lived 
 | 12-30 22:30 | try1: starts from "it stays", learns how far to trust that; 53 h of life in 12 minutes | stopped: the drawings showed that after a jump of its eye it put the old middle at the new place. Its own shares were flattered by the same fault, because "nothing changes" was held against a moved eye |
 | 12-30 22:42 | try2: born with "the world stays when I move my eye" (the last look read again at the new place; error of that 20-50 times smaller than plain copying). The mindless answer is now the same thing, so the shares were thought honest | stopped after 6 minutes: the breaker's findings |
 | 12-30 22:48 | try3: all of that mended, two minutes | runs |
-| 12-30 22:51 | own1 and draw1: the two forms, an hour each, both on the first day of six people | running, practice scenes about 01:10 KST |
+| 12-30 22:50 | own1 (first of the two one-hour forms) | stopped after 12 minutes and about 740 pushes: sight flat at 1.12 of what the mindless answer leaves open. The plain habit of fading toward the usual sat in a knob that hardly moved, and each stretch was asked only 6 questions |
+| 12-30 23:02 | try4: that habit is learnt fast, 24 questions a stretch; 273 pushes, 15 h lived | on the seventh day, beyond the mindless answer: sight .00-.05, sound .03-.11. Living on beats beginning anew at the far whiles (+2.8 s: sound .11 against .03, middle .03 against -.04). One birth, a trace, not a result |
+
+Correction (12-30 23:09, na): own1's "own terms" were not learning; a constant answer would have done better, the fall came from the target. That mindless answer is now to stand beside the number.
