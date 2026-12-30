@@ -1,0 +1,10 @@
+# (lead, 12-30 12:18)   how5: ONLY THE COVERED LOOKS TEACH, AND THE PAUSES ARE OF EVERY LENGTH ALIKE.   On the home child's own body (1901858568), all its parts, four births.
+# WHY.  After 24 looks of eating open food she presses the covered food again (na, .82 to .99): 'touch it and you eat' is written more often than 'when it is covered, wait'.  Of all the lesson says, what is about covers after the first meal points at keeping (memory, +1.11 +-.41, one birth, a body with gifts), the rest does not (-.09 +-.14).
+# Room ㋜ (how_busy.py): pauses 0 3 8 16 32 looks, equally often ; a share of them, drawn from none to all, led to a deed drawn by lot.   The three ways equally often.
+# Copies 0-3: only looks under a cover teach, from the second cover of a visit on (c).   Copies 4-7: of those only the first two looks of each cover (f): 'keep what worked', without 'give up what is vain', which pushes against it (memory, -.55 +-.05).   dose_cut.py.   Nothing is added to the brain and nobody who knows teaches.
+# LINES: na's two, unchanged, read by na first.   Beside them, asked for by na at 12:13: does she still go at once to OPEN food (or has 'covered: wait' grown into a habit), and childhood.
+# Lit only when: the cut points the right way on the body without gifts too (memory's table), and truth1 has said that the body can.   Dice 184.
+cd "$WORK/nursery"; . body/oldenv.sh; unset FOOD GIFTDIR MET AWAKE PAIRS SHEETS LETNUM; export NET=fast9 PYTHONUTF8=1 PYTHONIOENCODING=utf-8 PYTHONDONTWRITEBYTECODE=1 ROOMFILES=roomLot,roomTie,how_rooms,how_gap,how_busy PYTHONPATH="../na_check" GB=${GB:-3.6} AT_ONCE=${AT_ONCE:-2} AX=${AX:-6} LIVES=${LIVES:-512} EVERY=10 EXAM=515199 KEEP=${KEEP_:-5,10,20,30,40} CUTS=${CUTS:-ccccffff}
+N=${N:-how5}; P=""; A=""; for g in 1 2; do for b in 4286 4283 4284 4285; do P="$P,out/snap/one5_yIL892ADGHKNPRJm_${b}_u300.pt"; A="$A;㋜/0/2e-5/turn*10+news"; done; done; export ARMS="${A:1}"; P=${P:1}
+FIRST=${FIRST:-1} python -B ../room.py 5 3.7 lead-$N || exit 1
+echo "in $(date +%T)"; python -u -B night/calm/dose_cut.py $N ${UPS:-40} ${DICE:-184} $P > night/calm/$N.txt 2>&1; echo "taught $? $(date +%T)"

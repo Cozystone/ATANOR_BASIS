@@ -10,3 +10,7 @@ class Busy(GP.Gap):
     def step(s, a): w0 = s.wait.clone(); out = super().step(a); u = s.r(s.n); s.share = torch.where((w0 == 0) & (s.wait > 0), u, s.share); return out
     def guide(s, a): u, v = s.r(s.n), s.ri(4, s.n); act = torch.where(v == 0, s.fd, torch.where(v == 1, K, (s.fd + v - 1) % 3)); return torch.where((s.wait > 0) & s.alive & (u < s.share), act, super().guide(a))
 assert '㋛' not in I.WORLDS; I.WORLDS['㋛'] = type('Busy㋛', (Busy,), {}); I.FLOOR['㋛'] = 1 / 3
+class Even(Busy):      # (12:16, after na's finding of 12:09: 'touch it and you eat' drowns 'when it is covered, wait') the pauses 0 3 8 16 32 looks, each as often as the others: so habit and the law of the house really meet.   letter ㋜
+    LONG = (0, 3, 8, 16, 32)
+    def gaps(s): return torch.tensor(s.LONG, device=DEV)[(s.r(s.n) * len(s.LONG)).long().clamp(max=len(s.LONG) - 1)]
+assert '㋜' not in I.WORLDS; I.WORLDS['㋜'] = type('Even㋜', (Even,), {}); I.FLOOR['㋜'] = 1 / 3
