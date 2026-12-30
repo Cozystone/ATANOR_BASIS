@@ -56,13 +56,15 @@ class Brain(nn.Module):
         x=torch.cat([x,s.inner.expand(len(x),-1,-1).to(x.dtype)],1); y=s.sn(m.to(x.dtype)); z=torch.cat([x,y],2); r,u=s.gr(z).sigmoid(),s.gu(z).sigmoid(); h=x; y=r*y
         for b in s.core: h=b(h,y)
         return (1-u)*m.to(x.dtype)+u*s.hn(h)
-    def foresee(s,m,g,g2,j,e1,a1,e2=None,a2=None,hint=0,was=None,more=None,tell=None):
-        """from the mood m: what will be there AHEAD[j] looks on, if its eye is then at g2; e1, a1: the look and sound now, from which the drawing starts (the usual picture and how far it trusts that things stay are learnt).  hint: how many places of what comes are shown"""
+    def foresee(s,m,g,g2,j,e1,a1,e2=None,a2=None,hint=0,was=None,more=None,tell=None,dark=None):
+        """from the mood m: what will be there AHEAD[j] looks on, if its eye is then at g2; e1, a1: the look and sound now, from which the drawing starts (the usual picture and how far it trusts that things stay are learnt).  hint: how many places of what comes are shown.  dark: for these no picture is handed over at all, neither to start from nor to fall back on but the usual one; what is painted has to come out of the mood"""
         B=len(m); j=torch.as_tensor(j,device=m.device).expand(B); k=torch.tensor(AHEAD,device=m.device,dtype=torch.float32)[j]; q=s.blank.expand(B,-1,-1)
         if hint:
             x=s.lay(e2*2-1,a2); w=torch.rand(B,NS,device=m.device).argsort(1)[:,:hint]; see=torch.zeros(B,NS,dtype=torch.bool,device=m.device).scatter_(1,w,True); q=torch.where(see[...,None],x.to(q.dtype),q)
         else: see=None
-        base=restage(e1[...,:48],g,g2)*2-1; on=goes(a1); x0=s.lay(torch.cat([base,torch.zeros_like(base),torch.zeros_like(base) if was is None else (base-(was*2-1))*GAIN],-1),on); q=q+(x0 if see is None else torch.where(see[...,None],torch.zeros_like(x0),x0))      # was: the look before, read again at the asked place (nothing changed, if it is not known)
+        base=restage(e1[...,:48],g,g2)*2-1; on=goes(a1); x0=s.lay(torch.cat([base,torch.zeros_like(base),torch.zeros_like(base) if was is None else (base-(was*2-1))*GAIN],-1),on)
+        if dark is not None: x0=torch.cat([torch.where(dark[:,None,None],torch.zeros_like(x0[:,:NE]),x0[:,:NE]),x0[:,NE:]],1); base=torch.where(dark[:,None,None],s.usual.to(base.dtype),base)
+        q=q+(x0 if see is None else torch.where(see[...,None],torch.zeros_like(x0),x0))      # was: the look before, read again at the asked place (nothing changed, if it is not known)
         at=s.when(torch.cat([wave(k[:,None]/16,4),wave(k[:,None].log2()/4,4)],1))[:,None]+s.gaze(wave(g2,4))[:,None]; q=q+s.pos[:NS]+at; y=torch.cat([s.kn(m),s.gaze(wave(g,4))[:,None].to(m.dtype)],1)
         if more is not None: q=torch.cat([q,more+at],1)      # for the body: further things asked about, further things told; in film neither
         if tell is not None: y=torch.cat([y,tell.to(y.dtype)],1)
@@ -90,7 +92,7 @@ class Ear:
         x=x.float()/32768; N=len(x); p=torch.stft(F.pad(x,(256,256-160)),512,160,400,s.w,center=False,return_complex=True); p=p.real**2+p.imag**2; return (((p.transpose(1,2)@s.B.T+1e-7).log10()+4)/3).view(N,-1,20,64)
 class View:
     """the head's round picture through the newborn eye.  Its jumps are its own; what slides by itself it follows"""
-    def __init__(s,n,dev,H=256):
+    def __init__(s,n,dev,H=256,seed=0):      # seed: the eye's own dice (12-31).  The canon eye threw the program's common dice, from the reader's thread: no two walks of one birth were alike
         from eye_gpu import RetinaGPU
         class Quick(RetinaGPU):      # the same eye; its look for "more above than below" done in one go instead of place by place (checked equal in t3.py)
             def topheavy(q,rgb):
@@ -100,7 +102,15 @@ class View:
                     for j,(x,y) in enumerate(zip(px,py)):
                         x0,y0=min(max(x-h,0),q.W-z),min(max(y-h,0),q.H-z); m=torch.zeros(2,q.H,q.W,device=q.dev); m[0,y0:y0+h,x0:x0+z]=1/(h*z); m[1,y0+h:y0+z,x0:x0+z]=1/(h*z); q.ups[...,j]=m.flatten(1)
                 up,dn=e@q.ups[0],e@q.ups[1]; return ((up-dn)/(up+dn+1e-6)).clamp(min=0)
-        s.n,s.dev=n,dev; s.eye=Quick(n,H,H,device=dev,newborn=True,fov_deg=(110.,110.)); y,x=torch.meshgrid(torch.arange(H,device=dev)-H/2+.5,torch.arange(H,device=dev)-H/2+.5,indexing='ij'); s.round=((x*x+y*y)<(H/2-1)**2).float()[None,...,None]; s.t=0.; s.old=None
+            @torch.no_grad()
+            def choose(q,scores,rgb=None,t=None,span=1.0,which=None):      # line for line the canon's, but the small shaking of the choice comes from its own dice (checked equal to the bit in maker/eye_dice.py)
+                nb=q.nb; now=q._now(t); k=len(q.cand); sc=torch.zeros(q.n,k,device=q.dev) if scores is None else scores.to(q.dev).float().clone()
+                if rgb is not None and nb["top_w"]>0: sc=sc+q.topheavy(rgb)*nb["top_w"]*span
+                lo,hi=torch.finfo(torch.float32).tiny,1-torch.finfo(torch.float32).eps; z=lo+torch.rand(sc.shape,generator=q.dice)*(hi-lo); sc=sc+(-.02*(-z.log()).log()).to(q.dev)
+                sc[(now-q.ior)<nb["ior"]]=-float("inf"); ok=(q.quiet() if which is None else which.to(q.dev))&((now-q.last_jump)>nb["latency"]); owed=ok&(q.pending>=0); pick=torch.where(owed,q.pending,sc.argmax(1)); ok=ok&(owed|torch.isfinite(sc.max(1).values)); tgt=q.cand[pick.clamp(min=0)]
+                f=torch.where(owed,torch.ones_like(q.cx),torch.full_like(q.cx,nb["hypo"])); q.cx=torch.where(ok,q.cx+f*(tgt[:,0]-q.cx),q.cx); q.cy=torch.where(ok,q.cy+f*(tgt[:,1]-q.cy),q.cy); b=torch.arange(q.n,device=q.dev); land=ok&owed; q.ior[b[land],pick[land]]=now
+                q.pending=torch.where(ok&~owed,pick,torch.where(ok,torch.full_like(q.pending,-1),q.pending)); q.last_jump=torch.where(ok,now,q.last_jump); q.saccades+=ok.long(); return torch.where(ok,pick,torch.full_like(pick,-1))
+        s.n,s.dev=n,dev; s.eye=Quick(n,H,H,device=dev,newborn=True,fov_deg=(110.,110.)); s.eye.dice=torch.Generator().manual_seed(seed); y,x=torch.meshgrid(torch.arange(H,device=dev)-H/2+.5,torch.arange(H,device=dev)-H/2+.5,indexing='ij'); s.round=((x*x+y*y)<(H/2-1)**2).float()[None,...,None]; s.t=0.; s.old=None
     @torch.no_grad()
     def peek(s,rgb,g):      # what the eye would get at g, without going there: B 256 256 3 (0..255) -> B 80 48 (0..1)
         o=[]

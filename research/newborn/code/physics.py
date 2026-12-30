@@ -17,6 +17,7 @@ def sha(f,h=hashlib.sha256):
 def frozen():
     """the two births may sit the closed scenes only if the method was frozen and practice was good enough"""
     z=json.load(open(X_+'frozen.json')); assert len(set(z['births']))==2 and z['reading'] in COUNTS
+    import torch; F=[torch.load(f'{R}out/{n}.pt',weights_only=True,map_location='cpu') for n in z['births']]; form=[{k:v for k,v in o['form'].items() if k!='BIRTH'} for o in F]; assert form[0]==form[1] and F[0]['form']['BIRTH']!=F[1]['form']['BIRTH'],f'not two births of one form: {form}'; assert z['reading']==('OWN' if form[0]['own_terms_teach'] else 'DRAWN'),'the reading that counts is the one she is taught by: OWN only if her own terms taught her'; ages=[o['age']/3600 for o in F]; assert min(ages)>=999,f'the exam is sat at the last age, 1,000 h, not at the best one: {ages}'; del F      # 12-31, fixed before the lives began
     for n in z['births']:
         p=json.load(open(f'{X_}practice_{n}.json')); assert sha(f'{R}out/{n}.pt')==z['sha'][n]==p['sha'],f'{n} is not the brain that was frozen'; k=COUNTS[z['reading']]; both=[p['right'][k],p['right'][k+WASHED]]
         for a,h in both: assert a>=18 and h>=.6*p['hidden'],f'{n} has not reached 18 of 30 with six in ten of the scenes that hide the thing, both ways: {both} of {p["scenes"]}, {p["hidden"]}'
@@ -56,17 +57,17 @@ def torch_where(a,b,c): import torch; return torch.where(a,b,c)
 def watch(m,slow,X,runs=RUNS,rv=None,wash=False):
     """a brain sees every film with its own eye, and is asked at every look about the same nine places of the view -> run, film, look, while, reading (mean over all / strongest place): own terms, as drawn, plain change of the picture there, plain change there in its own terms.
     Nine fixed places, not where its eye happened to be: the reflex runs after whatever moves, so its path differs from film to film, and that alone drowned a leap in plain view (made-up films, 12-30: 3 to 4 of 6; nine places: see board)"""
-    import torch, torch.nn.functional as FF; from brain import Brain, View, Ear, AHEAD, NE, D, restage; from live import full
+    import torch, torch.nn.functional as FF; from brain import Brain, View, Ear, AHEAD, NE, D, restage; from live import full, alone
     N=len(X); P=len(PLACES); O=np.zeros((runs,N,29,3,10),np.float32); ln=lambda z:FF.layer_norm(z.float(),(D,)); before='was' in inspect.signature(m.foresee).parameters      # does its drawing start from the last two looks?
     for r in range(runs):
         for b in range(0,N//4,10):      # ten scenes at once, always ten: small enough to slip in beside a running life, and the chance jumps stay the same for every brain
             if wash: s4=np.arange(b,min(b+10,N//4)); W4=np.stack([washed(torch.from_numpy(np.stack([np.array(X[4*s+f][r%3::3][:33]) for f in range(4)])[None]).to(DEV).float())[0].byte().cpu().numpy() for s in s4])
             for film in range(4):      # the same film number of ten scenes together, so that chance is the same for a scene's four films
-                ix=np.arange(b,min(b+10,N//4))*4+film; torch.manual_seed(100+r+1000*b); q=torch.from_numpy(W4[:,film] if wash else np.array(X[ix])[:,r%3::3][:,:33]).to(DEV).float(); B,T=q.shape[:2]; v,far=View(B,DEV),View(B*P,DEV); quiet=Brain.cut_ear(Ear(DEV)(torch.zeros(1,3200,device=DEV)).flatten(0,1)); at=torch.tensor(PLACES,device=DEV).repeat(B,1); nine=lambda z:z.repeat_interleave(P,0); hush=lambda n:quiet.expand(n,-1,-1)
+                ix=np.arange(b,min(b+10,N//4))*4+film; torch.manual_seed(100+r+1000*b); q=torch.from_numpy(W4[:,film] if wash else np.array(X[ix])[:,r%3::3][:,:33]).to(DEV).float(); B,T=q.shape[:2]; v,far=View(B,DEV,seed=100+r+1000*b),View(B*P,DEV); quiet=Brain.cut_ear(Ear(DEV)(torch.zeros(1,3200,device=DEV)).flatten(0,1)); at=torch.tensor(PLACES,device=DEV).repeat(B,1); nine=lambda z:z.repeat_interleave(P,0); hush=lambda n:quiet.expand(n,-1,-1)
                 with torch.no_grad(),torch.autocast(DEV,torch.bfloat16):
                     mood=m.fresh(B,DEV); keep=[]
                     for t in range(-5,T):      # it looks at the first picture for a second before the film goes on
-                        e,g=v.look(q[:,max(t,0)]); x=Brain.cut_eye(e); y1=far.peek(nine(v.now),at); tz=ln(slow.sense(full(y1),hush(B*P),at)[:,:NE])
+                        e,g=v.look(q[:,max(t,0)]); x=Brain.cut_eye(e); y1=far.peek(nine(v.now),at); tz=ln(alone(slow,full(y1),hush(B*P),at)[:,:NE])
                         if t>=4:
                             for j,k in enumerate(AHEAD[:3]):
                                 M,x0,g0,y0,z0=keep[-k]; xb,gb=keep[-k-1][1:3]; was=restage(nine(xb)[...,:48],nine(gb),at); p,_,f,_=m.foresee(nine(M),nine(g0),at,j,nine(x0),hush(B*P),**(dict(was=was) if before else {})); o=ln(m.own(f))[:,:NE]
@@ -77,7 +78,7 @@ def born(n):
     import torch; from brain import Brain
     if n.startswith('unborn'): torch.manual_seed(int(n[6:] or 0)); m=Brain().to(DEV).eval(); return m,m,None
     o=torch.load(f'{R}out/{n}.pt',weights_only=True,map_location=DEV); m,s=Brain().to(DEV).eval(),Brain().to(DEV).eval(); m.load_state_dict(o['m']); s.load_state_dict(o['slow']); rv=None
-    if 'rival' in o: from rival import Rival; rv=Rival(DEV); rv.load(o['rival'])
+    if 'rival' in o: from rival import Rival; from live import Scale; rv=Rival(DEV); rv.load(o['rival']); rv.S=Scale(); rv.S.load(o['S']); rv=rv if rv.u else None
     return m,s,rv
 def readings(O):
     o={}
@@ -95,7 +96,7 @@ def read(which,names,only=None):
             O=watch(m,slow,X,1 if n.startswith('unborn') else RUNS,rv,wash); w=WASHED*wash; which=='practice' and np.save(f'{X_}practice_{n}{"_washed"*wash}.npy',O)
             for k,v in readings(O).items():
                 mind='' if k.startswith(('own','drawn')) else 'mindless: '
-                if (k.startswith('the small') and rv is None) or (not mind and only is not None and k!=only) or (k.startswith('plain change of') and q) or (wash and not k.endswith('whole, mean')): continue
+                if (k.startswith('the small') and rv is None) or (not mind and only is not None and k!=only) or (k.startswith('plain change of') and q) or (wash and not k.endswith('mean')): continue
                 a=line(f'{"" if k.startswith("plain change of") else n+", "}{mind}{k}{w}',v,ks,y,'>>' if k in COUNTS.values() else '')
                 if k.startswith('plain change of'): P[k+w]=a
                 else: r[k+w]=a
@@ -116,7 +117,7 @@ def main():
         if not os.path.exists(X_+'closed.npy'): pack('closed')
         json.dump(dict(begun=time.strftime('%m-%d %H:%M')),open(f,'w')); k=COUNTS[z['reading']]; o,P=read('closed',z['births']+[f'unborn{i}' for i in range(8)],k); ok,two=[],{}
         for w in ('',WASHED):
-            t=[o[n][k+w][0] for n in z['births']]; bar=max([o[f'unborn{i}'][k+w][0] for i in range(8)]+[v[0] for q,v in P.items() if q.endswith(WASHED)==bool(w)]+[v[0] for n in z['births'] for q,v in o[n].items() if 'plain' in q+'' and q.endswith(WASHED)==bool(w) or q.startswith('the small') and q.endswith(WASHED)==bool(w)])      # every mindless answer: of the picture, in each birth's own terms, and the small rival that learnt beside it
+            t=[o[n][k+w][0] for n in z['births']]; own=z['births']; named=[P[f'plain change of the picture, one place, mean{w}'][0],P[f'plain change of the picture, whole, mean{w}'][0]]+[o[n][q+w][0] for n in own for q in ('plain change in its own terms, whole, mean','the small rival, whole, mean') if q+w in o[n]]; bar=max([o[f'unborn{i}'][k+w][0] for i in range(8)]+named)      # named 12-31 00:58 by the lead, before any counted birth: the mindless answers asked the SAME way as the child (plain change over the whole, the small rival that learnt beside it), and the one that was strongest on practice (plain change at the strongest place, mean over the looks: 21 of 30).  Not the best of twelve picked on the closed scenes
             ok.append(min(t)>=36 and sum(t)>=80 and min(t)>=bar+6); two[w or 'as it is']=t; say('THE LINE',w or '(as it is)',t,'each at least 36, together at least 80, each at least 6 above',bar,'->',ok[-1],'| of the scenes that hide the thing:',[o[n][k+w][1] for n in z['births']],'of',int(HID.sum()))
         same=all(abs(a-b)<=4 for a,b in zip(*two.values())); say('with and without grain agree to within four of 60:',same); say('PASSED' if all(ok) and same else 'NOT PASSED'); json.dump(dict(z,two=two,passed=all(ok) and same,all=o,mindless=P),open(f,'w'))
 if __name__=='__main__': main()
