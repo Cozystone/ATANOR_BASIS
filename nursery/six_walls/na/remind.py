@@ -11,6 +11,8 @@ if str(DEV) != 'cpu': torch.cuda.set_per_process_memory_fraction(1.8 / (torch.cu
 t_ = open('../na_check/guided_paid.py', encoding='utf-8').read(); a, b = t_.index('def flat(z):'), t_.index('def count(first, cell):'); exec(t_[a:b]); flat = getattr(E, 'lists', flat)
 t_ = open('../na_check/where_long.py', encoding='utf-8').read(); a, b = t_.index('def told('), t_.index('def one('); exec(t_[a:b])
 ROWS = {'one round': 'R ? 8 ? 16 ? 24 ?', 'four at a stretch': 'R R R R ? 8 ? 16 ? 24 ?', 'four, ever further apart': 'R 2 R 5 R 15 R ? 8 ? 16 ? 24 ?', 'four, 24, seen again': 'R R R R 24 ? S ? 8 ? 16 ?', 'four, 24, it opens by itself': 'R R R R 24 ? P ? 8 ? 16 ?', 'four, 24, a round again': 'R R R R 24 ? R ? 8 ? 16 ?', 'one, 24, a round again': 'R 24 ? R ? 8 ? 16 ?'}
+W_ = os.environ.get('WAIT', '')      # WAIT=96 (12-30 11:41): birth 4285 loses nothing in 24 looks, so the waits are made longer
+if W_: ROWS = {k.replace('24', W_): v for k, v in {'one round': 'R ? 8 ? 16 ? 24 ? 48 ? 96 ? 192 ?', 'four at a stretch': 'R R R R ? 8 ? 16 ? 24 ? 48 ? 96 ? 192 ?', 'four, ever further apart': 'R 2 R 5 R 15 R ? 8 ? 16 ? 24 ? 48 ? 96 ? 192 ?', f'four, {W_}, seen again': f'R R R R {W_} ? S ? 8 ? 40 ?', f'four, {W_}, it opens by itself': f'R R R R {W_} ? P ? 8 ? 40 ?', f'four, {W_}, a round again': f'R R R R {W_} ? R ? 8 ? 40 ?', f'one, {W_}, a round again': f'R {W_} ? R ? 8 ? 40 ?'}.items()}
 FOOD_, REST, OTHER, WORKS, FAILS, LOT = range(6); two = 1 if ONCE else 2
 ROUND = {0: [(WORKS, 1, i == two - 1) for i in range(two)] + [(FOOD_, 0, 0)] + [(FAILS, 1, 0)] * two + [(FOOD_, 1, 0)], 1: [(FAILS, 1, 0)] * two + [(FOOD_, 1, 0)] + [(WORKS, 1, i == two - 1) for i in range(two)] + [(FOOD_, 0, 0)]}
 def one(q, row, seed):

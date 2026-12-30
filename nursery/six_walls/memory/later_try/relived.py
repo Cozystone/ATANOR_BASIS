@@ -66,7 +66,7 @@ def again(E, J, OP, T, th, opts, rec, push, S0, V0, rate, rounds=4, piece=32, ep
                 if later is None: d = push(th, z_, opts, cnt=c_, start=s_)
                 else:
                     d = torch.zeros_like(th); *z_, hers_ = z_
-                    if not two:      # (12-30 11:38) the push cut into copies against the push whole, once an evening, before anything is learnt: the same way, the same length
+                    if not two:      # (12-30 11:36) the push cut into copies against the push whole, once an evening, before anything is learnt: the same way, the same length
                         i_ = (later > 0).nonzero()[:, 0]; w0 = push(th, z_, opts, cnt=c_, start=s_)[i_]; w1 = push(th[i_], [x[i_].contiguous() for x in z_], opts[i_], cnt=c_[i_], start={q: v_[i_].contiguous() for q, v_ in s_.items()} if s_ else None, who=i_); two.extend((torch.nn.functional.cosine_similarity(w0, w1, 1), w1.norm(dim=1) / w0.norm(dim=1)))
                         assert float(two[0].min()) > .9999 and float((two[1] - 1).abs().max()) < .01, ('the push cut into copies is not the push', two)
                     for i_, w_, u_ in ((later < 1).nonzero()[:, 0], {}, 1 - later), ((later > 0).nonzero()[:, 0], dict(clip=-1.), later):      # worth and foretelling are learnt from both alike: their share together is one

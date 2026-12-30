@@ -1,2 +1,20 @@
 room: waiting, place 4 of 4 (109 of 119 GB committed, card 12.8 GB)
 room: in (98 of 119 GB committed, card 8.3 GB, need 3/1.6)
+500 lives a group, two sheets, sheet 515188 | noise of every count at most 0.022
+birth, arm      | just after the meal, just after the failure (4 rounds) : the smaller | the smaller after 1 , 8 rounds | after 8 , 24 looks with the hand led by lot | after 8 , 24 looks of her own
+4286 birth      | -0.08 -0.16 : -0.16 | -0.02 -0.18 | -0.12 -0.12 | -0.05 -0.07
+4283 birth      | -0.04 -0.16 : -0.16 | -0.09 -0.10 | -0.07 -0.09 | -0.05 -0.07
+4284 birth      | -0.03 -0.04 : -0.04 | -0.10 -0.04 | -0.04 -0.03 | -0.00 -0.01
+4285 birth      | -0.07 -0.07 : -0.07 | -0.15 -0.05 | +0.01 +0.07 | +0.05 +0.04
+4286 unled      | +0.90 +0.52 : +0.52 | +0.13 +0.55 | +0.42 +0.19 | +0.37 -0.25
+4283 unled      | +0.12 +0.21 : +0.12 | -0.10 +0.31 | +0.16 +0.01 | +0.03 -0.17
+4284 unled      | -0.05 +0.00 : -0.05 | -0.05 -0.03 | +0.02 -0.01 | -0.01 -0.01
+4285 unled      | +0.08 +0.54 : +0.08 | -0.11 +0.05 | +0.33 +0.39 | +0.26 +0.15
+4286 led        | +0.97 +0.80 : +0.80 | +0.23 +0.77 | +0.39 +0.14 | +0.25 -0.18
+4283 led        | +0.66 +0.68 : +0.66 | -0.10 +0.42 | +0.17 +0.00 | +0.03 -0.06
+4284 led        | +0.23 +0.07 : +0.07 | -0.17 +0.00 | +0.04 +0.04 | -0.13 -0.01
+4285 led        | -0.01 +0.50 : -0.01 | -0.28 +0.11 | +0.26 +0.37 | +0.21 +0.17
+unled: LINE 1 hands it on to the next cover no (+---) ; LINE 3 keeps it no (---+)
+led: LINE 1 hands it on to the next cover no (++--) ; LINE 3 keeps it no (---+)
+led less unled, after 24 looks: -0.05 -0.01 +0.05 -0.02 , mean -0.01 (line +.15)
+second ruler ended 11:39:41

@@ -10,7 +10,7 @@ Links kept at KEEP updates.  EVES='3,4,..': after these updates the guard of a c
 import sys, os, time; KEPT_AT = {int(x) for x in os.environ.get('KEEP', '').split(',') if x}; SRC = open('night/live/join_life2.py', encoding='utf-8').read(); assert SRC.count("set('CESzc7") == 1; SRC = SRC.replace("set('CESzc7", "set('CESc7"); cut = SRC.index('SAID = dict('); __doc__ = None
 exec(compile(SRC[:cut], 'night/live/join_life2.py', 'exec'), globals())
 from same_lives import same      # copies that live the same kind in equal numbers live the same lives (their own hands, their own ends): what differs between them is the lesson
-def rooms_here():      # the rooms a second time, on the processor (11:36: on a crowded card every small question of a room waits its turn ; a look took a third of a second): the same files, brought in once more while the card is hidden
+def rooms_here():      # the rooms a second time, on the processor (11:33: on a crowded card every small question of a room waits its turn ; a look took a third of a second): the same files, brought in once more while the card is hidden
     names = [k for k in sys.modules if k.startswith('room') or k in ('nursery', 'infant2', 'home_room') or k in os.environ.get('ROOMFILES', '').split(',') or k in {getattr(x, '__module__', '') for x in I.WORLDS.values()}]; old = {k: sys.modules.pop(k) for k in names}; was = torch.cuda.is_available; torch.cuda.is_available = lambda: False
     try: import infant2 as I2; [__import__(k) for k in names if k not in ('nursery', 'infant2')]
     finally: torch.cuda.is_available = was; sys.modules.update(old)

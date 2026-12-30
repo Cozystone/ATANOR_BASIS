@@ -14,6 +14,7 @@ def visit(p, k):
     V_, R_, L_ = torch.stack([b[8] for b in book]), torch.stack([b[9] for b in book]), torch.stack([b[7] for b in book]); ad, more, nv = torch.zeros(64, N), torch.zeros(N), torch.zeros(N)
     for t in range(63, -1, -1): up = L_[t + 1] if t < 63 else torch.zeros(N); d = (R_[t] * 10 if t < 63 else V_[t]) + .95 * nv * up - V_[t]; more = d + .95 * .95 * more * up; ad[t] = more; nv = V_[t]
     ad = ((ad - (ad * L_).sum() / L_.sum()) / max(float(((ad - (ad * L_).sum() / L_.sum()) ** 2 * L_).sum() / L_.sum()) ** .5, .54)).clamp(-2, 2)
+    if os.environ.get('CORE') == '0': f0 = J.fresh(1, N, opts=OP); st = tuple(f0[i] if i in (0, 2) else z for i, z in enumerate(st))      # (11:41) the later self with what the visit taught her (sheets, beliefs, hand) but not with the thread of thought she ended on, nor her last look
     R = torch.zeros(6, 4); C = torch.zeros(4); T = torch.zeros(2); st2 = st; US = []; gain = torch.zeros(N)
     for t, (see, w, a, e, s, best, wire, al, _, _) in enumerate(book):
         if t == 0: see = (*see[:4], q(felt))

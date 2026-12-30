@@ -1,5 +1,9 @@
-Traceback (most recent call last):
-  File "WORK\maker\day\narrow.py", line 9, in <module>
-    d = np.load(HERE_ + 'maker/hand/diary_pieces_body_g5_29.npz'); pc, near, nb = d['piece'], d['near'], d['nb']; T_, N_ = nb.shape; on = np.arange(3)[None, None] < nb[:, :, None]; e = Ey.Eye(); e.load_state_dict(torch.load(Ey.HERE + 'eye_3.pt', weights_only=True, map_location='cpu')); e.eval()
-                                                                                                                                                                                         ^^^^^^
-AttributeError: module 'eye' has no attribute 'Eye'
+room: waiting, place 3 of 3 (107 of 119 GB committed, card 13.5 GB)
+room: in (105 of 119 GB committed, card 13.9 GB, need 3/0)
+parts: 12 work in the home child (never more than 12), 13 on trial in copies
+in 11:40:06
+brains ['d0:0', 'd0:1', 'd0:2', 'd0:3'] lives 192 dice 31 | tables 160 | my looks against those the table was read with: 1.0
+0  who is who (guess .33): sharp 0.954 | 12 dots 0.872 8 dots 0.749 6 dots 0.615 4 dots 0.544   3 s
+all sharp (as now): eats 0.457 0.516 0.526 0.508 mean 0.502   24 s
+--- 8 dots a side
+1  all blurred: eats 0.456 0.492 0.519 0.502 mean 0.492 | LOST 0.001 0.023 0.007 0.006 mean 0.010   46 s
