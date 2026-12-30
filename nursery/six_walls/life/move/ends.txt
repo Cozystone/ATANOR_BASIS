@@ -2,3 +2,11 @@
 09:34:30 ended habit1 (0)
 10:14:16 ended how-births (0)
 10:21:46 ended guided_births (0)
+10:37:11 ended dayB_read_d8
+10:48:06 ended childhood of many/home2_10.pt many/home3_10.pt (0)
+10:49:41 ended use3_20 (0)
+11:02:02 ended night_work
+11:09:48 ended use3_40 (0)
+11:24:20 ended felt_day
+11:33:36 ended felt_day2
+11:37:06 ended childhood of many/home7_10.pt many/home3_40.pt (0)

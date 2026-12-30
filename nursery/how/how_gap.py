@@ -8,7 +8,8 @@ So here:
 import torch, infant2 as I, how_rooms as H
 from infant2 import DEV, K, whole
 class Gap(H.How):
-    G, p_lead, pace, bite, patience = 12, 0., 1., .2, 0; WAY_LOOKS = (3, 2, 2)      # patience: a cover not opened after so many looks (drawn for each between 3 and this) is gone, and the meal with it ; 0: it waits for ever
+    G, skew, p_lead, pace, bite, patience = 30, 3, 0., .6, .1, 0; need = WAY_LOOKS = (2, 1, 1)      # (10:43) one right act opens (a second touch gives, one rest or one touch of another puts the lamp out): in the first form, three and two and two, the lesson only whispered at the look that matters (voice.py: +129 in units of its own wobble squared, over births and ways ; the newborn hardly ever rest twice running).  The time between: 0 to 30 looks, short ones more often (a lot thrown in the third power: half under 4, one in ten over 21), so that it is heard early and has to be held long (maker: what how1 taught is gone after nine looks).
+          # patience: a cover not opened after so many looks (drawn for each between 3 and this) is gone, and the meal with it ; 0: it waits for ever
     def start(s):
         super().start(); n = s.n; z = lambda: torch.zeros(n, dtype=torch.long, device=DEV); s.drain = s.drain * s.pace; s.wait, s.at, s.left = z(), z(), z(); s.pat = 3 + (s.r(n) * max(1, s.patience - 2)).long(); s.lead_on, s.plan = s.r(n) < s.p_lead, s.r(n, 3).argsort(1); s.NW = torch.tensor(s.WAY_LOOKS, device=DEV)
     def sense(s): super().sense(); s.best = torch.where(s.wait > 0, s.fd, s.best)
@@ -21,7 +22,7 @@ class Gap(H.How):
         s.store = (s.store + dv - s.drain).clamp(s.floor, 1) * al; died = al & (s.store <= 0); s.alive = al & ~died; s.t += 1; s.since = s.since + 1; s.opened.append(opens.clone())
         if s.told: s.log.append((eats.clone(), s.first.clone(), s.nth.clone(), s.since.clone(), s.way.clone()))
         s.left = torch.where(s.shut, s.left + 1, s.left); on = s.shut & ~opens & (s.left >= s.NW[s.plan[s.i, s.at]]); s.at, s.left = torch.where(on, (s.at + 1) % 3, s.at), torch.where(on, 0, s.left)
-        lost = (s.shut & ~opens & al & (s.since >= s.pat)) if s.patience else torch.zeros_like(opens); o2, g2, l2, p2, q2 = s.r(s.n, 3).argsort(1), (s.r(s.n) * (s.G + 1)).long().clamp(max=s.G), s.r(s.n) < s.p_lead, s.r(s.n, 3).argsort(1), 3 + (s.r(s.n) * max(1, s.patience - 2)).long()      # always drawn, so that led and unled rooms are the same rooms
+        lost = (s.shut & ~opens & al & (s.since >= s.pat)) if s.patience else torch.zeros_like(opens); o2, g2, l2, p2, q2 = s.r(s.n, 3).argsort(1), (s.r(s.n) ** s.skew * (s.G + 1)).long().clamp(max=s.G), s.r(s.n) < s.p_lead, s.r(s.n, 3).argsort(1), 3 + (s.r(s.n) * max(1, s.patience - 2)).long()      # always drawn, so that led and unled rooms are the same rooms
         s.shut = s.shut & ~opens & ~lost; s.wait = torch.where(eats | lost, g2, (s.wait - 1).clamp(min=0)); new = (eats | calm | lost) & (s.wait == 0); s.o = torch.where((new | bites | eats | lost)[:, None], o2, s.o); s.pat = torch.where(new, q2, s.pat); s.shut = (s.shut & ~eats) | new; s.nth = s.nth + eats; s.first = torch.where(new, -1, s.first); s.cnt = torch.where(new, 0, s.cnt); s.since = torch.where(new, 0, s.since); s.at, s.left = torch.where(new, 0, s.at), torch.where(new, 0, s.left); s.lead_on = torch.where(new, l2, s.lead_on); s.plan = torch.where(new[:, None], p2, s.plan)
         if s.lot: s.way = torch.where(eats, torch.tensor(s.ways, device=DEV)[s.ri(len(s.ways), s.n)], s.way); s.NEED = torch.tensor(s.need, device=DEV)[s.way]
         return (whole(s.store) - w0) * al, e, right, s.probe & al, died

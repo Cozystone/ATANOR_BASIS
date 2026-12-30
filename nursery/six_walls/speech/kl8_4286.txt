@@ -1,0 +1,39 @@
+kinds, 16 homes of 64 looks | the home child, memory empty | 24 lives a way, 1024 looks, dice 251 | step of the eye 0.1, back 0, the other way round from home 1000000, worth of telling kept True, teachers weighed by their spread False | 91 s
+names guess one fade | wholeness 0.85 0.81 0.84 0.82 0.85 0.84 0.80 0.82 0.80 0.80 0.82 0.82 0.79 0.81 0.83 0.80 | eats 0.26 0.23 0.23 0.24 0.26 0.27 0.24 0.26 0.26 0.25 0.27 0.26 0.24 0.25 0.25 0.24 | rests 0.09 0.09 0.13 0.14 0.12 0.11 0.10 0.09 0.10 0.11 0.09 0.10 0.10 0.10 0.10 0.11 | after a move, looks with the new food before her until she takes it 2.24 2.19 1.59 1.79 1.71 1.73 1.82 1.82 2.16 2.34 2.37 2.00 2.09 1.90 2.12 2.27
+names guess one fade worth | wholeness 0.83 0.82 0.83 0.83 0.84 0.84 0.77 0.83 0.78 0.81 0.82 0.81 0.77 0.76 0.80 0.82 | eats 0.25 0.25 0.22 0.25 0.26 0.26 0.23 0.26 0.23 0.25 0.26 0.22 0.22 0.23 0.24 0.27 | rests 0.08 0.09 0.15 0.12 0.11 0.11 0.11 0.11 0.11 0.10 0.11 0.09 0.09 0.09 0.09 0.09 | after a move, looks with the new food before her until she takes it 2.19 1.93 1.60 1.54 1.74 1.83 2.23 1.81 1.88 2.05 2.15 2.22 1.95 2.06 2.03 2.01
+cross guess one fade | wholeness 0.79 0.80 0.77 0.77 0.79 0.81 0.83 0.77 0.80 0.78 0.82 0.79 0.76 0.81 0.80 0.81 | eats 0.22 0.22 0.21 0.21 0.20 0.21 0.23 0.22 0.21 0.21 0.24 0.20 0.18 0.23 0.20 0.21 | rests 0.10 0.06 0.08 0.07 0.06 0.08 0.10 0.09 0.10 0.12 0.11 0.10 0.10 0.10 0.10 0.10 | after a move, looks with the new food before her until she takes it 2.41 2.78 2.03 2.50 2.48 2.42 2.38 3.28 2.23 2.25 2.58 3.01 3.11 2.24 2.44 2.68
+cross guess one fade worth | wholeness 0.76 0.81 0.76 0.79 0.77 0.81 0.80 0.79 0.77 0.78 0.84 0.81 0.73 0.75 0.75 0.81 | eats 0.20 0.23 0.20 0.22 0.20 0.21 0.22 0.23 0.20 0.21 0.25 0.22 0.18 0.20 0.18 0.23 | rests 0.10 0.07 0.08 0.09 0.07 0.10 0.10 0.11 0.10 0.11 0.13 0.13 0.11 0.11 0.09 0.13 | after a move, looks with the new food before her until she takes it 2.59 2.94 2.49 2.62 2.15 2.64 2.42 2.64 2.39 2.95 2.27 2.76 3.28 2.77 2.95 2.46
+third guess one fade worth | wholeness 0.79 0.84 0.77 0.80 0.80 0.79 0.80 0.81 0.79 0.81 0.83 0.79 0.78 0.81 0.78 0.84 | eats 0.22 0.25 0.19 0.22 0.22 0.21 0.21 0.24 0.23 0.24 0.24 0.22 0.21 0.24 0.21 0.25 | rests 0.09 0.09 0.12 0.10 0.12 0.12 0.14 0.12 0.14 0.12 0.12 0.12 0.12 0.12 0.11 0.14 | after a move, looks with the new food before her until she takes it 2.31 2.32 2.16 2.09 2.31 2.09 1.90 1.95 2.24 2.26 2.26 2.07 2.03 2.25 2.55 2.11
+loose guess one fade worth | wholeness 0.79 0.81 0.76 0.75 0.79 0.84 0.82 0.82 0.83 0.79 0.80 0.75 0.74 0.75 0.76 0.79 | eats 0.23 0.22 0.18 0.21 0.19 0.25 0.25 0.22 0.23 0.20 0.22 0.18 0.18 0.19 0.19 0.21 | rests 0.10 0.06 0.08 0.06 0.07 0.12 0.12 0.13 0.13 0.12 0.13 0.09 0.08 0.10 0.12 0.12 | after a move, looks with the new food before her until she takes it 3.12 2.36 2.37 2.77 2.71 2.58 2.36 2.42 2.66 2.30 3.12 2.96 2.55 2.86 2.40 2.87
+deaf guess one fade worth | wholeness 0.74 0.81 0.77 0.78 0.79 0.80 0.82 0.79 0.79 0.82 0.83 0.79 0.75 0.80 0.81 0.83 | eats 0.20 0.21 0.18 0.22 0.20 0.22 0.25 0.21 0.22 0.25 0.26 0.22 0.20 0.23 0.24 0.25 | rests 0.19 0.10 0.07 0.06 0.05 0.04 0.05 0.04 0.04 0.04 0.04 0.04 0.03 0.03 0.04 0.06 | after a move, looks with the new food before her until she takes it 3.39 2.89 2.59 2.74 2.42 2.81 2.52 2.70 2.95 2.55 2.42 2.40 2.82 3.03 2.70 2.88
+one thing given once, of values she never met; then SAME kind among SAME and LIKE (chance .50; homes where the colour is the kind, where the shape is) and how often she goes to either | (named touches so far) | how much of the half that is the kind she sees, and of the other (2 2 at birth)
+  fed once, no word  names guess one fade at the doors 0.50 0.58 0.63 0.65 0.63 0.71 0.67 0.74 0.74 0.71 0.74 0.72 0.76 0.72 0.75 0.72
+  fed once, no word  names guess one fade worth at the doors 0.50 0.59 0.61 0.63 0.61 0.67 0.64 0.72 0.70 0.67 0.70 0.71 0.74 0.72 0.71 0.72
+  fed once, no word  cross guess one fade at the doors 0.50 0.46 0.39 0.35 0.31 0.35 0.33 0.35 0.30 0.26 0.32 0.35 0.36 0.31 0.31 0.32
+  fed once, no word  cross guess one fade worth at the doors 0.50 0.50 0.49 0.46 0.42 0.49 0.45 0.53 0.46 0.44 0.49 0.46 0.50 0.43 0.46 0.45
+  fed once, no word  third guess one fade worth at the doors 0.50 0.56 0.55 0.57 0.61 0.58 0.60 0.66 0.65 0.65 0.64 0.62 0.67 0.64 0.63 0.62
+  fed once, no word  loose guess one fade worth at the doors 0.50 0.56 0.55 0.58 0.54 0.57 0.58 0.67 0.62 0.65 0.60 0.62 0.69 0.63 0.63 0.62
+  fed once, no word  deaf guess one fade worth at the doors 0.50 0.55 0.53 0.54 0.54 0.60 0.55 0.64 0.60 0.62 0.65 0.64 0.69 0.64 0.64 0.65
+  called             names guess one fade at the doors 0.49 0.54 0.62 0.65 0.65 0.71 0.70 0.73 0.72 0.71 0.75 0.73 0.70 0.70 0.76 0.76
+  called             names guess one fade worth at the doors 0.49 0.52 0.65 0.64 0.64 0.70 0.70 0.69 0.69 0.69 0.70 0.71 0.72 0.69 0.72 0.71
+  called             cross guess one fade at the doors 0.49 0.49 0.51 0.53 0.51 0.50 0.54 0.46 0.51 0.47 0.50 0.47 0.49 0.46 0.56 0.55
+  called             cross guess one fade worth at the doors 0.49 0.52 0.47 0.52 0.50 0.54 0.48 0.46 0.51 0.49 0.46 0.51 0.45 0.50 0.54 0.49
+  called             third guess one fade worth at the doors 0.49 0.50 0.56 0.57 0.60 0.60 0.60 0.60 0.62 0.61 0.58 0.62 0.62 0.63 0.62 0.65
+  called             loose guess one fade worth at the doors 0.49 0.49 0.54 0.54 0.50 0.54 0.53 0.50 0.52 0.53 0.45 0.53 0.56 0.50 0.50 0.50
+  called             deaf guess one fade worth at the doors 0.45 0.42 0.40 0.42 0.42 0.36 0.40 0.33 0.35 0.37 0.37 0.32 0.29 0.33 0.32 0.27
+  not called         names guess one fade at the doors 0.46 0.45 0.31 0.31 0.30 0.21 0.22 0.20 0.17 0.20 0.21 0.16 0.20 0.16 0.17 0.19
+  not called         names guess one fade worth at the doors 0.46 0.41 0.35 0.33 0.35 0.23 0.25 0.24 0.22 0.24 0.25 0.20 0.21 0.19 0.21 0.22
+  not called         cross guess one fade at the doors 0.46 0.56 0.63 0.68 0.73 0.71 0.72 0.73 0.75 0.80 0.77 0.72 0.76 0.79 0.78 0.77
+  not called         cross guess one fade worth at the doors 0.46 0.51 0.52 0.55 0.59 0.56 0.49 0.51 0.53 0.62 0.52 0.60 0.57 0.59 0.58 0.57
+  not called         third guess one fade worth at the doors 0.46 0.43 0.38 0.40 0.38 0.34 0.35 0.35 0.29 0.33 0.31 0.30 0.30 0.30 0.31 0.32
+  not called         loose guess one fade worth at the doors 0.46 0.45 0.40 0.41 0.44 0.34 0.36 0.34 0.35 0.35 0.27 0.34 0.36 0.30 0.27 0.31
+  not called         deaf guess one fade worth at the doors 0.45 0.42 0.40 0.42 0.42 0.36 0.40 0.33 0.35 0.37 0.37 0.32 0.29 0.33 0.32 0.27
+91 s
+what a name is worth to her (slope), at the doors
+  names guess one fade       1.00 0.71 0.69 0.66 0.67 0.64 0.66 0.67 0.64 0.65 0.66 0.67 0.70 0.70 0.66 0.65
+  names guess one fade worth 1.00 0.71 0.68 0.64 0.66 0.65 0.66 0.67 0.68 0.65 0.67 0.66 0.64 0.64 0.64 0.68
+  cross guess one fade       1.00 0.65 0.56 0.51 0.52 0.52 0.52 0.52 0.48 0.47 0.53 0.53 0.52 0.50 0.52 0.49
+  cross guess one fade worth 1.00 0.65 0.52 0.47 0.46 0.47 0.48 0.50 0.49 0.51 0.51 0.50 0.52 0.49 0.50 0.50
+  third guess one fade worth 1.00 0.50 0.35 0.36 0.36 0.42 0.39 0.34 0.36 0.33 0.35 0.37 0.39 0.37 0.35 0.38
+  loose guess one fade worth 1.00 0.27 0.15 0.13 0.06 0.05 0.04 0.05 0.06 0.08 0.09 0.04 0.04 0.05 0.07 0.09
+  deaf guess one fade worth  1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00

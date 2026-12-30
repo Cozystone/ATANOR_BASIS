@@ -1,1 +1,6 @@
 room: waiting, place 7 of 7 (101 of 117 GB committed, card 11.9 GB)
+room: waiting, place 4 of 8 (107 of 117 GB committed, card 13.3 GB)
+room: in (104 of 117 GB committed, card 10.7 GB, need 6.5/3.1)
+in 10:29:54
+lived 0 11:03:14
+read 11:18:28

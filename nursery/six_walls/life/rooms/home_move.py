@@ -25,7 +25,7 @@ class Move(HL.Load):
     NEW = ('house', 'num', 'stage', 'did', 'pushed', 'spoke', 'opens', 'shuts', 'slips', 'first', 'firsth', 'stood', 'hands', 'own', 'moved')
     KEEP = HL.Load.KEEP + NEW
     def start(s):
-        super().start(); z = lambda *k, t=torch.long: torch.zeros(s.n, *k, dtype=t, device=DEV); s.table = torch.tensor([house(x) for x in s.HOUSES.split(',')], device=DEV); m = len(s.table); s.holds, s.falls = bool((s.table[:, [0, 2]] > 2).any()), bool((s.table[:, 11] > 0).any()); s.stage, s.did, s.pushed, s.spoke, s.opens, s.shuts, s.slips, s.first, s.firsth, s.moved, s.stood, s.hands, s.own = z(), z(5), z() - 1, z(t=torch.bool), z(), z(), z(), z() - 1, z(), z(), z(40), z(40), z(40); s.click = z(t=torch.bool); s.live((torch.arange(s.n, device=DEV) * m // s.n) if s.BLOCK else s.ri(m, s.n))
+        super().start(); z = lambda *k, t=torch.long: torch.zeros(s.n, *k, dtype=t, device=DEV); s.table = torch.tensor([house(x) for x in s.HOUSES.split(',')], device=DEV); m = len(s.table); s.holds, s.falls = bool((s.table[:, [0, 2]] > 2).any()), bool((s.table[:, 11] > 0).any()); s.stage, s.did, s.pushed, s.spoke, s.opens, s.shuts, s.slips, s.first, s.firsth, s.moved, s.stood, s.hands, s.own = z(), z(5), z() - 1, z(t=torch.bool), z(), z(), z(), z() - 1, z(), z(), z(40), z(40), z(40); s.click = z(t=torch.bool); s.hold = z(); s.live((torch.arange(s.n, device=DEV) * m // s.n) if s.BLOCK else s.ri(m, s.n))
     def live(s, h): s.house, s.num = h, s.table[h].clone(); s.haz = s.num[:, 10].clone(); s.drain = s.num[:, 8].clone(); return s      # which house each life is in
     def came(s, who):      # whoever walks it makes the rooms anew at every visit
         super().came(who)
@@ -40,6 +40,7 @@ class Move(HL.Load):
         role, o = s.r(s.n, 3).argsort(1), s.r(s.n, 3).argsort(1); m = lambda new, old: torch.where(due.view(-1, *[1] * (old.dim() - 1)), torch.as_tensor(new, dtype=old.dtype, device=DEV), old); s.house = m(h, s.house); s.num = m(s.table[s.house], s.num); s.role, s.o = m(role, s.role), m(o, s.o); s.moved = s.moved + due
         for k in ('stage', 'did', 'opens', 'shuts', 'slips', 'firsth', 'stood', 'hands', 'own', 'under', 'left', 'near', 'busy', 'age', 'told', 'gone', 'spoke'): setattr(s, k, m(0, getattr(s, k)))
         for k in ('pushed', 'first', 'met'): setattr(s, k, m(-1, getattr(s, k)))
+        if s.LIDS: s.glassy(); c_ = s.r(s.n, 3); s.lid = m(c_ / c_.amax(1, keepdim=True).clamp(min=1e-3), s.lid)
         s.haz, s.drain = s.num[:, 10].clone(), s.num[:, 8].clone(); return s
     way = property(lambda s: s.num[:, 0].long())      # the (first) act
     def now(s): return torch.where(s.stage > 0, s.num[:, 2], s.num[:, 0]).long(), torch.where(s.stage > 0, s.num[:, 3], s.num[:, 1]).long(), (s.num[:, 2] < 0) | (s.stage > 0)      # the act that is asked for now, how often, and whether it is the last one
@@ -50,12 +51,12 @@ class Move(HL.Load):
         come = s.und & serves & (s.busy == 0); s.busy = torch.where(come, s.num[:, 5].long(), (s.busy - 1).clamp(min=0)); s.near = torch.where(come, s.STAY, s.near); s.came_ = s.came_ + come; here = come & (act == 0) & s.under[s.i, s.named]; s.did[:, 0] += here; s.opened = s.named; s.lift = s.done(here & (s.did[:, 0] >= cnt), s.named, last); s.lifted = s.lifted + s.lift
     def step(s, a):
         i, n3, food = s.i, torch.arange(3, device=DEV)[None], s.role.argmin(1); t_ = s.o[i, a.clamp(max=K - 1)]; slid = (a < K) & s.under[i, t_]; was, wasf = s.under.any(1), s.under[i, food]; j = (s.shuts - 1).clamp(0, 39); s.slips = s.slips + slid; s.hands[i, j] += slid.long() * (s.shuts > 0); s.did[:, 1] = torch.where(slid, torch.where(s.pushed == t_, s.did[:, 1] + 1, 1), 0); s.pushed = torch.where(slid, t_, -1); s.did[:, 2] = torch.where(slid | s.spoke | ~was, 0, s.did[:, 2] + 1); lies, away = was & (a == K), was & (a < K) & ~slid; s.did[:, 3] = torch.where(lies, s.did[:, 3] + 1, 0); s.did[:, 4] = torch.where(away, s.did[:, 4] + 1, 0); s.haz = torch.where(was, 0., s.num[:, 10]) if s.holds else s.haz
-        out = HL.H.Home.step(s, a); order = s.num[:, 4].long(); s.k = torch.where(order > 0, order, 1 + s.ri(2, s.n)); s.role = home_ways.lot(s, food); new = s.role.argmin(1); t = s.turned
+        out = HL.H.Home.step(s, a); out = (out[0], torch.where(slid, a, out[1]), *out[2:]) if s.FELT else out; order = s.num[:, 4].long(); s.k = torch.where(order > 0, order, 1 + s.ri(2, s.n)); s.role = home_ways.lot(s, food); new = s.role.argmin(1); t = s.turned
         act, cnt, last = s.now(); s.done((act == 1) & slid & (s.did[:, 1] >= cnt) | (act == 2) & was & (s.did[:, 2] >= cnt) | (act == 3) & lies & (s.did[:, 3] >= cnt) | (act == 4) & away & (s.did[:, 4] >= cnt), torch.where(act == 1, t_, 3), last); s.stood[i, j] += (wasf & (s.shuts > 0)).long()
-        put = t & (s.r(s.n) < s.num[:, 7]) & (s.age >= s.START); s.under = torch.where(t[:, None], put[:, None] & ((n3 == new[:, None]) | (s.num[:, 9] > 0)[:, None]), s.under); 
-        if s.falls: fall = ~t & (s.met == new) & (s.r(s.n) < s.num[:, 11]) & (s.age >= s.START); s.under = s.under | (fall[:, None] & (n3 == new[:, None])); put, t = put | fall, t | fall      # a glass falls over the food where it stands, just after a meal
+        put = t & (s.r(s.n) < s.num[:, 7]) & (s.age >= s.START) & (s.hold <= 0); s.under = torch.where(t[:, None], put[:, None] & ((n3 == new[:, None]) | (s.num[:, 9] > 0)[:, None]), s.under); 
+        if s.falls: fall = ~t & (s.met == new) & (s.r(s.n) < s.num[:, 11]) & (s.age >= s.START) & (s.hold <= 0); s.under = s.under | (fall[:, None] & (n3 == new[:, None])); put, t = put | fall, t | fall      # a glass falls over the food where it stands, just after a meal
         s.shuts = s.shuts + put; s.stage, s.did = torch.where(t, 0, s.stage), torch.where(t[:, None], 0, s.did); s.left = torch.where(put, s.num[:, 6].long(), s.left - 1); s.under = s.under & (s.left > 0)[:, None]
-        s.age, s.near = s.age + 1, (s.near - 1).clamp(min=0); s.told = (s.near > 0) & (s.turned & s.TELLS & ~put | (s.lift & (s.opened == food)) & bool(s.SAYS)) | s.click & ~s.under[s.i, new]; s.click = torch.zeros_like(s.click); s.lift = torch.zeros_like(s.lift); return out
+        s.age, s.near = s.age + 1, (s.near - 1).clamp(min=0); s.told = (s.near > 0) & (s.turned & s.TELLS & ~put | (s.lift & (s.opened == food)) & bool(s.SAYS)) | s.click & ~s.under[s.i, new]; s.click = torch.zeros_like(s.click); s.lift = torch.zeros_like(s.lift); s.hold = (s.hold - 1).clamp(min=0); return out
 for x_ in os.environ.get('MOVE', '').split():
     k_, v_ = x_.split('=', 1); setattr(Move, k_, v_ if k_ in ('HOUSES', 'PLAN') else v_ == '1' if k_ == 'CALLS' else type(getattr(Move, k_))(float(v_)))
 assert 'ㅸ' not in I.WORLDS; I.WORLDS['ㅸ'] = Move; I.FLOOR['ㅸ'] = .5

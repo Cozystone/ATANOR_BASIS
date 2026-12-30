@@ -1,0 +1,11 @@
+room: waiting, place 3 of 3 (103 of 119 GB committed, card 13.4 GB)
+room: waiting, place 1 of 3 (102 of 119 GB committed, card 10.6 GB)
+room: in (103 of 119 GB committed, card 10.6 GB, need 4.5/2)
+new with it 0 11:30:33
+      at home with an empty mind, before the day is lived again: of the touches on what hurts here 0.34 0.27 0.39 | on what hurts at the next one's 0.27 0.39 0.34 (lot .33) | rests 0.98 0.98 0.98, with the belly at .3 0.00 0.00 0.00
+      the day lived again (64 x 64 looks, 128 s): how much of what she did she would do so, first round 0.85 0.86 0.86 last 0.79 0.76 0.78 | spread of the surprise 0.71 0.73 0.77 last 0.50 0.50 0.46 | largest gap to the chances of the day where her memory was kept 0.7496 | way 2.79 3.48 3.61 | how far her later self is from her, round by round, copies [1]: 0.26 / 0.24 / 0.23
+      at home with an empty mind, before the day is lived again: of the touches on what hurts here 0.17 0.01 0.01 | on what hurts at the next one's 0.57 0.67 0.31 (lot .33) | rests 0.37 0.27 0.60, with the belly at .3 0.00 0.00 0.00
+      the day lived again (64 x 64 looks, 77 s): how much of what she did she would do so, first round 0.90 0.88 0.90 last 0.86 0.88 0.87 | spread of the surprise 0.51 0.52 0.51 last 0.41 0.39 0.39 | largest gap to the chances of the day where her memory was kept 2.5665 | way 2.46 3.05 2.19 | how far her later self is from her, round by round, copies [1]: 0.25 / 0.24 / 0.24
+old program without the word against the new one, copies M L M: [0.0, 0.11289843916893005, 0.0]
+(10:58) the middle copy hears her later self with a millionth of the push: it must go through both ways of being taught and come out nearly as if nobody had spoken (under a hundredth ; copies whose lessons differ are .15 apart)
+DOES NOT FIT

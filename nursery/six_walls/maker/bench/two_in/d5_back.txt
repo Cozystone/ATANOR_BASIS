@@ -1,0 +1,16 @@
+2026-12-30 11:05:27 begins
+lives 96 bodies in the file 4 {}
+table 1 held off .94 a look (now)  | belly's gain a look 0.483 (sure to 0.034), by birth 0.45 0.45 0.56 0.48, more than the old way in 0.00 of lives | touches something 0.931, goes to a true thing 0.920 and meets that one first 0.952 | sees of the things there 0.904, of what it takes for things are 0.910 | 296 s
+table 1 held off .80               | belly's gain a look 0.370 (sure to 0.040), by birth 0.37 0.27 0.38 0.47, more than the old way in 0.25 of lives | touches something 0.868, goes to a true thing 0.872 and meets that one first 0.935 | sees of the things there 0.816, of what it takes for things are 0.838 | 296 s
+table 1 held off .60               | belly's gain a look 0.426 (sure to 0.043), by birth 0.56 0.35 0.38 0.40, more than the old way in 0.46 of lives | touches something 0.861, goes to a true thing 0.878 and meets that one first 0.929 | sees of the things there 0.854, of what it takes for things are 0.848 | 296 s
+table 1 not held off               | belly's gain a look 0.486 (sure to 0.036), by birth 0.48 0.46 0.57 0.43, more than the old way in 0.54 of lives | touches something 0.905, goes to a true thing 0.915 and meets that one first 0.943 | sees of the things there 0.873, of what it takes for things are 0.876 | 296 s
+table 2 held off .94 a look (now)  | belly's gain a look 0.420 (sure to 0.025), by birth 0.45 0.37 0.40 0.46, more than the old way in 0.00 of lives | touches something 0.901, goes to a true thing 0.916 and meets that one first 0.948 | sees of the things there 0.869, of what it takes for things are 0.888 | 595 s
+table 2 held off .80               | belly's gain a look 0.474 (sure to 0.034), by birth 0.48 0.52 0.35 0.54, more than the old way in 0.62 of lives | touches something 0.909, goes to a true thing 0.922 and meets that one first 0.949 | sees of the things there 0.873, of what it takes for things are 0.886 | 595 s
+table 2 held off .60               | belly's gain a look 0.443 (sure to 0.039), by birth 0.51 0.47 0.30 0.49, more than the old way in 0.54 of lives | touches something 0.874, goes to a true thing 0.882 and meets that one first 0.928 | sees of the things there 0.824, of what it takes for things are 0.850 | 595 s
+table 2 not held off               | belly's gain a look 0.396 (sure to 0.031), by birth 0.37 0.34 0.46 0.42, more than the old way in 0.42 of lives | touches something 0.838, goes to a true thing 0.826 and meets that one first 0.944 | sees of the things there 0.763, of what it takes for things are 0.779 | 595 s
+held off .94 a look (now)  | reaches 2819, in vain 0.138
+held off .80               | reaches 2801, in vain 0.147
+held off .60               | reaches 2768, in vain 0.181
+not held off               | reaches 2771, in vain 0.179
+both tables | held off .94 a look (now) 0.451 | held off .80 0.422 (more than the old way -0.030, sure to 0.034) | held off .60 0.434 (more than the old way -0.017, sure to 0.042) | not held off 0.441 (more than the old way -0.010, sure to 0.028)
+2026-12-30 11:15:30 ends after 603 s

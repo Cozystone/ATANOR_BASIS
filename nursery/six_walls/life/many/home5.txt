@@ -1,0 +1,2 @@
+2026-12-30 10:46:24 home5: 120 lives a birth, 256 looks a round, a house 384 looks, one move in 6 a new life | 12 x 4 pushes of 32 lives a round, rate 0.0003, look-ahead 0.95 0.95 | MOVE HOUSES=p3/e.03/g1/d.03/c1,r2/e.03/g1/d.03/c1,o2/e.03/g1/d.03/c1 | LOAD SHARE=.75 LONG=20 ONCE=0 BUSY=4 | dice 1205 | from round 0
+lived over again from the memory it began with, difference in the chance of an act (log): with the look before 2.9e-04 largest, 2.2e-06 mean, 0.000 of looks over .1 | without it, as the engine learns 2.1e+00 largest, 1.5e-02 mean, 0.027 of looks over .1

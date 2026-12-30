@@ -1,0 +1,53 @@
+2026-12-30 11:18:50 | 8 lives a row, 24 visits at home, then a day of 256, one in 2 outside | her ear as she has it | dice 881 | 2052 s
+birth, arm | called just back: last quarter of the day (+-, calls) ; first quarter ; whole day (+-) | called when she was at home before, last quarter | how much was called back at the first look of a return, and of a visit after a visit at home | right in the rooms outside
+4283 none   | 0.894 (+-0.027, 127) ; 0.689 ; 0.801 (+-0.017) | 0.961 | nan nan | 0.563
+4283 scene  | 0.978 (+-0.006, 127) ; 0.977 ; 0.976 (+-0.004) | 0.991 | 0.43 0.01 | 0.567
+4283 lots   | 0.868 (+-0.063, 127) ; 0.756 ; 0.784 (+-0.033) | 0.929 | 0.04 0.00 | 0.564
+4283 sceneD | 0.966 (+-0.011, 127) ; 0.959 ; 0.954 (+-0.010) | 0.978 | 0.42 0.01 | 0.568
+4283 lotsD  | 0.840 (+-0.034, 127) ; 0.700 ; 0.775 (+-0.037) | 0.933 | 0.02 0.00 | 0.555
+4283 stay   | 0.975 (+-0.007, 242) ; 0.984 ; 0.979 (+-0.004) | 0.979 | nan nan | 0.000
+4284 none   | 0.855 (+-0.029, 127) ; 0.796 ; 0.829 (+-0.005) | 0.964 | nan nan | 0.553
+4284 scene  | 0.975 (+-0.007, 127) ; 0.979 ; 0.974 (+-0.003) | 0.987 | 0.43 0.01 | 0.554
+4284 lots   | 0.867 (+-0.026, 127) ; 0.793 ; 0.821 (+-0.014) | 0.926 | 0.04 0.00 | 0.559
+4284 sceneD | 0.956 (+-0.016, 127) ; 0.981 ; 0.976 (+-0.003) | 0.986 | 0.43 0.01 | 0.546
+4284 lotsD  | 0.770 (+-0.036, 127) ; 0.783 ; 0.806 (+-0.015) | 0.951 | 0.01 0.00 | 0.559
+4284 stay   | 0.985 (+-0.006, 242) ; 0.977 ; 0.984 (+-0.003) | 0.979 | nan nan | 0.000
+4285 none   | 0.844 (+-0.026, 127) ; 0.616 ; 0.763 (+-0.035) | 0.912 | nan nan | 0.520
+4285 scene  | 0.973 (+-0.009, 127) ; 0.975 ; 0.956 (+-0.021) | 0.977 | 0.43 0.01 | 0.537
+4285 lots   | 0.826 (+-0.044, 127) ; 0.738 ; 0.750 (+-0.054) | 0.947 | 0.05 0.00 | 0.530
+4285 sceneD | 0.953 (+-0.017, 127) ; 0.985 ; 0.963 (+-0.008) | 0.991 | 0.42 0.01 | 0.519
+4285 lotsD  | 0.888 (+-0.019, 127) ; 0.677 ; 0.826 (+-0.019) | 0.961 | 0.01 0.00 | 0.510
+4285 stay   | 0.987 (+-0.002, 242) ; 0.984 ; 0.985 (+-0.002) | 0.978 | nan nan | 0.000
+4286 none   | 0.799 (+-0.048, 127) ; 0.518 ; 0.677 (+-0.033) | 0.891 | nan nan | 0.471
+4286 scene  | 0.893 (+-0.028, 127) ; 0.901 ; 0.880 (+-0.015) | 0.952 | 0.43 0.01 | 0.501
+4286 lots   | 0.601 (+-0.103, 127) ; 0.552 ; 0.566 (+-0.075) | 0.668 | 0.04 0.00 | 0.483
+4286 sceneD | 0.681 (+-0.130, 127) ; 0.908 ; 0.784 (+-0.068) | 0.705 | 0.43 0.01 | 0.493
+4286 lotsD  | 0.785 (+-0.037, 127) ; 0.581 ; 0.724 (+-0.041) | 0.872 | 0.01 0.00 | 0.479
+4286 stay   | 0.928 (+-0.013, 242) ; 0.946 ; 0.930 (+-0.008) | 0.929 | nan nan | 0.000
+scene and lots:
+   4283: scene / stay, last quarter 1.00 (line .90) ; lots - none, whole day -0.017 (+-0.037, line .05) ; scene - lots, whole day +0.192 ; none / stay 0.92
+   4284: scene / stay, last quarter 0.99 (line .90) ; lots - none, whole day -0.008 (+-0.015, line .05) ; scene - lots, whole day +0.153 ; none / stay 0.87
+   4285: scene / stay, last quarter 0.99 (line .90) ; lots - none, whole day -0.013 (+-0.065, line .05) ; scene - lots, whole day +0.206 ; none / stay 0.86
+   4286: scene / stay, last quarter 0.96 (line .90) ; lots - none, whole day -0.111 (+-0.082, line .05) ; scene - lots, whole day +0.314 ; none / stay 0.86
+sceneD and lotsD:
+   4283: sceneD / stay, last quarter 0.99 (line .90) ; lotsD - none, whole day -0.025 (+-0.041, line .05) ; sceneD - lotsD, whole day +0.178 ; none / stay 0.92
+   4284: sceneD / stay, last quarter 0.97 (line .90) ; lotsD - none, whole day -0.023 (+-0.015, line .05) ; sceneD - lotsD, whole day +0.170 ; none / stay 0.87
+   4285: sceneD / stay, last quarter 0.97 (line .90) ; lotsD - none, whole day +0.063 (+-0.040, line .05) ; sceneD - lotsD, whole day +0.137 ; none / stay 0.86
+   4286: sceneD / stay, last quarter 0.73 (line .90) ; lotsD - none, whole day +0.047 (+-0.053, line .05) ; sceneD - lotsD, whole day +0.059 ; none / stay 0.86
+just back, calls : how often right, by how much had been called back (under .02, .02 to .3, .3 to .8, over .8)
+   4283 scene  0:- 0:- 202:0.97 323:0.98
+   4283 lots   302:0.75 176:0.81 40:0.95 7:0.99
+   4283 sceneD 5:0.63 0:- 206:0.95 314:0.96
+   4283 lotsD  502:0.77 0:- 18:0.93 5:0.97
+   4284 scene  0:- 0:- 188:0.97 337:0.98
+   4284 lots   323:0.80 156:0.83 42:0.93 4:0.98
+   4284 sceneD 2:0.96 0:- 196:0.98 327:0.97
+   4284 lotsD  507:0.80 0:- 11:0.97 7:0.98
+   4285 scene  0:- 0:- 195:0.96 330:0.96
+   4285 lots   309:0.72 163:0.77 43:0.86 10:0.98
+   4285 sceneD 8:0.50 0:- 189:0.96 328:0.98
+   4285 lotsD  506:0.82 0:- 13:0.99 6:0.98
+   4286 scene  0:- 0:- 190:0.87 335:0.88
+   4286 lots   331:0.53 145:0.62 41:0.68 8:0.89
+   4286 sceneD 2:0.24 0:- 189:0.76 334:0.79
+   4286 lotsD  507:0.71 0:- 12:0.94 6:0.93

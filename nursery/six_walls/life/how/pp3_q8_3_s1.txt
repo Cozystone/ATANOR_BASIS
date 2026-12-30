@@ -1,0 +1,6 @@
+e.03/g1 long 40 FELT=1 SEEN=.5 | houses q8 | emptying .03 a look, hurt x .2 , belly .6 when a glass falls | 256 lives, 512 looks, covered 0.83 | reward a look mean +0.008, spread 0.095
+     homen  restless q +0.81(0.05;6108,8106) || own q +0.45(0.04;7951,5975)
+     4283   restless q +0.28(0.05;7491,5969) || own q +0.10(0.05;8221,4879)
+     4284   restless q +0.78(0.05;7781,5801) || own q +0.47(0.05;9519,3443)
+     4285   restless q +0.52(0.05;6215,7892) || own q +0.24(0.05;7561,6426)
+  look-ahead 0.95 0.95: voice of the restless by law (squares of difference over a threefold wobble, signed, four births): q +730

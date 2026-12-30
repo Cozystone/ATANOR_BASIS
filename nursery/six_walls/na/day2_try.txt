@@ -1,0 +1,18 @@
+10:44:33 visit 32 of 36, 23 s
+2026-12-30 10:44:36 | 2 lives a row, 24 visits at home, then a day of 12, one in 2 outside | her ear as she has it | dice 1 | 25 s
+birth, arm | called just back: last quarter of the day (+-, calls) ; first quarter ; whole day (+-) | called when she was at home before, last quarter | how much was called back at the first look of a return, and of a visit after a visit at home | right in the rooms outside
+4286 none   | 0.927 (+-nan, 1) ; nan ; 0.718 (+-0.024) | 0.805 | nan nan | 0.451
+4286 scene  | 0.923 (+-nan, 1) ; nan ; 0.954 (+-0.001) | 0.973 | 0.40 0.00 | 0.547
+4286 lots   | 0.172 (+-nan, 1) ; nan ; 0.675 (+-0.270) | 0.143 | 0.11 0.00 | 0.363
+4286 sceneD | 0.967 (+-nan, 1) ; nan ; 0.972 (+-0.003) | 0.986 | 0.43 0.06 | 0.361
+4286 lotsD  | 0.986 (+-nan, 1) ; nan ; 0.952 (+-0.033) | 0.326 | 0.29 0.00 | 0.550
+4286 stay   | 0.981 (+-nan, 2) ; 0.970 ; 0.878 (+-0.024) | 0.967 | nan nan | 0.000
+scene and lots:
+   4286: scene / stay, last quarter 0.94 (line .90) ; lots - none, whole day -0.044 (+-0.271, line .05) ; scene - lots, whole day +0.279 ; none / stay 0.94
+sceneD and lotsD:
+   4286: sceneD / stay, last quarter 0.99 (line .90) ; lotsD - none, whole day +0.234 (+-0.041, line .05) ; sceneD - lotsD, whole day +0.020 ; none / stay 0.94
+just back, calls : how often right, by how much had been called back (under .02, .02 to .3, .3 to .8, over .8)
+   4286 scene  0:- 0:- 2:0.95 4:0.96
+   4286 lots   3:0.40 2:0.94 1:0.96 0:-
+   4286 sceneD 0:- 0:- 1:0.98 5:0.97
+   4286 lotsD  2:0.94 0:- 2:0.99 2:0.92

@@ -1,0 +1,15 @@
+2026-12-30 11:18:14 | 240 lives a brain, 80 a law, laws n1/o1,p3/o1,q8/o1, 900 looks | right share, 1/3 is nothing (+-0.03) | read when the glass number .. falls, that is after one glass less | 65 s
+4286 | glass number      1      2      4      8     16     24   lives: 240 240 240 240 240 240
+   the core                       0.35   0.43   0.50   0.51   0.56   0.68
+   the two old sheets             0.30   0.33   0.47   0.59   0.64   0.67
+   last scene, where acts led     0.39   0.38   0.42   0.38   0.34   0.39
+   the sixteen sheets             0.33   0.39   0.54   0.54   0.66   0.71
+   the rest                       0.30   0.39   0.49   0.54   0.55   0.53
+   all of it                      0.35   0.38   0.52   0.60   0.70   0.75
+4283 | glass number      1      2      4      8     16     24   lives: 240 240 240 240 240 240
+   the core                       0.40   0.32   0.38   0.51   0.37   0.52
+   the two old sheets             0.35   0.36   0.44   0.41   0.41   0.51
+   last scene, where acts led     0.34   0.35   0.39   0.38   0.35   0.47
+   the sixteen sheets             0.36   0.32   0.41   0.46   0.42   0.60
+   the rest                       0.34   0.33   0.48   0.41   0.44   0.52
+   all of it                      0.32   0.33   0.43   0.47   0.40   0.61

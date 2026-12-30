@@ -1,0 +1,22 @@
+2026-12-30 10:35:19 | 12 lives a row, 24 visits at home, then a day of 256, one in 4 outside | the brain alone | dice 771 | 714 s
+birth, arm | called just back: last quarter of the day (+-, calls) ; first quarter | called when she was at home before, last quarter | how much was called back at the first look of a return, and of a visit after a visit at home | right in the rooms outside
+4283 none   | 0.400 (+-0.044, 155) ; 0.438 | 0.757 | nan nan | 0.570
+4283 scene  | 0.778 (+-0.016, 155) ; 0.838 | 0.917 | 0.62 0.00 | 0.575
+4283 lots   | 0.445 (+-0.040, 155) ; 0.591 | 0.769 | 0.05 0.00 | 0.564
+4283 stay   | 0.946 (+-0.008, 199) ; 0.917 | 0.934 | nan nan | 0.000
+4284 none   | 0.597 (+-0.030, 155) ; 0.601 | 0.786 | nan nan | 0.563
+4284 scene  | 0.817 (+-0.024, 155) ; 0.815 | 0.885 | 0.63 0.00 | 0.548
+4284 lots   | 0.625 (+-0.015, 155) ; 0.711 | 0.726 | 0.05 0.00 | 0.569
+4284 stay   | 0.918 (+-0.013, 199) ; 0.916 | 0.928 | nan nan | 0.000
+4285 none   | 0.579 (+-0.027, 155) ; 0.514 | 0.733 | nan nan | 0.517
+4285 scene  | 0.827 (+-0.020, 155) ; 0.828 | 0.921 | 0.63 0.00 | 0.509
+4285 lots   | 0.590 (+-0.023, 155) ; 0.581 | 0.747 | 0.05 0.00 | 0.504
+4285 stay   | 0.917 (+-0.015, 199) ; 0.925 | 0.923 | nan nan | 0.000
+4286 none   | 0.335 (+-0.027, 155) ; 0.393 | 0.520 | nan nan | 0.471
+4286 scene  | 0.650 (+-0.029, 155) ; 0.700 | 0.723 | 0.63 0.00 | 0.469
+4286 lots   | 0.328 (+-0.043, 155) ; 0.451 | 0.587 | 0.05 0.00 | 0.473
+4286 stay   | 0.750 (+-0.011, 199) ; 0.778 | 0.772 | nan nan | 0.000
+4283: scene / stay = 0.82 (line .90) ; lots - none = +0.045 (line .05) ; none / stay = 0.42
+4284: scene / stay = 0.89 (line .90) ; lots - none = +0.028 (line .05) ; none / stay = 0.65
+4285: scene / stay = 0.90 (line .90) ; lots - none = +0.011 (line .05) ; none / stay = 0.63
+4286: scene / stay = 0.87 (line .90) ; lots - none = -0.007 (line .05) ; none / stay = 0.45

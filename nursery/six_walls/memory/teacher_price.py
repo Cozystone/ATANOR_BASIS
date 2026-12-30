@@ -3,12 +3,13 @@ best_mind.py: who knows what a stair is, is right at .86 of looks 9-16 and at al
 Every copy goes among five stairs, by lot, each visit from an empty mind, its acts drawn from its own chances ; every link moves but the forty-nine (Adam), through all 64 looks ; the sixth stair is only asked.      What it is told at every look (cross entropy, had she to take one of the three):
    /truth   which thing is the good one there.  The ceiling: a parent who knows everything.
    /later   what SHE HERSELF says at that look when she goes through the same visit once more, with all in mind that the first time left her ; and where she touched, what really came of it.  Nobody else's word: the second time teaches the first.
-   /both    the later self only where nothing was touched is replaced by the truth (not used at first)
+   KINDS = "many": every kind stairs_orders.py makes out of the open companies of clues, but those of the company left out (18 kinds instead of five): is it the NUMBER of kinds?
 Asked on another sheet while she FEELS hungry (.3), had she to pick: looks 9-16 and 33-64, the stair left out and the mean of the five lived in, after so many visits."""
 import sys, os, time; ARG = sys.argv[1:]; S = 'WORK/'; os.environ.update(CPU='1', CUDA_VISIBLE_DEVICES='-1'); [os.environ.setdefault(k, v) for k, v in dict(FOOD='1', GIFTDIR='pair_three', PAIRS='1', SHEETS='16', MET='1', AWAKE='0', LETNUM='1.33,.23,.836', ROOMFILES='roomLot,roomTie,three_clues').items()]; os.chdir(S + 'nursery'); sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.path.append('../na_check'); sys.argv = ['x', '-']
 import gift, torch, numpy as np, plain_5 as J, anyroom as Y, infant2 as I
 for x in os.environ['ROOMFILES'].split(','): x and __import__(x)
-torch.set_num_threads(int(os.environ.get('TH', 6))); OP, A, D = gift.OP, I.A, J.D; STEPS, N, BIRTH, OUT = int(ARG[0]), int(ARG[1]), ARG[2], ARG[3]; ARMS = [(x.split('>')[0], x.split('>')[1].split('/')[0], x.split('/')[1]) for x in ARG[4].split(';')]; M = len(ARMS); SEEN = '㊀㊁㊂㊃㊄㊅'; assert all(set(a + b) <= set(SEEN + 'wprk') for a, b, _ in ARMS)
+sys.path.append('../memory_seat'); import stairs_orders as SO
+torch.set_num_threads(int(os.environ.get('TH', 6))); OP, A, D = gift.OP, I.A, J.D; STEPS, N, BIRTH, OUT = int(ARG[0]), int(ARG[1]), ARG[2], ARG[3]; ARMS = [(x.split('>')[0] if x.split('>')[0] != 'many' else SO.without(x.split('>')[1].split('/')[0]), x.split('>')[1].split('/')[0], x.split('/')[1]) for x in ARG[4].split(';')]; M = len(ARMS); SEEN = '㊀㊁㊂㊃㊄㊅'; assert all(set(a + b) <= set(SO.ALL + 'wprk') for a, b, _ in ARMS)
 RATE, GROUPS, LIVES = float(os.environ.get('RATE', 5e-4)), int(os.environ.get('GROUPS', 4)), int(os.environ.get('ASKLIVES', 150)); READ = [int(x) for x in os.environ.get('READ', '24,72,160,240').split(',')]; fl = lambda a, n: a.float() if torch.is_tensor(a) else torch.zeros(n); base = J.load([f'out/snap/one5_yIL892ADGHKNPRJm_{BIRTH}_u300.pt']); base = {k: v.float() for k, v in base.items()}; base['bank.trust'][:, 0] = float(np.log(.3)); STILL = ('bank.trust', 'bank.old', 'pair.trust', 'pair.pace'); LATER = torch.tensor([t == 'later' for _, _, t in ARMS])
 def room(k, n, seed): x = I.WORLDS[k](n, torch.Generator().manual_seed(seed), True); x.floor, x.harm, x.room, x.wide = .2, 1., k, n; return x
 def visit(p, W, draw=None, hungry=None, teach=False):      # W: for every copy a list of rooms, all together n lives -> loss a copy, hits and looks (looks 9-16, 33-64)
@@ -21,12 +22,14 @@ def visit(p, W, draw=None, hungry=None, teach=False):      # W: for every copy a
         if z is not None: G[z] += q(hit).sum(1); G[z + 1] += q(on).sum(1)
         if teach: truth = ((wire == best[:, None]) & ~rest).float(); book.append((see, a, came, e, rest, truth, on)); says.append(could)
         felt = J.felt_of(look, e, a, came, al)
-    if teach:
+    if teach and not bool(LATER.any()): aims = [b_[5] for b_ in book]
+    elif teach:
         with torch.no_grad():      # once more through the same visit, with all in mind that the first time left her
             p0, st2 = {k: v.detach() for k, v in p.items()}, tuple(x.detach() for x in st); aims = []
             for t, (see, a, came, e, rest, truth, on) in enumerate(book):
                 if t == 0: see = (*see[:4], q(felt))
                 lg, _, _, st2 = J.beat(p0, *see, st2, OP); w = lg.reshape(Q, A).masked_fill(rest, -1e9).softmax(1); one = torch.nn.functional.one_hot(a, A).float(); touched = (e < 3).float()[:, None]; good = (came > 0).float()[:, None]; w = torch.where(touched * good > 0, one, torch.where(touched > 0, w * (1 - one), w)); w = w / w.sum(1, keepdim=True).clamp(min=1e-6); aims.append(torch.where(LATER[:, None].expand(m, n).reshape(-1)[:, None], w, truth))
+    if teach:
         tot = 0.
         for could, w, (_, _, _, _, _, truth, on) in zip(says, aims, book): on = on * (w.sum(1) > .5).float(); loss = loss - q((could.clamp(min=-12) * w).sum(1) * on).sum(1); tot = tot + q(on).sum(1)
         loss = loss / tot.clamp(min=1); G = torch.cat([G, torch.stack([sum(q(((w * tr).sum(1)) * o).sum(1) for w, (*_, tr, o) in zip(aims, book)), sum(q(o).sum(1) for *_, o in book)])])      # how much of what the teacher says is true
@@ -36,7 +39,7 @@ def ask(p, say):
     z = {k: visit(p, [[room(k, LIVES, 515190 + 1000 * ord(k))] for _ in range(M)], None, .3)[1] for k in SEEN}; R = torch.stack([torch.stack([z[k][0] / z[k][1], z[k][2] / z[k][3]]) for k in SEEN])      # kinds, 2, copies
     if ask.base is None: ask.base = R
     d = R - ask.base; out = []
-    for m, (ks, left, t) in enumerate(ARMS): i, j = SEEN.index(left), [SEEN.index(k) for k in ks]; out.append(f'{left}/{t} {R[i, 0, m]:.2f}>{R[i, 1, m]:.3f} ({d[i, 0, m]:+.3f}>{d[i, 1, m]:+.3f}) five {R[j, 0, m].mean():.2f}>{R[j, 1, m].mean():.3f} ({d[j, 1, m].mean():+.3f})')
+    for m, (ks, left, t) in enumerate(ARMS): i, j = SEEN.index(left), [SEEN.index(k) for k in ks if k in SEEN]; out.append(f'{left}/{t}/{len(ks)} kinds {R[i, 0, m]:.2f}>{R[i, 1, m]:.3f} ({d[i, 0, m]:+.3f}>{d[i, 1, m]:+.3f}) five {R[j, 0, m].mean():.2f}>{R[j, 1, m].mean():.3f} ({d[j, 1, m].mean():+.3f})')
     print(f'{time.strftime("%H:%M")} {say}: the stair left out, looks 9-16 > 33-64 (over birth) and the five lived in | ' + ' | '.join(out), flush=True)
 ask.base = None; p = {k: v.expand(M, *v.shape[1:]).clone() for k, v in base.items()}; phi = {k: v.requires_grad_() for k, v in p.items() if k not in STILL and v.is_floating_point()}; print(time.strftime('%m-%d %H:%M'), 'birth', BIRTH, 'arms', ARMS, 'steps', STEPS, 'visits a step', N, 'rate', RATE, 'links that move', sum(v[0].numel() for v in phi.values()), flush=True); ask({k: v.detach() for k, v in p.items()}, 'at birth'); opt = torch.optim.Adam(list(phi.values()), lr=RATE); g = torch.Generator().manual_seed(int(BIRTH) + 9); t0 = time.time(); said = []
 for u in range(STEPS):

@@ -1,0 +1,24 @@
+kinds, 16 homes of 64 looks | birth 4283, memory empty | 24 lives a way, 1024 looks, dice 281 | step of the eye 0.1, back 0, the other way round from home 1000000, worth of telling kept True, teachers weighed by their spread False, kinds of two faces False, turns at every 0 homes (two halves), a view stays 1 to 2 looks, food moves 0.125, a wrong touch takes 0.1, a move is told 1 | 40 s
+names true       | wholeness 0.69 0.68 0.67 0.72 0.69 0.67 0.69 0.69 0.71 0.72 0.70 0.74 0.69 0.71 0.69 0.65 | eats 0.25 0.28 0.26 0.30 0.28 0.27 0.27 0.29 0.30 0.29 0.29 0.30 0.27 0.29 0.26 0.25 | rests 0.21 0.16 0.17 0.17 0.17 0.15 0.19 0.15 0.14 0.21 0.17 0.19 0.16 0.19 0.19 0.17 | after a move, looks with the new food before her until she takes it 3.34 2.14 3.02 2.58 2.11 2.15 2.12 2.06 2.46 1.96 2.35 1.91 2.47 2.26 2.95 2.19
+names            | wholeness 0.63 0.63 0.58 0.58 0.60 0.57 0.60 0.64 0.62 0.66 0.61 0.65 0.59 0.62 0.60 0.64 | eats 0.21 0.22 0.21 0.21 0.20 0.21 0.22 0.24 0.23 0.24 0.21 0.23 0.21 0.21 0.22 0.23 | rests 0.17 0.16 0.13 0.12 0.15 0.09 0.13 0.13 0.11 0.18 0.15 0.18 0.12 0.17 0.12 0.18 | after a move, looks with the new food before her until she takes it 2.91 1.91 3.00 3.40 2.63 3.45 2.50 2.25 2.45 2.43 3.67 2.86 3.08 2.39 2.87 2.54
+names true one   | wholeness 0.72 0.68 0.71 0.71 0.69 0.66 0.67 0.69 0.69 0.69 0.71 0.68 0.70 0.67 0.69 0.70 | eats 0.26 0.24 0.26 0.24 0.24 0.22 0.22 0.22 0.22 0.22 0.23 0.22 0.23 0.22 0.22 0.22 | rests 0.24 0.22 0.28 0.28 0.28 0.26 0.29 0.30 0.31 0.31 0.33 0.29 0.30 0.29 0.31 0.31 | after a move, looks with the new food before her until she takes it 2.87 3.11 2.60 2.82 3.21 2.98 3.46 3.07 3.58 2.96 2.94 3.08 2.84 3.45 3.14 3.14
+names one        | wholeness 0.63 0.62 0.60 0.63 0.63 0.61 0.59 0.59 0.63 0.62 0.57 0.61 0.60 0.60 0.63 0.64 | eats 0.20 0.20 0.20 0.20 0.20 0.19 0.20 0.19 0.19 0.19 0.17 0.19 0.19 0.19 0.20 0.20 | rests 0.19 0.23 0.19 0.24 0.25 0.24 0.21 0.20 0.27 0.24 0.21 0.25 0.23 0.24 0.26 0.28 | after a move, looks with the new food before her until she takes it 2.67 3.44 2.80 4.07 2.98 3.53 2.85 3.11 3.25 2.56 3.52 3.11 3.48 3.74 3.10 3.18
+one thing given once, of values she never met; then SAME kind among SAME and LIKE (chance .50; homes where the colour is the kind, where the shape is) and how often she goes to either | (named touches so far) | how much of the half that is the kind she sees, and of the other (2 2 at birth)
+  fed once, no word  names true         at the doors 0.98 0.97 0.96 0.98 0.98 0.96 0.98 0.94 0.97 0.96 0.98 0.98 0.98 0.97 0.97 0.95
+  fed once, no word  names              at the doors 0.50 0.48 0.44 0.66 0.54 0.56 0.49 0.45 0.47 0.43 0.45 0.50 0.61 0.48 0.50 0.47
+  fed once, no word  names true one     at the doors 0.98 0.97 0.96 0.98 0.98 0.96 0.98 0.94 0.97 0.96 0.98 0.98 0.98 0.97 0.97 0.95
+  fed once, no word  names one          at the doors 0.50 0.48 0.44 0.66 0.54 0.56 0.49 0.45 0.47 0.43 0.45 0.50 0.61 0.48 0.50 0.47
+  called             names true         at the doors 0.88 0.87 0.91 0.94 0.98 0.98 0.97 0.95 0.99 0.94 0.98 0.96 0.96 0.94 0.97 0.98
+  called             names              at the doors 0.59 0.46 0.56 0.51 0.55 0.59 0.62 0.50 0.41 0.51 0.46 0.49 0.44 0.48 0.45 0.47
+  called             names true one     at the doors 0.88 0.86 0.93 0.96 0.98 0.97 0.97 0.95 0.99 0.98 0.97 0.97 0.97 0.97 0.98 0.94
+  called             names one          at the doors 0.59 0.44 0.40 0.59 0.47 0.54 0.47 0.41 0.42 0.57 0.43 0.48 0.48 0.46 0.49 0.42
+  not called         names true         at the doors 0.78 0.79 0.65 0.74 0.71 0.84 0.73 0.77 0.76 0.80 0.70 0.80 0.85 0.80 0.76 0.76
+  not called         names              at the doors 0.52 0.47 0.51 0.55 0.42 0.49 0.47 0.46 0.46 0.55 0.46 0.56 0.57 0.50 0.47 0.41
+  not called         names true one     at the doors 0.78 0.79 0.67 0.73 0.70 0.84 0.75 0.77 0.79 0.81 0.72 0.83 0.83 0.82 0.76 0.77
+  not called         names one          at the doors 0.52 0.46 0.51 0.52 0.41 0.53 0.51 0.44 0.47 0.59 0.45 0.56 0.59 0.51 0.43 0.41
+40 s
+what a name is worth to her (slope), at the doors
+  names true                 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+  names                      1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+  names true one             1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+  names one                  1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00

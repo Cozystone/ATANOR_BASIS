@@ -1,0 +1,6 @@
+2026-12-30 10:46:55 begins
+4452 looks at a thing, found 0.839, lost 717   69 s
+rank among the places it would take (1 2 3 | 4 5 6 7 8 | none), found: 0.37 0.36 0.24 0.01 0.00 0.00 0.00 0.00 0.02 | lost: 0.01 0.03 0.12 0.27 0.13 0.08 0.05 0.04 0.27
+what the finder says there (above nought: something): found, quarters 1.62 4.91 4.97 5.77 | lost -2.56 -0.78 0.80 2.60 | lost, before looking back is held off -1.87 1.20 3.59 4.81 | lost and above nought 0.59; the third place it took stood at -0.03 2.12 4.30
+lost: held off by the law of looking back (worn > 1) 0.69 ; the cloth there is known and says nothing stands there 0.17 ; another thing within 28 dots 0.08, 28 to 45 0.20 ; one of its three places is 15 to 28 dots off 0.18
+2026-12-30 10:48:04 ends after 69 s

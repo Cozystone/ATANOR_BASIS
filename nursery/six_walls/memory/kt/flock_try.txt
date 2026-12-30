@@ -1,0 +1,6 @@
+turned rule: the measure of 1 births as it was kept in ['night/live/axes/pair_three_9283_18.pt'] ; childhood's surprise has a spread of 0.54 0.54 0.54 0.54 ; 0 s
+11:33 START ['flocktry', '2', '7', 'out/snap/one5_yIL892ADGHKNPRJm_9283_u300.pt'] ['㊁㊂/0/2e-5/turn*20+news', '㊁㊂/0/2e-5/turn*20+news+later', '㊁㊂/0/2e-5/turn*20+news+truth', 'w㊃/0/2e-5/turn*20+news+later*.5'] lives 24 kept at [2] share told by another than what came of it 0.00 1.00 1.00 0.50
+11:34 birth | knows (as she lives / hungry), over birth: 0 ㊁ 0.616 (+0.000) / 0.625 (+0.000) ; 1 ㊁ 0.616 (+0.000) / 0.625 (+0.000) ; 2 ㊁ 0.616 (+0.000) / 0.625 (+0.000) ; 3 w 0.635 (+0.000) / 0.643 (+0.000)
+11:34 update   1 | way 1.27 1.08 1.37 1.25 | thrown away 0 | of what is said is true 1.00 0.79 1.00 0.82, of what she would do 0.56 0.55 0.57 0.62 | lived 15.7 s, learnt 7.7 s
+11:34 after 1 | knows (as she lives / hungry), over birth: 0 ㊁ 0.628 (+0.012) / 0.649 (+0.024) ; 1 ㊁ 0.608 (-0.008) / 0.660 (+0.035) ; 2 ㊁ 0.612 (-0.004) / 0.637 (+0.012) ; 3 w 0.632 (-0.003) / 0.647 (+0.005)
+11:35 update   2 | way 2.07 1.80 2.28 1.93 | thrown away 0 | of what is said is true 1.00 0.81 1.00 0.83, of what she would do 0.59 0.60 0.60 0.61 | lived 13.9 s, learnt 7.3 s

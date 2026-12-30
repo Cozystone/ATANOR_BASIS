@@ -1,0 +1,19 @@
+"""price_value.py LIVES SEED (12-30 11:00, speech; na's narrowing (ga)): IN WHAT HOME DOES IT PAY TO KNOW WHICH HALF IS THE KIND?   No mind: two notes (what fed her last, what the word told of).   Visits of 64 looks, every visit another home.
+knobs   KT kinds, V how long a view stays (looks), COST what a wrong touch takes from the belly, HAZ how often the food moves at a meal, TOLD how often the move is told
+hands   whole (a thing is like the note if the whole look is) | half (only the half that is the kind is looked at) | none (by lot)"""
+import sys, itertools, numpy as np; N, SEED = int(sys.argv[1]), int(sys.argv[2]); r = np.random.RandomState(SEED); un = lambda x: x / np.maximum(np.linalg.norm(x, axis=-1, keepdims=True), 1e-9); i = np.arange(N); wh = lambda s: 1 - (1 - s) ** 2
+def apart(KT, near):
+    out = np.zeros((N, 0, 4))
+    for _ in range(KT): c = un(r.randn(N, 100, 4)); w = np.einsum('nkd,nmd->nkm', c, out).max(2) if out.shape[1] else np.zeros((N, 100)) - 1; j = np.where((w < near).any(1), (w < near).argmax(1), w.argmin(1)); out = np.concatenate([out, c[i, j][:, None]], 1)
+    return out
+def live(hand, KT, V, COST, HAZ, TOLD, T=64, thr=.7):
+    near = .5 if KT <= 6 else .7; k, o = apart(KT, near), apart(KT, near); see = lambda x: un(x) if hand == 'whole' else un(x[..., :4]); paint = lambda: un(un(np.concatenate([k, o[i[:, None], r.rand(N, KT).argsort(1)]], 2)) + .15 * r.randn(N, KT, 8) / 8 ** .5); ln = lambda: r.randint(V[0], V[1] + 1, N)
+    food = r.randint(0, KT, N); tab = r.rand(N, KT).argsort(1)[:, :3]; X6 = paint(); left = ln(); fed_, told, book = np.zeros((N, 8)), np.zeros((N, 8)), np.zeros((N, KT, 8)); store = np.full(N, .5); tell = np.full(N, -1); W = E = 0.
+    for t in range(T):
+        X = X6[i[:, None], tab]; on = (tell >= 0) & (np.abs(book[i, np.maximum(tell, 0)]).sum(1) > 0); told = np.where(on[:, None], book[i, np.maximum(tell, 0)], told); fit = lambda note: np.where(np.abs(note).sum(1) > 0, 1., 0.)[:, None] * (see(X) * see(note)[:, None]).sum(2); f1, f2 = fit(told), fit(fed_); have = np.abs(fed_).sum(1) > 0; none = have & (f2.max(1) < thr) & (COST > 0); a = np.where(f1.max(1) > thr, f1.argmax(1), np.where(f2.max(1) > thr, f2.argmax(1), np.where(none, 3, r.randint(0, 3, N)))); a = r.randint(0, 3, N) if hand == 'none' else a; g = np.minimum(a, 2); at = tab[i, g]; x = X[i, g]; tc = a < 3; fed = (at == food) & tc; store = np.clip(store + .3 * fed - .05 - COST * (tc & ~fed), .2, 1); W += wh(store).mean() / T; E += fed.mean() / T
+        like = lambda note: (see(x) * see(note)).sum(1) > thr; fed_ = np.where(fed[:, None], x, np.where((like(fed_) & tc)[:, None], 0, fed_)); told = np.where((like(told) & tc)[:, None], 0, told); old = np.abs(book[i, at]).sum(1) > 0; book[i, at] = np.where(tc[:, None], np.where(old[:, None], .8 * book[i, at] + .2 * x, x), book[i, at])
+        go = fed & (r.rand(N) < HAZ); q = r.rand(N, KT); q[i[:, None], tab] = -1; food = np.where(go, q.argmax(1), food); tell = np.where(go & (r.rand(N) < TOLD), food, -1); left -= 1; ch = left <= 0; tab = np.where(ch[:, None], r.rand(N, KT).argsort(1)[:, :3], tab); X6 = np.where(ch[:, None, None], paint(), X6); left = np.where(ch, ln(), left)
+    return W, E
+print('kinds, view, cost of a wrong touch, food moves, told | wholeness (meals): by lot | whole look | the half that is the kind | the half is worth')
+for KT, V, C, H, TO in ((6, (2, 6), 0., .25, 1.), (6, (2, 6), 0., .25, 0.), (6, (1, 2), 0., .25, 1.), (6, (1, 2), 0., .125, 0.), (6, (1, 2), .05, .125, 0.), (6, (1, 2), .05, .125, 1.), (6, (1, 2), .1, .125, 0.), (6, (1, 2), .1, .125, 1.), (6, (1, 1), .1, .1, 0.), (6, (1, 1), .1, .1, 1.), (6, (2, 6), .1, .125, 0.), (6, (2, 6), .1, .125, 1.)):
+    z = [live(h, KT, V, C, H, TO) for h in ('none', 'whole', 'half')]; print(f'{KT} {V} {C:g} {H:g} {TO:g} | ' + ' | '.join('%.3f (%.3f)' % q for q in z) + ' | %+.3f' % (z[2][0] - z[1][0]), flush=True)

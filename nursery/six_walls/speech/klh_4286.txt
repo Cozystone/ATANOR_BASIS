@@ -1,0 +1,44 @@
+kinds, 16 homes of 64 looks | the home child, memory empty | 24 lives a way, 1024 looks, dice 293 | step of the eye 0.1, back 0, the other way round from home 1000000, worth of telling kept True, teachers weighed by their spread False, kinds of two faces False, turns at every 0 homes (two halves), a view stays 1 to 2 looks, food moves 0.125, a wrong touch takes 0.1, a move is told 1 | 83 s
+names true       | wholeness 0.65 0.71 0.65 0.65 0.70 0.70 0.69 0.67 0.68 0.69 0.68 0.68 0.67 0.68 0.69 0.68 | eats 0.22 0.28 0.24 0.25 0.27 0.28 0.27 0.26 0.27 0.28 0.27 0.27 0.26 0.27 0.27 0.27 | rests 0.18 0.18 0.14 0.14 0.16 0.19 0.18 0.15 0.15 0.14 0.16 0.17 0.16 0.16 0.16 0.15 | after a move, looks with the new food before her until she takes it 3.57 2.36 2.51 2.35 2.07 2.77 2.38 2.79 2.47 2.02 2.22 2.39 2.36 2.29 2.22 2.41
+names guess fade | wholeness 0.64 0.62 0.62 0.62 0.64 0.66 0.64 0.63 0.68 0.63 0.65 0.65 0.63 0.69 0.69 0.65 | eats 0.23 0.22 0.23 0.22 0.25 0.25 0.24 0.22 0.26 0.22 0.24 0.23 0.24 0.29 0.27 0.26 | rests 0.15 0.14 0.12 0.13 0.13 0.16 0.14 0.16 0.17 0.15 0.16 0.17 0.14 0.15 0.16 0.12 | after a move, looks with the new food before her until she takes it 2.75 2.61 3.22 2.51 2.50 2.52 2.89 2.83 2.27 2.61 3.20 2.45 2.80 2.20 2.27 2.37
+names guess fade half | wholeness 0.62 0.64 0.66 0.61 0.65 0.64 0.63 0.64 0.65 0.65 0.67 0.63 0.65 0.66 0.66 0.64 | eats 0.21 0.24 0.24 0.22 0.24 0.23 0.22 0.23 0.24 0.24 0.24 0.23 0.24 0.24 0.24 0.25 | rests 0.15 0.15 0.19 0.12 0.16 0.17 0.15 0.15 0.16 0.17 0.19 0.14 0.15 0.19 0.18 0.14 | after a move, looks with the new food before her until she takes it 2.81 2.39 3.09 2.74 2.60 2.80 3.08 2.41 2.63 2.44 3.15 2.24 2.29 2.16 2.77 2.63
+names guess fade half strange | wholeness 0.62 0.64 0.66 0.61 0.65 0.64 0.63 0.64 0.65 0.65 0.67 0.63 0.65 0.66 0.66 0.64 | eats 0.21 0.24 0.24 0.22 0.24 0.23 0.22 0.23 0.24 0.24 0.24 0.23 0.24 0.24 0.24 0.25 | rests 0.15 0.15 0.19 0.12 0.16 0.17 0.15 0.15 0.16 0.17 0.19 0.14 0.15 0.19 0.18 0.14 | after a move, looks with the new food before her until she takes it 2.81 2.39 3.09 2.74 2.60 2.80 3.08 2.41 2.63 2.44 3.15 2.24 2.29 2.16 2.77 2.63
+names            | wholeness 0.60 0.62 0.62 0.58 0.62 0.63 0.59 0.63 0.58 0.61 0.63 0.62 0.59 0.64 0.61 0.61 | eats 0.20 0.22 0.22 0.21 0.21 0.21 0.21 0.22 0.19 0.21 0.22 0.21 0.21 0.23 0.22 0.21 | rests 0.14 0.14 0.15 0.10 0.16 0.16 0.13 0.17 0.14 0.15 0.17 0.16 0.11 0.17 0.15 0.16 | after a move, looks with the new food before her until she takes it 3.12 2.47 2.76 2.82 2.44 2.79 2.76 2.85 2.67 2.45 3.22 2.78 2.37 2.69 2.98 2.89
+loose guess fade half | wholeness 0.64 0.59 0.58 0.59 0.59 0.62 0.58 0.59 0.59 0.64 0.61 0.61 0.56 0.66 0.59 0.61 | eats 0.21 0.20 0.20 0.20 0.20 0.21 0.20 0.20 0.20 0.23 0.21 0.21 0.20 0.24 0.20 0.22 | rests 0.19 0.12 0.10 0.13 0.13 0.17 0.13 0.13 0.15 0.17 0.15 0.16 0.10 0.19 0.14 0.14 | after a move, looks with the new food before her until she takes it 2.93 2.64 3.29 4.26 2.80 3.64 3.22 3.08 3.57 3.21 3.32 2.60 3.09 2.74 3.52 2.85
+names guess one fade half | wholeness 0.62 0.63 0.66 0.61 0.64 0.65 0.61 0.65 0.62 0.61 0.63 0.62 0.68 0.63 0.64 0.61 | eats 0.21 0.19 0.21 0.19 0.22 0.23 0.21 0.23 0.22 0.21 0.22 0.21 0.25 0.20 0.22 0.20 | rests 0.15 0.25 0.28 0.18 0.21 0.21 0.17 0.18 0.17 0.15 0.18 0.17 0.21 0.19 0.19 0.17 | after a move, looks with the new food before her until she takes it 3.02 3.81 2.96 3.33 3.36 2.91 3.06 2.13 3.15 2.83 2.74 2.08 2.47 2.93 3.19 3.11
+names one        | wholeness 0.63 0.61 0.59 0.56 0.58 0.58 0.57 0.59 0.57 0.58 0.59 0.60 0.60 0.57 0.55 0.59 | eats 0.22 0.19 0.18 0.18 0.20 0.19 0.18 0.20 0.19 0.20 0.19 0.21 0.21 0.20 0.16 0.19 | rests 0.16 0.23 0.21 0.15 0.16 0.14 0.14 0.16 0.13 0.15 0.14 0.16 0.16 0.14 0.14 0.17 | after a move, looks with the new food before her until she takes it 3.00 2.98 3.21 3.97 2.95 2.92 2.31 2.60 3.07 2.67 3.26 2.45 3.24 2.83 3.23 2.54
+one thing given once, of values she never met; then SAME kind among SAME and LIKE (chance .50; homes where the colour is the kind, where the shape is) and how often she goes to either | (named touches so far) | how much of the half that is the kind she sees, and of the other (2 2 at birth)
+  fed once, no word  names true         at the doors 0.87 0.90 0.87 0.92 0.90 0.89 0.88 0.85 0.92 0.87 0.89 0.89 0.87 0.91 0.86 0.86
+  fed once, no word  names guess fade   at the doors 0.43 0.62 0.62 0.74 0.72 0.82 0.76 0.75 0.79 0.76 0.85 0.79 0.82 0.82 0.77 0.80
+  fed once, no word  names guess fade half at the doors 0.43 0.56 0.52 0.67 0.67 0.72 0.71 0.70 0.74 0.73 0.79 0.71 0.81 0.77 0.77 0.71
+  fed once, no word  names guess fade half strange at the doors 0.43 0.48 0.42 0.51 0.50 0.48 0.48 0.45 0.52 0.42 0.47 0.45 0.47 0.45 0.56 0.44
+  fed once, no word  names              at the doors 0.43 0.48 0.42 0.53 0.52 0.53 0.48 0.46 0.53 0.44 0.48 0.47 0.55 0.44 0.55 0.44
+  fed once, no word  loose guess fade half at the doors 0.43 0.50 0.45 0.56 0.58 0.60 0.55 0.60 0.62 0.59 0.58 0.59 0.65 0.59 0.61 0.56
+  fed once, no word  names guess one fade half at the doors 0.43 0.58 0.55 0.64 0.65 0.73 0.69 0.71 0.72 0.71 0.80 0.72 0.83 0.72 0.76 0.73
+  fed once, no word  names one          at the doors 0.43 0.48 0.42 0.53 0.52 0.53 0.48 0.46 0.53 0.44 0.48 0.47 0.55 0.44 0.55 0.44
+  called             names true         at the doors 0.23 0.79 0.83 0.83 0.87 0.87 0.87 0.92 0.89 0.90 0.92 0.93 0.93 0.88 0.89 0.85
+  called             names guess fade   at the doors 0.45 0.62 0.55 0.65 0.75 0.76 0.73 0.77 0.78 0.78 0.86 0.81 0.81 0.79 0.81 0.82
+  called             names guess fade half at the doors 0.45 0.52 0.51 0.62 0.66 0.63 0.71 0.74 0.72 0.74 0.75 0.76 0.84 0.76 0.78 0.77
+  called             names guess fade half strange at the doors 0.45 0.51 0.43 0.53 0.52 0.51 0.50 0.51 0.49 0.43 0.46 0.49 0.46 0.47 0.50 0.48
+  called             names              at the doors 0.45 0.54 0.44 0.52 0.48 0.47 0.51 0.48 0.53 0.45 0.49 0.50 0.48 0.50 0.51 0.49
+  called             loose guess fade half at the doors 0.45 0.50 0.42 0.43 0.50 0.47 0.41 0.38 0.51 0.43 0.54 0.36 0.41 0.40 0.48 0.45
+  called             names guess one fade half at the doors 0.45 0.51 0.60 0.62 0.70 0.68 0.72 0.74 0.70 0.68 0.71 0.76 0.77 0.73 0.77 0.71
+  called             names one          at the doors 0.45 0.53 0.49 0.53 0.53 0.47 0.50 0.53 0.50 0.47 0.48 0.50 0.49 0.51 0.51 0.50
+  not called         names true         at the doors 0.09 0.06 0.08 0.07 0.08 0.05 0.07 0.10 0.10 0.10 0.05 0.05 0.06 0.07 0.04 0.09
+  not called         names guess fade   at the doors 0.46 0.41 0.21 0.21 0.22 0.20 0.13 0.12 0.22 0.14 0.11 0.08 0.11 0.11 0.11 0.11
+  not called         names guess fade half at the doors 0.46 0.45 0.25 0.30 0.27 0.25 0.16 0.16 0.22 0.21 0.15 0.12 0.14 0.12 0.13 0.14
+  not called         names guess fade half strange at the doors 0.46 0.56 0.40 0.44 0.58 0.47 0.50 0.44 0.56 0.51 0.47 0.47 0.53 0.48 0.46 0.49
+  not called         names              at the doors 0.46 0.56 0.36 0.49 0.58 0.50 0.45 0.43 0.51 0.48 0.44 0.45 0.41 0.45 0.48 0.49
+  not called         loose guess fade half at the doors 0.46 0.50 0.37 0.41 0.49 0.39 0.32 0.29 0.39 0.35 0.30 0.26 0.26 0.28 0.33 0.31
+  not called         names guess one fade half at the doors 0.46 0.45 0.25 0.33 0.29 0.24 0.22 0.19 0.23 0.18 0.11 0.13 0.13 0.15 0.16 0.18
+  not called         names one          at the doors 0.46 0.56 0.40 0.50 0.53 0.51 0.47 0.41 0.54 0.47 0.44 0.43 0.42 0.47 0.51 0.49
+83 s
+what a name is worth to her (slope), at the doors
+  names true                 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+  names guess fade           1.00 0.88 0.88 0.87 0.88 0.89 0.86 0.84 0.85 0.88 0.85 0.84 0.85 0.87 0.89 0.86
+  names guess fade half      1.00 0.88 0.88 0.90 0.89 0.88 0.88 0.86 0.85 0.88 0.88 0.88 0.83 0.85 0.86 0.86
+  names guess fade half strange 1.00 0.88 0.88 0.90 0.89 0.88 0.88 0.86 0.85 0.88 0.88 0.88 0.83 0.85 0.86 0.86
+  names                      1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+  loose guess fade half      1.00 0.27 0.15 0.08 0.07 0.08 0.09 0.06 0.11 0.10 0.07 0.06 0.06 0.07 0.06 0.07
+  names guess one fade half  1.00 0.87 0.90 0.86 0.88 0.89 0.88 0.88 0.88 0.89 0.88 0.87 0.86 0.88 0.85 0.89
+  names one                  1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00

@@ -1,0 +1,7 @@
+2026-12-30 11:11:28 cpu_try: 96 lives a birth, 256 looks a round, a house 384 looks, one move in 6 a new life | 1 x 32 pushes of 3 lives a round, rate 0.0002, look-ahead 0.95 0.95 | MOVE HOUSES=n1/e.03/g1/d.03/c1,p3/e.03/g1/d.03/c1,p4/e.03/g1/d.03/c1,q5/e.03/g1/d.03/c1,q8/e.03/g1/d.03/c1,q12/e.03/g1/d.03/c1 | LOAD SHARE=.75 LONG=40 FELT=1 SEEN=.5 ONCE=0 BUSY=4 | dice 7 | from round 0
+e.03/g1 long 40 FELT=1 SEEN=.5 | houses n1,p3,p4,q5,q8,q12 | emptying .03 a look, hurt x .2 , belly .6 when a glass falls | 384 lives, 512 looks, covered 0.94 | reward a look mean -0.007, spread 0.062
+     homen  restless n +0.82(0.64;15,4942) p +0.33(0.08;2043,6470) q -0.02(0.06;5812,3837) || own n +1.25(0.45;13,2655) p +0.15(0.07;2180,6423) q +0.03(0.05;8108,3736)
+     4283   restless n +0.61(0.51;41,4443) p +0.04(0.07;2209,5365) q -0.07(0.05;6408,4307) || own n +0.85(0.61;20,3025) p -0.00(0.07;2385,5244) q -0.02(0.06;7585,4707)
+     4284   restless n +0.79(0.49;14,3614) p +0.22(0.07;2246,5222) q -0.06(0.05;6963,5091) || own n +0.56(0.70;27,3872) p +0.11(0.06;2784,5826) q -0.07(0.06;6917,3983)
+     4285   restless n +0.35(0.64;31,4912) p +0.25(0.08;2163,5052) q +0.02(0.05;6138,4652) || own n +1.02(1.02;14,4634) p +0.05(0.07;2638,4518) q +0.01(0.06;6664,4561)
+  look-ahead 0.95 0.95: voice of the restless by law (squares of difference over a threefold wobble, signed, four births): n +6 p +39 q -3

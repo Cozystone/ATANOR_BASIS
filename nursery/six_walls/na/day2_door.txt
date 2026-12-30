@@ -1,0 +1,5 @@
+room: waiting, place 10 of 10 (101 of 117 GB committed, card 13.0 GB)
+room: waiting, place 5 of 9 (94 of 116 GB committed, card 9.9 GB)
+room: in (93 of 116 GB committed, card 0.0 GB, need 3/0)
+tried 10:44:36
+day2 .5 0 11:18:51

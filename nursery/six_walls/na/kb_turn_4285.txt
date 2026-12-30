@@ -1,0 +1,15 @@
+kinds, 16 homes of 64 looks | birth 4285, memory empty | 32 lives a way, 1024 looks, dice 342 | step of the eye 0.1, back 0, the other way round from home 1000000, worth of telling kept True, teachers weighed by their spread False | 69 s
+names guess      | wholeness 0.77 0.78 0.79 0.80 0.76 0.79 0.83 0.82 0.77 0.76 0.79 0.83 0.76 0.82 0.80 0.79 | eats 0.22 0.24 0.26 0.28 0.24 0.26 0.29 0.28 0.23 0.27 0.26 0.30 0.25 0.29 0.27 0.26 | rests 0.07 0.03 0.04 0.04 0.03 0.04 0.04 0.04 0.05 0.05 0.04 0.03 0.03 0.04 0.04 0.05 | after a move, looks with the new food before her until she takes it 2.78 2.21 2.13 1.94 1.93 1.95 1.73 1.86 2.04 1.78 1.85 1.72 2.00 1.91 1.93 1.78
+loose guess      | wholeness 0.80 0.70 0.78 0.79 0.75 0.75 0.82 0.80 0.75 0.73 0.78 0.76 0.73 0.78 0.79 0.73 | eats 0.24 0.19 0.23 0.25 0.21 0.23 0.27 0.25 0.20 0.21 0.24 0.24 0.20 0.24 0.23 0.21 | rests 0.09 0.05 0.05 0.04 0.06 0.07 0.04 0.04 0.06 0.06 0.04 0.05 0.06 0.05 0.06 0.05 | after a move, looks with the new food before her until she takes it 2.72 3.04 2.75 2.68 2.93 2.59 2.60 2.48 2.95 2.78 2.65 2.79 2.79 2.97 2.86 2.96
+names guess one  | wholeness 0.77 0.76 0.82 0.83 0.81 0.82 0.81 0.83 0.81 0.81 0.81 0.81 0.80 0.81 0.77 0.79 | eats 0.22 0.23 0.27 0.28 0.26 0.27 0.26 0.28 0.25 0.28 0.25 0.28 0.25 0.26 0.26 0.24 | rests 0.06 0.02 0.03 0.05 0.04 0.06 0.05 0.06 0.06 0.06 0.06 0.05 0.05 0.07 0.05 0.06 | after a move, looks with the new food before her until she takes it 2.69 2.54 2.00 1.90 2.03 1.89 1.96 2.02 2.06 1.86 1.68 2.01 1.84 2.31 2.03 2.07
+one thing given once, of values she never met; then SAME kind among SAME and LIKE (chance .50; homes where the colour is the kind, where the shape is) and how often she goes to either | (named touches so far) | how much of the half that is the kind she sees, and of the other (2 2 at birth)
+  fed once, no word  names guess        at the doors 0.56 0.65 0.59 0.59 0.68 0.76 0.68 0.71 0.68 0.66 0.72 0.73 0.78 0.66 0.80 0.77
+  fed once, no word  loose guess        at the doors 0.56 0.60 0.43 0.47 0.54 0.59 0.49 0.58 0.48 0.56 0.56 0.55 0.61 0.47 0.58 0.53
+  fed once, no word  names guess one    at the doors 0.56 0.65 0.62 0.52 0.59 0.67 0.58 0.63 0.62 0.58 0.63 0.60 0.67 0.56 0.53 0.62
+  called             names guess        at the doors 0.54 0.53 0.56 0.59 0.60 0.64 0.63 0.67 0.66 0.68 0.68 0.70 0.68 0.71 0.71 0.71
+  called             loose guess        at the doors 0.54 0.51 0.56 0.50 0.47 0.49 0.53 0.46 0.51 0.49 0.47 0.47 0.50 0.52 0.51 0.49
+  called             names guess one    at the doors 0.54 0.47 0.53 0.55 0.54 0.59 0.56 0.59 0.58 0.57 0.60 0.60 0.59 0.59 0.61 0.59
+  not called         names guess        at the doors 0.52 0.42 0.33 0.35 0.29 0.29 0.37 0.22 0.26 0.26 0.21 0.23 0.20 0.26 0.28 0.20
+  not called         loose guess        at the doors 0.52 0.48 0.48 0.52 0.43 0.43 0.63 0.41 0.42 0.49 0.45 0.42 0.50 0.52 0.45 0.41
+  not called         names guess one    at the doors 0.52 0.41 0.35 0.43 0.37 0.36 0.47 0.29 0.37 0.38 0.33 0.38 0.37 0.36 0.36 0.32
+69 s

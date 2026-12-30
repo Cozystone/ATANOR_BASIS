@@ -1,0 +1,7 @@
+"""(lead, 12-30 11:29)  dose_led.py with one thing more: what is silent in the brain that comes in stays silent (its wires to the choosing hand are held at nothing while all the rest learns)."""
+import sys; T_ = open('night/calm/dose_led.py', encoding='utf-8').read(); a_ = "exec(compile(S_, 'night/calm/far.py+several', 'exec'), globals())"; assert T_.count(a_) == 1
+b_ = '''S_ = one_(S_, "start = th.clone()\\n", "start = th.clone(); SILENT = torch.zeros_like(th, dtype=torch.bool); [SILENT[m].__setitem__(slice(*E.OFF[k][:2]), True) for m in range(M) for k in ('read.weight', 'read2.weight', 'bank.read') if float(th[m, slice(*E.OFF[k][:2])].abs().sum()) == 0]; print('silent wires', SILENT.sum(1).tolist(), flush=True)\\n")
+S_ = one_(S_, "if TURN: TURN.step(th, d, turn_ * LR, count=e_ == 0, floor=V0)", "d.masked_fill_(SILENT, 0.)\\n            if TURN: TURN.step(th, d, turn_ * LR, count=e_ == 0, floor=V0)")
+S_ = one_(S_, "opt.step(th, d, LRA)", "opt.step(th, d, LRA); th.masked_fill_(SILENT, 0.)")
+'''
+exec(compile(T_.replace(a_, b_ + a_), 'night/calm/dose_led.py+less', 'exec'), globals())

@@ -1,0 +1,1 @@
+12-30 10:26 birth 4283 arms [('㊁㊂㊃㊄㊅', '㊀', 'truth'), ('㊁㊂㊃㊄㊅', '㊀', 'later'), ('㊀㊁㊃㊄㊅', '㊂', 'truth'), ('㊀㊁㊃㊄㊅', '㊂', 'later'), ('㊀㊁㊂㊃㊄', '㊅', 'truth'), ('㊀㊁㊂㊃㊄', '㊅', 'later')] steps 144 visits a step 32 rate 0.0005 links that move 283409

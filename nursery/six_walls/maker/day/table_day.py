@@ -19,6 +19,8 @@ class Table(I.Base):
         miss = (s.r(s.n) > s.HAND) & (a < K); a = torch.where(miss, torch.where(s.r(s.n) < .5, s.ri(K, s.n), torch.full_like(a, K)), a); return torch.where((a < K) & ~s.there[s.i, a.clamp(max=K - 1)], torch.full_like(a, K), a)
     def step(s, a):
         near = s.near; out = super().step(a); e = out[1]; s.met = torch.where(e < K, near[s.i, e.clamp(max=K - 1)], torch.full_like(s.met, -1)); s.turned = (s.r(s.n) < s.HAZ) & (e < K); s.role = torch.where(s.turned[:, None], (s.role + 1 + s.ri(2, s.n)[:, None]) % 3, s.role); return out
+    def true(s, felt, look, e, a):      # (12-30 11:15) a hand that went to a place and met nothing: 'I went there and felt nothing' (the place, nought), as in the childhood rooms ; until then it was written as 'I rested' (e = 3, found by life: that number is the mark of a rest).  Frozen births, plain table: eats .538 -> .551, eight of eight up (bench/two_in/v1_vain.txt)
+        v = (a < K) & (e == K) & (look[s.i, a.clamp(max=K - 1)].abs().sum(1) > 0); felt = felt.clone(); felt[v, 8:12] = torch.eye(4, device=DEV, dtype=felt.dtype)[a[v]]; return felt
 class Clean(Table):
     def start(s): super().start(); s.code = s.looks(3); s.at = s.order()
     def seen(s): return s.code[s.i[:, None], s.at], s.at

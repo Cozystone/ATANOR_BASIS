@@ -8,7 +8,7 @@ S0 = 'WORK/'
 for p_ in (S0 + 'nursery', S0 + 'nursery/fast9', S0 + 'nursery/gates', S0 + 'nursery/body', S0 + 'maker/day'): p_ in sys.path or sys.path.insert(0, p_)
 import plain_5 as J, infant2 as I, table_day as Td
 from torch.nn import functional as F
-OP, K, A, DEV = 1901858568, I.K, I.A, I.DEV
+OP, K, A, DEV = 1901858568, I.K, I.A, I.DEV; TRUE = os.environ.get('TRUE', '0') == '1'      # TRUE=1: a hand that met nothing says so (table_day.Table.true) ; left out: 'I rested', as in everything read before 12-30 11:15
 BIRTHS = [S0 + f'nursery/out/snap/one5_yIL892ADGHKNPRJm_{b}_u300.pt' for b in (4286, 4283, 4284, 4285)]      # in the order of the lived copies
 def stack(files):      # files of one brain each, or lists of brains -> one stack
     q = []
@@ -37,7 +37,7 @@ def exam(p, bank='see', letter='상', n=128, visits=3, seed=5, hand=None, floor=
             t_ = h >= 0; f_ = t_ & (sv > 0); hk = F.one_hot(h.clamp(min=0), 3).bool()
             if hand == 'knows': pt = torch.where(sv > .01, 0, torch.where(sv < -.01, 2, 1)); fit = (PERM.T[h.clamp(min=0)] == pt[:, None]).float(); q_ = BL * fit; q_ = torch.where(q_.sum(1, keepdim=True) > 0, q_ / q_.sum(1, keepdim=True).clamp(min=1e-9), 1 / 6.); q2 = 7 / 8 * q_; [q2.scatter_add_(1, NEXT[c][None].expand(N, 6), q_ / 16) for c in (0, 1)]; BL = torch.where(t_[:, None], q2, BL)
             if hand == 'names': feds = torch.where(f_, h, torch.where(t_ & (h == feds), -1, feds)); val = torch.where(f_[:, None], torch.zeros_like(val), val | (hk & t_[:, None])); val = torch.where(val.all(1, keepdim=True), hk, val)
-            full_ = bad.all(1) | ((bad | hk).all(1) & ~bad[ix, h.clamp(min=0)]); bad = torch.where(f_[:, None], torch.zeros_like(bad), torch.where((t_ & full_)[:, None], hk, bad | (hk & t_[:, None]))); fed = torch.where(f_, h, fed); felt = J.felt_of(look, e, a, sv, al.float())
+            full_ = bad.all(1) | ((bad | hk).all(1) & ~bad[ix, h.clamp(min=0)]); bad = torch.where(f_[:, None], torch.zeros_like(bad), torch.where((t_ & full_)[:, None], hk, bad | (hk & t_[:, None]))); fed = torch.where(f_, h, fed); felt = J.felt_of(look, e, a, sv, al.float()); felt = w.true(felt, look, e, a) if TRUE else felt
         store = w.store.clone()
     exam.curve = (cur / (n * visits)).cpu(); q = s_ / (n * 64 * visits); c = C[..., 1] / C[..., 0].clamp(min=1); return torch.cat([q[:, :3], c, q[:, 3:]], 1).cpu(), C[..., 0].cpu()
 PERM = torch.tensor([[0, 1, 2], [1, 2, 0], [2, 0, 1], [0, 2, 1], [2, 1, 0], [1, 0, 2]], device=DEV); NEXT = torch.tensor([[next(j for j in range(6) if (PERM[j] == (PERM[i] + c) % 3).all()) for i in range(6)] for c in (1, 2)], device=DEV)      # PERM: which part each thing has ; NEXT: where the six go when all turn by one, by two

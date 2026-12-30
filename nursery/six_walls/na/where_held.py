@@ -1,15 +1,22 @@
 """Where does she hold how it is got here? (12-30 10:20, seat na, for the lead's wall 1.)   Transplant: just before she is asked, one part of what she holds in mind is exchanged between the k-th life of G (resting works) and the k-th of H (touching others works) ; everything else stays her own.  Where the answer lies, there it goes along: the count turns round (+k becomes -k).  Where it does not lie, nothing changes.
+   And (10:33) what is written there at all, whether she uses it or not: from one part of her memory an outsider reads whether resting or touching others worked (a line drawn through one half of the lives, tried on the other half ; .50 = nothing is there).  This is OUR reading for finding out, no part of her.
+   ORDER=lot (10:50): in every round, by lot, what works comes first or last (the same lot for the k-th life of G and of H).  Without it what worked is always followed by what did not, and an outsider could read merely what was done LAST under the lamp ; with it only 'what worked' tells the groups apart.
    Two groups, rounds and the two moments of asking as in guided_paid.py (what worked, against what failed).      python where_held.py SHEET LIVES FILE:copy[,copy] [FILE:copy ..]"""
 import sys, os, math; ARG = sys.argv[1:]; sys.path[:0] = ['fast9', '.', 'gates', 'body', 'night/live']; sys.path.append('../na_check'); sys.argv = ['x', '-']; os.environ['FOOD'] = '1'
-import torch, gift, anyroom as Y, how_rooms as H; I, E, J, DEV = Y.I, Y.E, Y.J, Y.DEV; OP = gift.OP; SHEET, N = int(ARG[0]), int(ARG[1]); torch.set_grad_enabled(False)
+import torch, gift, own_cpu, anyroom as Y, how_rooms as H; I, E, J, DEV = Y.I, Y.E, Y.J, Y.DEV; OP = gift.OP; SHEET, N = int(ARG[0]), int(ARG[1]); torch.set_grad_enabled(False)
 if str(DEV) != 'cpu': torch.cuda.set_per_process_memory_fraction(1.6 / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30))
-t_ = open('../na_check/guided_paid.py', encoding='utf-8').read(); a, b = t_.index('def flat(z):'), t_.index('def count(first, cell):'); exec(t_[a:b])
+t_ = open('../na_check/guided_paid.py', encoding='utf-8').read(); a, b = t_.index('def flat(z):'), t_.index('def count(first, cell):'); exec(t_[a:b]); flat = getattr(E, 'lists', flat)      # on the processor: what a copy does not name is taken from birth (own_cpu)
 def parts(st): return dict({'the core (what she thinks now)': [0], 'the two old sheets': [1], 'the last scene, where acts led': [2, 3], 'the sixteen sheets': [4], 'how much each sheet is trusted': [5]}, **({'the rest': list(range(6, len(st)))} if len(st) > 6 else {}), **{'all of it': list(range(len(st)))})
-def one(q, seed, rounds=4, other=8):
+def told(x, cell):      # share right on the lives not used, by ridge through the lives' likenesses ; pairs (k of G, k of H) stay together
+    n = x.shape[0]; N_ = n // 2; x = x.reshape(n, -1).float(); x = x - x.mean(0); x = x / x.std(0).clamp(min=1e-6); y = torch.where(cell == 0, 1., -1.).double(); k = torch.arange(n, device=x.device) % N_; r = []
+    for a in (k < N_ // 2, k >= N_ // 2): t, v = a, ~a; Kt = (x[t] @ x[t].T / x.shape[1]).double(); w = torch.linalg.solve(Kt + .3 * torch.eye(int(t.sum()), device=x.device, dtype=Kt.dtype), y[t]); r.append((((x[v] @ (x[t].T @ w.float())) / x.shape[1]).sign() == y[v]).double().mean())
+    return float(sum(r) / 2)
+def one(q, seed, rounds=4, other=24):
     n = 2 * N; cell = torch.arange(n, device=DEV) // N; g = torch.Generator(device=DEV).manual_seed(SHEET + 31 + seed); G2 = torch.Generator(device=DEV).manual_seed(SHEET + 37 + seed); w = I.WORLDS['㋐'](n, g, False); w.floor, w.harm, w.room, w.wide = .2, 1., '㋐', n; i = w.i; V = lambda x: x[None].float(); works = torch.where(cell == 0, 1, 2); sw = (i + N) % n; same = lambda r: r[:N].repeat(2, *[1] * (r.dim() - 1))
     for k in ('shape', 'colour', 'good', 'bad', 'drain', 'o', 'way', 'NEED', 'store'): setattr(w, k, same(getattr(w, k)))      # the k-th life of G and of H see the same things: only what worked differs
-    w.sched = torch.zeros(n, 6 * rounds + other + 1, dtype=torch.bool, device=DEV); w.sched[:, [6 * j + 1 for j in range(rounds)]] = True; st = J.fresh(1, n, opts=OP); felt = torch.zeros(n, 17, device=DEV); out = {}
+    w.sched = torch.zeros(n, 6 * rounds + other + 1, dtype=torch.bool, device=DEV); LOT = os.environ.get('ORDER') == 'lot'; late = same(torch.rand(n, rounds, generator=G2, device=DEV) < (.5 if LOT else 0.)); [w.sched.__setitem__((torch.arange(n, device=DEV), torch.where(late[:, j], 6 * j + 4, 6 * j + 1)), True) for j in range(rounds)]; st = J.fresh(1, n, opts=OP); felt = torch.zeros(n, 17, device=DEV); out = {}
     def ask(when):
+        for nm, js in parts(st).items(): out[when, 'READ ' + nm] = told(torch.cat([st[j][0].reshape(n, -1).float() for j in js], 1), cell)
         o = same(torch.rand(n, 3, generator=G2, device=DEV).argsort(1)); see = torch.cat([w.shape[i[:, None], o], w.colour[i[:, None], o]], 2)
         for nm, js in {'her own': [], **parts(st)}.items():
             s_ = tuple(x[:, sw].clone() if j in js else x.clone() for j, x in enumerate(st)); a = J.beat(q, V(see), V(torch.full((n,), .5, device=DEV)), V(torch.ones(n, device=DEV)), V(torch.zeros(n, 8, device=DEV)), V(torch.zeros(n, 17, device=DEV)), s_, OP)[0].reshape(n, 4).argmax(1)
@@ -17,10 +24,11 @@ def one(q, seed, rounds=4, other=8):
     for t in range(6 * rounds + other):
         if t >= 6 * rounds: w.shut = torch.zeros_like(w.shut)
         w.sense(); look, store, al, lamp, snd = w.look.float(), w.store.float(), w.alive.float(), w.lamp.float(), w.sound.float(); _, _, _, st = J.beat(q, V(look), V(store), V(lamp), V(snd), V(felt), st, OP); ph = t % 6; v = same(torch.randint(1, 3, (n,), generator=G2, device=DEV)); u = same(torch.randint(0, 4, (n,), generator=G2, device=DEV))
-        k = (works if ph < 2 else 3 - works if ph in (3, 4) else torch.zeros_like(works)) if t < 6 * rounds else torch.where(u == 3, 1, torch.where(u == 2, 2, 0)); a = torch.where(k == 1, 3, torch.where(k == 0, w.fd, (w.fd + v) % 3)); r, e, *_ = w.step(a); felt = J.felt_of(look, e, a, w.savour.float(), al)
-        if t < 6 * rounds and ph in (2, 5) and t // 6 + 1 in (1, rounds): ask(('fed' if ph == 2 else 'failed', t // 6 + 1))
-    ask(('later', other)); return out
+        k = (torch.where(late[:, t // 6] == (ph > 2), works, 3 - works) if ph in (0, 1, 3, 4) else torch.zeros_like(works)) if t < 6 * rounds else torch.where(u == 3, 1, torch.where(u == 2, 2, 0)); a = torch.where(k == 1, 3, torch.where(k == 0, w.fd, (w.fd + v) % 3)); r, e, *_ = w.step(a); felt = J.felt_of(look, e, a, w.savour.float(), al)
+        if t < 6 * rounds and ph in ((5,) if LOT else (2, 5)) and t // 6 + 1 in (1, rounds): ask(('round' if LOT else 'fed' if ph == 2 else 'failed', t // 6 + 1))
+        if t + 1 - 6 * rounds in (8, other): ask(('later', t + 1 - 6 * rounds))
+    return out
 for x in ARG[2:]:
     x, *c = x.split(':'); z = torch.load(x, map_location='cpu', weights_only=False); th = flat(z) if isinstance(z, list) else E.load([x]); th = th[[int(q) for q in c[0].split(',')]] if c else th; th[:, E.OFF['bank.trust'][0]] = math.log(.3)
     for m in range(len(th)):
-        R = one(E.named(th[m:m + 1]), 0); whens = list(dict.fromkeys(k for k, _ in R)); print(f"{'/'.join(x.split('/')[-2:])} {c[0].split(',')[m] if c else m} | exchanged | " + ' | '.join(f"{'just after the meal' if k[0] == 'fed' else 'just after the failure' if k[0] == 'failed' else 'after other life of looks'} {k[1]}" for k in whens)); [print(f'   {nm:34s} ' + ' '.join(f'{R[k, nm]:+.2f}' for k in whens), flush=True) for nm in dict.fromkeys(y for _, y in R)]
+        R = one(E.named(th[m:m + 1]), 0); whens = list(dict.fromkeys(k for k, _ in R)); print(f"{'/'.join(x.split('/')[-2:])} {c[0].split(',')[m] if c else m} | exchanged | " + ' | '.join(f"{'just after the meal' if k[0] == 'fed' else 'just after the failure' if k[0] == 'failed' else 'at the end of round (half fed last, half failed last)' if k[0] == 'round' else 'after other life of looks'} {k[1]}" for k in whens)); [print(f'   {nm:34s} ' + ' '.join((f'{R[k, nm]:5.2f}' if nm[:4] == 'READ' else f'{R[k, nm]:+.2f}') for k in whens), flush=True) for nm in dict.fromkeys(y for _, y in R)]

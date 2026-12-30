@@ -1,0 +1,88 @@
+== FOOD (fed once, no word) | SAME among SAME and LIKE, chance .50, at the door of home 1 .. 16
+names guess        4286 | 0.50 0.57 0.59 0.59 0.60 0.63 0.67 0.66 0.70 0.63 0.69 0.68 0.68 0.72 0.72 0.72 | homes 1-2 0.54, late 0.69 (+- 0.01) | late, kind in the first half 0.67, in the last 0.71
+names guess        4283 | 0.51 0.57 0.56 0.65 0.68 0.69 0.78 0.71 0.72 0.75 0.74 0.78 0.82 0.81 0.80 0.78 | homes 1-2 0.54, late 0.78 (+- 0.01) | late, kind in the first half 0.77, in the last 0.78
+names guess        4284 | 0.53 0.57 0.60 0.67 0.68 0.72 0.71 0.71 0.82 0.78 0.77 0.81 0.77 0.79 0.81 0.83 | homes 1-2 0.55, late 0.80 (+- 0.01) | late, kind in the first half 0.79, in the last 0.80
+names guess        4285 | 0.49 0.61 0.67 0.64 0.60 0.72 0.66 0.71 0.72 0.72 0.73 0.76 0.72 0.74 0.67 0.68 | homes 1-2 0.55, late 0.72 (+- 0.02) | late, kind in the first half 0.74, in the last 0.68
+loose guess        4286 | 0.50 0.54 0.55 0.49 0.50 0.54 0.52 0.49 0.54 0.51 0.57 0.53 0.54 0.52 0.53 0.56 | homes 1-2 0.52, late 0.54 (+- 0.01) | late, kind in the first half 0.52, in the last 0.55
+loose guess        4283 | 0.51 0.52 0.42 0.54 0.46 0.48 0.56 0.51 0.51 0.52 0.50 0.53 0.60 0.53 0.58 0.50 | homes 1-2 0.51, late 0.53 (+- 0.01) | late, kind in the first half 0.54, in the last 0.53
+loose guess        4284 | 0.53 0.50 0.50 0.53 0.48 0.52 0.48 0.50 0.59 0.53 0.50 0.54 0.52 0.54 0.51 0.55 | homes 1-2 0.51, late 0.53 (+- 0.01) | late, kind in the first half 0.53, in the last 0.54
+loose guess        4285 | 0.49 0.57 0.59 0.48 0.44 0.65 0.57 0.58 0.56 0.59 0.54 0.60 0.52 0.59 0.53 0.61 | homes 1-2 0.53, late 0.56 (+- 0.02) | late, kind in the first half 0.59, in the last 0.54
+deaf guess         4286 | 0.50 0.54 0.52 0.49 0.50 0.54 0.54 0.55 0.56 0.49 0.56 0.53 0.56 0.57 0.57 0.57 | homes 1-2 0.52, late 0.55 (+- 0.01) | late, kind in the first half 0.55, in the last 0.55
+deaf guess         4283 | 0.51 0.52 0.45 0.52 0.49 0.50 0.55 0.51 0.52 0.53 0.50 0.52 0.60 0.58 0.58 0.55 | homes 1-2 0.52, late 0.55 (+- 0.01) | late, kind in the first half 0.55, in the last 0.55
+deaf guess         4284 | 0.53 0.51 0.50 0.55 0.51 0.54 0.51 0.50 0.62 0.57 0.54 0.60 0.55 0.56 0.57 0.61 | homes 1-2 0.52, late 0.58 (+- 0.01) | late, kind in the first half 0.59, in the last 0.57
+deaf guess         4285 | 0.49 0.53 0.55 0.49 0.48 0.60 0.58 0.60 0.49 0.54 0.49 0.53 0.60 0.58 0.53 0.60 | homes 1-2 0.51, late 0.54 (+- 0.02) | late, kind in the first half 0.59, in the last 0.49
+names              4286 | 0.50 0.54 0.52 0.46 0.48 0.51 0.49 0.52 0.53 0.48 0.50 0.51 0.49 0.52 0.50 0.54 | homes 1-2 0.52, late 0.51 (+- 0.01) | late, kind in the first half 0.50, in the last 0.52
+names              4283 | 0.51 0.52 0.44 0.50 0.46 0.47 0.54 0.49 0.47 0.49 0.46 0.49 0.56 0.51 0.50 0.47 | homes 1-2 0.52, late 0.50 (+- 0.01) | late, kind in the first half 0.49, in the last 0.50
+names              4284 | 0.53 0.50 0.49 0.53 0.48 0.50 0.46 0.48 0.56 0.51 0.49 0.52 0.49 0.49 0.50 0.53 | homes 1-2 0.51, late 0.51 (+- 0.01) | late, kind in the first half 0.52, in the last 0.50
+names              4285 | 0.49 0.54 0.55 0.48 0.46 0.58 0.54 0.57 0.53 0.46 0.50 0.49 0.53 0.51 0.49 0.62 | homes 1-2 0.52, late 0.51 (+- 0.02) | late, kind in the first half 0.57, in the last 0.45
+note names guess   4286 | 0.42 0.52 0.58 0.59 0.62 0.66 0.59 0.62 0.70 0.65 0.71 0.67 0.69 0.72 0.66 0.78 | homes 1-2 0.47, late 0.70 (+- 0.01) | late, kind in the first half 0.71, in the last 0.69
+note names guess   4283 | 0.42 0.53 0.53 0.60 0.63 0.62 0.61 0.62 0.68 0.62 0.66 0.67 0.70 0.72 0.68 0.71 | homes 1-2 0.48, late 0.68 (+- 0.01) | late, kind in the first half 0.68, in the last 0.69
+note names guess   4284 | 0.42 0.54 0.58 0.62 0.61 0.58 0.62 0.64 0.69 0.65 0.71 0.70 0.67 0.69 0.69 0.71 | homes 1-2 0.48, late 0.69 (+- 0.01) | late, kind in the first half 0.69, in the last 0.69
+note names guess   4285 | 0.42 0.52 0.59 0.60 0.65 0.61 0.58 0.65 0.66 0.66 0.64 0.72 0.66 0.67 0.68 0.76 | homes 1-2 0.47, late 0.68 (+- 0.01) | late, kind in the first half 0.68, in the last 0.69
+note deaf guess    4286 | 0.42 0.49 0.54 0.57 0.57 0.52 0.48 0.53 0.55 0.54 0.52 0.53 0.52 0.57 0.51 0.57 | homes 1-2 0.46, late 0.54 (+- 0.01) | late, kind in the first half 0.55, in the last 0.53
+note deaf guess    4283 | 0.42 0.51 0.50 0.55 0.54 0.47 0.47 0.51 0.56 0.48 0.52 0.55 0.55 0.52 0.48 0.52 | homes 1-2 0.46, late 0.52 (+- 0.01) | late, kind in the first half 0.52, in the last 0.53
+note deaf guess    4284 | 0.42 0.52 0.52 0.58 0.54 0.50 0.51 0.53 0.54 0.54 0.55 0.54 0.52 0.56 0.53 0.55 | homes 1-2 0.47, late 0.54 (+- 0.01) | late, kind in the first half 0.54, in the last 0.53
+note deaf guess    4285 | 0.42 0.49 0.54 0.56 0.56 0.52 0.50 0.55 0.54 0.55 0.53 0.54 0.55 0.54 0.50 0.56 | homes 1-2 0.45, late 0.54 (+- 0.01) | late, kind in the first half 0.54, in the last 0.54
+== CALL (named once, called) | SAME among SAME and LIKE, chance .50, at the door of home 1 .. 16
+names guess        4286 | 0.52 0.52 0.56 0.61 0.63 0.64 0.65 0.63 0.66 0.65 0.68 0.69 0.69 0.71 0.72 0.70 | homes 1-2 0.52, late 0.69 (+- 0.01) | late, kind in the first half 0.69, in the last 0.69
+names guess        4283 | 0.51 0.54 0.53 0.66 0.65 0.70 0.77 0.67 0.75 0.75 0.75 0.76 0.79 0.79 0.79 0.79 | homes 1-2 0.52, late 0.77 (+- 0.01) | late, kind in the first half 0.76, in the last 0.78
+names guess        4284 | 0.49 0.50 0.51 0.60 0.60 0.66 0.69 0.68 0.75 0.76 0.77 0.79 0.75 0.76 0.81 0.80 | homes 1-2 0.50, late 0.77 (+- 0.01) | late, kind in the first half 0.77, in the last 0.77
+names guess        4285 | 0.49 0.51 0.53 0.60 0.61 0.64 0.63 0.63 0.66 0.71 0.69 0.71 0.75 0.70 0.72 0.73 | homes 1-2 0.50, late 0.71 (+- 0.01) | late, kind in the first half 0.70, in the last 0.72
+loose guess        4286 | 0.52 0.52 0.49 0.46 0.53 0.52 0.57 0.50 0.53 0.50 0.48 0.45 0.49 0.51 0.50 0.53 | homes 1-2 0.52, late 0.50 (+- 0.01) | late, kind in the first half 0.50, in the last 0.50
+loose guess        4283 | 0.51 0.52 0.47 0.52 0.46 0.49 0.52 0.50 0.46 0.48 0.48 0.51 0.57 0.53 0.53 0.47 | homes 1-2 0.51, late 0.50 (+- 0.01) | late, kind in the first half 0.51, in the last 0.50
+loose guess        4284 | 0.49 0.48 0.53 0.53 0.52 0.51 0.46 0.52 0.54 0.53 0.49 0.55 0.53 0.51 0.49 0.55 | homes 1-2 0.48, late 0.52 (+- 0.01) | late, kind in the first half 0.52, in the last 0.53
+loose guess        4285 | 0.49 0.52 0.51 0.49 0.49 0.47 0.54 0.54 0.53 0.49 0.49 0.55 0.50 0.52 0.48 0.49 | homes 1-2 0.50, late 0.51 (+- 0.01) | late, kind in the first half 0.51, in the last 0.50
+deaf guess         4286 | 0.48 0.46 0.47 0.46 0.45 0.45 0.46 0.49 0.41 0.45 0.43 0.44 0.43 0.43 0.49 0.40 | homes 1-2 0.47, late 0.43 (+- 0.01) | late, kind in the first half 0.41, in the last 0.45
+deaf guess         4283 | 0.49 0.53 0.50 0.50 0.46 0.51 0.54 0.50 0.49 0.51 0.51 0.51 0.55 0.54 0.51 0.52 | homes 1-2 0.51, late 0.52 (+- 0.01) | late, kind in the first half 0.52, in the last 0.52
+deaf guess         4284 | 0.51 0.50 0.51 0.51 0.53 0.47 0.49 0.51 0.40 0.43 0.45 0.45 0.45 0.50 0.47 0.44 | homes 1-2 0.50, late 0.45 (+- 0.02) | late, kind in the first half 0.43, in the last 0.46
+deaf guess         4285 | 0.45 0.52 0.46 0.47 0.50 0.48 0.46 0.48 0.48 0.43 0.45 0.42 0.40 0.43 0.47 0.42 | homes 1-2 0.48, late 0.44 (+- 0.01) | late, kind in the first half 0.46, in the last 0.41
+names              4286 | 0.52 0.49 0.54 0.50 0.50 0.49 0.52 0.49 0.53 0.49 0.52 0.51 0.50 0.50 0.48 0.50 | homes 1-2 0.51, late 0.50 (+- 0.01) | late, kind in the first half 0.52, in the last 0.49
+names              4283 | 0.51 0.48 0.43 0.52 0.48 0.48 0.52 0.45 0.47 0.49 0.47 0.50 0.54 0.50 0.51 0.46 | homes 1-2 0.49, late 0.49 (+- 0.01) | late, kind in the first half 0.48, in the last 0.50
+names              4284 | 0.49 0.50 0.50 0.53 0.46 0.52 0.53 0.50 0.54 0.53 0.51 0.51 0.48 0.50 0.52 0.50 | homes 1-2 0.50, late 0.51 (+- 0.01) | late, kind in the first half 0.52, in the last 0.51
+names              4285 | 0.49 0.52 0.51 0.49 0.50 0.52 0.47 0.47 0.49 0.47 0.52 0.52 0.51 0.47 0.51 0.52 | homes 1-2 0.50, late 0.50 (+- 0.01) | late, kind in the first half 0.50, in the last 0.50
+note names guess   4286 | 0.48 0.56 0.55 0.54 0.65 0.69 0.65 0.59 0.68 0.66 0.73 0.67 0.73 0.79 0.70 0.76 | homes 1-2 0.52, late 0.71 (+- 0.02) | late, kind in the first half 0.74, in the last 0.69
+note names guess   4283 | 0.48 0.57 0.51 0.57 0.64 0.64 0.64 0.64 0.66 0.65 0.70 0.67 0.70 0.78 0.69 0.70 | homes 1-2 0.52, late 0.69 (+- 0.01) | late, kind in the first half 0.71, in the last 0.68
+note names guess   4284 | 0.48 0.58 0.55 0.56 0.67 0.61 0.67 0.65 0.73 0.66 0.71 0.68 0.71 0.76 0.70 0.66 | homes 1-2 0.53, late 0.70 (+- 0.01) | late, kind in the first half 0.69, in the last 0.71
+note names guess   4285 | 0.48 0.56 0.54 0.56 0.68 0.63 0.64 0.63 0.67 0.69 0.70 0.72 0.69 0.71 0.75 0.68 | homes 1-2 0.52, late 0.70 (+- 0.01) | late, kind in the first half 0.71, in the last 0.69
+note deaf guess    4286 | 0.49 0.56 0.49 0.49 0.57 0.51 0.52 0.50 0.52 0.53 0.53 0.51 0.53 0.57 0.52 0.49 | homes 1-2 0.52, late 0.52 (+- 0.01) | late, kind in the first half 0.53, in the last 0.52
+note deaf guess    4283 | 0.49 0.56 0.49 0.49 0.57 0.51 0.52 0.50 0.52 0.53 0.53 0.51 0.53 0.57 0.52 0.49 | homes 1-2 0.52, late 0.52 (+- 0.01) | late, kind in the first half 0.53, in the last 0.52
+note deaf guess    4284 | 0.49 0.56 0.49 0.49 0.57 0.51 0.52 0.50 0.52 0.53 0.53 0.51 0.53 0.57 0.52 0.49 | homes 1-2 0.52, late 0.52 (+- 0.01) | late, kind in the first half 0.53, in the last 0.52
+note deaf guess    4285 | 0.49 0.56 0.49 0.49 0.57 0.51 0.52 0.50 0.52 0.53 0.53 0.51 0.53 0.57 0.52 0.49 | homes 1-2 0.52, late 0.52 (+- 0.01) | late, kind in the first half 0.53, in the last 0.52
+== the same, not called | SAME among SAME and LIKE, chance .50, at the door of home 1 .. 16
+names guess        4286 | 0.50 0.45 0.39 0.37 0.34 0.31 0.29 0.29 0.26 0.28 0.24 0.20 0.22 0.25 0.21 0.20 | homes 1-2 0.48, late 0.23 (+- 0.01) | late, kind in the first half 0.23, in the last 0.24
+names guess        4283 | 0.52 0.51 0.54 0.59 0.58 0.60 0.61 0.58 0.61 0.62 0.55 0.60 0.62 0.61 0.65 0.61 | homes 1-2 0.52, late 0.61 (+- 0.01) | late, kind in the first half 0.60, in the last 0.62
+names guess        4284 | 0.53 0.47 0.47 0.45 0.41 0.40 0.41 0.38 0.39 0.39 0.48 0.42 0.34 0.40 0.36 0.36 | homes 1-2 0.50, late 0.39 (+- 0.02) | late, kind in the first half 0.38, in the last 0.41
+names guess        4285 | 0.49 0.44 0.35 0.38 0.32 0.27 0.32 0.33 0.28 0.23 0.25 0.22 0.20 0.25 0.24 0.26 | homes 1-2 0.47, late 0.24 (+- 0.01) | late, kind in the first half 0.23, in the last 0.26
+loose guess        4286 | 0.50 0.50 0.48 0.49 0.50 0.47 0.51 0.47 0.46 0.49 0.47 0.47 0.46 0.49 0.49 0.44 | homes 1-2 0.50, late 0.47 (+- 0.01) | late, kind in the first half 0.47, in the last 0.47
+loose guess        4283 | 0.52 0.49 0.50 0.52 0.51 0.50 0.50 0.49 0.49 0.52 0.46 0.50 0.53 0.51 0.52 0.49 | homes 1-2 0.51, late 0.50 (+- 0.01) | late, kind in the first half 0.49, in the last 0.51
+loose guess        4284 | 0.53 0.46 0.51 0.50 0.48 0.48 0.46 0.53 0.51 0.48 0.55 0.53 0.49 0.51 0.50 0.52 | homes 1-2 0.49, late 0.51 (+- 0.01) | late, kind in the first half 0.50, in the last 0.52
+loose guess        4285 | 0.49 0.54 0.48 0.51 0.45 0.44 0.49 0.56 0.50 0.44 0.42 0.46 0.47 0.50 0.44 0.50 | homes 1-2 0.51, late 0.47 (+- 0.02) | late, kind in the first half 0.45, in the last 0.48
+deaf guess         4286 | 0.48 0.46 0.47 0.46 0.45 0.45 0.46 0.49 0.41 0.45 0.43 0.44 0.43 0.43 0.49 0.40 | homes 1-2 0.47, late 0.43 (+- 0.01) | late, kind in the first half 0.41, in the last 0.45
+deaf guess         4283 | 0.49 0.53 0.50 0.50 0.46 0.51 0.54 0.50 0.49 0.51 0.51 0.51 0.55 0.54 0.51 0.52 | homes 1-2 0.51, late 0.52 (+- 0.01) | late, kind in the first half 0.52, in the last 0.52
+deaf guess         4284 | 0.51 0.50 0.51 0.51 0.53 0.47 0.49 0.51 0.40 0.43 0.45 0.45 0.45 0.50 0.47 0.44 | homes 1-2 0.50, late 0.45 (+- 0.02) | late, kind in the first half 0.43, in the last 0.46
+deaf guess         4285 | 0.45 0.52 0.46 0.47 0.50 0.48 0.46 0.48 0.48 0.43 0.45 0.42 0.40 0.43 0.47 0.42 | homes 1-2 0.48, late 0.44 (+- 0.01) | late, kind in the first half 0.46, in the last 0.41
+names              4286 | 0.50 0.50 0.48 0.50 0.52 0.50 0.53 0.51 0.45 0.52 0.50 0.46 0.47 0.49 0.51 0.48 | homes 1-2 0.50, late 0.49 (+- 0.01) | late, kind in the first half 0.47, in the last 0.50
+names              4283 | 0.52 0.48 0.50 0.53 0.51 0.49 0.49 0.48 0.46 0.51 0.43 0.49 0.50 0.51 0.49 0.49 | homes 1-2 0.50, late 0.48 (+- 0.01) | late, kind in the first half 0.46, in the last 0.51
+names              4284 | 0.53 0.48 0.50 0.51 0.49 0.51 0.48 0.51 0.50 0.49 0.57 0.54 0.50 0.54 0.48 0.56 | homes 1-2 0.50, late 0.52 (+- 0.01) | late, kind in the first half 0.51, in the last 0.54
+names              4285 | 0.49 0.55 0.48 0.52 0.44 0.46 0.49 0.64 0.55 0.45 0.45 0.51 0.54 0.44 0.52 0.48 | homes 1-2 0.51, late 0.49 (+- 0.01) | late, kind in the first half 0.49, in the last 0.49
+note names guess   4286 | 0.50 0.43 0.51 0.49 0.47 0.43 0.55 0.49 0.49 0.49 0.47 0.50 0.49 0.44 0.51 0.51 | homes 1-2 0.46, late 0.49 (+- 0.02) | late, kind in the first half 0.48, in the last 0.49
+note names guess   4283 | 0.50 0.43 0.51 0.49 0.47 0.43 0.55 0.49 0.49 0.49 0.47 0.50 0.49 0.44 0.51 0.51 | homes 1-2 0.46, late 0.49 (+- 0.02) | late, kind in the first half 0.48, in the last 0.49
+note names guess   4284 | 0.50 0.43 0.51 0.49 0.47 0.43 0.55 0.49 0.49 0.49 0.47 0.50 0.49 0.44 0.51 0.51 | homes 1-2 0.46, late 0.49 (+- 0.02) | late, kind in the first half 0.48, in the last 0.49
+note names guess   4285 | 0.50 0.43 0.51 0.49 0.47 0.43 0.55 0.49 0.49 0.49 0.47 0.50 0.49 0.44 0.51 0.51 | homes 1-2 0.46, late 0.49 (+- 0.02) | late, kind in the first half 0.48, in the last 0.49
+note deaf guess    4286 | 0.50 0.43 0.51 0.49 0.47 0.43 0.55 0.49 0.49 0.49 0.47 0.50 0.49 0.44 0.51 0.51 | homes 1-2 0.46, late 0.49 (+- 0.02) | late, kind in the first half 0.48, in the last 0.49
+note deaf guess    4283 | 0.50 0.43 0.51 0.49 0.47 0.43 0.55 0.49 0.49 0.49 0.47 0.50 0.49 0.44 0.51 0.51 | homes 1-2 0.46, late 0.49 (+- 0.02) | late, kind in the first half 0.48, in the last 0.49
+note deaf guess    4284 | 0.50 0.43 0.51 0.49 0.47 0.43 0.55 0.49 0.49 0.49 0.47 0.50 0.49 0.44 0.51 0.51 | homes 1-2 0.46, late 0.49 (+- 0.02) | late, kind in the first half 0.48, in the last 0.49
+note deaf guess    4285 | 0.50 0.43 0.51 0.49 0.47 0.43 0.55 0.49 0.49 0.49 0.47 0.50 0.49 0.44 0.51 0.51 | homes 1-2 0.46, late 0.49 (+- 0.02) | late, kind in the first half 0.48, in the last 0.49
+== living, late homes: wholeness | meals a look | rests
+names guess        0.782 0.807 0.813 0.781 | 0.255 0.276 0.284 0.265 | after a move, looks with the new food before her until she takes it 1.80 1.72 1.53 1.97
+loose guess        0.766 0.780 0.804 0.764 | 0.223 0.237 0.252 0.227 | after a move, looks with the new food before her until she takes it 2.51 2.66 2.10 2.77
+deaf guess         0.774 0.793 0.800 0.776 | 0.223 0.252 0.258 0.239 | after a move, looks with the new food before her until she takes it 2.65 2.46 2.18 2.65
+names              0.782 0.796 0.807 0.783 | 0.244 0.261 0.267 0.259 | after a move, looks with the new food before her until she takes it 2.00 1.84 1.65 2.00
+note names guess   0.790 0.783 0.787 0.781 | 0.263 0.256 0.260 0.258 | after a move, looks with the new food before her until she takes it 1.98 2.04 1.96 2.13
+note deaf guess    0.758 0.755 0.745 0.759 | 0.226 0.224 0.220 0.230 | after a move, looks with the new food before her until she takes it 2.64 2.86 2.95 2.88
+LINES, births ['4286', '4283', '4284', '4285']
+(1) food late 0.69 0.78 0.80 0.72 | loose 0.54 0.53 0.53 0.56 | deaf 0.55 0.55 0.58 0.54 -> [True, True, True, True] (needs all)
+(2) both ways round [True, True, True, True] (needs 3)
+(3) late less homes 1-2 0.15 0.23 0.25 0.17 [True, True, True, True] (needs all)
+(4') called less not called, late 0.46 0.16 0.38 0.47 | loose 0.03 0.00 0.01 0.04 | still eye 0.02 0.01 -0.01 0.01 [True, True, True, True] (needs 3)
+(5') wholeness over deaf +0.008 +0.014 +0.013 +0.004 | over the still eye +0.001 +0.012 +0.006 -0.002 [False, False, False, False] (needs 3)

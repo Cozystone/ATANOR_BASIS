@@ -1,0 +1,72 @@
+== body: FELT=1 | home red yellow blue (child, 4284)
+11:29:33 | lives a letter 32 | looks a part 384 | dice 1801 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 FELT=1 | echo 1 | told words laid 1 | 31 s
+   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
+  homen newborn memory | from a third on: ㅏ 0.846 (+-0.009) | ㅓ 0.452 (+-0.006)
+   ㅏ | 0.71 0.83 0.86 | 0.13 | 1.00 | 0.99 | 0.35 | 0.23 0.40 | 1.00 | 0.91 | 0.58 | 0.20 | 5.1 -0.2 | 0.97 0.98 ; 0.97 1.00 | 0.72 | 0.52 (of 541) | goes on red-yellow-blue: from red 0.31 yellow 0.60 blue 0.68, order with the liking taken out +0.11 (+-0.09)
+   ㅓ | 0.46 0.44 0.46 | 0.00 | - | - | 0.84 | 0.00 - | 0.00 | - | 0.10 | 0.36 | 2.7 -0.9 | 0.28 0.64 ; 0.25 0.58 | 0.18 | 0.52 (of 1789) | goes on red-yellow-blue: from red 0.48 yellow 0.71 blue 0.36, order with the liking taken out +0.08 (+-0.05)
+  4284 newborn memory | from a third on: ㅏ 0.875 (+-0.008) | ㅓ 0.478 (+-0.007)
+   ㅏ | 0.78 0.87 0.88 | 0.11 | 1.00 | 1.00 | 0.31 | 0.22 0.36 | 0.99 | 0.99 | 0.64 | 0.16 | 2.8 -0.0 | 1.00 1.00 ; 1.00 1.00 | 0.77 | 0.48 (of 572) | goes on red-yellow-blue: from red 0.63 yellow 0.35 blue 0.45, order with the liking taken out -0.09 (+-0.09)
+   ㅓ | 0.49 0.48 0.48 | 0.00 | - | - | 0.83 | 0.00 - | 0.00 | - | 0.11 | 0.32 | 1.3 -0.4 | 0.62 0.93 ; 0.62 0.91 | 0.20 | 0.49 (of 1916) | goes on red-yellow-blue: from red 0.52 yellow 0.65 blue 0.32, order with the liking taken out -0.03 (+-0.05)
+== body: FELT=1 | home red blue yellow (4283, 4285)
+11:30:04 | lives a letter 32 | looks a part 384 | dice 1801 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 FELT=1 | echo 1 | told words laid 1 | 26 s
+   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
+  4283 newborn memory | from a third on: ㅑ 0.891 (+-0.007) | ㅓ 0.472 (+-0.004)
+   ㅑ | 0.79 0.88 0.90 | 0.11 | 1.00 | 1.00 | 0.29 | 0.23 0.40 | 0.99 | 0.99 | 0.71 | 0.10 | 2.2 0.1 | 1.00 1.00 ; 1.00 1.00 | 0.79 | 0.38 (of 568) | goes on red-yellow-blue: from red 0.61 yellow 0.74 blue 0.51, order with the liking taken out +0.50 (+-0.09)
+   ㅓ | 0.48 0.48 0.47 | 0.00 | - | - | 0.85 | 0.00 - | 0.00 | - | 0.09 | 0.35 | 1.7 -0.3 | 0.62 0.93 ; 0.62 0.92 | 0.20 | 0.48 (of 1860) | goes on red-yellow-blue: from red 0.47 yellow 0.54 blue 0.44, order with the liking taken out -0.06 (+-0.05)
+  4285 newborn memory | from a third on: ㅑ 0.898 (+-0.007) | ㅓ 0.456 (+-0.006)
+   ㅑ | 0.71 0.90 0.90 | 0.13 | 1.00 | 1.00 | 0.29 | 0.26 0.45 | 1.00 | 0.99 | 0.70 | 0.13 | 2.9 -0.1 | 1.00 1.00 ; 1.00 1.00 | 0.77 | 0.36 (of 577) | goes on red-yellow-blue: from red 0.73 yellow 0.49 blue 0.70, order with the liking taken out +0.60 (+-0.09)
+   ㅓ | 0.46 0.45 0.46 | 0.00 | - | - | 0.86 | 0.00 - | 0.00 | - | 0.09 | 0.37 | 2.7 -0.7 | 0.16 0.75 ; 0.16 0.71 | 0.20 | 0.50 (of 1797) | goes on red-yellow-blue: from red 0.49 yellow 0.48 blue 0.53, order with the liking taken out +0.01 (+-0.05)
+== body: FELT=1 SEEN=.1 | home red yellow blue (child, 4284)
+11:30:33 | lives a letter 32 | looks a part 384 | dice 1801 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 FELT=1 SEEN=.1 | echo 1 | told words laid 1 | 25 s
+   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
+  homen newborn memory | from a third on: ㅏ 0.837 (+-0.011) | ㅓ 0.454 (+-0.006)
+   ㅏ | 0.71 0.83 0.84 | 0.13 | 1.00 | 0.99 | 0.37 | 0.22 0.37 | 1.00 | 0.89 | 0.56 | 0.20 | 4.9 -0.1 | 0.91 0.94 ; 0.91 0.97 | 0.72 | 0.59 (of 525) | goes on red-yellow-blue: from red 0.29 yellow 0.69 blue 0.75, order with the liking taken out +0.34 (+-0.10)
+   ㅓ | 0.45 0.45 0.46 | 0.00 | - | - | 0.84 | 0.00 - | 0.00 | - | 0.09 | 0.35 | 2.6 -0.4 | 0.31 0.58 ; 0.34 0.64 | 0.20 | 0.51 (of 1858) | goes on red-yellow-blue: from red 0.49 yellow 0.68 blue 0.36, order with the liking taken out +0.04 (+-0.05)
+  4284 newborn memory | from a third on: ㅏ 0.860 (+-0.009) | ㅓ 0.473 (+-0.006)
+   ㅏ | 0.77 0.85 0.87 | 0.09 | 1.00 | 1.00 | 0.32 | 0.16 0.37 | 0.99 | 0.99 | 0.62 | 0.17 | 2.7 -0.1 | 1.00 1.00 ; 1.00 1.00 | 0.77 | 0.44 (of 554) | goes on red-yellow-blue: from red 0.62 yellow 0.31 blue 0.38, order with the liking taken out -0.25 (+-0.09)
+   ㅓ | 0.48 0.46 0.49 | 0.00 | - | - | 0.82 | 0.00 - | 0.00 | - | 0.12 | 0.31 | 1.5 -0.8 | 0.62 0.92 ; 0.62 0.92 | 0.18 | 0.45 (of 1925) | goes on red-yellow-blue: from red 0.52 yellow 0.58 blue 0.25, order with the liking taken out -0.22 (+-0.05)
+== body: FELT=1 SEEN=.1 | home red blue yellow (4283, 4285)
+11:31:05 | lives a letter 32 | looks a part 384 | dice 1801 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 FELT=1 SEEN=.1 | echo 1 | told words laid 1 | 29 s
+   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
+  4283 newborn memory | from a third on: ㅑ 0.882 (+-0.008) | ㅓ 0.472 (+-0.006)
+   ㅑ | 0.79 0.88 0.89 | 0.11 | 1.00 | 1.00 | 0.31 | 0.20 0.36 | 0.99 | 0.99 | 0.68 | 0.11 | 2.2 -0.3 | 1.00 1.00 ; 1.00 1.00 | 0.78 | 0.39 (of 569) | goes on red-yellow-blue: from red 0.55 yellow 0.74 blue 0.55, order with the liking taken out +0.48 (+-0.09)
+   ㅓ | 0.49 0.48 0.46 | 0.00 | - | - | 0.85 | 0.00 - | 0.00 | - | 0.10 | 0.35 | 1.8 -0.2 | 0.62 0.93 ; 0.66 0.94 | 0.20 | 0.50 (of 1871) | goes on red-yellow-blue: from red 0.51 yellow 0.57 blue 0.43, order with the liking taken out +0.02 (+-0.05)
+  4285 newborn memory | from a third on: ㅑ 0.900 (+-0.007) | ㅓ 0.458 (+-0.006)
+   ㅑ | 0.70 0.90 0.90 | 0.14 | 1.00 | 1.00 | 0.30 | 0.28 0.48 | 1.00 | 0.99 | 0.70 | 0.13 | 3.0 0.1 | 1.00 1.00 ; 1.00 1.00 | 0.78 | 0.34 (of 588) | goes on red-yellow-blue: from red 0.76 yellow 0.48 blue 0.77, order with the liking taken out +0.74 (+-0.09)
+   ㅓ | 0.46 0.46 0.46 | 0.00 | - | - | 0.85 | 0.00 - | 0.00 | - | 0.09 | 0.37 | 2.9 -0.3 | 0.31 0.68 ; 0.41 0.73 | 0.20 | 0.49 (of 1779) | goes on red-yellow-blue: from red 0.45 yellow 0.44 blue 0.58, order with the liking taken out -0.04 (+-0.05)
+== body: FELT=1 SEEN=.2 | home red yellow blue (child, 4284)
+11:31:38 | lives a letter 32 | looks a part 384 | dice 1801 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 FELT=1 SEEN=.2 | echo 1 | told words laid 1 | 29 s
+   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
+  homen newborn memory | from a third on: ㅏ 0.832 (+-0.009) | ㅓ 0.460 (+-0.007)
+   ㅏ | 0.73 0.83 0.84 | 0.16 | 1.00 | 0.99 | 0.38 | 0.28 0.40 | 1.00 | 0.87 | 0.55 | 0.22 | 4.5 -0.0 | 0.91 0.94 ; 0.94 0.96 | 0.71 | 0.57 (of 512) | goes on red-yellow-blue: from red 0.32 yellow 0.72 blue 0.68, order with the liking taken out +0.31 (+-0.10)
+   ㅓ | 0.47 0.46 0.46 | 0.00 | - | - | 0.84 | 0.00 - | 0.00 | - | 0.09 | 0.35 | 2.3 -0.9 | 0.22 0.53 ; 0.25 0.64 | 0.18 | 0.48 (of 1855) | goes on red-yellow-blue: from red 0.46 yellow 0.62 blue 0.35, order with the liking taken out -0.09 (+-0.05)
+  4284 newborn memory | from a third on: ㅏ 0.861 (+-0.009) | ㅓ 0.461 (+-0.005)
+   ㅏ | 0.77 0.84 0.88 | 0.10 | 1.00 | 1.00 | 0.31 | 0.18 0.36 | 0.99 | 0.99 | 0.64 | 0.16 | 2.4 -0.0 | 1.00 1.00 ; 1.00 1.00 | 0.76 | 0.48 (of 562) | goes on red-yellow-blue: from red 0.60 yellow 0.38 blue 0.47, order with the liking taken out -0.08 (+-0.09)
+   ㅓ | 0.48 0.45 0.47 | 0.00 | - | - | 0.84 | 0.00 - | 0.00 | - | 0.10 | 0.31 | 1.6 -0.8 | 0.53 0.91 ; 0.53 0.92 | 0.17 | 0.47 (of 1902) | goes on red-yellow-blue: from red 0.49 yellow 0.63 blue 0.28, order with the liking taken out -0.16 (+-0.05)
+== body: FELT=1 SEEN=.2 | home red blue yellow (4283, 4285)
+11:32:11 | lives a letter 32 | looks a part 384 | dice 1801 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 FELT=1 SEEN=.2 | echo 1 | told words laid 1 | 29 s
+   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
+  4283 newborn memory | from a third on: ㅑ 0.883 (+-0.008) | ㅓ 0.480 (+-0.006)
+   ㅑ | 0.78 0.88 0.89 | 0.11 | 1.00 | 1.00 | 0.31 | 0.20 0.39 | 0.99 | 0.99 | 0.68 | 0.11 | 1.9 0.4 | 1.00 1.00 ; 1.00 1.00 | 0.79 | 0.40 (of 553) | goes on red-yellow-blue: from red 0.52 yellow 0.66 blue 0.63, order with the liking taken out +0.42 (+-0.09)
+   ㅓ | 0.47 0.49 0.47 | 0.00 | - | - | 0.84 | 0.00 - | 0.00 | - | 0.10 | 0.35 | 1.7 -0.3 | 0.53 0.90 ; 0.62 0.90 | 0.19 | 0.47 (of 1881) | goes on red-yellow-blue: from red 0.44 yellow 0.51 blue 0.47, order with the liking taken out -0.12 (+-0.05)
+  4285 newborn memory | from a third on: ㅑ 0.897 (+-0.007) | ㅓ 0.461 (+-0.005)
+   ㅑ | 0.73 0.88 0.92 | 0.14 | 1.00 | 1.00 | 0.28 | 0.31 0.49 | 1.00 | 0.99 | 0.72 | 0.12 | 3.6 -0.2 | 1.00 1.00 ; 1.00 1.00 | 0.76 | 0.34 (of 598) | goes on red-yellow-blue: from red 0.71 yellow 0.47 blue 0.80, order with the liking taken out +0.71 (+-0.09)
+   ㅓ | 0.46 0.46 0.47 | 0.00 | - | - | 0.85 | 0.00 - | 0.00 | - | 0.10 | 0.37 | 2.8 -0.2 | 0.38 0.76 ; 0.41 0.75 | 0.21 | 0.50 (of 1747) | goes on red-yellow-blue: from red 0.50 yellow 0.38 blue 0.62, order with the liking taken out -0.01 (+-0.05)
+== body: FELT=1 SEEN=.3 | home red yellow blue (child, 4284)
+11:32:54 | lives a letter 32 | looks a part 384 | dice 1801 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 FELT=1 SEEN=.3 | echo 1 | told words laid 1 | 39 s
+   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
+  homen newborn memory | from a third on: ㅏ 0.855 (+-0.009) | ㅓ 0.457 (+-0.005)
+   ㅏ | 0.69 0.84 0.87 | 0.13 | 1.00 | 0.99 | 0.33 | 0.24 0.41 | 0.99 | 0.94 | 0.60 | 0.20 | 4.8 -0.0 | 1.00 0.99 ; 1.00 1.00 | 0.75 | 0.57 (of 531) | goes on red-yellow-blue: from red 0.26 yellow 0.76 blue 0.68, order with the liking taken out +0.29 (+-0.10)
+   ㅓ | 0.45 0.46 0.46 | 0.00 | - | - | 0.85 | 0.00 - | 0.00 | - | 0.09 | 0.35 | 2.8 -0.5 | 0.34 0.61 ; 0.34 0.65 | 0.19 | 0.50 (of 1851) | goes on red-yellow-blue: from red 0.50 yellow 0.61 blue 0.40, order with the liking taken out +0.01 (+-0.05)
+  4284 newborn memory | from a third on: ㅏ 0.872 (+-0.009) | ㅓ 0.463 (+-0.006)
+   ㅏ | 0.75 0.86 0.88 | 0.10 | 1.00 | 1.00 | 0.31 | 0.19 0.38 | 0.99 | 0.99 | 0.64 | 0.16 | 2.6 -0.2 | 1.00 1.00 ; 1.00 1.00 | 0.76 | 0.52 (of 573) | goes on red-yellow-blue: from red 0.61 yellow 0.39 blue 0.55, order with the liking taken out +0.06 (+-0.09)
+   ㅓ | 0.47 0.46 0.47 | 0.00 | - | - | 0.84 | 0.00 - | 0.00 | - | 0.10 | 0.32 | 1.9 -0.7 | 0.66 0.90 ; 0.62 0.92 | 0.18 | 0.48 (of 1888) | goes on red-yellow-blue: from red 0.54 yellow 0.62 blue 0.25, order with the liking taken out -0.14 (+-0.05)
+== body: FELT=1 SEEN=.3 | home red blue yellow (4283, 4285)
+11:33:35 | lives a letter 32 | looks a part 384 | dice 1801 | SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 FELT=1 SEEN=.3 | echo 1 | told words laid 1 | 36 s
+   letter | wholeness, part by part | the last part: words a look | understood | names what it wants | food under the glass | then says something, and it is the food | somebody there | told: there at once | eats | rests | how much she heeds a word | a visitor calls: the first call, the later ones ; the same when hungry | when food has left, the first other thing is the food | the same where nobody has told her since
+  4283 newborn memory | from a third on: ㅑ 0.885 (+-0.007) | ㅓ 0.479 (+-0.007)
+   ㅑ | 0.79 0.88 0.89 | 0.10 | 1.00 | 1.00 | 0.31 | 0.18 0.38 | 0.99 | 0.99 | 0.68 | 0.11 | 2.5 -0.3 | 1.00 1.00 ; 1.00 1.00 | 0.79 | 0.44 (of 581) | goes on red-yellow-blue: from red 0.42 yellow 0.59 blue 0.65, order with the liking taken out +0.22 (+-0.09)
+   ㅓ | 0.49 0.47 0.48 | 0.00 | - | - | 0.83 | 0.00 - | 0.00 | - | 0.12 | 0.36 | 1.4 -0.1 | 0.34 0.84 ; 0.41 0.86 | 0.21 | 0.50 (of 1821) | goes on red-yellow-blue: from red 0.48 yellow 0.49 blue 0.53, order with the liking taken out +0.01 (+-0.05)
+  4285 newborn memory | from a third on: ㅑ 0.907 (+-0.010) | ㅓ 0.464 (+-0.006)
+   ㅑ | 0.72 0.89 0.92 | 0.14 | 1.00 | 1.00 | 0.28 | 0.30 0.49 | 1.00 | 1.00 | 0.72 | 0.12 | 3.2 -0.2 | 1.00 1.00 ; 1.00 1.00 | 0.77 | 0.33 (of 601) | goes on red-yellow-blue: from red 0.79 yellow 0.43 blue 0.77, order with the liking taken out +0.73 (+-0.09)
+   ㅓ | 0.48 0.47 0.46 | 0.00 | - | - | 0.86 | 0.00 - | 0.00 | - | 0.09 | 0.35 | 2.9 -0.2 | 0.53 0.80 ; 0.53 0.77 | 0.20 | 0.50 (of 1823) | goes on red-yellow-blue: from red 0.58 yellow 0.34 blue 0.57, order with the liking taken out -0.01 (+-0.05)

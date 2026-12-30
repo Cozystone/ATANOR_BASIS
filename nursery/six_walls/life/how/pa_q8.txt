@@ -1,0 +1,4 @@
+  look-ahead 0.95 0.95: voice of the restless by law (squares of difference over a threefold wobble, signed, four births): q -9
+  look-ahead 0.98 0.95: voice of the restless by law (squares of difference over a threefold wobble, signed, four births): q -16
+  look-ahead 0.98 0.98: voice of the restless by law (squares of difference over a threefold wobble, signed, four births): q -14
+  look-ahead 0.99 1.0: voice of the restless by law (squares of difference over a threefold wobble, signed, four births): q -4

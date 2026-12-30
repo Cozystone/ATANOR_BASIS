@@ -9,15 +9,28 @@ class How(Td.Table):
     MOVE, SHARE, FALL, LONG, LAMP, NEED = 1 / 24, .75, .5, 60, False, (3, 2, 2)
     sched = None      # (the lead, 10:03) looks x lives: it opens by the clock, when it opened for ANOTHER life, whatever she herself does (the yoked twin: as much to eat, nothing to find out)
     def start(s): super().start(); z = lambda t=torch.long: torch.zeros(s.n, dtype=t, device=DEV); s.way, s.shut, s.cnt, s.age_, s.slid, s.closes, s.opened = s.ri(3, s.n), z(torch.bool), z(), z(), z(torch.bool), z(torch.bool), z(torch.bool)
-    def goes_on(s, w): s.way, s.shut, s.cnt, s.age_ = w.way.clone(), w.shut.clone(), w.cnt.clone(), w.age_.clone(); return s      # the next table in the same house
-    def sense(s): super().sense(); s.HAZ = torch.where(s.shut, 0., s.MOVE); s.lamp = s.shut.float() if s.LAMP else s.lamp; s.isfood = s.there & (s.role.gather(1, s.near.clamp(min=0)) == 0); s.v = torch.where(s.shut[:, None] & s.isfood, torch.zeros_like(s.v), s.v)
-    def eff(s, a): e = super().eff(a); s.slid = s.shut & (e < K) & s.isfood[s.i, e.clamp(max=K - 1)]; s.other = (e < K) & ~s.slid; return torch.where(s.slid, torch.full_like(e, K), e)
+    def goes_on(s, w): s.way, s.shut, s.cnt, s.age_ = w.way.clone(), w.shut.clone(), w.cnt.clone(), w.age_.clone(); s.shell = getattr(w, 'shell', None); return s      # the next table in the same house
+    SEEN = 0.      # (11:12, life's word) SEEN=.5: a closed mussel looks different: half like itself, half like a shell (all shells of a house look alike: one colour drawn by lot for each life).  0: as it was, only the hand (or the lamp) finds out
+    def sense(s): super().sense(); s.HAZ = torch.where(s.shut, 0., s.MOVE); s.lamp = s.shut.float() if s.LAMP else s.lamp; s.isfood = s.there & (s.role.gather(1, s.near.clamp(min=0)) == 0); s.v = torch.where(s.shut[:, None] & s.isfood, torch.zeros_like(s.v), s.v); s.SEEN and s.shelled()
+    def shelled(s):
+        if getattr(s, 'shell', None) is None: s.shell = s.looks(1)
+        F_ = torch.nn.functional.normalize; s.look = torch.where((s.shut[:, None] & s.isfood)[..., None], F_((1 - s.SEEN) * F_(s.look, dim=2) + s.SEEN * s.shell, dim=2), s.look)
+    FELT = False      # (10:42, after bridge.py) True: a hand on the closed thing feels that it touched it and got nothing (as a hand feels a shut shell: GIVEN, a sense of touch) ; False: it slid off and she feels that she touched nothing
+    def eff(s, a): e = super().eff(a); s.slid = s.shut & (e < K) & s.isfood[s.i, e.clamp(max=K - 1)]; s.other = (e < K) & ~s.slid; return e if s.FELT else torch.where(s.slid, torch.full_like(e, K), e)
     def step(s, a):
         was, rest = s.shut.clone(), a == K; out = super().step(a); c0, c1, c2 = torch.where(s.other, 0, s.cnt + s.slid), torch.where(rest, s.cnt + 1, 0), torch.where(s.slid | rest, 0, s.cnt + s.other); s.cnt = torch.where(was, torch.where(s.way == 0, c0, torch.where(s.way == 1, c1, c2)), 0); s.age_ = torch.where(was, s.age_ + 1, 0)
         s.opened = was & (s.cnt >= torch.tensor(s.NEED, device=DEV)[s.way]) if s.sched is None else was & s.sched[s.t - 1]; op = s.opened | was & (s.age_ >= s.LONG); ate = (out[1] < K) & (s.savour > 0) & ~was; s.closes = ~was & torch.where(s.turned, s.r(s.n) < s.SHARE, ate & (s.r(s.n) < s.FALL)); s.shut = (was & ~op) | s.closes; s.cnt = torch.where(op | s.closes, 0, s.cnt); s.store = torch.where(s.closes, torch.full_like(s.store, .5), s.store); return out
 class HowLamp(How): LAMP = True
+class HowFelt(HowLamp): FELT = True
 class HowClear(How):      # the same houses, but three clean codes, always in view, staying (as '맑')
     def start(s): super().start(); s.code = s.looks(3); s.at = s.order()
     def seen(s): return s.code[s.i[:, None], s.at], s.at
 class HowClearLamp(HowClear): LAMP = True
-for l_, c_ in (('굳', How), ('켬', HowLamp), ('훤', HowClear), ('빛', HowClearLamp)): I.WORLDS[l_] = c_; I.FLOOR[l_] = 1 / 3
+class HowClearFelt(HowClearLamp): FELT = True
+class HowFeltOne(HowFelt): NEED = (1, 1, 1)      # (10:56) as the lead's newer rooms (how_gap.py): one right act opens
+class HowClearFeltOne(HowClearFelt): NEED = (1, 1, 1)
+class HowFeltDark(How): FELT = True      # (10:58) no lamp, as in life's homes: that it is closed she learns with her hand
+class HowClearFeltDark(HowClear): FELT = True
+class HowShell(HowFeltDark): SEEN = .5
+class HowClearShell(HowClearFeltDark): SEEN = .5
+for l_, c_ in (('굳', How), ('켬', HowLamp), ('훤', HowClear), ('빛', HowClearLamp), ('손', HowFelt), ('맑손', HowClearFelt), ('손한', HowFeltOne), ('맑손한', HowClearFeltOne), ('손밤', HowFeltDark), ('맑손밤', HowClearFeltDark), ('조', HowShell), ('맑조', HowClearShell)): I.WORLDS[l_] = c_; I.FLOOR[l_] = 1 / 3

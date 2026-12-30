@@ -1,0 +1,15 @@
+"""What does the eye that has grown in speech's homes cost elsewhere? (12-30 11:00, seat na.)   The sixteen rooms of childhood, the brain as born, everything she sees (and what she remembers having touched) goes through an eye of 8 by 8:
+   as at birth | grown (kb_*_eye.npz: 32 lives, sixteen homes in which one half of a look was the kind) | a perfect one-half eye.      python eye_old.py REPS SEED"""
+import os, sys, time; REPS, SEED = int(sys.argv[1]), int(sys.argv[2]); os.environ['CPU'] = '1'; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; S_ = 'WORK/'; os.chdir(S_ + 'nursery'); sys.path[:0] = ['fast9', '.', 'gates', 'body']; sys.argv = ['x', '-']
+import torch, numpy as np; torch.set_num_threads(int(os.environ.get('TH', 3))); torch.set_grad_enabled(False)
+import plain_5 as J, infant2 as I, roomsS, roomM, roomsQ, roomW, roomX, room8n, roomR, roomN, roomL, roomT, roomF, roomO, roomE_field, roomE_craft; A, OP, K, D = I.A, 1901858568, I.K, I.D; ROOMS = 'yIL892ADGHKNPRJm'; t0 = time.time()
+def sit(p, room, eye, seed):      # eye: E 8 8, every eye lives REPS lives ; right share among the asked beats
+    E_ = len(eye); n = E_ * REPS; g = torch.Generator().manual_seed(seed); I.Base.floor = 0.; w = I.WORLDS[room](n, g, True); st = J.fresh(1, n, opts=OP); felt = torch.zeros(n, 17); L = eye.repeat_interleave(REPS, 0); hit = torch.zeros(n); ask = torch.zeros(n)
+    for _ in range(I.L):
+        w.sense(); al = w.alive.float(); x = torch.einsum('nij,nkj->nki', L, w.look.float()); r0 = w.look.float().norm(dim=2, keepdim=True); look = x / x.norm(dim=2, keepdim=True).clamp(min=1e-6) * r0; V = lambda q: q[None].float(); lg, _, _, st = J.beat(p, V(look), V(w.store), V(w.lamp), V(w.sound), V(felt), st, OP); a = lg.reshape(n, A).argmax(1); r, e, ok, pr, _ = w.step(a); hit += (ok & pr).float(); ask += pr.float(); felt = J.felt_of(look, e, a, w.savour, al)
+    return float(hit.sum() / ask.sum().clamp(min=1))
+print(f"{time.strftime('%F %T')} | {REPS} lives an eye, dice {SEED} | right share among the asked looks, every room, then the mean\nbirth, eye        | " + '    '.join(ROOMS) + ' | mean')
+for b in os.environ.get('BIRTHS', '4286,4283,4284,4285').split(','):
+    p = {k: v.float() for k, v in J.load([f'out/snap/one5_yIL892ADGHKNPRJm_{b}_u300.pt']).items()}; z = np.load(S_ + f'na_check/kb_{b}_344_eye.npz'); W = list(z['ways']); half = torch.tensor(z['last_half']); hv = torch.where(half[:, None], torch.tensor([0.] * 4 + [1.] * 4)[None], torch.tensor([1.] * 4 + [0.] * 4)[None]) * 2 ** .5
+    for nm, eye in (('as at birth', torch.eye(8)[None].repeat(32, 1, 1)), ('grown, names', torch.tensor(z['eye'][W.index('names guess')]).float()), ('half way there', (lambda q: q * 8 ** .5 / q.flatten(1).norm(dim=1)[:, None, None])(torch.eye(8)[None] + torch.tensor(z['eye'][W.index('names guess')]).float())), ('grown, any name', torch.tensor(z['eye'][W.index('loose guess')]).float()), ('one half only', torch.diag_embed(hv))): r = [sit(p, k, eye, SEED + ord(k)) for k in ROOMS]; print(f'{b} {nm:16s} | ' + ' '.join('%.2f' % x for x in r) + f' | {np.mean(r):.3f}', flush=True)
+print(f'{time.time() - t0:.0f} s')

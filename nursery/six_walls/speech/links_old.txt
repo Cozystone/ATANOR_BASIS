@@ -1,0 +1,7 @@
+links that take a look: ['cell.weight_ih_l0', 'pre.weight', 'look.weight', 'wide.weight', 'after.weight', 'eye2.weight', 'bank.look', 'bank.near', 'see.weight', 'past.weight', 'bank.past', 'bind.weight']
+10:50:08 room y born 0.54 0.51 0.53 0.62 | names guess x0.5 0.52 0.49 0.53 0.55 | names guess x1 0.52 0.51 0.51 0.57 | names guess one fade x0.5 0.53 0.49 0.49 0.56 | names guess one fade x1 0.54 0.49 0.53 0.54
+Traceback (most recent call last):
+  File "WORK\mouth\links_old.py", line 16, in <module>
+    I.Base.floor = .2; one = I.WORLDS[x](N, torch.Generator().manual_seed(SHEET + ord(x)), True); n = M * N; g = torch.Generator().manual_seed(SHEET + ord(x)); w = I.WORLDS[x](n, g, True); st = J.fresh(M, N, opts=OP); fl = torch.zeros(n, 17); hit = ask = 0.
+                             ~~~~~~~~^^^
+KeyError: 'I'

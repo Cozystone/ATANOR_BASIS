@@ -1,0 +1,13 @@
+"""makes kinds_life7.py out of kinds_life6.py: `worth`: her eye follows names as much as names have told her belly.   A small sheet of this home, name heard -> what it felt like, guesses the taste from the name alone ; WORTH = how much of what came the guess foretold, over what her usual taste foretells (the slope of the one on the other, slow means .02 a touch, kept from home to home ; at birth 1).  The lesson of the names is weighed by it, the lesson of the taste by its own spread.   No word about which names are good."""
+s = open('kinds_life6.py', encoding='utf-8').read()
+def one(a, b):
+    global s; assert s.count(a) == 1, (s.count(a), a[:90]); s = s.replace(a, b)
+one("PALE = has('fade')", "PALE = has('fade'); WORTH = has('worth')")
+one("tm=np.full(n, .2), tv=np.full(n, .16))      # all she carries", "tm=np.full(n, .2), tv=np.full(n, .16), T=np.zeros((n, 8)), mg=np.full(n, .2), cg=np.full(n, .05), vg=np.full(n, .04))      # all she carries")
+one("    if gs.any():      # what will it be called, what will it feel like ?\n", "    nm_ = un1(y.astype(float)) * (w & gs)[:, None]; ge = (B['T'] * nm_).sum(1); dg = ge - B['mg']; hd = w & gs; B['mg'] = B['mg'] + .02 * dg * hd; B['cg'] = B['cg'] + .02 * (dm * dg - B['cg']) * hd; B['vg'] = B['vg'] + .02 * (dg * dg - B['vg']) * hd; B['T'] = np.where(hd[:, None], .97 * B['T'] + .8 * (ta - ge)[:, None] * nm_, B['T']); wn = np.where(WORTH, np.clip(B['cg'] / (B['vg'] + .01), 0, 1), 1.)\n    if gs.any():      # what will it be called, what will it feel like ?\n")
+one("er = (np.concatenate([y / 1.4, (fl[:, 8:9] / 3 / np.sqrt(np.maximum(B['tv'], .02))[:, None] if NORM else 1.4 * fl[:, 8:9] / 3)], 1)", "er = (np.concatenate([y / 1.4 * wn[:, None] ** .5, np.where((WORTH | NORM)[:, None], fl[:, 8:9] / 3 / np.sqrt(np.maximum(B['tv'], .02))[:, None], 1.4 * fl[:, 8:9] / 3)], 1)")
+one("on=np.zeros((n, 8)), N=np.zeros((n, 9, 8))); X6", "on=np.zeros((n, 8)), N=np.zeros((n, 9, 8)), T=np.zeros((n, 8))); X6")
+one("EYES[t] = B['L'].astype(f32).copy()", "EYES[t] = B['L'].astype(f32).copy(); WN[t] = np.clip(B['cg'] / (B['vg'] + .01), 0, 1).reshape(M, N).mean(1)"); one("EYES = {}; RES", "EYES = {}; WN = {}; RES")
+one('f"mouth/klife6_{BRAIN}_{SEED}{E(\'TAG\', \'\')}.json"', 'f"mouth/klife7_{BRAIN}_{SEED}{E(\'TAG\', \'\')}.json"'); one('f\"mouth/klife6_{BRAIN}_{SEED}{E(\'TAG\', \'\')}_eyes.npz\"', 'f\"mouth/klife7_{BRAIN}_{SEED}{E(\'TAG\', \'\')}_eyes.npz\"')
+s += "\nprint('what a name is worth to her (slope), at the doors'); [print(f'  {k:26s} ' + ' '.join('%.2f' % WN[a][m] for a in AGES)) for m, k in enumerate(WAYS)]\n"
+open('kinds_life7.py', 'w', encoding='utf-8').write(s)

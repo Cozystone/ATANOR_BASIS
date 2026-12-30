@@ -1,1 +1,148 @@
-room: waiting, place 6 of 6 (111 of 117 GB committed, card 13.5 GB)
+room: waiting, place 9 of 9 (108 of 117 GB committed, card 13.3 GB)
+room: waiting, place 5 of 10 (97 of 117 GB committed, card 11.6 GB)
+room: waiting, place 1 of 10 (102 of 117 GB committed, card 0.0 GB)
+room: in (100 of 117 GB committed, card 0.0 GB, need 2.4/0)
+10:39:04 the joined brain pair_three | births ['4286', '4283', '4284', '4285'] | 4 lives a birth and twin, 2 homes of 64 looks, dice 7, food moves at one meal in 4 | eye step 0.1 back 0.0 sheet stays 0.95
+fed once   빛 4286   | at the doors 0.61 0.74 | first two 0.61, late 0.74
+fed once   빛 4283   | at the doors 0.28 0.47 | first two 0.28, late 0.47
+fed once   빛 4284   | at the doors 0.42 0.45 | first two 0.42, late 0.45
+fed once   빛 4285   | at the doors 0.50 0.64 | first two 0.50, late 0.64
+fed once   꼴 4286   | at the doors 0.42 0.69 | first two 0.42, late 0.69
+fed once   꼴 4283   | at the doors 0.52 0.79 | first two 0.52, late 0.79
+fed once   꼴 4284   | at the doors 0.51 0.88 | first two 0.51, late 0.88
+fed once   꼴 4285   | at the doors 0.40 0.51 | first two 0.40, late 0.51
+fed once   막 4286   | at the doors 0.57 0.47 | first two 0.57, late 0.47
+fed once   막 4283   | at the doors 0.48 0.71 | first two 0.48, late 0.71
+fed once   막 4284   | at the doors 0.41 0.80 | first two 0.41, late 0.80
+fed once   막 4285   | at the doors 0.55 0.45 | first two 0.55, late 0.45
+fed once   귀 4286   | at the doors 0.61 0.58 | first two 0.61, late 0.58
+fed once   귀 4283   | at the doors 0.59 0.46 | first two 0.59, late 0.46
+fed once   귀 4284   | at the doors 0.47 0.47 | first two 0.47, late 0.47
+fed once   귀 4285   | at the doors 0.37 0.42 | first two 0.37, late 0.42
+fed once   눈 4286   | at the doors 0.34 0.45 | first two 0.34, late 0.45
+fed once   눈 4283   | at the doors 0.45 0.41 | first two 0.45, late 0.41
+fed once   눈 4284   | at the doors 0.46 0.47 | first two 0.46, late 0.47
+fed once   눈 4285   | at the doors 0.25 0.58 | first two 0.25, late 0.58
+called     빛 4286   | at the doors 0.43 0.35 | first two 0.43, late 0.35
+called     빛 4283   | at the doors 0.58 0.68 | first two 0.58, late 0.68
+called     빛 4284   | at the doors 0.54 0.48 | first two 0.54, late 0.48
+called     빛 4285   | at the doors 0.66 0.65 | first two 0.66, late 0.65
+called     꼴 4286   | at the doors 0.46 0.50 | first two 0.46, late 0.50
+called     꼴 4283   | at the doors 0.45 0.39 | first two 0.45, late 0.39
+called     꼴 4284   | at the doors 0.41 0.36 | first two 0.41, late 0.36
+called     꼴 4285   | at the doors 0.52 0.41 | first two 0.52, late 0.41
+called     막 4286   | at the doors 0.25 0.48 | first two 0.25, late 0.48
+called     막 4283   | at the doors 0.36 0.55 | first two 0.36, late 0.55
+called     막 4284   | at the doors 0.46 0.40 | first two 0.46, late 0.40
+called     막 4285   | at the doors 0.47 0.65 | first two 0.47, late 0.65
+called     귀 4286   | at the doors 0.75 0.52 | first two 0.75, late 0.52
+called     귀 4283   | at the doors 0.44 0.34 | first two 0.44, late 0.34
+called     귀 4284   | at the doors 0.35 0.49 | first two 0.35, late 0.49
+called     귀 4285   | at the doors 0.85 0.31 | first two 0.85, late 0.31
+called     눈 4286   | at the doors 0.52 0.56 | first two 0.52, late 0.56
+called     눈 4283   | at the doors 0.40 0.50 | first two 0.40, late 0.50
+called     눈 4284   | at the doors 0.63 0.46 | first two 0.63, late 0.46
+called     눈 4285   | at the doors 0.74 0.76 | first two 0.74, late 0.76
+not called 빛 4286   | at the doors 0.51 0.32 | first two 0.51, late 0.32
+not called 빛 4283   | at the doors 0.57 0.67 | first two 0.57, late 0.67
+not called 빛 4284   | at the doors 0.46 0.38 | first two 0.46, late 0.38
+not called 빛 4285   | at the doors 0.77 0.73 | first two 0.77, late 0.73
+not called 꼴 4286   | at the doors 0.56 0.53 | first two 0.56, late 0.53
+not called 꼴 4283   | at the doors 0.39 0.36 | first two 0.39, late 0.36
+not called 꼴 4284   | at the doors 0.27 0.34 | first two 0.27, late 0.34
+not called 꼴 4285   | at the doors 0.53 0.28 | first two 0.53, late 0.28
+not called 막 4286   | at the doors 0.26 0.53 | first two 0.26, late 0.53
+not called 막 4283   | at the doors 0.45 0.60 | first two 0.45, late 0.60
+not called 막 4284   | at the doors 0.49 0.44 | first two 0.49, late 0.44
+not called 막 4285   | at the doors 0.47 0.51 | first two 0.47, late 0.51
+not called 귀 4286   | at the doors 0.86 0.45 | first two 0.86, late 0.45
+not called 귀 4283   | at the doors 0.49 0.53 | first two 0.49, late 0.53
+not called 귀 4284   | at the doors 0.51 0.54 | first two 0.51, late 0.54
+not called 귀 4285   | at the doors 0.82 0.47 | first two 0.82, late 0.47
+not called 눈 4286   | at the doors 0.79 0.54 | first two 0.79, late 0.54
+not called 눈 4283   | at the doors 0.50 0.53 | first two 0.50, late 0.53
+not called 눈 4284   | at the doors 0.65 0.57 | first two 0.65, late 0.57
+not called 눈 4285   | at the doors 0.77 0.83 | first two 0.77, late 0.83
+living 빛 | late homes: whole 0.835 0.800 0.892 0.781 | meals a look 0.293 0.242 0.281 0.246
+living 꼴 | late homes: whole 0.953 0.815 0.849 0.779 | meals a look 0.340 0.238 0.289 0.211
+living 막 | late homes: whole 0.775 0.687 0.807 0.753 | meals a look 0.199 0.199 0.227 0.211
+living 귀 | late homes: whole 0.852 0.805 0.914 0.840 | meals a look 0.246 0.234 0.301 0.262
+living 눈 | late homes: whole 0.796 0.870 0.865 0.769 | meals a look 0.230 0.289 0.289 0.207
+eye 빛 | the last half counts over the first 1.19 1.17 1.23 1.22
+eye 꼴 | the last half counts over the first 0.82 0.81 0.83 0.80
+eye 막 | the last half counts over the first 1.05 1.02 1.04 1.02
+eye 귀 | the last half counts over the first 1.02 1.02 1.04 1.01
+eye 눈 | the last half counts over the first 1.00 1.00 1.00 1.00
+4 s
+10:39:11 the joined brain pair_three | births ['4286', '4283', '4284', '4285'] | 24 lives a birth and twin, 16 homes of 64 looks, dice 234, food moves at one meal in 4 | eye step 0.1 back 0.0 sheet stays 0.95
+fed once   빛 4286   | at the doors 0.49 0.59 0.61 0.61 0.68 0.69 0.72 0.73 0.71 0.73 | first two 0.53, late 0.72
+fed once   빛 4283   | at the doors 0.50 0.56 0.51 0.59 0.68 0.65 0.66 0.73 0.69 0.72 | first two 0.53, late 0.69
+fed once   빛 4284   | at the doors 0.47 0.50 0.57 0.74 0.72 0.75 0.79 0.76 0.80 0.78 | first two 0.48, late 0.77
+fed once   빛 4285   | at the doors 0.49 0.54 0.62 0.70 0.63 0.71 0.63 0.64 0.81 0.69 | first two 0.52, late 0.70
+fed once   꼴 4286   | at the doors 0.55 0.56 0.59 0.61 0.75 0.72 0.66 0.70 0.73 0.72 | first two 0.56, late 0.70
+fed once   꼴 4283   | at the doors 0.50 0.55 0.60 0.64 0.62 0.67 0.70 0.73 0.69 0.69 | first two 0.52, late 0.69
+fed once   꼴 4284   | at the doors 0.54 0.64 0.72 0.67 0.79 0.81 0.82 0.86 0.85 0.83 | first two 0.59, late 0.83
+fed once   꼴 4285   | at the doors 0.46 0.50 0.62 0.75 0.76 0.67 0.71 0.68 0.71 0.69 | first two 0.48, late 0.69
+fed once   막 4286   | at the doors 0.50 0.49 0.45 0.45 0.49 0.53 0.58 0.47 0.50 0.59 | first two 0.49, late 0.53
+fed once   막 4283   | at the doors 0.53 0.51 0.42 0.46 0.52 0.50 0.57 0.55 0.53 0.48 | first two 0.52, late 0.53
+fed once   막 4284   | at the doors 0.46 0.47 0.48 0.46 0.44 0.52 0.48 0.48 0.49 0.52 | first two 0.47, late 0.50
+fed once   막 4285   | at the doors 0.50 0.51 0.48 0.50 0.55 0.55 0.50 0.55 0.54 0.59 | first two 0.51, late 0.55
+fed once   귀 4286   | at the doors 0.50 0.49 0.56 0.55 0.50 0.53 0.47 0.50 0.54 0.60 | first two 0.49, late 0.53
+fed once   귀 4283   | at the doors 0.52 0.53 0.49 0.57 0.58 0.47 0.57 0.56 0.48 0.54 | first two 0.53, late 0.52
+fed once   귀 4284   | at the doors 0.44 0.46 0.51 0.57 0.64 0.56 0.53 0.56 0.58 0.59 | first two 0.45, late 0.56
+fed once   귀 4285   | at the doors 0.51 0.51 0.55 0.58 0.50 0.55 0.61 0.47 0.48 0.56 | first two 0.51, late 0.54
+fed once   눈 4286   | at the doors 0.53 0.56 0.48 0.50 0.47 0.50 0.52 0.47 0.51 0.56 | first two 0.55, late 0.51
+fed once   눈 4283   | at the doors 0.46 0.57 0.59 0.52 0.46 0.49 0.51 0.46 0.46 0.56 | first two 0.51, late 0.50
+fed once   눈 4284   | at the doors 0.44 0.42 0.39 0.39 0.43 0.44 0.40 0.42 0.47 0.42 | first two 0.43, late 0.43
+fed once   눈 4285   | at the doors 0.53 0.49 0.46 0.55 0.59 0.49 0.51 0.50 0.51 0.51 | first two 0.51, late 0.50
+called     빛 4286   | at the doors 0.49 0.50 0.40 0.44 0.47 0.42 0.39 0.52 0.44 0.45 | first two 0.49, late 0.44
+called     빛 4283   | at the doors 0.49 0.48 0.49 0.41 0.48 0.47 0.50 0.44 0.55 0.43 | first two 0.49, late 0.48
+called     빛 4284   | at the doors 0.46 0.46 0.44 0.48 0.42 0.46 0.44 0.49 0.44 0.40 | first two 0.46, late 0.44
+called     빛 4285   | at the doors 0.50 0.55 0.53 0.53 0.51 0.45 0.45 0.46 0.61 0.53 | first two 0.53, late 0.50
+called     꼴 4286   | at the doors 0.53 0.44 0.45 0.50 0.43 0.55 0.41 0.47 0.40 0.42 | first two 0.48, late 0.45
+called     꼴 4283   | at the doors 0.50 0.58 0.47 0.51 0.47 0.47 0.55 0.50 0.50 0.49 | first two 0.55, late 0.50
+called     꼴 4284   | at the doors 0.45 0.49 0.49 0.42 0.41 0.47 0.40 0.38 0.37 0.46 | first two 0.47, late 0.42
+called     꼴 4285   | at the doors 0.42 0.49 0.55 0.58 0.56 0.53 0.53 0.61 0.49 0.53 | first two 0.46, late 0.54
+called     막 4286   | at the doors 0.54 0.49 0.55 0.48 0.49 0.48 0.48 0.51 0.47 0.40 | first two 0.51, late 0.47
+called     막 4283   | at the doors 0.50 0.51 0.48 0.53 0.51 0.50 0.47 0.55 0.44 0.45 | first two 0.50, late 0.48
+called     막 4284   | at the doors 0.50 0.49 0.49 0.49 0.43 0.51 0.43 0.48 0.44 0.50 | first two 0.50, late 0.47
+called     막 4285   | at the doors 0.53 0.50 0.50 0.49 0.50 0.47 0.47 0.50 0.53 0.52 | first two 0.51, late 0.50
+called     귀 4286   | at the doors 0.53 0.48 0.50 0.57 0.51 0.52 0.51 0.42 0.45 0.50 | first two 0.50, late 0.48
+called     귀 4283   | at the doors 0.50 0.50 0.48 0.49 0.52 0.52 0.49 0.52 0.50 0.45 | first two 0.50, late 0.50
+called     귀 4284   | at the doors 0.55 0.55 0.46 0.47 0.53 0.49 0.51 0.51 0.42 0.50 | first two 0.55, late 0.49
+called     귀 4285   | at the doors 0.49 0.53 0.47 0.50 0.49 0.54 0.53 0.53 0.48 0.49 | first two 0.51, late 0.51
+called     눈 4286   | at the doors 0.44 0.58 0.56 0.49 0.48 0.50 0.55 0.48 0.50 0.52 | first two 0.52, late 0.51
+called     눈 4283   | at the doors 0.51 0.46 0.51 0.56 0.48 0.48 0.51 0.50 0.51 0.54 | first two 0.48, late 0.51
+called     눈 4284   | at the doors 0.52 0.48 0.50 0.52 0.50 0.48 0.51 0.48 0.50 0.52 | first two 0.50, late 0.50
+called     눈 4285   | at the doors 0.40 0.44 0.54 0.51 0.50 0.51 0.53 0.46 0.56 0.52 | first two 0.42, late 0.52
+not called 빛 4286   | at the doors 0.49 0.51 0.41 0.36 0.41 0.38 0.38 0.51 0.34 0.38 | first two 0.50, late 0.40
+not called 빛 4283   | at the doors 0.51 0.47 0.50 0.38 0.48 0.43 0.47 0.46 0.49 0.39 | first two 0.49, late 0.45
+not called 빛 4284   | at the doors 0.48 0.42 0.44 0.52 0.37 0.44 0.45 0.49 0.43 0.37 | first two 0.45, late 0.44
+not called 빛 4285   | at the doors 0.52 0.56 0.51 0.54 0.52 0.50 0.44 0.47 0.64 0.58 | first two 0.54, late 0.53
+not called 꼴 4286   | at the doors 0.49 0.41 0.46 0.44 0.40 0.45 0.29 0.41 0.33 0.33 | first two 0.44, late 0.36
+not called 꼴 4283   | at the doors 0.54 0.51 0.45 0.46 0.46 0.43 0.50 0.49 0.51 0.53 | first two 0.52, late 0.49
+not called 꼴 4284   | at the doors 0.45 0.46 0.48 0.38 0.39 0.44 0.34 0.35 0.33 0.48 | first two 0.45, late 0.39
+not called 꼴 4285   | at the doors 0.43 0.46 0.54 0.56 0.56 0.53 0.60 0.57 0.52 0.53 | first two 0.45, late 0.55
+not called 막 4286   | at the doors 0.46 0.50 0.58 0.48 0.51 0.46 0.50 0.52 0.47 0.41 | first two 0.49, late 0.47
+not called 막 4283   | at the doors 0.49 0.49 0.48 0.57 0.48 0.53 0.48 0.58 0.50 0.47 | first two 0.49, late 0.51
+not called 막 4284   | at the doors 0.52 0.49 0.52 0.52 0.41 0.50 0.40 0.46 0.43 0.48 | first two 0.51, late 0.45
+not called 막 4285   | at the doors 0.52 0.50 0.49 0.48 0.48 0.44 0.53 0.49 0.52 0.54 | first two 0.51, late 0.51
+not called 귀 4286   | at the doors 0.52 0.45 0.56 0.48 0.52 0.52 0.45 0.48 0.45 0.48 | first two 0.47, late 0.47
+not called 귀 4283   | at the doors 0.52 0.50 0.53 0.52 0.51 0.52 0.54 0.55 0.48 0.45 | first two 0.51, late 0.51
+not called 귀 4284   | at the doors 0.56 0.55 0.56 0.50 0.52 0.44 0.52 0.51 0.44 0.49 | first two 0.55, late 0.48
+not called 귀 4285   | at the doors 0.47 0.51 0.50 0.55 0.46 0.56 0.52 0.56 0.47 0.46 | first two 0.49, late 0.52
+not called 눈 4286   | at the doors 0.51 0.57 0.46 0.49 0.50 0.50 0.55 0.43 0.46 0.52 | first two 0.55, late 0.49
+not called 눈 4283   | at the doors 0.48 0.46 0.47 0.57 0.53 0.51 0.55 0.50 0.48 0.53 | first two 0.47, late 0.51
+not called 눈 4284   | at the doors 0.51 0.50 0.50 0.55 0.46 0.47 0.47 0.49 0.50 0.53 | first two 0.51, late 0.49
+not called 눈 4285   | at the doors 0.44 0.41 0.51 0.51 0.48 0.48 0.54 0.47 0.56 0.49 | first two 0.42, late 0.51
+living 빛 | late homes: whole 0.803 0.822 0.828 0.757 | meals a look 0.223 0.251 0.263 0.211
+living 꼴 | late homes: whole 0.787 0.813 0.840 0.738 | meals a look 0.220 0.252 0.264 0.203
+living 막 | late homes: whole 0.795 0.826 0.819 0.756 | meals a look 0.207 0.257 0.246 0.205
+living 귀 | late homes: whole 0.799 0.798 0.825 0.631 | meals a look 0.233 0.241 0.255 0.131
+living 눈 | late homes: whole 0.791 0.814 0.845 0.748 | meals a look 0.217 0.245 0.259 0.202
+eye 빛 | the last half counts over the first 1.62 1.64 1.61 1.77
+eye 꼴 | the last half counts over the first 0.61 0.58 0.62 0.56
+eye 막 | the last half counts over the first 1.07 1.07 1.07 1.09
+eye 귀 | the last half counts over the first 1.20 1.16 1.19 1.19
+eye 눈 | the last half counts over the first 1.00 1.00 1.00 1.00
+159 s

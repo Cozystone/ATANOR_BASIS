@@ -1,0 +1,67 @@
+room: waiting, place 5 of 5 (105 of 119 GB committed, card 9.9 GB)
+room: in (104 of 119 GB committed, card 0.0 GB, need 2.5/0)
+how2/d40.pt 3 | exchanged | at the end of round (half fed last, half failed last) 1 | at the end of round (half fed last, half failed last) 4 | after other life of looks 8 | after other life of looks 24
+   READ the core (what she thinks now)  1.00  1.00  0.99  0.94
+   READ the two old sheets             1.00  0.99  0.99  0.95
+   READ the last scene, where acts led  0.55  0.53  0.49  0.51
+   READ the sixteen sheets             1.00  1.00  1.00  1.00
+   READ how much each sheet is trusted  1.00  1.00  0.97  0.97
+   READ the rest                       0.55  0.47  0.52  0.48
+   READ all of it                      1.00  1.00  1.00  1.00
+   her own                            -0.06 +0.21 +0.18 +0.28
+   the core (what she thinks now)     -0.07 +0.09 +0.12 +0.23
+   the two old sheets                 +0.07 +0.24 +0.23 +0.32
+   the last scene, where acts led     -0.06 +0.21 +0.18 +0.28
+   the sixteen sheets                 -0.06 -0.13 -0.11 -0.22
+   how much each sheet is trusted     -0.05 +0.19 +0.16 +0.23
+   the rest                           -0.06 +0.21 +0.19 +0.28
+   all of it                          +0.06 -0.21 -0.18 -0.28
+how2/d40.pt 7 | exchanged | at the end of round (half fed last, half failed last) 1 | at the end of round (half fed last, half failed last) 4 | after other life of looks 8 | after other life of looks 24
+   READ the core (what she thinks now)  1.00  1.00  0.97  0.93
+   READ the two old sheets             1.00  0.99  0.97  0.92
+   READ the last scene, where acts led  0.55  0.53  0.49  0.51
+   READ the sixteen sheets             1.00  1.00  1.00  1.00
+   READ how much each sheet is trusted  1.00  1.00  0.97  0.95
+   READ the rest                       0.55  0.47  0.52  0.48
+   READ all of it                      1.00  1.00  1.00  1.00
+   her own                            -0.02 +0.18 +0.18 +0.27
+   the core (what she thinks now)     -0.05 +0.06 +0.12 +0.24
+   the two old sheets                 +0.10 +0.21 +0.26 +0.34
+   the last scene, where acts led     -0.02 +0.18 +0.18 +0.27
+   the sixteen sheets                 -0.04 -0.08 -0.16 -0.28
+   how much each sheet is trusted     -0.02 +0.17 +0.17 +0.25
+   the rest                           -0.02 +0.18 +0.18 +0.27
+   all of it                          +0.02 -0.18 -0.18 -0.27
+how2/d40.pt 0 | exchanged | at the end of round (half fed last, half failed last) 1 | at the end of round (half fed last, half failed last) 4 | after other life of looks 8 | after other life of looks 24
+   READ the core (what she thinks now)  1.00  1.00  0.99  0.98
+   READ the two old sheets             1.00  1.00  0.99  0.96
+   READ the last scene, where acts led  0.55  0.53  0.49  0.51
+   READ the sixteen sheets             1.00  1.00  1.00  1.00
+   READ how much each sheet is trusted  1.00  1.00  0.97  0.96
+   READ the rest                       0.55  0.47  0.51  0.47
+   READ all of it                      1.00  1.00  1.00  1.00
+   her own                            +0.46 +0.29 +0.22 +0.09
+   the core (what she thinks now)     +0.33 +0.30 +0.18 +0.04
+   the two old sheets                 -0.05 -0.29 -0.10 -0.09
+   the last scene, where acts led     +0.46 +0.29 +0.22 +0.09
+   the sixteen sheets                 +0.23 +0.26 +0.18 +0.08
+   how much each sheet is trusted     +0.35 +0.30 +0.22 +0.11
+   the rest                           +0.47 +0.29 +0.22 +0.09
+   all of it                          -0.46 -0.29 -0.22 -0.09
+how2/d40.pt 1 | exchanged | at the end of round (half fed last, half failed last) 1 | at the end of round (half fed last, half failed last) 4 | after other life of looks 8 | after other life of looks 24
+   READ the core (what she thinks now)  1.00  1.00  0.96  0.92
+   READ the two old sheets             1.00  1.00  1.00  1.00
+   READ the last scene, where acts led  0.55  0.53  0.49  0.51
+   READ the sixteen sheets             1.00  1.00  1.00  1.00
+   READ how much each sheet is trusted  1.00  1.00  0.99  0.99
+   READ the rest                       0.55  0.47  0.52  0.49
+   READ all of it                      1.00  1.00  1.00  1.00
+   her own                            -0.13 +0.59 +0.17 +0.06
+   the core (what she thinks now)     -0.14 +0.42 +0.10 +0.04
+   the two old sheets                 +0.08 -0.44 -0.15 -0.12
+   the last scene, where acts led     -0.13 +0.59 +0.17 +0.06
+   the sixteen sheets                 -0.09 +0.66 +0.19 +0.10
+   how much each sheet is trusted     -0.14 +0.58 +0.21 +0.07
+   the rest                           -0.13 +0.59 +0.17 +0.06
+   all of it                          +0.13 -0.59 -0.17 -0.06
+where ended 11:38:23

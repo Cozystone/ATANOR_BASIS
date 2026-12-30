@@ -1,0 +1,90 @@
+"""12-30 09:55, seat life (the lead's question of 09:33): ONE BRAIN LIVES IN HUNDREDS OF HOUSES AT ONCE AND LEARNS FROM ALL OF THEM.  Can her links learn "this is how it goes in this house" when they are taught amply, in the home where belly, mouth, ear and hand all hang together?  Nobody is brought up so ; it is a ceiling, as the lead's room (night/live/how_rooms.py, hand only) is.
+  python many_homes.py NAME ROUNDS SEED        from nursery, on the card
+  BIRTHS=homen,4283,4284,4285   N lives a birth   T looks a round, which is the stretch that is learnt from: it begins from the memory she really had then (kept_pull.py), pushed as one   HOUSES through MOVE   DWELL looks in a house, then another by lot, everything of hers goes along ; one move in REBORN is a new life (newborn memory and ear)
+  RATE EP PART (lives a push) GAM LAMB   MINUTES: after so many it saves and ends   GO=1: goes on from where it stopped   KEEP=10,20: rounds after which the brains are kept (many/NAME_k.pt, as day1/d8.pt)
+  what is said a round and birth: how whole, meals a look, words a look, glasses opened by the law, and FIRST: what her hand does first after it has slid off a new glass, is it what this house asks for: at the first glass of a house, and at the 5th to 12th less the first of the same lives (every law weighed alike ; any habit 0, but a habit that goes by the belly can be above ; the judge is na_check/walk_homes.py with frozen links)
+  TELLS (the lead, 09:52): does she tell apart the two houses in which a covered thing gives just as little, the one that opens when left alone and the one that opens when another thing is touched?  Half of [rests first, in the first less in the second] and half of [another first, in the second less in the first], from the second glass on, every house one count.  Who only knows what fed: 0"""
+import os, sys, time, math; AV = sys.argv[1:]; NAME, ROUNDS, SEED = AV[0], int(AV[1]), int(AV[2]); V_ = lambda k, d: type(d)(os.environ.get(k, d)); BIRTHS = V_('BIRTHS', 'homen,4283,4284,4285').split(','); N, T, DWELL, REBORN, RATE, EP, PART, GAM, LAMB, MIN = V_('N', 480), V_('T', 256), V_('DWELL', 384), V_('REBORN', 6), V_('RATE', 2e-4), V_('EP', 3), V_('PART', 48), V_('GAM', .95), V_('LAMB', .95), V_('MINUTES', 25.); KEEP = [int(x) for x in V_('KEEP', '1,2,5,10,20,40,60,80,120').split(',')]
+S_ = 'WORK/'; HERE = S_ + 'life_home/'; os.makedirs(HERE + 'many', exist_ok=True); os.chdir(S_ + 'nursery'); sys.path[:0] = [HERE, 'night/calm', 'fast9', '.', 'gates', 'body', 'night/live']; sys.path += [HERE + 'rooms']; sys.argv = ['x', '-']
+import torch, anyroom as Y, kept_pull as KE; torch.cuda.set_per_process_memory_fraction(V_('GB', 2.9) / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30)); torch.set_grad_enabled(False); torch.set_num_threads(2)
+E, J, I, DEV, A = Y.E, Y.J, Y.I, Y.DEV, Y.A; KE.use(E)
+import home_load as HL, home_move as HM, one_child as OC, importlib.util as U_; q_ = U_.spec_from_file_location('ear_memory', S_ + 'mouth/ear_memory.py'); Em = U_.module_from_spec(q_); q_.loader.exec_module(Em); OP, K, t0, RESTLESS, WHIM, WHIMP, EQB = 1901858568, I.K, time.time(), V_('RESTLESS', 0.), V_('WHIM', 4.), V_('WHIMP', 0.), V_('EQB', .5); HL.Load.RAW = True
+class Even(HM.Move):      # EQ=1 (ga, 09:53): when a glass falls every belly is one half.  Else the belly carries the law of the house (full where insisting opens, hungry where it does not) and a hand that holds nothing in mind, insisting when full and lying down when hungry, looks as if it knew the house
+    def step(s, a):
+        b = s.shuts.clone(); cov = s.under.any(1); out = super().step(a); s.store = torch.where(s.shuts > b, torch.full_like(s.store, EQB), s.store) if EQ else s.store
+        slid = cov & (a < K) & (s.met < 0); s.slidp = torch.where(slid, a, s.slidp); s.kn = (s.kn | slid) & s.under.any(1) & (s.shuts == b); s.whim = torch.where(s.shuts > b, s.ri(3, s.n), s.whim); return out
+    def start(s): super().start(); s.kn, s.slidp, s.whim = torch.zeros(s.n, dtype=torch.bool, device=DEV), torch.zeros(s.n, dtype=torch.long, device=DEV), torch.zeros(s.n, dtype=torch.long, device=DEV); s.rl = torch.arange(s.n, device=DEV) % N >= N * (1 - RESTLESS)
+    def pull(s, lg, felt, deaf):      # RESTLESS (10:13): that share of the lives has a restless hand.  From the first slide on, as long as that glass stands, it leans by WHIM towards one manner (again | rest | another), drawn by lot at every glass.  A hungry birth lies still at one look in a hundred ; twice running it never does, and what is never done is never learnt.  The lesson knows of the lean (as of what the ear adds) ; nobody is read with it
+        at = torch.nn.functional.one_hot(s.slidp, 4).float(); re = torch.zeros_like(at); re[:, 3] = 1.; z = s.whim[:, None]; add = torch.where(z == 0, at, torch.where(z == 1, re, 1 - at - re)); 
+        if WHIMP > 0: p = (lg.log_softmax(1).exp() * add).sum(1).clamp(1e-6, 1 - 1e-6); return lg + ((math.log(WHIMP / (1 - WHIMP)) - (p / (1 - p)).log()).clamp(min=0.) * (s.kn & s.rl))[:, None] * add      # WHIMP (10:40): the lean is as strong as it must be for the drawn manner to be done at that chance, whatever her own hand thinks of it: with one lean for all, what she never does (resting, 1 in 100) was tried far less than what she nearly does
+        return lg + WHIM * add * (s.kn & s.rl)[:, None]
+def taught(m, b):      # 'FILE#row@birth' (10:33, the lead's third question): not the birth itself but what it has become elsewhere ; FILE: a list of brains, as many/NAME_k.pt, day1/d8.pt or the lead's how1/d40.pt
+    f, r = b.split('@')[0].split('#'); q = torch.load(f if ':' in f else (HERE + f if os.path.exists(HERE + f) else f), map_location='cpu', weights_only=False)[int(r)]; miss = [k_ for k_ in E.OFF if k_ not in q]
+    for k_, (a_, b_, _) in E.OFF.items():
+        if k_ in q: th[m, a_:b_] = q[k_].float().flatten().to(th.device)
+    print('begins from', b, '| links that were not in that file and stay as at birth:', miss, flush=True)
+M, n = len(BIRTHS), len(BIRTHS) * N; opts = torch.full((M,), OP, dtype=torch.int32, device=DEV); hand = 0 | 1 << 2 | 2 << 4 | 3 << 6; BASE = [b.split('@')[-1] for b in BIRTHS]; th = E.load([f"out/snap/one5_yIL892ADGHKNPRJm_{'4286' if b == 'homen' else b}_u300.pt" for b in BASE]); [taught(m, b) for m, b in enumerate(BIRTHS) if '#' in b]; BIRTHS = [b if '#' not in b else b.split('@')[-1] + '+' + b.split('#')[0].split('/')[-2] for b in BIRTHS]; opt = E.Adam(th); W0 = th.clone(); k0 = 0; g = torch.Generator(device=DEV).manual_seed(SEED)
+if os.environ.get('GO') == '1': z = torch.load(f'{HERE}many/{NAME}_now.pt', map_location=DEV, weights_only=False); th.copy_(z['th']); W0 = z['W0']; k0 = z['round']; [setattr(opt, k, v) for k, v in z['adam'].items()]; g.manual_seed(SEED + 1000 * k0)
+TURNX = V_('TURN', 0.); TURN_ = None
+if TURNX:      # TURN=1 (10:58): childhood is not to be shaken loose.  Pushes as in the day and in the lead's class (night/calm/turned.py): seen along the axes on which the rooms of childhood push this brain, divided by how hard they push there ; the rate is told as that of Adam that would learn as fast to the first order, times TURN.  home3 had no such thing, and after ten rounds childhood ('knows') was down from .88 .88 .85 .90 to .74 .72 .73 .70
+    import turned; t_ = time.time(); AX, CHILD = V_('AX', 12), 'yIL892ADGHKNPRJm'
+    X, a, LP, V, R, mk, _, hd, DT, FE, *FT = Y.lives(E.named(th), [(k_, AX) for k_ in CHILD], OP, 910001, act=True, floors=(.2,), T=64, rec=True)[1]; last_ = torch.zeros(*a.shape, E.XL, device=DEV); last_[:, 1:] = X[:, :-1, :, :24]; last_ *= ((opts & E.AFTER) > 0).view(M, 1, 1, 1); EL, EW = E.gone(DT, opts); adv = E.gae(R, V, mk, .95, .95, DT); al = adv[(mk & 1) > 0]; Z_ = (X, a, LP, ((adv - al.mean()) / al.std()).contiguous(), adv + V, FE, mk, hd, last_, EL, EW)
+    TURN_ = turned.Turned(E, 16 * AX, lambda j: E.push(th, *[x.index_select(2, torch.tensor([j], device=DEV)) for x in Z_], opts, cnt=torch.full((M,), 64., device=DEV)).nan_to_num(0, 0, 0), [sorted(set(BASE)).index(b) for b in BASE]); print(f'turned rule: axes of {len(set(BASE))} births from {16 * AX} lives of 64 looks each ; {TURN_.size} numbers a brain beside {th.shape[1]} links ; {time.time() - t_:.0f} s', flush=True); del X, a, LP, V, R, mk, hd, DT, FE, FT, last_, adv, al, Z_
+torch.set_default_device('cuda'); me = OC.Being(J, OP, E.named(th), M, N, DEV, SEED + k0); me.ear = Em.Ear(n, me.dev, raw=True, lamp='hers'); ix = torch.arange(n, device=DEV); EQ = V_('EQ', 1); w = Even(n, g, False); w.floor, w.harm, w.room, w.wide = .2, V_('HARM', 1.), 'ㅸ', 1; w.store = torch.full((n,), .5, device=DEV); w.num[:, 7] = 0.; w.num[:, 11] = 0.
+for _ in range(128): me.look([(ix, w)])      # at home without a glass: she touches the three things and hears their names
+due_in = torch.randint(1, DWELL // 64 + 1, (n,), generator=g, device=DEV) * 64; w.moves(torch.ones(n, dtype=torch.bool, device=DEV), w.ri(len(w.table), n)); G = 40; FIRST, known, seen = torch.full((n, G), -1, dtype=torch.int8, device=DEV), torch.zeros(n, dtype=torch.bool, device=DEV), torch.zeros(n, dtype=torch.long, device=DEV); BOOK = []; LAW = {0: -1, 1: 0, 3: 1, 4: 2}
+def born_anew(m):      # these lives begin again: newborn memory, ear and belly
+    q = lambda x, b: torch.where(m.view(-1, *[1] * (x.dim() - 1)), b, x); me.st = tuple(torch.where(m.view(M, N, *[1] * (x.dim() - 2)), b, x) for x, b in zip(me.st, J.fresh(M, N, opts=OP))); me.felt, me.own, me.gain = q(me.felt, torch.zeros_like(me.felt)), q(me.own, torch.zeros_like(me.own)), q(me.gain, torch.zeros_like(me.gain)); e = Em.Ear(n, me.dev, raw=True, lamp='hers').keep(); me.ear.back({k: q(v, e[k]) for k, v in me.ear.keep().items()}); w.store = q(w.store, torch.full_like(w.store, .5))
+def goes(t):      # whose time is up moves to another house by lot
+    global due_in, FIRST, known; due_in = due_in - 64; d = due_in <= 0
+    if bool(d.any()):
+        c_ = d & ~w.rl; BOOK.append((ix[c_] // N, w.num[c_, 0].long(), FIRST[c_], w.shuts[c_], w.opens[c_]))      # only hands that are their own
+        if t == 0: born_anew(d & (torch.rand(n, generator=g, device=DEV) < 1. / REBORN * T / 64))
+        w.moves(d, w.ri(len(w.table), n)); due_in = torch.where(d, DWELL, due_in); FIRST = torch.where(d[:, None], torch.full_like(FIRST, -1), FIRST); known = known & ~d
+def live():
+    global known; goes(0); st0, last0, rows, S = KE.pack([x.clone() for x in me.st]), me.st[2].clone(), [], torch.zeros(4, n, device=DEV); o0 = w.opens.clone()
+    for t in range(T):
+        if t and t % 64 == 0: goes(t)
+        cov, sh = w.under.any(1), w.shuts.clone(); L = me.look([(ix, w)]); a = L.a; slid = cov & (a < K) & (w.met < 0); j = (sh - 1).clamp(0, G - 1); new = known & cov & (FIRST[ix, j] < 0) & (sh <= G); FIRST[ix, j] = torch.where(new, torch.where(slid, 0, torch.where(a == K, 1, 2)).to(torch.int8), FIRST[ix, j]); known = (known | slid) & cov & (w.shuts == sh) & w.under.any(1)
+        S[0] += I.whole(w.store).float() / T; S[1] += (L.r > 0).float() / T; S[2] += L.say / T; S[3] += cov.float() / T; rows.append(torch.cat([L.x, torch.stack([a.float(), L.r, L.sav, L.lpa, L.v], 1), L.lg - L.own_lg], 1))
+    q = torch.stack(rows).view(T, M, N, 60).permute(1, 0, 2, 3); c = lambda x: x.contiguous(); return c(q[..., :51]), c(q[..., 51].to(torch.uint8)), c(q[..., 52]), c(q[..., 53]), c(q[..., 54]), c(q[..., 55]), c(q[..., 56:60]), st0, last0, S.view(4, M, N).mean(2)
+SAID = {}
+def learn(X, a, r, sav, lp, v, pl, st0, last0):
+    r[:, -1] = v[:, -1] / 10; mk, one = torch.ones_like(a), torch.ones_like(r); adv = E.gae(r, v, mk, GAM, LAMB, one); mu, sd = adv.mean((1, 2), keepdim=True), adv.flatten(1).std(1)[:, None, None]; SAID['spread'] = sd.view(M).tolist(); last = torch.zeros(M, T, N, E.XL, device=DEV); last[:, 1:] = X[:, :-1, :, :24]; last[:, 0] = last0[..., :24]; last *= ((opts & E.AFTER) > 0).view(M, 1, 1, 1); EL, EW = E.gone(one, opts); Z = [X, a, lp, ((adv - mu) / (sd + 1e-6)).contiguous(), (adv + v).contiguous(), sav, mk, torch.full_like(a, hand), last, EL, EW]; st = {k: x.contiguous() for k, x in st0.items()}; ln = 0.
+    if 'checked' not in SAID: check(X, a, lp, pl, st0, last0)
+    for _ in range(EP):
+        for i in torch.randperm(N, generator=g, device=DEV).split(PART):
+            d = E.push(th, *[x.index_select(2, i).contiguous() for x in Z], opts, cnt=torch.full((M,), float(T * len(i)), device=DEV), nofeel=torch.zeros(M, dtype=torch.bool, device=DEV), start={k: x.index_select(1, i).contiguous() for k, x in st.items()}, pull=pl.index_select(2, i).contiguous()); ln = ln + d.square().sum(1).sqrt(); opt.step(th, d, RATE) if TURN_ is None else TURN_.step(th, d, torch.full((M, 1), RATE * TURNX, device=DEV))
+    SAID['push'] = (ln / (EP * len(torch.arange(N).split(PART)))).tolist()
+def check(X, a, lp, pl, st0, last0, b=4):      # is the mind that is learnt from the mind that lived?  the chance of every act, lived, and lived over again from the memory it began with, links unmoved ; once with the look before the stretch, once without it, as the engine has it
+    SAID['checked'] = 1; s0 = {k: x[:, :b] for k, x in st0.items()}; say = []
+    for has in (1., 0.):
+        st = J.fresh(M, b, opts=OP); st = (s0['h'], torch.cat([s0['S'], s0['S2']], 2), last0[:, :b] * has, st[3], s0['bank'], s0['lately'], s0['leads'].view(M, b, 4, 4)); e = torch.zeros(T, M, b, device=DEV)
+        for t in range(T): x = X[:, t, :b]; lg, _, _, st = J.beat(E.named(th), x[..., :24].reshape(M, b, 3, 8), x[..., 32], x[..., 33], x[..., 24:32], x[..., 34:], st, OP); e[t] = ((lg.reshape(M, b, A) + pl[:, t, :b]).log_softmax(2).gather(2, a[:, t, :b].long()[..., None])[..., 0] - lp[:, t, :b]).abs()
+        say.append(f'{float(e.max()):.1e} largest, {float(e.mean()):.1e} mean, {float((e > .1).float().mean()):.3f} of looks over .1')
+    print('lived over again from the memory it began with, difference in the chance of an act (log): with the look before', say[0], '| without it, as the engine learns', say[1], flush=True)
+def first():      # FIRST, birth by birth: at the first glass, and at the 5th to 12th less the first of the same lives, the laws of the hand weighed alike
+    out = []; b_, l_, f_, s_, o_ = (torch.cat(x) for x in zip(*BOOK))
+    for m in range(M):
+        A1, A5, D5, OP_ = [], [], [], []
+        for law, cls in LAW.items():
+            q = (b_ == m) & (l_ == law)
+            if cls < 0 or q.sum() < 20: continue
+            F = f_[q]; ok, met = (F == cls).float(), (F >= 0).float(); late = met[:, 4:12].sum(1); has = (late > 0) & (met[:, 0] > 0); A1.append(ok[:, 0].sum() / met[:, 0].sum().clamp(min=1)); r5 = (ok[:, 4:12].sum(1) / late.clamp(min=1))[has]; A5.append(r5.mean() if has.any() else torch.tensor(float('nan'))); D5.append((r5 - ok[has, 0]).mean() if has.any() else torch.tensor(float('nan'))); OP_.append(o_[q].sum() / s_[q].sum().clamp(min=1))
+        share = {}
+        for law in (3, 4):
+            q = (b_ == m) & (l_ == law); F = f_[q][:, 1:20]; met = (F >= 0).sum(1); has = met > 0; share[law] = [float(((F == c).sum(1) / met.clamp(min=1))[has].mean()) if has.any() else float('nan') for c in (1, 2)]
+        out.append((*([float(x) for x in y] for y in (A1, A5, D5, OP_)), .5 * (share[3][0] - share[4][0]) + .5 * (share[4][1] - share[3][1]), share))
+    BOOK.clear(); return out
+f2 = lambda x: ' '.join('%.2f' % v for v in x); mean = lambda x: sum(x) / max(1, len(x)); print(time.strftime('%F %T'), f'{NAME}: {N} lives a birth, {T} looks a round, a house {DWELL} looks, one move in {REBORN} a new life | {EP} x {-(-N // PART)} pushes of {PART} lives a round, rate {RATE:g}, look-ahead {GAM} {LAMB} | MOVE', os.environ.get('MOVE', ''), '| LOAD', os.environ.get('LOAD', ''), '| dice', SEED, '| from round', k0, flush=True)
+save = lambda k: (torch.save([{k_: v[m].clone().cpu() for k_, v in E.named(th).items()} for m in range(M)], f'{HERE}many/{NAME}_{k}.pt'))
+for k in range(k0 + 1, ROUNDS + 1):
+    t1 = time.time(); Z = live(); t2 = time.time(); learn(*Z[:-1]); S = Z[-1]; t3 = time.time()
+    if k % V_('SAYS_', 2) == 0 or k <= 2:
+        F_ = first() if BOOK else []
+        for m, b in enumerate(BIRTHS): x = F_[m] if F_ else ([], [], [], [], float('nan'), {}); print(f"{time.strftime('%T')} round {k:3d} {b:6s} whole {float(S[0, m]):.3f} meals {float(S[1, m]):.3f} words {float(S[2, m]):.2f} covered {float(S[3, m]):.2f} | FIRST at glass 1 {mean(x[0]):.2f} ({f2(x[0])}), 5-12 {mean(x[1]):.2f} ({f2(x[1])}), more than at the first {mean(x[2]):+.3f} | TELLS {x[4]:+.3f} | opened {f2(x[3])} | surprise {SAID['spread'][m]:.2f} push {SAID['push'][m]:.2f} way {float((th - W0)[m].norm()):.2f}" + (f' | lived {t2 - t1:.0f} s, learnt {t3 - t2:.0f} s, card {torch.cuda.max_memory_allocated() / 2 ** 30:.1f} GB' if m == 0 else ''), flush=True)
+    end = time.time() - t0 > MIN * 60 or k == ROUNDS
+    if k in KEEP or end: save(k)
+    if k % 5 == 0 or end: torch.save(dict(th=th, W0=W0, round=k, adam={a_: v_ for a_, v_ in vars(opt).items() if torch.is_tensor(v_)}), f'{HERE}many/{NAME}_now.part'); os.replace(f'{HERE}many/{NAME}_now.part', f'{HERE}many/{NAME}_now.pt')
+    if end: break
+print(time.strftime('%F %T'), 'END', NAME, 'after round', k, f'{time.time() - t0:.0f} s | broken pushes {int(opt.bad.sum())}', flush=True)

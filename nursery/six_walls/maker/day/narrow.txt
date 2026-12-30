@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "WORK\maker\day\narrow.py", line 9, in <module>
+    d = np.load(HERE_ + 'maker/hand/diary_pieces_body_g5_29.npz'); pc, near, nb = d['piece'], d['near'], d['nb']; T_, N_ = nb.shape; on = np.arange(3)[None, None] < nb[:, :, None]; e = Ey.Eye(); e.load_state_dict(torch.load(Ey.HERE + 'eye_3.pt', weights_only=True, map_location='cpu')); e.eval()
+                                                                                                                                                                                         ^^^^^^
+AttributeError: module 'eye' has no attribute 'Eye'

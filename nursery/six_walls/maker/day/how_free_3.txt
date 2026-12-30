@@ -1,0 +1,4 @@
+room: waiting, place 3 of 4 (106 of 119 GB committed, card 0.0 GB)
+room: in (108 of 119 GB committed, card 0.0 GB, need 2.5/0)
+parts: 12 work in the home child (never more than 12), 13 on trial in copies
+in 11:39:19

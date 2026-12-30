@@ -1,0 +1,11 @@
+"""(lead, 12-30 11:34)  The same count as night/strict/two_counts.py (same function, imported, nothing rewritten), all silenced copies side by side in one go instead of one after another.  python -B night/calm/parts_read.py SHEET LIVES FILE [AT_ONCE]"""
+import sys, importlib.util as U, os; A_ = sys.argv[1:]; sys.argv = ['x', A_[0], A_[1], 'yIL892ADGHKNPRJm', A_[2]]
+q = U.spec_from_file_location('two_counts', 'night/strict/two_counts.py'); T = U.module_from_spec(q); q.loader.exec_module(T); import torch
+torch.cuda.set_per_process_memory_fraction(2.5 / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30)); SHEET, N, F = int(A_[0]), int(A_[1]), A_[2]; at = int(A_[3]) if len(A_) > 3 else 18; CH = T.CH
+z = torch.load(F, map_location='cpu', weights_only=False); th = T.flat(z); names = [x.strip() for x in open('night/calm/parts_names.txt', encoding='utf-8').read().split('\n')[1].split('|')]; assert len(names) == len(z); R, K, Q = [], [], []
+for i in range(0, len(z), at): r = T.count(T.E.named(th[i:i + at]), [(k, N) for k in CH], SHEET); R.append(torch.stack([r[k][0] for k in CH]).cpu()); K.append(torch.stack([r[k][1] for k in CH]).cpu()); Q.append(torch.stack([r[k][2] for k in CH]).cpu())
+R, K, Q = torch.cat(R, 1), torch.cat(K, 1), torch.cat(Q, 1); torch.save(dict(names=names, right=R, knows=K, rests=Q, rooms=CH), 'night/calm/cut/parts_read.pt'); C = [n.split()[1] for n in names if n.startswith('4286 ')]; b0 = {n.split()[0]: i for i, n in enumerate(names) if n.endswith(' whole')}
+print('SHEET', SHEET, 'lives', N, 'a room and copy ; mean over the sixteen rooms of childhood ; "knows": if she had to touch one, is it the best (chance about .33 to .5) ; births 4286 4283 4284 4285')
+for c in C:
+    ix = [i for i, n in enumerate(names) if n.split()[1] == c]; d = K[:, ix] - K[:, [b0[names[i].split()[0]] for i in ix]]; e = R[:, ix] - R[:, [b0[names[i].split()[0]] for i in ix]]
+    print(f'{c:12s} knows ' + ' '.join('%.3f' % float(x) for x in K[:, ix].mean(0)) + ' | lost ' + ' '.join('%+.3f' % float(x) for x in d.mean(0)) + ' | right ' + ' '.join('%.3f' % float(x) for x in R[:, ix].mean(0)) + ' | lost ' + ' '.join('%+.3f' % float(x) for x in e.mean(0)) + ' | worst room ' + ' '.join('%s%+.2f' % (CH[int(d[:, j].argmin())], float(d[:, j].min())) for j in range(len(ix))))

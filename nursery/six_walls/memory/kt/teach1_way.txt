@@ -1,0 +1,3 @@
+room: waiting, place 5 of 5 (104 of 119 GB committed, card 11.6 GB)
+room: in (107 of 119 GB committed, card 10.6 GB, need 5/3.1)
+in 11:33:47 ㊁㊂㊃㊄㊅/0/2e-5/turn*10+news;㊀㊁㊂㊄㊅/0/2e-5/turn*10+news;㊁㊂㊃㊄㊅/0/2e-5/turn*10+news+later;㊀㊁㊂㊄㊅/0/2e-5/turn*10+news+later;㊁㊂㊃㊄㊅/0/2e-5/turn*10+news+truth;㊀㊁㊂㊄㊅/0/2e-5/turn*10+news+truth;㊁㊂㊃㊄㊅δεζηθικλμνξοπ/0/2e-5/turn*10+news+truth;㊀㊁㊂㊄㊅αβγδεζηθινξοπ/0/2e-5/turn*10+news+truth

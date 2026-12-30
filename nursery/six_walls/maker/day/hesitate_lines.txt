@@ -1,0 +1,20 @@
+LINES FOR 'THE HAND HESITATES AS SHE FORGETS' (seat maker, 12-30 11:17 by the clock, written before any of its numbers was read ; seek_price.py, which holds a first measure, went in at 11:15:29 and was not looked at)
+
+What is measured: at one look, how far her loudest voice stands above the next one (four voices: three things, rest).  A hand that leaves when one voice is ahead by enough leaves later the smaller this is, about as 1 / margin.
+
+A  KNOWN AGAINST UNKNOWN.  Known: the last touch of that thing at this table fed.  Unknown: never touched at this table.  Same births, frozen, true looks nobody met.
+   1  margin before the known at least 1.5 times that before the unknown, in three births of four.  (Less than that would be a tenth of a second or two on a reach of .6 s: nobody would see it.)
+   2  with her memory cut at every look the same ratio is 1.1 or less in the same births: what makes the hand sure is what she lived, not how the thing looks or how long she has sat there.
+   3  one single reach tells: of one known and one unknown reach drawn by lot the known has the larger margin in 70 of 100.  (The parent sees single reaches, not means.)
+B  AS SHE FORGETS.  Three things, each touched twice by a led hand, one feeds.  Then 0, 8, 24, 48 looks of other life (other things, hand led by lot).  Then the three come back at other places, belly one half, hand empty: one look, asked.  Beside it: the same with three things never met (never), and with the memory emptied before the return (cut).
+   4  the share that goes to the one that fed falls with the time between (else there is no forgetting to be seen), and the margin falls with it: at 24 looks no more than .7 of what it was at 0, at 48 no more than at 24 + .05 of it, three births of four.
+   5  they fall together: what is left of the margin above 'never' and what is left of being right above 'never', each as a share of its value at 0, lie within .2 of each other at 8, 24 and 48, in the mean of the births.
+   6  after 'cut' the margin is that of 'never' (within .1 of the whole height).
+The road is taken if 1 2 3 and 4 5 hold.  If 1 to 3 hold and 4 or 5 does not: the hand may hesitate before the unknown, but its hesitation is not the curve of forgetting, and a parent must not time his reminders by it.  If 1 or 2 fails the road is given up.
+What I expect: 1 holds (7 in 10), 2 holds (8 in 10), 3 holds (5 in 10), 4 (6 in 10), 5 (4 in 10).
+
+(12-30 11:23 by the clock, added before anything of it was read; 가's line)
+C  DOES WAITING MAKE THE ANSWER BETTER?  Same life as in B, the same three things come back at other places, her hand is held still while she looks on 0, 1, 2, 4, 8 looks more, then she chooses.  Beside her a twin who waits as long but whose mind stood still meanwhile, and who sees only the last look.
+   7  the share that goes to the one that fed is .05 or more above the twin's, in three births of four.  Counted at: true looks, 8 looks of other life after the learning, 4 looks of waiting, all her voices since the return added up (that is how a threshold would gather them).
+Without 7 a threshold only makes a hand that LOOKS as if it hesitated: that is a movement put on to seem alive, which the founder forbade ; then nothing is built, whatever 1 to 6 say.  If 7 holds and 4 or 5 does not, the threshold is thinking time and no window on forgetting.
+What I expect: 7 holds 4 in 10 (more looks average the eye's noise, but cannot bring back what the memory has lost).

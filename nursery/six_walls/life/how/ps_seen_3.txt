@@ -1,0 +1,11 @@
+e.03/g.2 long 20 FELT=1 SEEN=.5 | emptying .03 a look, hurt x .2 , belly .6 when a glass falls | 320 lives, 512 looks | first acts at a new glass 8903, 0.0543 a look | reward a look mean +0.006, spread 0.086
+  how hard the links are pushed towards the right manner at that look, mean (times its wobble): again / rest / another ; restless || own
+     homen  +0.030(+1.9) +0.008(+0.6) -0.004(-0.4) || +0.057(+2.4) -0.000(-0.0) +0.011(+1.2)
+     4283   -0.002(-0.2) +0.008(+0.5) +0.010(+1.1) || +0.004(+0.2) +0.004(+0.5) +0.014(+1.0)
+     4284   +0.023(+1.9) +0.030(+2.1) +0.014(+1.5) || -0.022(-0.9) +0.018(+1.0) -0.008(-0.5)
+     4285   +0.012(+1.0) +0.028(+2.6) +0.016(+2.1) || +0.027(+1.5) -0.009(-0.8) -0.010(-0.9)
+  look-ahead 0.95 0.95: right less wrong first act, in spreads (wobble; how many right, wrong), houses again / rest / another ; restless || own hands   ; all twelve of the restless together: squares of (difference over wobble), signed, +1304
+     homen  +1.17(0.08;111,221) +0.58(0.16;26,260) +0.76(0.06;241,229) || +0.50(0.09;103,184) +0.30(0.32;4,265) +0.27(0.05;279,275)
+     4283   +0.33(0.08;85,213) +0.52(0.13;32,157) +0.45(0.04;438,364) || +0.09(0.08;29,193) +0.11(0.10;15,337) +0.15(0.03;429,180)
+     4284   +0.79(0.08;106,226) +1.03(0.12;49,181) +0.62(0.06;243,237) || +0.04(0.08;78,207) +0.27(0.10;41,255) +0.28(0.05;243,150)
+     4285   +0.93(0.07;170,223) +0.63(0.14;21,199) +0.84(0.05;223,293) || +0.65(0.08;153,183) -0.01(0.05;15,261) +0.22(0.06;261,215)

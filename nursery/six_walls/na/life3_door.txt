@@ -1,0 +1,7 @@
+room: waiting, place 7 of 7 (106 of 116 GB committed, card 11.6 GB)
+room: in (98 of 116 GB committed, card 11.6 GB, need 3.5/2.6)
+in 10:55:20
+lived_c1 0 10:57:43
+lived_still 0 11:00:42
+other_c1 0 11:04:15
+exam_open 0 11:08:23
