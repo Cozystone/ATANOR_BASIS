@@ -42,7 +42,7 @@ def main():
         while not full.is_set():
             try: f=q.get_nowait()
             except queue.Empty: return
-            if shutil.disk_usage('D:/').free<FREE: full.set(); say('the disk is nearly full: stopped'); return
+            while shutil.disk_usage('D:/').free<FREE: say('the disk is nearly full: waiting'); time.sleep(120)      # Windows' own swap file on D: swells and shrinks by ten GB
             try: r,b=one(f)
             except Exception as e: r,b='broke '+repr(e)[:200],0
             with lock:

@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 R='D:/ATANOR-experiments/newborn/lives/'; HZ=5; SR=16000; PER=SR//HZ; HELD='DAY7'; WHO=['A1_JAKE','A2_ALICE','A3_TASHA','A4_LUCIA','A5_KATRINA','A6_SHURE']
 def clock(f): h=os.path.basename(f)[:-4].split('_')[-1]; d=int(os.path.basename(f)[3]); return d*86400+int(h[:2])*3600+int(h[2:4])*60+int(h[4:6])+int(h[6:8])/20
 def week(who,held=False):
+    if held and os.path.exists(R+'../day7.txt'): return [R+l for l in open(R+'../day7.txt').read().split() if l.startswith(who)]      # the same film for every birth that is asked
     o=[]
     for d in sorted(glob.glob(R+who+'/DAY*')):
         if (os.path.basename(d)==HELD)==held and (held or os.path.basename(d) in os.environ.get('DAYS',os.path.basename(d))): o+=sorted(glob.glob(d+'/*.mkv'))

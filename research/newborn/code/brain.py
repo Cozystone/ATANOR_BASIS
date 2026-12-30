@@ -8,10 +8,10 @@ Manner of an AI: one brain, many lives side by side.
   mood   every place has its own activity, carried by gates (the recurrent form of RVM, arXiv 2512.13684); this is activity, not a store: what is kept is only in the links.
   foresight  from the mood and the last look, a chosen while ahead (.2 to 2.8 s): what will be seen if the eye then looks here, or there, and what will be heard.  The place asked about is fixed before anything of what comes is known (the breaker found that the eye's real place gave the future away).  It draws it, and says it in its own terms (the target is a slow copy of its own senses).  Half of the time a few places of what comes are shown (ZWM, arXiv 2604.10333).
 Each sense is weighed by how much it changes by itself, so that no sense drowns another (12-28).
-Given by the designer: the eye, the ear's scale, the places, the whiles, the size, and that the world stays when its own eye moves (stay, restage).  Not given: any name, any thing, any right answer."""
+Given by the designer: the eye, the ear's scale, the places, the whiles, the size, and that the world stays when its own eye moves (stay, restage), and that the drawing starts from two looks side by side at the asked place: what is there, and by how much it has just changed, four times louder (START; the maker's find of 12-30: through the mood alone the slide of things was squeezed out).  Not given: any name, any thing, any right answer."""
 import sys, torch, torch.nn as nn, torch.nn.functional as F
 sys.path.insert(0,'D:/ATANOR-experiments/2026-09-19/developmental-research/atanor_os/emerge')
-D=384; NE,NA,NB,NI=80,8,4,12; NS=NE+NA; AHEAD=(1,2,4,8,14)
+D=384; NE,NA,NB,NI=80,8,4,12; NS=NE+NA; AHEAD=(1,2,4,8,14); GAIN=4.; EY=144      # a place of the eye: colours 48, strongest colours 48, what has just changed 48 (only the drawing's start uses the last)
 class Norm(nn.LayerNorm):      # the same, without going back to full precision
     def forward(s,x):
         with torch.autocast('cuda',enabled=False): return F.layer_norm(x,s.normalized_shape,s.weight.to(x.dtype),s.bias.to(x.dtype),s.eps)
@@ -29,7 +29,7 @@ class Block(nn.Module):
 def wave(x,k): f=2.**torch.arange(k,device=x.device)*torch.pi; x=x[...,None]*f; return torch.cat([x.sin(),x.cos()],-1).flatten(-2)
 class Brain(nn.Module):
     def __init__(s,enc=4,core=4,fore=4):
-        super().__init__(); s.eye=nn.ModuleList(nn.Linear(96,D) for _ in range(5)); s.ear=nn.ModuleList(nn.Linear(160,D) for _ in range(2)); s.gaze=nn.Linear(16,D); s.body=nn.Parameter(torch.randn(NB,D)*.02); s.inner=nn.Parameter(torch.randn(NI,D)*.02)
+        super().__init__(); s.eye=nn.ModuleList(nn.Linear(EY,D) for _ in range(5)); s.ear=nn.ModuleList(nn.Linear(160,D) for _ in range(2)); s.gaze=nn.Linear(16,D); s.body=nn.Parameter(torch.randn(NB,D)*.02); s.inner=nn.Parameter(torch.randn(NI,D)*.02)
         s.pos=nn.Parameter(torch.randn(NS+1+NB,D)*.02); s.none=nn.Parameter(torch.randn(2,D)*.02)
         s.enc=nn.ModuleList(Block(D) for _ in range(enc)); s.en=Norm(D)
         s.core=nn.ModuleList(Block(D,True) for _ in range(core)); s.hn,s.sn=Norm(D),Norm(D); s.gu,s.gr=nn.Linear(2*D,D),nn.Linear(2*D,D)
@@ -42,7 +42,9 @@ class Brain(nn.Module):
         B=r.shape[0]; c=r[:,:15].view(B,5,3,16,16); p=torch.cat([torch.zeros_like(c[:,:1]),r[:,15:].view(B,4,3,16,16)],1); f=lambda z:z.unfold(3,4,4).unfold(4,4,4).permute(0,1,3,4,2,5,6).reshape(B,80,48); return torch.cat([f(c),f(p)],2)
     @staticmethod
     def cut_ear(a): B=a.shape[0]; return a.view(B,4,5,2,32).permute(0,3,1,2,4).reshape(B,8,160)      # B 20 64 -> low x 4 whiles, high x 4 whiles
-    def lay(s,e,a): return torch.cat([torch.cat([f(e[:,16*i:16*i+16]) for i,f in enumerate(s.eye)],1),torch.cat([f(a[:,4*i:4*i+4]) for i,f in enumerate(s.ear)],1)],1)
+    def lay(s,e,a):
+        if e.shape[-1]<EY: e=torch.cat([e,e.new_zeros(*e.shape[:2],EY-e.shape[-1])],2)
+        return torch.cat([torch.cat([f(e[:,16*i:16*i+16]) for i,f in enumerate(s.eye)],1),torch.cat([f(a[:,4*i:4*i+4]) for i,f in enumerate(s.ear)],1)],1)
     def sense(s,e,a,g,shut=None,deaf=None):      # B looks at once -> B 93 D
         x=s.lay(e*2-1,a)
         if shut is not None: x=torch.cat([torch.where(shut[:,None,None],s.none[0].to(x.dtype),x[:,:NE]),torch.where(deaf[:,None,None],s.none[1].to(x.dtype),x[:,NE:])],1)
@@ -54,15 +56,18 @@ class Brain(nn.Module):
         x=torch.cat([x,s.inner.expand(len(x),-1,-1).to(x.dtype)],1); y=s.sn(m.to(x.dtype)); z=torch.cat([x,y],2); r,u=s.gr(z).sigmoid(),s.gu(z).sigmoid(); h=x; y=r*y
         for b in s.core: h=b(h,y)
         return (1-u)*m.to(x.dtype)+u*s.hn(h)
-    def foresee(s,m,g,g2,j,e1,a1,e2=None,a2=None,hint=0):
+    def foresee(s,m,g,g2,j,e1,a1,e2=None,a2=None,hint=0,was=None,more=None,tell=None):
         """from the mood m: what will be there AHEAD[j] looks on, if its eye is then at g2; e1, a1: the look and sound now, from which the drawing starts (the usual picture and how far it trusts that things stay are learnt).  hint: how many places of what comes are shown"""
         B=len(m); j=torch.as_tensor(j,device=m.device).expand(B); k=torch.tensor(AHEAD,device=m.device,dtype=torch.float32)[j]; q=s.blank.expand(B,-1,-1)
         if hint:
             x=s.lay(e2*2-1,a2); w=torch.rand(B,NS,device=m.device).argsort(1)[:,:hint]; see=torch.zeros(B,NS,dtype=torch.bool,device=m.device).scatter_(1,w,True); q=torch.where(see[...,None],x.to(q.dtype),q)
         else: see=None
-        q=q+s.pos[:NS]+s.when(torch.cat([wave(k[:,None]/16,4),wave(k[:,None].log2()/4,4)],1))[:,None]+s.gaze(wave(g2,4))[:,None]; y=torch.cat([s.kn(m),s.gaze(wave(g,4))[:,None].to(m.dtype)],1)
+        base=restage(e1[...,:48],g,g2)*2-1; on=goes(a1); x0=s.lay(torch.cat([base,torch.zeros_like(base),torch.zeros_like(base) if was is None else (base-(was*2-1))*GAIN],-1),on); q=q+(x0 if see is None else torch.where(see[...,None],torch.zeros_like(x0),x0))      # was: the look before, read again at the asked place (nothing changed, if it is not known)
+        at=s.when(torch.cat([wave(k[:,None]/16,4),wave(k[:,None].log2()/4,4)],1))[:,None]+s.gaze(wave(g2,4))[:,None]; q=q+s.pos[:NS]+at; y=torch.cat([s.kn(m),s.gaze(wave(g,4))[:,None].to(m.dtype)],1)
+        if more is not None: q=torch.cat([q,more+at],1)      # for the body: further things asked about, further things told; in film neither
+        if tell is not None: y=torch.cat([y,tell.to(y.dtype)],1)
         for b in s.fore: q=b(q,y)
-        q=s.fn(q); st=s.stay.t()[j]; b=s.usual+(restage(e1[...,:48],g,g2)*2-1-s.usual)*st[:,:5].repeat_interleave(16,1)[...,None]; c=s.hum+(goes(a1)-s.hum)*st[:,5:].repeat_interleave(4,1)[...,None]
+        q=s.fn(q); st=s.stay.t()[j]; b=s.usual+(base-s.usual)*st[:,:5].repeat_interleave(16,1)[...,None]; c=s.hum+(on-s.hum)*st[:,5:].repeat_interleave(4,1)[...,None]
         return torch.cat([f(q[:,16*i:16*i+16]) for i,f in enumerate(s.see)],1).float()+b,torch.cat([f(q[:,NE+4*i:NE+4*i+4]) for i,f in enumerate(s.hear)],1).float()+c,q,see
 def goes(a): return a.view(-1,2,4,160).mean(2,keepdim=True).expand(-1,2,4,160).reshape(-1,8,160)      # the last sound goes on
 def boxes(g,r,H=256): w=16*2**r; return (g*H-w/2).clamp(0,H-w).floor(),w      # where ring r lies when the eye is at g (as the founder's eye cuts it)
