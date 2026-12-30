@@ -14,7 +14,7 @@ K, A, D, W = 3, 4, 8, 8      # things in view, acts (three and rest), numbers of
 class Being:
     def __init__(s, J, OP, p, M=1, n=1, dev='cpu', seed=0):      # J: the module that thinks (beat, fresh, felt_of) | p: the links of M brains by name, n lives each
         s.J, s.OP, s.p, s.M, s.n, s.N, s.dev = J, OP, p, M, n, M * n, torch.device(dev); z = lambda *k: torch.zeros(s.N, *k, device=s.dev); s.st, s.felt, s.own, s.gain, s.looks = J.fresh(M, n, opts=OP), z(17), z(W), z(), 0      # what is held in mind (everything laid over everything) | what was just felt | her own voice, still in the air | how much her wholeness changed through the last look at home
-        s.g, s.gv = (torch.Generator(device=s.dev).manual_seed(seed + k) for k in (0, 5)); s.ear = s.day = s.night = s.places = None; s.echo = True; s.deaf = s.blank = s.lots = s.bare = s.dull = None; s.fed = z(D); s.last, s.know, s.lastf, s.kind, s.way = z().long() - 1, z().long() - 1, z(), torch.arange(K, device=s.dev).repeat(s.N, 1), z().long() + 1; s.empt, s.hurt = z(K, ).bool(), z().long() - 1; s.words, s.taps = z(), z(); s.before = s.after = lambda ix, w, L: None
+        s.g, s.gv = (torch.Generator(device=s.dev).manual_seed(seed + k) for k in (0, 5)); s.ear = s.day = s.night = s.places = s.habit = None; s.echo = True; s.deaf = s.blank = s.lots = s.bare = s.dull = None; s.fed = z(D); s.last, s.know, s.lastf, s.kind, s.way = z().long() - 1, z().long() - 1, z(), torch.arange(K, device=s.dev).repeat(s.N, 1), z().long() + 1; s.empt, s.hurt = z(K, ).bool(), z().long() - 1; s.words, s.taps = z(), z(); s.before = s.after = lambda ix, w, L: None
     @torch.no_grad()
     def look(s, rooms, polite=False, el=None):      # rooms: [(which lives, the room they stand in)] ; polite: she does what she leans to most, not by her own die ; el: seconds gone by, for a body with real time
         if s.day is not None and hasattr(s.day, 'waking'): s.day.waking(s)
@@ -43,8 +43,10 @@ class Being:
         if ear: L.lg = s.ear.hear(L.lg, L.look, s.felt, L.snd, L.lamp, L.can, s.deaf); empty()
         for ix, w in rooms:      # (maker, 12-30 08:31) a room where she is spoken to by its own ear (the true table, maker/hand/outing.py): what is said there leans on her hand and never reaches her brain ; no other room has this
             if hasattr(w, 'pull'): L.lg = L.lg.clone(); L.lg[ix] = w.pull(L.lg[ix], s.felt[ix], None if s.deaf is None else s.deaf[ix])
+        if s.habit is not None: L.lg = s.habit.lean(L.lg, s.st[0], s.gain)      # a trial (12-30 09:32): quick numbers of the hand, habit.py ; empty: nothing changes
         L.lp = L.lg.log_softmax(1); L.a = L.lp.argmax(1) if polite else torch.multinomial(L.lp.exp(), 1, generator=s.g)[:, 0]
         if s.lots is not None: L.a = torch.where(s.lots & (L.a < K), torch.randint(0, K, (N,), generator=s.gv, device=s.dev), L.a)
+        if s.habit is not None: s.habit.went(L.lp.exp(), L.a)
         # she speaks
         if ear and s.dull is not None and hasattr(s.ear, 'lg'): s.ear.lg = s.ear.lg + 1e-3 * torch.nn.functional.one_hot(L.a, A).float() * (s.dull > 2).float()[:, None] * torch.tensor([1., 1., 1., 0.], device=s.dev)      # no brain, two things alike to it: it says the one it goes to
         if ear: core = s.st[0].reshape(N, -1).float(); L.say, L.sound = s.ear.speak(core if s.dull is None else torch.where(s.dull[:, None] > 0, s.five(L), core), L.a, s.gain, s.gv, L.can, hush)

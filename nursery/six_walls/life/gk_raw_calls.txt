@@ -1,0 +1,5 @@
+ear off raw 0 | right at once: from the second call on, belly as it is ; hungry | lies still when hungry and nobody calls | the name is right | the first call
+WORK/maker/life_now.pt at look 346800 | 0.89 0.93 0.00 0.89 0.79 | 11 s
+ear recall raw 1 | right at once: from the second call on, belly as it is ; hungry | lies still when hungry and nobody calls | the name is right | the first call
+WORK/maker/life_now.pt at look 346800 | 0.91 0.93 0.00 0.91 0.65 | 12 s
+gk_raw/home.pt at look 362800 | 0.92 0.98 0.01 0.94 0.77 | 15 s

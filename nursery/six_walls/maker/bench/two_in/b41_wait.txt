@@ -1,0 +1,8 @@
+2026-12-30 09:39:43 begins
+--- TRUE LOOKS, the caller: always right
+PULL 16 x trust from nought, the word waits for its thing          | eats between calls 0.49, in the three looks after a call 0.50 | nothing had turned, and she KNOWS the named one feeds 0.70, does nothing 0.00?, HURTS 0.00? | just turned: feeds 0.42, hurts 0.00? | goes to the named one, visit by visit 0.54 0.56 0.56 0.54 | what a call brought her (1 = fed) 0.50 0.52 0.51 0.49 | full 0.74 | trust 1.22 1.47 1.48 1.48 | by birth, first and last visit 0.58>0.53 0.57>0.54 0.55>0.55 0.47>0.52 | 15 s
+--- TRUE LOOKS, the caller: never right
+PULL 16 x trust from nought, the word waits for its thing          | eats between calls 0.49, in the three looks after a call 0.49 | nothing had turned, and she KNOWS the named one feeds 0.00?, does nothing 0.13, HURTS 0.09 | just turned: feeds 0.00?, hurts 0.23 | goes to the named one, visit by visit 0.16 0.16 0.15 0.15 | what a call brought her (1 = fed) 0.37 0.38 0.37 0.36 | full 0.73 | trust -0.82 -0.89 -0.87 -0.80 | by birth, first and last visit 0.14>0.16 0.17>0.15 0.17>0.17 0.18>0.13 | 29 s
+--- TRUE LOOKS, the caller: right two times in three
+PULL 16 x trust from nought, the word waits for its thing          | eats between calls 0.49, in the three looks after a call 0.49 | nothing had turned, and she KNOWS the named one feeds 0.69, does nothing 0.28, HURTS 0.23 | just turned: feeds 0.33, hurts 0.42 | goes to the named one, visit by visit 0.43 0.44 0.45 0.44 | what a call brought her (1 = fed) 0.38 0.39 0.39 0.38 | full 0.73 | trust 0.54 0.65 0.61 0.63 | by birth, first and last visit 0.45>0.43 0.45>0.46 0.45>0.44 0.37>0.43 | 58 s
+2026-12-30 09:40:42 ends after 58 s

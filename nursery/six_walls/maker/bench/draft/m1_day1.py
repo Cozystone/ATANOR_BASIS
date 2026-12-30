@@ -1,0 +1,8 @@
+# The cheapest first answer (09:50; the lead 09:24, ga 09:17): the copies that have lived 1.4 days in the home of coloured things (life_home/day1, links changing, sixteen copies of four births) sit down at the table as she truly saw it.  They have never met a table.  Do they live better there than their own birth self, and in the same three places as at home?   Arms by birth: a home where food moves by a rule ; the same, core held still ; a home where food moves by lot ; the rule's home, deaf.
+exec(compile(open('WORK/maker/day/exam_day.py', encoding='utf-8').read(), 'exam_day', 'exec'), globals()); torch.set_num_threads(3); import time; t0 = time.time()
+ARM = ['rule', 'rule, core still', 'lot', 'rule, deaf']; NB = ['4286', '4283', '4284', '4285']; D1 = S0 + 'life_home/day1/d12.pt'
+for bank in ('live', 'see'):
+    beside(bank); r0, _ = exam(stack(BIRTHS), bank); r1, c1 = exam(stack([D1]), bank); print('   as born'); [line(f'      {NB[b]}', r0[b]) for b in range(4)]
+    for a in range(4): print(f'   lived at home: {ARM[a]}'); [line(f'      {NB[b]}', r1[b * 4 + a]) for b in range(4)]; line('      more than as born (mean of four)', (r1[a::4] - r0).mean(0)); print('      eats more, by birth', ' '.join(f'{float(x):+.3f}' for x in (r1[a::4] - r0)[:, 0]), '| left', ' '.join(f'{float(x):+.2f}' for x in (r1[a::4] - r0)[:, 5]), f'| {time.time() - t0:.0f} s', flush=True)
+for letter in ('맑',):
+    beside('see', letter=letter); r0, _ = exam(stack(BIRTHS), 'see', letter); r1, _ = exam(stack([D1]), 'see', letter); line('   clean codes, as born (mean)', r0.mean(0)); [line(f'   clean codes, lived: {ARM[a]}', r1[a::4].mean(0)) for a in range(4)]

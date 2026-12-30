@@ -130,3 +130,17 @@ READ 09:18  THE HAND TOO  (day1_swap_hand.txt ; the check with one row a program
 THE MOVING TEST  (the lead 09:12, 09:17 ; my breaking 09:15 ; na draws and sets the lines, ga breaks)
   Family: rooms/home_move.py ; everything looks the same, a glass opens another way in every house.  First prices without any brain (move, 40 lives a house, 900 looks, SHARE=.75 LONG=60 BUSY=4): knows the way .975 ; one habit .784 .780 .780 ; tries one after the other and keeps what opened .975 (finds it at the first glass).
   To be beaten: the birth brain, the twin who lived in one house only (each in another), and the mindless trier.  Counted in touches of the glass, not by the clock.  Open houses: one act.  Closed houses (na alone chooses, I run nothing on them): two acts in a row, other counts, other hunger.
+
+READ 09:28  SOMEBODY ELSE'S HOME, MENDED  (day1_other2.txt, first block ; line of 08:55: whole copies of a day more than .03 above their birth in three births of four)
+  birth -> d8 -> d12, from a third on (+-.003 to .013): child .783 .880 .889 | 4283 .816 .867 .894 | 4284 .796 .815 .868 | 4285 .798 .888 .910
+  gain +.097 +.051 +.019 +.090 : LINE MET (three of four) ; after a day and a half +.106 +.078 +.072 +.112 (four of four).   ga's own program, other home: .79 .83 .78 .78 -> .88 .85 .83 .90.
+  Names there are understood at .99 to 1.00 ; the food by its name .28 .37 .30 .34 -> .48 .39 .36 .52 (d8).
+
+THE BIRTHS IN THE FAMILY  (move/birth_try.pt, 09:25 ; frozen links, one house, 1,800 looks, 48 lives a birth, dice 951)
+  first ten minutes -> last ten: name .758>.786 .707>.787 .714>.808 .647>.754 ; push .650>.603 .608>.577 .653>.665 .582>.550 ; peace .544>.521 .537>.528 .536>.535 .553>.550   (child 4283 4284 4285)
+  Inside one house she gets better only where a name opens (her mouth learns when to speak: at a glass .21 .16 .17 .13 > .37 .37 .38 .29).  Pushing and leaving alone are not learnt.  The first glass stands as long as the tenth in every house.  Told the lead at 09:28 and stopped building houses.
+
+A HABIT FOR THE HAND  (09:32, habit.py, a trial on copies ; written before it ran)
+  The rule by which the mouth learns when to speak, for two manners of the hand: once more, and let be.  Nought at birth.  Frozen links, one house, 2,400 looks, 72 lives a birth (24 a law), dice 952, with and without it side by side.
+  LINE  with it, the last ten minutes are more than .05 better than the first ten in the push houses AND in the peace houses, in three births of four ; and in the name houses the last ten minutes are not more than .03 worse than without it.
+  My guess: push yes, peace no (to leave a thing alone for eight looks is paid only at the end, and .9 x .8 a look forgets it: .72 to the eighth is .07).

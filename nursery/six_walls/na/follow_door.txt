@@ -1,0 +1,4 @@
+room: waiting, place 7 of 7 (113 of 116 GB committed, card 10.0 GB)
+room: in (99 of 116 GB committed, card 9.1 GB, need 3.5/2.6)
+follow 0 09:28:18
+sharp 0 09:31:39

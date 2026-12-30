@@ -1,0 +1,3 @@
+room: waiting, place 8 of 8 (105 of 116 GB committed, card 10.3 GB)
+room: in (100 of 116 GB committed, card 10.5 GB, need 3/2.6)
+homes 1 09:42:18

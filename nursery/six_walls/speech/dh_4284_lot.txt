@@ -21,3 +21,10 @@ image noheed worth bything | a word never heard before, then the thing it is fai
 image noheed worth bything ceilhand | a word never heard before, then the thing it is faintly like 0.26 0.29 0.18 | two names, the other thing first 0.96/0.02 0.97/0.00 0.80/0.13 | it had just given nothing, then its name 0.94 0.95 0.78 | it had just harmed her, then its name 0.95 0.94 0.79 | it had just harmed her, no word 0.00 0.02 0.07 | 0.48 0.89 , 0.98 1.00
 image noheed worth bything ceilown | a word never heard before, then the thing it is faintly like 0.24 0.29 0.18 | two names, the other thing first 0.96/0.00 0.98/0.00 0.78/0.14 | it had just given nothing, then its name 0.93 0.94 0.78 | it had just harmed her, then its name 0.96 0.94 0.75 | it had just harmed her, no word 0.00 0.03 0.09 | 0.48 0.90 , 1.00 1.00
 deaf     | a word never heard before, then the thing it is faintly like 0.26 0.40 0.35 | two names, the other thing first 0.31/0.33 0.33/0.31 0.35/0.33 | it had just given nothing, then its name 0.10 0.10 0.15 | it had just harmed her, then its name 0.00 0.02 0.04 | it had just harmed her, no word 0.01 0.01 0.04
+and right after the eighth, called to a thing that never hurt her: goes to it
+   image noheed worth bything 0.97 | image noheed worth bything ceilhand 0.96 | image noheed worth bything ceilown 0.98 | deaf 0.69
+he calls her, eight times, to a thing that lies there and hurts her: goes to it at the first call, the second ..
+  image noheed worth bything   | 0.94 0.37 0.12 0.07 0.04 0.02 0.02 0.02
+  image noheed worth bything ceilhand | 0.96 0.40 0.12 0.07 0.03 0.03 0.02 0.01
+  image noheed worth bything ceilown | 0.95 0.36 0.11 0.07 0.05 0.04 0.02 0.02
+  deaf                         | 0.30 0.26 0.22 0.17 0.15 0.21 0.18 0.18

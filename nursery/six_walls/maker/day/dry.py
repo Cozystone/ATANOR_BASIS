@@ -1,0 +1,2 @@
+# a dry look at the day before it stands at the door: are the files there, do the arms parse, do the rooms open on the processor and give what the walker asks for
+import os, sys; os.environ['CPU'] = '1'; os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; print(sys.argv[1:4], len(sys.argv[4].split(',')), 'files'); [print(f, os.path.exists(f)) for f in sys.argv[4].split(',')[:5]]; A_ = os.environ['ARMS'].split(';'); print(len(A_), A_[:4]); print({k: os.environ.get(k) for k in ('ROOMFILES', 'SAY', 'WHERE', 'CHILD', 'BORN', 'AX', 'KEEPD', 'PYTHONPATH')})

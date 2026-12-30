@@ -1,0 +1,13 @@
+how long a glass stands after the hand first slid off it (looks ; glasses 7-24 of a house) | knows | insists | peace8 | peace12 | round | memory || memory in mixed houses | what knowing the house is worth to it
+n1              |   1.0 |   1.0 |  60.0 |  60.0 |   1.0 |   1.0 ||   1.0 | +0.0   (first glass 1.0)
+p3              |   3.0 |   3.0 |  60.0 |  60.0 |   3.0 |   3.0 ||   3.0 | +0.0   (first glass 3.0)
+q8              |   8.0 |  60.0 |   8.0 |  12.0 |  13.0 |   8.0 ||   8.0 | +0.0   (first glass 13.0)
+n2              |   5.0 |   5.0 |  60.0 |  60.0 |   5.0 |   5.0 ||   5.0 | +0.0   (first glass 5.0)
+p5              |   5.0 |   5.0 |  60.0 |  60.0 |   5.0 |   5.0 ||   5.0 | +0.0   (first glass 5.0)
+q4              |   4.0 |  60.0 |   8.0 |  12.0 |  13.0 |   4.0 ||   4.0 | +0.0   (first glass 13.0)
+q12             |  12.0 |  60.0 |  60.0 |  12.0 |  31.0 |  12.0 ||  12.0 | +0.0   (first glass 31.0)
+p2q4            |   6.0 |  60.0 |  60.0 |  60.0 |  13.0 |  18.0 ||  18.0 | +0.0   (first glass 13.0)
+q8n1            |  10.0 |  60.0 |  60.0 |  60.0 |  15.0 |  20.0 ||  20.0 | +0.0   (first glass 15.0)
+the three open  |   4.0 |  21.3 |  42.7 |  44.0 |   5.7 |   4.0 ||   8.1 | +4.1   (first glass 5.7)
+all of one act  |   6.1 |  37.3 |  42.7 |  31.2 |  13.9 |   6.1 ||  16.7 | +10.5   (first glass 13.9)
+of two acts     |   8.5 |  46.1 |  60.0 |  60.0 |  12.1 |  16.3 ||  16.0 | -0.4   (first glass 12.1)

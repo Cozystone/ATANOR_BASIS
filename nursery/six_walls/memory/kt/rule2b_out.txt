@@ -1,1 +1,8 @@
 room: waiting, place 9 of 9 (104 of 116 GB committed, card 8.9 GB)
+room: in (105 of 116 GB committed, card 9.0 GB, need 3.5/1.5)
+what childhood holds comes from night/live/axes/pair_three_4286_18.pt, 1152 lives
+the links at the start apart by 0.0
+put off and on again in the middle of the day
+evening 1 of 2: far first 3.479 (3.479) last 1.031 (1.022) ; the way gone 2.0307, the two apart 1.20e-01 (largest link 1.3e-02)
+evening 2 of 2: far first 1.608 (1.543) last 0.521 (0.553) ; the way gone 2.4412, the two apart 7.03e-01 (largest link 4.3e-02)
+put off and on again: links apart 0.0 | measure apart 0.0 0.0

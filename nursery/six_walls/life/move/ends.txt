@@ -1,0 +1,2 @@
+09:25:51 ended birth_try (0)
+09:34:30 ended habit1 (0)

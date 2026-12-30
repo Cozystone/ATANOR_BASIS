@@ -1,0 +1,2 @@
+2026-12-30 09:42:17 | 48 lives a brain and kind, 3 houses of 1024 looks, 6 houses: n1/o1,n1/o2,p3/o1,p3/o2,q8/o1,q8/o2 | LOAD SHARE=.75 LONG=60 ONCE=0 BUSY=4 | dice 7001 | 354 s
+brain | wait at glass 1, 2-3, 4-6, 7-12, 13-24, kept || dealt | USE OF THE HOUSE (dealt less kept, glasses 7-24) (+-) ; by law n1 p3 q8 | whole kept, dealt | words a look | she opened

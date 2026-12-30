@@ -1,0 +1,18 @@
+12-30 09:33 birth 4286 fitted in ['w', '㊀㊂㊄', '㊀㊂㊄/a', '㊀㊂㊄/b', '㊀㊂㊄/c', 'childhood', '+wp㊀㊂㊄'] steps 240 visits a step 32 rate 0.03
+-- as born (222 s)
+   w new 0.652 | rests 0.04
+   w on  0.597 | rests 0.05
+   p new 0.678 | rests 0.03
+   p on  0.658 | rests 0.04
+   ㊁ new 0.649 | rests 0.32
+   ㊁ on  0.598 | rests 0.40
+   ㊃ new 0.672 | rests 0.35
+   ㊃ on  0.609 | rests 0.41
+   ㊅ new 0.574 | rests 0.31
+   ㊅ on  0.546 | rests 0.41
+   ㊀ new 0.625 | rests 0.36
+   ㊀ on  0.565 | rests 0.41
+   childhood 0.878
+   step 1: miss 1.184 1.131 1.099 1.087 1.152 0.448 0.336 | right 0.659 0.629 0.640 0.635 0.631 0.886 0.911 | 6 s
+   step 5: miss 1.179 1.073 1.063 1.095 1.106 0.459 0.523 | right 0.654 0.642 0.648 0.638 0.640 0.865 0.842 | 29 s
+   step 40: miss 1.097 1.001 1.034 1.083 1.072 0.452 0.587 | right 0.677 0.647 0.645 0.636 0.649 0.867 0.821 | 216 s

@@ -1,0 +1,13 @@
+"""seat maker, 12-30 09:30: what the eye truly saw on the table, kept so that a room can be made of it (table_day.py).  Whole tables only: three places a look (left to right, as found), which of the three things stood in each (or none: a place taken for a thing), 64 looks as they came: found late, lost for a while, turned, pushed.
+live: join_body_g5_41.npz (c8, dice 41, the taught eye; the lives with the old eye left out).   see: diary 29, first visit, the same eye.   Both are of the film scenes e2.   unseen (g0_unseen.py): of film scenes no eye, no hand and no brain has met (exam)."""
+import numpy as np, sys
+HD = 'WORK/maker/'
+def cut(look, near, nb):      # T x N x 3 x 8 by place -> 64 x tables x 3 x 8 ; near: the thing 0 1 2, or -1
+    T, N = nb.shape; V = T // 64; on = np.arange(3)[None, None] < nb[:, :, None]; L = np.where(on[..., None], look, 0).astype(np.float32); Q = np.where(on, near, -1); f = lambda x: np.concatenate([x[v * 64:v * 64 + 64] for v in range(V)], 1); return f(L), f(Q).astype(np.int8)
+if __name__ == '__main__':
+    d = np.load(HD + 'hand/join_body_g5_41.npz'); ways = [str(x) for x in d['ways']]; print(ways); keep = np.array(['old eye' not in ways[w] for w in d['way']]); L, Q = cut(d['look'][:, keep].astype(np.float32), d['near'][:, keep], d['nb'][:, keep]); np.savez_compressed(HD + 'day/live.npz', look=L.astype(np.float16), near=Q)
+    e, x = np.load(HD + 'hand/looks29_by_eye.npz')['tables, same = same thread'].astype(np.float32), np.load(HD + 'hand/diary_pieces_body_g5_29.npz'); L2, Q2 = cut(e[:64], x['near'][:64], x['nb'][:64]); np.savez_compressed(HD + 'day/see.npz', look=L2.astype(np.float16), near=Q2)
+    for nm, l, q in (('live', L, Q), ('see', L2, Q2)):
+        n_ = np.linalg.norm(l, axis=3); on = q >= -1; print(nm, l.shape, 'length of a look', np.quantile(n_[n_ > 0], [.05, .5, .95]).round(2), '| things found', np.mean([(q == k).any(2).mean() for k in range(3)]).round(3), '| places taken for things, nothing there', ((q < 0) & (n_ > 0)).sum() / (n_ > 0).sum(), '| a thing in two places', np.mean([((q == k).sum(2) > 1).mean() for k in range(3)]).round(4))
+        m = np.stack([(l * (q == k)[..., None]).sum((0, 2)) / np.maximum((q == k).sum((0, 2)), 1)[:, None] for k in range(3)], 1); m /= np.maximum(np.linalg.norm(m, axis=2, keepdims=True), 1e-6); c = np.einsum('tkd,tjd->tkj', m, m); print('   likeness of two things of one table (mean looks), quantiles', np.quantile(c[:, [0, 0, 1], [1, 2, 2]], [.05, .25, .5, .75, .95]).round(2)); globals()['m_' + nm] = m
+    C = np.einsum('akd,bjd->abkj', m_see, m_live).max(3); same = (np.sort(C, 2)[:, :, 1] > .985).any(1); print('tables of 29 of which two things look as on one lived table (cos > .985):', same.mean().round(2))

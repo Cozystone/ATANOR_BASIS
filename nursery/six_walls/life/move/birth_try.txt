@@ -1,0 +1,5 @@
+2026-12-30 09:25:50 | 48 lives a brain, 1 houses of 1800 looks, memory taken along | LOAD SHARE=.75 LONG=60 ONCE=0 BUSY=4 | MOVE  | dice 951 | 214 s
+brain, house | opens | whole in the first ten minutes, then every ten (+-) | words a look, first and last ten | looks under a glass | opened by its way first after (median looks) | the 1st 2nd 3rd 5th 8th 12th glass stood
+homen                   1 | a name | 0.758 0.754 0.786 (+-0.015) | 0.152 0.234 | 0.547 | 27 | 10 10 8 10 9 8 (n 18)
+homen                   1 | a push | 0.650 0.616 0.603 (+-0.018) | 0.052 0.038 | 0.644 | 32 | 7 9 8 5 12 5 (n 13)
+homen                   1 | peace  | 0.544 0.514 0.521 (+-0.012) | 0.064 0.031 | 0.777 | 290 | 15 12 10 9 16 14 (n 17)
