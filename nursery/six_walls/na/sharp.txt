@@ -1,0 +1,6 @@
+out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt | 500 lives a kind, sheet 515183 | how sharply 0.3 | as she is: had to take one ; rests || may not rest: had to take one
+㊀ | 0.623 ; 0.37 || 0.664   (15 s)
+㊁ | 0.648 ; 0.32 || 0.673   (32 s)
+㊂ | 0.626 ; 0.39 || 0.685   (45 s)
+㊃ | 0.688 ; 0.35 || 0.734   (58 s)
+㊄ | 0.666 ; 0.36 || 0.725   (71 s)

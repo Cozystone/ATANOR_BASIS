@@ -1,2 +1,43 @@
-room: waiting, place 8 of 8 (102 of 116 GB committed, card 9.5 GB)
-room: waiting, place 6 of 9 (103 of 116 GB committed, card 0.0 GB)
+brain ['snap', 'one5_yIL892ADGHKNPRJm_4286_u300.pt'] []
+r hangs together, own (0.0, 0.0, 0.0) new (0.0, 0.0, 0.0) | told by one rule, own 1.0 new 1.0 | hand code [228]
+   the good thing at looks 33-64: own clothes 0.717 | still done 1.00 (looks 1-8 1.00, 9-32 1.00, 33-64 1.00)  [largest gap to the day 0.0000]
+                                  new clothes 0.725 | still done 0.84 (looks 1-8 0.78, 9-32 0.85, 33-64 0.85)  voices heard otherwise by 0.355 of 1
+                                  WRONG       0.541 | still done 0.70 (looks 1-8 0.70, 9-32 0.72, 33-64 0.68)   (22 s)
+w hangs together, own (0.0, 0.0, 0.0) new (0.0, 0.0, 0.0) | told by one rule, own 0.0234375 new 0.0234375 | hand code [228]
+   the good thing at looks 33-64: own clothes 0.601 | still done 1.00 (looks 1-8 1.00, 9-32 1.00, 33-64 1.00)  [largest gap to the day 0.0000]
+                                  new clothes 0.602 | still done 0.81 (looks 1-8 0.79, 9-32 0.83, 33-64 0.81)  voices heard otherwise by 0.333 of 1
+                                  WRONG       0.496 | still done 0.70 (looks 1-8 0.70, 9-32 0.71, 33-64 0.69)   (42 s)
+k hangs together, own (0.0, 0.0, 0.0) new (0.0, 0.0, 0.0) | told by one rule, own 946 new 946 | hand code [228]
+   the good thing at looks 33-64: own clothes 0.755 | still done 1.00 (looks 1-8 1.00, 9-32 1.00, 33-64 1.00)  [largest gap to the day 0.0000]
+                                  new clothes 0.752 | still done 0.90 (looks 1-8 0.80, 9-32 0.91, 33-64 0.92)  voices heard otherwise by 0.274 of 1
+                                  WRONG       0.389 | still done 0.50 (looks 1-8 0.57, 9-32 0.49, 33-64 0.49)   (69 s)
+㊀ hangs together, own (0.0, 0.0, 0.0) new (0.0, 0.0, 0.0) | told by one rule, own 58 new 58 | hand code [228]
+   the good thing at looks 33-64: own clothes 0.425 | still done 1.00 (looks 1-8 1.00, 9-32 1.00, 33-64 1.00)  [largest gap to the day 0.0000]
+                                  new clothes 0.426 | still done 0.70 (looks 1-8 0.64, 9-32 0.69, 33-64 0.71)  voices heard otherwise by 0.536 of 1
+                                  WRONG       0.352 | still done 0.62 (looks 1-8 0.63, 9-32 0.62, 33-64 0.62)   (93 s)
+㊁ hangs together, own (0.0, 0.0, 0.0) new (0.0, 0.0, 0.0) | told by one rule, own 104 new 104 | hand code [228]
+   the good thing at looks 33-64: own clothes 0.475 | still done 1.00 (looks 1-8 1.00, 9-32 1.00, 33-64 1.00)  [largest gap to the day 0.0000]
+                                  new clothes 0.474 | still done 0.71 (looks 1-8 0.63, 9-32 0.70, 33-64 0.74)  voices heard otherwise by 0.564 of 1
+                                  WRONG       0.314 | still done 0.57 (looks 1-8 0.62, 9-32 0.56, 33-64 0.56)   (116 s)
+brain ['door1', 'd32.pt'] ['0']
+r hangs together, own (0.0, 0.0, 0.0) new (0.0, 0.0, 0.0) | told by one rule, own 1.0 new 1.0 | hand code [228]
+   the good thing at looks 33-64: own clothes 0.790 | still done 1.00 (looks 1-8 1.00, 9-32 1.00, 33-64 1.00)  [largest gap to the day 0.0000]
+                                  new clothes 0.788 | still done 0.88 (looks 1-8 0.81, 9-32 0.88, 33-64 0.90)  voices heard otherwise by 0.308 of 1
+                                  WRONG       0.562 | still done 0.68 (looks 1-8 0.69, 9-32 0.70, 33-64 0.66)   (138 s)
+w hangs together, own (0.0, 0.0, 0.0) new (0.0, 0.0, 0.0) | told by one rule, own 0.0234375 new 0.0234375 | hand code [228]
+   the good thing at looks 33-64: own clothes 0.703 | still done 1.00 (looks 1-8 1.00, 9-32 1.00, 33-64 1.00)  [largest gap to the day 0.0000]
+                                  new clothes 0.706 | still done 0.86 (looks 1-8 0.82, 9-32 0.86, 33-64 0.87)  voices heard otherwise by 0.300 of 1
+                                  WRONG       0.525 | still done 0.67 (looks 1-8 0.68, 9-32 0.68, 33-64 0.65)   (158 s)
+k hangs together, own (0.0, 0.0, 0.0) new (0.0, 0.0, 0.0) | told by one rule, own 901 new 901 | hand code [228]
+   the good thing at looks 33-64: own clothes 0.805 | still done 1.00 (looks 1-8 1.00, 9-32 1.00, 33-64 1.00)  [largest gap to the day 0.0000]
+                                  new clothes 0.803 | still done 0.92 (looks 1-8 0.82, 9-32 0.93, 33-64 0.94)  voices heard otherwise by 0.244 of 1
+                                  WRONG       0.393 | still done 0.48 (looks 1-8 0.56, 9-32 0.48, 33-64 0.46)   (182 s)
+㊀ hangs together, own (0.0, 0.0, 0.0) new (0.0, 0.0, 0.0) | told by one rule, own 79 new 79 | hand code [228]
+   the good thing at looks 33-64: own clothes 0.447 | still done 1.00 (looks 1-8 1.00, 9-32 1.00, 33-64 1.00)  [largest gap to the day 0.0000]
+                                  new clothes 0.449 | still done 0.69 (looks 1-8 0.65, 9-32 0.69, 33-64 0.71)  voices heard otherwise by 0.551 of 1
+                                  WRONG       0.374 | still done 0.63 (looks 1-8 0.65, 9-32 0.63, 33-64 0.62)   (205 s)
+㊁ hangs together, own (0.0, 0.0, 0.0) new (0.0, 0.0, 0.0) | told by one rule, own 108 new 108 | hand code [228]
+   the good thing at looks 33-64: own clothes 0.489 | still done 1.00 (looks 1-8 1.00, 9-32 1.00, 33-64 1.00)  [largest gap to the day 0.0000]
+                                  new clothes 0.492 | still done 0.71 (looks 1-8 0.64, 9-32 0.70, 33-64 0.74)  voices heard otherwise by 0.563 of 1
+                                  WRONG       0.329 | still done 0.57 (looks 1-8 0.62, 9-32 0.57, 33-64 0.56)   (229 s)
+END

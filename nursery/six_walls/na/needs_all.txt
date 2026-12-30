@@ -1,2 +1,10 @@
-room: waiting, place 6 of 6 (103 of 116 GB committed, card 0.0 GB)
-room: waiting, place 5 of 10 (101 of 116 GB committed, card 0.0 GB)
+㊁ each table of two alone 0.89 0.72 0.83 | need all three: 0.000 of the looks, about 0 a brain, sure to nan
+   need all three  births nan | copies nan nan nan nan nan nan nan nan | gain +nan +nan +nan +nan +nan +nan +nan +nan
+   the other looks births 0.654 | copies 0.558 0.633 0.626 0.665 0.665 0.674 0.686 0.676 | gain -0.096 -0.020 -0.028 +0.012 +0.011 +0.020 +0.032 +0.022
+   all looks       births 0.654 | copies 0.558 0.633 0.626 0.665 0.665 0.674 0.686 0.676 | gain -0.096 -0.020 -0.028 +0.012 +0.011 +0.020 +0.032 +0.022   (31 s)
+㊃ each table of two alone 0.89 0.67 1.00 | need all three: 0.000 of the looks, about 0 a brain, sure to nan
+   need all three  births nan | copies nan nan nan nan nan nan nan nan | gain +nan +nan +nan +nan +nan +nan +nan +nan
+   the other looks births 0.675 | copies 0.591 0.683 0.723 0.712 0.691 0.701 0.744 0.731 | gain -0.085 +0.008 +0.048 +0.036 +0.016 +0.025 +0.068 +0.056
+   all looks       births 0.675 | copies 0.591 0.683 0.723 0.712 0.691 0.701 0.744 0.731 | gain -0.085 +0.008 +0.048 +0.036 +0.016 +0.025 +0.068 +0.056   (67 s)
+mean over ㊁㊃: need all three +nan +nan +nan +nan +nan +nan +nan +nan | all looks -0.090 -0.006 +0.010 +0.024 +0.014 +0.023 +0.050 +0.039
+END

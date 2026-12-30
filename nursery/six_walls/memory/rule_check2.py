@@ -3,7 +3,7 @@ import os, sys, types, torch; os.chdir('WORK/nursery'); sys.dont_write_bytecode 
 import gift; torch.cuda.set_per_process_memory_fraction(1.2 / (torch.cuda.get_device_properties(0).total_memory / 2 ** 30)); import rule_join; R = __import__(os.environ.get('RULE', 'rule_join')); fam = lambda x: float(x.norm())
 z = torch.load(W, map_location='cpu', weights_only=False); f = 'night/live/axes/check2.axes'; [os.path.exists(x) and os.remove(x) for x in (f, f[:-5] + '.day')]
 def child(): s = R.Learner(F, 2e-5); s.axes(f); return s
-s = child(); D = R.DEV; s.g.set_state(z[0][1].cpu()); s.ng.set_state(z[0][2].cpu()); print('the links at the start apart by', float((s.th.cpu() - z[0][3]).abs().max()), flush=True); R.J.trusted = lambda st: st; was = s.th.clone(); k_ = 0; nights = sum(x[0] == 'night' for x in z)
+s = child(); D = R.DEV; s.g.set_state(z[0][1].cpu()); s.ng.set_state(z[0][2].cpu()); print('the links at the start apart by', float((s.th.cpu() - z[0][3]).abs().max()), flush=True); real_ = R.J.trusted; R.J.trusted = lambda st: st if torch.is_tensor(st) else real_(st); was = s.th.clone(); k_ = 0; nights = sum(x[0] == 'night' for x in z)
 for x in z[1:]:
     if x[0] == 'span':
         L = torch.from_numpy(x[1])[0].to(D)

@@ -1,3 +1,6 @@
 room: waiting, place 6 of 6 (103 of 116 GB committed, card 0.0 GB)
 room: waiting, place 4 of 8 (102 of 116 GB committed, card 0.0 GB)
 room: waiting, place 2 of 9 (101 of 116 GB committed, card 0.0 GB)
+room: waiting, place 2 of 9 (106 of 116 GB committed, card 0.0 GB)
+room: in (104 of 116 GB committed, card 0.0 GB, need 2.5/0)
+the births at their homes, 4096 looks: belly, on what feeds, rests 1.00 0.83 0.11 | names heard [1222.25, 1237.25, 1258.5833740234375] | 64 s

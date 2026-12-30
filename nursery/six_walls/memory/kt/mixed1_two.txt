@@ -37,3 +37,13 @@ mixed1/d24 copy 10 | w 0.75/0.76(r0.02,0.05) p 0.76/0.77(r0.01,0.02) | mean righ
 mixed1/d24 copy 11 | w 0.70/0.71(r0.02,0.03) p 0.70/0.71(r0.02,0.02) | mean right 0.700 knows 0.707
 mixed1/d32 copy 0 | w 0.75/0.75(r0.02,0.05) p 0.76/0.77(r0.01,0.04) | mean right 0.755 knows 0.763
 mixed1/d32 copy 1 | w 0.74/0.75(r0.02,0.04) p 0.76/0.76(r0.01,0.02) | mean right 0.751 knows 0.756
+mixed1/d32 copy 2 | w 0.70/0.70(r0.02,0.04) p 0.70/0.71(r0.02,0.02) | mean right 0.698 knows 0.706
+mixed1/d32 copy 3 | w 0.75/0.76(r0.02,0.06) p 0.76/0.77(r0.01,0.03) | mean right 0.755 knows 0.763
+mixed1/d32 copy 4 | w 0.76/0.76(r0.01,0.04) p 0.76/0.77(r0.01,0.02) | mean right 0.760 knows 0.766
+mixed1/d32 copy 5 | w 0.70/0.71(r0.03,0.05) p 0.70/0.71(r0.02,0.02) | mean right 0.700 knows 0.708
+mixed1/d32 copy 6 | w 0.76/0.76(r0.01,0.04) p 0.76/0.77(r0.01,0.02) | mean right 0.759 knows 0.765
+mixed1/d32 copy 7 | w 0.75/0.75(r0.02,0.05) p 0.76/0.76(r0.01,0.02) | mean right 0.752 knows 0.758
+mixed1/d32 copy 8 | w 0.69/0.70(r0.02,0.04) p 0.70/0.70(r0.02,0.02) | mean right 0.695 knows 0.704
+mixed1/d32 copy 9 | w 0.75/0.76(r0.02,0.05) p 0.76/0.77(r0.01,0.04) | mean right 0.755 knows 0.762
+mixed1/d32 copy 10 | w 0.75/0.76(r0.02,0.05) p 0.76/0.77(r0.01,0.01) | mean right 0.758 knows 0.764
+mixed1/d32 copy 11 | w 0.70/0.71(r0.02,0.04) p 0.70/0.71(r0.02,0.02) | mean right 0.704 knows 0.710

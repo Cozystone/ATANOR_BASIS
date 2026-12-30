@@ -1,0 +1,10 @@
+MODE=given LAW=act HELD=0 SAME=0 BRAIN=4285 COLS=3,5 LR=0.0001 ROUNDS=16 CLIP=0.2 DRAIN=0.05 SEQ=0 RHO=0 BASE=1 ONLY=1 | 8 sets, a day of 640 looks, dice 7 | belly 0.99 | the links went 0.727 | touches a day: its own 304, the other 300 | counted at 1.00 | day 1 s, night 179 s
+  belly 1  the morning after, memory emptied  <- THE RULER         to its own 0.760 (0.67 0.85) | above .50 in  8 of 8 | leans to one of the two at all 0.73 | set by set 0.51 0.96 0.56 0.64 0.88 0.58 0.98 0.98
+  belly 1  with the links of its twin                              to its own 0.240 (0.15 0.33) | above .50 in  0 of 8 | leans to one of the two at all 0.73
+  belly 1  no night, memory emptied                                to its own 0.500 (0.51 0.49) | above .50 in  0 of 8 | leans to one of the two at all 0.04
+  belly 1  the evening before, memory as it is                     to its own 0.500 (0.51 0.50) | above .50 in  4 of 8 | leans to one of the two at all 0.81
+  belly 0.3  the morning after, memory emptied  <- THE RULER       to its own 0.715 (0.61 0.82) | above .50 in  8 of 8 | leans to one of the two at all 0.82 | set by set 0.58 0.86 0.58 0.58 0.81 0.55 0.96 0.80
+  belly 0.3  with the links of its twin                            to its own 0.285 (0.18 0.39) | above .50 in  0 of 8 | leans to one of the two at all 0.82
+  belly 0.3  no night, memory emptied                              to its own 0.500 (0.43 0.57) | above .50 in  0 of 8 | leans to one of the two at all 0.53
+  belly 0.3  the evening before, memory as it is                   to its own 0.499 (0.51 0.49) | above .50 in  4 of 8 | leans to one of the two at all 0.88
+  rooms of the old kind, right when she must pick one (birth > after the night, 6 children): still 1.000 > 1.000, what feeds moves 0.844 > 0.840 | touches when full 0.99 > 0.99

@@ -1,0 +1,5 @@
+import json, os, numpy as np; S = 'WORK/mouth/'; B = ['4286', '4283', '4284', '4285']; J = lambda b, s, t='': json.load(open(S + f'what_{b}_{s}{t}.json')) if os.path.exists(S + f'what_{b}_{s}{t}.json') else None
+D = [J(b, 1111 + k) for k, b in enumerate(B)]; F = [J(b, 1121 + k, '_turn') for k, b in enumerate(B)]; f = lambda x: ' '.join('%.3f' % v for v in x); up = lambda d, w, k='full': int((np.array(d[w][k]) > .5).sum())
+D = [d for d in D if d]; F = [d for d in F if d]
+for w in D[0]: print(f"{w:14s} | full {f(np.mean(d[w]['full']) for d in D)} (pairs over half {' '.join(str(up(d, w)) for d in D)}) | hungry {f(np.mean(d[w]['hungry']) for d in D)} | the other's numbers {f(np.mean(d[w]['other']) for d in D)} | emptied {f(np.mean(d[w]['empty']) for d in D)} | meals Y/X {f(d[w]['meals'] for d in D)} good Y/X {f(d[w]['good'] for d in D)} | numbers over X Y third {' ; '.join(f(d[w]['n']) for d in D)}")
+if F: print('exchanged | full', f(np.mean(d['own']['full']) for d in F), [up(d, 'own') for d in F], '| the other', f(np.mean(d['own']['other']) for d in F))

@@ -24,3 +24,34 @@ again 0 09:12:21
    w/0/2e-5/turn*9+grow+news+relive*1@kept childhood 0.761 (+0.002) worst R-0.00 N-0.00 y-0.00 | w 0.647
    w/0/2e-5/turn*9+grow+news+relive*2 childhood 0.759 (-0.000) worst N-0.01 P-0.00 A-0.00 | w 0.682
    w/0/2e-5/turn*9+grow+news+relive*2@mixed childhood 0.759 (+0.000) worst A-0.01 R-0.00 N-0.00 | w 0.666
+without the guard 0 09:16:11
+   w/0/2e-5/turn*10+grow+news+night+relive*2 childhood 0.759  | w 0.642
+   w/0/5e-5/plain+news+night+relive*2 childhood 0.759  | w 0.642
+   w/0/5e-5/plain+news+night+relive*2@bare childhood 0.759  | w 0.642
+      the day lived again (32 x 64 looks, 46 s): how much of what she did she would do so, first round 0.68 0.73 0.72 last 0.67 0.73 0.72 | spread of the surprise 0.45 0.47 0.45 last 0.42 0.44 0.43 | largest gap to the chances of the day where her memory was kept 0.0000 | way 1.35 0.29 0.29
+      way of the day 1.35 0.29 0.29 | way of the night 1.75 1.82 1.32 | do they point alike 0.01 0.00 0.04
+      the day lived again (32 x 64 looks, 17 s): how much of what she did she would do so, first round 0.70 0.76 0.74 last 0.70 0.76 0.74 | spread of the surprise 0.50 0.35 0.45 last 0.48 0.33 0.44 | largest gap to the chances of the day where her memory was kept 0.0000 | way 1.01 0.24 0.24
+      way of the day 1.01 0.24 0.24 | way of the night 1.08 0.88 0.72 | do they point alike -0.00 0.02 -0.02
+12-30 09:16 life3d part 4 | while living, right in the new 0.52 0.62 0.56 in the old 0.00 0.00 0.00 at home fed 0.82 0.87 0.87 rests 0.16 0.11 0.11 | belly empty 0.12 0.06 0.09 | 43 s, learning 0 s, dreaming 0 s | broken 0
+   w/0/2e-5/turn*10+grow+news+night+relive*2 childhood 0.760 (+0.001) worst 9-0.01 N-0.01 P-0.01 | w 0.691
+   w/0/5e-5/plain+news+night+relive*2 childhood 0.762 (+0.003) worst K-0.03 P-0.02 R-0.01 | w 0.680
+   w/0/5e-5/plain+news+night+relive*2@bare childhood 0.749 (-0.010) worst K-0.13 R-0.07 D-0.03 | w 0.674
+one copy 0 09:19:07
+      at home with an empty mind, before the day is lived again: of the touches on what hurts here 0.34 | on what hurts at the next one's 0.27 (lot .33) | rests 0.98, with the belly at .3 0.00
+      the day lived again (16 x 64 looks, 57 s): how much of what she did she would do so, first round 0.84 last 0.85 | spread of the surprise 0.36 last 0.34 | largest gap to the chances of the day where her memory was kept 0.0000 | way 0.64
+      night, from 512 looks at home: how far an empty mind is from what was done, first 3.48 last 1.02
+      at home with an empty mind, before the day is lived again: of the touches on what hurts here 0.07 | on what hurts at the next one's 0.08 (lot .33) | rests 0.40, with the belly at .3 0.00
+      the day lived again (16 x 64 looks, 31 s): how much of what she did she would do so, first round 0.80 last 0.79 | spread of the surprise 0.29 last 0.27 | largest gap to the chances of the day where her memory was kept 0.0000 | way 1.01
+      night, from 512 looks at home: how far an empty mind is from what was done, first 1.54 last 0.55
+                                                                                    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "WORK\nursery\night/live\relived.py", line 34, in again
+    keep = kept[:, None].expand(M, n) | mixed[:, None] & (torch.rand(M, n, generator=g, device=dev) < .5); start = None if heads is None else {q: (v * keep.view(M, n, *[1] * (v.dim() - 2))).contiguous() for q, v in heads.items()}; X_, now_, FT_, rho, adv, v = eyes(J, OP, E.named(th), X, a, r, lp, FT, PL, start, keep); ad, sd = scaled(adv, rho, S0)
+                                                                                                                                                                                                                                                                    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "WORK\nursery\night/live\relived.py", line 19, in eyes
+    x = X[:, t]; lg, v, _, st = J.beat(p, x[..., :24].reshape(m, n, 3, 8), x[..., 32], x[..., 33], x[..., 24:32], x[..., 34:51], st, OP); L_.append((lg.reshape(m, n, A) + (0 if PL is None else PL[:, t])).log_softmax(2)); V_.append(v.reshape(m, n)); B_.append(J.trusted(st).reshape(m, n, -1).float())
+                                                                                                                                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'reshape'

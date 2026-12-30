@@ -118,3 +118,15 @@ THE SIX CUTS FOR A HAND WITHOUT A BRAIN  (09:07, asked by the lead ; cut_rules.s
 THROWN OUT 09:10: day1_other.txt (09:05) is NOT somebody else's home.  My home forgot the colours of its things from one visit to the next: every 64 looks three new ones.  Found by the hands without a brain, which should have lived well there and did not (.75 where ga has .91 ; the name they say is the thing they go to at .28).
   Mended (the colours are kept, rooms/home_load.py 09:10).  The same question, the same line and the same dice go again: day1_other2.txt, first block (new colours, raw ear).  Beside it: the same home with an ear that is told the word, and the colours of home with the same quick rhythm.
   For what it is worth, in a home whose things change colour every minute: birth .73 .71 .71 .67, d8 .74 .74 .74 .75, d12 .75 .77 .76 .76, hands .72 .75 .74.
+
+READ 09:18  THE HAND TOO  (day1_swap_hand.txt ; the check with one row a program and the same dice: own = both of itself = hand of itself, to the last number)
+  own at birth -> word / hand / BOTH -> own after the day -> the learnt one with hand and word of its birth
+  child .9030 -> .9079 / .6619 / .9683 -> .9771 -> .9077      4283 .8997 -> .8959 / .7907 / .9656 -> .9729 -> .8974
+  4284  .8996 -> .9021 / .8463 / .9554 -> .9499 -> .9025      4285 .9090 -> .9208 / .6885 / .9770 -> .9782 -> .9149
+  share of the gain given back: both .88 .90 1.11 .98 (LINE MET, four of four) ; word alone .07 -.05 .05 .17 (under .3 once more) ; hand alone: far below birth in all four (my guess of .3 to .7 was wrong).
+  So: what the day taught sits at the looks at which the food is covered, and it is ONE wish that hand and mouth follow together.  With the hand alone the hand stays at the glass while the mouth names something else, the word pays nothing, and she falls silent (says something .36 -> .11).
+  Not shown: whether it is the wish or the memory behind it (Y carries a memory of its own through the whole life).
+
+THE MOVING TEST  (the lead 09:12, 09:17 ; my breaking 09:15 ; na draws and sets the lines, ga breaks)
+  Family: rooms/home_move.py ; everything looks the same, a glass opens another way in every house.  First prices without any brain (move, 40 lives a house, 900 looks, SHARE=.75 LONG=60 BUSY=4): knows the way .975 ; one habit .784 .780 .780 ; tries one after the other and keeps what opened .975 (finds it at the first glass).
+  To be beaten: the birth brain, the twin who lived in one house only (each in another), and the mindless trier.  Counted in touches of the glass, not by the clock.  Open houses: one act.  Closed houses (na alone chooses, I run nothing on them): two acts in a row, other counts, other hunger.

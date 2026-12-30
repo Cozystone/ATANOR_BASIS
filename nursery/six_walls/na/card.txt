@@ -1,0 +1,4 @@
+room: waiting, place 9 of 9 (109 of 116 GB committed, card 9.7 GB)
+room: in (106 of 116 GB committed, card 9.4 GB, need 3.5/2.6)
+clothes 0 09:21:17
+ruler 0 09:22:30

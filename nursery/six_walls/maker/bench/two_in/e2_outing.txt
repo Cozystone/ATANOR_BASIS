@@ -3,3 +3,10 @@ an old drawer shut
 an old drawer shut
 eye_3.pt written
 all at the table                             | calls 132, fed at a call 0.24 | trust 0.44 | names laid 1.00 of copies | called, meets the right one first 0.264 (of 110; wished right 0.291) | reaches at 0.88 of the looks, touches something 0.932, goes to a real thing 0.944 and meets that one first 0.955 | arms move by themselves 0.00 | of the things | 72 s
+all at the table, second table               | calls 152, fed at a call 0.30 | trust 0.72 | names laid 1.00 of copies | called, meets the right one first 0.325 (of 120; wished right 0.342) | reaches at 0.88 of the looks, touches something 0.884, goes to a real thing 0.902 and meets that one first 0.926 | arms move by themselves 0.00 | of the things | 147 s
+half at the table, half in the room of codes | calls 77, fed at a call 0.35 | trust 0.91 | names laid 1.00 of copies | called, meets the right one first 0.353 (of 68; wished right 0.397) | reaches at 0.89 of the looks, touches something 0.905, goes to a real thing 0.905 and meets that one first 0.951 | arms move by themselves 0.00 | of the things  | 191 s
+the ears of those who were not there are as they were: True
+one more visit                               | calls 150, fed at a call 0.32 | trust 1.08 | names laid 1.00 of copies | called, meets the right one first 0.344 (of 125; wished right 0.344) | reaches at 0.85 of the looks, touches something 0.898, goes to a real thing 0.908 and meets that one first 0.925 | arms move by themselves 0.00 | of the things | 258 s
+taken back, the same visit again             | calls 150, fed at a call 0.32 | trust 1.08 | names laid 1.00 of copies | called, meets the right one first 0.344 (of 125; wished right 0.344) | reaches at 0.85 of the looks, touches something 0.898, goes to a real thing 0.908 and meets that one first 0.925 | arms move by themselves 0.00 | of the things | 332 s
+the same to the last number: True (largest difference 0)
+2026-12-30 09:17:39 ends after 333 s

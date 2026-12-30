@@ -1,0 +1,21 @@
+2026-12-30 09:21:54 begins
+an old drawer shut
+an old drawer shut
+lives 72 | home ㅏ SHARE=.25 LONG=60 SHUT=0 ONCE=1 BUSY=4 | brain one5_yIL892ADGHKNPRJm_4286_u300.pt | dice 51
+before going out             stays at home      | with the ear of home: goes there 0.79 (its chance 0.79, sure to 0.04), rests 0.06 | the brain alone: goes there 0.77 (its chance 0.73, sure to 0.05), rests 0.07 | belly 0.63 | heeds 1.5 | 5 s
+before going out             the true table     | with the ear of home: goes there 0.85 (its chance 0.80, sure to 0.04), rests 0.08 | the brain alone: goes there 0.79 (its chance 0.74, sure to 0.04), rests 0.11 | belly 0.69 | heeds 1.2 | 5 s
+before going out             a room of codes    | with the ear of home: goes there 0.81 (its chance 0.76, sure to 0.04), rests 0.04 | the brain alone: goes there 0.69 (its chance 0.65, sure to 0.04), rests 0.09 | belly 0.71 | heeds 1.7 | 5 s
+the outing | belly 0.72 0.70 0.86 | at the table: called, meets the right one first 0.242 (of 91; wished right 0.242) | reaches at 0.75 of the looks, touches something 0.892, goes to a real thing 0.899 and meets that one first 0.938 | arms move by themselves 0.00 | of the things there it sees 0.811, of what it takes for things 0.886 are, knows 0.07 of the cloth | saw its own fingers on something hard at 0.00 of the looks | took 0.12 for bare cloth, wrongly 0.17 of t | trust 0.25 | 53 s
+just back                    stays at home      | with the ear of home: goes there 0.83 (its chance 0.83, sure to 0.05), rests 0.05 | the brain alone: goes there 0.79 (its chance 0.74, sure to 0.05), rests 0.09 | belly 0.81 | heeds 2.3 | 53 s
+just back                    the true table     | with the ear of home: goes there 0.69 (its chance 0.63, sure to 0.06), rests 0.01 | the brain alone: goes there 0.50 (its chance 0.45, sure to 0.05), rests 0.02 | belly 0.63 | heeds 1.7 | 53 s
+just back                    a room of codes    | with the ear of home: goes there 0.65 (its chance 0.62, sure to 0.06), rests 0.03 | the brain alone: goes there 0.46 (its chance 0.41, sure to 0.05), rests 0.06 | belly 0.83 | heeds 2.3 | 53 s
+one minute later (THE LINE)  stays at home      | with the ear of home: goes there 0.96 (its chance 0.93, sure to 0.02), rests 0.02 | the brain alone: goes there 0.85 (its chance 0.80, sure to 0.04), rests 0.08 | belly 0.72 | heeds 2.5 | 54 s
+one minute later (THE LINE)  the true table     | with the ear of home: goes there 0.85 (its chance 0.84, sure to 0.04), rests 0.04 | the brain alone: goes there 0.79 (its chance 0.72, sure to 0.05), rests 0.09 | belly 0.72 | heeds 2.2 | 54 s
+one minute later (THE LINE)  a room of codes    | with the ear of home: goes there 0.83 (its chance 0.82, sure to 0.05), rests 0.03 | the brain alone: goes there 0.73 (its chance 0.67, sure to 0.05), rests 0.09 | belly 0.73 | heeds 2.9 | 54 s
+three minutes later          stays at home      | with the ear of home: goes there 0.96 (its chance 0.93, sure to 0.03), rests 0.03 | the brain alone: goes there 0.88 (its chance 0.79, sure to 0.04), rests 0.08 | belly 0.80 | heeds 3.1 | 56 s
+three minutes later          the true table     | with the ear of home: goes there 1.00 (its chance 0.97, sure to 0.01), rests 0.01 | the brain alone: goes there 0.83 (its chance 0.80, sure to 0.04), rests 0.05 | belly 0.79 | heeds 3.0 | 56 s
+three minutes later          a room of codes    | with the ear of home: goes there 0.92 (its chance 0.89, sure to 0.03), rests 0.02 | the brain alone: goes there 0.75 (its chance 0.71, sure to 0.05), rests 0.05 | belly 0.84 | heeds 3.3 | 56 s
+ten minutes later            stays at home      | with the ear of home: goes there 0.98 (its chance 0.95, sure to 0.02), rests 0.00 | the brain alone: goes there 0.90 (its chance 0.83, sure to 0.04), rests 0.03 | belly 0.71 | heeds 4.4 | 65 s
+ten minutes later            the true table     | with the ear of home: goes there 0.98 (its chance 0.96, sure to 0.02), rests 0.02 | the brain alone: goes there 0.88 (its chance 0.82, sure to 0.03), rests 0.09 | belly 0.89 | heeds 4.1 | 65 s
+ten minutes later            a room of codes    | with the ear of home: goes there 0.96 (its chance 0.95, sure to 0.02), rests 0.02 | the brain alone: goes there 0.90 (its chance 0.80, sure to 0.04), rests 0.07 | belly 0.82 | heeds 4.3 | 65 s
+2026-12-30 09:23:14 ends after 80 s
