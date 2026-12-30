@@ -8,15 +8,16 @@ So now, by turns:
 Pauses: 1 to 3 looks before a led cover, 1 3 8 16 32 (each as often) before her own, full of other deeds (how_busy.py).
    ㋝  that house
    ㋞  twin: the way is drawn anew each time a cover of her own begins, so nothing that was shown says anything
-   ㋟  twin: at covers 2, 4 .. the parent does again the act that opens, so 'do again what was done last under a cover' is right"""
-import torch, infant2 as I, how_busy as HB
+   ㋟  twin: at covers 2, 4 .. the parent does again the act that opens, so 'do again what was done last under a cover' is right
+12:57 (na): the belly has a floor of .2 here, as in na's exam, so nobody starves.  Without it those whose led lot happened to open lived through the longest pause more often, and 'the last act under a cover' was right in .43 there (24,000 lives).   BELLY=0 gives the first form back."""
+import os, torch, infant2 as I, how_busy as HB
 from infant2 import DEV, K
 class Shown(HB.Even):
-    LONG, patience, FAR, blank, same = (1, 3, 8, 16, 32), 1, 10 ** 6, False, False
+    LONG, patience, FAR, blank, same, BELLY = (1, 3, 8, 16, 32), 1, 10 ** 6, False, False, float(os.environ.get('BELLY', .2))
     def start(s): super().start(); s.cov = torch.ones(s.n, dtype=torch.long, device=DEV); s.lead_on = torch.ones(s.n, dtype=torch.bool, device=DEV); s.pat = torch.full((s.n,), s.FAR, device=DEV)
     def gaps(s): u = s.r(s.n); return torch.where(s.cov % 2 == 1, 1 + (u * 3).long().clamp(max=2), torch.tensor(s.LONG, device=DEV)[(u * len(s.LONG)).long().clamp(max=len(s.LONG) - 1)])
     def step(s, a):
-        out = super().step(a); new = s.shut & (s.since == 0); s.cov = s.cov + new; try_ = s.cov % 2 == 0; w = torch.tensor(s.ways, device=DEV)[s.ri(len(s.ways), s.n)]      # the lots are always drawn, so that the twins live the same ones
+        s.floor = s.BELLY; out = super().step(a); new = s.shut & (s.since == 0); s.cov = s.cov + new; try_ = s.cov % 2 == 0; w = torch.tensor(s.ways, device=DEV)[s.ri(len(s.ways), s.n)]      # the lots are always drawn, so that the twins live the same ones
         s.lead_on = torch.where(new, try_, s.lead_on); s.pat = torch.where(new, torch.where(try_, 2, s.FAR), s.pat); s.at = torch.where(try_ & s.shut, 0, s.at)
         if s.blank: s.way = torch.where(new & ~try_, w, s.way); s.NEED = torch.tensor(s.need, device=DEV)[s.way]
         if s.same: s.plan = torch.where((new & try_)[:, None], (s.plan + s.way[:, None] - s.plan[:, :1]) % 3, s.plan)
