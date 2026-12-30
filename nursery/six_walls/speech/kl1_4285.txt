@@ -1,0 +1,49 @@
+kinds, 16 homes of 64 looks | birth 4285, memory empty | 24 lives a way, 1024 looks, dice 301 | step of the eye 0.1, back 0, the other way round from home 1000000, worth of telling kept True, teachers weighed by their spread False, kinds of two faces False, turns at every 0 homes (two halves), a view stays 1 to 2 looks, food moves 0.125, a wrong touch takes 0.1, a move is told 1 | 78 s
+names true       | wholeness 0.63 0.63 0.65 0.63 0.64 0.67 0.67 0.69 0.66 0.67 0.67 0.64 0.66 0.71 0.67 0.70 | eats 0.26 0.28 0.29 0.28 0.28 0.31 0.31 0.31 0.28 0.30 0.31 0.28 0.29 0.34 0.31 0.33 | rests 0.07 0.06 0.06 0.04 0.06 0.05 0.06 0.10 0.09 0.07 0.06 0.06 0.07 0.08 0.06 0.06 | after a move, looks with the new food before her until she takes it 3.04 3.11 2.73 2.42 2.44 2.00 2.24 2.82 2.86 2.35 2.33 2.40 2.50 2.05 2.25 2.24
+names guess fade half | wholeness 0.59 0.59 0.62 0.59 0.61 0.64 0.68 0.65 0.65 0.65 0.69 0.64 0.67 0.67 0.63 0.66 | eats 0.22 0.24 0.26 0.23 0.25 0.28 0.29 0.26 0.28 0.28 0.30 0.28 0.30 0.28 0.27 0.30 | rests 0.05 0.06 0.05 0.05 0.05 0.07 0.11 0.08 0.06 0.06 0.09 0.06 0.08 0.10 0.07 0.06 | after a move, looks with the new food before her until she takes it 3.66 2.90 2.66 3.14 3.30 2.86 2.14 2.50 2.38 2.45 2.59 2.06 2.16 2.65 2.33 2.70
+names guess sheet half | wholeness 0.60 0.58 0.61 0.63 0.62 0.66 0.67 0.66 0.64 0.62 0.70 0.61 0.70 0.66 0.60 0.66 | eats 0.23 0.23 0.26 0.26 0.26 0.30 0.29 0.29 0.27 0.24 0.32 0.26 0.31 0.28 0.24 0.28 | rests 0.07 0.04 0.04 0.06 0.05 0.06 0.08 0.08 0.08 0.08 0.07 0.07 0.10 0.08 0.07 0.06 | after a move, looks with the new food before her until she takes it 2.98 3.15 2.52 2.95 2.92 3.12 2.82 2.68 2.30 2.64 2.37 2.44 2.42 2.73 2.75 2.51
+names guess sheet half heed | wholeness 0.60 0.57 0.60 0.63 0.63 0.68 0.69 0.66 0.66 0.64 0.66 0.63 0.66 0.66 0.61 0.65 | eats 0.23 0.21 0.24 0.26 0.26 0.30 0.30 0.28 0.28 0.27 0.30 0.28 0.28 0.30 0.24 0.29 | rests 0.05 0.05 0.08 0.07 0.07 0.10 0.09 0.08 0.10 0.06 0.06 0.07 0.09 0.07 0.09 0.04 | after a move, looks with the new food before her until she takes it 3.03 2.76 2.58 2.60 3.14 2.43 2.38 2.75 2.41 2.04 2.98 2.67 2.43 2.32 2.98 2.31
+names guess sheet half heed strange | wholeness 0.60 0.57 0.60 0.63 0.63 0.68 0.69 0.66 0.66 0.64 0.66 0.63 0.66 0.66 0.61 0.65 | eats 0.23 0.21 0.24 0.26 0.26 0.30 0.30 0.28 0.28 0.27 0.30 0.28 0.28 0.30 0.24 0.29 | rests 0.05 0.05 0.08 0.07 0.07 0.10 0.09 0.08 0.10 0.06 0.06 0.07 0.09 0.07 0.09 0.04 | after a move, looks with the new food before her until she takes it 3.03 2.76 2.58 2.60 3.14 2.43 2.38 2.75 2.41 2.04 2.98 2.67 2.43 2.32 2.98 2.31
+names            | wholeness 0.59 0.58 0.60 0.55 0.62 0.63 0.61 0.63 0.61 0.61 0.60 0.62 0.61 0.65 0.54 0.63 | eats 0.22 0.22 0.24 0.21 0.26 0.28 0.25 0.27 0.24 0.25 0.23 0.25 0.23 0.28 0.20 0.27 | rests 0.06 0.06 0.04 0.03 0.04 0.06 0.05 0.06 0.06 0.06 0.06 0.07 0.07 0.08 0.05 0.06 | after a move, looks with the new food before her until she takes it 3.43 2.76 3.08 3.89 2.89 2.50 2.16 2.42 2.65 2.98 3.11 2.57 3.19 2.84 3.19 2.92
+loose guess sheet half heed | wholeness 0.61 0.58 0.61 0.55 0.57 0.64 0.66 0.60 0.58 0.64 0.63 0.58 0.62 0.59 0.60 0.57 | eats 0.22 0.22 0.23 0.20 0.22 0.27 0.28 0.24 0.22 0.25 0.26 0.23 0.23 0.23 0.23 0.22 | rests 0.08 0.07 0.09 0.03 0.04 0.07 0.08 0.05 0.07 0.10 0.07 0.05 0.09 0.06 0.07 0.03 | after a move, looks with the new food before her until she takes it 3.42 3.29 2.98 3.15 3.50 3.29 2.26 3.39 3.38 3.09 3.14 3.07 3.50 3.75 3.49 3.05
+names guess sheet one half heed | wholeness 0.60 0.59 0.61 0.61 0.61 0.63 0.63 0.65 0.59 0.61 0.62 0.60 0.60 0.63 0.65 0.61 | eats 0.21 0.22 0.23 0.22 0.23 0.22 0.23 0.24 0.20 0.22 0.22 0.19 0.21 0.22 0.24 0.22 | rests 0.08 0.09 0.11 0.11 0.12 0.16 0.15 0.17 0.10 0.13 0.15 0.15 0.12 0.15 0.16 0.12 | after a move, looks with the new food before her until she takes it 4.08 3.64 3.52 3.19 2.70 3.29 4.08 4.16 3.69 2.86 3.26 3.86 4.58 3.77 2.81 3.16
+names guess sheet half heed nocall | wholeness 0.58 0.56 0.60 0.58 0.60 0.62 0.65 0.64 0.62 0.61 0.65 0.60 0.62 0.63 0.56 0.61 | eats 0.22 0.22 0.24 0.22 0.24 0.26 0.27 0.25 0.26 0.25 0.28 0.24 0.27 0.27 0.21 0.26 | rests 0.04 0.04 0.05 0.03 0.04 0.06 0.07 0.08 0.06 0.05 0.05 0.05 0.05 0.06 0.04 0.03 | after a move, looks with the new food before her until she takes it 3.07 2.92 3.23 3.27 3.24 3.03 3.02 3.45 2.89 2.95 3.49 3.73 2.91 3.72 3.69 2.91
+one thing given once, of values she never met; then SAME kind among SAME and LIKE (chance .50; homes where the colour is the kind, where the shape is) and how often she goes to either | (named touches so far) | how much of the half that is the kind she sees, and of the other (2 2 at birth)
+  fed once, no word  names true         at the doors 0.91 0.94 0.92 0.93 0.92 0.92 0.91 0.95 0.90 0.95 0.92 0.91 0.93 0.92 0.94 0.94
+  fed once, no word  names guess fade half at the doors 0.53 0.52 0.66 0.70 0.73 0.80 0.82 0.74 0.83 0.89 0.80 0.79 0.85 0.83 0.85 0.84
+  fed once, no word  names guess sheet half at the doors 0.53 0.57 0.65 0.74 0.73 0.86 0.82 0.84 0.80 0.91 0.82 0.85 0.90 0.87 0.91 0.84
+  fed once, no word  names guess sheet half heed at the doors 0.53 0.56 0.66 0.72 0.73 0.88 0.78 0.81 0.79 0.91 0.85 0.87 0.90 0.86 0.90 0.85
+  fed once, no word  names guess sheet half heed strange at the doors 0.53 0.45 0.48 0.51 0.57 0.45 0.55 0.51 0.58 0.61 0.38 0.62 0.64 0.50 0.56 0.50
+  fed once, no word  names              at the doors 0.53 0.41 0.51 0.54 0.52 0.45 0.38 0.55 0.68 0.72 0.40 0.53 0.57 0.56 0.55 0.37
+  fed once, no word  loose guess sheet half heed at the doors 0.53 0.43 0.51 0.59 0.60 0.60 0.47 0.62 0.75 0.81 0.54 0.73 0.65 0.75 0.72 0.64
+  fed once, no word  names guess sheet one half heed at the doors 0.53 0.53 0.70 0.71 0.66 0.84 0.72 0.76 0.76 0.83 0.73 0.80 0.87 0.76 0.80 0.80
+  fed once, no word  names guess sheet half heed nocall at the doors 0.53 0.56 0.65 0.66 0.72 0.84 0.80 0.82 0.75 0.89 0.86 0.84 0.90 0.87 0.91 0.87
+  called             names true         at the doors 0.48 0.60 0.73 0.86 0.93 0.95 0.96 0.94 0.93 0.95 0.93 0.93 0.91 0.92 0.93 0.95
+  called             names guess fade half at the doors 0.57 0.48 0.57 0.62 0.66 0.70 0.74 0.76 0.76 0.78 0.77 0.81 0.77 0.82 0.82 0.82
+  called             names guess sheet half at the doors 0.57 0.47 0.55 0.64 0.71 0.77 0.79 0.82 0.82 0.83 0.84 0.85 0.84 0.88 0.87 0.90
+  called             names guess sheet half heed at the doors 0.57 0.50 0.58 0.72 0.74 0.82 0.85 0.86 0.82 0.84 0.85 0.86 0.87 0.85 0.88 0.89
+  called             names guess sheet half heed strange at the doors 0.57 0.46 0.48 0.55 0.51 0.53 0.57 0.56 0.52 0.57 0.49 0.57 0.56 0.51 0.50 0.43
+  called             names              at the doors 0.57 0.47 0.50 0.54 0.49 0.52 0.50 0.53 0.51 0.49 0.47 0.56 0.50 0.49 0.48 0.45
+  called             loose guess sheet half heed at the doors 0.57 0.41 0.51 0.45 0.54 0.46 0.40 0.42 0.44 0.32 0.39 0.45 0.42 0.39 0.23 0.36
+  called             names guess sheet one half heed at the doors 0.57 0.45 0.57 0.67 0.67 0.71 0.73 0.76 0.69 0.75 0.77 0.79 0.78 0.78 0.78 0.77
+  called             names guess sheet half heed nocall at the doors 0.41 0.28 0.32 0.23 0.20 0.15 0.11 0.09 0.10 0.10 0.14 0.14 0.05 0.04 0.05 0.08
+  not called         names true         at the doors 0.07 0.10 0.09 0.05 0.07 0.06 0.06 0.06 0.06 0.03 0.07 0.16 0.16 0.03 0.06 0.04
+  not called         names guess fade half at the doors 0.41 0.29 0.40 0.31 0.30 0.20 0.24 0.20 0.16 0.13 0.15 0.20 0.14 0.10 0.08 0.10
+  not called         names guess sheet half at the doors 0.41 0.28 0.37 0.21 0.19 0.18 0.16 0.10 0.12 0.10 0.14 0.17 0.08 0.06 0.08 0.09
+  not called         names guess sheet half heed at the doors 0.41 0.28 0.39 0.25 0.25 0.19 0.15 0.12 0.15 0.10 0.14 0.17 0.07 0.09 0.06 0.08
+  not called         names guess sheet half heed strange at the doors 0.41 0.37 0.57 0.48 0.64 0.56 0.51 0.45 0.41 0.47 0.44 0.53 0.55 0.53 0.41 0.52
+  not called         names              at the doors 0.41 0.36 0.58 0.53 0.63 0.52 0.60 0.55 0.48 0.49 0.41 0.54 0.54 0.49 0.35 0.44
+  not called         loose guess sheet half heed at the doors 0.41 0.34 0.54 0.41 0.54 0.44 0.45 0.37 0.39 0.27 0.25 0.36 0.37 0.23 0.22 0.27
+  not called         names guess sheet one half heed at the doors 0.41 0.29 0.39 0.32 0.34 0.29 0.30 0.19 0.17 0.16 0.17 0.25 0.16 0.16 0.12 0.18
+  not called         names guess sheet half heed nocall at the doors 0.41 0.27 0.36 0.22 0.26 0.21 0.15 0.09 0.13 0.11 0.14 0.18 0.07 0.05 0.08 0.08
+78 s
+what a name is worth to her (slope), at the doors
+  names true                 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+  names guess fade half      1.00 0.88 0.85 0.85 0.84 0.86 0.87 0.88 0.85 0.87 0.86 0.85 0.86 0.86 0.87 0.89
+  names guess sheet half     1.00 0.87 0.85 0.85 0.86 0.88 0.88 0.88 0.86 0.84 0.86 0.86 0.85 0.88 0.89 0.88
+  names guess sheet half heed 1.00 0.87 0.82 0.83 0.85 0.88 0.85 0.84 0.86 0.86 0.84 0.85 0.86 0.87 0.87 0.88
+  names guess sheet half heed strange 1.00 0.87 0.82 0.83 0.85 0.88 0.85 0.84 0.86 0.86 0.84 0.85 0.86 0.87 0.87 0.88
+  names                      1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+  loose guess sheet half heed 1.00 0.27 0.14 0.07 0.07 0.10 0.09 0.07 0.08 0.06 0.10 0.11 0.11 0.07 0.07 0.11
+  names guess sheet one half heed 1.00 0.87 0.85 0.85 0.85 0.89 0.86 0.86 0.88 0.84 0.87 0.88 0.84 0.86 0.87 0.89
+  names guess sheet half heed nocall 1.00 0.87 0.87 0.81 0.83 0.84 0.86 0.85 0.86 0.87 0.86 0.84 0.84 0.86 0.85 0.86

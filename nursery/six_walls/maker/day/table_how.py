@@ -33,4 +33,16 @@ class HowFeltDark(How): FELT = True      # (10:58) no lamp, as in life's homes: 
 class HowClearFeltDark(HowClear): FELT = True
 class HowShell(HowFeltDark): SEEN = .5
 class HowClearShell(HowClearFeltDark): SEEN = .5
-for l_, c_ in (('굳', How), ('켬', HowLamp), ('훤', HowClear), ('빛', HowClearLamp), ('손', HowFelt), ('맑손', HowClearFelt), ('손한', HowFeltOne), ('맑손한', HowClearFeltOne), ('손밤', HowFeltDark), ('맑손밤', HowClearFeltDark), ('조', HowShell), ('맑조', HowClearShell)): I.WORLDS[l_] = c_; I.FLOOR[l_] = 1 / 3
+# (11:45) why do the brains of life's homes, right at nine new glasses of ten at home, not do it here?  There the three things are red, blue and yellow in every house and every life, and every glass is white.  The same table with that much of the home put back:
+class HowHome(HowClearShell):
+    RGB, WHITE = [[1., .1, .1], [.1, .2, 1.], [1., .9, .1]], True      # nursery/home_room.py ; None: three colours drawn by lot at every table
+    def start(s):
+        import eye8; super().start(); c = s.r(s.n, 3, 3); s.rgb = torch.tensor(s.RGB, device=DEV).expand(s.n, 3, 3).clone() if s.RGB else c / c.amax(2, keepdim=True).clamp(min=1e-3); s.code = eye8.look(s.rgb)
+    def shelled(s):      # as home_load.glassy: half the thing, half the glass, mixed as light
+        import eye8
+        if getattr(s, 'shell', None) is None: c = s.r(s.n, 3); s.shell = torch.ones(s.n, 3, device=DEV) if s.WHITE else c / c.amax(1, keepdim=True).clamp(min=1e-3)
+        c = eye8.unit(s.rgb)[s.i[:, None], s.near.clamp(min=0)]; s.look = torch.where((s.shut[:, None] & s.isfood)[..., None], eye8.look((1 - s.SEEN) * c + s.SEEN * eye8.unit(s.shell)[:, None]), s.look)
+class HowHomeLid(HowHome): WHITE = False
+class HowHomeThings(HowHome): RGB = None
+class HowHomeBoth(HowHome): RGB, WHITE = None, False
+for l_, c_ in (('굳', How), ('켬', HowLamp), ('훤', HowClear), ('빛', HowClearLamp), ('손', HowFelt), ('맑손', HowClearFelt), ('손한', HowFeltOne), ('맑손한', HowClearFeltOne), ('손밤', HowFeltDark), ('맑손밤', HowClearFeltDark), ('조', HowShell), ('맑조', HowClearShell), ('집', HowHome), ('집뚜', HowHomeLid), ('집것', HowHomeThings), ('집둘', HowHomeBoth)): I.WORLDS[l_] = c_; I.FLOOR[l_] = 1 / 3

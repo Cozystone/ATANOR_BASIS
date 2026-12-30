@@ -1,0 +1,3 @@
+㊄k/0/2e-5/turn*20+grow+news;㊄k/0/2e-5/turn*20+news;㊄k/0/2e-5/turn*20+grow+news;㊄k/0/2e-5/turn*20+grow+news;㊄k/0/2e-5/turn*20+grow+news;㊄k/0/2e-5/turn*20+grow+news;w㊃/0/2e-5/turn*20+grow+news;w㊃/0/2e-5/turn*20+news;w㊃/0/2e-5/turn*20+grow+news;w㊃/0/2e-5/turn*20+grow+news;w㊃/0/2e-5/turn*20+grow+news;w㊃/0/2e-5/turn*20+grow+news
+㊄:320x3,k:320x7,㊄:160+k:160x4;㊄:320x3,k:320x7,㊄:160+k:160x4;㊄:320x3,㊄:160+k:160,k:320x10;㊄:320x3,㊄:80+k:240x2,k:320x9;㊄:320x3,㊄:80+k:240,k:320x2,㊄:80+k:240,k:320x7;k:320x10,㊄:160+k:160x4;w:320x3,㊃:320x7,w:160+㊃:160x4;w:320x3,㊃:320x7,w:160+㊃:160x4;w:320x3,w:160+㊃:160,㊃:320x10;w:320x3,w:80+㊃:240x2,㊃:320x9;w:320x3,w:80+㊃:240,㊃:320x2,w:80+㊃:240,㊃:320x7;㊃:320x10,w:160+㊃:160x4
+room: waiting, place 3 of 3 (96 of 117 GB committed, card 10.1 GB)

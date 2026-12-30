@@ -1,1 +1,30 @@
-room: waiting, place 5 of 5 (104 of 119 GB committed, card 12.9 GB)
+room: waiting, place 3 of 3 (105 of 117 GB committed, card 12.6 GB)
+room: in (103 of 117 GB committed, card 12.6 GB, need 2.5/0)
+parts: 12 work in the home child (never more than 12), 14 on trial in copies
+how2/d40.pt 3 | exchanged | at the end of round (half fed last, half failed last) 4 | after other life of looks 8 | after other life of looks 24 | after other life of looks 96
+   her own                            +0.25 +0.31 +0.38 +0.16
+   the old two exchanged              +0.38 +0.25 +0.34 +0.09
+   the old two emptied                +0.25 +0.56 +0.16 +0.06
+   all sixteen exchanged              -0.19 -0.12 -0.31 -0.09
+-- tried 11:47:31
+how2/d40.pt 3 | exchanged | at the end of round (half fed last, half failed last) 4 | after other life of looks 8 | after other life of looks 24 | after other life of looks 96
+   her own                            +0.22 +0.24 +0.30 +0.13
+   the old two exchanged              +0.28 +0.31 +0.33 +0.13
+   the old two emptied                +0.25 +0.35 +0.35 +0.16
+   all sixteen exchanged              -0.12 -0.21 -0.29 -0.09
+how2/d40.pt 7 | exchanged | at the end of round (half fed last, half failed last) 4 | after other life of looks 8 | after other life of looks 24 | after other life of looks 96
+   her own                            +0.20 +0.22 +0.30 +0.10
+   the old two exchanged              +0.20 +0.31 +0.29 +0.10
+   the old two emptied                +0.27 +0.32 +0.34 +0.15
+   all sixteen exchanged              -0.09 -0.21 -0.28 -0.08
+how2/d40.pt 0 | exchanged | at the end of round (half fed last, half failed last) 4 | after other life of looks 8 | after other life of looks 24 | after other life of looks 96
+   her own                            +0.23 +0.26 +0.05 +0.01
+   the old two exchanged              -0.25 -0.17 -0.03 -0.00
+   the old two emptied                +0.13 +0.18 +0.09 +0.02
+   all sixteen exchanged              +0.24 +0.22 +0.08 +0.02
+how2/d40.pt 1 | exchanged | at the end of round (half fed last, half failed last) 4 | after other life of looks 8 | after other life of looks 24 | after other life of looks 96
+   her own                            +0.63 +0.18 +0.07 +0.00
+   the old two exchanged              -0.48 -0.17 -0.10 -0.01
+   the old two emptied                +0.11 +0.12 +0.03 -0.00
+   all sixteen exchanged              +0.66 +0.21 +0.11 +0.01
+-- home body 11:50:08
