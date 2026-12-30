@@ -2613,3 +2613,10 @@ What hurts when silenced says that this brain grew leaning on it, no more ; whet
 - Memory, with the clean target and all links, how far a push points at keeping: covered looks only / every look: birth 4286 +.34 +-.22 / -.21 +-.21 ; birth 4284 +.44 +-.53 / away ; after `how4` +.74 +-.11 / +.35 +-.09 and +.86 +-.05 / +.54 +-.09.  At birth it cannot be said to point at keeping ; after a first school it does.  Four brains, a hint.
 - `truth3` stands in line: the same lives as `truth2` with old rooms lived among them, half of the copies with the evening step as well.  How much each does for the old is the question.
 - Each lesson changes other links (distance from birth, core / choosing hand / reading / writing of the two old sheets / writing of the sixteen): `how4` 6.3 3.6 1.5 1.6 .4 ; `home8b` 12.5 8.5 3.9 5.0 8.7.
+
+### 13:26 (12-30) The founder: "you only do useless things that look plausible ; you do not even go to the main line"
+
+- **Right.**  The home child's brain has not changed since 12-26 07:27.  Leave to let it change while she lives was given at 01:55 today.  Since 09:36 today twenty-six lessons in *how to open a lid* were lit on copies ; none crossed a hill.  The root: we tried to teach a brain with its links held still to keep things, while people keep them by changing links at night, which the four living copies already do.
+- The colleagues caught wrong numbers well.  Nobody's work was to stop a wrong direction, and that was my doing.
+- **One main line from now** (`walls-1230/main_line.md`): a day she lives is still there in the morning, and the old is still there too.  Four copies are living that day.  If it stands, she gets it, with a copy kept to go back to.  If not, only what failed is mended.  All other lessons stop, but for the moving test (built already, lit once, read once) and the wide eye (one colleague).
+- Ga watches the direction only: every two hours, what has changed for her?  Twice "nothing", and everything I am doing stops, and that line opens the next report to the founder.
