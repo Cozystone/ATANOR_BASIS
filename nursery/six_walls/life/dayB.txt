@@ -1,0 +1,39 @@
+room: waiting, place 1 of 5 (102 of 117 GB committed, card 10.6 GB)
+room: in (99 of 117 GB committed, card 9.9 GB, need 6/2.8)
+childhood: spread of the surprise 0.540, length of a push 4.696 ; 25 s
+turned rule: axes of 4 kind(s) of brain or room, from [384, 384, 384, 384] lives of 64 looks; kept for one brain 1938720 numbers beside 281682 links; 45 s
+2026-12-30 10:03 START ['dayB', '8', '94', 'out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt,out/snap/one5_yIL892ADGHKNPRJm_4283_u300.pt,out/snap/one5_yIL892ADGHKNPRJm_4284_u300.pt,out/snap/one5_yIL892ADGHKNPRJm_4285_u300.pt'] PER 100 PART 6144 EP 4 CHAIN 200.0 4.0 3200.0 8.0 ND 128 NB 16 sheet 515101 files ['out/snap/one5_yIL892ADGHKNPRJm_4286_u300.pt', 'out/snap/one5_yIL892ADGHKNPRJm_4283_u300.pt', 'out/snap/one5_yIL892ADGHKNPRJm_4284_u300.pt', 'out/snap/one5_yIL892ADGHKNPRJm_4285_u300.pt']
+12-30 10:05 dayB part 0  | broken 0
+   ㅏㅑ/0/2e-5/turn*5+grow+news@kept    childhood 0.752  | ⓧ 0.640 ⓨ 0.579 ㅏ 0.182 ㅑ 0.114
+   ⓧㅏ/0/2e-5/turn*5+grow+news@kept    childhood 0.752  | ⓧ 0.640 ⓨ 0.579 ㅏ 0.182 ㅑ 0.114
+   ㅑㅏ/0/2e-5/turn*5+grow+news@kept    childhood 0.714  | ⓧ 0.494 ⓨ 0.506 ㅏ 0.081 ㅑ 0.059
+   ⓨㅑ/0/2e-5/turn*5+grow+news@kept    childhood 0.714  | ⓧ 0.494 ⓨ 0.506 ㅏ 0.081 ㅑ 0.059
+   ㅏㅑ/0/2e-5/turn*5+grow+news@kept    childhood 0.675  | ⓧ 0.618 ⓨ 0.521 ㅏ 0.222 ㅑ 0.133
+   ⓧㅏ/0/2e-5/turn*5+grow+news@kept    childhood 0.675  | ⓧ 0.618 ⓨ 0.521 ㅏ 0.222 ㅑ 0.133
+   ㅑㅏ/0/2e-5/turn*5+grow+news@kept    childhood 0.768  | ⓧ 0.390 ⓨ 0.321 ㅏ 0.060 ㅑ 0.114
+   ⓨㅑ/0/2e-5/turn*5+grow+news@kept    childhood 0.768  | ⓧ 0.390 ⓨ 0.321 ㅏ 0.060 ㅑ 0.114
+   counted looks, home and all: [256, 256, 256, 256, 256, 256, 256, 256]
+   brain unmoved: share of the looks where what was done already looks a fifth more or less likely | relived from empty 0.11 0.02 0.00 0.00 0.00 0.00 0.00 0.00 | from the memory it had 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | largest gap then 0.0207
+   looks of these at which her ear pulled at her hand: 0.656, by 3.95 at most
+   the card's push from the memory it had against torch's own: apart by 0.0084 of its length ; most of it in cell.weight_hh_l0 0.005 of 0.448, cell.weight_ih_l0 0.003 of 0.355, read.weight 0.003 of 0.081, post.weight 0.003 of 0.121
+   the card's push from an empty one against torch's own: apart by 0.0545 of its length ; most of it in cell.weight_hh_l0 0.030 of 0.431, cell.weight_ih_l0 0.025 of 0.353, gate.weight 0.021 of 0.034, read2.weight 0.014 of 0.065
+   the push from empty against the true one from the memory it had: 0.406 of its length apart, cosine 0.915
+part 1 | spread of the surprise 0.686 0.052 0.530 0.040 0.548 0.093 0.524 0.066 | length of a push 5.33 1.88 3.83 1.54 3.46 1.30 3.64 2.04 | way the links went 1.358 0.627 1.255 0.686 1.822 1.010 1.743 0.856 | 179 s
+part 2 | spread of the surprise 0.479 0.055 0.562 0.058 0.683 0.088 0.522 0.060 | length of a push 3.20 2.37 3.09 1.89 3.17 2.35 2.83 1.96 | way the links went 0.941 0.797 0.745 0.508 1.077 1.292 1.244 1.057 | 127 s
+part 3 | spread of the surprise 0.330 0.046 0.496 0.069 0.405 0.070 0.376 0.069 | length of a push 2.79 3.21 2.83 2.21 2.20 2.33 2.37 2.51 | way the links went 0.695 0.863 0.729 0.668 0.746 0.810 0.976 1.249 | 135 s
+part 4 | spread of the surprise 0.336 0.073 0.313 0.051 0.252 0.062 0.296 0.043 | length of a push 2.54 3.03 2.07 2.07 1.91 2.47 1.98 2.35 | way the links went 0.741 0.674 0.561 0.453 0.686 0.647 0.790 0.969 | 151 s
+12-30 10:17 dayB part 4 | while living, right in the new 0.75 0.80 0.82 0.87 0.82 0.86 0.80 0.87 in the old 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | belly empty 0.02 0.00 0.01 0.00 0.01 0.00 0.01 0.00 | 152 s, learning 46 s, dreaming 0 s | broken 0
+   ㅏㅑ/0/2e-5/turn*5+grow+news@kept    childhood 0.749 (-0.002) worst G-0.03 N-0.02 P-0.01 | ⓧ 0.636 ⓨ 0.605 ㅏ 0.182 ㅑ 0.191
+   ⓧㅏ/0/2e-5/turn*5+grow+news@kept    childhood 0.746 (-0.006) worst G-0.05 9-0.02 A-0.01 | ⓧ 0.677 ⓨ 0.644 ㅏ 0.165 ㅑ 0.155
+   ㅑㅏ/0/2e-5/turn*5+grow+news@kept    childhood 0.714 (+0.000) worst A-0.01 m-0.01 I-0.01 | ⓧ 0.473 ⓨ 0.494 ㅏ 0.071 ㅑ 0.107
+   ⓨㅑ/0/2e-5/turn*5+grow+news@kept    childhood 0.713 (-0.000) worst A-0.01 I-0.01 m-0.00 | ⓧ 0.481 ⓨ 0.554 ㅏ 0.079 ㅑ 0.055
+   ㅏㅑ/0/2e-5/turn*5+grow+news@kept    childhood 0.675 (-0.001) worst G-0.03 L-0.00 P-0.00 | ⓧ 0.623 ⓨ 0.585 ㅏ 0.203 ㅑ 0.128
+   ⓧㅏ/0/2e-5/turn*5+grow+news@kept    childhood 0.674 (-0.001) worst R-0.01 A-0.01 2-0.01 | ⓧ 0.655 ⓨ 0.642 ㅏ 0.114 ㅑ 0.145
+   ㅑㅏ/0/2e-5/turn*5+grow+news@kept    childhood 0.768 (-0.001) worst 9-0.02 m-0.02 8-0.00 | ⓧ 0.392 ⓨ 0.258 ㅏ 0.059 ㅑ 0.084
+   ⓨㅑ/0/2e-5/turn*5+grow+news@kept    childhood 0.767 (-0.001) worst 9-0.02 G-0.02 N-0.01 | ⓧ 0.410 ⓨ 0.321 ㅏ 0.083 ㅑ 0.094
+part 5 | spread of the surprise 0.223 0.048 0.300 0.048 0.346 0.046 0.305 0.042 | length of a push 1.94 2.96 2.17 2.20 2.07 2.10 1.91 2.10 | way the links went 0.548 0.644 0.576 0.437 0.741 0.582 0.771 0.621 | 118 s
+part 6 | spread of the surprise 0.284 0.054 0.351 0.037 0.204 0.038 0.269 0.048 | length of a push 2.60 2.92 2.38 2.12 1.70 2.29 1.90 2.22 | way the links went 0.601 0.637 0.556 0.429 0.588 0.506 0.664 0.772 | 105 s
+part 7 | spread of the surprise 0.167 0.089 0.288 0.035 0.186 0.042 0.282 0.060 | length of a push 1.91 2.93 1.95 2.28 1.64 2.09 1.81 2.63 | way the links went 0.522 0.595 0.503 0.335 0.602 0.533 0.681 0.704 | 112 s
+would run over 0.11 0.08 0.05 0.02 0.10 0.04 0.07 0.02 | rests when below half 0.45 0.00 0.29 0.00 0.35 0.14 0.47 0.00 | share of looks below half 0.032 0.001 0.044 0.001 0.046 0.001 0.049 0.000 | made to point it points at the food 0.92 0.88 0.90 0.90 0.92 0.89 0.92 0.91
+part 6 | belly 0.974 0.996 0.965 0.997 0.981 0.997 0.973 0.996 | on what feeds 0.80 0.81 0.80 0.87 0.84 0.85 0.82 0.85 | on what harms 0.029 0.061 0.034 0.059 0.033 0.053 0.029 0.069 | rest 0.13 0.06 0.09 0.02 0.09 0.03 0.11 0.02 | when food has run out, first other thing is the food 0.88 0.85 0.88 0.93 0.87 0.95 0.83 0.88 (of 713) | rests when a meal would run over 0.10 0.06 0.06 0.02 0.06 0.04 0.07 0.02 | rests when below half 0.46 0.00 0.39 0.00 0.29 0.00 0.49 0.00 | share of looks below half 0.040 0.002 0.051 0.000 0.024 0.000 0.039 0.001 | made to point it points at the food 0.93 0.88 0.90 0.90 0.93 0.90 0.91 0.88
+part 7 | belly 0.984 0.994 0.974 0.997 0.983 0.997 0.971 0.996 | on what feeds 0.81 0.81 0.82 0.86 0.83 0.84 0.79 0.85 | on what harms 0.031 0.067 0.029 0.061 0.030 0.063 0.030 0.064 | rest 0.12 0.05 0.08 0.02 0.10 0.04 0.12 0.02 | when food has run out, first other thing is the food 0.89 0.85 0.89 0.95 0.88 0.96 0.80 0.90 (of 706) | rests when a meal would run over 0.10 0.06 0.06 0.02 0.08 0.04 0.08 0.02 | rests when below half 0.36 0.03 0.30 0.00 0.38 0.00 0.47 0.00 | share of looks below half 0.017 0.005 0.036 0.000 0.022 0.001 0.043 0.002 | made to point it points at the food 0.93 0.87 0.90 0.89 0.94 0.88 0.91 0.88

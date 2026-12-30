@@ -1,1 +1,6 @@
 room: waiting, place 4 of 4 (108 of 116 GB committed, card 10.9 GB)
+room: waiting, place 3 of 6 (103 of 116 GB committed, card 9.4 GB)
+room: in (106 of 116 GB committed, card 10.4 GB, need 3.5/2.6)
+73e1c6f264d83f39
+dose1 0 09:54:21
+silent 0 09:56:00

@@ -1,0 +1,9 @@
+2026-12-30 10:08:35 begins
+first look at which two runs differ (-1: never), rows and columns old new old new old new
+body_v6  -1  -1  -1  -1  -1  -1
+body.py  -1  -1  -1  -1  -1  -1
+body_v6  -1  -1  -1  -1  -1  -1
+body.py  -1  -1  -1  -1  -1  -1
+body_v6  -1  -1  -1  -1  -1  -1
+body.py  -1  -1  -1  -1  -1  -1
+2026-12-30 10:09:43 ends after 68 s

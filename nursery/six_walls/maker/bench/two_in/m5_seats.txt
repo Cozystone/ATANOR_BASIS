@@ -1,0 +1,12 @@
+2026-12-30 09:44:47 begins
+--- by order, as now   eats  brought full | stays again left | rests
+   hand: note                                0.488 0.432 0.720 | 0.92 0.06 0.45 | 0.00
+   hand: names                               0.623 0.572 0.823 | 1.00 0.00 1.00 | 0.02
+   the four births as born                   0.505 0.463 0.736 | 0.97 0.15 0.53 | 0.08
+        eats by birth 0.468 0.511 0.529 0.511 | again 0.19 0.17 0.13 0.11 | left 0.53 0.53 0.57 0.50 | how soon 0.27 0.46 0.52 0.53 0.52 | 118 s
+--- by seat   eats  brought full | stays again left | rests
+   hand: note                                0.490 0.434 0.721 | 0.92 0.06 0.45 | 0.00
+   hand: names                               0.623 0.573 0.823 | 1.00 0.00 1.00 | 0.02
+   the four births as born                   0.525 0.484 0.751 | 0.98 0.14 0.53 | 0.08
+        eats by birth 0.491 0.529 0.551 0.531 | again 0.17 0.17 0.12 0.10 | left 0.58 0.50 0.55 0.48 | how soon 0.27 0.47 0.54 0.55 0.55 | 148 s
+2026-12-30 09:47:15 ends after 148 s

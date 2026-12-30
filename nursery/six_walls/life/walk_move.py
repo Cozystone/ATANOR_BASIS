@@ -18,7 +18,7 @@ def brain(x):
     KEPT[x] = z; return z
 M, T, WARM, KEEP = len(BR), len(BR) * N, int(os.environ.get('WARM', 400)), os.environ.get('MEMORY', 'keep') == 'keep'; links = {k: torch.cat([brain(b)[k] for b in BR]).to(DEV) for k in brain(BR[0])}
 HABIT = [x for x in os.environ.get('HABIT', '').split(',') if x]      # which of the brains in the list have the hand's quick numbers (habit.py)
-def born(): b = OC.Being(J, OP, links, M, N, DEV, SEED); b.ear = Em.Ear(T, b.dev, raw=True, lamp='hers'); b.habit = Hb.Habit(T, b.dev, torch.tensor([str(j) in HABIT for j in range(M)], device=DEV).repeat_interleave(N), float(os.environ.get('HSTEP', .05))) if HABIT else None; return b
+def born(): b = OC.Being(J, OP, links, M, N, DEV, SEED); b.ear = Em.Ear(T, b.dev, raw=True, lamp='hers'); b.habit = Hb.Habit(T, b.dev, torch.tensor([int(str(j) in HABIT) for j in range(M)], device=DEV).repeat_interleave(N), float(os.environ.get('HSTEP', .05))) if HABIT else None; return b
 me, g = born(), torch.Generator(device=DEV).manual_seed(SEED); ix = torch.arange(T, device=DEV); store = torch.full((T,), .5, device=DEV); NAMES = HM.Move.HOUSES.split(','); acts = torch.tensor([HM.house(x)[0] + 10 * (HM.house(x)[2] + 1) for x in NAMES], device=DEV); last = torch.full((T,), -1, device=DEV); BIN = 600
 def house(h=None):      # h: which house each life comes to ; None: at home without any glass
     w = HM.Move(T, g, False); w.floor, w.harm, w.room, w.wide = .2, 1., 'ㅸ', 1; w.live(w.house if h is None else h); w.store = store.clone()

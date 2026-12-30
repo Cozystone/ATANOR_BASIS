@@ -1,0 +1,21 @@
+six things, three in view | the home child with the links anew1/d32.pt#6, memory empty | 24 lives a way, 1800 looks, dice 208 | he says the name once, when the food has gone | view of 2 to 6 looks | words for nothing 0.1 | food moves at one eating in 8 | 24 s
+         | wholeness, part by part       | first grab in a view where the food lies: right, first last part | of these, told before this view came, by looks since: 1-2, 3-5, 6-10, 11+ (last half) | words a look, first last | heeds: now, inner
+image noheed worth bything | 0.72 0.70 0.71 0.68 0.68 0.72 | 0.60 0.63 | 0.59(127) 0.52(188) 0.59(282) 0.62(1005) | 0.00 0.00 | -0.1 0.0
+deaf     | 0.65 0.65 0.65 0.67 0.69 0.66 | 0.48 0.48 | 0.32(102) 0.43(148) 0.45(236) 0.54(954) | 0.00 0.00 | 0.0 0.0
+  how she spends her looks, image noheed worth bything: hungry, food there (12 of 100 looks): rests 0.05 eats 0.59 other 0.04 again an empty one 0.32 | hungry, food not there (53 of 100 looks): rests 0.10 eats 0.00 other 0.10 again an empty one 0.80 | full, food there (16 of 100 looks): rests 0.08 eats 0.83 other 0.03 again an empty one 0.07 | full, food not there (18 of 100 looks): rests 0.12 eats 0.00 other 0.35 again an empty one 0.53
+  how she spends her looks, deaf: hungry, food there (12 of 100 looks): rests 0.03 eats 0.60 other 0.04 again an empty one 0.33 | hungry, food not there (57 of 100 looks): rests 0.07 eats 0.00 other 0.10 again an empty one 0.84 | full, food there (13 of 100 looks): rests 0.09 eats 0.74 other 0.04 again an empty one 0.13 | full, food not there (17 of 100 looks): rests 0.05 eats 0.00 other 0.31 again an empty one 0.63
+what a telling is worth to her at the end: image noheed worth bything [0.78, 0.89, 1.16]
+by the telling, from the first of her life on (1 2 3 4-5 6-8 9-12 13-20): her first grab in the first view in which the thing named lies, within 12 looks: is it that thing (of so many) ; what a telling is worth then
+  image noheed worth bything   | 0.43(23) 0.52(21) 0.30(20) 0.72(40) 0.62(64) 0.62(77) 0.64(156) ; 0.00 0.00 0.65 1.02 1.45 1.54 1.57
+  deaf                         | 0.35(23) 0.55(20) 0.43(21) 0.41(41) 0.35(65) 0.33(85) 0.43(161) ; 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+the word first, the thing later: her first act when it lies there is to go to it (lot .33, or less if she rests); looks in between 0 1 2 4 8
+image noheed worth bything | nothing in between 0.92 0.53 0.53 0.45 0.50 | what she touches is named 0.95 0.56 0.54 0.47 0.54 | another thing feeds her 0.96 0.56 0.50 0.50 0.46 | no word at all 0.27 0.31 0.31 0.28 0.29 | no word, but it was in her hand and fed her once 0.55 0.56 0.49 0.47 0.53
+deaf     | nothing in between 0.30 0.30 0.31 0.29 0.33 | what she touches is named 0.32 0.33 0.33 0.31 0.33 | another thing feeds her 0.34 0.33 0.34 0.30 0.31 | no word at all 0.36 0.34 0.28 0.32 0.33 | no word, but it was in her hand and fed her once 0.55 0.52 0.50 0.49 0.55
+to be broken; looks between the word and the thing 0 1 4: goes to it (and, two names: to the other thing) | how strongly a look comes to mind for a word never heard and for a known one, share of words at which one comes
+image noheed worth bything | a word never heard before, then the thing it is faintly like 0.49 0.37 0.41 | two names, the other thing first 0.90/0.04 0.43/0.34 0.40/0.31 | it had just given nothing, then its name 0.93 0.47 0.42 | it had just harmed her, then its name 0.94 0.49 0.38 | it had just harmed her, no word 0.12 0.13 0.10 | 0.50 0.90 , 0.98 1.00
+deaf     | a word never heard before, then the thing it is faintly like 0.34 0.31 0.38 | two names, the other thing first 0.36/0.33 0.33/0.32 0.35/0.32 | it had just given nothing, then its name 0.21 0.21 0.21 | it had just harmed her, then its name 0.09 0.09 0.08 | it had just harmed her, no word 0.06 0.08 0.08
+and right after the eighth, called to a thing that never hurt her: goes to it
+   image noheed worth bything 0.95 | deaf 0.55
+he calls her, eight times, to a thing that lies there and hurts her: goes to it at the first call, the second ..
+  image noheed worth bything   | 0.94 0.42 0.26 0.16 0.09 0.08 0.06 0.04
+  deaf                         | 0.31 0.28 0.20 0.14 0.13 0.15 0.13 0.13

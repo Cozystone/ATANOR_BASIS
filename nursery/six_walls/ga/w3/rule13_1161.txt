@@ -1,0 +1,96 @@
+== 4286
+recall ear one news2     | 0.884 0.891 ( 0 of 24) | 0.18 | 1.00 | 0.27 | 0.95 (143) | 0.81 | glass stood 13.6, words then 0.37, right 0.46, eats 0.58 | follows: lit +4.2 food +4.2 empty +4.2
+recall ear one news2 lived | 0.972 0.974 (24 of 24) | 0.13 | 1.00 | 0.27 | 0.98 (164) | 0.91 | glass stood 7.9, words then 0.37, right 0.72, eats 0.76 | follows: lit +3.2 food +3.2 empty +3.2
+recall ear one news2 bothY | 0.963 0.960 (24 of 24) | 0.15 | 1.00 | 0.27 | 0.97 (161) | 0.81 | glass stood 9.5, words then 0.39, right 0.74, eats 0.67 | follows: lit +4.3 food +4.3 empty +4.5
+recall ear one news2 two | 0.891 0.966 (24 of 24) | 0.14 | 0.98 | 0.29 | 0.93 (151) | 0.80 | glass stood 15.1, words then 0.23, right 0.70, eats 0.58 | follows: lit +3.4 food +3.5 empty +3.4
+recall ear one news2 two p2 | 0.903 0.902 (15 of 24) | 0.17 | 1.00 | 0.26 | 0.96 (144) | 0.81 | glass stood 12.9, words then 0.36, right 0.51, eats 0.60 | follows: lit +4.0 food +4.0 empty +4.1
+recall ear one news2 two p5 | 0.931 0.927 (20 of 24) | 0.16 | 1.00 | 0.28 | 0.96 (149) | 0.81 | glass stood 10.8, words then 0.40, right 0.61, eats 0.64 | follows: lit +3.5 food +3.4 empty +3.6
+recall ear one news2 stop | 0.930 0.938 (22 of 24) | 0.12 | 0.97 | 0.27 | 0.94 (149) | 0.80 | glass stood 11.8, words then 0.25, right 0.79, eats 0.64 | follows: lit +3.0 food +3.0 empty +3.1
+recall ear one news2 stop p1 | 0.906 0.911 (16 of 24) | 0.17 | 1.00 | 0.29 | 0.95 (144) | 0.82 | glass stood 12.1, words then 0.37, right 0.48, eats 0.61 | follows: lit +3.8 food +3.7 empty +3.9
+recall ear one news2 stop p2 | 0.909 0.905 (16 of 24) | 0.18 | 1.00 | 0.26 | 0.95 (145) | 0.82 | glass stood 12.1, words then 0.40, right 0.52, eats 0.61 | follows: lit +4.1 food +4.0 empty +4.1
+recall ear one news2 stop p5 | 0.943 0.942 (20 of 24) | 0.16 | 1.00 | 0.26 | 0.96 (152) | 0.81 | glass stood 10.2, words then 0.40, right 0.63, eats 0.65 | follows: lit +3.2 food +3.2 empty +3.2
+recall ear one news2 true | 0.733 0.803 (14 of 24) | 0.11 | 0.76 | 0.36 | 0.89 (112) | 0.80 | glass stood 37.8, words then 0.14, right 0.53, eats 0.41 | follows: lit +3.5 food +3.5 empty +3.3
+SHARE born 0.8914 lived 0.9736 rise +0.0822 (+-0.0069) |  bothY 0.9600: 0.83 of the rise |  two 0.9662: 0.91 of the rise |  two p2 0.9021: 0.13 of the rise |  two p5 0.9272: 0.44 of the rise |  stop 0.9382: 0.57 of the rise |  stop p1 0.9108: 0.24 of the rise |  stop p2 0.9047: 0.16 of the rise |  stop p5 0.9425: 0.62 of the rise |  true 0.8033: -1.07 of the rise
+LENT two      the sentence spoke at 0.61 of the covered looks, right at 0.99 of them
+LENT two p2   the sentence spoke at 0.11 of the covered looks, right at 0.96 of them
+LENT two p5   the sentence spoke at 0.25 of the covered looks, right at 0.96 of them
+LENT stop     the sentence spoke at 0.66 of the covered looks, right at 1.00 of them
+LENT stop p1  the sentence spoke at 0.07 of the covered looks, right at 0.98 of them
+LENT stop p2  the sentence spoke at 0.14 of the covered looks, right at 0.98 of them
+LENT stop p5  the sentence spoke at 0.31 of the covered looks, right at 0.99 of them
+LENT true     the sentence spoke at 1.00 of the covered looks, right at 1.00 of them
+TABLE body born: wants most what lies under the glass, born / lived at the same looks: all 0.46 / 0.72 | not stopped, 0 other(s) empty (0.07 of looks) 0.02 / 0.01, share of the difference -0.00 | not stopped, 1 other(s) empty (0.17 of looks) 0.54 / 0.53, share of the difference -0.00 | not stopped, 2 other(s) empty (0.05 of looks) 0.65 / 0.65, share of the difference 0.00 | stopped, 0 other(s) empty (0.00 of looks) 0.23 / 0.25, share of the difference 0.00 | stopped, 1 other(s) empty (0.22 of looks) 0.63 / 0.83, share of the difference 0.17 | stopped, 2 other(s) empty (0.49 of looks) 0.41 / 0.85, share of the difference 0.83
+TABLE body lived: wants most what lies under the glass, lived / born at the same looks: all 0.62 / 0.44 | not stopped, 0 other(s) empty (0.13 of looks) 0.01 / 0.01, share of the difference 0.00 | not stopped, 1 other(s) empty (0.31 of looks) 0.45 / 0.48, share of the difference -0.06 | not stopped, 2 other(s) empty (0.08 of looks) 0.67 / 0.69, share of the difference -0.01 | stopped, 0 other(s) empty (0.00 of looks) 0.26 / 0.09, share of the difference 0.00 | stopped, 1 other(s) empty (0.26 of looks) 0.89 / 0.57, share of the difference 0.50 | stopped, 2 other(s) empty (0.21 of looks) 0.85 / 0.40, share of the difference 0.56
+Wed Dec 30 09:50:19     2026
+== 4283
+recall ear one news2     | 0.889 0.897 ( 0 of 24) | 0.14 | 1.00 | 0.24 | 0.98 (149) | 0.97 | glass stood 10.9, words then 0.31, right 0.39, eats 0.68 | follows: lit +2.3 food +2.3 empty +2.4
+recall ear one news2 lived | 0.908 0.916 (16 of 24) | 0.13 | 1.00 | 0.25 | 0.99 (151) | 0.96 | glass stood 10.3, words then 0.29, right 0.37, eats 0.69 | follows: lit +1.5 food +1.5 empty +1.5
+recall ear one news2 bothY | 0.908 0.919 (16 of 24) | 0.13 | 1.00 | 0.26 | 0.98 (152) | 0.97 | glass stood 10.4, words then 0.30, right 0.38, eats 0.69 | follows: lit +1.7 food +1.7 empty +1.8
+recall ear one news2 two | 0.933 0.960 (23 of 24) | 0.12 | 0.99 | 0.30 | 0.99 (164) | 0.97 | glass stood 9.5, words then 0.29, right 0.71, eats 0.75 | follows: lit +1.6 food +1.6 empty +1.7
+recall ear one news2 two p2 | 0.917 0.924 (17 of 24) | 0.15 | 1.00 | 0.28 | 0.99 (156) | 0.96 | glass stood 9.8, words then 0.37, right 0.48, eats 0.72 | follows: lit +2.2 food +2.2 empty +2.4
+recall ear one news2 two p5 | 0.951 0.953 (22 of 24) | 0.15 | 1.00 | 0.27 | 0.99 (165) | 0.97 | glass stood 8.0, words then 0.46, right 0.59, eats 0.77 | follows: lit +1.7 food +1.7 empty +1.5
+recall ear one news2 stop | 0.937 0.983 (24 of 24) | 0.12 | 0.98 | 0.29 | 0.99 (168) | 0.96 | glass stood 9.2, words then 0.28, right 0.73, eats 0.76 | follows: lit +1.6 food +1.6 empty +1.7
+recall ear one news2 stop p1 | 0.906 0.913 (15 of 24) | 0.14 | 1.00 | 0.29 | 0.98 (154) | 0.96 | glass stood 10.3, words then 0.34, right 0.44, eats 0.70 | follows: lit +2.5 food +2.5 empty +2.5
+recall ear one news2 stop p2 | 0.919 0.923 (17 of 24) | 0.15 | 1.00 | 0.29 | 0.98 (156) | 0.97 | glass stood 9.7, words then 0.38, right 0.48, eats 0.72 | follows: lit +2.1 food +2.0 empty +2.0
+recall ear one news2 stop p5 | 0.951 0.951 (21 of 24) | 0.14 | 1.00 | 0.26 | 0.99 (165) | 0.97 | glass stood 8.1, words then 0.43, right 0.61, eats 0.77 | follows: lit +1.6 food +1.6 empty +1.7
+recall ear one news2 true | 0.752 0.830 (15 of 24) | 0.09 | 0.80 | 0.32 | 0.96 (124) | 0.95 | glass stood 27.2, words then 0.11, right 0.57, eats 0.51 | follows: lit +1.3 food +1.3 empty +1.3
+SHARE born 0.8975 lived 0.9155 rise +0.0180 (+-0.0099) |  bothY 0.9187: 1.18 of the rise |  two 0.9601: 3.48 of the rise |  two p2 0.9237: 1.45 of the rise |  two p5 0.9534: 3.10 of the rise |  stop 0.9829: 4.74 of the rise |  stop p1 0.9126: 0.84 of the rise |  stop p2 0.9234: 1.44 of the rise |  stop p5 0.9513: 2.98 of the rise |  true 0.8296: -3.76 of the rise
+LENT two      the sentence spoke at 0.55 of the covered looks, right at 0.99 of them
+LENT two p2   the sentence spoke at 0.11 of the covered looks, right at 0.94 of them
+LENT two p5   the sentence spoke at 0.24 of the covered looks, right at 0.97 of them
+LENT stop     the sentence spoke at 0.62 of the covered looks, right at 1.00 of them
+LENT stop p1  the sentence spoke at 0.07 of the covered looks, right at 0.98 of them
+LENT stop p2  the sentence spoke at 0.14 of the covered looks, right at 0.98 of them
+LENT stop p5  the sentence spoke at 0.29 of the covered looks, right at 0.98 of them
+LENT true     the sentence spoke at 1.00 of the covered looks, right at 1.00 of them
+TABLE body born: wants most what lies under the glass, born / lived at the same looks: all 0.38 / 0.32 | not stopped, 0 other(s) empty (0.07 of looks) 0.01 / 0.01, share of the difference -0.00 | not stopped, 1 other(s) empty (0.18 of looks) 0.40 / 0.48, share of the difference -0.28 | not stopped, 2 other(s) empty (0.06 of looks) 0.61 / 0.45, share of the difference 0.17 | stopped, 0 other(s) empty (0.00 of looks) 0.29 / 0.42, share of the difference -0.01 | stopped, 1 other(s) empty (0.19 of looks) 0.63 / 0.63, share of the difference -0.01 | stopped, 2 other(s) empty (0.50 of looks) 0.30 / 0.18, share of the difference 1.12
+TABLE body lived: wants most what lies under the glass, lived / born at the same looks: all 0.36 / 0.34 | not stopped, 0 other(s) empty (0.08 of looks) 0.02 / 0.01, share of the difference 0.05 | not stopped, 1 other(s) empty (0.19 of looks) 0.39 / 0.43, share of the difference -0.43 | not stopped, 2 other(s) empty (0.07 of looks) 0.40 / 0.66, share of the difference -0.93 | stopped, 0 other(s) empty (0.00 of looks) 0.72 / 0.09, share of the difference 0.16 | stopped, 1 other(s) empty (0.24 of looks) 0.60 / 0.40, share of the difference 2.49 | stopped, 2 other(s) empty (0.41 of looks) 0.26 / 0.27, share of the difference -0.33
+Wed Dec 30 09:52:39     2026
+== 4284
+recall ear one news2     | 0.882 0.888 ( 0 of 24) | 0.15 | 1.00 | 0.28 | 0.96 (146) | 0.90 | glass stood 12.4, words then 0.30, right 0.41, eats 0.63 | follows: lit +3.4 food +3.3 empty +3.3
+recall ear one news2 lived | 0.943 0.953 (22 of 24) | 0.15 | 1.00 | 0.28 | 0.98 (160) | 0.91 | glass stood 8.7, words then 0.38, right 0.57, eats 0.73 | follows: lit +2.5 food +2.4 empty +2.6
+recall ear one news2 bothY | 0.938 0.947 (21 of 24) | 0.15 | 1.00 | 0.29 | 0.99 (158) | 0.90 | glass stood 9.1, words then 0.41, right 0.56, eats 0.71 | follows: lit +3.0 food +3.0 empty +3.0
+recall ear one news2 two | 0.954 0.975 (23 of 24) | 0.12 | 1.00 | 0.27 | 0.98 (159) | 0.90 | glass stood 8.7, words then 0.30, right 0.75, eats 0.74 | follows: lit +1.3 food +1.3 empty +1.3
+recall ear one news2 two p2 | 0.923 0.931 (20 of 24) | 0.17 | 1.00 | 0.28 | 0.98 (153) | 0.90 | glass stood 9.9, words then 0.42, right 0.48, eats 0.69 | follows: lit +2.7 food +2.7 empty +2.8
+recall ear one news2 two p5 | 0.950 0.951 (22 of 24) | 0.16 | 1.00 | 0.27 | 0.98 (156) | 0.90 | glass stood 8.4, words then 0.47, right 0.60, eats 0.73 | follows: lit +2.3 food +2.2 empty +2.4
+recall ear one news2 stop | 0.962 0.986 (24 of 24) | 0.11 | 1.00 | 0.26 | 0.99 (165) | 0.90 | glass stood 8.1, words then 0.28, right 0.79, eats 0.75 | follows: lit +1.6 food +1.5 empty +1.5
+recall ear one news2 stop p1 | 0.899 0.916 (17 of 24) | 0.17 | 1.00 | 0.27 | 0.96 (150) | 0.90 | glass stood 11.3, words then 0.36, right 0.45, eats 0.66 | follows: lit +2.5 food +2.5 empty +2.6
+recall ear one news2 stop p2 | 0.918 0.925 (17 of 24) | 0.17 | 1.00 | 0.27 | 0.98 (154) | 0.90 | glass stood 10.4, words then 0.40, right 0.50, eats 0.68 | follows: lit +3.4 food +3.2 empty +3.5
+recall ear one news2 stop p5 | 0.947 0.945 (21 of 24) | 0.15 | 1.00 | 0.27 | 0.98 (156) | 0.90 | glass stood 9.1, words then 0.40, right 0.62, eats 0.72 | follows: lit +2.6 food +2.5 empty +2.6
+recall ear one news2 true | 0.923 0.979 (23 of 24) | 0.11 | 0.97 | 0.25 | 0.98 (163) | 0.90 | glass stood 10.8, words then 0.20, right 0.86, eats 0.71 | follows: lit +1.1 food +1.0 empty +1.1
+SHARE born 0.8879 lived 0.9530 rise +0.0651 (+-0.0113) |  bothY 0.9473: 0.91 of the rise |  two 0.9752: 1.34 of the rise |  two p2 0.9315: 0.67 of the rise |  two p5 0.9506: 0.96 of the rise |  stop 0.9865: 1.51 of the rise |  stop p1 0.9160: 0.43 of the rise |  stop p2 0.9248: 0.57 of the rise |  stop p5 0.9446: 0.87 of the rise |  true 0.9790: 1.40 of the rise
+LENT two      the sentence spoke at 0.50 of the covered looks, right at 0.99 of them
+LENT two p2   the sentence spoke at 0.11 of the covered looks, right at 0.94 of them
+LENT two p5   the sentence spoke at 0.24 of the covered looks, right at 0.96 of them
+LENT stop     the sentence spoke at 0.57 of the covered looks, right at 1.00 of them
+LENT stop p1  the sentence spoke at 0.07 of the covered looks, right at 0.97 of them
+LENT stop p2  the sentence spoke at 0.13 of the covered looks, right at 0.98 of them
+LENT stop p5  the sentence spoke at 0.30 of the covered looks, right at 0.99 of them
+LENT true     the sentence spoke at 1.00 of the covered looks, right at 1.00 of them
+TABLE body born: wants most what lies under the glass, born / lived at the same looks: all 0.41 / 0.51 | not stopped, 0 other(s) empty (0.07 of looks) 0.01 / 0.00, share of the difference -0.00 | not stopped, 1 other(s) empty (0.18 of looks) 0.52 / 0.54, share of the difference 0.03 | not stopped, 2 other(s) empty (0.05 of looks) 0.57 / 0.55, share of the difference -0.01 | stopped, 0 other(s) empty (0.00 of looks) 0.11 / 0.06, share of the difference -0.00 | stopped, 1 other(s) empty (0.22 of looks) 0.66 / 0.76, share of the difference 0.22 | stopped, 2 other(s) empty (0.49 of looks) 0.30 / 0.45, share of the difference 0.76
+TABLE body lived: wants most what lies under the glass, lived / born at the same looks: all 0.52 / 0.40 | not stopped, 0 other(s) empty (0.11 of looks) 0.01 / 0.00, share of the difference 0.00 | not stopped, 1 other(s) empty (0.21 of looks) 0.52 / 0.51, share of the difference 0.00 | not stopped, 2 other(s) empty (0.09 of looks) 0.52 / 0.60, share of the difference -0.05 | stopped, 0 other(s) empty (0.00 of looks) 0.29 / 0.08, share of the difference 0.00 | stopped, 1 other(s) empty (0.22 of looks) 0.82 / 0.59, share of the difference 0.44 | stopped, 2 other(s) empty (0.37 of looks) 0.48 / 0.29, share of the difference 0.61
+Wed Dec 30 09:54:52     2026
+== 4285
+recall ear one news2     | 0.886 0.899 ( 0 of 24) | 0.15 | 1.00 | 0.27 | 0.98 (151) | 0.91 | glass stood 12.7, words then 0.31, right 0.47, eats 0.63 | follows: lit +3.9 food +3.8 empty +4.0
+recall ear one news2 lived | 0.972 0.971 (23 of 24) | 0.13 | 1.00 | 0.27 | 0.99 (168) | 0.93 | glass stood 7.4, words then 0.41, right 0.74, eats 0.77 | follows: lit +2.3 food +2.2 empty +2.2
+recall ear one news2 bothY | 0.969 0.969 (23 of 24) | 0.14 | 1.00 | 0.27 | 0.99 (169) | 0.90 | glass stood 8.4, words then 0.39, right 0.76, eats 0.74 | follows: lit +3.4 food +3.3 empty +3.4
+recall ear one news2 two | 0.823 0.917 (20 of 24) | 0.12 | 0.94 | 0.22 | 0.97 (139) | 0.90 | glass stood 19.5, words then 0.17, right 0.64, eats 0.57 | follows: lit +2.8 food +2.8 empty +2.9
+recall ear one news2 two p2 | 0.913 0.916 (15 of 24) | 0.17 | 1.00 | 0.25 | 0.98 (158) | 0.91 | glass stood 11.0, words then 0.40, right 0.52, eats 0.67 | follows: lit +3.3 food +3.3 empty +3.4
+recall ear one news2 two p5 | 0.950 0.954 (19 of 24) | 0.16 | 1.00 | 0.27 | 0.99 (159) | 0.90 | glass stood 8.9, words then 0.43, right 0.61, eats 0.73 | follows: lit +2.1 food +2.1 empty +2.1
+recall ear one news2 stop | 0.748 0.832 (16 of 24) | 0.11 | 0.86 | 0.25 | 0.94 (120) | 0.88 | glass stood 28.0, words then 0.13, right 0.56, eats 0.47 | follows: lit +2.8 food +2.7 empty +3.1
+recall ear one news2 stop p1 | 0.891 0.902 (13 of 24) | 0.15 | 1.00 | 0.22 | 0.99 (155) | 0.91 | glass stood 12.6, words then 0.30, right 0.47, eats 0.63 | follows: lit +4.8 food +4.6 empty +4.7
+recall ear one news2 stop p2 | 0.914 0.926 (14 of 24) | 0.17 | 1.00 | 0.26 | 0.98 (157) | 0.91 | glass stood 11.3, words then 0.38, right 0.53, eats 0.67 | follows: lit +3.7 food +3.7 empty +3.7
+recall ear one news2 stop p5 | 0.958 0.952 (20 of 24) | 0.15 | 1.00 | 0.26 | 0.99 (161) | 0.91 | glass stood 8.4, words then 0.44, right 0.64, eats 0.74 | follows: lit +2.9 food +2.9 empty +2.9
+recall ear one news2 true | 0.609 0.680 ( 9 of 24) | 0.10 | 0.66 | 0.33 | 0.86 (82) | 0.85 | glass stood 64.8, words then 0.10, right 0.43, eats 0.29 | follows: lit +2.5 food +2.6 empty +2.5
+SHARE born 0.8988 lived 0.9713 rise +0.0725 (+-0.0100) |  bothY 0.9695: 0.98 of the rise |  two 0.9166: 0.25 of the rise |  two p2 0.9157: 0.23 of the rise |  two p5 0.9537: 0.76 of the rise |  stop 0.8323: -0.92 of the rise |  stop p1 0.9016: 0.04 of the rise |  stop p2 0.9257: 0.37 of the rise |  stop p5 0.9523: 0.74 of the rise |  true 0.6800: -3.02 of the rise
+LENT two      the sentence spoke at 0.72 of the covered looks, right at 0.99 of them
+LENT two p2   the sentence spoke at 0.11 of the covered looks, right at 0.94 of them
+LENT two p5   the sentence spoke at 0.23 of the covered looks, right at 0.97 of them
+LENT stop     the sentence spoke at 0.85 of the covered looks, right at 1.00 of them
+LENT stop p1  the sentence spoke at 0.07 of the covered looks, right at 0.98 of them
+LENT stop p2  the sentence spoke at 0.14 of the covered looks, right at 0.98 of them
+LENT stop p5  the sentence spoke at 0.29 of the covered looks, right at 0.99 of them
+LENT true     the sentence spoke at 1.00 of the covered looks, right at 1.00 of them
+TABLE body born: wants most what lies under the glass, born / lived at the same looks: all 0.45 / 0.72 | not stopped, 0 other(s) empty (0.07 of looks) 0.02 / 0.01, share of the difference -0.00 | not stopped, 1 other(s) empty (0.17 of looks) 0.54 / 0.54, share of the difference 0.00 | not stopped, 2 other(s) empty (0.05 of looks) 0.57 / 0.79, share of the difference 0.04 | stopped, 0 other(s) empty (0.00 of looks) 0.29 / 0.39, share of the difference 0.00 | stopped, 1 other(s) empty (0.25 of looks) 0.64 / 0.78, share of the difference 0.13 | stopped, 2 other(s) empty (0.46 of looks) 0.36 / 0.85, share of the difference 0.82
+TABLE body lived: wants most what lies under the glass, lived / born at the same looks: all 0.65 / 0.41 | not stopped, 0 other(s) empty (0.13 of looks) 0.01 / 0.02, share of the difference -0.00 | not stopped, 1 other(s) empty (0.25 of looks) 0.55 / 0.49, share of the difference 0.05 | not stopped, 2 other(s) empty (0.07 of looks) 0.89 / 0.70, share of the difference 0.05 | stopped, 0 other(s) empty (0.00 of looks) 0.38 / 0.15, share of the difference 0.00 | stopped, 1 other(s) empty (0.26 of looks) 0.84 / 0.56, share of the difference 0.29 | stopped, 2 other(s) empty (0.28 of looks) 0.81 / 0.29, share of the difference 0.60
+Wed Dec 30 09:56:53     2026

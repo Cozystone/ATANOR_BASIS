@@ -1,0 +1,8 @@
+room: waiting, place 7 of 7 (107 of 117 GB committed, card 11.8 GB)
+room: in (103 of 117 GB committed, card 9.2 GB, need 4.5/2)
+old 0 10:12:28
+new without the word 0 10:17:13
+new with it 0 10:21:46
+old against new, without the word: [0.0, 0.0, 0.0]
+without against with, copies M D M: [0.0, 0.14574052393436432, 0.0]
+fits

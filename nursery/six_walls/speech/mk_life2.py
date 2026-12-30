@@ -1,0 +1,17 @@
+"""makes kinds_life2.py out of kinds_life.py (a queue still calls that one): what telling is worth (W, a thing of the ear, learnt from her belly) is kept from home to home (KEEPW=1) ; BACK: the eye slides back towards what it was at birth, so much a touch ; exams may come later in a home too (AT)"""
+s = open('kinds_life.py', encoding='utf-8').read()
+def one(a, b):
+    global s; assert s.count(a) == 1, (s.count(a), a[:90]); s = s.replace(a, b)
+one("ETA, SWAP = float(E('ETA', .1)), int(E('SWAP', 10 ** 6))", "ETA, SWAP, KEEPW, BACK = float(E('ETA', .1)), int(E('SWAP', 10 ** 6)), E('KEEPW', '1') == '1', float(E('BACK', 0))")
+one("W=np.zeros((n, 81)), pend=np.zeros((n, 8)), pk=np.zeros(n), tn=np.zeros((n, 8)), on=np.zeros((n, 8)), N=np.zeros((n, 9, 8))); X6", "W=B['W'] if KEEPW else np.zeros((n, 81)), pend=np.zeros((n, 8)), pk=np.zeros(n), tn=np.zeros((n, 8)), on=np.zeros((n, 8)), N=np.zeros((n, 9, 8))); X6")
+one("A_ = B['L'] + ETA * bk[:, :, None] * tx[:, None];", "A_ = B['L'] + ETA * bk[:, :, None] * tx[:, None] + BACK * gs[:, None, None] * (np.eye(8) - B['L']);")
+one("step of the eye {ETA:g} |", "step of the eye {ETA:g}, back {BACK:g}, the other way round from home {SWAP}, worth of telling kept {KEEPW} |")
+one("SWAP=h (from home h on the other half is the kind)", "SWAP=h (from home h on the other half is the kind) KEEPW=1|0 BACK=0")
+one('f"mouth/klife_{BRAIN}_{SEED}', 'f"mouth/klife2_{BRAIN}_{SEED}')
+one("    moved = fed & same(rs.rand(N) < HAZ);", "    sn_ = (tab == food[:, None]).any(1); w_i += w_on & sn_; dn_ = w_on & fed; SI[pt] += by(w_i * dn_); SC[pt] += by(dn_); w_on &= ~fed\n    moved = fed & same(rs.rand(N) < HAZ);")
+one("tell = np.where(moved, food, -1); left = left - 1;", "tell = np.where(moved, food, -1); w_on |= moved; w_i = np.where(moved, 0, w_i); left = left - 1;")
+one("store = np.full(n, .5, f32)\n    if t in AGES", "store = np.full(n, .5, f32); w_on = np.zeros(n, bool)\n    if t in AGES")
+one("PARTS = HOMES; bel", "PARTS = HOMES; w_on, w_i, SI, SC = np.zeros(n, bool), np.zeros(n), np.zeros((HOMES, M)), np.zeros((HOMES, M)); bel")
+one(" | rests {f2(rst[:, m] / Qn)}')", " | rests {f2(rst[:, m] / Qn)} | after a move, looks with the new food before her until she takes it {f2(SI[:, m] / np.maximum(SC[:, m], 1))}')")
+one("rest=(rst / Qn).tolist())", "rest=(rst / Qn).tolist(), slow=(SI / np.maximum(SC, 1)).tolist())")
+open('kinds_life2.py', 'w', encoding='utf-8').write(s)

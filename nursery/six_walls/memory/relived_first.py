@@ -1,0 +1,40 @@
+"""relived.py   (seat 기억, 12-30 08:48)   What was lived is gone through once more, and learnt from as by one who came in with an EMPTY mind.  One place for the flock (join_life3.py) and for the one child (life_home, RULE=rule_dusk): the same functions, no second copy.
+Found by the lead (12-30 08:14, door.sh): emptied at every door by our hand, one life learns nearly twice as much of a new room in a day.  In life nobody says "here is a door" ; but a dream begins from nothing anyway.
+What is done: the looks of a piece (64) are gone through again from nothing with the links of now, every voice believed as that empty mind comes to believe it ; what was done counts by how likely she would do it so (V-trace, Espeholt 2018: never more than once) ; what is taken off as the mean is weighed too, else she would be drawn towards what the full mind did only because it did it.
+   record     dict of tensors, copies x looks x pieces x ..:  X (51: look 24, sound 8, belly, lamp, felt 17), a (uint8), r (what came of it for her wholeness), s (what the touch gave), lp (the chance with which it was done), FT (how much every voice was heard, how much was let go), PL (what her ear added to the hand, or None)
+   eyes(..)   the pieces with the eyes of now
+   again(..)  the whole of what is held of the day, rounds x ep times, piece pieces to a push ; the way is walked by a turned.Turned (what childhood holds is not shaken)
+Family: R2D2's stored and zero starts (Kapturowski 2019), V-trace (Espeholt 2018), CLEAR (Rolnick 2019), hippocampal replay in sleep.  Given by us: that there is an evening, that the day comes back in it, that it begins from nothing.  Not given: what is learnt."""
+import torch, time
+def living(J, OP, z):      # the memory at the head of a piece (kept_board.pack) as J.beat wants it ; noughts are an empty mind.  The look before the first and what was felt before it are not in it: the first looks go up to a tenth astray and soon no more
+    m, n = z['h'].shape[:2]; A = J.A; st = list(J.fresh(m, n, opts=OP)); o = J.O1 + J.GV; st[0], st[1], st[4], st[6] = z['h'], torch.cat([z['S'], z['S2']], 2), z['bank'], z['leads'].view(m, n, A, A); last = st[2].clone(); last[..., 24:25], last[..., 25:33] = z['lamp'], z['sound']; st[2] = last; a5 = st[5].clone(); a5[..., o:o + 8] = z['echo']; a5[..., o + 8:o + 8 + z['board'][0, 0].numel()] = z['board'].flatten(2); st[5] = a5; return tuple(st)
+@torch.no_grad()
+def eyes(J, OP, p, X, a, r, lp, FT, PL=None, begin=None, keep=None):
+    """keep (copies x pieces, bool): from the memory she had when she came in (begin), every voice believed as it was then ; elsewhere (or keep None) from an empty mind that has felt nothing yet and believes what it comes to believe by itself.
+    -> looks, chance now, beliefs, how much of what was done she would still do (never more than once), what came beyond what was foretold, worth foretold"""
+    m, T, n = a.shape; A = J.A; keep = torch.zeros(m, n, dtype=torch.bool, device=a.device) if keep is None else keep; X = X.clone(); X[:, 0, :, 34:51] *= keep[..., None]; st = J.fresh(m, n, opts=OP) if begin is None else living(J, OP, begin); k_, was, L_, V_, B_ = keep[..., None], (J.as_one, J.let_go), [], [], []
+    try:
+        for t in range(T):
+            f5 = FT[:, t]; J.as_one = lambda *z: (lambda y: (torch.where(k_, f5[..., :J.GV], y[0]), y[1]))(was[0](*z)); J.let_go = lambda *z: (lambda y: (torch.where(k_, f5[..., J.GV:J.GV + 1], y[0]), y[1]))(was[1](*z))
+            x = X[:, t]; lg, v, _, st = J.beat(p, x[..., :24].reshape(m, n, 3, 8), x[..., 32], x[..., 33], x[..., 24:32], x[..., 34:51], st, OP); L_.append((lg.reshape(m, n, A) + (0 if PL is None else PL[:, t])).log_softmax(2)); V_.append(v.reshape(m, n)); B_.append(J.trusted(st).reshape(m, n, -1).float())
+    finally: J.as_one, J.let_go = was
+    now, v = torch.stack(L_, 1).gather(3, a.long()[..., None])[..., 0].contiguous(), torch.stack(V_, 1).contiguous(); rho = (now - lp).exp().clamp(max=1.); adv, more, nv, up = torch.zeros_like(v), 0., 0., 0.
+    for t in range(T - 1, -1, -1): more = rho[:, t] * ((r[:, t] * 10 if up else v[:, t]) + .95 * (nv + .95 * more) * up - v[:, t]); adv[:, t] = more; nv, up = v[:, t], 1.      # the last look of a piece has nothing after it to be judged by
+    return X, now, torch.stack(B_, 1).contiguous(), rho, adv, v
+def scaled(adv, rho, S0, on=None):      # what came beyond what was foretold, its weighed mean taken off, divided by its spread but by no less than childhood's (S0)
+    on = torch.ones_like(adv) if on is None else on; s2 = lambda x: x.sum((1, 2), keepdim=True); d_ = adv - rho * s2(adv * on) / s2(rho * on).clamp(min=1e-6); sd = (s2(d_ ** 2 * on) / s2(on)).sqrt(); return (d_ / (torch.maximum(sd, S0) + 1e-6)).contiguous(), sd[:, 0, 0]
+@torch.no_grad()
+def again(E, J, OP, T, th, opts, rec, push, S0, V0, rate, rounds=4, piece=32, ep=4, g=None, begin=None, kept=None, mixed=None, look=None, now=None, also=None):
+    """th (copies x links) is changed in place.  rec: the record, or a function of the round that gives (record, the memories at the heads of its pieces), when every round cuts the day anew.  rate, rounds: copies x 1 (or one number).  push(links, lesson, opts, cnt=, start=): the card's push.  kept, mixed (copies, bool): all pieces, or half of them by lot anew in every round, from the memory of then (begin).  look(lesson, start): called once, before anything is learnt.  now: Turned's quickness, as by day.  also(links, push, whose round it still is): another walker for copies whose rate here is nought.
+    -> what is worth telling: share of what was done that she would still do (first and last round), spread of the surprise, largest gap to the chances of the day where her memory was kept, the way, seconds"""
+    t0 = time.time(); M, dev = len(th), th.device; g = g or torch.Generator(device=dev); no = torch.zeros(M, dtype=torch.bool, device=dev); kept, mixed = no if kept is None else kept, no if mixed is None else mixed; rounds = torch.as_tensor(rounds, dtype=torch.float32, device=dev).reshape(-1, 1).expand(M, 1); hand = 0 | 1 << 2 | 2 << 4 | 3 << 6
+    was, said, pace, day = th.clone(), [], T.keep, rec if callable(rec) else lambda k: (rec, begin)
+    for k in range(int(rounds.max())):
+        z, heads = day(k); X, a, r, s, lp, FT, PL = [z.get(q) for q in ('X', 'a', 'r', 's', 'lp', 'FT', 'PL')]; L, n = a.shape[1:]; mk, one = torch.ones_like(a, memory_format=torch.contiguous_format), torch.ones_like(r); last = torch.zeros(*a.shape, E.XL, device=dev); last[:, 1:] = X[:, :-1, :, :24]; last *= ((opts & E.AFTER) > 0).view(M, 1, 1, 1); EL, EW = E.gone(one, opts); T.keep = max(.9, 1 - piece * L / 64 / 400)      # the means of the rule reach over the same number of looks (400 minutes), however many go into one push
+        keep = kept[:, None].expand(M, n) | mixed[:, None] & (torch.rand(M, n, generator=g, device=dev) < .5); start = None if heads is None else {q: (v * keep.view(M, n, *[1] * (v.dim() - 2))).contiguous() for q, v in heads.items()}; X_, now_, FT_, rho, adv, v = eyes(J, OP, E.named(th), X, a, r, lp, FT, PL, start, keep); ad, sd = scaled(adv, rho, S0)
+        Z = (X_, a, now_, ad, (adv + v).contiguous(), s, mk, torch.full_like(a, hand), last, EL, EW, FT_, *((PL,) if PL is not None else ())); said.append((rho.mean((1, 2)), sd, ((now_ - lp).abs() * keep[:, None]).amax((1, 2)))); k == 0 and look is not None and look(Z, start)
+        for e_ in range(ep):
+            for q_ in torch.randperm(n, generator=g, device=dev).chunk(-(-n // piece)):
+                d = push(th, [x.index_select(2, q_) for x in Z], opts, cnt=torch.full((M,), float(len(q_) * L), device=dev), start={q: v_.index_select(1, q_).contiguous() for q, v_ in start.items()} if start else None); T.step(th, d, rate * (rounds > k), count=e_ == 0 and k == 0, now=now, floor=V0)
+                also is not None and also(th, d, rounds > k)
+    T.keep = pace; return dict(would=(said[0][0], said[-1][0]), spread=(said[0][1], said[-1][1]), gap=float(said[0][2].max()), way=(th - was).norm(dim=1), took=time.time() - t0, pieces=n)

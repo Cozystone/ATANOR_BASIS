@@ -1,0 +1,84 @@
+== 4286 child -1
+CALL whole      there at the next look, first telling 0.42, second 0.42, third 0.42, in the second half 0.91 | wholeness 0.870
+CALL lent bare  there at the next look, first telling 0.42, second 0.42, third 0.42, in the second half 0.70 | wholeness 0.727
+CALL lent deaf  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.31 | wholeness 0.533
+== 4286 child 0
+CALL whole      there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.94 | wholeness 0.878
+CALL lent bare  there at the next look, first telling 0.58, second 0.58, third 0.58, in the second half 0.71 | wholeness 0.740
+CALL lent deaf  there at the next look, first telling 0.08, second 0.08, third 0.08, in the second half 0.32 | wholeness 0.540
+== 4286 child 1
+CALL whole      there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.91 | wholeness 0.838
+CALL lent bare  there at the next look, first telling 0.50, second 0.50, third 0.50, in the second half 0.69 | wholeness 0.711
+CALL lent deaf  there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.32 | wholeness 0.548
+== 4286 child 8
+CALL whole      there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.91 | wholeness 0.854
+CALL lent bare  there at the next look, first telling 0.50, second 0.50, third 0.50, in the second half 0.70 | wholeness 0.715
+CALL lent deaf  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.31 | wholeness 0.553
+== 4286 child 9
+CALL whole      there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.93 | wholeness 0.882
+CALL lent bare  there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.70 | wholeness 0.718
+CALL lent deaf  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.31 | wholeness 0.537
+Wed Dec 30 09:31:37     2026
+== 4283 child -1
+CALL whole      there at the next look, first telling 0.67, second 0.67, third 0.67, in the second half 0.97 | wholeness 0.873
+CALL lent bare  there at the next look, first telling 0.42, second 0.42, third 0.42, in the second half 0.90 | wholeness 0.807
+CALL lent deaf  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.27 | wholeness 0.539
+== 4283 child 0
+CALL whole      there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.98 | wholeness 0.870
+CALL lent bare  there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.91 | wholeness 0.812
+CALL lent deaf  there at the next look, first telling 0.08, second 0.08, third 0.08, in the second half 0.22 | wholeness 0.486
+== 4283 child 1
+CALL whole      there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.97 | wholeness 0.861
+CALL lent bare  there at the next look, first telling 0.50, second 0.50, third 0.50, in the second half 0.91 | wholeness 0.809
+CALL lent deaf  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.29 | wholeness 0.546
+== 4283 child 8
+CALL whole      there at the next look, first telling 0.42, second 0.42, third 0.42, in the second half 0.98 | wholeness 0.868
+CALL lent bare  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.89 | wholeness 0.805
+CALL lent deaf  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.26 | wholeness 0.502
+== 4283 child 9
+CALL whole      there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.98 | wholeness 0.904
+CALL lent bare  there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.89 | wholeness 0.788
+CALL lent deaf  there at the next look, first telling 0.17, second 0.17, third 0.17, in the second half 0.26 | wholeness 0.520
+Wed Dec 30 09:32:28     2026
+== 4284 child -1
+CALL whole      there at the next look, first telling 0.58, second 0.58, third 0.58, in the second half 0.95 | wholeness 0.854
+CALL lent bare  there at the next look, first telling 0.42, second 0.42, third 0.42, in the second half 0.78 | wholeness 0.776
+CALL lent deaf  there at the next look, first telling 0.42, second 0.42, third 0.42, in the second half 0.27 | wholeness 0.524
+== 4284 child 0
+CALL whole      there at the next look, first telling 0.17, second 0.17, third 0.17, in the second half 0.95 | wholeness 0.888
+CALL lent bare  there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.80 | wholeness 0.765
+CALL lent deaf  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.26 | wholeness 0.515
+== 4284 child 1
+CALL whole      there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.88 | wholeness 0.829
+CALL lent bare  there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.78 | wholeness 0.744
+CALL lent deaf  there at the next look, first telling 0.50, second 0.50, third 0.50, in the second half 0.26 | wholeness 0.508
+== 4284 child 8
+CALL whole      there at the next look, first telling 0.50, second 0.50, third 0.50, in the second half 0.96 | wholeness 0.868
+CALL lent bare  there at the next look, first telling 0.58, second 0.58, third 0.58, in the second half 0.74 | wholeness 0.748
+CALL lent deaf  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.25 | wholeness 0.515
+== 4284 child 9
+CALL whole      there at the next look, first telling 0.50, second 0.50, third 0.50, in the second half 0.94 | wholeness 0.859
+CALL lent bare  there at the next look, first telling 0.42, second 0.42, third 0.42, in the second half 0.79 | wholeness 0.767
+CALL lent deaf  there at the next look, first telling 0.50, second 0.50, third 0.50, in the second half 0.28 | wholeness 0.532
+Wed Dec 30 09:33:16     2026
+== 4285 child -1
+CALL whole      there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.97 | wholeness 0.850
+CALL lent bare  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.72 | wholeness 0.733
+CALL lent deaf  there at the next look, first telling 0.08, second 0.08, third 0.08, in the second half 0.18 | wholeness 0.508
+== 4285 child 0
+CALL whole      there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.93 | wholeness 0.872
+CALL lent bare  there at the next look, first telling 0.42, second 0.42, third 0.42, in the second half 0.73 | wholeness 0.728
+CALL lent deaf  there at the next look, first telling 0.08, second 0.08, third 0.08, in the second half 0.20 | wholeness 0.514
+== 4285 child 1
+CALL whole      there at the next look, first telling 0.50, second 0.50, third 0.50, in the second half 0.99 | wholeness 0.900
+CALL lent bare  there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.65 | wholeness 0.708
+CALL lent deaf  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.15 | wholeness 0.485
+== 4285 child 8
+CALL whole      there at the next look, first telling 0.42, second 0.42, third 0.42, in the second half 0.95 | wholeness 0.895
+CALL lent bare  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.59 | wholeness 0.677
+CALL lent deaf  there at the next look, first telling 0.08, second 0.08, third 0.08, in the second half 0.19 | wholeness 0.535
+== 4285 child 9
+CALL whole      there at the next look, first telling 0.33, second 0.33, third 0.33, in the second half 0.97 | wholeness 0.854
+CALL lent bare  there at the next look, first telling 0.42, second 0.42, third 0.42, in the second half 0.60 | wholeness 0.677
+CALL lent deaf  there at the next look, first telling 0.25, second 0.25, third 0.25, in the second half 0.18 | wholeness 0.498
+Wed Dec 30 09:34:03     2026

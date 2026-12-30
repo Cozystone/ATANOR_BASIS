@@ -1,0 +1,42 @@
+2026-12-30 09:53:29 begins
+--- tables: unseen 상   eats  brought full | stays again left | rests
+   hand: lot                                 0.288 0.192 0.521 | 0.33 0.34 0.33 | 0.00
+   hand: note                                0.528 0.467 0.760 | 0.91 0.08 0.43 | 0.00
+   hand: names                               0.663 0.616 0.866 | 1.00 0.00 1.00 | 0.00
+   hand: knows                               0.696 0.666 0.898 | 1.00 0.00 0.67 | 0.00
+after 0.12 of a day | 49 s
+   A the table, at the start                 0.538 0.496 0.786 | 0.96 0.16 0.52 | 0.07
+   A the table, now                          0.543 0.502 0.789 | 0.96 0.15 0.55 | 0.07
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.28 0.46 0.54 0.57 0.56 | now 0.29 0.47 0.55 0.57 0.57
+        eats more by birth +0.005 +0.008 +0.012 -0.004 | again 0.20 0.16 0.10 0.13 | left 0.54 0.54 0.60 0.50 | eats 0.496 0.561 0.575 0.542
+   B clean codes, at the start               0.537 0.495 0.782 | 0.96 0.17 0.52 | 0.07
+   B clean codes, now                        0.543 0.501 0.786 | 0.96 0.14 0.53 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.28 0.47 0.54 0.57 0.56 | now 0.28 0.48 0.55 0.57 0.57
+        eats more by birth +0.004 +0.005 +0.005 +0.008 | again 0.15 0.14 0.09 0.17 | left 0.55 0.55 0.54 0.49 | eats 0.511 0.552 0.558 0.549
+   C table, food by lot, at the start        0.535 0.492 0.782 | 0.96 0.15 0.51 | 0.07
+   C table, food by lot, now                 0.531 0.488 0.780 | 0.96 0.16 0.50 | 0.07
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.53 0.58 0.55 | now 0.27 0.47 0.52 0.57 0.55
+        eats more by birth -0.007 -0.004 +0.001 -0.004 | again 0.22 0.12 0.14 0.14 | left 0.50 0.50 0.53 0.46 | eats 0.478 0.544 0.559 0.544
+   D home first, then table, at the start    0.538 0.495 0.783 | 0.96 0.16 0.53 | 0.06
+   D home first, then table, now             0.543 0.502 0.787 | 0.96 0.14 0.55 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.48 0.53 0.57 0.56 | now 0.27 0.49 0.54 0.58 0.57
+        eats more by birth -0.000 +0.001 +0.018 +0.004 | again 0.22 0.15 0.09 0.12 | left 0.52 0.59 0.60 0.50 | eats 0.507 0.551 0.562 0.552
+after 0.24 of a day | 66 s
+   A the table, at the start                 0.538 0.496 0.786 | 0.96 0.16 0.52 | 0.07
+   A the table, now                          0.548 0.506 0.792 | 0.96 0.13 0.55 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.28 0.46 0.54 0.57 0.56 | now 0.29 0.48 0.55 0.58 0.57
+        eats more by birth +0.010 +0.014 +0.008 +0.008 | again 0.18 0.14 0.09 0.13 | left 0.54 0.57 0.61 0.49 | eats 0.501 0.566 0.571 0.554
+   B clean codes, at the start               0.537 0.495 0.782 | 0.96 0.17 0.52 | 0.07
+   B clean codes, now                        0.547 0.503 0.786 | 0.96 0.14 0.52 | 0.05
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.28 0.47 0.54 0.57 0.56 | now 0.28 0.48 0.55 0.58 0.57
+        eats more by birth +0.015 +0.011 +0.005 +0.007 | again 0.18 0.13 0.09 0.17 | left 0.50 0.57 0.55 0.47 | eats 0.523 0.558 0.558 0.548
+   C table, food by lot, at the start        0.535 0.492 0.782 | 0.96 0.15 0.51 | 0.07
+   C table, food by lot, now                 0.524 0.480 0.777 | 0.96 0.17 0.49 | 0.07
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.53 0.58 0.55 | now 0.27 0.47 0.52 0.57 0.54
+        eats more by birth -0.038 -0.007 +0.002 -0.001 | again 0.27 0.14 0.14 0.15 | left 0.47 0.49 0.53 0.45 | eats 0.447 0.541 0.560 0.547
+   D home first, then table, at the start    0.538 0.495 0.783 | 0.96 0.16 0.53 | 0.06
+   D home first, then table, now             0.547 0.505 0.790 | 0.96 0.13 0.57 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.48 0.53 0.57 0.56 | now 0.28 0.49 0.55 0.58 0.57
+        eats more by birth +0.005 +0.008 +0.021 +0.003 | again 0.20 0.13 0.07 0.12 | left 0.55 0.60 0.61 0.51 | eats 0.513 0.558 0.565 0.551
+LINE 6, rise in eating over their own start, mean of the first parts, by birth: A +0.008 +0.011 +0.010 +0.002 | D +0.002 +0.005 +0.019 +0.004 | B +0.009 +0.008 +0.005 +0.007 | C -0.022 -0.006 +0.001 -0.002
+2026-12-30 09:54:35 ends after 66 s

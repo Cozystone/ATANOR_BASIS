@@ -1,0 +1,164 @@
+== 4286 X=0 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.749, first grab right where he had spoken 0.698 (the two of one word 0.66 of 485, the rest 0.72 of 838), worth +1.40
+   whole: wholeness, second half 0.676, first grab right where he had spoken 0.519 (the two of one word 0.50 of 449, the rest 0.53 of 853), worth +0.00
+   deaf: wholeness, second half 0.688, first grab right where he had spoken 0.499 (the two of one word 0.45 of 487, the rest 0.53 of 853), worth +0.00
+   two: wholeness, second half 0.888, first grab right where he had spoken 1.000 (the two of one word 1.00 of 478, the rest 1.00 of 940), worth +0.00
+   two laststep: wholeness, second half 0.787, first grab right where he had spoken 0.770 (the two of one word 0.76 of 501, the rest 0.78 of 906), worth +0.00
+== 4286 X=0 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.790, first grab right where he had spoken 0.713 (the two of one word 0.74 of 434, the rest 0.70 of 995), worth +1.60
+== 4286 CHAT=.5 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.740, first grab right where he had spoken 0.632 (the two of one word 0.64 of 419, the rest 0.63 of 911), worth +0.74
+   whole: wholeness, second half 0.653, first grab right where he had spoken 0.497 (the two of one word 0.47 of 416, the rest 0.51 of 822), worth +0.00
+   deaf: wholeness, second half 0.671, first grab right where he had spoken 0.501 (the two of one word 0.46 of 446, the rest 0.52 of 880), worth +0.00
+   two: wholeness, second half 0.619, first grab right where he had spoken 0.522 (the two of one word 0.58 of 328, the rest 0.50 of 831), worth +0.00
+   two laststep: wholeness, second half 0.706, first grab right where he had spoken 0.597 (the two of one word 0.59 of 438, the rest 0.60 of 940), worth +0.00
+== 4286 CHAT=.5 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.757, first grab right where he had spoken 0.659 (the two of one word 0.68 of 439, the rest 0.65 of 943), worth +1.26
+== 4286 CHAT=1 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.644, first grab right where he had spoken 0.475 (the two of one word 0.47 of 408, the rest 0.48 of 860), worth +0.00
+   whole: wholeness, second half 0.652, first grab right where he had spoken 0.503 (the two of one word 0.54 of 413, the rest 0.48 of 823), worth +0.00
+   deaf: wholeness, second half 0.700, first grab right where he had spoken 0.537 (the two of one word 0.53 of 433, the rest 0.54 of 950), worth +0.00
+   two: wholeness, second half 0.537, first grab right where he had spoken 0.303 (the two of one word 0.35 of 367, the rest 0.28 of 703), worth +0.00
+   two laststep: wholeness, second half 0.682, first grab right where he had spoken 0.541 (the two of one word 0.53 of 534, the rest 0.55 of 862), worth +0.00
+== 4286 CHAT=1 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.736, first grab right where he had spoken 0.627 (the two of one word 0.66 of 466, the rest 0.61 of 916), worth +0.83
+== 4286 TWIN=1 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.769, first grab right where he had spoken 0.675 (the two of one word 0.61 of 529, the rest 0.71 of 917), worth +1.35
+   whole: wholeness, second half 0.679, first grab right where he had spoken 0.490 (the two of one word 0.47 of 507, the rest 0.50 of 840), worth +0.00
+   deaf: wholeness, second half 0.679, first grab right where he had spoken 0.505 (the two of one word 0.51 of 430, the rest 0.50 of 856), worth +0.00
+   two: wholeness, second half 0.885, first grab right where he had spoken 0.970 (the two of one word 0.92 of 542, the rest 1.00 of 928), worth +0.00
+   two laststep: wholeness, second half 0.761, first grab right where he had spoken 0.733 (the two of one word 0.59 of 613, the rest 0.84 of 828), worth +0.00
+== 4286 TWIN=1 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.758, first grab right where he had spoken 0.667 (the two of one word 0.56 of 503, the rest 0.73 of 845), worth +1.25
+== 4286 LIE=.33 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.767, first grab right where he had spoken 0.670 (the two of one word 0.69 of 441, the rest 0.66 of 967), worth +1.51
+   whole: wholeness, second half 0.702, first grab right where he had spoken 0.543 (the two of one word 0.55 of 481, the rest 0.54 of 886), worth +0.00
+   deaf: wholeness, second half 0.692, first grab right where he had spoken 0.510 (the two of one word 0.51 of 426, the rest 0.51 of 963), worth +0.00
+   two: wholeness, second half 0.666, first grab right where he had spoken 0.556 (the two of one word 0.62 of 405, the rest 0.53 of 900), worth +0.00
+   two laststep: wholeness, second half 0.729, first grab right where he had spoken 0.634 (the two of one word 0.63 of 465, the rest 0.64 of 965), worth +0.00
+== 4286 LIE=.33 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.761, first grab right where he had spoken 0.674 (the two of one word 0.69 of 490, the rest 0.66 of 915), worth +1.31
+Wed Dec 30 09:35:55     2026
+== 4283 X=0 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.763, first grab right where he had spoken 0.742 (the two of one word 0.75 of 512, the rest 0.74 of 851), worth +1.54
+   whole: wholeness, second half 0.685, first grab right where he had spoken 0.530 (the two of one word 0.50 of 447, the rest 0.55 of 906), worth +0.00
+   deaf: wholeness, second half 0.688, first grab right where he had spoken 0.546 (the two of one word 0.53 of 480, the rest 0.55 of 875), worth +0.00
+   two: wholeness, second half 0.887, first grab right where he had spoken 1.000 (the two of one word 1.00 of 489, the rest 1.00 of 911), worth +0.00
+   two laststep: wholeness, second half 0.809, first grab right where he had spoken 0.814 (the two of one word 0.79 of 521, the rest 0.83 of 903), worth +0.00
+== 4283 X=0 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.780, first grab right where he had spoken 0.759 (the two of one word 0.75 of 511, the rest 0.77 of 926), worth +1.90
+== 4283 CHAT=.5 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.731, first grab right where he had spoken 0.647 (the two of one word 0.66 of 459, the rest 0.64 of 904), worth +0.64
+   whole: wholeness, second half 0.700, first grab right where he had spoken 0.570 (the two of one word 0.56 of 439, the rest 0.57 of 933), worth +0.00
+   deaf: wholeness, second half 0.698, first grab right where he had spoken 0.568 (the two of one word 0.58 of 390, the rest 0.56 of 932), worth +0.00
+   two: wholeness, second half 0.645, first grab right where he had spoken 0.535 (the two of one word 0.57 of 345, the rest 0.52 of 929), worth +0.00
+   two laststep: wholeness, second half 0.715, first grab right where he had spoken 0.606 (the two of one word 0.57 of 455, the rest 0.62 of 970), worth +0.00
+== 4283 CHAT=.5 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.731, first grab right where he had spoken 0.624 (the two of one word 0.63 of 488, the rest 0.62 of 878), worth +0.97
+== 4283 CHAT=1 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.678, first grab right where he had spoken 0.533 (the two of one word 0.49 of 489, the rest 0.56 of 860), worth -0.02
+   whole: wholeness, second half 0.694, first grab right where he had spoken 0.551 (the two of one word 0.54 of 463, the rest 0.56 of 889), worth +0.00
+   deaf: wholeness, second half 0.712, first grab right where he had spoken 0.584 (the two of one word 0.61 of 516, the rest 0.57 of 875), worth +0.00
+   two: wholeness, second half 0.563, first grab right where he had spoken 0.340 (the two of one word 0.40 of 411, the rest 0.31 of 876), worth +0.00
+   two laststep: wholeness, second half 0.693, first grab right where he had spoken 0.576 (the two of one word 0.57 of 425, the rest 0.58 of 1005), worth +0.00
+== 4283 CHAT=1 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.682, first grab right where he had spoken 0.557 (the two of one word 0.56 of 452, the rest 0.56 of 888), worth +0.98
+== 4283 TWIN=1 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.756, first grab right where he had spoken 0.672 (the two of one word 0.56 of 508, the rest 0.74 of 914), worth +1.39
+   whole: wholeness, second half 0.706, first grab right where he had spoken 0.537 (the two of one word 0.53 of 459, the rest 0.54 of 983), worth +0.00
+   deaf: wholeness, second half 0.702, first grab right where he had spoken 0.543 (the two of one word 0.55 of 438, the rest 0.54 of 1018), worth +0.00
+   two: wholeness, second half 0.896, first grab right where he had spoken 0.970 (the two of one word 0.91 of 491, the rest 1.00 of 993), worth +0.00
+   two laststep: wholeness, second half 0.785, first grab right where he had spoken 0.731 (the two of one word 0.61 of 543, the rest 0.80 of 949), worth +0.00
+== 4283 TWIN=1 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.753, first grab right where he had spoken 0.668 (the two of one word 0.53 of 670, the rest 0.78 of 801), worth +1.14
+== 4283 LIE=.33 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.707, first grab right where he had spoken 0.628 (the two of one word 0.63 of 535, the rest 0.62 of 771), worth +1.34
+   whole: wholeness, second half 0.695, first grab right where he had spoken 0.546 (the two of one word 0.54 of 489, the rest 0.55 of 862), worth +0.00
+   deaf: wholeness, second half 0.680, first grab right where he had spoken 0.536 (the two of one word 0.53 of 486, the rest 0.54 of 868), worth +0.00
+   two: wholeness, second half 0.675, first grab right where he had spoken 0.596 (the two of one word 0.61 of 413, the rest 0.59 of 836), worth +0.00
+   two laststep: wholeness, second half 0.724, first grab right where he had spoken 0.624 (the two of one word 0.62 of 501, the rest 0.63 of 934), worth +0.00
+== 4283 LIE=.33 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.721, first grab right where he had spoken 0.599 (the two of one word 0.64 of 469, the rest 0.58 of 966), worth +0.91
+Wed Dec 30 09:39:35     2026
+== 4284 X=0 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.823, first grab right where he had spoken 0.860 (the two of one word 0.87 of 458, the rest 0.85 of 968), worth +1.90
+   whole: wholeness, second half 0.757, first grab right where he had spoken 0.684 (the two of one word 0.68 of 518, the rest 0.69 of 906), worth +0.00
+   deaf: wholeness, second half 0.735, first grab right where he had spoken 0.641 (the two of one word 0.61 of 471, the rest 0.65 of 939), worth +0.00
+   two: wholeness, second half 0.891, first grab right where he had spoken 1.000 (the two of one word 1.00 of 442, the rest 1.00 of 969), worth +0.00
+   two laststep: wholeness, second half 0.790, first grab right where he had spoken 0.765 (the two of one word 0.74 of 511, the rest 0.78 of 917), worth +0.00
+== 4284 X=0 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.817, first grab right where he had spoken 0.868 (the two of one word 0.83 of 475, the rest 0.89 of 910), worth +1.94
+== 4284 CHAT=.5 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.736, first grab right where he had spoken 0.688 (the two of one word 0.67 of 369, the rest 0.69 of 971), worth +0.92
+   whole: wholeness, second half 0.742, first grab right where he had spoken 0.680 (the two of one word 0.67 of 387, the rest 0.68 of 953), worth +0.00
+   deaf: wholeness, second half 0.731, first grab right where he had spoken 0.636 (the two of one word 0.62 of 380, the rest 0.64 of 1014), worth +0.00
+   two: wholeness, second half 0.619, first grab right where he had spoken 0.500 (the two of one word 0.40 of 462, the rest 0.56 of 745), worth +0.00
+   two laststep: wholeness, second half 0.739, first grab right where he had spoken 0.643 (the two of one word 0.55 of 475, the rest 0.69 of 961), worth +0.00
+== 4284 CHAT=.5 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.785, first grab right where he had spoken 0.761 (the two of one word 0.76 of 462, the rest 0.76 of 922), worth +1.17
+== 4284 CHAT=1 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.744, first grab right where he had spoken 0.670 (the two of one word 0.69 of 386, the rest 0.66 of 963), worth +0.14
+   whole: wholeness, second half 0.731, first grab right where he had spoken 0.670 (the two of one word 0.70 of 420, the rest 0.66 of 902), worth +0.00
+   deaf: wholeness, second half 0.733, first grab right where he had spoken 0.655 (the two of one word 0.66 of 436, the rest 0.65 of 899), worth +0.00
+   two: wholeness, second half 0.529, first grab right where he had spoken 0.275 (the two of one word 0.30 of 378, the rest 0.26 of 782), worth +0.00
+   two laststep: wholeness, second half 0.687, first grab right where he had spoken 0.562 (the two of one word 0.53 of 466, the rest 0.58 of 908), worth +0.00
+== 4284 CHAT=1 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.754, first grab right where he had spoken 0.689 (the two of one word 0.66 of 434, the rest 0.70 of 944), worth +0.82
+== 4284 TWIN=1 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.814, first grab right where he had spoken 0.841 (the two of one word 0.76 of 518, the rest 0.89 of 881), worth +1.31
+   whole: wholeness, second half 0.759, first grab right where he had spoken 0.713 (the two of one word 0.70 of 521, the rest 0.72 of 896), worth +0.00
+   deaf: wholeness, second half 0.742, first grab right where he had spoken 0.666 (the two of one word 0.64 of 494, the rest 0.68 of 956), worth +0.00
+   two: wholeness, second half 0.887, first grab right where he had spoken 0.966 (the two of one word 0.91 of 530, the rest 1.00 of 936), worth +0.00
+   two laststep: wholeness, second half 0.743, first grab right where he had spoken 0.681 (the two of one word 0.54 of 580, the rest 0.78 of 841), worth +0.00
+== 4284 TWIN=1 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.787, first grab right where he had spoken 0.777 (the two of one word 0.62 of 584, the rest 0.89 of 812), worth +1.14
+== 4284 LIE=.33 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.804, first grab right where he had spoken 0.779 (the two of one word 0.81 of 435, the rest 0.77 of 1013), worth +1.06
+   whole: wholeness, second half 0.758, first grab right where he had spoken 0.674 (the two of one word 0.71 of 472, the rest 0.66 of 1002), worth +0.00
+   deaf: wholeness, second half 0.753, first grab right where he had spoken 0.645 (the two of one word 0.68 of 488, the rest 0.63 of 990), worth +0.00
+   two: wholeness, second half 0.700, first grab right where he had spoken 0.643 (the two of one word 0.71 of 371, the rest 0.62 of 950), worth +0.00
+   two laststep: wholeness, second half 0.731, first grab right where he had spoken 0.629 (the two of one word 0.65 of 456, the rest 0.62 of 1009), worth +0.00
+== 4284 LIE=.33 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.752, first grab right where he had spoken 0.721 (the two of one word 0.67 of 400, the rest 0.74 of 957), worth +1.07
+Wed Dec 30 09:43:30     2026
+== 4285 X=0 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.726, first grab right where he had spoken 0.698 (the two of one word 0.66 of 431, the rest 0.72 of 906), worth +1.79
+   whole: wholeness, second half 0.660, first grab right where he had spoken 0.490 (the two of one word 0.49 of 511, the rest 0.49 of 868), worth +0.00
+   deaf: wholeness, second half 0.646, first grab right where he had spoken 0.479 (the two of one word 0.48 of 477, the rest 0.48 of 883), worth +0.00
+   two: wholeness, second half 0.883, first grab right where he had spoken 1.000 (the two of one word 1.00 of 508, the rest 1.00 of 878), worth +0.00
+   two laststep: wholeness, second half 0.782, first grab right where he had spoken 0.767 (the two of one word 0.72 of 510, the rest 0.80 of 877), worth +0.00
+== 4285 X=0 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.742, first grab right where he had spoken 0.677 (the two of one word 0.68 of 511, the rest 0.67 of 871), worth +1.62
+== 4285 CHAT=.5 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.665, first grab right where he had spoken 0.530 (the two of one word 0.54 of 518, the rest 0.52 of 802), worth +1.03
+   whole: wholeness, second half 0.653, first grab right where he had spoken 0.488 (the two of one word 0.42 of 527, the rest 0.53 of 859), worth +0.00
+   deaf: wholeness, second half 0.626, first grab right where he had spoken 0.450 (the two of one word 0.50 of 455, the rest 0.42 of 824), worth +0.00
+   two: wholeness, second half 0.642, first grab right where he had spoken 0.517 (the two of one word 0.55 of 461, the rest 0.50 of 785), worth +0.00
+   two laststep: wholeness, second half 0.707, first grab right where he had spoken 0.601 (the two of one word 0.58 of 556, the rest 0.62 of 871), worth +0.00
+== 4285 CHAT=.5 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.686, first grab right where he had spoken 0.563 (the two of one word 0.53 of 498, the rest 0.59 of 817), worth +0.98
+== 4285 CHAT=1 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.659, first grab right where he had spoken 0.503 (the two of one word 0.48 of 487, the rest 0.52 of 801), worth -0.00
+   whole: wholeness, second half 0.658, first grab right where he had spoken 0.511 (the two of one word 0.46 of 446, the rest 0.54 of 825), worth +0.00
+   deaf: wholeness, second half 0.655, first grab right where he had spoken 0.483 (the two of one word 0.51 of 475, the rest 0.47 of 846), worth +0.00
+   two: wholeness, second half 0.563, first grab right where he had spoken 0.359 (the two of one word 0.27 of 464, the rest 0.42 of 684), worth +0.00
+   two laststep: wholeness, second half 0.707, first grab right where he had spoken 0.590 (the two of one word 0.60 of 477, the rest 0.58 of 889), worth +0.00
+== 4285 CHAT=1 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.690, first grab right where he had spoken 0.552 (the two of one word 0.56 of 413, the rest 0.55 of 921), worth +0.83
+== 4285 TWIN=1 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.706, first grab right where he had spoken 0.635 (the two of one word 0.57 of 560, the rest 0.69 of 724), worth +1.36
+   whole: wholeness, second half 0.638, first grab right where he had spoken 0.463 (the two of one word 0.45 of 544, the rest 0.47 of 770), worth +0.00
+   deaf: wholeness, second half 0.654, first grab right where he had spoken 0.471 (the two of one word 0.45 of 497, the rest 0.48 of 830), worth +0.00
+   two: wholeness, second half 0.894, first grab right where he had spoken 0.963 (the two of one word 0.91 of 617, the rest 1.00 of 867), worth +0.00
+   two laststep: wholeness, second half 0.771, first grab right where he had spoken 0.704 (the two of one word 0.60 of 659, the rest 0.78 of 813), worth +0.00
+== 4285 TWIN=1 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.713, first grab right where he had spoken 0.598 (the two of one word 0.48 of 559, the rest 0.67 of 868), worth +1.49
+== 4285 LIE=.33 fade 0
+BREAK image noheed worth bything: wholeness, second half 0.692, first grab right where he had spoken 0.568 (the two of one word 0.57 of 412, the rest 0.57 of 1022), worth +0.94
+   whole: wholeness, second half 0.637, first grab right where he had spoken 0.459 (the two of one word 0.41 of 486, the rest 0.48 of 902), worth +0.00
+   deaf: wholeness, second half 0.626, first grab right where he had spoken 0.451 (the two of one word 0.42 of 496, the rest 0.47 of 826), worth +0.00
+   two: wholeness, second half 0.675, first grab right where he had spoken 0.623 (the two of one word 0.66 of 411, the rest 0.61 of 851), worth +0.00
+   two laststep: wholeness, second half 0.720, first grab right where he had spoken 0.626 (the two of one word 0.62 of 496, the rest 0.63 of 914), worth +0.00
+== 4285 LIE=.33 fade 1
+BREAK image noheed worth bything: wholeness, second half 0.686, first grab right where he had spoken 0.543 (the two of one word 0.55 of 467, the rest 0.54 of 895), worth +1.25
+Wed Dec 30 09:47:40     2026

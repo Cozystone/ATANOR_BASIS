@@ -1,0 +1,4 @@
+2026-12-30 09:54:35 begins
+old again | the same to the last number
+new | first apart at look 6 {'picture': 1.0, 'XY': 3.0517578125e-05, 'after': 9.951013628384242e-08}
+2026-12-30 09:55:07 ends after 32 s

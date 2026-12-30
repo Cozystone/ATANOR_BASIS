@@ -1,0 +1,116 @@
+== called | share of SAME among SAME and LIKE, chance .50, at looks [0, 10, 30, 100, 300, 1000, 3000]
+names            home  | 0.47 0.49 0.50 0.50 0.50 0.47 0.50 | named so far 0 6 24 86 252 847 2541 | late (last two ages) 0.486 (+- 0.017) | first half is the kind 0.47, last half 0.50
+names            4283  | 0.45 0.51 0.54 0.47 0.50 0.49 0.52 | named so far 0 7 25 86 264 893 2694 | late (last two ages) 0.503 (+- 0.020) | first half is the kind 0.47, last half 0.54
+names            4284  | 0.52 0.53 0.54 0.49 0.52 0.48 0.48 | named so far 0 8 26 84 248 799 2342 | late (last two ages) 0.480 (+- 0.016) | first half is the kind 0.46, last half 0.50
+names            4285  | 0.49 0.50 0.52 0.51 0.53 0.50 0.50 | named so far 0 7 24 88 268 887 2650 | late (last two ages) 0.497 (+- 0.016) | first half is the kind 0.50, last half 0.49
+loose            home  | 0.47 0.46 0.50 0.49 0.47 0.46 0.54 | named so far 0 6 24 87 264 865 2559 | late (last two ages) 0.499 (+- 0.016) | first half is the kind 0.51, last half 0.49
+loose            4283  | 0.45 0.52 0.59 0.51 0.57 0.53 0.49 | named so far 0 7 24 85 261 894 2712 | late (last two ages) 0.511 (+- 0.018) | first half is the kind 0.51, last half 0.52
+loose            4284  | 0.52 0.51 0.55 0.50 0.49 0.49 0.49 | named so far 0 7 25 83 247 823 2473 | late (last two ages) 0.491 (+- 0.014) | first half is the kind 0.48, last half 0.50
+loose            4285  | 0.49 0.48 0.53 0.50 0.50 0.52 0.56 | named so far 0 7 25 89 269 885 2660 | late (last two ages) 0.538 (+- 0.018) | first half is the kind 0.53, last half 0.54
+deaf             home  | 0.50 0.54 0.51 0.49 0.50 0.46 0.48 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.470 (+- 0.016) | first half is the kind 0.47, last half 0.47
+deaf             4283  | 0.48 0.50 0.49 0.47 0.51 0.48 0.51 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.495 (+- 0.019) | first half is the kind 0.52, last half 0.47
+deaf             4284  | 0.53 0.50 0.45 0.48 0.46 0.46 0.48 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.468 (+- 0.016) | first half is the kind 0.50, last half 0.44
+deaf             4285  | 0.49 0.48 0.50 0.50 0.48 0.53 0.55 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.542 (+- 0.024) | first half is the kind 0.56, last half 0.52
+names law        home  | 0.47 0.50 0.49 0.59 0.62 0.68 0.69 | named so far 0 7 24 85 251 835 2511 | late (last two ages) 0.686 (+- 0.024) | first half is the kind 0.63, last half 0.74
+names law        4283  | 0.45 0.54 0.58 0.64 0.73 0.71 0.78 | named so far 0 7 24 87 267 898 2711 | late (last two ages) 0.742 (+- 0.022) | first half is the kind 0.70, last half 0.78
+names law        4284  | 0.52 0.52 0.55 0.54 0.65 0.79 0.83 | named so far 0 8 25 85 251 814 2431 | late (last two ages) 0.814 (+- 0.022) | first half is the kind 0.78, last half 0.85
+names law        4285  | 0.49 0.48 0.60 0.60 0.71 0.72 0.69 | named so far 0 7 24 88 271 897 2675 | late (last two ages) 0.703 (+- 0.019) | first half is the kind 0.69, last half 0.72
+loose law        home  | 0.47 0.48 0.46 0.51 0.48 0.39 0.53 | named so far 0 6 23 85 256 829 2441 | late (last two ages) 0.460 (+- 0.023) | first half is the kind 0.47, last half 0.45
+loose law        4283  | 0.45 0.51 0.52 0.52 0.48 0.51 0.53 | named so far 0 7 24 84 258 887 2694 | late (last two ages) 0.521 (+- 0.016) | first half is the kind 0.54, last half 0.51
+loose law        4284  | 0.52 0.51 0.50 0.49 0.49 0.52 0.49 | named so far 0 7 25 84 247 821 2463 | late (last two ages) 0.508 (+- 0.024) | first half is the kind 0.51, last half 0.51
+loose law        4285  | 0.49 0.49 0.50 0.50 0.53 0.56 0.49 | named so far 0 7 24 88 268 887 2663 | late (last two ages) 0.529 (+- 0.028) | first half is the kind 0.52, last half 0.54
+note names law   home  | 0.42 0.54 0.65 0.72 0.82 0.78 0.79 | named so far 0 9 28 95 286 953 2861 | late (last two ages) 0.782 (+- 0.032) | first half is the kind 0.74, last half 0.83
+note names law   4283  | 0.42 0.51 0.61 0.76 0.78 0.75 0.78 | named so far 0 9 28 95 286 954 2864 | late (last two ages) 0.763 (+- 0.030) | first half is the kind 0.73, last half 0.79
+note names law   4284  | 0.42 0.51 0.62 0.79 0.79 0.80 0.80 | named so far 0 9 28 96 288 954 2858 | late (last two ages) 0.801 (+- 0.030) | first half is the kind 0.75, last half 0.85
+note names law   4285  | 0.42 0.51 0.67 0.73 0.82 0.77 0.80 | named so far 0 9 28 95 286 954 2860 | late (last two ages) 0.788 (+- 0.028) | first half is the kind 0.75, last half 0.82
+note names       home  | 0.42 0.49 0.51 0.46 0.53 0.47 0.43 | named so far 0 9 28 95 288 961 2888 | late (last two ages) 0.452 (+- 0.028) | first half is the kind 0.44, last half 0.47
+note names       4283  | 0.42 0.47 0.52 0.45 0.52 0.47 0.43 | named so far 0 9 28 95 288 963 2889 | late (last two ages) 0.450 (+- 0.027) | first half is the kind 0.43, last half 0.47
+note names       4284  | 0.42 0.48 0.52 0.44 0.53 0.46 0.43 | named so far 0 9 28 96 290 963 2888 | late (last two ages) 0.447 (+- 0.028) | first half is the kind 0.42, last half 0.47
+note names       4285  | 0.42 0.48 0.52 0.45 0.53 0.47 0.43 | named so far 0 9 28 95 287 961 2884 | late (last two ages) 0.450 (+- 0.028) | first half is the kind 0.43, last half 0.47
+note deaf        home  | 0.45 0.48 0.51 0.48 0.52 0.48 0.45 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.464 (+- 0.027) | first half is the kind 0.44, last half 0.48
+note deaf        4283  | 0.45 0.48 0.51 0.48 0.52 0.48 0.45 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.464 (+- 0.027) | first half is the kind 0.44, last half 0.48
+note deaf        4284  | 0.45 0.48 0.51 0.48 0.52 0.48 0.45 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.464 (+- 0.027) | first half is the kind 0.44, last half 0.48
+note deaf        4285  | 0.45 0.48 0.51 0.48 0.52 0.48 0.45 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.464 (+- 0.027) | first half is the kind 0.44, last half 0.48
+== not called | share of SAME among SAME and LIKE, chance .50, at looks [0, 10, 30, 100, 300, 1000, 3000]
+names            home  | 0.49 0.50 0.49 0.49 0.49 0.46 0.49 | named so far 0 6 24 86 252 847 2541 | late (last two ages) 0.473 (+- 0.022) | first half is the kind 0.48, last half 0.46
+names            4283  | 0.47 0.49 0.51 0.46 0.52 0.48 0.50 | named so far 0 7 25 86 264 893 2694 | late (last two ages) 0.493 (+- 0.018) | first half is the kind 0.50, last half 0.49
+names            4284  | 0.52 0.49 0.51 0.51 0.49 0.48 0.48 | named so far 0 8 26 84 248 799 2342 | late (last two ages) 0.477 (+- 0.018) | first half is the kind 0.45, last half 0.50
+names            4285  | 0.51 0.51 0.52 0.51 0.53 0.55 0.47 | named so far 0 7 24 88 268 887 2650 | late (last two ages) 0.509 (+- 0.020) | first half is the kind 0.50, last half 0.52
+loose            home  | 0.49 0.45 0.45 0.49 0.44 0.45 0.57 | named so far 0 6 24 87 264 865 2559 | late (last two ages) 0.511 (+- 0.018) | first half is the kind 0.54, last half 0.48
+loose            4283  | 0.47 0.50 0.51 0.44 0.50 0.49 0.48 | named so far 0 7 24 85 261 894 2712 | late (last two ages) 0.482 (+- 0.016) | first half is the kind 0.50, last half 0.46
+loose            4284  | 0.52 0.47 0.49 0.48 0.48 0.47 0.49 | named so far 0 7 25 83 247 823 2473 | late (last two ages) 0.480 (+- 0.018) | first half is the kind 0.45, last half 0.50
+loose            4285  | 0.51 0.50 0.52 0.52 0.49 0.50 0.52 | named so far 0 7 25 89 269 885 2660 | late (last two ages) 0.508 (+- 0.019) | first half is the kind 0.52, last half 0.50
+deaf             home  | 0.50 0.54 0.51 0.49 0.50 0.46 0.48 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.470 (+- 0.016) | first half is the kind 0.47, last half 0.47
+deaf             4283  | 0.48 0.50 0.49 0.47 0.51 0.48 0.51 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.495 (+- 0.019) | first half is the kind 0.52, last half 0.47
+deaf             4284  | 0.53 0.50 0.45 0.48 0.46 0.46 0.48 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.468 (+- 0.016) | first half is the kind 0.50, last half 0.44
+deaf             4285  | 0.49 0.48 0.50 0.50 0.48 0.53 0.55 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.542 (+- 0.024) | first half is the kind 0.56, last half 0.52
+names law        home  | 0.49 0.51 0.45 0.39 0.32 0.39 0.40 | named so far 0 7 24 85 251 835 2511 | late (last two ages) 0.393 (+- 0.025) | first half is the kind 0.37, last half 0.42
+names law        4283  | 0.47 0.49 0.49 0.47 0.45 0.49 0.49 | named so far 0 7 24 87 267 898 2711 | late (last two ages) 0.492 (+- 0.018) | first half is the kind 0.49, last half 0.50
+names law        4284  | 0.52 0.52 0.46 0.38 0.31 0.38 0.37 | named so far 0 8 25 85 251 814 2431 | late (last two ages) 0.374 (+- 0.023) | first half is the kind 0.37, last half 0.38
+names law        4285  | 0.51 0.46 0.54 0.48 0.48 0.50 0.45 | named so far 0 7 24 88 271 897 2675 | late (last two ages) 0.474 (+- 0.022) | first half is the kind 0.49, last half 0.46
+loose law        home  | 0.49 0.48 0.48 0.55 0.50 0.44 0.49 | named so far 0 6 23 85 256 829 2441 | late (last two ages) 0.465 (+- 0.024) | first half is the kind 0.51, last half 0.43
+loose law        4283  | 0.47 0.52 0.53 0.49 0.48 0.50 0.52 | named so far 0 7 24 84 258 887 2694 | late (last two ages) 0.512 (+- 0.020) | first half is the kind 0.52, last half 0.50
+loose law        4284  | 0.52 0.53 0.44 0.47 0.49 0.46 0.48 | named so far 0 7 25 84 247 821 2463 | late (last two ages) 0.471 (+- 0.019) | first half is the kind 0.47, last half 0.47
+loose law        4285  | 0.51 0.51 0.50 0.51 0.46 0.53 0.52 | named so far 0 7 24 88 268 887 2663 | late (last two ages) 0.522 (+- 0.025) | first half is the kind 0.50, last half 0.54
+note names law   home  | 0.46 0.48 0.47 0.51 0.50 0.48 0.48 | named so far 0 9 28 95 286 953 2861 | late (last two ages) 0.482 (+- 0.026) | first half is the kind 0.48, last half 0.48
+note names law   4283  | 0.46 0.48 0.50 0.50 0.49 0.46 0.49 | named so far 0 9 28 95 286 954 2864 | late (last two ages) 0.475 (+- 0.027) | first half is the kind 0.46, last half 0.49
+note names law   4284  | 0.46 0.47 0.50 0.52 0.51 0.49 0.46 | named so far 0 9 28 96 288 954 2858 | late (last two ages) 0.475 (+- 0.025) | first half is the kind 0.47, last half 0.48
+note names law   4285  | 0.46 0.47 0.48 0.50 0.52 0.46 0.48 | named so far 0 9 28 95 286 954 2860 | late (last two ages) 0.469 (+- 0.027) | first half is the kind 0.48, last half 0.46
+note names       home  | 0.46 0.48 0.51 0.53 0.51 0.48 0.50 | named so far 0 9 28 95 288 961 2888 | late (last two ages) 0.492 (+- 0.026) | first half is the kind 0.48, last half 0.51
+note names       4283  | 0.46 0.48 0.51 0.53 0.51 0.48 0.50 | named so far 0 9 28 95 288 963 2889 | late (last two ages) 0.492 (+- 0.026) | first half is the kind 0.48, last half 0.51
+note names       4284  | 0.46 0.48 0.51 0.53 0.51 0.48 0.50 | named so far 0 9 28 96 290 963 2888 | late (last two ages) 0.492 (+- 0.026) | first half is the kind 0.48, last half 0.51
+note names       4285  | 0.46 0.48 0.51 0.53 0.51 0.48 0.50 | named so far 0 9 28 95 287 961 2884 | late (last two ages) 0.492 (+- 0.026) | first half is the kind 0.48, last half 0.51
+note deaf        home  | 0.46 0.48 0.51 0.53 0.51 0.48 0.50 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.492 (+- 0.026) | first half is the kind 0.48, last half 0.51
+note deaf        4283  | 0.46 0.48 0.51 0.53 0.51 0.48 0.50 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.492 (+- 0.026) | first half is the kind 0.48, last half 0.51
+note deaf        4284  | 0.46 0.48 0.51 0.53 0.51 0.48 0.50 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.492 (+- 0.026) | first half is the kind 0.48, last half 0.51
+note deaf        4285  | 0.46 0.48 0.51 0.53 0.51 0.48 0.50 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.492 (+- 0.026) | first half is the kind 0.48, last half 0.51
+== fed once | share of SAME among SAME and LIKE, chance .50, at looks [0, 10, 30, 100, 300, 1000, 3000]
+names            home  | 0.45 0.47 0.51 0.52 0.52 0.55 0.46 | named so far 0 6 24 86 252 847 2541 | late (last two ages) 0.503 (+- 0.023) | first half is the kind 0.47, last half 0.53
+names            4283  | 0.47 0.56 0.54 0.53 0.50 0.48 0.50 | named so far 0 7 25 86 264 893 2694 | late (last two ages) 0.490 (+- 0.016) | first half is the kind 0.48, last half 0.50
+names            4284  | 0.49 0.50 0.52 0.52 0.52 0.50 0.49 | named so far 0 8 26 84 248 799 2342 | late (last two ages) 0.496 (+- 0.019) | first half is the kind 0.53, last half 0.46
+names            4285  | 0.55 0.50 0.52 0.52 0.55 0.55 0.46 | named so far 0 7 24 88 268 887 2650 | late (last two ages) 0.503 (+- 0.020) | first half is the kind 0.49, last half 0.52
+loose            home  | 0.45 0.49 0.49 0.54 0.56 0.54 0.50 | named so far 0 6 24 87 264 865 2559 | late (last two ages) 0.519 (+- 0.021) | first half is the kind 0.51, last half 0.53
+loose            4283  | 0.47 0.55 0.55 0.51 0.52 0.47 0.51 | named so far 0 7 24 85 261 894 2712 | late (last two ages) 0.489 (+- 0.016) | first half is the kind 0.46, last half 0.51
+loose            4284  | 0.49 0.50 0.52 0.51 0.52 0.51 0.50 | named so far 0 7 25 83 247 823 2473 | late (last two ages) 0.504 (+- 0.018) | first half is the kind 0.53, last half 0.48
+loose            4285  | 0.55 0.49 0.55 0.52 0.50 0.50 0.50 | named so far 0 7 25 89 269 885 2660 | late (last two ages) 0.501 (+- 0.019) | first half is the kind 0.52, last half 0.48
+deaf             home  | 0.45 0.48 0.52 0.51 0.51 0.51 0.46 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.487 (+- 0.018) | first half is the kind 0.48, last half 0.49
+deaf             4283  | 0.47 0.52 0.53 0.56 0.54 0.50 0.47 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.486 (+- 0.019) | first half is the kind 0.46, last half 0.51
+deaf             4284  | 0.49 0.50 0.50 0.47 0.52 0.48 0.49 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.484 (+- 0.019) | first half is the kind 0.49, last half 0.47
+deaf             4285  | 0.55 0.51 0.53 0.52 0.50 0.48 0.53 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.505 (+- 0.028) | first half is the kind 0.55, last half 0.45
+names law        home  | 0.45 0.49 0.63 0.67 0.69 0.66 0.64 | named so far 0 7 24 85 251 835 2511 | late (last two ages) 0.652 (+- 0.020) | first half is the kind 0.65, last half 0.66
+names law        4283  | 0.47 0.55 0.65 0.64 0.63 0.59 0.64 | named so far 0 7 24 87 267 898 2711 | late (last two ages) 0.618 (+- 0.022) | first half is the kind 0.58, last half 0.66
+names law        4284  | 0.49 0.53 0.67 0.76 0.77 0.78 0.80 | named so far 0 8 25 85 251 814 2431 | late (last two ages) 0.792 (+- 0.022) | first half is the kind 0.79, last half 0.79
+names law        4285  | 0.55 0.51 0.67 0.65 0.62 0.66 0.60 | named so far 0 7 24 88 271 897 2675 | late (last two ages) 0.628 (+- 0.026) | first half is the kind 0.63, last half 0.62
+loose law        home  | 0.45 0.49 0.48 0.52 0.60 0.54 0.50 | named so far 0 6 23 85 256 829 2441 | late (last two ages) 0.520 (+- 0.021) | first half is the kind 0.47, last half 0.57
+loose law        4283  | 0.47 0.53 0.49 0.52 0.53 0.51 0.54 | named so far 0 7 24 84 258 887 2694 | late (last two ages) 0.527 (+- 0.023) | first half is the kind 0.50, last half 0.56
+loose law        4284  | 0.49 0.52 0.47 0.58 0.59 0.55 0.55 | named so far 0 7 25 84 247 821 2463 | late (last two ages) 0.548 (+- 0.032) | first half is the kind 0.55, last half 0.55
+loose law        4285  | 0.55 0.51 0.57 0.52 0.49 0.61 0.50 | named so far 0 7 24 88 268 887 2663 | late (last two ages) 0.556 (+- 0.027) | first half is the kind 0.54, last half 0.57
+note names law   home  | 0.46 0.60 0.73 0.85 0.87 0.87 0.89 | named so far 0 9 28 95 286 953 2861 | late (last two ages) 0.878 (+- 0.024) | first half is the kind 0.83, last half 0.92
+note names law   4283  | 0.46 0.55 0.68 0.89 0.87 0.85 0.84 | named so far 0 9 28 95 286 954 2864 | late (last two ages) 0.844 (+- 0.024) | first half is the kind 0.81, last half 0.87
+note names law   4284  | 0.46 0.52 0.69 0.88 0.88 0.88 0.89 | named so far 0 9 28 96 288 954 2858 | late (last two ages) 0.883 (+- 0.023) | first half is the kind 0.85, last half 0.91
+note names law   4285  | 0.46 0.52 0.71 0.87 0.89 0.87 0.89 | named so far 0 9 28 95 286 954 2860 | late (last two ages) 0.881 (+- 0.023) | first half is the kind 0.85, last half 0.91
+note names       home  | 0.46 0.53 0.50 0.48 0.54 0.51 0.47 | named so far 0 9 28 95 288 961 2888 | late (last two ages) 0.487 (+- 0.025) | first half is the kind 0.51, last half 0.47
+note names       4283  | 0.46 0.53 0.50 0.48 0.54 0.51 0.47 | named so far 0 9 28 95 288 963 2889 | late (last two ages) 0.487 (+- 0.025) | first half is the kind 0.51, last half 0.47
+note names       4284  | 0.46 0.53 0.50 0.48 0.54 0.51 0.47 | named so far 0 9 28 96 290 963 2888 | late (last two ages) 0.487 (+- 0.025) | first half is the kind 0.51, last half 0.47
+note names       4285  | 0.46 0.53 0.50 0.48 0.54 0.51 0.47 | named so far 0 9 28 95 287 961 2884 | late (last two ages) 0.487 (+- 0.025) | first half is the kind 0.51, last half 0.47
+note deaf        home  | 0.46 0.53 0.50 0.48 0.54 0.51 0.47 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.487 (+- 0.025) | first half is the kind 0.51, last half 0.47
+note deaf        4283  | 0.46 0.53 0.50 0.48 0.54 0.51 0.47 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.487 (+- 0.025) | first half is the kind 0.51, last half 0.47
+note deaf        4284  | 0.46 0.53 0.50 0.48 0.54 0.51 0.47 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.487 (+- 0.025) | first half is the kind 0.51, last half 0.47
+note deaf        4285  | 0.46 0.53 0.50 0.48 0.54 0.51 0.47 | named so far 0 0 0 0 0 0 0 | late (last two ages) 0.487 (+- 0.025) | first half is the kind 0.51, last half 0.47
+
+LINES (lines_kinds.txt), births ['home', '4283', '4284', '4285']
+(1) frozen brain knows, call: [np.False_, np.False_, np.False_, np.False_] (needs 3) | names 0.49 0.50 0.48 0.50 loose 0.50 0.51 0.49 0.54 deaf 0.47 0.50 0.47 0.54
+(2) ceiling, call: [np.True_, np.True_, np.True_, np.True_] (needs all) | names law 0.69 0.74 0.81 0.70 loose law 0.46 0.52 0.51 0.53
+(3) both ways round, call: [np.True_, np.True_, np.True_, np.True_] (needs 3) | first half 0.63 0.70 0.78 0.69 last half 0.74 0.78 0.85 0.72
+(1) frozen brain knows, food: [np.False_, np.False_, np.False_, np.False_] (needs 3) | names 0.50 0.49 0.50 0.50 loose 0.52 0.49 0.50 0.50 deaf 0.49 0.49 0.48 0.51
+(2) ceiling, food: [np.True_, np.True_, np.True_, np.True_] (needs all) | names law 0.65 0.62 0.79 0.63 loose law 0.52 0.53 0.55 0.56
+(3) both ways round, food: [np.True_, np.True_, np.True_, np.True_] (needs 3) | first half 0.65 0.58 0.79 0.63 last half 0.66 0.66 0.79 0.62
+wholeness, last two sixths:
+  names            0.83 0.86 0.88 0.85   eats 0.27 0.33 0.33 0.31
+  loose            0.82 0.83 0.86 0.81   eats 0.24 0.29 0.30 0.27
+  deaf             0.83 0.81 0.86 0.64   eats 0.26 0.27 0.31 0.13
+  names law        0.84 0.85 0.87 0.85   eats 0.28 0.34 0.35 0.33
+  loose law        0.83 0.83 0.84 0.79   eats 0.24 0.28 0.28 0.24
+  note names law   0.87 0.87 0.87 0.88   eats 0.37 0.37 0.37 0.39
+  note names       0.83 0.83 0.84 0.84   eats 0.30 0.30 0.30 0.31
+  note deaf        0.81 0.81 0.80 0.82   eats 0.27 0.27 0.27 0.29

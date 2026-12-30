@@ -1,0 +1,2 @@
+n1,p3,p4,q11,q12,q5,q8,q9
+n1q10,n1q12,n1q4,n1q5,n1q6,n1q8,n2q10,n2q11,n2q5,n2q6,n2q7,n2q8,n2q9,p2q10,p2q11,p2q12,p2q4,p2q5,p2q7,p2q8,p2q9,p3q10,p3q11,p3q12,p3q4,p3q5,p3q6,p3q7,p3q9,p4q10,p4q4,p4q5,p4q6,p4q7,p4q8,p5q10,p5q11,p5q12,p5q4,p5q5,p5q7,p5q8,q10n1,q10n2,q11n2,q12n2,q4n1,q7n2,q8n1,q8n2,q9n1

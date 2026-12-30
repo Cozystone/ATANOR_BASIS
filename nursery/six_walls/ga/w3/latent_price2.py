@@ -1,0 +1,5 @@
+"""latent_price2.py (ga, 12-30 09:50): house A of latent_price.py, and on arriving she is SHOWN the food (it lies open and she is taken to it), so she has no cause to touch the other two while it feeds her."""
+import latent_price as L, itertools, inspect; src = inspect.getsource(L.A); a = "stuck = np.full(N, -1)\n"; assert src.count(a) == 1; src = src.replace(a, "stuck = np.full(N, -1); last = role.argmin(1); known[i, last] = True\n"); d = dict(L.__dict__); exec(src, d); A2 = d['A']
+for H, sh, lg, hz in itertools.product((60, 120, 240), (.25, .5, 1.), (60, 100), (.125, .25)):
+    if lg == 100 and H == 60: continue
+    q = {h: A2(h, H, sh, haz=hz, long=lg, N=400) for h in ('rest', 'seek', 'know', 'true')}; print(f'  a house lasts {H:3d}, food moves at one touch in {1 / hz:.0f}, glass at {sh:4.2f} of the moves, {lg} looks | ' + ' | '.join(f'{h} {a:.3f} ({b:.2f})' for h, (a, b) in q.items()) + f" | know less rest {q['know'][0] - q['rest'][0]:+.3f}, less seek {q['know'][0] - q['seek'][0]:+.3f}", flush=True)

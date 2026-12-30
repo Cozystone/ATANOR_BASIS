@@ -1,0 +1,16 @@
+room: waiting, place 8 of 8 (104 of 116 GB committed, card 9.2 GB)
+room: waiting, place 4 of 6 (109 of 116 GB committed, card 13.2 GB)
+room: waiting, place 3 of 8 (109 of 117 GB committed, card 12.7 GB)
+room: in (103 of 117 GB committed, card 0.0 GB, need 2/0)
+2026-12-30 10:01:13 | 2 lives a row, 1 visits at home, then a day of 4, one in 4 outside | her ear as she has it | dice 5 | 7 s
+birth, arm | called just back: last quarter of the day (+-, calls) ; first quarter | called when she was at home before, last quarter | how much was called back at the first look of a return, and of a visit after a visit at home | right in the rooms outside
+4286 none   | 0.207 (+-nan, 1) ; nan | nan | nan nan | 0.560
+4286 scene  | 0.809 (+-nan, 1) ; nan | nan | 0.41 0.00 | 0.670
+4286 lots   | 0.027 (+-nan, 1) ; nan | nan | 0.00 0.00 | 0.636
+4286 stay   | 0.977 (+-nan, 1) ; nan | 0.980 | nan nan | 0.000
+4283 none   | 0.942 (+-nan, 1) ; nan | nan | nan nan | 0.650
+4283 scene  | 0.979 (+-nan, 1) ; nan | nan | 0.41 0.00 | 0.625
+4283 lots   | 0.005 (+-nan, 1) ; nan | nan | 0.02 0.00 | 0.717
+4283 stay   | 0.991 (+-nan, 1) ; nan | 0.992 | nan nan | 0.000
+4286: scene / stay = 0.83 (line .90) ; lots - none = -0.180 (line .05) ; none / stay = 0.21
+4283: scene / stay = 0.99 (line .90) ; lots - none = -0.937 (line .05) ; none / stay = 0.95

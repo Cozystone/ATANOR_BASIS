@@ -1,0 +1,88 @@
+birth 4286 lives 200
+㊁ as she lives: rests 0.21 (looks 1-16 0.08, 17-32 0.19, 33-64 0.29) | would be right 0.651
+   by belly: 0.00-0.50: 0.22 of the looks, rests 0.01 (when she would be right 0.00, wrong 0.01) | 0.50-0.70: 0.14 of the looks, rests 0.04 (when she would be right 0.03, wrong 0.06) | 0.70-0.85: 0.14 of the looks, rests 0.18 (when she would be right 0.14, wrong 0.23) | 0.85-0.95: 0.15 of the looks, rests 0.32 (when she would be right 0.24, wrong 0.46) | 0.95-1.00: 0.36 of the looks, rests 0.37 (when she would be right 0.28, wrong 0.56)
+   by hand: feels 0.3: rests 0.01, right 0.678 | feels 0.6: rests 0.07, right 0.670 | feels 0.8: rests 0.28, right 0.574 | feels 0.9: rests 0.40, right 0.523 | feels 1.0: rests 0.54, right 0.454   (24 s)
+w as she lives: rests 0.05 (looks 1-16 0.10, 17-32 0.03, 33-64 0.04) | would be right 0.652
+   by belly: 0.00-0.50: 0.31 of the looks, rests 0.07 (when she would be right 0.04, wrong 0.09) | 0.50-0.70: 0.18 of the looks, rests 0.07 (when she would be right 0.05, wrong 0.09) | 0.70-0.85: 0.14 of the looks, rests 0.05 (when she would be right 0.03, wrong 0.09) | 0.85-0.95: 0.09 of the looks, rests 0.05 (when she would be right 0.04, wrong 0.07) | 0.95-1.00: 0.27 of the looks, rests 0.02 (when she would be right 0.01, wrong 0.07)
+   by hand: feels 0.3: rests 0.04, right 0.663 | feels 0.6: rests 0.10, right 0.622 | feels 0.8: rests 0.21, right 0.570 | feels 0.9: rests 0.24, right 0.548 | feels 1.0: rests 0.28, right 0.522   (47 s)
+y as she lives: rests 0.00 (looks 1-16 0.00, 17-32 0.00, 33-64 0.00) | would be right 0.978
+   by belly: 0.00-0.50: 0.15 of the looks, rests 0.00 (when she would be right 0.00, wrong nan) | 0.50-0.70: 0.21 of the looks, rests 0.00 (when she would be right 0.00, wrong nan) | 0.70-0.85: 0.07 of the looks, rests 0.00 (when she would be right 0.00, wrong nan) | 0.85-0.95: 0.28 of the looks, rests 0.00 (when she would be right 0.00, wrong nan) | 0.95-1.00: 0.28 of the looks, rests 0.00 (when she would be right 0.00, wrong nan)
+   by hand: feels 0.3: rests 0.00, right 0.947 | feels 0.6: rests 0.01, right 0.977 | feels 0.8: rests 0.15, right 0.705 | feels 0.9: rests 0.22, right 0.624 | feels 1.0: rests 0.27, right 0.556   (67 s)
+8 as she lives: rests 0.02 (looks 1-16 0.02, 17-32 0.01, 33-64 0.02) | would be right 0.833
+   by belly: 0.00-0.50: 0.08 of the looks, rests 0.05 (when she would be right 0.04, wrong 0.07) | 0.50-0.70: 0.06 of the looks, rests 0.02 (when she would be right 0.01, wrong 0.03) | 0.70-0.85: 0.11 of the looks, rests 0.01 (when she would be right 0.00, wrong 0.02) | 0.85-0.95: 0.10 of the looks, rests 0.02 (when she would be right 0.02, wrong 0.02) | 0.95-1.00: 0.65 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.02)
+   by hand: feels 0.3: rests 0.01, right 0.811 | feels 0.6: rests 0.09, right 0.796 | feels 0.8: rests 0.41, right 0.685 | feels 0.9: rests 0.59, right 0.635 | feels 1.0: rests 0.68, right 0.561   (90 s)
+Traceback (most recent call last):
+  File "WORK\memory_seat\why_rest.py", line 10, in <module>
+    else: import own_cpu, two_counts as T2; z = torch.load(f, map_location='cpu', weights_only=False); z = T2.flat(z) if isinstance(z, list) else T2.E.load([f]); p = T2.E.named(z[[int(BIRTH.split(':')[1])]])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'two_counts'
+Traceback (most recent call last):
+  File "WORK\memory_seat\why_rest.py", line 10, in <module>
+    else: import own_cpu, two_counts as T2; z = torch.load(f, map_location='cpu', weights_only=False); z = T2.flat(z) if isinstance(z, list) else T2.E.load([f]); p = T2.E.named(z[[int(BIRTH.split(':')[1])]])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'two_counts'
+Traceback (most recent call last):
+  File "WORK\memory_seat\why_rest.py", line 10, in <module>
+    else: import own_cpu, two_counts as T2; z = torch.load(f, map_location='cpu', weights_only=False); z = T2.flat(z) if isinstance(z, list) else T2.E.load([f]); p = T2.E.named(z[[int(BIRTH.split(':')[1])]])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'two_counts'
+Traceback (most recent call last):
+  File "WORK\memory_seat\why_rest.py", line 10, in <module>
+    else: import own_cpu, two_counts as T2; z = torch.load(f, map_location='cpu', weights_only=False); z = T2.flat(z) if isinstance(z, list) else T2.E.load([f]); p = T2.E.named(z[[int(BIRTH.split(':')[1])]])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'two_counts'
+Traceback (most recent call last):
+  File "WORK\memory_seat\why_rest.py", line 10, in <module>
+    else: import own_cpu, two_counts as T2; z = torch.load(f, map_location='cpu', weights_only=False); z = T2.flat(z) if isinstance(z, list) else T2.E.load([f]); p = T2.E.named(z[[int(BIRTH.split(':')[1])]])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'two_counts'
+birth night/live/anew1/d32.pt:0 lives 200
+㊁ as she lives: rests 0.19 (looks 1-16 0.06, 17-32 0.18, 33-64 0.27) | would be right 0.644
+   by belly: 0.00-0.50: 0.22 of the looks, rests 0.01 (when she would be right 0.00, wrong 0.01) | 0.50-0.70: 0.15 of the looks, rests 0.03 (when she would be right 0.03, wrong 0.04) | 0.70-0.85: 0.15 of the looks, rests 0.14 (when she would be right 0.11, wrong 0.19) | 0.85-0.95: 0.14 of the looks, rests 0.30 (when she would be right 0.25, wrong 0.39) | 0.95-1.00: 0.34 of the looks, rests 0.36 (when she would be right 0.26, wrong 0.54)
+   by hand: feels 0.3: rests 0.01, right 0.669 | feels 0.6: rests 0.06, right 0.669 | feels 0.8: rests 0.21, right 0.627 | feels 0.9: rests 0.31, right 0.576 | feels 1.0: rests 0.45, right 0.510   (11 s)
+w as she lives: rests 0.04 (looks 1-16 0.09, 17-32 0.02, 33-64 0.02) | would be right 0.703
+   by belly: 0.00-0.50: 0.25 of the looks, rests 0.07 (when she would be right 0.04, wrong 0.10) | 0.50-0.70: 0.16 of the looks, rests 0.06 (when she would be right 0.05, wrong 0.07) | 0.70-0.85: 0.15 of the looks, rests 0.03 (when she would be right 0.02, wrong 0.05) | 0.85-0.95: 0.10 of the looks, rests 0.03 (when she would be right 0.02, wrong 0.05) | 0.95-1.00: 0.34 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.04)
+   by hand: feels 0.3: rests 0.03, right 0.699 | feels 0.6: rests 0.04, right 0.716 | feels 0.8: rests 0.11, right 0.678 | feels 0.9: rests 0.16, right 0.650 | feels 1.0: rests 0.20, right 0.613   (23 s)
+8 as she lives: rests 0.01 (looks 1-16 0.01, 17-32 0.01, 33-64 0.01) | would be right 0.831
+   by belly: 0.00-0.50: 0.07 of the looks, rests 0.03 (when she would be right 0.02, wrong 0.04) | 0.50-0.70: 0.07 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.01) | 0.70-0.85: 0.11 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.01) | 0.85-0.95: 0.10 of the looks, rests 0.02 (when she would be right 0.01, wrong 0.03) | 0.95-1.00: 0.65 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.02)
+   by hand: feels 0.3: rests 0.01, right 0.814 | feels 0.6: rests 0.03, right 0.822 | feels 0.8: rests 0.11, right 0.798 | feels 0.9: rests 0.20, right 0.777 | feels 1.0: rests 0.41, right 0.685   (35 s)
+birth night/live/mixed1/d32.pt:0 lives 200
+㊁ as she lives: rests 0.18 (looks 1-16 0.07, 17-32 0.19, 33-64 0.24) | would be right 0.633
+   by belly: 0.00-0.50: 0.22 of the looks, rests 0.01 (when she would be right 0.00, wrong 0.01) | 0.50-0.70: 0.16 of the looks, rests 0.03 (when she would be right 0.03, wrong 0.04) | 0.70-0.85: 0.15 of the looks, rests 0.15 (when she would be right 0.12, wrong 0.20) | 0.85-0.95: 0.13 of the looks, rests 0.29 (when she would be right 0.22, wrong 0.39) | 0.95-1.00: 0.34 of the looks, rests 0.34 (when she would be right 0.24, wrong 0.52)
+   by hand: feels 0.3: rests 0.01, right 0.676 | feels 0.6: rests 0.06, right 0.658 | feels 0.8: rests 0.20, right 0.624 | feels 0.9: rests 0.29, right 0.567 | feels 1.0: rests 0.41, right 0.524   (12 s)
+w as she lives: rests 0.04 (looks 1-16 0.09, 17-32 0.02, 33-64 0.02) | would be right 0.756
+   by belly: 0.00-0.50: 0.18 of the looks, rests 0.09 (when she would be right 0.07, wrong 0.12) | 0.50-0.70: 0.13 of the looks, rests 0.07 (when she would be right 0.06, wrong 0.10) | 0.70-0.85: 0.15 of the looks, rests 0.02 (when she would be right 0.02, wrong 0.05) | 0.85-0.95: 0.11 of the looks, rests 0.02 (when she would be right 0.02, wrong 0.03) | 0.95-1.00: 0.42 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.04)
+   by hand: feels 0.3: rests 0.03, right 0.761 | feels 0.6: rests 0.04, right 0.756 | feels 0.8: rests 0.05, right 0.745 | feels 0.9: rests 0.10, right 0.720 | feels 1.0: rests 0.14, right 0.691   (24 s)
+8 as she lives: rests 0.01 (looks 1-16 0.01, 17-32 0.01, 33-64 0.01) | would be right 0.832
+   by belly: 0.00-0.50: 0.07 of the looks, rests 0.03 (when she would be right 0.02, wrong 0.03) | 0.50-0.70: 0.07 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.02) | 0.70-0.85: 0.11 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.01) | 0.85-0.95: 0.10 of the looks, rests 0.02 (when she would be right 0.01, wrong 0.02) | 0.95-1.00: 0.65 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.02)
+   by hand: feels 0.3: rests 0.01, right 0.803 | feels 0.6: rests 0.03, right 0.817 | feels 0.8: rests 0.05, right 0.819 | feels 0.9: rests 0.08, right 0.819 | feels 1.0: rests 0.15, right 0.796   (37 s)
+birth night/live/mixed1/d32.pt:1 lives 200
+㊁ as she lives: rests 0.18 (looks 1-16 0.07, 17-32 0.18, 33-64 0.23) | would be right 0.631
+   by belly: 0.00-0.50: 0.22 of the looks, rests 0.00 (when she would be right 0.00, wrong 0.00) | 0.50-0.70: 0.15 of the looks, rests 0.03 (when she would be right 0.02, wrong 0.04) | 0.70-0.85: 0.15 of the looks, rests 0.13 (when she would be right 0.10, wrong 0.18) | 0.85-0.95: 0.14 of the looks, rests 0.29 (when she would be right 0.23, wrong 0.39) | 0.95-1.00: 0.34 of the looks, rests 0.33 (when she would be right 0.24, wrong 0.49)
+   by hand: feels 0.3: rests 0.01, right 0.673 | feels 0.6: rests 0.05, right 0.643 | feels 0.8: rests 0.18, right 0.614 | feels 0.9: rests 0.25, right 0.552 | feels 1.0: rests 0.36, right 0.514   (13 s)
+w as she lives: rests 0.04 (looks 1-16 0.09, 17-32 0.02, 33-64 0.02) | would be right 0.742
+   by belly: 0.00-0.50: 0.21 of the looks, rests 0.08 (when she would be right 0.06, wrong 0.11) | 0.50-0.70: 0.14 of the looks, rests 0.06 (when she would be right 0.04, wrong 0.10) | 0.70-0.85: 0.15 of the looks, rests 0.02 (when she would be right 0.01, wrong 0.05) | 0.85-0.95: 0.10 of the looks, rests 0.02 (when she would be right 0.01, wrong 0.02) | 0.95-1.00: 0.40 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.03)
+   by hand: feels 0.3: rests 0.03, right 0.751 | feels 0.6: rests 0.04, right 0.761 | feels 0.8: rests 0.06, right 0.747 | feels 0.9: rests 0.09, right 0.742 | feels 1.0: rests 0.12, right 0.720   (27 s)
+8 as she lives: rests 0.01 (looks 1-16 0.01, 17-32 0.02, 33-64 0.01) | would be right 0.832
+   by belly: 0.00-0.50: 0.08 of the looks, rests 0.04 (when she would be right 0.02, wrong 0.05) | 0.50-0.70: 0.06 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.01) | 0.70-0.85: 0.11 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.01) | 0.85-0.95: 0.10 of the looks, rests 0.02 (when she would be right 0.02, wrong 0.02) | 0.95-1.00: 0.65 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.02)
+   by hand: feels 0.3: rests 0.01, right 0.809 | feels 0.6: rests 0.03, right 0.820 | feels 0.8: rests 0.05, right 0.819 | feels 0.9: rests 0.08, right 0.806 | feels 1.0: rests 0.13, right 0.802   (39 s)
+birth night/live/mixed1/d32.pt:2 lives 200
+㊁ as she lives: rests 0.19 (looks 1-16 0.08, 17-32 0.19, 33-64 0.24) | would be right 0.645
+   by belly: 0.00-0.50: 0.22 of the looks, rests 0.00 (when she would be right 0.00, wrong 0.00) | 0.50-0.70: 0.14 of the looks, rests 0.04 (when she would be right 0.02, wrong 0.05) | 0.70-0.85: 0.14 of the looks, rests 0.16 (when she would be right 0.11, wrong 0.23) | 0.85-0.95: 0.14 of the looks, rests 0.30 (when she would be right 0.23, wrong 0.41) | 0.95-1.00: 0.35 of the looks, rests 0.34 (when she would be right 0.24, wrong 0.53)
+   by hand: feels 0.3: rests 0.01, right 0.684 | feels 0.6: rests 0.05, right 0.669 | feels 0.8: rests 0.21, right 0.607 | feels 0.9: rests 0.31, right 0.555 | feels 1.0: rests 0.44, right 0.498   (13 s)
+w as she lives: rests 0.04 (looks 1-16 0.09, 17-32 0.02, 33-64 0.02) | would be right 0.701
+   by belly: 0.00-0.50: 0.25 of the looks, rests 0.06 (when she would be right 0.04, wrong 0.09) | 0.50-0.70: 0.17 of the looks, rests 0.06 (when she would be right 0.04, wrong 0.08) | 0.70-0.85: 0.15 of the looks, rests 0.03 (when she would be right 0.02, wrong 0.05) | 0.85-0.95: 0.10 of the looks, rests 0.04 (when she would be right 0.03, wrong 0.05) | 0.95-1.00: 0.33 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.04)
+   by hand: feels 0.3: rests 0.04, right 0.690 | feels 0.6: rests 0.05, right 0.702 | feels 0.8: rests 0.12, right 0.658 | feels 0.9: rests 0.15, right 0.641 | feels 1.0: rests 0.21, right 0.593   (25 s)
+8 as she lives: rests 0.01 (looks 1-16 0.01, 17-32 0.02, 33-64 0.01) | would be right 0.832
+   by belly: 0.00-0.50: 0.08 of the looks, rests 0.04 (when she would be right 0.04, wrong 0.04) | 0.50-0.70: 0.06 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.00) | 0.70-0.85: 0.11 of the looks, rests 0.00 (when she would be right 0.00, wrong 0.00) | 0.85-0.95: 0.10 of the looks, rests 0.01 (when she would be right 0.02, wrong 0.01) | 0.95-1.00: 0.65 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.02)
+   by hand: feels 0.3: rests 0.01, right 0.812 | feels 0.6: rests 0.04, right 0.818 | feels 0.8: rests 0.14, right 0.790 | feels 0.9: rests 0.27, right 0.746 | feels 1.0: rests 0.46, right 0.669   (37 s)
+birth night/live/dusk1/d32.pt:1 lives 200
+㊁ as she lives: rests 0.18 (looks 1-16 0.07, 17-32 0.16, 33-64 0.24) | would be right 0.632
+   by belly: 0.00-0.50: 0.22 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.01) | 0.50-0.70: 0.15 of the looks, rests 0.02 (when she would be right 0.02, wrong 0.03) | 0.70-0.85: 0.15 of the looks, rests 0.14 (when she would be right 0.10, wrong 0.20) | 0.85-0.95: 0.14 of the looks, rests 0.28 (when she would be right 0.21, wrong 0.39) | 0.95-1.00: 0.34 of the looks, rests 0.34 (when she would be right 0.24, wrong 0.50)
+   by hand: feels 0.3: rests 0.01, right 0.672 | feels 0.6: rests 0.05, right 0.663 | feels 0.8: rests 0.18, right 0.611 | feels 0.9: rests 0.27, right 0.547 | feels 1.0: rests 0.39, right 0.493   (14 s)
+w as she lives: rests 0.03 (looks 1-16 0.09, 17-32 0.01, 33-64 0.01) | would be right 0.772
+   by belly: 0.00-0.50: 0.17 of the looks, rests 0.08 (when she would be right 0.06, wrong 0.12) | 0.50-0.70: 0.12 of the looks, rests 0.07 (when she would be right 0.06, wrong 0.08) | 0.70-0.85: 0.15 of the looks, rests 0.02 (when she would be right 0.01, wrong 0.05) | 0.85-0.95: 0.11 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.01) | 0.95-1.00: 0.45 of the looks, rests 0.01 (when she would be right 0.00, wrong 0.01)
+   by hand: feels 0.3: rests 0.03, right 0.772 | feels 0.6: rests 0.03, right 0.773 | feels 0.8: rests 0.04, right 0.769 | feels 0.9: rests 0.07, right 0.753 | feels 1.0: rests 0.11, right 0.725   (30 s)
+8 as she lives: rests 0.01 (looks 1-16 0.01, 17-32 0.02, 33-64 0.01) | would be right 0.827
+   by belly: 0.00-0.50: 0.08 of the looks, rests 0.03 (when she would be right 0.03, wrong 0.04) | 0.50-0.70: 0.06 of the looks, rests 0.01 (when she would be right 0.00, wrong 0.01) | 0.70-0.85: 0.11 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.01) | 0.85-0.95: 0.10 of the looks, rests 0.02 (when she would be right 0.01, wrong 0.03) | 0.95-1.00: 0.65 of the looks, rests 0.01 (when she would be right 0.01, wrong 0.02)
+   by hand: feels 0.3: rests 0.01, right 0.803 | feels 0.6: rests 0.02, right 0.801 | feels 0.8: rests 0.05, right 0.812 | feels 0.9: rests 0.08, right 0.804 | feels 1.0: rests 0.13, right 0.779   (45 s)

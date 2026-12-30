@@ -1,0 +1,47 @@
+== check
+links that differ 0 of 54
+SHARE born 0.7884 lived 0.7884 rise +0.0000 (+-0.0000) |  bothY 0.7884: nan of the rise |  handY 0.7884: nan of the rise |  nameY 0.7884: nan of the rise |  openY 0.7884: nan of the rise |  lived bothY 0.7884: nan of the rise |  lived openY 0.7884: nan of the rise
+== 4286
+recall ear one news2     | 0.877 0.883 ( 0 of 24) | 0.16 | 1.00 | 0.23 | 0.97 (140) | 0.82 | glass stood 14.6, words then 0.32, right 0.46, eats 0.57 | follows: lit +4.8 food +4.7 empty +4.8
+recall ear one news2 lived | 0.971 0.975 (24 of 24) | 0.13 | 1.00 | 0.27 | 0.96 (165) | 0.91 | glass stood 8.5, words then 0.37, right 0.73, eats 0.75 | follows: lit +3.6 food +3.6 empty +3.6
+recall ear one news2 bothY | 0.965 0.964 (24 of 24) | 0.14 | 1.00 | 0.26 | 0.97 (154) | 0.81 | glass stood 9.8, words then 0.37, right 0.73, eats 0.68 | follows: lit +3.9 food +3.8 empty +3.9
+recall ear one news2 handY | 0.629 0.624 ( 0 of 24) | 0.08 | 1.00 | 0.19 | 0.94 (71) | 0.77 | glass stood 48.4, words then 0.10, right 0.12, eats 0.27 | follows: lit +5.6 food +5.6 empty +5.9
+recall ear one news2 nameY | 0.905 0.917 (19 of 24) | 0.17 | 1.00 | 0.26 | 0.96 (145) | 0.82 | glass stood 12.9, words then 0.38, right 0.73, eats 0.61 | follows: lit +4.4 food +4.3 empty +4.3
+recall ear one news2 openY | 0.904 0.918 (16 of 24) | 0.16 | 1.00 | 0.24 | 0.97 (152) | 0.91 | glass stood 12.0, words then 0.36, right 0.48, eats 0.66 | follows: lit +4.0 food +3.9 empty +4.1
+recall ear one news2 lived bothY | 0.911 0.921 (19 of 24) | 0.16 | 1.00 | 0.26 | 0.97 (153) | 0.92 | glass stood 11.2, words then 0.38, right 0.47, eats 0.68 | follows: lit +3.5 food +3.4 empty +3.6
+recall ear one news2 lived openY | 0.963 0.968 (24 of 24) | 0.14 | 1.00 | 0.25 | 0.96 (156) | 0.81 | glass stood 9.9, words then 0.37, right 0.73, eats 0.68 | follows: lit +3.6 food +3.6 empty +3.6
+SHARE born 0.8835 lived 0.9746 rise +0.0911 (+-0.0105) |  bothY 0.9641: 0.89 of the rise |  handY 0.6244: -2.84 of the rise |  nameY 0.9171: 0.37 of the rise |  openY 0.9182: 0.38 of the rise |  lived bothY 0.9208: 0.41 of the rise |  lived openY 0.9677: 0.92 of the rise
+Wed Dec 30 09:26:45     2026
+== 4283
+recall ear one news2     | 0.883 0.892 ( 0 of 24) | 0.15 | 1.00 | 0.31 | 0.98 (151) | 0.96 | glass stood 12.0, words then 0.31, right 0.41, eats 0.67 | follows: lit +2.7 food +2.7 empty +2.6
+recall ear one news2 lived | 0.910 0.923 (14 of 24) | 0.13 | 1.00 | 0.26 | 0.99 (150) | 0.96 | glass stood 10.8, words then 0.28, right 0.37, eats 0.70 | follows: lit +1.5 food +1.5 empty +1.5
+recall ear one news2 bothY | 0.906 0.913 (16 of 24) | 0.12 | 1.00 | 0.27 | 0.98 (150) | 0.96 | glass stood 11.2, words then 0.26, right 0.39, eats 0.69 | follows: lit +2.0 food +2.0 empty +1.7
+recall ear one news2 handY | 0.818 0.816 ( 3 of 24) | 0.08 | 1.00 | 0.36 | 0.96 (123) | 0.96 | glass stood 17.1, words then 0.13, right 0.28, eats 0.55 | follows: lit +2.5 food +2.5 empty +2.7
+recall ear one news2 nameY | 0.840 0.840 ( 9 of 24) | 0.09 | 1.00 | 0.29 | 0.97 (130) | 0.96 | glass stood 15.3, words then 0.15, right 0.31, eats 0.60 | follows: lit +2.2 food +2.3 empty +2.3
+recall ear one news2 openY | 0.877 0.891 (10 of 24) | 0.12 | 1.00 | 0.27 | 0.98 (144) | 0.96 | glass stood 12.5, words then 0.23, right 0.40, eats 0.66 | follows: lit +2.2 food +2.1 empty +2.2
+recall ear one news2 lived bothY | 0.888 0.889 (10 of 24) | 0.13 | 1.00 | 0.25 | 0.99 (146) | 0.96 | glass stood 11.7, words then 0.28, right 0.39, eats 0.68 | follows: lit +2.5 food +2.5 empty +2.5
+recall ear one news2 lived openY | 0.911 0.918 (17 of 24) | 0.12 | 1.00 | 0.29 | 0.99 (152) | 0.96 | glass stood 10.8, words then 0.28, right 0.39, eats 0.70 | follows: lit +2.3 food +2.3 empty +2.3
+SHARE born 0.8917 lived 0.9230 rise +0.0314 (+-0.0135) |  bothY 0.9130: 0.68 of the rise |  handY 0.8163: -2.40 of the rise |  nameY 0.8397: -1.66 of the rise |  openY 0.8912: -0.01 of the rise |  lived bothY 0.8890: -0.08 of the rise |  lived openY 0.9183: 0.85 of the rise
+Wed Dec 30 09:28:18     2026
+== 4284
+recall ear one news2     | 0.878 0.876 ( 0 of 24) | 0.14 | 1.00 | 0.26 | 0.96 (142) | 0.89 | glass stood 13.3, words then 0.29, right 0.41, eats 0.62 | follows: lit +3.2 food +3.2 empty +3.5
+recall ear one news2 lived | 0.929 0.938 (21 of 24) | 0.13 | 1.00 | 0.25 | 0.99 (153) | 0.91 | glass stood 10.0, words then 0.32, right 0.57, eats 0.71 | follows: lit +2.8 food +2.8 empty +2.9
+recall ear one news2 bothY | 0.935 0.944 (19 of 24) | 0.15 | 1.00 | 0.24 | 0.98 (156) | 0.90 | glass stood 9.7, words then 0.39, right 0.56, eats 0.71 | follows: lit +2.7 food +2.6 empty +2.8
+recall ear one news2 handY | 0.844 0.845 ( 8 of 24) | 0.15 | 1.00 | 0.23 | 0.95 (133) | 0.89 | glass stood 16.3, words then 0.27, right 0.30, eats 0.57 | follows: lit +3.4 food +3.3 empty +3.6
+recall ear one news2 nameY | 0.888 0.897 (16 of 24) | 0.15 | 1.00 | 0.23 | 0.97 (145) | 0.89 | glass stood 13.0, words then 0.30, right 0.53, eats 0.63 | follows: lit +3.5 food +3.4 empty +3.5
+recall ear one news2 openY | 0.895 0.902 (14 of 24) | 0.14 | 1.00 | 0.27 | 0.98 (145) | 0.91 | glass stood 11.7, words then 0.31, right 0.42, eats 0.66 | follows: lit +2.6 food +2.6 empty +2.8
+recall ear one news2 lived bothY | 0.897 0.912 (16 of 24) | 0.14 | 1.00 | 0.27 | 0.98 (147) | 0.91 | glass stood 11.9, words then 0.30, right 0.41, eats 0.66 | follows: lit +3.2 food +3.1 empty +3.2
+recall ear one news2 lived openY | 0.940 0.946 (20 of 24) | 0.16 | 1.00 | 0.27 | 0.98 (158) | 0.90 | glass stood 9.2, words then 0.42, right 0.58, eats 0.72 | follows: lit +2.8 food +2.8 empty +2.7
+SHARE born 0.8759 lived 0.9380 rise +0.0620 (+-0.0151) |  bothY 0.9438: 1.09 of the rise |  handY 0.8446: -0.51 of the rise |  nameY 0.8974: 0.35 of the rise |  openY 0.9019: 0.42 of the rise |  lived bothY 0.9115: 0.57 of the rise |  lived openY 0.9456: 1.12 of the rise
+Wed Dec 30 09:30:04     2026
+== 4285
+recall ear one news2     | 0.902 0.911 ( 0 of 24) | 0.15 | 1.00 | 0.27 | 0.98 (151) | 0.91 | glass stood 12.3, words then 0.32, right 0.47, eats 0.66 | follows: lit +3.5 food +3.5 empty +3.5
+recall ear one news2 lived | 0.976 0.977 (23 of 24) | 0.12 | 1.00 | 0.26 | 0.99 (169) | 0.93 | glass stood 7.5, words then 0.39, right 0.76, eats 0.78 | follows: lit +2.7 food +2.7 empty +2.8
+recall ear one news2 bothY | 0.972 0.973 (21 of 24) | 0.13 | 1.00 | 0.28 | 0.99 (166) | 0.90 | glass stood 8.3, words then 0.37, right 0.77, eats 0.75 | follows: lit +3.3 food +3.1 empty +3.3
+recall ear one news2 handY | 0.698 0.712 ( 1 of 24) | 0.10 | 1.00 | 0.28 | 0.96 (97) | 0.91 | glass stood 34.5, words then 0.12, right 0.22, eats 0.38 | follows: lit +5.9 food +5.7 empty +5.8
+recall ear one news2 nameY | 0.895 0.915 (12 of 24) | 0.15 | 1.00 | 0.27 | 0.97 (152) | 0.91 | glass stood 12.5, words then 0.32, right 0.70, eats 0.65 | follows: lit +3.5 food +3.4 empty +3.5
+recall ear one news2 openY | 0.892 0.913 (10 of 24) | 0.16 | 1.00 | 0.28 | 0.98 (156) | 0.93 | glass stood 12.5, words then 0.32, right 0.49, eats 0.66 | follows: lit +4.0 food +4.0 empty +3.9
+recall ear one news2 lived bothY | 0.878 0.893 ( 8 of 24) | 0.14 | 1.00 | 0.28 | 0.96 (150) | 0.94 | glass stood 13.2, words then 0.27, right 0.44, eats 0.64 | follows: lit +3.1 food +3.1 empty +3.1
+recall ear one news2 lived openY | 0.974 0.977 (23 of 24) | 0.13 | 1.00 | 0.25 | 0.99 (166) | 0.90 | glass stood 8.0, words then 0.39, right 0.77, eats 0.76 | follows: lit +2.9 food +2.9 empty +3.0
+SHARE born 0.9115 lived 0.9769 rise +0.0654 (+-0.0115) |  bothY 0.9733: 0.94 of the rise |  handY 0.7121: -3.05 of the rise |  nameY 0.9150: 0.05 of the rise |  openY 0.9129: 0.02 of the rise |  lived bothY 0.8931: -0.28 of the rise |  lived openY 0.9769: 1.00 of the rise
+Wed Dec 30 09:31:58     2026

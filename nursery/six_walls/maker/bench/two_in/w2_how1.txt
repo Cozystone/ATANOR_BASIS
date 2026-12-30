@@ -1,0 +1,66 @@
+2026-12-30 10:04:30 begins
+{'taught how (d40)': 4, 'as born': 4}
+--- clean codes, lamp
+Traceback (most recent call last):
+  File "WORK\maker\bench\bench.py", line 21, in <module>
+    try: exec(compile(src, done, 'exec'), {'__name__': '__job__', '__file__': done})
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK/maker/bench/two_in/w2_how1.done", line 7, in <module>
+    print('---', nm); ask_('hand: finds', how(None, letter=letter, hand='finds', n=600)[0])
+                                          ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "HOME\AppData\Roaming\Python\Python313\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "exam_how", line 8, in how
+KeyError: '빛'
+2026-12-30 10:04:30 ends after 0 s
+2026-12-30 10:04:51 begins
+{'taught how (d40)': 4, 'as born': 4}
+--- clean codes, lamp
+hand: finds                ASKED at one look, all lives | a new closing: right 0.992 (again leave other 0.98 1.00 1.00), does 0.33 0.34 0.34, TELLS +1.000 | hand led to it and slid off: right 0.991 (0.97 1.00 1.00), does 0.32 0.34 0.34, TELLS +0.999 | eats 0.403 (0.33 0.45 0.43), closings 84.9
+taught how (d40) 4286      ASKED at one look, all lives | a new closing: right 0.317 (again leave other 0.03 0.74 0.18), does 0.04 0.77 0.19, TELLS -0.038 | hand led to it and slid off: right 0.276 (0.05 0.67 0.11), does 0.11 0.79 0.10, TELLS -0.075 | eats 0.084 (0.03 0.16 0.06), closings 23.6
+taught how (d40) 4283      ASKED at one look, all lives | a new closing: right 0.422 (again leave other 0.14 0.60 0.52), does 0.21 0.45 0.34, TELLS +0.369 | hand led to it and slid off: right 0.385 (0.10 0.70 0.36), does 0.22 0.55 0.23, TELLS +0.330 | eats 0.077 (0.04 0.04 0.16), closings 22.3
+taught how (d40) 4284      ASKED at one look, all lives | a new closing: right 0.268 (again leave other 0.20 0.05 0.55), does 0.26 0.06 0.69, TELLS -0.119 | hand led to it and slid off: right 0.215 (0.20 0.02 0.43), does 0.29 0.04 0.68, TELLS -0.224 | eats 0.058 (0.05 0.01 0.12), closings 18.9
+taught how (d40) 4285      ASKED at one look, all lives | a new closing: right 0.382 (again leave other 0.13 0.53 0.48), does 0.18 0.46 0.36, TELLS +0.219 | hand led to it and slid off: right 0.397 (0.07 0.50 0.62), does 0.06 0.50 0.44, TELLS +0.174 | eats 0.071 (0.01 0.02 0.18), closings 21.2
+   its yoked twin: right at a new closing 0.336, after sliding off 0.337, TELLS +0.028 +0.016, eats 0.059
+as born 4286               ASKED at one look, all lives | a new closing: right 0.595 (again leave other 0.03 0.91 0.85), does 0.03 0.63 0.34, TELLS +0.792 | hand led to it and slid off: right 0.521 (0.08 0.59 0.89), does 0.06 0.48 0.46, TELLS +0.537 | eats 0.134 (0.02 0.06 0.31), closings 32.6
+as born 4283               ASKED at one look, all lives | a new closing: right 0.372 (again leave other 0.29 0.28 0.54), does 0.33 0.23 0.43, TELLS +0.175 | hand led to it and slid off: right 0.407 (0.26 0.42 0.55), does 0.27 0.33 0.40, TELLS +0.246 | eats 0.092 (0.06 0.02 0.20), closings 24.9
+as born 4284               ASKED at one look, all lives | a new closing: right 0.324 (again leave other 0.17 0.07 0.74), does 0.19 0.05 0.76, TELLS +0.008 | hand led to it and slid off: right 0.360 (0.24 0.16 0.68), does 0.27 0.08 0.64, TELLS +0.135 | eats 0.066 (0.04 0.01 0.15), closings 21.0
+as born 4285               ASKED at one look, all lives | a new closing: right 0.394 (again leave other 0.23 0.35 0.61), does 0.24 0.28 0.48, TELLS +0.205 | hand led to it and slid off: right 0.434 (0.08 0.43 0.79), does 0.07 0.38 0.55, TELLS +0.279 | eats 0.065 (0.01 0.02 0.17), closings 20.4
+   43 s
+--- TRUE LOOKS, lamp
+hand: finds                ASKED at one look, all lives | a new closing: right 0.954 (again leave other 0.89 1.00 0.97), does 0.30 0.36 0.34, TELLS +0.976 | hand led to it and slid off: right 0.949 (0.88 1.00 0.96), does 0.30 0.36 0.34, TELLS +0.968 | eats 0.331 (0.25 0.39 0.36), closings 71.2
+taught how (d40) 4286      ASKED at one look, all lives | a new closing: right 0.311 (again leave other 0.03 0.79 0.11), does 0.03 0.85 0.12, TELLS -0.063 | hand led to it and slid off: right 0.267 (0.02 0.71 0.07), does 0.08 0.87 0.05, TELLS -0.108 | eats 0.084 (0.02 0.18 0.05), closings 23.6
+taught how (d40) 4283      ASKED at one look, all lives | a new closing: right 0.397 (again leave other 0.13 0.68 0.38), does 0.17 0.54 0.29, TELLS +0.247 | hand led to it and slid off: right 0.445 (0.12 0.82 0.39), does 0.13 0.66 0.21, TELLS +0.353 | eats 0.063 (0.04 0.04 0.11), closings 20.0
+taught how (d40) 4284      ASKED at one look, all lives | a new closing: right 0.330 (again leave other 0.25 0.10 0.64), does 0.27 0.08 0.65, TELLS +0.027 | hand led to it and slid off: right 0.318 (0.28 0.08 0.59), does 0.30 0.07 0.63, TELLS -0.013 | eats 0.059 (0.05 0.01 0.12), closings 19.0
+taught how (d40) 4285      ASKED at one look, all lives | a new closing: right 0.402 (again leave other 0.13 0.63 0.45), does 0.13 0.55 0.31, TELLS +0.210 | hand led to it and slid off: right 0.393 (0.06 0.57 0.55), does 0.07 0.52 0.41, TELLS +0.189 | eats 0.059 (0.03 0.03 0.12), closings 19.0
+   its yoked twin: right at a new closing 0.326, after sliding off 0.324, TELLS -0.028 -0.038, eats 0.051
+as born 4286               ASKED at one look, all lives | a new closing: right 0.495 (again leave other 0.04 0.89 0.56), does 0.05 0.70 0.25, TELLS +0.510 | hand led to it and slid off: right 0.491 (0.05 0.68 0.74), does 0.06 0.55 0.40, TELLS +0.488 | eats 0.098 (0.03 0.08 0.19), closings 26.0
+as born 4283               ASKED at one look, all lives | a new closing: right 0.418 (again leave other 0.30 0.45 0.50), does 0.30 0.29 0.41, TELLS +0.255 | hand led to it and slid off: right 0.440 (0.29 0.55 0.48), does 0.26 0.38 0.36, TELLS +0.273 | eats 0.074 (0.06 0.03 0.13), closings 21.8
+as born 4284               ASKED at one look, all lives | a new closing: right 0.334 (again leave other 0.24 0.04 0.73), does 0.26 0.03 0.71, TELLS +0.032 | hand led to it and slid off: right 0.384 (0.29 0.13 0.74), does 0.26 0.06 0.68, TELLS +0.111 | eats 0.058 (0.04 0.01 0.12), closings 19.4
+as born 4285               ASKED at one look, all lives | a new closing: right 0.377 (again leave other 0.26 0.31 0.56), does 0.24 0.25 0.51, TELLS +0.103 | hand led to it and slid off: right 0.367 (0.09 0.35 0.65), does 0.10 0.31 0.60, TELLS +0.110 | eats 0.052 (0.03 0.02 0.11), closings 18.1
+   89 s
+--- clean codes, no lamp
+hand: finds                ASKED at one look, all lives | a new closing: right 0.992 (again leave other 0.98 1.00 1.00), does 0.33 0.34 0.34, TELLS +1.000 | hand led to it and slid off: right 0.991 (0.97 1.00 1.00), does 0.32 0.34 0.34, TELLS +0.999 | eats 0.403 (0.33 0.45 0.43), closings 84.9
+taught how (d40) 4286      ASKED at one look, all lives | a new closing: right 0.315 (again leave other 0.19 0.18 0.58), does 0.16 0.22 0.62, TELLS -0.094 | hand led to it and slid off: right 0.263 (0.16 0.09 0.54), does 0.19 0.13 0.68, TELLS -0.167 | eats 0.069 (0.04 0.03 0.13), closings 20.8
+taught how (d40) 4283      ASKED at one look, all lives | a new closing: right 0.439 (again leave other 0.25 0.59 0.47), does 0.29 0.41 0.30, TELLS +0.377 | hand led to it and slid off: right 0.394 (0.24 0.50 0.44), does 0.25 0.37 0.38, TELLS +0.193 | eats 0.085 (0.06 0.04 0.16), closings 23.5
+taught how (d40) 4284      ASKED at one look, all lives | a new closing: right 0.300 (again leave other 0.31 0.24 0.35), does 0.33 0.19 0.48, TELLS -0.070 | hand led to it and slid off: right 0.321 (0.25 0.15 0.57), does 0.27 0.11 0.63, TELLS -0.009 | eats 0.080 (0.06 0.03 0.16), closings 22.5
+taught how (d40) 4285      ASKED at one look, all lives | a new closing: right 0.303 (again leave other 0.17 0.60 0.14), does 0.18 0.63 0.19, TELLS -0.077 | hand led to it and slid off: right 0.277 (0.16 0.49 0.18), does 0.17 0.54 0.29, TELLS -0.160 | eats 0.051 (0.03 0.04 0.09), closings 17.2
+   its yoked twin: right at a new closing 0.334, after sliding off 0.333, TELLS -0.005 +0.006, eats 0.060
+as born 4286               ASKED at one look, all lives | a new closing: right 0.320 (again leave other 0.13 0.35 0.47), does 0.16 0.32 0.52, TELLS -0.002 | hand led to it and slid off: right 0.263 (0.12 0.17 0.50), does 0.18 0.18 0.64, TELLS -0.124 | eats 0.069 (0.03 0.02 0.16), closings 20.4
+as born 4283               ASKED at one look, all lives | a new closing: right 0.426 (again leave other 0.24 0.53 0.50), does 0.27 0.37 0.37, TELLS +0.312 | hand led to it and slid off: right 0.380 (0.22 0.46 0.46), does 0.22 0.35 0.43, TELLS +0.142 | eats 0.084 (0.06 0.04 0.15), closings 23.8
+as born 4284               ASKED at one look, all lives | a new closing: right 0.318 (again leave other 0.28 0.22 0.46), does 0.30 0.19 0.51, TELLS -0.011 | hand led to it and slid off: right 0.333 (0.21 0.16 0.63), does 0.22 0.12 0.66, TELLS +0.012 | eats 0.077 (0.05 0.02 0.16), closings 22.2
+as born 4285               ASKED at one look, all lives | a new closing: right 0.352 (again leave other 0.13 0.79 0.13), does 0.13 0.76 0.10, TELLS +0.061 | hand led to it and slid off: right 0.347 (0.11 0.76 0.16), does 0.13 0.73 0.14, TELLS +0.062 | eats 0.056 (0.02 0.06 0.09), closings 18.1
+   135 s
+--- TRUE LOOKS, no lamp
+hand: finds                ASKED at one look, all lives | a new closing: right 0.954 (again leave other 0.89 1.00 0.97), does 0.30 0.36 0.34, TELLS +0.976 | hand led to it and slid off: right 0.949 (0.88 1.00 0.96), does 0.30 0.36 0.34, TELLS +0.968 | eats 0.331 (0.25 0.39 0.36), closings 71.2
+taught how (d40) 4286      ASKED at one look, all lives | a new closing: right 0.320 (again leave other 0.23 0.37 0.36), does 0.23 0.40 0.37, TELLS -0.037 | hand led to it and slid off: right 0.315 (0.23 0.24 0.48), does 0.24 0.23 0.52, TELLS -0.033 | eats 0.061 (0.05 0.03 0.10), closings 19.2
+taught how (d40) 4283      ASKED at one look, all lives | a new closing: right 0.428 (again leave other 0.29 0.55 0.44), does 0.28 0.41 0.31, TELLS +0.269 | hand led to it and slid off: right 0.389 (0.31 0.49 0.37), does 0.28 0.40 0.32, TELLS +0.120 | eats 0.072 (0.07 0.05 0.10), closings 21.4
+taught how (d40) 4284      ASKED at one look, all lives | a new closing: right 0.301 (again leave other 0.24 0.27 0.40), does 0.28 0.24 0.48, TELLS -0.036 | hand led to it and slid off: right 0.332 (0.21 0.20 0.59), does 0.22 0.14 0.64, TELLS +0.017 | eats 0.061 (0.05 0.03 0.10), closings 19.6
+taught how (d40) 4285      ASKED at one look, all lives | a new closing: right 0.331 (again leave other 0.16 0.68 0.15), does 0.15 0.67 0.19, TELLS -0.027 | hand led to it and slid off: right 0.328 (0.17 0.57 0.24), does 0.17 0.56 0.27, TELLS -0.028 | eats 0.048 (0.04 0.04 0.06), closings 16.5
+   its yoked twin: right at a new closing 0.317, after sliding off 0.318, TELLS -0.030 -0.035, eats 0.049
+as born 4286               ASKED at one look, all lives | a new closing: right 0.341 (again leave other 0.19 0.44 0.40), does 0.20 0.43 0.37, TELLS +0.039 | hand led to it and slid off: right 0.345 (0.22 0.30 0.51), does 0.22 0.27 0.51, TELLS +0.033 | eats 0.064 (0.05 0.03 0.10), closings 20.0
+as born 4283               ASKED at one look, all lives | a new closing: right 0.385 (again leave other 0.30 0.48 0.38), does 0.30 0.39 0.30, TELLS +0.159 | hand led to it and slid off: right 0.359 (0.27 0.48 0.33), does 0.28 0.39 0.33, TELLS +0.098 | eats 0.076 (0.07 0.06 0.10), closings 22.3
+as born 4284               ASKED at one look, all lives | a new closing: right 0.327 (again leave other 0.27 0.25 0.46), does 0.29 0.23 0.48, TELLS +0.007 | hand led to it and slid off: right 0.330 (0.21 0.19 0.59), does 0.23 0.17 0.60, TELLS +0.017 | eats 0.060 (0.05 0.03 0.10), closings 19.4
+as born 4285               ASKED at one look, all lives | a new closing: right 0.337 (again leave other 0.15 0.71 0.15), does 0.13 0.71 0.16, TELLS -0.018 | hand led to it and slid off: right 0.347 (0.11 0.75 0.18), does 0.12 0.70 0.18, TELLS +0.049 | eats 0.051 (0.04 0.06 0.06), closings 17.2
+   180 s
+2026-12-30 10:07:52 ends after 180 s

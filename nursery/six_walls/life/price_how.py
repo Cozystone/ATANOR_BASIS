@@ -1,0 +1,18 @@
+"""12-30 09:47, seat life.  What the family with the lead's three ways of the hand (again p3, nothing r2, another o2 ; rooms/home_move.py) pays to hands without a brain that have her senses: a glass looks as ever, only sliding off tells.  They are told which thing feeds.
+  knows    after the first slide does what the law of the house asks       keeps   begins with what opened the last one, then the others in an order of its own       round   always the same order of its own       habit p r o   always the one, three looks at a time, for ever
+  python price_how.py LIVES LOOKS     (MOVE='HOUSES=..' LOAD='..')"""
+import sys, os; D_ = os.path.dirname(os.path.abspath(__file__)); os.environ['CUDA_VISIBLE_DEVICES'] = '-1'; os.chdir('WORK/nursery'); av = sys.argv[1:]; sys.path[:0] = ['fast9', '.', 'body', D_ + '/rooms']; sys.argv = ['x', '-']
+import torch, plain_5, infant2 as I, home_room as H, home_move as M; torch.set_num_threads(2); from infant2 import K
+n, T = int(av[0]), int(av[1]); NAMES = M.Move.HOUSES.split(','); FAM = sorted({M.house(x)[0] for x in NAMES} - {0, 2}); F_, R_, X_ = 0, 1, 2; SEQ = {1: (F_, F_, F_), 3: (R_, R_, F_), 4: (X_, X_, F_)}; seq = torch.zeros(5, 3, dtype=torch.long)
+for k, v in SEQ.items(): seq[k] = torch.tensor(v)
+def live(how, seed=4):
+    M.Move.BLOCK = True; w = M.Move(n, torch.Generator().manual_seed(seed), True); w.floor, w.harm = .2, 1.; i = torch.arange(n); z = lambda: torch.zeros(n, dtype=torch.long); known, k, at, last, R, slid1 = z().bool(), z(), z(), z() - 1, [], z(); own = torch.tensor(FAM)[torch.rand(n, len(FAM), generator=torch.Generator().manual_seed(5)).argsort(1)]; W1, nth = torch.zeros(n, 60), z()
+    for t in range(T):
+        w.sense(); food = w.role.argmin(1); law = w.num[:, 0].long(); order = own if how != 'keeps' else torch.where((last >= 0)[:, None], torch.cat([last[:, None], torch.stack([torch.cat([o[o != l], o[o == l][:0]]) if False else o for o, l in zip(own[:0], last[:0])]) if False else own], 1)[:, :len(FAM) + 1], torch.cat([own[:, :1], own], 1)); cur = law if how == 'knows' else torch.full((n,), int(how[-1])) if how[:5] == 'habit' else order[i, k % order.shape[1]]; mv = seq[cur, at]
+        other = (w.role == 1).float().argmax(1) if False else (food + 1) % 3; pos = lambda thing: (w.o == thing[:, None]).float().argmax(1); a = torch.where(known, torch.where(mv == F_, pos(food), torch.where(mv == R_, 3, pos(other))), torch.where(w.store < .9, pos(food), 3))
+        W1[i, nth.clamp(max=59)] += (known & w.under[i, food]).float(); w.hear(torch.zeros(n), torch.zeros(n, 8)); o0 = w.shuts.clone(); cov = w.under[i, food]; w.step(a); ate = (w.met == food) & (a < K); slip = cov & (a == pos(food)) if False else cov & (a < K) & (w.met < 0)
+        nk = known & ~ate; tested = nk & (at == 2); k = torch.where(tested, k + 1, k); last = torch.where(ate & known, cur, last); at = torch.where(nk, torch.where(tested, 0, at + 1), 0); fresh = slip & ~known; known = (nk | fresh); at = torch.where(fresh, 0, at); k = torch.where(ate, 0, k); nth = nth + (w.shuts > o0).long(); R.append(I.whole(w.store).clone())
+    return torch.stack(R), w, W1
+m = n // len(NAMES); n = m * len(NAMES); print('LOAD', os.environ.get('LOAD', ''), '| MOVE', os.environ.get('MOVE', ''), '| lives a house', m, 'looks', T)
+for how in ('knows', 'keeps', 'round', *[f'habit{x}' for x in FAM]):
+    R, w, W1 = live(how); q = R[T // 4:].mean(0).view(len(NAMES), m); print(f"{how:8s} whole {float(q.mean()):.3f} | " + ' '.join('%.3f' % float(x.mean()) for x in q) + f" | glasses in a hundred looks {float(w.shuts.float().mean()) / T * 100:.1f} | a glass waits after the first slide, 1st {float(W1[:, 0].mean()):.1f}, 5th to 12th {float(W1[:, 4:12].mean()):.1f}", flush=True)

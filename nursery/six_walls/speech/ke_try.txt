@@ -1,0 +1,15 @@
+room: waiting, place 6 of 6 (99 of 117 GB committed, card 9.9 GB)
+room: waiting, place 1 of 8 (103 of 117 GB committed, card 0.0 GB)
+room: in (103 of 117 GB committed, card 0.0 GB, need 1.8/0)
+10:08:02 kinds, given once | the plain brain | 8 lives a brain and home, 2 things an age, dice 5, belly 0.4 | homes 빛
+빛 4286                   | fed once 0.63 0.45 0.60 (goes to either 0.86) | called 0.45 0.52 0.55 (goes to either 0.53) | not called 0.38 0.49 0.64 (goes to either 0.57) | named 0 5 20 | eats 0.14 whole 0.61
+빛 4283                   | fed once 0.53 0.54 0.46 (goes to either 0.82) | called 0.58 0.56 0.67 (goes to either 0.65) | not called 0.60 0.59 0.58 (goes to either 0.64) | named 0 4 19 | eats 0.27 whole 0.76
+빛 4284                   | fed once 0.45 0.53 0.60 (goes to either 0.90) | called 0.51 0.71 0.58 (goes to either 0.62) | not called 0.51 0.75 0.59 (goes to either 0.59) | named 0 5 20 | eats 0.33 whole 0.82
+빛 4285                   | fed once 0.50 0.41 0.41 (goes to either 0.97) | called 0.50 0.41 0.41 (goes to either 0.69) | not called 0.51 0.35 0.46 (goes to either 0.70) | named 0 5 19 | eats 0.26 whole 0.75
+1 s
+10:08:06 kinds, given once | the joined brain pair_three | 8 lives a brain and home, 2 things an age, dice 5, belly 0.4 | homes 빛
+빛 4286                   | fed once 0.56 0.41 0.57 (goes to either 0.89) | called 0.43 0.47 0.66 (goes to either 0.57) | not called 0.38 0.48 0.70 (goes to either 0.56) | named 0 5 20 | eats 0.17 whole 0.66
+빛 4283                   | fed once 0.54 0.54 0.43 (goes to either 0.82) | called 0.59 0.56 0.66 (goes to either 0.63) | not called 0.60 0.63 0.56 (goes to either 0.60) | named 0 4 18 | eats 0.30 whole 0.77
+빛 4284                   | fed once 0.45 0.52 0.60 (goes to either 0.91) | called 0.51 0.73 0.64 (goes to either 0.55) | not called 0.51 0.78 0.69 (goes to either 0.56) | named 0 5 19 | eats 0.31 whole 0.78
+빛 4285                   | fed once 0.49 0.44 0.36 (goes to either 0.97) | called 0.50 0.40 0.40 (goes to either 0.64) | not called 0.51 0.34 0.38 (goes to either 0.69) | named 0 5 19 | eats 0.26 whole 0.75
+2 s

@@ -1,0 +1,11 @@
+2026-12-30 09:57:25 begins
+half height 0.026
+check of the places: a found thing is seen this far (dots, median, .95) from where its pose says [3.6 9.3]
+diary 29 (128, 80, 3, 8) | places seen 0.958, kept but not seen 0.026; there something truly stands 0.262
+   and it is the thing last seen there 0.312
+   a thing is found at 0.799 of the looks
+diary 37 (192, 80, 3, 8) | places seen 0.961, kept but not seen 0.019; there something truly stands 0.287
+   and it is the thing last seen there 0.274
+   a thing is found at 0.841 of the looks
+written (64, 400, 3, 8)
+2026-12-30 09:57:28 ends after 3 s

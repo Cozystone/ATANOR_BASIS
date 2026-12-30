@@ -1,0 +1,150 @@
+2026-12-30 09:57:28 begins
+--- tables: unseen 상   eats  brought full | stays again left | rests
+   hand: lot                                 0.288 0.192 0.521 | 0.33 0.34 0.33 | 0.00
+   hand: note                                0.528 0.467 0.760 | 0.91 0.08 0.43 | 0.00
+   hand: names                               0.663 0.616 0.866 | 1.00 0.00 1.00 | 0.00
+   hand: knows                               0.696 0.666 0.898 | 1.00 0.00 0.67 | 0.00
+after 0.12 of a day | 60 s
+   A the table, at the start                 0.537 0.494 0.784 | 0.96 0.16 0.53 | 0.07
+   A the table, now                          0.542 0.500 0.788 | 0.96 0.15 0.55 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.58 0.56 | now 0.27 0.47 0.54 0.58 0.57
+        eats more by birth +0.012 +0.006 +0.005 -0.002 | again 0.21 0.16 0.10 0.14 | left 0.55 0.56 0.61 0.48 | eats 0.489 0.561 0.571 0.548
+   B clean codes, at the start               0.540 0.498 0.786 | 0.96 0.16 0.53 | 0.07
+   B clean codes, now                        0.545 0.504 0.790 | 0.96 0.14 0.54 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.58 0.56 | now 0.28 0.48 0.55 0.58 0.57
+        eats more by birth +0.012 +0.007 -0.002 +0.004 | again 0.18 0.14 0.09 0.14 | left 0.54 0.56 0.55 0.50 | eats 0.499 0.570 0.564 0.549
+   C table, food by lot, at the start        0.534 0.492 0.781 | 0.96 0.17 0.53 | 0.07
+   C table, food by lot, now                 0.535 0.492 0.784 | 0.96 0.16 0.51 | 0.07
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.57 0.56 | now 0.27 0.48 0.54 0.57 0.56
+        eats more by birth -0.004 +0.004 +0.006 -0.001 | again 0.26 0.11 0.14 0.15 | left 0.48 0.55 0.55 0.49 | eats 0.464 0.565 0.568 0.543
+   D home first, then table, at the start    0.548 0.505 0.791 | 0.96 0.16 0.55 | 0.06
+   D home first, then table, now             0.550 0.509 0.792 | 0.96 0.14 0.57 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.28 0.48 0.55 0.58 0.57 | now 0.28 0.48 0.55 0.58 0.57
+        eats more by birth -0.004 +0.007 +0.008 -0.002 | again 0.19 0.13 0.11 0.12 | left 0.55 0.62 0.59 0.52 | eats 0.499 0.569 0.567 0.564
+after 0.24 of a day | 88 s
+   A the table, at the start                 0.537 0.494 0.784 | 0.96 0.16 0.53 | 0.07
+   A the table, now                          0.546 0.503 0.791 | 0.96 0.14 0.56 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.58 0.56 | now 0.27 0.48 0.54 0.58 0.57
+        eats more by birth +0.019 +0.007 +0.006 +0.004 | again 0.19 0.14 0.09 0.14 | left 0.55 0.57 0.62 0.48 | eats 0.496 0.562 0.572 0.555
+   B clean codes, at the start               0.540 0.498 0.786 | 0.96 0.16 0.53 | 0.07
+   B clean codes, now                        0.550 0.507 0.792 | 0.96 0.14 0.53 | 0.05
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.58 0.56 | now 0.28 0.49 0.55 0.59 0.57
+        eats more by birth +0.025 +0.009 +0.002 +0.004 | again 0.19 0.13 0.09 0.14 | left 0.52 0.57 0.57 0.48 | eats 0.512 0.572 0.568 0.548
+   C table, food by lot, at the start        0.534 0.492 0.781 | 0.96 0.17 0.53 | 0.07
+   C table, food by lot, now                 0.528 0.485 0.782 | 0.96 0.17 0.50 | 0.07
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.57 0.56 | now 0.27 0.47 0.53 0.57 0.55
+        eats more by birth -0.032 +0.005 +0.006 -0.002 | again 0.27 0.13 0.12 0.14 | left 0.44 0.53 0.54 0.49 | eats 0.435 0.566 0.569 0.542
+   D home first, then table, at the start    0.548 0.505 0.791 | 0.96 0.16 0.55 | 0.06
+   D home first, then table, now             0.553 0.511 0.793 | 0.96 0.13 0.58 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.28 0.48 0.55 0.58 0.57 | now 0.29 0.48 0.55 0.59 0.58
+        eats more by birth -0.000 +0.012 +0.008 +0.001 | again 0.19 0.12 0.09 0.12 | left 0.56 0.63 0.62 0.50 | eats 0.502 0.575 0.567 0.567
+after 0.48 of a day | 121 s
+   A the table, at the start                 0.537 0.494 0.784 | 0.96 0.16 0.53 | 0.07
+   A the table, now                          0.549 0.507 0.794 | 0.96 0.13 0.57 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.58 0.56 | now 0.27 0.48 0.55 0.58 0.58
+        eats more by birth +0.022 +0.013 +0.010 +0.003 | again 0.18 0.11 0.08 0.15 | left 0.57 0.61 0.64 0.47 | eats 0.499 0.568 0.576 0.554
+   B clean codes, at the start               0.540 0.498 0.786 | 0.96 0.16 0.53 | 0.07
+   B clean codes, now                        0.557 0.513 0.795 | 0.96 0.12 0.55 | 0.04
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.58 0.56 | now 0.28 0.49 0.56 0.59 0.58
+        eats more by birth +0.043 +0.011 +0.006 +0.008 | again 0.15 0.11 0.09 0.13 | left 0.54 0.58 0.59 0.49 | eats 0.529 0.574 0.572 0.553
+   C table, food by lot, at the start        0.534 0.492 0.781 | 0.96 0.17 0.53 | 0.07
+   C table, food by lot, now                 0.528 0.485 0.781 | 0.96 0.18 0.47 | 0.07
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.57 0.56 | now 0.28 0.47 0.54 0.56 0.55
+        eats more by birth -0.033 +0.000 +0.008 +0.002 | again 0.31 0.14 0.13 0.14 | left 0.40 0.49 0.53 0.47 | eats 0.435 0.561 0.571 0.546
+   D home first, then table, at the start    0.548 0.505 0.791 | 0.96 0.16 0.55 | 0.06
+   D home first, then table, now             0.554 0.513 0.794 | 0.96 0.13 0.57 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.28 0.48 0.55 0.58 0.57 | now 0.29 0.48 0.56 0.59 0.58
+        eats more by birth +0.001 +0.009 +0.011 +0.003 | again 0.22 0.11 0.07 0.12 | left 0.53 0.62 0.63 0.51 | eats 0.504 0.572 0.570 0.569
+after 0.96 of a day | 155 s
+   A the table, at the start                 0.537 0.494 0.784 | 0.96 0.16 0.53 | 0.07
+   A the table, now                          0.554 0.512 0.797 | 0.96 0.11 0.59 | 0.05
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.58 0.56 | now 0.28 0.49 0.55 0.59 0.58
+        eats more by birth +0.026 +0.018 +0.013 +0.012 | again 0.16 0.08 0.07 0.12 | left 0.57 0.64 0.65 0.49 | eats 0.503 0.573 0.579 0.563
+   B clean codes, at the start               0.540 0.498 0.786 | 0.96 0.16 0.53 | 0.07
+   B clean codes, now                        0.556 0.513 0.795 | 0.96 0.11 0.55 | 0.04
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.58 0.56 | now 0.29 0.49 0.56 0.59 0.58
+        eats more by birth +0.037 +0.010 +0.006 +0.011 | again 0.14 0.09 0.10 0.11 | left 0.52 0.61 0.57 0.50 | eats 0.524 0.573 0.572 0.556
+   C table, food by lot, at the start        0.534 0.492 0.781 | 0.96 0.17 0.53 | 0.07
+   C table, food by lot, now                 0.525 0.478 0.773 | 0.95 0.23 0.43 | 0.06
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.27 0.47 0.54 0.57 0.56 | now 0.28 0.48 0.53 0.57 0.54
+        eats more by birth -0.033 -0.010 +0.006 +0.001 | again 0.42 0.18 0.14 0.18 | left 0.33 0.43 0.51 0.47 | eats 0.435 0.551 0.569 0.545
+   D home first, then table, at the start    0.548 0.505 0.791 | 0.96 0.16 0.55 | 0.06
+   D home first, then table, now             0.557 0.515 0.796 | 0.96 0.12 0.58 | 0.05
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.28 0.48 0.55 0.58 0.57 | now 0.29 0.49 0.56 0.59 0.58
+        eats more by birth +0.011 +0.016 +0.012 -0.001 | again 0.20 0.09 0.06 0.13 | left 0.54 0.67 0.65 0.49 | eats 0.513 0.578 0.570 0.565
+LINE 6, rise in eating over their own start, mean of the first parts, by birth: A +0.017 +0.008 +0.007 +0.002 | D -0.001 +0.009 +0.009 +0.001 | B +0.027 +0.009 +0.002 +0.005 | C -0.023 +0.003 +0.007 -0.000
+--- tables: see 맑   eats  brought full | stays again left | rests
+   hand: lot                                 0.318 0.212 0.549 | 0.33 0.33 0.33 | 0.00
+   hand: note                                0.659 0.609 0.868 | 0.96 0.03 0.48 | 0.00
+   hand: names                               0.750 0.716 0.938 | 1.00 0.00 1.00 | 0.00
+   hand: knows                               0.795 0.769 0.961 | 1.00 0.00 0.61 | 0.00
+after 0.12 of a day | 224 s
+   A the table, at the start                 0.760 0.730 0.943 | 1.00 0.03 0.89 | 0.01
+   A the table, now                          0.760 0.730 0.942 | 1.00 0.03 0.90 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.47 0.74 0.78 0.78 0.78 | now 0.47 0.74 0.78 0.78 0.78
+        eats more by birth -0.000 +0.000 +0.001 +0.000 | again 0.03 0.04 0.02 0.03 | left 0.85 0.91 0.93 0.90 | eats 0.749 0.763 0.764 0.763
+   B clean codes, at the start               0.758 0.727 0.942 | 1.00 0.03 0.90 | 0.02
+   B clean codes, now                        0.761 0.731 0.944 | 1.00 0.02 0.90 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.46 0.74 0.78 0.78 0.78 | now 0.47 0.75 0.78 0.79 0.78
+        eats more by birth +0.009 +0.003 +0.002 +0.001 | again 0.02 0.03 0.01 0.04 | left 0.84 0.93 0.94 0.91 | eats 0.753 0.761 0.769 0.762
+   C table, food by lot, at the start        0.760 0.730 0.943 | 1.00 0.03 0.90 | 0.01
+   C table, food by lot, now                 0.761 0.731 0.944 | 1.00 0.02 0.89 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.47 0.74 0.78 0.78 0.78 | now 0.48 0.75 0.78 0.78 0.78
+        eats more by birth +0.002 +0.003 -0.000 +0.000 | again 0.03 0.02 0.02 0.03 | left 0.82 0.92 0.91 0.91 | eats 0.749 0.767 0.765 0.763
+   D home first, then table, at the start    0.760 0.730 0.942 | 1.00 0.02 0.88 | 0.01
+   D home first, then table, now             0.763 0.733 0.944 | 1.00 0.02 0.90 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.48 0.74 0.78 0.78 0.78 | now 0.48 0.74 0.78 0.79 0.78
+        eats more by birth +0.003 +0.005 +0.003 +0.000 | again 0.02 0.02 0.01 0.02 | left 0.88 0.91 0.91 0.90 | eats 0.755 0.763 0.765 0.768
+after 0.24 of a day | 252 s
+   A the table, at the start                 0.760 0.730 0.943 | 1.00 0.03 0.89 | 0.01
+   A the table, now                          0.761 0.731 0.943 | 1.00 0.02 0.90 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.47 0.74 0.78 0.78 0.78 | now 0.47 0.74 0.78 0.78 0.78
+        eats more by birth +0.004 +0.002 +0.002 +0.000 | again 0.02 0.03 0.01 0.03 | left 0.85 0.93 0.93 0.89 | eats 0.754 0.765 0.764 0.763
+   B clean codes, at the start               0.758 0.727 0.942 | 1.00 0.03 0.90 | 0.02
+   B clean codes, now                        0.763 0.733 0.944 | 1.00 0.02 0.91 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.46 0.74 0.78 0.78 0.78 | now 0.48 0.75 0.78 0.79 0.78
+        eats more by birth +0.012 +0.004 +0.003 +0.002 | again 0.02 0.03 0.01 0.04 | left 0.83 0.94 0.95 0.91 | eats 0.756 0.762 0.769 0.763
+   C table, food by lot, at the start        0.760 0.730 0.943 | 1.00 0.03 0.90 | 0.01
+   C table, food by lot, now                 0.759 0.730 0.944 | 1.00 0.02 0.89 | 0.02
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.47 0.74 0.78 0.78 0.78 | now 0.48 0.75 0.78 0.78 0.78
+        eats more by birth -0.006 +0.003 +0.000 +0.000 | again 0.03 0.02 0.02 0.03 | left 0.81 0.92 0.91 0.91 | eats 0.741 0.767 0.765 0.763
+   D home first, then table, at the start    0.760 0.730 0.942 | 1.00 0.02 0.88 | 0.01
+   D home first, then table, now             0.763 0.734 0.944 | 1.00 0.02 0.91 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.48 0.74 0.78 0.78 0.78 | now 0.48 0.75 0.78 0.79 0.78
+        eats more by birth +0.004 +0.006 +0.002 +0.001 | again 0.01 0.02 0.01 0.02 | left 0.88 0.92 0.93 0.91 | eats 0.755 0.765 0.765 0.768
+after 0.48 of a day | 278 s
+   A the table, at the start                 0.760 0.730 0.943 | 1.00 0.03 0.89 | 0.01
+   A the table, now                          0.762 0.732 0.943 | 1.00 0.02 0.90 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.47 0.74 0.78 0.78 0.78 | now 0.47 0.74 0.78 0.78 0.78
+        eats more by birth +0.004 +0.004 +0.001 -0.000 | again 0.02 0.02 0.01 0.04 | left 0.86 0.94 0.93 0.89 | eats 0.754 0.767 0.763 0.763
+   B clean codes, at the start               0.758 0.727 0.942 | 1.00 0.03 0.90 | 0.02
+   B clean codes, now                        0.765 0.735 0.945 | 1.00 0.02 0.92 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.46 0.74 0.78 0.78 0.78 | now 0.49 0.76 0.78 0.79 0.78
+        eats more by birth +0.016 +0.007 +0.004 +0.003 | again 0.02 0.02 0.01 0.02 | left 0.87 0.94 0.95 0.90 | eats 0.760 0.765 0.770 0.764
+   C table, food by lot, at the start        0.760 0.730 0.943 | 1.00 0.03 0.90 | 0.01
+   C table, food by lot, now                 0.758 0.728 0.943 | 1.00 0.03 0.88 | 0.02
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.47 0.74 0.78 0.78 0.78 | now 0.48 0.75 0.78 0.78 0.78
+        eats more by birth -0.008 +0.002 -0.000 +0.000 | again 0.04 0.02 0.02 0.03 | left 0.77 0.92 0.91 0.91 | eats 0.738 0.766 0.765 0.763
+   D home first, then table, at the start    0.760 0.730 0.942 | 1.00 0.02 0.88 | 0.01
+   D home first, then table, now             0.763 0.733 0.944 | 1.00 0.02 0.90 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.48 0.74 0.78 0.78 0.78 | now 0.48 0.75 0.78 0.79 0.78
+        eats more by birth +0.000 +0.007 +0.003 +0.001 | again 0.03 0.02 0.01 0.03 | left 0.83 0.93 0.92 0.91 | eats 0.752 0.765 0.766 0.768
+after 0.96 of a day | 306 s
+   A the table, at the start                 0.760 0.730 0.943 | 1.00 0.03 0.89 | 0.01
+   A the table, now                          0.764 0.734 0.944 | 1.00 0.02 0.91 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.47 0.74 0.78 0.78 0.78 | now 0.48 0.75 0.78 0.79 0.79
+        eats more by birth +0.006 +0.005 +0.004 +0.001 | again 0.02 0.02 0.01 0.03 | left 0.85 0.95 0.93 0.89 | eats 0.756 0.768 0.766 0.764
+   B clean codes, at the start               0.758 0.727 0.942 | 1.00 0.03 0.90 | 0.02
+   B clean codes, now                        0.767 0.737 0.946 | 1.00 0.02 0.92 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.46 0.74 0.78 0.78 0.78 | now 0.50 0.77 0.78 0.79 0.79
+        eats more by birth +0.021 +0.008 +0.006 +0.003 | again 0.01 0.02 0.01 0.02 | left 0.86 0.95 0.95 0.91 | eats 0.766 0.766 0.772 0.764
+   C table, food by lot, at the start        0.760 0.730 0.943 | 1.00 0.03 0.90 | 0.01
+   C table, food by lot, now                 0.755 0.724 0.941 | 1.00 0.04 0.85 | 0.02
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.47 0.74 0.78 0.78 0.78 | now 0.49 0.75 0.77 0.78 0.77
+        eats more by birth -0.021 +0.001 -0.001 +0.000 | again 0.08 0.03 0.02 0.03 | left 0.71 0.89 0.91 0.89 | eats 0.726 0.765 0.764 0.763
+   D home first, then table, at the start    0.760 0.730 0.942 | 1.00 0.02 0.88 | 0.01
+   D home first, then table, now             0.764 0.735 0.944 | 1.00 0.02 0.91 | 0.01
+        how soon into a new table (looks 1-4, 5-8, 9-16, 17-32, 33-64): at the start 0.48 0.74 0.78 0.78 0.78 | now 0.49 0.75 0.78 0.79 0.78
+        eats more by birth +0.006 +0.008 +0.004 -0.000 | again 0.03 0.02 0.01 0.03 | left 0.86 0.94 0.93 0.88 | eats 0.757 0.766 0.766 0.767
+LINE 6, rise in eating over their own start, mean of the first parts, by birth: A +0.003 +0.002 +0.001 -0.000 | D +0.002 +0.006 +0.003 +0.001 | B +0.012 +0.005 +0.003 +0.002 | C -0.004 +0.003 -0.000 +0.000
+2026-12-30 10:02:34 ends after 306 s

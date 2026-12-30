@@ -1,0 +1,8 @@
+room: waiting, place 5 of 5 (113 of 117 GB committed, card 14.8 GB)
+room: in (110 of 117 GB committed, card 0.0 GB, need 2/0)
+10:09:54 house 1 of 2 lived, 4 s
+10:09:56 house 2 of 2 lived, 5 s
+2026-12-30 10:09:56 | 8 lives a brain and kind, 2 houses of 160 looks, 3 houses: n1/o1,p3/o1,q8/o1 | LOAD SHARE=.75 LONG=60 ONCE=0 BUSY=4 | dice 5 | 5 s
+brain | FIRST HOUR, looks a glass costs (+-) ; by law | she opens | USE OF THE HOUSE, looks (+-) ; by law ; in glasses opened | INSIDE THE HOUSE: first two -> 17 to 24, down by (+-) ; dealt: down by (+-) | whole kept, dealt | words a look | TRIES AGAIN after a pushing house less after a house of peace: inside (+-) ; at the first glass of the next house (+-)
+4286                     |  51.1 (+-1.8) ; 43.4 50.6 59.3 | 0.17 |  +4.3 (+-4.4) ; +4.5 +10.4 -2.1 ; above 0 in 2 of 3 ; +0.072 | 55.4 -> nan, +nan (+-nan) ; +nan (+-nan) | 0.574 0.615 | 0.101 | +0.092 (+-0.141) ; +nan (+-nan)
+
