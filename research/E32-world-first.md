@@ -2625,3 +2625,10 @@ What hurts when silenced says that this brain grew leaning on it, no more ; whet
 - One sheet that writes everything apart is closed: it had lost on 12-24.
 - What a wider eye tells (maker, 1,731 real film pieces, nothing learnt): with her eight numbers 58 % of pairs of different things look nearly the same.  Known again among three: eight .72, eight and twenty-four from the founder's own eye organ .86 ; painted all one colour .36 against .85.  It is built for her body, with no school of its own.
 - **Ga agrees with the one main line and objects to two things ; both taken.**  ① Switching learning on is half of it: for days her home has held three things and three names, so there is nothing to learn.  From that day one new thing a day comes into the home.  ② The limit of twelve parts is ours and shall not hold it up ; the founder decides with the table in hand.  Ga's first line of direction: *what has changed for her: nothing.*
+
+## 2026-12-30 13:28-22:45 KST: stopped, and the frame turned over
+- **The founder stopped everything** and asked whether this was reward hacking.  Answer given: in shape, yes.  The work had moved to small problems that gave scores ; the home child's brain had not changed since 12-26 ; the exams, lines and readings were all ours.  No number was made up.
+- The two new eyes (eight numbers, 12-23 ; the wide eye, 12-30) were mine and never asked for.  The founder's newborn eye is the eye.
+- Closed without a claim: a guide for the moving test opened the door in four of four births, but only in homes they had lived in, where a fixed sequence would do as much.  The four copies' first night: childhood kept (+.004 +.001 +.001 -.000), the night's passing-on worse in one of four (.44 to .65) ; two of the three lines were never read.
+- **The founder's yes to a new frame:** the principles of learning from life, the manner of living fit for an AI.  A new child is the main line ; the home child lives on as it is.
+- Stage 1 is written down with its lines, a closed exam made by others, and a give-up day before anything was read: [newborn/STAGE1.md](newborn/STAGE1.md).  Code: [newborn/code](newborn/code).

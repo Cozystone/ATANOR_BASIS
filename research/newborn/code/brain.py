@@ -1,0 +1,92 @@
+"""The new child's brain, first form (2026-12-30).  One net, everything from chance, nothing learnt elsewhere.
+Principle from life: foresee what will be seen and heard next, and mend by what came.  One mood goes on from look to look and is never emptied.
+Manner of an AI: one brain, many lives side by side.
+  eye    the founder's newborn eye as it is (RetinaGPU, newborn=True): a sharp middle and four wider, coarser rings, each a picture that keeps its places; its jumps are the child's own first acts, so foresight is told where its own eye will be.
+  ear    64 bands of a cochlea-like scale, 20 slices a look, kept in eight places (when x low/high).
+  body   four places kept free from the first day for its own joints, touch, insides (empty in film).
+  inner  twelve places tied to no sense, whose activity only goes on.
+  mood   every place has its own activity, carried by gates (the recurrent form of RVM, arXiv 2512.13684); this is activity, not a store: what is kept is only in the links.
+  foresight  from the mood alone, a chosen while ahead (.2 to 2.8 s), draw the next look and sound; half of the time a few places of what comes are shown (ZWM, arXiv 2604.10333).
+Each sense is weighed by how much it changes by itself, so that no sense drowns another (12-28).
+Given by the designer: the eye, the ear's scale, the places, the whiles, the size.  Not given: any name, any thing, any right answer."""
+import sys, torch, torch.nn as nn, torch.nn.functional as F
+sys.path.insert(0,'D:/ATANOR-experiments/2026-09-19/developmental-research/atanor_os/emerge')
+D=384; NE,NA,NB,NI=80,8,4,12; NS=NE+NA; AHEAD=(1,2,4,8,14)
+class Norm(nn.LayerNorm):      # the same, without going back to full precision
+    def forward(s,x):
+        with torch.autocast('cuda',enabled=False): return F.layer_norm(x,s.normalized_shape,s.weight.to(x.dtype),s.bias.to(x.dtype),s.eps)
+class Att(nn.Module):
+    def __init__(s,d,h=6): super().__init__(); s.h=h; s.q,s.kv,s.o=nn.Linear(d,d),nn.Linear(d,2*d),nn.Linear(d,d)
+    def forward(s,x,y=None):
+        y=x if y is None else y; B,N,d=x.shape; f=lambda z:z.view(B,-1,s.h,d//s.h).transpose(1,2); k,v=s.kv(y).chunk(2,-1); return s.o(F.scaled_dot_product_attention(f(s.q(x)),f(k),f(v)).transpose(1,2).reshape(B,N,d))
+class Block(nn.Module):
+    def __init__(s,d,cross=False):
+        super().__init__(); s.a,s.n1,s.n2=Att(d),Norm(d),Norm(d); s.m=nn.Sequential(nn.Linear(d,4*d),nn.GELU(),nn.Linear(4*d,d)); s.c=Att(d) if cross else None
+        if cross: s.n3=Norm(d)
+    def forward(s,x,y=None):
+        if s.c is not None: x=x+s.c(s.n3(x),y)
+        x=x+s.a(s.n1(x)); return x+s.m(s.n2(x))
+def wave(x,k): f=2.**torch.arange(k,device=x.device)*torch.pi; x=x[...,None]*f; return torch.cat([x.sin(),x.cos()],-1).flatten(-2)
+class Brain(nn.Module):
+    def __init__(s,enc=4,core=4,fore=4):
+        super().__init__(); s.eye=nn.ModuleList(nn.Linear(96,D) for _ in range(5)); s.ear=nn.ModuleList(nn.Linear(160,D) for _ in range(2)); s.gaze=nn.Linear(16,D); s.body=nn.Parameter(torch.randn(NB,D)*.02); s.inner=nn.Parameter(torch.randn(NI,D)*.02)
+        s.pos=nn.Parameter(torch.randn(NS+1+NB,D)*.02); s.none=nn.Parameter(torch.randn(2,D)*.02)
+        s.enc=nn.ModuleList(Block(D) for _ in range(enc)); s.en=Norm(D)
+        s.core=nn.ModuleList(Block(D,True) for _ in range(core)); s.hn,s.sn=Norm(D),Norm(D); s.gu,s.gr=nn.Linear(2*D,D),nn.Linear(2*D,D)
+        s.blank=nn.Parameter(torch.randn(NS,D)*.02); s.when=nn.Linear(16,D); s.fore=nn.ModuleList(Block(D,True) for _ in range(fore)); s.fn,s.kn=Norm(D),Norm(D)
+        s.stay=nn.Parameter(torch.ones(5,len(AHEAD))); s.see=nn.ModuleList(nn.Linear(D,48) for _ in range(5)); s.hear=nn.ModuleList(nn.Linear(D,160) for _ in range(2)); s.own=nn.Sequential(nn.Linear(D,2*D),nn.GELU(),nn.Linear(2*D,D))
+        nn.init.constant_(s.gu.bias,-1.)
+    # -- what the senses hand over, cut into places
+    @staticmethod
+    def cut_eye(r):      # B 27 16 16 -> B 80 96  (colours 48, then the strongest colour of the ring 48)
+        B=r.shape[0]; c=r[:,:15].view(B,5,3,16,16); p=torch.cat([torch.zeros_like(c[:,:1]),r[:,15:].view(B,4,3,16,16)],1); f=lambda z:z.unfold(3,4,4).unfold(4,4,4).permute(0,1,3,4,2,5,6).reshape(B,80,48); return torch.cat([f(c),f(p)],2)
+    @staticmethod
+    def cut_ear(a): B=a.shape[0]; return a.view(B,4,5,2,32).permute(0,3,1,2,4).reshape(B,8,160)      # B 20 64 -> low x 4 whiles, high x 4 whiles
+    def lay(s,e,a): return torch.cat([torch.cat([f(e[:,16*i:16*i+16]) for i,f in enumerate(s.eye)],1),torch.cat([f(a[:,4*i:4*i+4]) for i,f in enumerate(s.ear)],1)],1)
+    def sense(s,e,a,g,shut=None,deaf=None):      # B looks at once -> B 93 D
+        x=s.lay(e*2-1,a)
+        if shut is not None: x=torch.cat([torch.where(shut[:,None,None],s.none[0].to(x.dtype),x[:,:NE]),torch.where(deaf[:,None,None],s.none[1].to(x.dtype),x[:,NE:])],1)
+        x=torch.cat([x,s.gaze(wave(g,4))[:,None],s.body.expand(len(x),-1,-1).to(x.dtype)],1)+s.pos
+        for b in s.enc: x=b(x)
+        return s.en(x)
+    def fresh(s,n,dev): return torch.zeros(n,NS+1+NB+NI,D,device=dev)
+    def live(s,x,m):      # one look further
+        x=torch.cat([x,s.inner.expand(len(x),-1,-1).to(x.dtype)],1); y=s.sn(m.to(x.dtype)); z=torch.cat([x,y],2); r,u=s.gr(z).sigmoid(),s.gu(z).sigmoid(); h=x; y=r*y
+        for b in s.core: h=b(h,y)
+        return (1-u)*m.to(x.dtype)+u*s.hn(h)
+    def foresee(s,m,g,g2,j,e1,e2=None,a2=None,hint=0):
+        """from the mood m: what will be there AHEAD[j] looks on, its eye then being at g2; e1: the look now, from which the drawing starts (how far it trusts that things stay is learnt).  hint: how many places of what comes are shown"""
+        B=len(m); k=torch.full((B,),float(AHEAD[j]),device=m.device); q=s.blank.expand(B,-1,-1)
+        if hint:
+            x=s.lay(e2*2-1,a2); w=torch.rand(B,NS,device=m.device).argsort(1)[:,:hint]; see=torch.zeros(B,NS,dtype=torch.bool,device=m.device).scatter_(1,w,True); q=torch.where(see[...,None],x.to(q.dtype),q)
+        else: see=None
+        q=q+s.pos[:NS]+s.when(torch.cat([wave(k[:,None]/16,4),wave(k[:,None].log2()/4,4)],1))[:,None]+s.gaze(wave(g2,4))[:,None]; y=torch.cat([s.kn(m),s.gaze(wave(g,4))[:,None].to(m.dtype)],1)
+        for b in s.fore: q=b(q,y)
+        q=s.fn(q); return torch.cat([f(q[:,16*i:16*i+16]) for i,f in enumerate(s.see)],1).float()+(e1[...,:48]*2-1)*s.stay[:,j].repeat_interleave(16)[:,None],torch.cat([f(q[:,NE+4*i:NE+4*i+4]) for i,f in enumerate(s.hear)],1),q,see
+class Ear:
+    """64 bands of a cochlea-like scale, 100 slices a second, loudness in logs, about -1..1"""
+    def __init__(s,dev):
+        import numpy as np
+        f=np.linspace(0,8000,257); m=lambda x:2595*np.log10(1+x/700); p=np.linspace(m(50),m(7600),66); h=700*(10**(p/2595)-1); B=np.stack([np.maximum(0,np.minimum((f-h[i])/(h[i+1]-h[i]),(h[i+2]-f)/(h[i+2]-h[i+1]))) for i in range(64)]); s.B=torch.tensor(B/np.maximum(B.sum(1,keepdims=True),1e-6),dtype=torch.float32,device=dev); s.w=torch.hann_window(400,device=dev)
+    def __call__(s,x):      # N, L*3200 (int16) -> N L 20 64
+        x=x.float()/32768; N=len(x); p=torch.stft(F.pad(x,(256,256-160)),512,160,400,s.w,center=False,return_complex=True); p=p.real**2+p.imag**2; return (((p.transpose(1,2)@s.B.T+1e-7).log10()+4)/3).view(N,-1,20,64)
+class View:
+    """the head's round picture through the newborn eye.  Its jumps are its own; what slides by itself it follows"""
+    def __init__(s,n,dev,H=256):
+        from eye_gpu import RetinaGPU
+        class Quick(RetinaGPU):      # the same eye; its look for "more above than below" done in one go instead of place by place (checked equal in t3.py)
+            def topheavy(q,rgb):
+                g=(0.299*rgb[...,0]+0.587*rgb[...,1]+0.114*rgb[...,2])[:,None]; kx=torch.tensor([[-1.,0,1],[-2,0,2],[-1,0,1]],device=q.dev)[None,None]; gp=F.pad(g,(1,1,1,1),mode='reflect'); e=(F.conv2d(gp,kx).abs()+F.conv2d(gp,kx.transpose(2,3)).abs())[:,0].flatten(1)
+                if not hasattr(q,'ups'):
+                    z=min(64,q.H,q.W); h=z//2; px=(q.cand[:,0]*q.W).long().tolist(); py=(q.cand[:,1]*q.H).long().tolist(); q.ups=torch.zeros(2,q.H*q.W,len(px),device=q.dev)
+                    for j,(x,y) in enumerate(zip(px,py)):
+                        x0,y0=min(max(x-h,0),q.W-z),min(max(y-h,0),q.H-z); m=torch.zeros(2,q.H,q.W,device=q.dev); m[0,y0:y0+h,x0:x0+z]=1/(h*z); m[1,y0+h:y0+z,x0:x0+z]=1/(h*z); q.ups[...,j]=m.flatten(1)
+                up,dn=e@q.ups[0],e@q.ups[1]; return ((up-dn)/(up+dn+1e-6)).clamp(min=0)
+        s.n,s.dev=n,dev; s.eye=Quick(n,H,H,device=dev,newborn=True,fov_deg=(110.,110.)); y,x=torch.meshgrid(torch.arange(H,device=dev)-H/2+.5,torch.arange(H,device=dev)-H/2+.5,indexing='ij'); s.round=((x*x+y*y)<(H/2-1)**2).float()[None,...,None]; s.t=0.; s.old=None
+    @staticmethod
+    def colour(z):      # yuv420 N 384 256 -> N 256 256 3, 0..255
+        y=z[:,:256].float(); u,v=[F.interpolate(z[:,k:k+64].reshape(-1,1,128,128).float(),scale_factor=2)[:,0]-128 for k in (256,320)]; y=(y-16)*1.164; return torch.stack([y+1.596*v,y-.392*u-.813*v,y+2.017*u],3).clamp(0,255)
+    def look(s,rgb):
+        rgb=rgb*s.round; g=F.avg_pool2d(rgb.mean(3)[:,None],4)[:,0]
+        if s.old is not None: s.eye.follow_slide(s.old,g)
+        s.old=g; at=torch.stack([s.eye.cx,s.eye.cy],1).clone(); r=s.eye.look(rgb,t=s.t); s.eye.choose(None,rgb=rgb,t=s.t); s.eye._clamp(); s.t+=.2; return r,at
