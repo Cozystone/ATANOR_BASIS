@@ -36,6 +36,11 @@ Precedents: learning from one child's 132 h of head camera (arXiv 2604.10333), a
 - **Give-up day: 2027-01-02 24:00 New York.** If the line is not met by then, this stage's way of learning is given up, not mended. One other way is named now and only that one is tried, to 01-04 24:00: foreseeing in its own terms with nothing drawn at all (LeWorldModel, arXiv 2603.19312). If that fails too, the founder is told that film at this size of brain does not give it, before anything new starts.
 - Two forms are put side by side for an hour each on the practice scenes before freezing: the drawing alone teaches; the drawing and foresight in its own terms teach together. Then no new part, eye or exam inside this stage.
 
+## A human measure of amount (12-30 23:15, before any counted birth)
+The founder: we must differ from V-JEPA, like a human, without pouring in quantity. Taken alone this stage is a small cousin of V-JEPA, and little film is no difference by itself (one week of unique film already lifts V-JEPA above chance, arXiv 2502.11831).
+- **No counted birth lives more than 1,000 hours, every repeat counted**: about the waking hours of a baby of three and a half months. V-JEPA 2 was given over a million hours (arXiv 2506.09985). Hours lived stand beside every number. If the line is missed, more film or a bigger brain is not an allowed answer.
+- The difference has to come from living, and is asked in the next stage with twins at equal hours (Held and Hein's kittens, 1963): one acts, the other receives exactly the same sights and feelings without having done them.
+
 ## What this stage is not
 Film gives a feel, not a life. A pass here would mean: it expects how things go. It would not mean that it knows itself, wants anything, or speaks. The body comes next (stage 2) and does not wait for a perfect score.
 
