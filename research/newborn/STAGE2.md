@@ -87,3 +87,10 @@ Nine forms are counted as missed or dropped on this page. Nothing runs. The foun
 The colleague who did not make it gave three chances in ten that all three bars would be passed, and did not sign. Why: the lesson would have been about the child's own arm being led and not about the things; only 33 things fit the table, few enough to know by heart; the first bar is reached at 75 of 100 by a rule with no head at all; the third asks again what was just taught; and the theorems quoted on the page cover narrower cases than the page said (the mean over many lives, a world wholly seen, features given beforehand). By our own rule it is not begun. Nothing was run for it.
 
 The question has been put anew since: not a first day at a table, but what makes a thing want something of its own when nobody asks. That is on paper only, is being attacked by the same colleague, and is not built either.
+
+### 12-31, 10:58 (Korea): three paper forms of the wanting broke, one question was settled, nothing is built
+Within two hours three forms of "what makes it want something" were broken on paper. The first rested whenever nobody asked. The second looked only for the new and had nothing to keep. The third kept whatever had always been so, and a child reared hungry would have gone on starving. The founder left the last question to the colleagues. Four of them answered without seeing one another, and all four said no to the third form; the lead alone had said yes and gave way.
+
+What all four signed: two things are good from birth, its own body as the device really feels it, and what its own hand can bring about. What these two lean on becomes its own. Only loss calls. Newness is worth nothing. This is given by us, and it is to be told with every result. Taken as a whole the design is not believed: the colleague who doubts puts all its bars together at under one in a thousand, and no toy was run for it.
+
+The larger wall has a name now: a sentence never heard before. One draft for it broke on paper, a later one did not. The doubting colleague is running a sum of some minutes against it, with bars fixed beforehand. The result is written here either way.
