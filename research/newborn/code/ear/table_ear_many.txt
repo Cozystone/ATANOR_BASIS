@@ -1,0 +1,7 @@
+(5401, 16000) int16 160 voices 35 words
+cut to words, 60 steps each, 3 s
+how many people must the table have met ?  (as it is, no bending of the throat, stretch .4)
+     1 stored voices:  35.8 right of 100   (2028 sayings, 5 s)
+    10 stored voices:  61.5 right of 100   (1011 sayings, 12 s)
+    30 stored voices:  74.0 right of 100   (539 sayings, 24 s)
+   100 stored voices:  83.6 right of 100   (269 sayings, 44 s)

@@ -216,3 +216,19 @@ So within one voice there is hardly a wall for clear long words, and between voi
 LibriSpeech (Panayotov and others) and Speech Commands (Warden 2018) are both CC BY 4.0. Programs: [code/ear](code/ear) (`ear_rival.py`, `ear_throat.py`: sentences ; `table_ear.py`: single words).
 
 **The answer that was owed for 12-31.** Does the home child learn its own body better when it chooses than when its hand is moved by lot? **No** ([the whole answer](../../nursery/six_walls/ga/w3/answer_1231.txt), Korean; two programs by two colleagues). New today: the bar of +.05 was fair. A plain order, each of the four doings twice in turn, would have been +.103 to +.122 ahead of the lot, reckoned from lives already lived; her own choosing is +.014 to +.026 ahead for a while and a little behind at the end, and another child's wishes teach her as well, within about one in a hundred. Choosing keeps her fed (.95 against .66). She does not choose in order to find out.
+
+#### Corrected, 12-31, 15:18 (Korea)
+Three sentences of the section above do not stand. They are left where they are and mended here.
+
+1. **"A table is cleverest on the day it is written" is false** for a table that stores what it hears. The colleague who doubts counted on, with the same old way (no bending of the throat, stretch .4, the 120 voices not used for settling):
+
+| voices from which each of the 35 words had been heard before | 1 | 10 | 30 | 100 |
+|---|---|---|---|---|
+| right of 100 when a voice never heard speaks (by chance 3) | 35.8 | 61.5 | 74.0 | 83.6 |
+| sayings asked | 2,028 | 1,011 | 539 | 269 |
+
+   So a slope does not part a being from a table by itself: the table's slope has to be measured beside it. And the voice is a wall only while a word has been heard from few people. What is left to ask is a NEW word, heard once from one voice: does the power to know it again from others grow with the hours lived? The table should not grow in that; this is an expectation, nobody has measured it. Size alone will not keep such a table out: by a reckoning on paper, one byte for each of about 60 steps puts 3,500 sayings into some 0.2 MB. Program and print: `table_ear_many.py`, `table_ear_many.txt`.
+
+2. **The cause of the silence is not known.** "If only a loss calls, whoever knows her house sleeps" fits this head alone. The being in an old phone on 12-13 was moved by the progress of its learning and did none of its four doings in 80 minutes once it knew them; the home child is moved by its own wholeness and does not go out to learn what it does not know. Three motives, one silence.
+
+3. **The rule for exams was written by the lead** and shown to four colleagues one by one; they called it right and added the conditions. It was not found four times over.
