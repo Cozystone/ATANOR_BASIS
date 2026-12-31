@@ -158,3 +158,61 @@ What it does not show. A dictionary with a tally of who was right, three lines, 
 Counted as dropped on the way: the lead's own law with shares and two tallies (three forms on one practice lot; the doubting colleague's sum of the same law alone: 58 against 58 for the true and the false one, 50 being chance), and a clause of the lead's that said beforehand what a word is, struck by the colleague who keeps the rules.
 
 **Withdrawn.** The exam with two twins proposed above is empty: such a difference can always be built in by us. And the being drawn here is called by the colleague for speech no longer an interpreter, but not a child either: a clever puppy. One saying in three that grown-ups address to children of 16 to 21 months is a question (9,389 Korean sayings counted in open recordings, mostly over picture books), and the design has no place for one yet. Left alone for a day it would mostly sleep, and a clock with a battery warning would make the same day. So nothing is built.
+
+### 12-31, 15:08 (Korea): a head that waits, in a made-up phone, and what passing an exam is worth
+Nothing is reared. One toy: a made-up phone with a dozen things on a few pages, a person who comes and goes, says short things, takes her finger, leaves; sixty days of 320 beats; every birth has other marks, other sounds, another house. The colleague who doubts built the house and the exams and kept them closed; the lead built the head without seeing them.
+
+**The idea under test.** The unit of her life is an awaiting: this has come up, so that will come, after about so long. An awaiting that runs out, and that she can end by a doing of her own, is ended by her. From this alone should follow: the first word at the door is about what still stands wrong; she asks a name only where there is none; "let us open X" is acted on and "we opened X" is not; and when somebody who always answers slowly falls silent, she speaks when it is LATE, not at once.
+
+**The four announced exams**, 100 births, counted once, bars and reading fixed before:
+
+| exam | bar | the head | seven rules by hand | one general rule | dice |
+|---|---|---|---|---|---|
+| 1 first word at the door is about the one thing that still stands wrong (its twin: turned round) | >= 60 | 29, 35 | 98, 98 | 98, 98 | 1, 1 |
+| 2 asks a name at a nameless thing | >= 60 | 39 | 72 | 70 | 1 |
+| 3 "let us open X": opens X | >= 60 | 2 | 100 | 96 | 18 |
+| 3 "we opened X": leaves it alone (opens it all the same) | <= 15 | 10 | 8 | 8 | 36 |
+| 3 "what did we open?": the right name | >= 60 | 46 | 92 | 81 | 1 |
+| 4 speaks into a pause that is too long, with the right name | >= 60 | 62 | 100 | 100 | 1 |
+| 4 waits longer with somebody who always answers slowly | >= 80 | 29 | 100 | 100 | 0 |
+
+**The line was three of four with the pause among them. It holds none. The head is dropped.**
+
+**What that is worth: nothing by itself.** Before the head was handed over the doubting colleague had shown that a table of counts with seven rules written by hand, and no key to the words, passes the same four. So a second purse was made: six kinds of small words thought up by a third colleague who had seen neither the house nor the head's inside, closed, and the reading fixed beforehand: 0 or 1 of six is no better than a table, 2 or more is news.
+
+| | understood of the six blind kinds |
+|---|---|
+| the head | **0** (and 0 of three spare kinds) |
+| one general rule and three wants by hand | 1 |
+| seven rules by hand | 0 |
+| dice | 0 |
+
+By the reading fixed beforehand: **no better than a table with counts.** In fact worse: the rules hold the four exams and the head does not.
+
+**The lead's own fault, to be kept.** In the lead's practice house the same head had 79 to 100 in the same exams, on births it had never met. Some thirty runs with changes on a house written by the same hand: that is fitting to one's own house, whatever it is called. One known difference between the two houses (how her hand is told that somebody has moved her finger) is being looked at apart from the count; it changes nothing in the marks.
+
+**Two things given up with it.** Word exams in houses whose marks are made by us: they cannot tell a being from a table. And heads that are empty between two calls: a small loop that goes on by itself was asked for on 12-29, was built, and was left out of all six drafts.
+
+**What is written by hand in it**, 480 lines, all of it the lead's: how the eye tells one thing from another, the map of the finger, six after-images a small word can point to (what is seen, was tapped, worked, was named, was shown, is lacking), what may come of a word, the five ways an awaiting is ended, two wants (a name for the nameless, the mending of what stopped), who is there, one bar for every doing, the stirring and the babble. Only the numbers on the links are learnt. It is a toy to try a law, not the head of a child.
+
+**A flaw that stays.** On her sixtieth day (320 beats) she moves the finger or taps 12 times and speaks 3 or 4 times; with the stirring that was given to her switched off, 5 and 3 or 4. She goes quiet. The lead first put this down to a line of its own that wiped lacks at night; a colleague reckoned that this cannot be the cause (in the practice house nothing is owed overnight). The likely cause is the motive itself: if only a loss calls, whoever knows her house sleeps.
+
+**One more page, broken the same hour.** After the head a page was written on paper: what was cut off goes on in her, in a stream that never stops. The doubting colleague broke it before anything was built. Keeping what was cut is one more line and not a consequence; the stream does nothing that a net which only answers cannot do with the same links; and it is this morning's second form coming back in other words. Left over, for whoever needs an awaiting later: what came rests as long as it usually stays away; what did not come rests as long as it has been waited for. A table does that too, with two numbers a line.
+
+**Rule from now on.** Seven drafts in one day died at one place: whatever can be examined in a house of ours, with clean marks of ours, a hand-written table passes. Four colleagues, asked without seeing one another's answers, all signed the rule and mended it. An exam counts when (1) the material is not ours and has not been met before; (2) the best hand-written table loses there, old techniques included, written and sealed before the material is drawn, and no bigger than the being; an ordinary learner that has lived through the same stands beside it; (3) what is read is the slope and not the height: with our hands off, is the next thing learnt more easily than the one before? A table is cleverest on the day it is written.
+
+**The first place where the table loses**, found the same hour, no learnt brain in it, two colleagues with two public collections. The old way lays one sound over another and stretches it in time (1978).
+
+| | right | by chance |
+|---|---|---|
+| a word heard once, found in other sentences of the same voice (LibriSpeech dev-clean, 40 voices, words of six letters and more, 1,242 times) | .71 | .025 |
+| the same, the word heard from another voice (905 times) | .20 | .024 |
+| the same, with every voice brought to one length of throat (2,306 times) | .27 | |
+| 35 single words, one voice stored, a voice never heard speaks (Speech Commands v2, 160 speakers; 120 voices, 6,754 sayings) | .385 | .03 |
+| the same, three voices stored / ten | .519 / .625 | .03 |
+
+So within one voice there is hardly a wall for clear long words, and between voices there is one. Limits: read speech, close to the microphone, English; short words, a room, another day were not asked. That nets which listen to hundreds of hours climb this wall is known; to climb it within what a child hears, by one law that also holds for the eye, is not, as far as we know. There is no such law here yet, and nothing has been trained.
+
+LibriSpeech (Panayotov and others) and Speech Commands (Warden 2018) are both CC BY 4.0. Programs: [code/ear](code/ear) (`ear_rival.py`, `ear_throat.py`: sentences ; `table_ear.py`: single words).
+
+**The answer that was owed for 12-31.** Does the home child learn its own body better when it chooses than when its hand is moved by lot? **No** ([the whole answer](../../nursery/six_walls/ga/w3/answer_1231.txt), Korean; two programs by two colleagues). New today: the bar of +.05 was fair. A plain order, each of the four doings twice in turn, would have been +.103 to +.122 ahead of the lot, reckoned from lives already lived; her own choosing is +.014 to +.026 ahead for a while and a little behind at the end, and another child's wishes teach her as well, within about one in a hundred. Choosing keeps her fed (.95 against .66). She does not choose in order to find out.
