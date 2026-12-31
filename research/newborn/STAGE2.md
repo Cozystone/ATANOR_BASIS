@@ -94,3 +94,32 @@ Within two hours three forms of "what makes it want something" were broken on pa
 What all four signed: two things are good from birth, its own body as the device really feels it, and what its own hand can bring about. What these two lean on becomes its own. Only loss calls. Newness is worth nothing. This is given by us, and it is to be told with every result. Taken as a whole the design is not believed: the colleague who doubts puts all its bars together at under one in a thousand, and no toy was run for it.
 
 The larger wall has a name now: a sentence never heard before. One draft for it broke on paper, a later one did not. The doubting colleague is running a sum of some minutes against it, with bars fixed beforehand. The result is written here either way.
+
+### 12-31, 11:48 (Korea): the sum about a sentence never heard, its results and what they are not
+A toy of minutes on a processor. It is an ideal reckoner and not a net, so it says how much can be known from so many sayings, not that a brain gets it: a miss is final, a pass is only leave to go on. Six things in view, each with marks. Somebody says two names and a joining word ("both", "this but not that", "either"), she does something, he is content or not, and what can be read from that is right six times in ten. The exam: sentences never heard, on things never seen, first try. The bars were written down before each run. The colleague who doubts wrote and ran everything; the lead read the code of what passed and drew the last sum a second time.
+
+| question | bar | result |
+|---|---|---|
+| 12 marks, 300 wishes: right / the rest left alone | 80 / 90 of 100 | 95 to 97 / 95 to 97, by word order and by endings |
+| beside it: a dictionary with one frame / a tally | | 8 to 9 / 6 to 7 |
+| the same without "leave the rest as it was", which she has to earn | | 1 |
+| 100 marks instead of 12 (looked at afterwards, no bar) | | **13 to 14 after 300 wishes, 48 to 61 after 900** |
+| going over the day again at night: births wrong after 300 wishes, of 80 / births it turned wrong | 1 / 0 | **4 / 3, missed**; on 400 new births 32 against 22 without any night: dropped |
+| nine guesses about the speaker side by side: wrong after 300 wishes / for good, of 400 | 8 / 1 | 2 / 0 (one guess: 21 / 13) |
+| names shown by pointing, right 6 of 10, one guess: sayings needed at 100 / 1,000 marks | 600 / 800 | 500 / 700 |
+| names shown by touching, right 9 of 10, one guess | 350 / 400 | **never / 450, missed** |
+| pointing, nine guesses / a second lot | 600 / 800 | 525 / 675, second lot 550 / 750 |
+| touching, nine guesses / a second lot | 350 / 400 | 300 / 375, second lot 325 / 400 |
+| ten times the marks cost how many times the sayings, nine guesses | 1.5 | 1.29 and 1.25, second lot 1.36 and 1.23 |
+
+What was handed over and may not be forgotten: the list of possible meanings, with the truth on it; marks that are clean and always seen rightly; one mark to a name; how far finger and man are to be trusted; that a sentence is put together at all.
+
+What it showed against us:
+- Learnt from wishes alone, words do not grow with the senses. Names have to be shown.
+- Showing works only where she meets many kinds of things. In a home with ten kinds it did not get there within 900 sayings at 1,000 marks, whatever the head.
+- "The more it receives, the better it receives" does not come by itself: a second dozen of names was learnt no faster than the first.
+- It is not thrifty yet: names for pairs of marks cost about 6 MB a word at 1,000 marks. Single marks cost 4 KB.
+
+What broke on paper meanwhile, all of it the lead's: a head made of moves of the gaze (it foretold the wrong order of difficulty for children); a worry that fills by itself when something has long been out of sight (hunger under another name); a third draft of the head that had meanings of words and a rule of acting written in beforehand, against the founder's rule. The colleague who keeps the rules found the last one.
+
+Still open, and larger than anything above: whether such a being is a child or an interpreter of orders. The colleague for speech calls the design an interpreter as it stands and gives three chances in ten that this can be mended. The proposed exam is two twins reared without words, one in a home where what is bad today is bad by kind, one where it is bad by lot, with the same number of illnesses; if both then need equally many sayings to learn "all but this", the meaning was put in by us. Nothing is reared for it.
