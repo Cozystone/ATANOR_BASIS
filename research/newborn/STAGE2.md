@@ -123,3 +123,38 @@ What it showed against us:
 What broke on paper meanwhile, all of it the lead's: a head made of moves of the gaze (it foretold the wrong order of difficulty for children); a worry that fills by itself when something has long been out of sight (hunger under another name); a third draft of the head that had meanings of words and a rule of acting written in beforehand, against the founder's rule. The colleague who keeps the rules found the last one.
 
 Still open, and larger than anything above: whether such a being is a child or an interpreter of orders. The colleague for speech calls the design an interpreter as it stands and gives three chances in ten that this can be mended. The proposed exam is two twins reared without words, one in a home where what is bad today is bad by kind, one where it is bad by lot, with the same number of illnesses; if both then need equally many sayings to learn "all but this", the meaning was put in by us. Nothing is reared for it.
+
+### 12-31, 12:40 (Korea): how a word is kept small, and whom to believe
+Two more sums of seconds to minutes, no child. Bars were written before each count, by the colleague who doubts in the second one.
+
+**Keeping a word small.** The ideal reckoner keeps a table of every pair of marks for every word, 1,500,000 numbers at 1,000 marks. In its place: one number for each mark, and only for the eight strongest marks a second row, "with this other mark" and "without it", which starts from what the first had learnt and withers when the first is no longer among the strongest. That is 17,000 numbers. Sayings needed until 80 of 100 births have the word, table against links, new lot of 200 births (48 at 1,000 marks):
+
+| | one mark | one and another | one without another |
+|---|---|---|---|
+| finger, right 6 of 10, 100 marks | 20, 20 | 40, 50 | 60, 60 |
+| finger, 1,000 marks | 30, 30 | 60, 70 | 80, 100 |
+| touch, right 9 of 10, 100 marks | 10, 10 | 20, 20 | 30, 30 |
+| touch, 1,000 marks | 10, 10 | 30, 30 | 40, 50 |
+
+Bar one, at most 1.5 times the table: holds in all twelve. Bar two, at most 1.6 times as many sayings when the marks grow tenfold: **missed in two of six** (1.67, both "one without another"). It was the second form; the first needed three times as many sayings and never learnt a pair.
+
+**Whom to believe.** A toy head sits at three dishes. Before that somebody has said "<name of a mark>, bad" while she looked at another dish. One of the two people has mostly been right in her sixty days, the other says it at random. How often she then takes the dish with the named mark, of 100, 200 births a row, give or take .5:
+
+| what happened | takes it |
+|---|---|
+| nobody spoke | 25 |
+| the true one said it / half a day later | 12 / 9 |
+| the false one said it | 24 |
+| the true one said "<name>, I don't like it": for herself / when she hands it to that person | 25 / 12 |
+| told, and then the teller proved wrong ten times | 25 |
+| tasted it herself and was ill, and then the same | 12 |
+| told, three days later (no bar) | 25, it is gone |
+| what that person always minds and never says, when she hands it over | 19, **missed** |
+
+Seven of eight bars hold. The law of a link is one number moved by bets: whoever was there when something came unforetold wins, the less the more the others had foretold it; whoever was there when it did not come loses. No line speaks of truth, lies, trust or dislikes. Taken away one at a time, each of seven parts makes the first bar fall (20 to 29 in place of 12).
+
+What it does not show. A dictionary with a tally of who was right, three lines, passes the same seven. The marks are clean. Two steps ahead, and no more, are written by hand, and so is the weight of a thing merely looked at (a tenth). It decides how a link should learn; about a child it says nothing.
+
+Counted as dropped on the way: the lead's own law with shares and two tallies (three forms on one practice lot; the doubting colleague's sum of the same law alone: 58 against 58 for the true and the false one, 50 being chance), and a clause of the lead's that said beforehand what a word is, struck by the colleague who keeps the rules.
+
+**Withdrawn.** The exam with two twins proposed above is empty: such a difference can always be built in by us. And the being drawn here is called by the colleague for speech no longer an interpreter, but not a child either: a clever puppy. One saying in three that grown-ups address to children of 16 to 21 months is a question (9,389 Korean sayings counted in open recordings, mostly over picture books), and the design has no place for one yet. Left alone for a day it would mostly sleep, and a clock with a battery warning would make the same day. So nothing is built.
