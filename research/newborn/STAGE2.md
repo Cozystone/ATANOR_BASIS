@@ -80,5 +80,10 @@ Evolution inside the brain (Fernando, Szathmáry), occupying future paths withou
 ### The day of giving up
 Night of January 4, New York. By then one child must, in lands it never saw, outlive the habit with its eyes shut (over 485, calm land), and lose that lead with another body's pictures. Otherwise this road is said to be wrong.
 
-### 12-31, 09:25 (Korea): where it stands
+### 12-31, 09:22 (Korea): where it stands
 Nine forms are counted as missed or dropped on this page. Nothing runs. The founder's rule since 09:15: go on only when sure, stop soon what looks as if it will not work, tell everything before it is done. A design for the first day of the new child (what moves together when touched is one thing) exists on paper only and is being attacked by a colleague who did not make it. If it breaks, it is not built.
+
+### 12-31, 09:39 (Korea): the paper design for the first day broke, it is not built
+The colleague who did not make it gave three chances in ten that all three bars would be passed, and did not sign. Why: the lesson would have been about the child's own arm being led and not about the things; only 33 things fit the table, few enough to know by heart; the first bar is reached at 75 of 100 by a rule with no head at all; the third asks again what was just taught; and the theorems quoted on the page cover narrower cases than the page said (the mean over many lives, a world wholly seen, features given beforehand). By our own rule it is not begun. Nothing was run for it.
+
+The question has been put anew since: not a first day at a table, but what makes a thing want something of its own when nobody asks. That is on paper only, is being attacked by the same colleague, and is not built either.
