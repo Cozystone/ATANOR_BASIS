@@ -54,6 +54,23 @@ Lands never seen, 100 doings, begun dry (or hungry). Share of days on which the 
 
 y2 was called the last excuse for this law on these days before it was run. It missed. Why, as measured: asked which doing it was, it was 1.65 nats better than the known odds on days it had gone over, and 3.40 nats WORSE on days it had never gone over (at the start -0.10). Going over the same days more often made it know them by heart and know nothing of the next day. The law is dropped for these days.
 
+### The sum: a ninth form, stopped and counted as a miss (12-31, 08:30 to 09:08 Korea)
+All that was lived is kept as one order-free sum per piece of the scene (not per scene), a way to each inner change is read off it, the unknown is marked as unknown, and the way is solved exactly. Practice lands only; the lands of the exam were never opened. 256 children, 5 led days, then 768 days with everything frozen, one seed.
+
+| of 100 days | water | cow |
+|---|---|---|
+| bar: the best habit with its eyes shut | 47.7 | 7.9 |
+| first eye and feelings, right wish | 3.9 | 13.0 |
+| second, right wish / the other need's wish / no wish / a stranger's eyes / pieces renamed on every land | 28.8 / 2.9 / 1.8 / 4.0 / 5.5 | 13.0 / 1.7 / 0.0 / 0.4 / 0.7 |
+| third, right wish / wishes back what it lacks by itself | 43.5 / 45.4 | 15.9 / 15.2 |
+
+Water never passed the habit, so the form is dropped and the exam was not sat. A pass would have said little anyway, and the lead had claimed too much for it:
+- The theorem behind it (KWIK, Li 2009) is about a much smaller learner: it sees the whole state of its world, has the true form of the law on its list from the start, and always counts the unknown as at least as good as the best. This child does none of the three. The sentence told to the founder, that there is an architecture which cannot fail, was taken back the same hour. Nobody has such a proof for a child like this one.
+- Much of the answer was written in by hand: the picture cut into squares, the gauges read as feelings, the square a doing is aimed at, the exact solver. "A stranger's eyes" here was only renaming, so that bar held by itself.
+- Two rivals (one remembered moment per need; true stranger's looks) were written and never run.
+
+What stays, as a reading and not a result: experience carried over to a new land through the pieces and not through whole scenes (8.1 with whole scenes, 43.5 with pieces; 28.8 falls to 5.5 when the pieces are renamed on every land). The pieces were given. Whether a child finds them by itself in a picture nobody has cut up is open.
+
 ### Given by us, to be told with every result
 The list and the order of the first days; the lack set at daybreak; the parent knows the land; three doings in ten are the body's own; that futures which end are struck out ("nobody says live" is true of the world, not of the head).
 
@@ -63,5 +80,5 @@ Evolution inside the brain (Fernando, Szathmáry), occupying future paths withou
 ### The day of giving up
 Night of January 4, New York. By then one child must, in lands it never saw, outlive the habit with its eyes shut (over 485, calm land), and lose that lead with another body's pictures. Otherwise this road is said to be wrong.
 
-### 12-31, 07:55 (Korea): where it stands
-Eight forms are counted as missed or dropped on this page. The lead has told the founder that the road needs a new architecture, not another mend, and waits for a word. Nothing of it is built.
+### 12-31, 09:25 (Korea): where it stands
+Nine forms are counted as missed or dropped on this page. Nothing runs. The founder's rule since 09:15: go on only when sure, stop soon what looks as if it will not work, tell everything before it is done. A design for the first day of the new child (what moves together when touched is one thing) exists on paper only and is being attacked by a colleague who did not make it. If it breaks, it is not built.
